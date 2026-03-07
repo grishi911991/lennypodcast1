@@ -4,48 +4,69 @@ title: "Lenny's Newsletter and Podcast Content"
 
 # Lenny's Newsletter and Podcast Content
 
-This archive contains cleaned, AI-friendly Markdown versions of Lenny Rachitsky's newsletter posts and podcast transcripts.
+This repo is the generated archive only.
+
+It should contain:
+- `index.json`
+- `newsletters/`
+- `podcasts/`
+- `README.md`
+- `LICENSE.md`
+
+It should not contain:
+- conversion scripts
+- ZIP build/upload tooling
+- MCP server code
+- access app code
+
+## Sister Repos
+
+- `lennys-newsletterpodcastdata-tools`: archive generation, enrichment, ZIP packaging, MCP server
+- `lennys-newsletterpodcastdata-access`: subscriber access app
 
 ## Contents
 
 - **356 newsletter posts** in `newsletters/`
 - **308 podcast transcripts** in `podcasts/`
-- **`index.json`** — machine-readable index of all content
+- **`index.json`** — machine-readable source of truth for AI/navigation
 
-## What's Included
+## index.json
 
-**Newsletters:** Original written newsletter posts (excludes podcast episode posts, "How I AI" episodes, and "Community Wisdom" posts since those are separate content types).
+`index.json` uses the rich split schema:
 
-**Podcasts:** Full transcripts of Lenny's Podcast episodes with ad reads removed.
+```json
+{
+  "schema_version": "2.0",
+  "generated_at": "2026-03-05T00:00:00+00:00",
+  "podcasts": [],
+  "newsletters": []
+}
+```
+
+Each entry includes metadata such as:
+- `title`
+- `date`
+- `filename`
+- `summary`
+- `tags`
+- `word_count`
+- `guest` for podcasts when available
 
 ## File Format
 
-Every file uses YAML frontmatter with metadata:
+Every markdown file includes YAML frontmatter with archive metadata, including:
 
 ```yaml
 ---
-title: "Post Title"
-date: "2024-01-15"
-type: newsletter   # or: podcast
+title: "How to Build AI Product Sense"
+date: "2025-02-10"
+type: "newsletter"
+summary: "A practical guide to building product intuition for AI-native workflows."
+tags: ["ai", "product-management", "strategy"]
+word_count: 2144
 ---
 ```
 
-## Using with AI
-
-This archive is designed for use with AI tools. You can:
-
-1. **Download the zip** and point your AI tool at the folder
-2. **Use the MCP server** to query content programmatically
-3. **Load individual files** into your AI tool's context
-
-## MCP Server
-
-The `mcp-server/` directory contains a Python MCP server you can plug into Claude Desktop, Claude Code, or any MCP-compatible client. See `mcp-server/README.md` for setup instructions.
-
-## Index
-
-`index.json` contains a structured list of all content with metadata, making it easy to programmatically find and filter posts.
-
 ## License
 
-This archive is for paid subscribers only. You're free to use it with AI tools, train personal models, and build non-commercial projects on top of it. Don't redistribute the raw content or use it commercially. See [LICENSE.md](LICENSE.md) for full details.
+This archive is for paid subscribers only. See `LICENSE.md` for the full license.
