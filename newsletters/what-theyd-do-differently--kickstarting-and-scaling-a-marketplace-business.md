@@ -3,7 +3,7 @@ title: "What They'd Do Differently 🔮 Kickstarting and Scaling a Marketplace B
 subtitle: "Insights from today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more"
 date: "2019-12-19"
 type: "newsletter"
-summary: "An overview of what They'd Do Differently 🔮 Kickstarting and Scaling a Marketplace Business, with takeaways on 1. More focus, 2. Be more aggressive, and 3. Think longer-term."
+summary: "A practical overview of insights from today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more, covering 1. More focus, 2. Be more aggressive, and 3. Think longer-term."
 tags: ["growth", "strategy", "newsletter", "leadership", "design", "startups"]
 word_count: 2681
 ---

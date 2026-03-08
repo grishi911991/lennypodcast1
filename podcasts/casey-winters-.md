@@ -5,7 +5,7 @@ type: "podcast"
 guest: "Casey Winters_"
 channel: "Lenny's Podcast"
 description: "[06:18] A look into the most-fulfilling and challenging roles Casey has energized"
-summary: "Lenny talks with Casey Winters_ about how to sell your ideas and rise within your company, including team leadership, product design, and startup building."
+summary: "A practical guide to sell your ideas and rise within your company, covering team leadership, product design, and startup building."
 tags: ["leadership", "design", "startups", "strategy", "product-management", "career"]
 word_count: 14644
 ---

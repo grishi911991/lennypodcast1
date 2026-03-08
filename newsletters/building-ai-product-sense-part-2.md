@@ -3,7 +3,7 @@ title: "Building AI product sense, part 2"
 subtitle: "A weekly ritual to help you understand and design trustworthy AI products for a messy world"
 date: "2026-02-10"
 type: "newsletter"
-summary: "An exploration of building AI product sense, part 2, with takeaways on Map the failure modes (and the intended behavior), Define a minimum viable quality (MVQ), and Acceptable bar."
+summary: "A deep dive into A weekly ritual to help you understand and design trustworthy AI products for a messy world, covering Map the failure modes (and the intended behavior), Define a minimum viable quality (MVQ), and Acceptable bar."
 tags: ["design", "ai", "product-management", "newsletter", "career", "leadership"]
 word_count: 3906
 ---

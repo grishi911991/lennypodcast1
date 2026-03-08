@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=UMAmj1bciww"
 video_id: "UMAmj1bciww"
 description: "Laura Schaffer is the brand-new VP of Growth at Amplitude. Prior to this role, she spent over 10 years leading product management and growth teams at Twilio, Bandwidth, and Rapid. In today’s episode, we talk about the role of experimentation and data in growth, and Laura shares stories of big wins from her time leading growth teams. She explains how customer insights helped her uplevel her career and how she (surprisingly) thinks about qualitative versus quantitative data. We wrap up our convers"
-summary: "Lenny talks with Laura Schaffer about career frameworks, A/B testing mistakes, counterintuitive onboarding tips, selling to developers, including team leadership, growth systems, and career development."
+summary: "A deep dive into Career frameworks, A/B testing mistakes, counterintuitive onboarding tips, selling to developers, covering team leadership, growth systems, and career development."
 tags: ["leadership", "growth", "career", "design", "engineering", "strategy"]
 word_count: 15348
 ---

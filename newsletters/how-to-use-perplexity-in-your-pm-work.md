@@ -3,7 +3,7 @@ title: "How to use Perplexity in your PM work"
 subtitle: "27 examples (with actual prompts) of how product managers are using the AI-powered search engine today"
 date: "2024-06-11"
 type: "newsletter"
-summary: "A practical guide to using Perplexity in your PM work, with takeaways on a. Understanding and crafting growth strategy, b. Finding benchmarks, and c. Doing market research."
+summary: "A deep dive into 27 examples (with actual prompts) of how product managers are using the AI-powered search engine today, covering a. Understanding and crafting growth strategy, b. Finding benchmarks, and c. Doing market research."
 tags: ["newsletter", "ai", "leadership", "strategy", "design", "product-management"]
 word_count: 1309
 ---

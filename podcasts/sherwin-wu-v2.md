@@ -3,7 +3,7 @@ title: "Sherwin Wu_V2"
 type: "podcast"
 guest: "Sherwin Wu_V2"
 channel: "Lenny's Podcast"
-summary: "Lenny talks with Sherwin Wu_V2 about engineering tradeoffs, AI product work, and team leadership."
+summary: "A deep dive into if you talk to a lot of engineers, the thing that annoys them the most is after you've written your beautiful code, how do you get it into production, covering engineering tradeoffs, AI product work, and team leadership."
 tags: ["engineering", "ai", "leadership", "design", "startups", "analytics"]
 word_count: 15667
 ---

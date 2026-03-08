@@ -3,7 +3,7 @@ title: "Your startup idea probably isn’t venture-scale"
 subtitle: "And that’s OK"
 date: "2023-05-16"
 type: "newsletter"
-summary: "An exploration of your startup idea probably isn’t venture-scale, with takeaways on Making something people want is not enough, How to tell if your idea is venture-scale, and Alternatives to the venture route."
+summary: "A deep dive into Your startup idea probably isn’t venture-scale, covering Making something people want is not enough, How to tell if your idea is venture-scale, and Alternatives to the venture route."
 tags: ["startups", "design", "strategy", "pricing", "growth", "leadership"]
 word_count: 2621
 ---

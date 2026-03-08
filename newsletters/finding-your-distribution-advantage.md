@@ -3,7 +3,7 @@ title: "Finding your distribution advantage"
 subtitle: "Seven ways to break through the noise"
 date: "2021-06-22"
 type: "newsletter"
-summary: "An exploration of finding your distribution advantage, with takeaways on 1. Starting with a pre-existing audience, 2. Developing a unique viral loop, and 3. Being first on an emerging platform."
+summary: "A deep dive into Seven ways to break through the noise, covering 1. Starting with a pre-existing audience, 2. Developing a unique viral loop, and 3. Being first on an emerging platform."
 tags: ["growth", "design", "strategy", "startups", "leadership", "b2c"]
 word_count: 2025
 ---

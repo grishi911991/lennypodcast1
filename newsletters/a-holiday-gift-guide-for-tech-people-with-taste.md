@@ -3,7 +3,7 @@ title: "A holiday gift guide for tech people with taste 🤌"
 subtitle: "No slop here"
 date: "2025-11-18"
 type: "newsletter"
-summary: "A guide to a holiday gift guide for tech people with taste 🤌, with takeaways on For the home, For parents and kids, and For gadget lovers."
+summary: "A guide to A holiday gift guide for tech people with taste 🤌, covering For the home, For parents and kids, and For gadget lovers."
 tags: ["design", "newsletter", "startups", "b2c", "career", "growth"]
 word_count: 4606
 ---

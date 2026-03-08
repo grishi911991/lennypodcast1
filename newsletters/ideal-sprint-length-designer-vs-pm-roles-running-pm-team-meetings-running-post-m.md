@@ -3,7 +3,7 @@ title: "Ideal sprint length, designer vs. PM roles, running PM team meetings, ru
 subtitle: "🤩 Community Wisdom - Issue 13"
 date: "2020-12-11"
 type: "newsletter"
-summary: "An exploration of ideal sprint length, designer vs. PM roles, running PM team meetings, running post-mortems, best product/executive coaches, and much more, with takeaways on 💥 Top threads this week, 🤓 Top reads and listens, and team leadership."
+summary: "A deep dive into 🤩 Community Wisdom - Issue 13, covering 💥 Top threads this week, 🤓 Top reads and listens, and team leadership."
 tags: ["leadership", "design", "product-management", "engineering", "organization", "go-to-market"]
 word_count: 4523
 ---

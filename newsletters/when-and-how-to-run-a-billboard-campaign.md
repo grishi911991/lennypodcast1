@@ -3,7 +3,7 @@ title: "When and how to run a billboard campaign"
 subtitle: "Is $20K for a spot on Highway 101 worth it?"
 date: "2024-06-18"
 type: "newsletter"
-summary: "An exploration of when and how to run a billboard campaign, with takeaways on Right places, Right placements, and Right time."
+summary: "A deep dive into Is $20K for a spot on Highway 101 worth it?, covering Right places, Right placements, and Right time."
 tags: ["b2b", "startups", "strategy", "b2c", "growth", "newsletter"]
 word_count: 3945
 ---

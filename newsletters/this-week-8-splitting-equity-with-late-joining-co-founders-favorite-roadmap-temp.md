@@ -3,7 +3,7 @@ title: "This Week #8: Splitting equity with late-joining co-founders, favorite r
 subtitle: "With special guest contributor Hunter Walk!"
 date: "2019-11-12"
 type: "newsletter"
-summary: "An exploration of this Week #8: Splitting equity with late-joining co-founders, favorite roadmap templates, and small changes that improve your org, with takeaways on Inspirations for the week ahead, team leadership, and product design."
+summary: "A deep dive into With special guest contributor Hunter Walk!, covering Inspirations for the week ahead, team leadership, and product design."
 tags: ["leadership", "design", "startups", "engineering", "newsletter", "product-management"]
 word_count: 2033
 ---

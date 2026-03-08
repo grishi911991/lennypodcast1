@@ -3,7 +3,7 @@ title: "On being funny at work"
 subtitle: "Seven strategies (and some stories) to help you harness the power of humor"
 date: "2024-11-05"
 type: "newsletter"
-summary: "An exploration of on being funny at work, with takeaways on So how can you be funny?, Seven strategies to be funny in business, and 1. Nostalgia."
+summary: "A deep dive into Seven strategies (and some stories) to help you harness the power of humor, covering So how can you be funny?, Seven strategies to be funny in business, and 1. Nostalgia."
 tags: ["design", "strategy", "newsletter", "career", "go-to-market", "b2b"]
 word_count: 5478
 ---

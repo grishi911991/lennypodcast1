@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=_yQMGHHl49g"
 video_id: "_yQMGHHl49g"
 description: "Persona —Trusted identity verification for any use case"
-summary: "Lenny talks with Ravi Mehta about the secret to better AI prototypes: Why Tinder’s CPO starts with JSON, not design, including team leadership, startup building, and product design."
+summary: "A deep dive into The secret to better AI prototypes: Why Tinder’s CPO starts with JSON, not design, covering team leadership, startup building, and product design."
 tags: ["leadership", "startups", "design", "career", "analytics", "b2c"]
 word_count: 16657
 ---

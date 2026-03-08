@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=ZoSeOltKqQk"
 video_id: "ZoSeOltKqQk"
 description: "Tamar Yehoshua is the president of product and technology at Glean. Prior to joining Glean, Tamar was chief product officer at Slack, where she led product, design, and research as the company scaled, including a 10x increase in revenue, its public listing, and an acquisition by Salesforce. She also led product and engineering teams at Google, working on search, identity, and privacy, and at A9.com, an Amazon company. Tamar has served on the board of directors for RetailMeNot, ServiceNow, Snyk,"
-summary: "Lenny talks with Tamar Yehoshua about lessons in product leadership and AI strategy from Glean, Google, Amazon, and Slack, including team leadership, product design, and career development."
+summary: "A deep dive into Lessons in product leadership and AI strategy from Glean, Google, Amazon, and Slack, covering team leadership, product design, and career development."
 tags: ["leadership", "design", "career", "strategy", "b2b", "engineering"]
 word_count: 13977
 ---

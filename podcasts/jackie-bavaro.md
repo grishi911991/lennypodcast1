@@ -5,7 +5,7 @@ type: "podcast"
 guest: "Jackie Bavaro"
 channel: "Lenny's Podcast"
 description: "Jackie Bavaro is the author of the best-selling books Cracking the PM Interview and Cracking the PM Career . She was most recently at Asana, where she joined as its first product manager and later became the head of product. Earlier in her career, Jackie was a PM at Google and Microsoft, where she worked on high-impact products such as Google Search and Microsoft SharePoint."
-summary: "Lenny talks with Jackie Bavaro about jackie Bavaro on getting better at product strategy, what exactly is strategy, PM pitfalls to avoid, advancing your career, getting into management, and much more, including product strategy and execution, career development, and team leadership."
+summary: "A deep dive into getting better at product strategy, what exactly is strategy, PM pitfalls to avoid, advancing your career, getting into management, and much more, covering product strategy and execution, career development, and team leadership."
 tags: ["product-management", "career", "leadership", "design", "strategy", "analytics"]
 word_count: 11409
 ---

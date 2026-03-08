@@ -3,7 +3,7 @@ title: "How today's fastest-growing B2B startups turned their early users into p
 subtitle: "Part two in our series on B2B growth strategy"
 date: "2020-07-28"
 type: "newsletter"
-summary: "An exploration of how today's fastest-growing B2B startups turned their early users into paying customers, with takeaways on My biggest surprises and takeaways:, 1. Bottom-up + self-service, and 2. Bottom-up + support from inside sales."
+summary: "A deep dive into Part two in our series on B2B growth strategy, covering My biggest surprises and takeaways:, 1. Bottom-up + self-service, and 2. Bottom-up + support from inside sales."
 tags: ["b2b", "strategy", "leadership", "pricing", "design", "go-to-market"]
 word_count: 4538
 ---

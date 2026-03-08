@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=hzBo5c7p7VU"
 video_id: "hzBo5c7p7VU"
 description: "Laura Modi is the CEO and co-founder of Bobbie, the first woman-owned, organic infant formula in the U.S. Previously, Laura spent over five years at Airbnb, where she served as Director of Hospitality. Before that, she spent over four years at Google in finance and operations. In today’s podcast, we discuss:"
-summary: "Lenny talks with Laura Modi about how to build a cult-like brand, including product design, team leadership, and strategic decision-making."
+summary: "A practical guide to building a cult-like brand, covering product design, team leadership, and strategic decision-making."
 tags: ["design", "leadership", "strategy", "career", "growth", "b2c"]
 word_count: 11056
 ---

@@ -3,7 +3,7 @@ title: "How tech workers really feel about work right now"
 subtitle: "Results from our first-ever large-scale tech worker sentiment survey"
 date: "2025-05-27"
 type: "newsletter"
-summary: "An exploration of how tech workers really feel about work right now, with takeaways on Our biggest takeaways, How we ran the survey and who responded, and Takeaway 4: Managers need help."
+summary: "A deep dive into Results from our first-ever large-scale tech worker sentiment survey, covering Our biggest takeaways, How we ran the survey and who responded, and Takeaway 4: Managers need help."
 tags: ["leadership", "career", "design", "startups", "growth", "newsletter"]
 word_count: 3820
 ---

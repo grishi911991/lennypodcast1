@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=dLku0AiGPVA"
 video_id: "dLku0AiGPVA"
 description: "Lauryn Isford is a product growth leader and practitioner, who most recently led Growth at Airtable, and is about to start something new 🤫. In today’s episode, we get into the many tactics Lauryn has learned about optimizing onboarding flows. Lauryn describes how overhauling Airtable’s onboarding led to a 20% increase in activation rate, the company’s unique segmentation process, and why North Star metrics are so vital. Lauryn also shares her framework for a PLG growth funnel, and how to use a r"
-summary: "Lenny talks with Lauryn Isford about mastering onboarding, including growth systems, measurement and analysis, and team leadership."
+summary: "A deep dive into Mastering onboarding, covering growth systems, measurement and analysis, and team leadership."
 tags: ["growth", "analytics", "leadership", "design", "b2c", "b2b"]
 word_count: 11414
 ---

@@ -3,7 +3,7 @@ title: "Strategy Blocks: An operator’s guide to product strategy"
 subtitle: "Five steps to map out and build alignment around the future of your company"
 date: "2025-02-25"
 type: "newsletter"
-summary: "A guide to strategy Blocks: An operator’s guide to product strategy, with takeaways on Basic definitions, 1. What exactly is product strategy?, and Step 1: Preparation (3-5 weeks)."
+summary: "A deep dive into Five steps to map out and build alignment around the future of your company, covering Basic definitions, 1. What exactly is product strategy?, and Step 1: Preparation (3-5 weeks)."
 tags: ["strategy", "leadership", "design", "career", "newsletter", "product-management"]
 word_count: 4858
 ---

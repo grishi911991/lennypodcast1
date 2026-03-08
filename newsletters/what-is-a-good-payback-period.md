@@ -3,7 +3,7 @@ title: "What is a good payback period?"
 subtitle: "Benchmarks for good, great, and exceptional payback periods based on guidance from 16 growth experts"
 date: "2021-12-14"
 type: "newsletter"
-summary: "An overview of what is a good payback period?, with takeaways on What exactly is payback period?, How do you calculate payback period?, and Why is tracking payback period important?."
+summary: "A deep dive into Benchmarks for good, great, and exceptional payback periods based on guidance from 16 growth experts, covering What exactly is payback period?, How do you calculate payback period?, and Why is tracking payback period important?."
 tags: ["growth", "design", "b2b", "pricing", "strategy", "b2c"]
 word_count: 2875
 ---

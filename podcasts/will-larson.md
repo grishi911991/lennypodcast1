@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Z9ftpRhRiJE"
 video_id: "Z9ftpRhRiJE"
 description: "Will Larson is Chief Technology Officer at Carta. Prior to joining Carta, he was the CTO at Calm and held engineering leadership roles at Stripe, Uber, and Digg. He is the author of two foundational engineering career books, An Elegant Puzzle and Staff Engineer , and The Engineering Executive’s Primer , which will be released in February. In our conversation, we discuss:"
-summary: "Lenny talks with Will Larson about the engineering mindset, including team leadership, career development, and engineering tradeoffs."
+summary: "A deep dive into The engineering mindset, covering team leadership, career development, and engineering tradeoffs."
 tags: ["leadership", "career", "engineering", "design", "b2b", "newsletter"]
 word_count: 14711
 ---

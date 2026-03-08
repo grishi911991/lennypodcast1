@@ -3,7 +3,7 @@ title: "Elena Verna 4.0"
 type: "podcast"
 guest: "Elena Verna 4.0"
 channel: "Lenny's Podcast"
-summary: "Lenny talks with Elena Verna 4.0 about growth systems, product design, and pricing decisions."
+summary: "A deep dive into who would've thought that a head of growth, who is traditionally seen as data, metrics, spreadsheets, drive KPIs is like, \"Okay, how do we make this more lovable, covering growth systems, product design, and pricing decisions."
 tags: ["growth", "design", "pricing", "strategy", "b2b", "b2c"]
 word_count: 17458
 ---

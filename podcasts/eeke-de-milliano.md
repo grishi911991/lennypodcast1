@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=2ezz4KJe7kA"
 video_id: "2ezz4KJe7kA"
 description: "(08:58) Why Stripe didn’t add PMs until hitting around 100 employees"
-summary: "Lenny talks with Eeke de Milliano about how to foster innovation and big thinking, including product design, team leadership, and product strategy and execution."
+summary: "A practical guide to foster innovation and big thinking, covering product design, team leadership, and product strategy and execution."
 tags: ["design", "leadership", "product-management", "strategy", "b2b", "engineering"]
 word_count: 13205
 ---

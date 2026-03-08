@@ -3,7 +3,7 @@ title: "First-principles thinking"
 subtitle: "What it means, how to apply it, and tons of examples of first-principles thinking in action"
 date: "2023-12-19"
 type: "newsletter"
-summary: "An exploration of first-principles thinking, with takeaways on Examples, big and small, Example 1: Building the Square Cash Card—[Ayo Omojola](https://www.linkedin.com/in/omojola), and Example 2: Building OpenAI—[Ilya Sutskever](https://www.linkedin.com/in/ilya-sutskever/)."
+summary: "An overview of What it means, how to apply it, and tons of examples of first-principles thinking in action, covering Examples, big and small, Example 1: Building the Square Cash Card—[Ayo Omojola](https://www.linkedin.com/in/omojola), and Example 2: Building OpenAI—[Ilya Sutskever](https://www.linkedin.com/in/ilya-suts"
 tags: ["design", "career", "ai", "b2c", "growth", "newsletter"]
 word_count: 4774
 ---

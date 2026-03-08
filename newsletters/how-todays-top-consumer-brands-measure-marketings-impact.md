@@ -3,7 +3,7 @@ title: "How today’s top consumer brands measure marketing’s impact"
 subtitle: "Lessons from how 40+ brands measure their marketing impact, including McDonald’s, H&M, TikTok, Amazon, Airbnb, and Uber"
 date: "2023-07-18"
 type: "newsletter"
-summary: "An exploration of how today’s top consumer brands measure marketing’s impact, with takeaways on How do top consumer brands measure marketing?, 1. MTA: Multi-touch attribution/digital tracking, and How consumer brands use multi-touch attribution."
+summary: "A practical overview of lessons from how 40+ brands measure their marketing impact, including McDonald’s, H&M, TikTok, Amazon, Airbnb, and Uber, covering How do top consumer brands measure marketing?, 1. MTA: Multi-touch attribution/digital tracking, and How consumer brands use multi-touch attribution."
 tags: ["strategy", "analytics", "design", "growth", "b2c", "leadership"]
 word_count: 5862
 ---

@@ -3,7 +3,7 @@ title: "A new-parent gift guide"
 subtitle: "My favorite products for early parenthood to help your kid hit their KPIs"
 date: "2023-11-21"
 type: "newsletter"
-summary: "A guide to a new-parent gift guide, with takeaways on Preparing yourself for baby, Helping baby sleep, and Everyday essentials."
+summary: "A deep dive into My favorite products for early parenthood to help your kid hit their KPIs, covering Preparing yourself for baby, Helping baby sleep, and Everyday essentials."
 tags: ["design", "newsletter", "engineering", "career", "ai", "b2c"]
 word_count: 2675
 ---

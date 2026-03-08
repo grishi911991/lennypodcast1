@@ -3,7 +3,7 @@ title: "All the ways to grow your product"
 subtitle: "Growth engines, turbo boosts, lubricants, kickstarts, and mid-stage accelerants"
 date: "2022-08-23"
 type: "newsletter"
-summary: "An exploration of all the ways to grow your product, with takeaways on 🎖 Big week of milestones, [Turbo boosts](https://www.lennysnewsletter.com/i/57395431/turbo-boosts)—one-off growth spikes that quickly fade:, and 1. Channel partnerships."
+summary: "A deep dive into Growth engines, turbo boosts, lubricants, kickstarts, and mid-stage accelerants, covering 🎖 Big week of milestones, [Turbo boosts](https://www.lennysnewsletter.com/i/57395431/turbo-boosts)—one-off growth spikes that quickly fade:, and 1. Channel partnerships."
 tags: ["growth", "newsletter", "strategy", "startups", "go-to-market", "design"]
 word_count: 2319
 ---

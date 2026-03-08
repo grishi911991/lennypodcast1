@@ -3,7 +3,7 @@ title: "Inspiration for the year ahead"
 subtitle: "Powerful life mottos shared by my podcast guests"
 date: "2024-01-02"
 type: "newsletter"
-summary: "An exploration of inspiration for the year ahead, with takeaways on 4. “The world is run by insecure overachievers.”, 6. “Slow is smooth, and smooth is fast.”, and 9. “Tomorrow is today.”."
+summary: "A deep dive into Powerful life mottos shared by my podcast guests, covering 4. “The world is run by insecure overachievers.”, 6. “Slow is smooth, and smooth is fast.”, and 9. “Tomorrow is today.”."
 tags: ["design", "strategy", "product-management", "startups", "growth", "leadership"]
 word_count: 4774
 ---

@@ -3,7 +3,7 @@ title: "The Magic Loop"
 subtitle: "A framework for rapid career growth"
 date: "2023-09-19"
 type: "newsletter"
-summary: "An exploration of the Magic Loop, with takeaways on Asking to do more, Why the magic works, and The core loop."
+summary: "A deep dive into A framework for rapid career growth, covering Asking to do more, Why the magic works, and The core loop."
 tags: ["leadership", "career", "design", "growth", "engineering", "newsletter"]
 word_count: 5140
 ---

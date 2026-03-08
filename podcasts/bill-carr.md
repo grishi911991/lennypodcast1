@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=S9WHQa_AJQo"
 video_id: "S9WHQa_AJQo"
 description: "( 18:07 ) Implementing a program orientation with single-threaded leadership"
-summary: "Lenny talks with Bill Carr about unpacking Amazon’s unique ways of working, including team leadership, measurement and analysis, and product design."
+summary: "A deep dive into Unpacking Amazon’s unique ways of working, covering team leadership, measurement and analysis, and product design."
 tags: ["leadership", "analytics", "design", "engineering", "growth", "product-management"]
 word_count: 16217
 ---

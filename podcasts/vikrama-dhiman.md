@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=ImSvm11GR0Y"
 video_id: "ImSvm11GR0Y"
 description: "Vikrama Dhiman heads all things product at Gojek, including product management, design, program management, and research, across Indonesia, Singapore and India. He has over 16 years of experience building internet products, consults with Fortune 500 companies, and is among the most well-known and respected product leaders in all of Asia. In our conversation, we discuss:"
-summary: "Lenny talks with Vikrama Dhiman about a framework for PM skill development, including team leadership, strategic decision-making, and product strategy and execution."
+summary: "A deep dive into A framework for PM skill development, covering team leadership, strategic decision-making, and product strategy and execution."
 tags: ["leadership", "strategy", "product-management", "career", "design", "growth"]
 word_count: 11662
 ---

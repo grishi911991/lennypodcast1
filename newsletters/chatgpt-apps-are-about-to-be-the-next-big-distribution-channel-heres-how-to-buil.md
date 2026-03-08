@@ -3,7 +3,7 @@ title: "ChatGPT apps are about to be the next big distribution channel: Here’s
 subtitle: "A step-by-step guide to jumping in and building your first ChatGPT app"
 date: "2026-01-20"
 type: "newsletter"
-summary: "An exploration of chatGPT apps are about to be the next big distribution channel: Here’s how to build one, with takeaways on How users find and use ChatGPT apps, How it works behind the scenes, and Building your first ChatGPT app."
+summary: "A deep dive into A step-by-step guide to jumping in and building your first ChatGPT app, covering How users find and use ChatGPT apps, How it works behind the scenes, and Building your first ChatGPT app."
 tags: ["ai", "design", "newsletter", "engineering", "b2b", "growth"]
 word_count: 3895
 ---

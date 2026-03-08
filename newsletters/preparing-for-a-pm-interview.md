@@ -3,7 +3,7 @@ title: "Preparing for a PM interview"
 subtitle: "My favorite resources for getting ready for product interviews"
 date: "2022-04-19"
 type: "newsletter"
-summary: "An exploration of preparing for a PM interview, with takeaways on 1. Research, 2. Practice, and 3. Study."
+summary: "A deep dive into My favorite resources for getting ready for product interviews, covering 1. Research, 2. Practice, and 3. Study."
 tags: ["career", "product-management", "leadership", "strategy", "newsletter", "design"]
 word_count: 1293
 ---

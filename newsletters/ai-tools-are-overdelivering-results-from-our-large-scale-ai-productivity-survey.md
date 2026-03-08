@@ -3,7 +3,7 @@ title: "AI tools are overdelivering: results from our large-scale AI productivit
 subtitle: "What exactly AI is doing for people, which AI tools have product-market fit, where the biggest opportunities remain, and what it all means"
 date: "2025-12-23"
 type: "newsletter"
-summary: "An exploration of aI tools are overdelivering: results from our large-scale AI productivity survey, with takeaways on Where are the opportunities for more AI help?, Which AI tools have product-market fit?, and The downsides of AI productivity."
+summary: "An overview of What exactly AI is doing for people, which AI tools have product-market fit, where the biggest opportunities remain, and what it all means, covering Where are the opportunities for more AI help?, Which AI tools have product-market fit?, and The downsides of AI productivity."
 tags: ["ai", "design", "engineering", "startups", "strategy", "newsletter"]
 word_count: 4813
 ---

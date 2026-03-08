@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=DoEfXj1b_ko"
 video_id: "DoEfXj1b_ko"
 description: "Melissa Tan is an advisor, investor, and growth expert. She’s worked with fast-growing startups like Dropbox, Canva, Grammarly, and Miro, and for the past 2.5 years has been the Head of Growth at Webflow. There, she led the company's self-service business across Product, Marketing, and Growth, in addition to leading the charge on pricing and packaging. Prior to Webflow, she was Head of Growth for Dropbox’s B2B product, where she played a pivotal role in propelling their growth. In today’s episod"
-summary: "Lenny talks with Melissa Tan about building high-performing teams, including growth systems, team leadership, and B2B products."
+summary: "A deep dive into Building high-performing teams, covering growth systems, team leadership, and B2B products."
 tags: ["growth", "leadership", "b2b", "design", "strategy", "career"]
 word_count: 14541
 ---

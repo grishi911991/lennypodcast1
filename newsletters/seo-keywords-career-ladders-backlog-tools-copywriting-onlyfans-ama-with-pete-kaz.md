@@ -3,7 +3,7 @@ title: "SEO keywords, career ladders, backlog tools, copywriting, OnlyFans, AMA 
 subtitle: "🤩 Community Wisdom - Issue 12"
 date: "2020-12-04"
 type: "newsletter"
-summary: "An exploration of sEO keywords, career ladders, backlog tools, copywriting, OnlyFans, AMA with Pete Kazanjy and much more, with takeaways on 💥 Top threads this week, 🤓 Top reads and listens, and 🎤 AMA with Pete Kazanjy (about sales)."
+summary: "A deep dive into 🤩 Community Wisdom - Issue 12, covering 💥 Top threads this week, 🤓 Top reads and listens, and 🎤 AMA with Pete Kazanjy (about sales)."
 tags: ["leadership", "design", "product-management", "career", "b2b", "newsletter"]
 word_count: 4196
 ---

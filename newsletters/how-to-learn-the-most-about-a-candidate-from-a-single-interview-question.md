@@ -3,7 +3,7 @@ title: "How to learn the most about a candidate from a single interview question
 subtitle: "High-signal-to-noise interview questions inspired by my 150+ podcast guests"
 date: "2024-02-27"
 type: "newsletter"
-summary: "A practical guide to learn the most about a candidate from a single interview question, with takeaways on How do they handle the hard stuff?, 2. What’s the hardest thing you’ve ever done?, and How do they think?."
+summary: "A deep dive into High-signal-to-noise interview questions inspired by my 150+ podcast guests, covering How do they handle the hard stuff?, 2. What’s the hardest thing you’ve ever done?, and How do they think?."
 tags: ["design", "career", "leadership", "product-management", "growth", "newsletter"]
 word_count: 3381
 ---

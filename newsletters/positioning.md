@@ -3,7 +3,7 @@ title: "Positioning"
 subtitle: "By April Dunford"
 date: "2021-01-26"
 type: "newsletter"
-summary: "An exploration of positioning, with takeaways on A quickstart guide to positioning, Positioning isn’t new—but it’s deeply misunderstood, and Defining positioning."
+summary: "A deep dive into Positioning, covering A quickstart guide to positioning, Positioning isn’t new—but it’s deeply misunderstood, and Defining positioning."
 tags: ["go-to-market", "strategy", "b2b", "design", "leadership", "startups"]
 word_count: 4159
 ---

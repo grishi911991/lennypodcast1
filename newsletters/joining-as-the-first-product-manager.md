@@ -3,7 +3,7 @@ title: "Joining as the first product manager"
 subtitle: "And surviving it to tell the tale"
 date: "2020-05-05"
 type: "newsletter"
-summary: "An exploration of joining as the first product manager, with takeaways on When to hire your first PM, What to expect as a first PM, and How to succeed as the first PM."
+summary: "A deep dive into And surviving it to tell the tale, covering When to hire your first PM, What to expect as a first PM, and How to succeed as the first PM."
 tags: ["product-management", "leadership", "design", "startups", "career", "strategy"]
 word_count: 2385
 ---

@@ -2,7 +2,7 @@
 title: "This Week #14: Transitioning from startup founder to product manager"
 date: "2020-02-18"
 type: "newsletter"
-summary: "An exploration of this Week #14: Transitioning from startup founder to product manager, with takeaways on Inspirations for the week ahead 🧠, startup building, and product strategy and execution."
+summary: "A deep dive into Transitioning from startup founder to product manager, covering Inspirations for the week ahead 🧠, startup building, and product strategy and execution."
 tags: ["startups", "product-management", "leadership", "design", "newsletter", "career"]
 word_count: 1034
 ---

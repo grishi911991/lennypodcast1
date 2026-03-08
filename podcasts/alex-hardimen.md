@@ -3,7 +3,7 @@ title: "Alex Hardimen"
 type: "podcast"
 guest: "Alex Hardimen"
 channel: "Lenny's Podcast"
-summary: "Lenny talks with Alex Hardimen about product design, career development, and team leadership."
+summary: "A deep dive into is it our homes?\" You have to help people understand, \"Okay, when we talk product, we mean the website and app.\" What do you think of the product at The New York Times, covering product design, career development, and team leadership."
 tags: ["design", "career", "leadership", "b2c", "product-management", "go-to-market"]
 word_count: 13211
 ---

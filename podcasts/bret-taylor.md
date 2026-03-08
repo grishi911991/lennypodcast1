@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=qImgGtnNbx0"
 video_id: "qImgGtnNbx0"
 description: "CodeRabbit —Cut code review time and bugs in half. Instantly."
-summary: "Lenny talks with Bret Taylor about he saved OpenAI, invented the “Like” button, and built Google Maps: Bret Taylor on the future of careers, coding, agents, and more, including product design, team leadership, and product strategy and execution."
+summary: "A deep dive into He saved OpenAI, invented the “Like” button, and built Google Maps: Bret Taylor on the future of careers, coding, agents, and more, covering product design, team leadership, and product strategy and execution."
 tags: ["design", "leadership", "product-management", "ai", "b2b", "startups"]
 word_count: 16513
 ---

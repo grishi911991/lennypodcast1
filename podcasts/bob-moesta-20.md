@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=xQV7HVyAJjc"
 video_id: "xQV7HVyAJjc"
 description: "(04:04) A simple explanation of the Jobs To Be Done framework"
-summary: "Lenny talks with Bob Moesta 2.0 about the ultimate guide to JTBD, including career development, product design, and startup building."
+summary: "A guide to JTBD, covering career development, product design, and startup building."
 tags: ["career", "design", "startups", "leadership", "podcast", "b2c"]
 word_count: 19156
 ---

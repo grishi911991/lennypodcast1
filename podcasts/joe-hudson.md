@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=DYkE1gf37ts"
 video_id: "DYkE1gf37ts"
 description: "Joe Hudson is one of the most sought-after executive coaches in Silicon Valley. He is the founder of Art of Accomplishment, a transformational coaching program that has helped tens of thousands of people, including many tech executives and founders from companies like Apple, OpenAI, and Google. His unique method of transformation comes from over 25 years of exploring neurological, psychological, and spiritual traditions, tested against real-world challenges. In our conversation, Joe shares:"
-summary: "Lenny talks with Joe Hudson about how embracing emotions will accelerate your career, including measurement and analysis, product design, and team leadership."
+summary: "A deep dive into How embracing emotions will accelerate your career, covering measurement and analysis, product design, and team leadership."
 tags: ["analytics", "design", "leadership", "career", "newsletter", "podcast"]
 word_count: 13680
 ---

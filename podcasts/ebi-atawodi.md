@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=tBPTwUmaxDs"
 video_id: "tBPTwUmaxDs"
 description: "Ebi Atawodi is Director of Product Management for the Creator Experience at YouTube, former Head of Product at Uber, and a former Director of Product (Payments and EMEA) at Netflix. Known for crafting a strong, unified vision, Ebi empowers her teams to achieve outsized outcomes. In today’s episode, we go deep into vision and strategy, including: • The four key elements of a good vision statement • Three ways to determine your mission • The four pillars of great product management • How writing h"
-summary: "Lenny talks with Ebi Atawodi about crafting a compelling product vision, including strategic decision-making, team leadership, and product design."
+summary: "A deep dive into Crafting a compelling product vision, covering strategic decision-making, team leadership, and product design."
 tags: ["strategy", "leadership", "design", "product-management", "analytics", "go-to-market"]
 word_count: 18667
 ---

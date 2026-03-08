@@ -2,7 +2,7 @@
 title: "How today's fastest-growing B2B businesses turned their early users into paying customers – Issue 36"
 date: "2020-07-28"
 type: "newsletter"
-summary: "An exploration of how today's fastest-growing B2B businesses turned their early users into paying customers – Issue 36, with takeaways on My biggest surprises and takeaways:, 1. Bottom-up + self-service, and 2. Bottom-up + support from inside sales."
+summary: "A deep dive into How today's fastest-growing B2B businesses turned their early users into paying customers – Issue 36, covering My biggest surprises and takeaways:, 1. Bottom-up + self-service, and 2. Bottom-up + support from inside sales."
 tags: ["b2b", "strategy", "leadership", "pricing", "go-to-market", "startups"]
 word_count: 1586
 ---

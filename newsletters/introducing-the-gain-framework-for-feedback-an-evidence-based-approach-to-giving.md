@@ -3,7 +3,7 @@ title: "Introducing the GAIN framework for feedback: an evidence-based approach 
 subtitle: "A step-by-step guide to crafting feedback you’ll want to give and people will want to get"
 date: "2025-09-30"
 type: "newsletter"
-summary: "An exploration of introducing the GAIN framework for feedback: an evidence-based approach to giving feedback that people love, appreciate, and act on, with takeaways on Why GAIN? The evidence behind the framework, GAIN feedback principles and phrases, and G: The Goal."
+summary: "A deep dive into A step-by-step guide to crafting feedback you’ll want to give and people will want to get, covering Why GAIN? The evidence behind the framework, GAIN feedback principles and phrases, and G: The Goal."
 tags: ["leadership", "startups", "design", "newsletter", "ai", "growth"]
 word_count: 6992
 ---

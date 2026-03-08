@@ -2,7 +2,7 @@
 title: "What to ask your users about Product-Market Fit"
 date: "2020-06-02"
 type: "newsletter"
-summary: "An overview of what to ask your users about Product-Market Fit, with takeaways on Inspiration for the week ahead 🧠, strategic decision-making, and product design."
+summary: "An overview of What to ask your users about Product-Market Fit, covering Inspiration for the week ahead 🧠, strategic decision-making, and product design."
 tags: ["strategy", "design", "growth", "newsletter", "startups", "b2c"]
 word_count: 1594
 ---

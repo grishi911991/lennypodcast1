@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=hZSh0rs20uI"
 video_id: "hZSh0rs20uI"
 description: "Camille Fournier is the author of The Manager’s Path, which many consider the definitive guide for navigating one’s career path in tech. Camille was previously the CTO of Rent the Runway, VP of Technology at Goldman Sachs, Head of Platform Engineering at Two Sigma, and Global Head of Engineering and Architecture at JPMorgan Chase. She is about to release new newest book, Platform Engineering: A Guide for Technical, Product, and People Leaders . In our conversation, we discuss:"
-summary: "Lenny talks with Camille Fournier about the things engineers are desperate for PMs to understand, including team leadership, product design, and engineering tradeoffs."
+summary: "A deep dive into The things engineers are desperate for PMs to understand, covering team leadership, product design, and engineering tradeoffs."
 tags: ["leadership", "design", "engineering", "product-management", "career", "podcast"]
 word_count: 15102
 ---

@@ -3,7 +3,7 @@ title: "Getting buy-in"
 subtitle: "By special guest contributor Shivani Berry, CEO & Founder of Arise Leadership"
 date: "2021-06-10"
 type: "newsletter"
-summary: "An exploration of getting buy-in, with takeaways on Getting buy-in for your ideas, 1. Co-creation, and 2. Presence."
+summary: "A deep dive into By special guest contributor Shivani Berry, CEO & Founder of Arise Leadership, covering Getting buy-in for your ideas, 1. Co-creation, and 2. Presence."
 tags: ["leadership", "design", "product-management", "organization", "growth", "newsletter"]
 word_count: 1952
 ---

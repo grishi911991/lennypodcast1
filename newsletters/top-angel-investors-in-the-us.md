@@ -3,7 +3,7 @@ title: "Top angel investors in the U.S."
 subtitle: "Inspiration for who to raise from when you’re raising your early rounds"
 date: "2024-12-24"
 type: "newsletter"
-summary: "An exploration of top angel investors in the U.S., with takeaways on 2. [Gokul Rajaram](https://gokulrajaram.com/) 🥈, 3. [Elad Gil](https://eladgil.com/) 🥉, and 4. [Scott Belsky](https://www.scottbelsky.com/) 🏅."
+summary: "A deep dive into Inspiration for who to raise from when you’re raising your early rounds, covering 2. [Gokul Rajaram](https://gokulrajaram.com/) 🥈, 3. [Elad Gil](https://eladgil.com/) 🥉, and 4. [Scott Belsky](https://www.scottbelsky.com/) 🏅."
 tags: ["startups", "design", "b2b", "ai", "leadership", "b2c"]
 word_count: 2639
 ---

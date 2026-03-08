@@ -3,7 +3,7 @@ title: "The Secret to a Great Planning Process — Lessons from Airbnb and Event
 subtitle: "An excerpt from a new essay about yearly and quarterly planning just published by First Round Review"
 date: "2019-09-26"
 type: "newsletter"
-summary: "An exploration of the Secret to a Great Planning Process — Lessons from Airbnb and Eventbrite, with takeaways on cross-functional alignment, team leadership, and product design."
+summary: "A deep dive into An excerpt from a new essay about yearly and quarterly planning just published by First Round Review, covering cross-functional alignment, team leadership, and product design."
 tags: ["organization", "leadership", "design", "strategy", "pricing", "b2b"]
 word_count: 644
 ---

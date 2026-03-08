@@ -3,7 +3,7 @@ title: "How to get your marketing team to drive more impact"
 subtitle: "GACCS: A framework for aligning your marketing, product, and sales teams"
 date: "2022-09-27"
 type: "newsletter"
-summary: "A practical guide to get your marketing team to drive more impact, with takeaways on How to write a GACCS, Goals: Why should I do this now?, and Audience: Who is it for?."
+summary: "A deep dive into GACCS: A framework for aligning your marketing, product, and sales teams, covering How to write a GACCS, Goals: Why should I do this now?, and Audience: Who is it for?."
 tags: ["strategy", "leadership", "organization", "design", "newsletter", "growth"]
 word_count: 3037
 ---

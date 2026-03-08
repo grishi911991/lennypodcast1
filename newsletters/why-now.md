@@ -3,7 +3,7 @@ title: "Why now"
 subtitle: "Why it matters for startups to have a strong 'why now'—and also why it doesn't"
 date: "2021-07-21"
 type: "newsletter"
-summary: "An examination of why now, with takeaways on 3. Your why now can emerge later, 4. There are five sources of why now, and 📚 Further study."
+summary: "An examination of Why it matters for startups to have a strong 'why now'—and also why it doesn't, covering 3. Your why now can emerge later, 4. There are five sources of why now, and 📚 Further study."
 tags: ["design", "leadership", "startups", "product-management", "strategy", "newsletter"]
 word_count: 2231
 ---

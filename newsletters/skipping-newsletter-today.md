@@ -2,7 +2,7 @@
 title: "Skipping newsletter today"
 date: "2023-10-10"
 type: "newsletter"
-summary: "An exploration of skipping newsletter today, with takeaways on practical product lessons, operator lessons, and post."
+summary: "A deep dive into Skipping newsletter today, covering practical product lessons, operator lessons, and post."
 tags: ["newsletter", "podcast"]
 word_count: 120
 ---

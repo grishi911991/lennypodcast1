@@ -2,7 +2,7 @@
 title: "Navigating your early career"
 date: "2020-08-11"
 type: "newsletter"
-summary: "An exploration of navigating your early career, with takeaways on 1. Don’t over-optimize for the resume, 4. Work with great people, and 5. Never stop learning."
+summary: "A deep dive into Navigating your early career, covering 1. Don’t over-optimize for the resume, 4. Work with great people, and 5. Never stop learning."
 tags: ["career", "design", "leadership", "newsletter", "engineering", "startups"]
 word_count: 2030
 ---

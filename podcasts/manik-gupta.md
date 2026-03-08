@@ -5,7 +5,7 @@ type: "podcast"
 guest: "Manik Gupta"
 channel: "Lenny's Podcast"
 description: "Manik Gupta has led two of the most successful consumer products in history—Google Maps, where he was Director of product for the Maps team, and Uber, where he was CPO. After leaving Uber, he spent some time working on a product to help people avoid getting COVID called CVKey, and most recently he took on a role at Microsoft as Corporate Vice President leading many of their consumer efforts."
-summary: "Lenny talks with Manik Gupta about manik Gupta (ex-CPO Uber, Google Maps) on how to build consumer apps, why it’s useful to be optimistic about technology, creating inflections in your PM career, the changing CPO role, and more, including career development, product design, and team leadership."
+summary: "A practical guide to building consumer apps, why it’s useful to be optimistic about technology, creating inflections in your PM career, the changing CPO role, and more, covering career development, product design, and team leadership."
 tags: ["career", "design", "leadership", "b2c", "strategy", "podcast"]
 word_count: 12791
 ---

@@ -3,7 +3,7 @@ title: "My favorite product management templates"
 subtitle: "1-pagers, strategy, GTM, and more"
 date: "2020-08-04"
 type: "newsletter"
-summary: "An exploration of my favorite product management templates, with takeaways on ✍️ 1-pagers/PRDs, 🤔 Strategy, and 🤩 Vision."
+summary: "A deep dive into My favorite product management templates, covering ✍️ 1-pagers/PRDs, 🤔 Strategy, and 🤩 Vision."
 tags: ["strategy", "design", "engineering", "leadership", "b2b", "go-to-market"]
 word_count: 1100
 ---

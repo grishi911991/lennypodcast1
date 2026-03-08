@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=ixY2PvQJ0To"
 video_id: "ixY2PvQJ0To"
 description: "Orkes —The enterprise platform for reliable applications and agentic workflows"
-summary: "Lenny talks with Nick Turley about inside ChatGPT: The fastest-growing product in history, including AI product work, product design, and go-to-market execution."
+summary: "A deep dive into The fastest-growing product in history, covering AI product work, product design, and go-to-market execution."
 tags: ["ai", "design", "go-to-market", "strategy", "engineering", "newsletter"]
 word_count: 19140
 ---

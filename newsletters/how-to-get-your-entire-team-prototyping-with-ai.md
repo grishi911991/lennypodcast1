@@ -3,7 +3,7 @@ title: "How to get your entire team prototyping with AI"
 subtitle: "A guide to creating AI prototypes that match your brand and are integrated into every step of your development lifecycle"
 date: "2025-06-10"
 type: "newsletter"
-summary: "A practical guide to get your entire team prototyping with AI, with takeaways on Component libraries, Method 1: Screenshots, and Method 2: Chrome extensions."
+summary: "A deep dive into A guide to creating AI prototypes that match your brand and are integrated into every step of your development lifecycle, covering Component libraries, Method 1: Screenshots, and Method 2: Chrome extensions."
 tags: ["design", "ai", "leadership", "engineering", "newsletter", "organization"]
 word_count: 4426
 ---

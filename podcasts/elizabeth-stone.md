@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=2XgU6T4DalY"
 video_id: "2XgU6T4DalY"
 description: "Elizabeth Stone is the chief technology officer of Netflix. She previously served as vice president of product data science and engineering, and as vice president of data and insights, at Netflix. Before Netflix, Elizabeth was vice president of science at Lyft, chief operating officer at Nuna, a trader at Merrill Lynch, and an economist at Analysis Group. In our conversation, we discuss:"
-summary: "Lenny talks with Elizabeth Stone about how Netflix builds a culture of excellence, including team leadership, engineering tradeoffs, and product design."
+summary: "A deep dive into How Netflix builds a culture of excellence, covering team leadership, engineering tradeoffs, and product design."
 tags: ["leadership", "engineering", "design", "career", "strategy", "newsletter"]
 word_count: 12287
 ---

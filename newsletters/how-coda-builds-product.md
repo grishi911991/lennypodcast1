@@ -3,7 +3,7 @@ title: "How Coda builds product"
 subtitle: "Lane Shackleton, CPO at Coda, shares his team’s templates, day-to-day processes, and hard-earned lessons"
 date: "2023-01-31"
 type: "newsletter"
-summary: "An exploration of how Coda builds product, with takeaways on 3. How do your product/design review meetings work?, 📣 Join Lenny’s Talent Collective 📣, and 🔥 Featured job opportunities."
+summary: "A deep dive into Lane Shackleton, CPO at Coda, shares his team’s templates, day-to-day processes, and hard-earned lessons, covering 3. How do your product/design review meetings work?, 📣 Join Lenny’s Talent Collective 📣, and 🔥 Featured job opportunities."
 tags: ["leadership", "design", "organization", "strategy", "analytics", "newsletter"]
 word_count: 4927
 ---

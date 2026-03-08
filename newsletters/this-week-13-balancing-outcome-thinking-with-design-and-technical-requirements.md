@@ -2,7 +2,7 @@
 title: "This Week #13: Balancing outcome-thinking with design and technical requirements ⚖️"
 date: "2020-02-11"
 type: "newsletter"
-summary: "An exploration of this Week #13: Balancing outcome-thinking with design and technical requirements ⚖️, with takeaways on Inspirations for the week ahead 🧠, team leadership, and product design."
+summary: "A deep dive into Balancing outcome-thinking with design and technical requirements ⚖️, covering Inspirations for the week ahead 🧠, team leadership, and product design."
 tags: ["leadership", "design", "newsletter", "engineering", "growth", "strategy"]
 word_count: 955
 ---

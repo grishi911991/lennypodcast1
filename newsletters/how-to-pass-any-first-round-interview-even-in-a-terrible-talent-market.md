@@ -3,7 +3,7 @@ title: "How to pass any first-round interview (even in a terrible talent market)
 subtitle: "Learn how to get that strong yes without burning yourself out with interview prep"
 date: "2023-07-04"
 type: "newsletter"
-summary: "A practical guide to pass any first-round interview (even in a terrible talent market), with takeaways on Why employers do first-round interviews, The logistics, and How to prepare."
+summary: "A deep dive into Learn how to get that strong yes without burning yourself out with interview prep, covering Why employers do first-round interviews, The logistics, and How to prepare."
 tags: ["career", "design", "leadership", "newsletter", "strategy", "engineering"]
 word_count: 4936
 ---

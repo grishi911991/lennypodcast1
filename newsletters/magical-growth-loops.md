@@ -2,7 +2,7 @@
 title: "Magical growth loops"
 date: "2020-11-17"
 type: "newsletter"
-summary: "An exploration of magical growth loops, with takeaways on What makes these loops “magical”?, Type 1: Supply driving demand, and [Product Hunt](https://www.producthunt.com/)."
+summary: "A deep dive into Magical growth loops, covering What makes these loops “magical”?, Type 1: Supply driving demand, and [Product Hunt](https://www.producthunt.com/)."
 tags: ["design", "growth", "strategy", "newsletter", "b2c", "startups"]
 word_count: 2232
 ---

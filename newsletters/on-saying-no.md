@@ -3,7 +3,7 @@ title: "On saying no"
 subtitle: "Strategies, templates, and advice on how to stay focused while still being kind"
 date: "2024-05-21"
 type: "newsletter"
-summary: "An exploration of on saying no, with takeaways on Why you should say no more often, Deciding when and why to say yes, and General strategies for saying no."
+summary: "A deep dive into Strategies, templates, and advice on how to stay focused while still being kind, covering Why you should say no more often, Deciding when and why to say yes, and General strategies for saying no."
 tags: ["design", "newsletter", "startups", "career", "podcast", "ai"]
 word_count: 3066
 ---

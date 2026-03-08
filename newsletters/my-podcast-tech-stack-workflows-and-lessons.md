@@ -3,7 +3,7 @@ title: "My podcast tech stack, workflows, and lessons"
 subtitle: "Celebrating 10 million downloads 🎉"
 date: "2024-03-12"
 type: "newsletter"
-summary: "An exploration of my podcast tech stack, workflows, and lessons, with takeaways on My podcasting lessons so far, 1. Become 100 people’s favorite podcast, and 2. Your audio is your product—make it A+."
+summary: "A deep dive into My podcast tech stack, workflows, and lessons, covering My podcasting lessons so far, 1. Become 100 people’s favorite podcast, and 2. Your audio is your product—make it A+."
 tags: ["career", "design", "newsletter", "podcast", "product-management", "go-to-market"]
 word_count: 4643
 ---

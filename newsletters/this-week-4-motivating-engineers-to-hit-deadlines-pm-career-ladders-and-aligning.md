@@ -2,7 +2,7 @@
 title: "This Week #4: Motivating engineers to hit deadlines, PM career ladders, and aligning with execs"
 date: "2019-10-08"
 type: "newsletter"
-summary: "An exploration of this Week #4: Motivating engineers to hit deadlines, PM career ladders, and aligning with execs, with takeaways on Inspirations for the week ahead, team leadership, and product design."
+summary: "A deep dive into Motivating engineers to hit deadlines, PM career ladders, and aligning with execs, covering Inspirations for the week ahead, team leadership, and product design."
 tags: ["leadership", "design", "newsletter", "career", "analytics", "engineering"]
 word_count: 2445
 ---

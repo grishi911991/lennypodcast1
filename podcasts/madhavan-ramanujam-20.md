@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=NR85H55eYkM"
 video_id: "NR85H55eYkM"
 description: "Enterpret —Transform customer feedback into product growth"
-summary: "Lenny talks with Madhavan Ramanujam 2.0 about pricing your AI product: Lessons from 400+ companies and 50 unicorns, including pricing decisions, product design, and strategic decision-making."
+summary: "A deep dive into Lessons from 400+ companies and 50 unicorns, covering pricing decisions, product design, and strategic decision-making."
 tags: ["pricing", "design", "strategy", "startups", "growth", "ai"]
 word_count: 13694
 ---

@@ -2,7 +2,7 @@
 title: "A comprehensive survey of Product Management"
 date: "2020-12-22"
 type: "newsletter"
-summary: "An exploration of a comprehensive survey of Product Management, with takeaways on Who took the survey, Being a Product Manager, and Getting promoted."
+summary: "A deep dive into A comprehensive survey of Product Management, covering Who took the survey, Being a Product Manager, and Getting promoted."
 tags: ["leadership", "design", "product-management", "engineering", "newsletter", "analytics"]
 word_count: 1485
 ---

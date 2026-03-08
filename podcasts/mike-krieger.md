@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=DKrBGOFs0GY"
 video_id: "DKrBGOFs0GY"
 description: "Stripe —Helping companies of all sizes grow revenue"
-summary: "Lenny talks with Mike Krieger about anthropic’s CPO on what comes next, including AI product work, product design, and engineering tradeoffs."
+summary: "A deep dive into Anthropic’s CPO on what comes next, covering AI product work, product design, and engineering tradeoffs."
 tags: ["ai", "design", "engineering", "strategy", "newsletter", "startups"]
 word_count: 13926
 ---

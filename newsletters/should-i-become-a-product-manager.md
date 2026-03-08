@@ -2,7 +2,7 @@
 title: "Should I become a product manager"
 date: "2021-01-19"
 type: "newsletter"
-summary: "An exploration of should I become a product manager, with takeaways on 1. Shaping the product, 2. Shipping the product, and 3. Synchronizing the people."
+summary: "A deep dive into Should I become a product manager, covering 1. Shaping the product, 2. Shipping the product, and 3. Synchronizing the people."
 tags: ["leadership", "product-management", "design", "engineering", "strategy", "career"]
 word_count: 1456
 ---

@@ -3,7 +3,7 @@ title: "60 ideas to boost your growth"
 subtitle: "A motherload of growth inspiration by guest author Ali Abouelatta, creator of the First 1000 newsletter"
 date: "2021-10-12"
 type: "newsletter"
-summary: "An exploration of 60 ideas to boost your growth, with takeaways on 1. Create a viral video, Additional examples:, and 2. Launch a mini-product, or “drop”."
+summary: "A deep dive into A motherload of growth inspiration by guest author Ali Abouelatta, creator of the First 1000 newsletter, covering 1. Create a viral video, Additional examples:, and 2. Launch a mini-product, or “drop”."
 tags: ["growth", "engineering", "go-to-market", "newsletter", "design", "b2c"]
 word_count: 3325
 ---

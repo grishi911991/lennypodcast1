@@ -3,7 +3,7 @@ title: "Choosing Your North Star Metric"
 subtitle: "A guest post on Future—a16z's new media site"
 date: "2021-06-16"
 type: "newsletter"
-summary: "An exploration of choosing Your North Star Metric, with takeaways on strategic decision-making, measurement and analysis, and product design."
+summary: "A deep dive into A guest post on Future—a16z's new media site, covering strategic decision-making, measurement and analysis, and product design."
 tags: ["strategy", "analytics", "design", "newsletter", "growth"]
 word_count: 161
 ---

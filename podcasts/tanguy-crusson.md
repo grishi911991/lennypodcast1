@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=cZqpqb5qR5A"
 video_id: "cZqpqb5qR5A"
 description: "Why large companies with so many advantages still fail at creating new products"
-summary: "Lenny talks with Tanguy Crusson about hard-won lessons building 0 to 1 inside Atlassian, including product design, team leadership, and startup building."
+summary: "A deep dive into Hard-won lessons building 0 to 1 inside Atlassian, covering product design, team leadership, and startup building."
 tags: ["design", "leadership", "startups", "strategy", "product-management", "b2b"]
 word_count: 21329
 ---

@@ -3,7 +3,7 @@ title: "Best of Lenny’s Newsletter 2025"
 subtitle: "The 25 best posts from the past year, plus a few all-time classics"
 date: "2026-01-06"
 type: "newsletter"
-summary: "An exploration of best of Lenny’s Newsletter 2025, with takeaways on Best on AI, Best on career, and Best on health."
+summary: "A deep dive into The 25 best posts from the past year, plus a few all-time classics, covering Best on AI, Best on career, and Best on health."
 tags: ["newsletter", "design", "strategy", "ai", "growth", "product-management"]
 word_count: 1877
 ---

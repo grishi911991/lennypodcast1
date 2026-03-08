@@ -3,7 +3,7 @@ title: "Why PMs are best positioned to thrive in an AI world"
 subtitle: "An optimistic case for the future of product management"
 date: "2024-08-20"
 type: "newsletter"
-summary: "An examination of why PMs are best positioned to thrive in an AI world, with takeaways on Product management is evolving, What about product-minded engineers?, and What about designers?."
+summary: "A deep dive into An optimistic case for the future of product management, covering Product management is evolving, What about product-minded engineers?, and What about designers?."
 tags: ["design", "ai", "product-management", "newsletter", "leadership", "strategy"]
 word_count: 1670
 ---

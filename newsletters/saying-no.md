@@ -3,7 +3,7 @@ title: "Saying no"
 subtitle: "A three-step framework for saying no effectively"
 date: "2021-09-28"
 type: "newsletter"
-summary: "An exploration of saying no, with takeaways on Step 1: Listen, ask questions, Step 2: Form your point of view, and Step 3: Respond constructively."
+summary: "A deep dive into A three-step framework for saying no effectively, covering Step 1: Listen, ask questions, Step 2: Form your point of view, and Step 3: Respond constructively."
 tags: ["leadership", "design", "strategy", "newsletter", "organization", "go-to-market"]
 word_count: 3021
 ---

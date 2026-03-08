@@ -3,7 +3,7 @@ title: "How much product managers make in the U.S., Europe, and Canada"
 subtitle: "Comprehensive salary, equity, and total comp benchmarks for product managers"
 date: "2025-02-18"
 type: "newsletter"
-summary: "An exploration of how much product managers make in the U.S., Europe, and Canada, with takeaways on Key takeaways, Product management compensation in the U.S, and Top takeaways."
+summary: "A deep dive into Comprehensive salary, equity, and total comp benchmarks for product managers, covering Key takeaways, Product management compensation in the U.S, and Top takeaways."
 tags: ["leadership", "design", "product-management", "newsletter", "growth", "career"]
 word_count: 1741
 ---

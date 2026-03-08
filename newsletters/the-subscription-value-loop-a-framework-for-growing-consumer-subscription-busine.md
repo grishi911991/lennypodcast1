@@ -3,7 +3,7 @@ title: "The Subscription Value Loop: A framework for growing consumer subscripti
 subtitle: "Including case studies, templates, and 10 proven growth tactics from top consumer subscription apps like Duolingo, Spotify, Tinder, and Calm"
 date: "2024-09-03"
 type: "newsletter"
-summary: "An exploration of the Subscription Value Loop: A framework for growing consumer subscription businesses, with takeaways on Photos from recent reader meetups 🥰, Top 10 levers for growing consumer subscription apps, and Specific tactics."
+summary: "A deep dive into Including case studies, templates, and 10 proven growth tactics from top consumer subscription apps like Duolingo, Spotify, Tinder, and Calm, covering Photos from recent reader meetups 🥰, Top 10 levers for growing consumer subscription apps, and Specific tactics."
 tags: ["b2c", "growth", "design", "b2b", "pricing", "startups"]
 word_count: 7023
 ---

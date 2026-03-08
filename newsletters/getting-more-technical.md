@@ -2,7 +2,7 @@
 title: "Getting more technical"
 date: "2021-09-21"
 type: "newsletter"
-summary: "An exploration of getting more technical, with takeaways on 1. Learn the basics, 2. Ask questions, and 3. Build something yourself."
+summary: "A deep dive into Getting more technical, covering 1. Learn the basics, 2. Ask questions, and 3. Build something yourself."
 tags: ["engineering", "product-management", "leadership", "design", "newsletter", "growth"]
 word_count: 1330
 ---

@@ -2,7 +2,7 @@
 title: "Summary: AI and product management | Marily Nika (Meta, Google)"
 date: "2024-08-13"
 type: "newsletter"
-summary: "An exploration of summary: AI and product management | Marily Nika (Meta, Google), with takeaways on [Staying informed on AI developments ▶](https://youtu.be/qNPPoj1qUG0?t=200), [Using ChatGPT for work ▶](https://youtu.be/qNPPoj1qUG0?t=361), and [Why all PMs will be AI PMs ▶](https://youtu.be/qNPPoj1qUG0?t=512)."
+summary: "A deep dive into AI and product management | Marily Nika (Meta, Google), covering [Staying informed on AI developments ▶](https://youtu.be/qNPPoj1qUG0?t=200), [Using ChatGPT for work ▶](https://youtu.be/qNPPoj1qUG0?t=361), and [Why all PMs will be AI PMs ▶](https://youtu.be/qNPPoj1qUG0?t=512)."
 tags: ["ai", "product-management", "career", "design", "leadership", "engineering"]
 word_count: 1991
 ---

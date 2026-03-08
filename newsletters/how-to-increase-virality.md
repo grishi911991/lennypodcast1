@@ -2,7 +2,7 @@
 title: "How to increase virality"
 date: "2021-02-02"
 type: "newsletter"
-summary: "A practical guide to increase virality, with takeaways on What is “virality”, anyway?, What are the different types of virality?, and 3. Experiential virality: Seeing the product in action."
+summary: "A practical guide to increase virality, covering What is “virality”, anyway?, What are the different types of virality?, and 3. Experiential virality: Seeing the product in action."
 tags: ["growth", "design", "strategy", "b2c", "b2b", "startups"]
 word_count: 3057
 ---

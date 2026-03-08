@@ -2,7 +2,7 @@
 title: "Summary: April Dunford on product positioning, segmentation, and optimizing your sales process"
 date: "2024-08-13"
 type: "newsletter"
-summary: "An exploration of summary: April Dunford on product positioning, segmentation, and optimizing your sales process, with takeaways on [April’s background ▶](https://www.youtube.com/watch?v=hdjlCLb9Hl8&t=222s), [Company misalignment vs. positioning issues ▶](https://www.youtube.com/watch?v=hdjlCLb9Hl8&t=931s), and [Help S"
+summary: "A deep dive into April Dunford on product positioning, segmentation, and optimizing your sales process, covering [April’s background ▶](https://www.youtube.com/watch?v=hdjlCLb9Hl8&t=222s), [Company misalignment vs. positioning issues ▶](https://www.youtube.com/watch?v=hdjlCLb9Hl8&t=931s), and [Help Scout’s positioning"
 tags: ["go-to-market", "b2b", "strategy", "podcast", "startups", "design"]
 word_count: 1431
 ---

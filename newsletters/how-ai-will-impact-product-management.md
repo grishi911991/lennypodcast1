@@ -3,7 +3,7 @@ title: "How AI will impact product management"
 subtitle: "Which skills will be affected or replaced, and which will become even more valuable"
 date: "2024-04-09"
 type: "newsletter"
-summary: "An exploration of how AI will impact product management, with takeaways on 1. Shape the product 🤖🤖🤖, 2. 🤖🤖🤖🤖 Setting goals: Significantly impacted, and 3. 🤖🤖🤖 Creating specs: Considerably facilitated."
+summary: "A deep dive into Which skills will be affected or replaced, and which will become even more valuable, covering 1. Shape the product 🤖🤖🤖, 2. 🤖🤖🤖🤖 Setting goals: Significantly impacted, and 3. 🤖🤖🤖 Creating specs: Considerably facilitated."
 tags: ["ai", "design", "strategy", "product-management", "leadership", "newsletter"]
 word_count: 3130
 ---

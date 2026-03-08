@@ -3,7 +3,7 @@ title: "A product manager’s guide to web3"
 subtitle: "How PM'ing in web3 is different, the pros and cons of going web3, how to break in, and how to be successful—by guest author Jason Shah, head of product at Alchemy"
 date: "2022-02-15"
 type: "newsletter"
-summary: "A guide to a product manager’s guide to web3, with takeaways on How is PM’ing different at a web3 startup?, Product managers aren’t yet very common in web3, and Product managers need different core skills in web3."
+summary: "A deep dive into How PM'ing in web3 is different, the pros and cons of going web3, how to break in, and how to be successful—by guest author Jason Shah, head of product at Alchemy, covering How is PM’ing different at a web3 startup?, Product managers aren’t yet very common in web3, and Product managers need different c"
 tags: ["design", "product-management", "leadership", "strategy", "b2c", "engineering"]
 word_count: 5373
 ---

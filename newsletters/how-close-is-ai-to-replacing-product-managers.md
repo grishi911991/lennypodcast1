@@ -3,7 +3,7 @@ title: "How close is AI to replacing product managers?"
 subtitle: "Closer than you think"
 date: "2024-07-09"
 type: "newsletter"
-summary: "An exploration of how close is AI to replacing product managers?, with takeaways on Sourcing hard tasks, Our method for testing AI performance, and Finding training and evaluation data."
+summary: "A deep dive into How close is AI to replacing product managers?, covering Sourcing hard tasks, Our method for testing AI performance, and Finding training and evaluation data."
 tags: ["ai", "strategy", "product-management", "newsletter", "design", "career"]
 word_count: 6840
 ---

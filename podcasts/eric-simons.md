@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=L22DtAHLmzs"
 video_id: "L22DtAHLmzs"
 description: "Eric Simons is the founder and CEO of StackBlitz, the company behind Bolt—the #1 web-based AI coding agent and one of the fastest-growing products in history. After nearly shutting down, StackBlitz launched Bolt on Twitter and exploded from zero to $40 million ARR and 1 million monthly active users in about five months."
-summary: "Lenny talks with Eric Simons about inside Bolt: From near-death to ~$40m ARR in 5 months—one of the fastest-growing products in history, including product design, AI product work, and startup building."
+summary: "A deep dive into From near-death to ~$40m ARR in 5 months—one of the fastest-growing products in history, covering product design, AI product work, and startup building."
 tags: ["design", "ai", "startups", "go-to-market", "pricing", "leadership"]
 word_count: 17090
 ---

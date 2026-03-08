@@ -5,7 +5,7 @@ type: "podcast"
 guest: "Deb Liu"
 channel: "Lenny's Podcast"
 description: "[04:32] What it was like when eBay acquired PayPal"
-summary: "Lenny talks with Deb Liu about how to own your career growth and become a powerful product leader, including career development, product design, and team leadership."
+summary: "A practical guide to own your career growth and becoming a powerful product leader, covering career development, product design, and team leadership."
 tags: ["career", "design", "leadership", "product-management", "strategy", "startups"]
 word_count: 15185
 ---

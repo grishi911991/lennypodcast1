@@ -3,7 +3,7 @@ title: "Healing your co-founder relationship"
 subtitle: "By special guest contributor Carole Robin, co-creator of Stanford's “Touchy Feely” GSB course"
 date: "2021-05-18"
 type: "newsletter"
-summary: "An exploration of healing your co-founder relationship, with takeaways on When Co-Founder Relationships Go Sideways, Start by looking inward, and Explore the root causes of tension."
+summary: "A deep dive into By special guest contributor Carole Robin, co-creator of Stanford's “Touchy Feely” GSB course, covering When Co-Founder Relationships Go Sideways, Start by looking inward, and Explore the root causes of tension."
 tags: ["leadership", "product-management", "newsletter", "startups", "design", "growth"]
 word_count: 2617
 ---

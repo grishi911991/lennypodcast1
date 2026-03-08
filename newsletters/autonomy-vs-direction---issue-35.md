@@ -2,7 +2,7 @@
 title: "Autonomy vs. direction - Issue 35"
 date: "2020-07-21"
 type: "newsletter"
-summary: "An exploration of autonomy vs. direction - Issue 35, with takeaways on 1. Align on the facts 🔬, 4. Use the 90/10 rule 👌, and 5. Always have a point-of-view 🤔."
+summary: "A deep dive into Autonomy vs. direction - Issue 35, covering 1. Align on the facts 🔬, 4. Use the 90/10 rule 👌, and 5. Always have a point-of-view 🤔."
 tags: ["leadership", "design", "newsletter", "b2b", "engineering", "career"]
 word_count: 2173
 ---

@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Fves5chVZRA"
 video_id: "Fves5chVZRA"
 description: "Why products like Meta’s Llama are “fake open source”"
-summary: "Lenny talks with Matt Mullenweg about the creator of WordPress opens up about becoming an internet villain, why he’s taking a stand, and the future of open source, including product design, consumer products, and AI product work."
+summary: "A deep dive into The creator of WordPress opens up about becoming an internet villain, why he’s taking a stand, and the future of open source, covering product design, consumer products, and AI product work."
 tags: ["design", "b2c", "ai", "engineering", "startups", "strategy"]
 word_count: 18104
 ---

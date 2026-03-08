@@ -3,7 +3,7 @@ title: "How GiveDirectly increased donations by over $3 million/year through exp
 subtitle: "Wins, misses, and lessons from GiveDirectly’s donation-optimizing journey"
 date: "2024-12-03"
 type: "newsletter"
-summary: "An exploration of how GiveDirectly increased donations by over $3 million/year through experimentation, with takeaways on Homepage design and interactivity matter, How we tried matching donors and recipients—for real, and 2. Any initial increase in retention eventually faded."
+summary: "A deep dive into Wins, misses, and lessons from GiveDirectly’s donation-optimizing journey, covering Homepage design and interactivity matter, How we tried matching donors and recipients—for real, and 2. Any initial increase in retention eventually faded."
 tags: ["design", "strategy", "analytics", "growth", "leadership", "ai"]
 word_count: 3268
 ---

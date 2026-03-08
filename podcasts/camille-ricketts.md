@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=bY5KC9Gguz8"
 video_id: "bY5KC9Gguz8"
 description: "Camille Ricketts began her career in journalism, at the Wall Street Journal , in 2006. In 2010 she joined Tesla, where she worked in communications alongside Elon Musk. She transitioned into marketing and became the Head of Content and Marketing at First Round Capital and then went on to become the very first marketing hire at Notion. In today’s episode, we dig into community-led growth—what it is, and when and how to pursue it. We get super-specific on how Notion championed their most loyal use"
-summary: "Lenny talks with Camille Ricketts about how Notion leveraged community to build a $10B business, including product design, consumer products, and strategic decision-making."
+summary: "A deep dive into How Notion leveraged community to build a $10B business, covering product design, consumer products, and strategic decision-making."
 tags: ["design", "b2c", "strategy", "growth", "leadership", "career"]
 word_count: 13416
 ---

@@ -3,7 +3,7 @@ title: "On asking for help (even when you really don’t want to)"
 subtitle: "Step-by-step tactics for facing your fears and making the ask—including templates and example scripts"
 date: "2024-08-06"
 type: "newsletter"
-summary: "An exploration of on asking for help (even when you really don’t want to), with takeaways on Photos from recent reader meetups 🥰, Step 1: Navigate the fear, and Phase 1: Increase awareness of your emotions."
+summary: "A deep dive into Step-by-step tactics for facing your fears and making the ask—including templates and example scripts, covering Photos from recent reader meetups 🥰, Step 1: Navigate the fear, and Phase 1: Increase awareness of your emotions."
 tags: ["leadership", "design", "newsletter", "career", "analytics", "product-management"]
 word_count: 4633
 ---

@@ -2,7 +2,7 @@
 title: "When to hire your first product manager"
 date: "2020-09-15"
 type: "newsletter"
-summary: "An exploration of when to hire your first product manager, with takeaways on The jobs of a product manager, Signs you may need a full-time product manager, and 1. 🐌 Frequent bottlenecks."
+summary: "A deep dive into When to hire your first product manager, covering The jobs of a product manager, Signs you may need a full-time product manager, and 1. 🐌 Frequent bottlenecks."
 tags: ["product-management", "leadership", "design", "startups", "engineering", "career"]
 word_count: 1640
 ---

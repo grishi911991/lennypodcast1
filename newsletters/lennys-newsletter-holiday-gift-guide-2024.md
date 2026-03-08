@@ -3,7 +3,7 @@ title: "Lenny’s Newsletter holiday gift guide 2024"
 subtitle: "Art, gadgets, household items, health and wellness ideas, kids’ stuff, and more"
 date: "2024-11-26"
 type: "newsletter"
-summary: "A guide to lenny’s Newsletter holiday gift guide 2024, with takeaways on My wife’s recommendations, Health and wellness, and Kids’ stuff."
+summary: "A deep dive into Art, gadgets, household items, health and wellness ideas, kids’ stuff, and more, covering My wife’s recommendations, Health and wellness, and Kids’ stuff."
 tags: ["design", "newsletter", "leadership", "engineering", "ai", "growth"]
 word_count: 3027
 ---

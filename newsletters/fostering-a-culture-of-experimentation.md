@@ -2,7 +2,7 @@
 title: "Fostering a culture of experimentation"
 date: "2020-09-22"
 type: "newsletter"
-summary: "An exploration of fostering a culture of experimentation, with takeaways on 2. 🔭 Align around a measurable north-star metric, 3. 🔗 Embed data scientists into your teams, and 4. 💞 Humanize the data."
+summary: "A deep dive into Fostering a culture of experimentation, covering 2. 🔭 Align around a measurable north-star metric, 3. 🔗 Embed data scientists into your teams, and 4. 💞 Humanize the data."
 tags: ["leadership", "analytics", "design", "growth", "engineering", "strategy"]
 word_count: 2465
 ---

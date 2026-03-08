@@ -2,7 +2,7 @@
 title: "Setting goals"
 date: "2020-04-28"
 type: "newsletter"
-summary: "An exploration of setting goals, with takeaways on Why set goals?, How to set goals, and 1. Pick the metric."
+summary: "A deep dive into Setting goals, covering Why set goals?, How to set goals, and 1. Pick the metric."
 tags: ["leadership", "design", "strategy", "growth", "newsletter", "go-to-market"]
 word_count: 1609
 ---

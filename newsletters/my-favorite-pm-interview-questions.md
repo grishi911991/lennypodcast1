@@ -3,7 +3,7 @@ title: "My favorite PM interview questions"
 subtitle: "Ten great interview questions for product managers, plus my favorite generalist questions"
 date: "2021-06-15"
 type: "newsletter"
-summary: "An exploration of my favorite PM interview questions, with takeaways on 1. Impact, 2. Collaboration, and 3. Ownership."
+summary: "A deep dive into Ten great interview questions for product managers, plus my favorite generalist questions, covering 1. Impact, 2. Collaboration, and 3. Ownership."
 tags: ["leadership", "career", "product-management", "design", "newsletter", "strategy"]
 word_count: 1872
 ---

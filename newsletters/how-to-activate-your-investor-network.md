@@ -3,7 +3,7 @@ title: "How to activate your investor network"
 subtitle: "Examples and tactics for getting the most out of your investors"
 date: "2022-12-06"
 type: "newsletter"
-summary: "A practical guide to activate your investor network, with takeaways on Executive summary, First, build a great investor network, and Eigenvector centrality."
+summary: "A deep dive into Examples and tactics for getting the most out of your investors, covering Executive summary, First, build a great investor network, and Eigenvector centrality."
 tags: ["startups", "design", "leadership", "strategy", "b2b", "b2c"]
 word_count: 3912
 ---

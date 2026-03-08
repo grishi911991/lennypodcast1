@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=aXGo1o_baBo"
 video_id: "aXGo1o_baBo"
 description: "Claire Vo is the chief product officer at LaunchDarkly and the founder of ChatPRD, likely the most popular PM-specific AI product out there. Before LaunchDarkly, she was a longtime chief product officer at Color and Optimizely. Claire has founded and managed two other companies, Pretty HQ and Experiment Engine, the latter of which Optimizely acquired in 2017. In our conversation, we discuss:"
-summary: "Lenny talks with Claire Vo about bending the universe in your favor, including career development, product design, and team leadership."
+summary: "A deep dive into Bending the universe in your favor, covering career development, product design, and team leadership."
 tags: ["career", "design", "leadership", "engineering", "growth", "strategy"]
 word_count: 16013
 ---

@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=dkVJnaxDlXE"
 video_id: "dkVJnaxDlXE"
 description: "Andy Raskin helps CEOs align their leadership teams around a strategic narrative—a single story that powers success in sales, marketing, product, fundraising, and recruiting. His clients include Gong, Dropbox, Uber, Salesforce, Square, and IBM. In today’s episode, we discuss:"
-summary: "Lenny talks with Andy Raskin_ about the power of strategic narrative, including B2B products, strategic decision-making, and product design."
+summary: "A deep dive into The power of strategic narrative, covering B2B products, strategic decision-making, and product design."
 tags: ["b2b", "strategy", "design", "leadership", "career", "podcast"]
 word_count: 10688
 ---

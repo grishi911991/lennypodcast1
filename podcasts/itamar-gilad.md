@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=aJWSn-tz3jQ"
 video_id: "aJWSn-tz3jQ"
 description: "Itamar Gilad is a product coach, author, and speaker with over two decades of experience in senior product roles at Google, Microsoft, and various startups. He is also the author of Evidence-Guided: Creating High-Impact Products in the Face of Uncertainty and publishes a popular product management newsletter . In today’s episode, we discuss:"
-summary: "Lenny talks with Itamar Gilad about becoming evidence-guided, including product design, team leadership, and consumer products."
+summary: "A guide to Becoming evidence-guided, covering product design, team leadership, and consumer products."
 tags: ["design", "leadership", "b2c", "career", "startups", "strategy"]
 word_count: 13147
 ---

@@ -3,7 +3,7 @@ title: "Taking the week off"
 subtitle: "OOTO"
 date: "2021-10-19"
 type: "newsletter"
-summary: "An exploration of taking the week off, with takeaways on practical product lessons, strategic decision-making, and next."
+summary: "A deep dive into Taking the week off, covering practical product lessons, strategic decision-making, and next."
 tags: ["newsletter", "strategy"]
 word_count: 88
 ---

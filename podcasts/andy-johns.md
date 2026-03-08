@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=_93m4PriHyc"
 video_id: "_93m4PriHyc"
 description: "(12:55) The high incidence of mental health struggles in tech"
-summary: "Lenny talks with Andy Johns about when enough is enough, including career development, product design, and startup building."
+summary: "A deep dive into When enough is enough, covering career development, product design, and startup building."
 tags: ["career", "design", "startups", "growth", "podcast", "b2c"]
 word_count: 12718
 ---

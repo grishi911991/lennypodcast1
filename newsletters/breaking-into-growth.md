@@ -2,7 +2,7 @@
 title: "Breaking into growth"
 date: "2021-11-02"
 type: "newsletter"
-summary: "An exploration of breaking into growth, with takeaways on Topics we'll cover, 1. Ask, and 2. Learn."
+summary: "A deep dive into Breaking into growth, covering Topics we'll cover, 1. Ask, and 2. Learn."
 tags: ["growth", "design", "newsletter", "leadership", "analytics", "product-management"]
 word_count: 1696
 ---

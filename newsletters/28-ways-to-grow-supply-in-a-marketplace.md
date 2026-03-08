@@ -3,7 +3,7 @@ title: "28 Ways to Grow Supply in a Marketplace 📈"
 subtitle: "What I learned about growing supply at Airbnb that you can apply to your marketplace business"
 date: "2019-06-26"
 type: "newsletter"
-summary: "An exploration of 28 Ways to Grow Supply in a Marketplace 📈, with takeaways on Tactic #3: Offer a referrals program 👭, Tactic #4: Run direct sales ☎️, and Tactic #5: Piggy-back off of existing networks 🔌."
+summary: "An overview of What I learned about growing supply at Airbnb that you can apply to your marketplace business, covering Tactic #3: Offer a referrals program 👭, Tactic #4: Run direct sales ☎️, and Tactic #5: Piggy-back off of existing networks 🔌."
 tags: ["growth", "strategy", "design", "b2c", "leadership", "b2b"]
 word_count: 6544
 ---

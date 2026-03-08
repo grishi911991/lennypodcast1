@@ -3,7 +3,7 @@ title: "Content-driven growth"
 subtitle: "Advice from HubSpot, Ahrefs, Intercom, Slidebean, and Webflow"
 date: "2021-03-02"
 type: "newsletter"
-summary: "An exploration of content-driven growth, with takeaways on High-level takeaways, Fun stats, and 5. How do you operationalize the content creation?."
+summary: "A deep dive into Advice from HubSpot, Ahrefs, Intercom, Slidebean, and Webflow, covering High-level takeaways, Fun stats, and 5. How do you operationalize the content creation?."
 tags: ["growth", "leadership", "design", "strategy", "startups", "newsletter"]
 word_count: 4792
 ---

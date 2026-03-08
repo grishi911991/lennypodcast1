@@ -3,7 +3,7 @@ title: "Gustaf Alstromer"
 type: "podcast"
 guest: "Gustaf Alstromer"
 channel: "Lenny's Podcast"
-summary: "Lenny talks with Gustaf Alstromer about startup building, career development, and product design."
+summary: "A deep dive into it's sort of like when you ask a founder the question, \"How are things going?\", it's so emotional for them to answer that question because it's never going well, right, covering startup building, career development, and product design."
 tags: ["startups", "career", "design", "leadership", "strategy", "growth"]
 word_count: 16936
 ---

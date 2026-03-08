@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=cuce7zvOFHY"
 video_id: "cuce7zvOFHY"
 description: "Jake Knapp and John Zeratsky are the authors of best-selling books Sprint and Make Time . They have helped more than 300 teams design new products and bring them to market, including those at YouTube, Gusto, One Medical Group, and Slack. Jake and John are co-founders of the venture capital firm Character, where they support startups with capital and sprints. Previously, they were operating partners at Google Ventures and, before that, design leaders at Google, where John worked on Google Ads and"
-summary: "Lenny talks with Jake Knapp + John Zeratsky 2.0 about making time for what matters, including product design, team leadership, and startup building."
+summary: "A deep dive into Making time for what matters, covering product design, team leadership, and startup building."
 tags: ["design", "leadership", "startups", "ai", "strategy", "engineering"]
 word_count: 19770
 ---

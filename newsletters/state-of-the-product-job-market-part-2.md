@@ -3,7 +3,7 @@ title: "State of the product job market, part 2"
 subtitle: "Which companies are hiring PMs, what hard skills are most in demand, trends in remote work, whether there’s been a shift to senior hires, what roles AI companies are hiring for, and so much more"
 date: "2024-09-24"
 type: "newsletter"
-summary: "An exploration of state of the product job market, part 2, with takeaways on Some of my biggest takeaways from this data, How’s the PM job market looking overall?, and Which companies are hiring PMs most?."
+summary: "A deep dive into Which companies are hiring PMs, what hard skills are most in demand, trends in remote work, whether there’s been a shift to senior hires, what roles AI companies are hiring for, and so much more, covering Some of my biggest takeaways from this data, How’s the PM job market looking overall?, and Which c"
 tags: ["product-management", "career", "leadership", "ai", "newsletter", "strategy"]
 word_count: 2272
 ---

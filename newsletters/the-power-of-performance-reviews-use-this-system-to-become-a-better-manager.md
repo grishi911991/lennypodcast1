@@ -3,7 +3,7 @@ title: "The Power of Performance Reviews: Use This System to Become a Better Man
 subtitle: "You owe your reports a better performance review"
 date: "2019-07-18"
 type: "newsletter"
-summary: "An exploration of the Power of Performance Reviews: Use This System to Become a Better Manager 🤝, with takeaways on FOLLOW THIS THREE-STEP PERFORMANCE REVIEW SYSTEM, STEP 1: PREPARE, PREPARE, PREPARE, and team leadership."
+summary: "A deep dive into You owe your reports a better performance review, covering FOLLOW THIS THREE-STEP PERFORMANCE REVIEW SYSTEM, STEP 1: PREPARE, PREPARE, PREPARE, and team leadership."
 tags: ["leadership", "career", "engineering", "newsletter"]
 word_count: 1282
 ---

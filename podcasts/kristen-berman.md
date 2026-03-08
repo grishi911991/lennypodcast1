@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=u53fplD_C30"
 video_id: "u53fplD_C30"
 description: "Kristen Berman is the CEO and co-founder of Irrational Labs, where she helps companies like Google, Airbnb, PayPal, Microsoft, and LinkedIn improve their products and services through behavioral design research. She is also the co-founder of Common Cents Lab, a Duke University initiative dedicated to improving the financial well-being of low- to middle-class Americans. In today’s episode, Kristen shares the 3B Framework of Behavioral Design and uses real-life examples to illustrate what influenc"
-summary: "Lenny talks with Kristen Berman about using behavioral science to improve your product, including product design, team leadership, and B2B products."
+summary: "A deep dive into Using behavioral science to improve your product, covering product design, team leadership, and B2B products."
 tags: ["design", "leadership", "b2b", "growth", "podcast", "analytics"]
 word_count: 11159
 ---

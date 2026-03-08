@@ -3,7 +3,7 @@ title: "🚨 Applications now open for my live course—Product Management Funda
 subtitle: "A three-week part-time live course with in-depth lectures, real-world assignments, special guests, and much more"
 date: "2021-11-05"
 type: "newsletter"
-summary: "An exploration of 🚨 Applications now open for my live course—Product Management Fundamentals, with takeaways on Topics we'll cover, product strategy and execution, and measurement and analysis."
+summary: "A deep dive into A three-week part-time live course with in-depth lectures, real-world assignments, special guests, and much more, covering Topics we'll cover, product strategy and execution, and measurement and analysis."
 tags: ["product-management", "analytics", "career", "design", "leadership", "strategy"]
 word_count: 494
 ---

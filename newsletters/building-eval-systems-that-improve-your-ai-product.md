@@ -3,7 +3,7 @@ title: "Building eval systems that improve your AI product"
 subtitle: "A practical guide to moving beyond generic scores and measuring what matters"
 date: "2025-09-09"
 type: "newsletter"
-summary: "An exploration of building eval systems that improve your AI product, with takeaways on A warning about off-the-shelf metrics, Phase 2: Build out your evaluation suite, and The LLM-as-a-judge playbook."
+summary: "A deep dive into A practical guide to moving beyond generic scores and measuring what matters, covering A warning about off-the-shelf metrics, Phase 2: Build out your evaluation suite, and The LLM-as-a-judge playbook."
 tags: ["design", "ai", "analytics", "leadership", "newsletter", "engineering"]
 word_count: 4582
 ---

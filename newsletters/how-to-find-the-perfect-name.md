@@ -3,7 +3,7 @@ title: "How to find the perfect name"
 subtitle: "A step-by-step playbook for naming in a noisy and AI-driven product landscape"
 date: "2025-09-02"
 type: "newsletter"
-summary: "A practical guide to finding the perfect name, with takeaways on Why names must work harder than ever, The three pillars of effective naming, and 1. Build for trust."
+summary: "A deep dive into A step-by-step playbook for naming in a noisy and AI-driven product landscape, covering Why names must work harder than ever, The three pillars of effective naming, and 1. Build for trust."
 tags: ["design", "leadership", "newsletter", "career", "strategy", "b2c"]
 word_count: 2090
 ---

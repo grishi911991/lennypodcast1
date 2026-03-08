@@ -3,7 +3,7 @@ title: "Time management techniques that actually work"
 subtitle: "Ten tactics I use every single day"
 date: "2024-08-13"
 type: "newsletter"
-summary: "An exploration of time management techniques that actually work, with takeaways on 1. Use your calendar for to-dos, 3. Keep a “waiting for” list, and 7. Keep Do Not Disturb mode on."
+summary: "A deep dive into Ten tactics I use every single day, covering 1. Use your calendar for to-dos, 3. Keep a “waiting for” list, and 7. Keep Do Not Disturb mode on."
 tags: ["design", "newsletter", "leadership", "career", "product-management", "strategy"]
 word_count: 2802
 ---

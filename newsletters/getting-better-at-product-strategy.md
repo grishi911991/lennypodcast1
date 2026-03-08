@@ -2,7 +2,7 @@
 title: "Getting better at product strategy"
 date: "2020-09-08"
 type: "newsletter"
-summary: "An exploration of getting better at product strategy, with takeaways on How do I get better at product strategy?, ✨ Strategy, and What is a strategy?."
+summary: "A deep dive into Getting better at product strategy, covering How do I get better at product strategy?, ✨ Strategy, and What is a strategy?."
 tags: ["strategy", "leadership", "design", "organization", "product-management", "newsletter"]
 word_count: 2936
 ---

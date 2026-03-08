@@ -2,7 +2,7 @@
 title: "A Three-Step Framework For Solving Problems 👌"
 date: "2019-06-14"
 type: "newsletter"
-summary: "An exploration of a Three-Step Framework For Solving Problems 👌, with takeaways on A little bit of context first, Step 1: Crystallize the problem you are solving, and Description: What is it?."
+summary: "A deep dive into A Three-Step Framework For Solving Problems 👌, covering A little bit of context first, Step 1: Crystallize the problem you are solving, and Description: What is it?."
 tags: ["leadership", "strategy", "design", "organization", "go-to-market", "newsletter"]
 word_count: 2902
 ---

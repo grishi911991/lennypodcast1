@@ -3,7 +3,7 @@ title: "A PM’s guide to influence"
 subtitle: "How to align stakeholders so decisions go your way"
 date: "2024-10-01"
 type: "newsletter"
-summary: "A guide to a PM’s guide to influence, with takeaways on Tactic 4: Make people feel heard and validated, Tactic 5: Manage the clock, and Practice your influencing skill."
+summary: "A practical guide to align stakeholders so decisions go your way, covering Tactic 4: Make people feel heard and validated, Tactic 5: Manage the clock, and Practice your influencing skill."
 tags: ["leadership", "organization", "newsletter", "pricing", "strategy", "design"]
 word_count: 3049
 ---

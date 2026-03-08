@@ -3,7 +3,7 @@ title: "How to kickstart and scale a consumer business—Step 5: RETAIN: Iterate
 subtitle: "How to know if you’ve got product-market fit, how to iterate toward product-market fit, and how long it usually takes"
 date: "2022-08-09"
 type: "newsletter"
-summary: "A practical guide to kickstart and scale a consumer business—Step 5: RETAIN: Iterate until enough people stick around, with takeaways on Sign #1 of PMF: Cohort retention curves flatten, Sign #3 of PMF: Sean Ellis survey, and Sign #4 of PMF: Visceral excitement."
+summary: "A practical guide to know if you’ve got product-market fit, how to iterate toward product-market fit, and how long it usually takes, covering Sign #1 of PMF: Cohort retention curves flatten, Sign #3 of PMF: Sean Ellis survey, and Sign #4 of PMF: Visceral excitement."
 tags: ["growth", "startups", "strategy", "b2c", "design", "analytics"]
 word_count: 9642
 ---

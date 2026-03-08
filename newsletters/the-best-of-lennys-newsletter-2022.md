@@ -3,7 +3,7 @@ title: "The Best of Lenny’s Newsletter 2022"
 subtitle: "If you read one post this year, read this one—my most popular posts and podcasts, categorized and organized"
 date: "2022-12-27"
 type: "newsletter"
-summary: "An exploration of the Best of Lenny’s Newsletter 2022, with takeaways on Building product, Go-to-market (GTM), and Growth strategy."
+summary: "A deep dive into If you read one post this year, read this one—my most popular posts and podcasts, categorized and organized, covering Building product, Go-to-market (GTM), and Growth strategy."
 tags: ["newsletter", "growth", "strategy", "leadership", "design", "product-management"]
 word_count: 1571
 ---

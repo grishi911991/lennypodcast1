@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=-kHkWgjGD7U"
 video_id: "-kHkWgjGD7U"
 description: "Nancy Duarte is the CEO of Duarte Inc. and has helped create over 250,000 presentations for influential business leaders across the globe, including Apple, TED, the World Bank, and Al Gore’s An Inconvenient Truth . She’s also written six best-selling books, and her TED talk has garnered over 3 million views. She regularly contributes to HBR , MIT-Sloan, and Forbes , and her books are essential reading in leading business schools worldwide. In today’s episode, we discuss:"
-summary: "Lenny talks with Nancy Duarte about storytelling with Nancy Duarte: How to craft compelling presentations and tell a story that sticks, including product design, team leadership, and B2B products."
+summary: "A practical guide to craft compelling presentations and tell a story that sticks, covering product design, team leadership, and B2B products."
 tags: ["design", "leadership", "b2b", "startups", "ai", "b2c"]
 word_count: 14824
 ---

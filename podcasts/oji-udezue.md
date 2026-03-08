@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=T8TQGbJhv6Q"
 video_id: "T8TQGbJhv6Q"
 description: "(03:38) Oji’s “Where to Fish to Land a Unicorn” framework"
-summary: "Lenny talks with Oji Udezue about picking sharp problems, increasing virality, and unique product frameworks, including B2B products, product design, and growth systems."
+summary: "A deep dive into Picking sharp problems, increasing virality, and unique product frameworks, covering B2B products, product design, and growth systems."
 tags: ["b2b", "design", "growth", "startups", "strategy", "leadership"]
 word_count: 13130
 ---

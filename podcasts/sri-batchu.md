@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=RcYCU5UAZOk"
 video_id: "RcYCU5UAZOk"
 description: "(06:20) How Ramp set the stage for their remarkable growth"
-summary: "Lenny talks with Sri Batchu about lessons from scaling Ramp, including team leadership, growth systems, and B2B products."
+summary: "A deep dive into Lessons from scaling Ramp, covering team leadership, growth systems, and B2B products."
 tags: ["leadership", "growth", "b2b", "startups", "strategy", "design"]
 word_count: 13918
 ---

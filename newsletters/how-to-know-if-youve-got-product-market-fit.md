@@ -3,7 +3,7 @@ title: "How to know if you've got product-market fit"
 subtitle: "Insights from Marc Andreessen, Elad Gil, Steve Blank, Andy Rachleff, Michael Seibel, and many more"
 date: "2020-01-28"
 type: "newsletter"
-summary: "A practical guide to know if you've got product-market fit, with takeaways on What to look for Pre-Product, 1. Visible excitement, and What to look for Post-Product."
+summary: "A practical overview of insights from Marc Andreessen, Elad Gil, Steve Blank, Andy Rachleff, Michael Seibel, and many more, covering What to look for Pre-Product, 1. Visible excitement, and What to look for Post-Product."
 tags: ["strategy", "startups", "growth", "design", "b2b", "leadership"]
 word_count: 1813
 ---

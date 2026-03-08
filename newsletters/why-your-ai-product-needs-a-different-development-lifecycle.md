@@ -3,7 +3,7 @@ title: "Why your AI product needs a different development lifecycle"
 subtitle: "Introducing the Continuous Calibration/Continuous Development (CC/CD) framework"
 date: "2025-08-19"
 type: "newsletter"
-summary: "An examination of why your AI product needs a different development lifecycle, with takeaways on 1. AI products are inherently non-deterministic, The Continuous Calibration/Continuous Development framework, and CD 1. Scope capability and curate data."
+summary: "A deep dive into Introducing the Continuous Calibration/Continuous Development (CC/CD) framework, covering 1. AI products are inherently non-deterministic, The Continuous Calibration/Continuous Development framework, and CD 1. Scope capability and curate data."
 tags: ["ai", "design", "leadership", "newsletter", "engineering", "b2b"]
 word_count: 4517
 ---

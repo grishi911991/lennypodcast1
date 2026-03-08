@@ -5,7 +5,7 @@ type: "podcast"
 guest: "Ken Norton"
 channel: "Lenny's Podcast"
 description: "Advancing as a product leader requires new skills and a new mindset. Ken Norton is an executive coach who works with some of the top people in product to help them get unstuck and find creativity again in their approach to problems and their careers. After 14 years as a Product Manager at Google, Ken brings deep experience in leadership and shares with us the lessons he most often offers his clients to unlock growth. Join us."
-summary: "Lenny talks with Ken Norton about how to unlock your product leadership skills, including team leadership, product design, and startup building."
+summary: "A practical guide to unlock your product leadership skills, covering team leadership, product design, and startup building."
 tags: ["leadership", "design", "startups", "career", "product-management", "analytics"]
 word_count: 13746
 ---

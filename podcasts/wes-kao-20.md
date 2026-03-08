@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=BIvVGhy_VxU"
 video_id: "BIvVGhy_VxU"
 description: "WorkOS —Modern identity platform for B2B SaaS, free up to 1 million MAUs"
-summary: "Lenny talks with Wes Kao 2.0 about become a better communicator: Specific frameworks to improve your clarity, influence, and impact, including team leadership, B2B products, and practical product lessons."
+summary: "A deep dive into Specific frameworks to improve your clarity, influence, and impact, covering team leadership, B2B products, and practical product lessons."
 tags: ["leadership", "b2b", "newsletter", "organization", "podcast", "strategy"]
 word_count: 17584
 ---

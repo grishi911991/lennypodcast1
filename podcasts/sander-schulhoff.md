@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=eKuFqQKYRrA"
 video_id: "eKuFqQKYRrA"
 description: "Stripe —Helping companies of all sizes grow revenue"
-summary: "Lenny talks with Sander Schulhoff about aI prompt engineering in 2025: What works and what doesn’t, including AI product work, engineering tradeoffs, and team leadership."
+summary: "A deep dive into AI prompt engineering in 2025: What works and what doesn’t, covering AI product work, engineering tradeoffs, and team leadership."
 tags: ["ai", "engineering", "leadership", "podcast", "design", "b2c"]
 word_count: 17352
 ---

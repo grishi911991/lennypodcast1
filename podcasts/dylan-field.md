@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=yJQYBjto41s"
 video_id: "yJQYBjto41s"
 description: "Dylan Field is the co-founder and CEO of Figma, the collaborative design platform that has revolutionized how product teams work. In my first-ever live podcast, recorded at Figma Config, Dylan and I dig into:"
-summary: "Lenny talks with Dylan Field about dylan Field live at Config: Intuition, simplicity, and the future of design, including product design, team leadership, and engineering tradeoffs."
+summary: "A deep dive into Dylan Field live at Config: Intuition, simplicity, and the future of design, covering product design, team leadership, and engineering tradeoffs."
 tags: ["design", "leadership", "engineering", "b2b", "podcast", "b2c"]
 word_count: 8507
 ---

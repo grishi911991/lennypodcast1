@@ -2,7 +2,7 @@
 title: "One team, one roadmap - Issue 30"
 date: "2020-06-16"
 type: "newsletter"
-summary: "An exploration of one team, one roadmap - Issue 30, with takeaways on Inspiration for the week ahead 🧠, team leadership, and product strategy and execution."
+summary: "A deep dive into One team, one roadmap - Issue 30, covering Inspiration for the week ahead 🧠, team leadership, and product strategy and execution."
 tags: ["leadership", "product-management", "design", "newsletter", "organization", "growth"]
 word_count: 812
 ---

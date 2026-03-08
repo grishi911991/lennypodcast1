@@ -3,7 +3,7 @@ title: "Lessons from 140+ angel investments"
 subtitle: "Biggest surprises, how to get started, what to look for when evaluating companies, plus a ton of advice from many smart investors"
 date: "2022-01-25"
 type: "newsletter"
-summary: "An exploration of lessons from 140+ angel investments, with takeaways on My biggest surprises about angel investing so far, 3. Great deals are currency among investors, and 6. Follow high-signal leads. But not only."
+summary: "A deep dive into Biggest surprises, how to get started, what to look for when evaluating companies, plus a ton of advice from many smart investors, covering My biggest surprises about angel investing so far, 3. Great deals are currency among investors, and 6. Follow high-signal leads. But not only."
 tags: ["startups", "design", "strategy", "growth", "career", "leadership"]
 word_count: 5872
 ---

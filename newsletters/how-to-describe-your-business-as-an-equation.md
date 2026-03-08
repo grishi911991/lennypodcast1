@@ -3,7 +3,7 @@ title: "How to describe your business as an equation"
 subtitle: "And why you don’t fully understand your business until you can"
 date: "2024-01-16"
 type: "newsletter"
-summary: "A practical guide to describe your business as an equation, with takeaways on How to make the most of this post, B2B SaaS equations, and 1. Bottom-up B2B SaaS with seat-based pricing."
+summary: "A deep dive into And why you don’t fully understand your business until you can, covering How to make the most of this post, B2B SaaS equations, and 1. Bottom-up B2B SaaS with seat-based pricing."
 tags: ["b2b", "growth", "b2c", "strategy", "newsletter", "pricing"]
 word_count: 2919
 ---

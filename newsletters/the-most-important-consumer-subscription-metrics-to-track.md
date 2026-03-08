@@ -2,7 +2,7 @@
 title: "The most important consumer subscription metrics to track"
 date: "2021-01-05"
 type: "newsletter"
-summary: "An exploration of the most important consumer subscription metrics to track, with takeaways on Software subscription businesses, Content subscription businesses, and Physical goods subscription businesses."
+summary: "A deep dive into The most important consumer subscription metrics to track, covering Software subscription businesses, Content subscription businesses, and Physical goods subscription businesses."
 tags: ["growth", "analytics", "b2c", "design", "pricing", "newsletter"]
 word_count: 1560
 ---

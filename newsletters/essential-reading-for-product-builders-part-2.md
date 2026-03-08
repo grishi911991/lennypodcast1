@@ -3,7 +3,7 @@ title: "Essential reading for product builders—part 2"
 subtitle: "10 more timeless essays you probably haven’t read but should"
 date: "2025-08-12"
 type: "newsletter"
-summary: "An exploration of essential reading for product builders—part 2, with takeaways on 1. [Building Products](https://medium.com/the-year-of-the-looking-glass/building-products-91aa93bea4bb), by Julie Zhuo, 2. [Communication Is the Job](https://boz.com/articles/communication-is-the-job), by Andrew Bosworth, and 4. [Distrib"
+summary: "A deep dive into 10 more timeless essays you probably haven’t read but should, covering 1. [Building Products](https://medium.com/the-year-of-the-looking-glass/building-products-91aa93bea4bb), by Julie Zhuo, 2. [Communication Is the Job](https://boz.com/articles/communication-is-the-job), by Andrew Bosworth, and 4. [Di"
 tags: ["design", "newsletter", "startups", "strategy", "leadership", "growth"]
 word_count: 2218
 ---

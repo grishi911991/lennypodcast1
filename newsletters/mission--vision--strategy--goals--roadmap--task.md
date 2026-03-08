@@ -3,7 +3,7 @@ title: "Mission → Vision → Strategy → Goals → Roadmap → Task"
 subtitle: "As taught to us by Oceans Eleven"
 date: "2022-10-18"
 type: "newsletter"
-summary: "An exploration of mission → Vision → Strategy → Goals → Roadmap → Task, with takeaways on Where should you start?, Vision: Great wealth (and get back with Tess), and Goal: Walk out with $150,000,000."
+summary: "A deep dive into As taught to us by Oceans Eleven, covering Where should you start?, Vision: Great wealth (and get back with Tess), and Goal: Walk out with $150,000,000."
 tags: ["strategy", "newsletter", "product-management", "design", "leadership", "go-to-market"]
 word_count: 1457
 ---

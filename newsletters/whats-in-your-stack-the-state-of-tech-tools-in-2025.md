@@ -3,7 +3,7 @@ title: "What’s in your stack: The state of tech tools in 2025"
 subtitle: "Insights from 6,500 tech professionals on their favorite and least favorite tools"
 date: "2025-01-21"
 type: "newsletter"
-summary: "An exploration of what’s in your stack: The state of tech tools in 2025, with takeaways on The evolution of tech tools: A five-year journey, What we asked and who responded, and The big 10 headlines 🗞️."
+summary: "A practical overview of insights from 6,500 tech professionals on their favorite and least favorite tools, covering The evolution of tech tools: A five-year journey, What we asked and who responded, and The big 10 headlines 🗞️."
 tags: ["design", "ai", "leadership", "newsletter", "strategy", "engineering"]
 word_count: 4677
 ---

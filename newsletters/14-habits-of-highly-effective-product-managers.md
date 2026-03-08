@@ -3,7 +3,7 @@ title: "14 habits of highly effective product managers"
 subtitle: "Issue 76"
 date: "2021-05-04"
 type: "newsletter"
-summary: "An exploration of 14 habits of highly effective product managers, with takeaways on 10. Great PMs speak with their customers regularly, 🔥 Featured job opportunities, and Product Management."
+summary: "A deep dive into 14 habits of highly effective product managers, covering 10. Great PMs speak with their customers regularly, 🔥 Featured job opportunities, and Product Management."
 tags: ["leadership", "design", "product-management", "strategy", "growth", "newsletter"]
 word_count: 2694
 ---

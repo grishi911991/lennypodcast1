@@ -3,7 +3,7 @@ title: "Generating buzz"
 subtitle: "Ten strategies and 49 examples of successful buzz making"
 date: "2020-12-08"
 type: "newsletter"
-summary: "An exploration of generating buzz, with takeaways on 1. Release a remarkable video, 2. Create a remarkable product demo, and 3. Offer a remarkable value prop."
+summary: "A deep dive into Ten strategies and 49 examples of successful buzz making, covering 1. Release a remarkable video, 2. Create a remarkable product demo, and 3. Offer a remarkable value prop."
 tags: ["go-to-market", "design", "strategy", "growth", "newsletter", "startups"]
 word_count: 1995
 ---

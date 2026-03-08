@@ -3,7 +3,7 @@ title: "New data on the product job market"
 subtitle: "Who’s hiring, what roles are growing, the one role that’s disappearing, and more surprising insights"
 date: "2024-07-23"
 type: "newsletter"
-summary: "An exploration of new data on the product job market, with takeaways on ✨ Photos from recent reader meetups, 2. Product management is doing fine, and 3. User research is resurgent."
+summary: "A deep dive into Who’s hiring, what roles are growing, the one role that’s disappearing, and more surprising insights, covering ✨ Photos from recent reader meetups, 2. Product management is doing fine, and 3. User research is resurgent."
 tags: ["growth", "leadership", "strategy", "design", "b2b", "product-management"]
 word_count: 1810
 ---

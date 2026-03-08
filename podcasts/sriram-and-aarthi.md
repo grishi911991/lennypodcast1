@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=HsD5ycT_umw"
 video_id: "HsD5ycT_umw"
 description: "Aarthi Ramamurthy and Sriram Krishnan are founders, angel investors, and product leaders who host the podcast Aarthi and Sriram’s Good Time Show . They have both held leadership roles at major technology companies including Meta, Twitter, Snap, Microsoft, and Netflix. In today’s episode, we dive into how and why to build your personal brand, how to deal with impostor syndrome, and stories from Aarthi’s time at Clubhouse and Sriram’s time working with Zuck. Aarthi and Sriram share their lessons f"
-summary: "Lenny talks with Sriram and Aarthi about hot takes and techno-optimism from tech’s top power couple, including growth systems, consumer products, and product design."
+summary: "A deep dive into Hot takes and techno-optimism from tech’s top power couple, covering growth systems, consumer products, and product design."
 tags: ["growth", "b2c", "design", "startups", "strategy", "career"]
 word_count: 17789
 ---

@@ -2,7 +2,7 @@
 title: "Turning around an underperforming team - Issue 17"
 date: "2020-03-10"
 type: "newsletter"
-summary: "An exploration of turning around an underperforming team - Issue 17, with takeaways on 1. Set clear expectations with your manager 👀, 2. Set a high bar 🧐, and 3. Motivate the team to make change 🤗."
+summary: "A deep dive into Turning around an underperforming team - Issue 17, covering 1. Set clear expectations with your manager 👀, 2. Set a high bar 🧐, and 3. Motivate the team to make change 🤗."
 tags: ["leadership", "newsletter", "strategy", "career", "growth", "design"]
 word_count: 1357
 ---

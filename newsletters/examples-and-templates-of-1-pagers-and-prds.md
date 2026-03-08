@@ -2,7 +2,7 @@
 title: "Examples and templates of 1-Pagers and PRDs"
 date: "2021-08-31"
 type: "newsletter"
-summary: "An exploration of examples and templates of 1-Pagers and PRDs, with takeaways on But first, what makes a great 1-Pager/PRD?, Examples of 1-Pagers/PRDs, and My favorite 1-Pager/PRD templates."
+summary: "A deep dive into Examples and templates of 1-Pagers and PRDs, covering But first, what makes a great 1-Pager/PRD?, Examples of 1-Pagers/PRDs, and My favorite 1-Pager/PRD templates."
 tags: ["design", "newsletter", "leadership", "product-management", "engineering", "growth"]
 word_count: 1322
 ---

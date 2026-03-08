@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=21sFTZzIfUk"
 video_id: "21sFTZzIfUk"
 description: "Ben Williams is VP of Product at Snyk, an industry-leading security platform for developers, last valued at $8.5b. He’s also a product and growth advisor with over 20 years of experience building and scaling high-performing product and growth teams. Through product-led growth, product-led sales, and community, Snyk rapidly scaled and won over the lucrative developer audience. In today’s episode, Ben shares the successful growth levers that helped Snyk get started, all of the details of how Snyk"
-summary: "Lenny talks with Ben Williams about how Snyk built a product-led growth juggernaut, including engineering tradeoffs, product design, and growth systems."
+summary: "A deep dive into How Snyk built a product-led growth juggernaut, covering engineering tradeoffs, product design, and growth systems."
 tags: ["engineering", "design", "growth", "b2c", "strategy", "leadership"]
 word_count: 16531
 ---

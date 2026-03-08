@@ -3,7 +3,7 @@ title: "How a traumatic brain injury made me a better PM—and person"
 subtitle: "Takeaways from a period of extreme adversity"
 date: "2023-06-06"
 type: "newsletter"
-summary: "An exploration of how a traumatic brain injury made me a better PM—and person, with takeaways on Lessons from the journey, The autonomic nervous system, and Managing energy."
+summary: "A deep dive into Takeaways from a period of extreme adversity, covering Lessons from the journey, The autonomic nervous system, and Managing energy."
 tags: ["design", "newsletter", "product-management", "growth", "leadership", "organization"]
 word_count: 6092
 ---

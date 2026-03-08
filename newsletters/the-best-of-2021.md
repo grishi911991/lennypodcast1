@@ -3,7 +3,7 @@ title: "The Best of 2021"
 subtitle: "The most popular posts of the year, and a brief look back"
 date: "2021-12-28"
 type: "newsletter"
-summary: "An exploration of the Best of 2021, with takeaways on 2021 in review, The 12 most viewed posts of 2021, and 1. [Choosing your North Star metric](https://future.a16z.com/north-star-metrics/)."
+summary: "A deep dive into The most popular posts of the year, and a brief look back, covering 2021 in review, The 12 most viewed posts of 2021, and 1. [Choosing your North Star metric](https://future.a16z.com/north-star-metrics/)."
 tags: ["newsletter", "b2c", "growth", "design", "b2b", "go-to-market"]
 word_count: 708
 ---

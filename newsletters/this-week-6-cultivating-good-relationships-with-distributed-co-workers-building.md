@@ -3,7 +3,7 @@ title: "This Week #6: Cultivating good relationships with distributed co-workers
 subtitle: "With special guest contributor Hiten Shah!"
 date: "2019-10-22"
 type: "newsletter"
-summary: "An exploration of this Week #6: Cultivating good relationships with distributed co-workers, building trust to accelerate growth, and leveling up as a PM when you have extra time, with takeaways on Inspirations for the week ahead, product design, and growth systems."
+summary: "A deep dive into With special guest contributor Hiten Shah!, covering Inspirations for the week ahead, product design, and growth systems."
 tags: ["design", "growth", "leadership", "newsletter", "product-management", "strategy"]
 word_count: 2333
 ---

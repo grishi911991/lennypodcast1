@@ -3,7 +3,7 @@ title: "Picking a wedge"
 subtitle: "When, why, and how to pick a wedge for your product"
 date: "2021-10-26"
 type: "newsletter"
-summary: "An exploration of picking a wedge, with takeaways on What exactly is a wedge?, Do I always need a wedge?, and When do I need a wedge?."
+summary: "A deep dive into When, why, and how to pick a wedge for your product, covering What exactly is a wedge?, Do I always need a wedge?, and When do I need a wedge?."
 tags: ["strategy", "design", "startups", "engineering", "b2b", "go-to-market"]
 word_count: 2854
 ---

@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=KPxTekxQjzc"
 video_id: "KPxTekxQjzc"
 description: "Watch on YouTube • Watch on Spotify • Listen on Apple"
-summary: "Lenny talks with Ben Horowitz about $46B of hard truths from Ben Horowitz: Why founders fail and why you need to run toward fear (a16z co-founder), including team leadership, product design, and product strategy and execution."
+summary: "A deep dive into $46B of hard truths from Ben Horowitz: Why founders fail and why you need to run toward fear (a16z co-founder), covering team leadership, product design, and product strategy and execution."
 tags: ["leadership", "design", "product-management", "startups", "engineering", "career"]
 word_count: 15972
 ---

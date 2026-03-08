@@ -2,7 +2,7 @@
 title: "Strategy and tactics for increasing conversion"
 date: "2020-04-14"
 type: "newsletter"
-summary: "An exploration of strategy and tactics for increasing conversion, with takeaways on 1. Keeping users in the flow, 2. Bringing users back into the flow, and Inspiration for the week ahead 🧠."
+summary: "A deep dive into Strategy and tactics for increasing conversion, covering 1. Keeping users in the flow, 2. Bringing users back into the flow, and Inspiration for the week ahead 🧠."
 tags: ["growth", "analytics", "leadership", "newsletter", "strategy", "design"]
 word_count: 1498
 ---

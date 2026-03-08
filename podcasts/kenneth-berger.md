@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=KSCjl_VIdak"
 video_id: "KSCjl_VIdak"
 description: "Kenneth Berger coaches startup leaders on how to prevent burnout, advocate for their desired lifestyle, and make a meaningful impact on the world. He’s spent more than 20 years in the tech industry, is a former founder backed by top investors, and was the first product manager at Slack. Kenneth’s core mission is to help startup leaders change the world by learning to ask for what they want, living with integrity, and building genuine relationships even with the people they find most challenging."
-summary: "Lenny talks with Kenneth Berger about why not asking for what you want is holding you back, including team leadership, strategic decision-making, and product strategy and execution."
+summary: "An examination of Why not asking for what you want is holding you back, covering team leadership, strategic decision-making, and product strategy and execution."
 tags: ["leadership", "strategy", "product-management", "startups", "career", "design"]
 word_count: 14534
 ---

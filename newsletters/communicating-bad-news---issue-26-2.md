@@ -2,7 +2,7 @@
 title: "Communicating bad news - Issue 26"
 date: "2020-05-19"
 type: "newsletter"
-summary: "An exploration of communicating bad news - Issue 26, with takeaways on team leadership, measurement and analysis, and practical product lessons."
+summary: "A deep dive into Communicating bad news - Issue 26, covering team leadership, measurement and analysis, and practical product lessons."
 tags: ["leadership", "analytics", "newsletter", "design", "go-to-market", "product-management"]
 word_count: 295
 ---

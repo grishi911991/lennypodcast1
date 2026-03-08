@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=gzs61z9Fekw"
 video_id: "gzs61z9Fekw"
 description: "Emily Kramer led and built the marketing teams at Asana, Carta, Ticketfly, and Astro (acquired by Slack). These days, she’s the co-founder of MKT1, where she helps founders and marketers build and scale their marketing functions. Emily is also a well-respected angel investor and writes my favorite marketing newsletter ( MKT1 ). In today’s episode, she shares her insights on when to hire marketers, how to determine which type of marketing hire is best for your team, how to best work with marketin"
-summary: "Lenny talks with Emily Kramer about how to build a powerful marketing machine, including strategic decision-making, team leadership, and product design."
+summary: "A practical guide to building a powerful marketing machine, covering strategic decision-making, team leadership, and product design."
 tags: ["strategy", "leadership", "design", "career", "startups", "growth"]
 word_count: 15250
 ---

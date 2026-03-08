@@ -3,7 +3,7 @@ title: "Announcing the Lenny & Friends Summit 🙌"
 subtitle: "A one-day in-person event for senior product leaders"
 date: "2024-07-29"
 type: "newsletter"
-summary: "An exploration of announcing the Lenny & Friends Summit 🙌, with takeaways on growth systems, career development, and product design."
+summary: "A deep dive into A one-day in-person event for senior product leaders, covering growth systems, career development, and product design."
 tags: ["growth", "career", "design", "leadership", "ai", "newsletter"]
 word_count: 331
 ---

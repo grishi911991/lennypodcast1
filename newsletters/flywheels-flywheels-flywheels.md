@@ -2,7 +2,7 @@
 title: "Flywheels, flywheels, flywheels"
 date: "2020-08-18"
 type: "newsletter"
-summary: "An exploration of flywheels, flywheels, flywheels, with takeaways on How to create your own flywheel, 1. First, why create a flywheel?, and 2. Start with a list."
+summary: "A deep dive into Flywheels, flywheels, flywheels, covering How to create your own flywheel, 1. First, why create a flywheel?, and 2. Start with a list."
 tags: ["design", "leadership", "engineering", "growth", "b2b", "career"]
 word_count: 2035
 ---

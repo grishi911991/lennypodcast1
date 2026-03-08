@@ -3,7 +3,7 @@ title: "Winning at early-stage hiring"
 subtitle: "Hiring advice from founders who are crushing it"
 date: "2021-07-06"
 type: "newsletter"
-summary: "An exploration of winning at early-stage hiring, with takeaways on 1. Captivating vision, 2. A++ early team, and 3. Putting in the work."
+summary: "A deep dive into Hiring advice from founders who are crushing it, covering 1. Captivating vision, 2. A++ early team, and 3. Putting in the work."
 tags: ["leadership", "startups", "career", "design", "product-management", "strategy"]
 word_count: 2359
 ---

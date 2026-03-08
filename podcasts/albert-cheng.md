@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=2BKmNmnEj9w"
 video_id: "2BKmNmnEj9w"
 description: "Jira Product Discovery —Confidence to build the right thing"
-summary: "Lenny talks with Albert Cheng about how to find hidden growth opportunities in your product, including growth systems, measurement and analysis, and product design."
+summary: "A practical guide to finding hidden growth opportunities in your product, covering growth systems, measurement and analysis, and product design."
 tags: ["growth", "analytics", "design", "b2c", "leadership", "product-management"]
 word_count: 17085
 ---

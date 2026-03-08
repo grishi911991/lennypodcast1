@@ -3,7 +3,7 @@ title: "Gustav Söderström"
 type: "podcast"
 guest: "Gustav Söderström"
 channel: "Lenny's Podcast"
-summary: "Lenny talks with Gustav Söderström about product design, team leadership, and strategic decision-making."
+summary: "A deep dive into next question, what's something relatively minor you've changed in your product development process that's had a tremendous impact on your team's ability to execute, covering product design, team leadership, and strategic decision-making."
 tags: ["design", "leadership", "strategy", "ai", "career", "podcast"]
 word_count: 15424
 ---

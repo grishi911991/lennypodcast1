@@ -3,7 +3,7 @@ title: "Taking the week off"
 subtitle: "Back next week!"
 date: "2021-12-21"
 type: "newsletter"
-summary: "An exploration of taking the week off, with takeaways on practical product lessons, strategic decision-making, and time."
+summary: "A deep dive into Taking the week off, covering practical product lessons, strategic decision-making, and time."
 tags: ["newsletter", "strategy"]
 word_count: 59
 ---

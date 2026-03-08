@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=ZG3iNH4vvMA"
 video_id: "ZG3iNH4vvMA"
 description: "Brian Balfour is the founder and CEO of Reforge. Prior to Reforge, he was the VP of Growth at HubSpot and co-founded three other startups. In today’s episode, Brian shares 10 lessons from his career, growth, and life: • Lesson 1: Inspect the work, not the person. • Lesson 2: Tell me what it takes to win; then tell me the cost. • Lesson 3: Problems never end (and that’s okay). • Lesson 4: The year is made in the first six months. • Lesson 5: Growth is a system between acquisition, retention, and"
-summary: "Lenny talks with Brian Balfour about brian Balfour: 10 lessons on career, growth, and life, including AI product work, growth systems, and startup building."
+summary: "A deep dive into career, growth, and life, covering AI product work, growth systems, and startup building."
 tags: ["ai", "growth", "startups", "design", "b2c", "career"]
 word_count: 15499
 ---

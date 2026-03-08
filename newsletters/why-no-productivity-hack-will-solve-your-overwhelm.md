@@ -3,7 +3,7 @@ title: "Why no productivity hack will solve your overwhelm"
 subtitle: "How the Internal Family Systems model can help you listen to your inner wisdom and get unstuck"
 date: "2024-10-15"
 type: "newsletter"
-summary: "An examination of why no productivity hack will solve your overwhelm, with takeaways on A brief primer on Internal Family Systems, Step 1: Sense and name the competing parts, and Step 3: Pull the bus over and listen."
+summary: "A deep dive into How the Internal Family Systems model can help you listen to your inner wisdom and get unstuck, covering A brief primer on Internal Family Systems, Step 1: Sense and name the competing parts, and Step 3: Pull the bus over and listen."
 tags: ["design", "leadership", "newsletter", "startups", "career", "product-management"]
 word_count: 5170
 ---

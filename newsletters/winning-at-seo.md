@@ -2,7 +2,7 @@
 title: "Winning at SEO"
 date: "2020-07-14"
 type: "newsletter"
-summary: "An exploration of winning at SEO, with takeaways on What kind of pages should I create?, How do I create high-quality pages programmatically?, and Closing Thoughts."
+summary: "A deep dive into Winning at SEO, covering What kind of pages should I create?, How do I create high-quality pages programmatically?, and Closing Thoughts."
 tags: ["design", "strategy", "startups", "newsletter", "b2b", "growth"]
 word_count: 3240
 ---

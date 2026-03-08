@@ -3,7 +3,7 @@ title: "Why cash is king"
 subtitle: "The first set of results from our inaugural compensation survey reveals the need for stable income above all else"
 date: "2024-10-08"
 type: "newsletter"
-summary: "An examination of why cash is king, with takeaways on What matters most: salary, salary, salary, 1. Salary = stability, and 2. Equity skepticism is real."
+summary: "A deep dive into The first set of results from our inaugural compensation survey reveals the need for stable income above all else, covering What matters most: salary, salary, salary, 1. Salary = stability, and 2. Equity skepticism is real."
 tags: ["design", "startups", "leadership", "growth", "career", "newsletter"]
 word_count: 2635
 ---

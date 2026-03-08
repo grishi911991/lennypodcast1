@@ -3,7 +3,7 @@ title: "The Best of Lenny’s Newsletter—2024 Edition"
 subtitle: "My all-time best posts and podcast episodes, categorized by the problem you need solved"
 date: "2024-12-17"
 type: "newsletter"
-summary: "An exploration of the Best of Lenny’s Newsletter—2024 Edition, with takeaways on I want to learn to build better products, I want to grow my product, and I want benchmarks."
+summary: "A deep dive into My all-time best posts and podcast episodes, categorized by the problem you need solved, covering I want to learn to build better products, I want to grow my product, and I want benchmarks."
 tags: ["newsletter", "growth", "design", "leadership", "career", "strategy"]
 word_count: 2083
 ---

@@ -3,7 +3,7 @@ title: "Taking the week off"
 subtitle: "Back next week!"
 date: "2024-05-28"
 type: "newsletter"
-summary: "An exploration of taking the week off, with takeaways on practical product lessons, career development, and operator lessons."
+summary: "A deep dive into Taking the week off, covering practical product lessons, career development, and operator lessons."
 tags: ["newsletter", "career", "podcast"]
 word_count: 188
 ---

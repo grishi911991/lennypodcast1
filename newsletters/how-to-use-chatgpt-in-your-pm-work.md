@@ -3,7 +3,7 @@ title: "How to use ChatGPT in your PM work"
 subtitle: "Real-life examples (and actual prompts) of how PMs are already using ChatGPT day-to-day"
 date: "2023-04-11"
 type: "newsletter"
-summary: "A practical guide to using ChatGPT in your PM work, with takeaways on 2. Come up with product name suggestions, 3. Strengthen your argument, and 4. Inspire roadmap ideas."
+summary: "A deep dive into Real-life examples (and actual prompts) of how PMs are already using ChatGPT day-to-day, covering 2. Come up with product name suggestions, 3. Strengthen your argument, and 4. Inspire roadmap ideas."
 tags: ["ai", "newsletter", "product-management", "design", "engineering", "career"]
 word_count: 1015
 ---

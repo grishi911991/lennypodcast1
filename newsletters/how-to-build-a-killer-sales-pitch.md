@@ -3,7 +3,7 @@ title: "How to build a killer sales pitch"
 subtitle: "And why your real competition is “no decision”"
 date: "2023-10-17"
 type: "newsletter"
-summary: "A practical guide to building a killer sales pitch, with takeaways on Selling is hard, but buying is harder, A typical B2B purchase process, and The origins of a better pitch structure."
+summary: "A deep dive into And why your real competition is “no decision”, covering Selling is hard, but buying is harder, A typical B2B purchase process, and The origins of a better pitch structure."
 tags: ["b2b", "design", "go-to-market", "startups", "strategy", "newsletter"]
 word_count: 3819
 ---

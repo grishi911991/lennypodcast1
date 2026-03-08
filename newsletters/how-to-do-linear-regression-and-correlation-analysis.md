@@ -3,7 +3,7 @@ title: "How to do linear regression and correlation analysis"
 subtitle: "Steps, methods, tools, and use cases for locating predictable user actions and improving retention"
 date: "2023-05-02"
 type: "newsletter"
-summary: "A practical guide to doing linear regression and correlation analysis, with takeaways on There is a “positive” and “negative” correlation, The difference between linear regression and correlation analysis, and Running analysis using product analytics tools."
+summary: "A deep dive into Steps, methods, tools, and use cases for locating predictable user actions and improving retention, covering There is a “positive” and “negative” correlation, The difference between linear regression and correlation analysis, and Running analysis using product analytics tools."
 tags: ["growth", "analytics", "newsletter", "design", "ai", "product-management"]
 word_count: 3521
 ---

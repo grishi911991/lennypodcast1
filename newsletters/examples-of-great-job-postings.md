@@ -3,7 +3,7 @@ title: "Examples of great job postings"
 subtitle: "Issue 66"
 date: "2021-02-23"
 type: "newsletter"
-summary: "An exploration of examples of great job postings, with takeaways on 1. Superhuman ([link](https://superhuman.com/roles?gh_jid=2444377)), 2. Basecamp ([link](https://m.signalvnoise.com/basecamp-is-hiring-a-head-of-marketing/)), and 3. DelightChat ([link](https://www.notion.so/Are-you-a-Senior-Backend-Engineer-04a9f65a1a"
+summary: "A deep dive into Examples of great job postings, covering 1. Superhuman ([link](https://superhuman.com/roles?gh_jid=2444377)), 2. Basecamp ([link](https://m.signalvnoise.com/basecamp-is-hiring-a-head-of-marketing/)), and 3. DelightChat ([link](https://www.notion.so/Are-you-a-Senior-Backend-Engineer-04a9f65a1ae14605a848"
 tags: ["career", "leadership", "design", "growth", "engineering", "newsletter"]
 word_count: 1280
 ---

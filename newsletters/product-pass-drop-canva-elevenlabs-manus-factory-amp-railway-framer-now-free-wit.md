@@ -3,7 +3,7 @@ title: "Product Pass drop: Canva, ElevenLabs, Manus, Factory, Amp, Railway, Fram
 subtitle: "23 premium tools, over $25,000 in value. The most epic bundle in history just keeps getting better."
 date: "2026-01-27"
 type: "newsletter"
-summary: "An exploration of product Pass drop: Canva, ElevenLabs, Manus, Factory, Amp, Railway, Framer—now free with your paid subscription, with takeaways on What are the new products?, What else should I know before I subscribe?, and product design."
+summary: "A deep dive into 23 premium tools, over $25,000 in value. The most epic bundle in history just keeps getting better, covering What are the new products?, What else should I know before I subscribe?, and product design."
 tags: ["design", "engineering", "newsletter", "ai", "strategy", "b2c"]
 word_count: 2294
 ---

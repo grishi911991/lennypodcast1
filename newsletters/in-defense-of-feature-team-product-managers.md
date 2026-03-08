@@ -3,7 +3,7 @@ title: "In defense of feature team product managers"
 subtitle: "Why feature team PMs are real PMs"
 date: "2024-06-04"
 type: "newsletter"
-summary: "An exploration of in defense of feature team product managers, with takeaways on What’s a feature factory?, Feature teams vs. empowered teams, and The role of feature team PMs."
+summary: "An examination of Why feature team PMs are real PMs, covering What’s a feature factory?, Feature teams vs. empowered teams, and The role of feature team PMs."
 tags: ["leadership", "product-management", "design", "startups", "strategy", "newsletter"]
 word_count: 3119
 ---

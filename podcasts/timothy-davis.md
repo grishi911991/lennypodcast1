@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=zNJyb3R_Pnc"
 video_id: "zNJyb3R_Pnc"
 description: "Timothy Davis has led performance marketing for all of Shopify for the past 2.5 years, and as a consultant has helped companies like Pinterest, LinkedIn, Redfin, and Eventbrite kickstart and scale their performance marketing teams. In every one of those cases, he got them so performant at paid growth that they significantly scale spend and investment in these channels. In our conversation, we cover: • When and how to start investing in performance marketing • Common mistakes companies make with"
-summary: "Lenny talks with Timothy Davis about the ultimate guide to performance marketing, including strategic decision-making, growth systems, and product design."
+summary: "A guide to performance marketing, covering strategic decision-making, growth systems, and product design."
 tags: ["strategy", "growth", "design", "analytics", "leadership", "go-to-market"]
 word_count: 18453
 ---

@@ -3,7 +3,7 @@ title: "How to identify your ideal customer profile (ICP)"
 subtitle: "Part three of my seven-part series on kickstarting and scaling a B2B business"
 date: "2023-08-29"
 type: "newsletter"
-summary: "A practical guide to identify your ideal customer profile (ICP), with takeaways on How to identify your ICP, Eventually, you’ll be forced to figure it out, and Be careful not to pattern-match too quickly."
+summary: "A deep dive into Part three of my seven-part series on kickstarting and scaling a B2B business, covering How to identify your ICP, Eventually, you’ll be forced to figure it out, and Be careful not to pattern-match too quickly."
 tags: ["startups", "b2b", "leadership", "design", "engineering", "b2c"]
 word_count: 6598
 ---

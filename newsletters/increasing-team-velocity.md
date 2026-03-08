@@ -2,7 +2,7 @@
 title: "Increasing team velocity"
 date: "2021-01-12"
 type: "newsletter"
-summary: "An exploration of increasing team velocity, with takeaways on Ways increase your team’s velocity, 1. 🔎 Narrow your team’s focus, and 2. 🛡 Protect deep work time."
+summary: "A deep dive into Increasing team velocity, covering Ways increase your team’s velocity, 1. 🔎 Narrow your team’s focus, and 2. 🛡 Protect deep work time."
 tags: ["leadership", "design", "engineering", "newsletter", "organization", "growth"]
 word_count: 1038
 ---

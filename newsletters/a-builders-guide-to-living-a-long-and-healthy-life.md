@@ -3,7 +3,7 @@ title: "A builder’s guide to living a long and healthy life"
 subtitle: "For something a little different"
 date: "2025-10-28"
 type: "newsletter"
-summary: "A guide to a builder’s guide to living a long and healthy life, with takeaways on Toxin mitigation, Everyday items, and Handy summary of every product/brand mentioned above."
+summary: "A guide to living a long and healthy life, covering Toxin mitigation, Everyday items, and Handy summary of every product/brand mentioned above."
 tags: ["design", "newsletter", "career", "analytics", "strategy", "ai"]
 word_count: 5817
 ---

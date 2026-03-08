@@ -3,7 +3,7 @@ title: "Evaluating a (marketplace) business idea - Issue 31"
 subtitle: "A free preview of this week's subscriber-only post"
 date: "2020-06-23"
 type: "newsletter"
-summary: "An exploration of evaluating a (marketplace) business idea - Issue 31, with takeaways on strategic decision-making, growth systems, and startup building."
+summary: "A deep dive into A free preview of this week's subscriber-only post, covering strategic decision-making, growth systems, and startup building."
 tags: ["strategy", "growth", "startups", "design", "leadership", "newsletter"]
 word_count: 797
 ---

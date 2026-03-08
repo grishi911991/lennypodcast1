@@ -3,7 +3,7 @@ title: "The 10 commandments of salary negotiation"
 subtitle: "Guest post by Niya Dragova, co-founder of Candor"
 date: "2021-09-24"
 type: "newsletter"
-summary: "An exploration of the 10 commandments of salary negotiation, with takeaways on 1. Negotiation starts earlier than you think, 2. Mine for intel during interviews, and 3. Don’t give in to the pressure."
+summary: "A deep dive into Guest post by Niya Dragova, co-founder of Candor, covering 1. Negotiation starts earlier than you think, 2. Mine for intel during interviews, and 3. Don’t give in to the pressure."
 tags: ["design", "career", "leadership", "startups", "newsletter", "b2b"]
 word_count: 2666
 ---

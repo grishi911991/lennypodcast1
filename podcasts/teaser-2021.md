@@ -3,7 +3,7 @@ title: "Teaser_2021"
 type: "podcast"
 guest: "Teaser_2021"
 channel: "Lenny's Podcast"
-summary: "Lenny talks with Teaser_2021 about consumer products, product design, and career development."
+summary: "A deep dive into so how are we going to ensure this is different than everything else out there, covering consumer products, product design, and career development."
 tags: ["b2c", "design", "career", "startups", "leadership", "podcast"]
 word_count: 1659
 ---

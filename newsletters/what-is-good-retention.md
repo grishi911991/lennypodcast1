@@ -2,7 +2,7 @@
 title: "What is good retention?"
 date: "2020-06-09"
 type: "newsletter"
-summary: "An overview of what is good retention?, with takeaways on What do you consider GOOD and GREAT retention?, What is GOOD and GREAT retention?, and GOOD and GREAT user retention."
+summary: "An overview of What is good retention?, covering What do you consider GOOD and GREAT retention?, What is GOOD and GREAT retention?, and GOOD and GREAT user retention."
 tags: ["growth", "design", "b2b", "b2c", "pricing", "strategy"]
 word_count: 2692
 ---

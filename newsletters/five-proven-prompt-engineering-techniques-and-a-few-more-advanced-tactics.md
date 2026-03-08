@@ -3,7 +3,7 @@ title: "Five proven prompt engineering techniques (and a few more-advanced tacti
 subtitle: "How to get exactly what you want when working with AI"
 date: "2024-10-29"
 type: "newsletter"
-summary: "An exploration of five proven prompt engineering techniques (and a few more-advanced tactics), with takeaways on My five favorite prompt engineering tactics, Tactic 1: Role-playing, and Tactic 2: Style unbundling."
+summary: "A practical guide to get exactly what you want when working with AI, covering My five favorite prompt engineering tactics, Tactic 1: Role-playing, and Tactic 2: Style unbundling."
 tags: ["ai", "engineering", "design", "leadership", "product-management", "career"]
 word_count: 3321
 ---

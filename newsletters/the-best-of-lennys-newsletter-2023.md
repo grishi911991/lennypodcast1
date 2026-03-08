@@ -3,7 +3,7 @@ title: "The Best of Lenny’s Newsletter 2023"
 subtitle: "The single best way to discover my all-time best stuff across both the newsletter and podcast"
 date: "2023-12-12"
 type: "newsletter"
-summary: "An exploration of the Best of Lenny’s Newsletter 2023, with takeaways on 🎖️ The Best of Lenny’s Newsletter, 1. I want to hone my product skills, and 2. I want to grow my product."
+summary: "A deep dive into The single best way to discover my all-time best stuff across both the newsletter and podcast, covering 🎖️ The Best of Lenny’s Newsletter, 1. I want to hone my product skills, and 2. I want to grow my product."
 tags: ["newsletter", "design", "growth", "strategy", "product-management", "career"]
 word_count: 2479
 ---

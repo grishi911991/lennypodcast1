@@ -2,7 +2,7 @@
 title: "Surviving reorgs, tactically and emotionally - Issue 32"
 date: "2020-06-30"
 type: "newsletter"
-summary: "An exploration of surviving reorgs, tactically and emotionally - Issue 32, with takeaways on Making the most of reorgs 🧗‍♀️, Surviving reorgs, emotionally 😰, and 1. Here’s how to think about change."
+summary: "A deep dive into Surviving reorgs, tactically and emotionally - Issue 32, covering Making the most of reorgs 🧗‍♀️, Surviving reorgs, emotionally 😰, and 1. Here’s how to think about change."
 tags: ["leadership", "design", "career", "newsletter", "strategy", "growth"]
 word_count: 2313
 ---

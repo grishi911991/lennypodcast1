@@ -3,7 +3,7 @@ title: "How today's fastest growing B2B businesses found their first ten custome
 subtitle: "Lessons from Figma, Stripe, Airtable, Shopify, Carta, Gusto and many many more"
 date: "2020-07-07"
 type: "newsletter"
-summary: "An exploration of how today's fastest growing B2B businesses found their first ten customers, with takeaways on Biggest takeaways, Strategy 1: Tap your personal network 👋, and Slack — Friends."
+summary: "A practical overview of lessons from Figma, Stripe, Airtable, Shopify, Carta, Gusto and many many more, covering Biggest takeaways, Strategy 1: Tap your personal network 👋, and Slack — Friends."
 tags: ["b2b", "startups", "design", "strategy", "b2c", "growth"]
 word_count: 3851
 ---

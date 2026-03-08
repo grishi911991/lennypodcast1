@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=EW6K8ZOWoIs"
 video_id: "EW6K8ZOWoIs"
 description: "(04:13) The story of how Ayo used Quora for discoverability"
-summary: "Lenny talks with Ayo Omojola about frameworks for product differentiation, team building, and thinking from first principles, including product design, consumer products, and team leadership."
+summary: "A deep dive into Frameworks for product differentiation, team building, and thinking from first principles, covering product design, consumer products, and team leadership."
 tags: ["design", "b2c", "leadership", "podcast", "startups", "strategy"]
 word_count: 10202
 ---

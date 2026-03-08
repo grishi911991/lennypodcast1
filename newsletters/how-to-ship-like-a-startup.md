@@ -3,7 +3,7 @@ title: "How to ship like a startup"
 subtitle: "Seven lessons from the story of Figma Slides"
 date: "2025-03-25"
 type: "newsletter"
-summary: "A practical guide to shipping like a startup, with takeaways on 1. Replace your PRDs with prototypes, Create a prototyping culture, and Align in lo-fi."
+summary: "A deep dive into Seven lessons from the story of Figma Slides, covering 1. Replace your PRDs with prototypes, Create a prototyping culture, and Align in lo-fi."
 tags: ["design", "leadership", "go-to-market", "startups", "newsletter", "strategy"]
 word_count: 2945
 ---

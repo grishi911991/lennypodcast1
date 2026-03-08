@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=furNg4njlsg"
 video_id: "furNg4njlsg"
 description: "Varun Parmar is the Chief Product Officer of Miro and has over two decades of experience in the tech industry. Prior to joining Miro, Varun held executive positions as Chief Product Officer at Box and Syncplicity (acquired by Dell EMC) and spent six years in product management at Adobe. He also co-founded Doculus, which was later acquired by Box. In today’s episode, we discuss:"
-summary: "Lenny talks with Varun Parmar about an inside look at how Miro builds product: Lessons on outmaneuvering competitors, team structure, product quality, and moving fast, including product design, team leadership, and strategic decision-making."
+summary: "A deep dive into An inside look at how Miro builds product: Lessons on outmaneuvering competitors, team structure, product quality, and moving fast, covering product design, team leadership, and strategic decision-making."
 tags: ["design", "leadership", "strategy", "engineering", "b2c", "organization"]
 word_count: 15659
 ---

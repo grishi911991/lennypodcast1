@@ -3,7 +3,7 @@ title: "A year free of PostHog ($16,500 value): The all-in-one analytics, experi
 subtitle: "A deal you won’t find anywhere else—bringing the total value of the Product Pass to over $25,000"
 date: "2025-12-02"
 type: "newsletter"
-summary: "An exploration of a year free of PostHog ($16,500 value): The all-in-one analytics, experimentation, feature flag, surveys, session replay, error tracking, data warehouse, LLM analytics platform, with takeaways on practical product lessons, product design, and measurement and analysis."
+summary: "A deep dive into A deal you won’t find anywhere else—bringing the total value of the Product Pass to over $25,000, covering practical product lessons, product design, and measurement and analysis."
 tags: ["newsletter", "design", "analytics", "startups", "b2b", "career"]
 word_count: 845
 ---

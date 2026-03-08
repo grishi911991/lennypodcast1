@@ -3,7 +3,7 @@ title: "How Gong builds product"
 subtitle: "Co-founder and chief product officer Eilon Reshef on autonomy, OKRs, design partners, prioritizing, interviewing, and more"
 date: "2024-01-23"
 type: "newsletter"
-summary: "An exploration of how Gong builds product, with takeaways on 3. How do your product/design review meetings work?, 4. Do you use OKRs in some form?, and 6. How many PMs are there at Gong?."
+summary: "A deep dive into Co-founder and chief product officer Eilon Reshef on autonomy, OKRs, design partners, prioritizing, interviewing, and more, covering 3. How do your product/design review meetings work?, 4. Do you use OKRs in some form?, and 6. How many PMs are there at Gong?."
 tags: ["design", "leadership", "b2b", "organization", "newsletter", "analytics"]
 word_count: 4659
 ---

@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=UmirRfy-gzA"
 video_id: "UmirRfy-gzA"
 description: "(03:47) The huge branding decision that Claire made on day one at Figma"
-summary: "Lenny talks with Claire Butler about an inside look at Figma’s unique GTM motion, including product design, go-to-market execution, and strategic decision-making."
+summary: "A deep dive into An inside look at Figma’s unique GTM motion, covering product design, go-to-market execution, and strategic decision-making."
 tags: ["design", "go-to-market", "strategy", "b2c", "growth", "startups"]
 word_count: 19921
 ---

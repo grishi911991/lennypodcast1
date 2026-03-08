@@ -2,7 +2,7 @@
 title: "This Week #7: Effectively communicating about a failure to execs, managing founder expectations, and hiring a Director of PM"
 date: "2019-10-29"
 type: "newsletter"
-summary: "An exploration of this Week #7: Effectively communicating about a failure to execs, managing founder expectations, and hiring a Director of PM, with takeaways on Inspirations for the week ahead, team leadership, and career development."
+summary: "A deep dive into Effectively communicating about a failure to execs, managing founder expectations, and hiring a Director of PM, covering Inspirations for the week ahead, team leadership, and career development."
 tags: ["leadership", "career", "startups", "strategy", "design", "newsletter"]
 word_count: 2347
 ---

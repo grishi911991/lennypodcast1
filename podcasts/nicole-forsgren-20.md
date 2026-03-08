@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=SWcDfPVTizQ"
 video_id: "SWcDfPVTizQ"
 description: "Nicole Forsgren created the most widely used frameworks for measuring developer productivity—DORA and SPACE. She wrote the foundational book Accelerate and is about to release her newest book, Frictionless , a practical guide for helping teams move faster in the AI era. She’s currently Senior Director of Developer Intelligence at Google."
-summary: "Lenny talks with Nicole Forsgren 2.0 about how to measure AI developer productivity in 2025, including engineering tradeoffs, AI product work, and product design."
+summary: "A practical guide to measure AI developer productivity in 2025, covering engineering tradeoffs, AI product work, and product design."
 tags: ["engineering", "ai", "design", "leadership", "analytics", "newsletter"]
 word_count: 12817
 ---

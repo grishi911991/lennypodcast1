@@ -2,7 +2,7 @@
 title: "Startup PM vs. big company PM"
 date: "2020-11-10"
 type: "newsletter"
-summary: "An exploration of startup PM vs. big company PM, with takeaways on 🔥 Job opportunities, 🧠 Inspiration for the week ahead, and team leadership."
+summary: "A deep dive into Startup PM vs. big company PM, covering 🔥 Job opportunities, 🧠 Inspiration for the week ahead, and team leadership."
 tags: ["leadership", "product-management", "design", "growth", "engineering", "strategy"]
 word_count: 1508
 ---

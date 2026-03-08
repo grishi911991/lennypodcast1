@@ -2,7 +2,7 @@
 title: "Using your working time well - Issue 22"
 date: "2020-04-21"
 type: "newsletter"
-summary: "An exploration of using your working time well - Issue 22, with takeaways on 4. Prioritize and communicate, 5. Be prepared, and Inspiration for the week ahead 🧠."
+summary: "A deep dive into Using your working time well - Issue 22, covering 4. Prioritize and communicate, 5. Be prepared, and Inspiration for the week ahead 🧠."
 tags: ["leadership", "newsletter", "product-management", "design", "career", "growth"]
 word_count: 1758
 ---

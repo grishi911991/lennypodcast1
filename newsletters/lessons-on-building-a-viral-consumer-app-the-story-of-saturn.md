@@ -3,7 +3,7 @@ title: "Lessons on building a viral consumer app: The story of Saturn"
 subtitle: "How single-player utility, hyper-personalization, doing things unscalably, and thinking long-term helped us bootstrap a brand-new social network"
 date: "2023-12-05"
 type: "newsletter"
-summary: "An exploration of lessons on building a viral consumer app: The story of Saturn, with takeaways on 5. Play the long game, 👀 Hiring? Or looking for a new job?, and product design."
+summary: "A deep dive into How single-player utility, hyper-personalization, doing things unscalably, and thinking long-term helped us bootstrap a brand-new social network, covering 5. Play the long game, 👀 Hiring? Or looking for a new job?, and product design."
 tags: ["design", "b2c", "go-to-market", "growth", "startups", "strategy"]
 word_count: 4146
 ---

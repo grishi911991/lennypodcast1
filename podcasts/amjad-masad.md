@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Bp_h674oIhw"
 video_id: "Bp_h674oIhw"
 description: "Amjad Masad is the co-founder and CEO of Replit, a browser-based coding environment that allows anyone to write and deploy code. Replit has 34 million users globally and is one of the fastest-growing developer communities in the world. Prior to Replit, Amjad worked at Facebook, where he led the JavaScript infrastructure team and contributed to popular open-source developer tools. Additionally, he played a key role as a founding engineer at the online coding school Codecademy. In our conversation"
-summary: "Lenny talks with Amjad Masad about behind the product: Replit, including product design, AI product work, and engineering tradeoffs."
+summary: "A deep dive into Behind the product: Replit, covering product design, AI product work, and engineering tradeoffs."
 tags: ["design", "ai", "engineering", "leadership", "product-management", "startups"]
 word_count: 10137
 ---

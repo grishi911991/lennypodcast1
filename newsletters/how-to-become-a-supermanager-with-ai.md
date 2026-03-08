@@ -3,7 +3,7 @@ title: "How to become a supermanager with AI"
 subtitle: "AI is ushering in an era of “super ICs.” What about managers?"
 date: "2024-11-19"
 type: "newsletter"
-summary: "A practical guide to becoming a supermanager with AI, with takeaways on Strategy 1: Level up your team’s writing skills, Strategy 2: Turn your team into debate champions, and Strategy 3: Help your team master synthesis skills."
+summary: "A deep dive into AI is ushering in an era of “super ICs.” What about managers?, covering Strategy 1: Level up your team’s writing skills, Strategy 2: Turn your team into debate champions, and Strategy 3: Help your team master synthesis skills."
 tags: ["leadership", "ai", "design", "product-management", "strategy", "newsletter"]
 word_count: 3836
 ---

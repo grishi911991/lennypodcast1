@@ -3,7 +3,7 @@ title: "How to communicate tradeoffs so leaders will listen"
 subtitle: "Tactical tips for teeing up critical decisions without pissing leaders off"
 date: "2024-09-10"
 type: "newsletter"
-summary: "A practical guide to communicate tradeoffs so leaders will listen, with takeaways on How to frame tradeoffs effectively, 1. Repetition doesn’t spoil the prayer, and 3. Company first, team second."
+summary: "A deep dive into Tactical tips for teeing up critical decisions without pissing leaders off, covering How to frame tradeoffs effectively, 1. Repetition doesn’t spoil the prayer, and 3. Company first, team second."
 tags: ["leadership", "product-management", "newsletter", "design", "strategy", "organization"]
 word_count: 4848
 ---

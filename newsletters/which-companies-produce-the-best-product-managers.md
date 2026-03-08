@@ -3,7 +3,7 @@ title: "Which companies produce the best product managers"
 subtitle: "Part two in my exploration of the companies that find and develop the best PMs"
 date: "2025-03-18"
 type: "newsletter"
-summary: "An exploration of which companies produce the best product managers, with takeaways on In this post, we’ll look at:, Which companies accelerate PM careers most?, and Which companies create the most product leaders?."
+summary: "A deep dive into Part two in my exploration of the companies that find and develop the best PMs, covering In this post, we’ll look at:, Which companies accelerate PM careers most?, and Which companies create the most product leaders?."
 tags: ["design", "startups", "career", "product-management", "leadership", "newsletter"]
 word_count: 1725
 ---

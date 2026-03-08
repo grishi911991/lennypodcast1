@@ -3,7 +3,7 @@ title: "What's in your software stack — Product, Design, Analytics, DS, Resear
 subtitle: "Issue 68"
 date: "2021-03-09"
 type: "newsletter"
-summary: "An exploration of what's in your software stack — Product, Design, Analytics, DS, Research, and more, with takeaways on [What’s in your analytics stack?](https://twitter.com/lennysan/status/1331381900343083008), [What’s in your product management stack?](https://twitter.com/lennysan/status/1334535368457166853), and [Wh"
+summary: "A deep dive into What's in your software stack — Product, Design, Analytics, DS, Research, and more, covering [What’s in your analytics stack?](https://twitter.com/lennysan/status/1331381900343083008), [What’s in your product management stack?](https://twitter.com/lennysan/status/1334535368457166853), and [What’s in yo"
 tags: ["design", "engineering", "analytics", "career", "leadership", "newsletter"]
 word_count: 1211
 ---

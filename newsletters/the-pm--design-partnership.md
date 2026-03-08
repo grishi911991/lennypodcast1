@@ -3,7 +3,7 @@ title: "The PM 🤝 Design Partnership"
 subtitle: "Five tips for PMs working with designers — guest post by Katie Dill"
 date: "2021-03-23"
 type: "newsletter"
-summary: "An exploration of the PM 🤝 Design Partnership, with takeaways on Tip #1: Trust the designer’s expertise, Tip #2: Be the conductor, and Tip #3: Include designers early."
+summary: "A deep dive into Five tips for PMs working with designers — guest post by Katie Dill, covering Tip #1: Trust the designer’s expertise, Tip #2: Be the conductor, and Tip #3: Include designers early."
 tags: ["design", "leadership", "strategy", "product-management", "newsletter", "organization"]
 word_count: 2939
 ---

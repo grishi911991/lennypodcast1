@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=4avaVEAa64Y"
 video_id: "4avaVEAa64Y"
 description: "Adriel Frederick is VP of Product Management at Reddit X, where he helps incubate and scale new products. He is a former Product Lead at Facebook (where he was the first black PM), as well as a former PM and Director of Product at Lyft. In today’s episode we focus on what it takes to become a better product leader. Adriel shares anecdotes from his time at Lyft and Facebook, insights about how to lead through tough times, why there isn’t an algorithmic solution to everything, why R&D teams need t"
-summary: "Lenny talks with Adriel Frederick about humanizing product development, including team leadership, product design, and growth systems."
+summary: "A deep dive into Humanizing product development, covering team leadership, product design, and growth systems."
 tags: ["leadership", "design", "growth", "product-management", "strategy", "podcast"]
 word_count: 13713
 ---

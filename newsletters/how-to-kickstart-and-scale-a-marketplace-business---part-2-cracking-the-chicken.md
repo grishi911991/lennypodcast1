@@ -3,7 +3,7 @@ title: "How to Kickstart and Scale a Marketplace Business – Part 2: Cracking t
 subtitle: "Rare insights from 17 of today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more"
 date: "2019-11-22"
 type: "newsletter"
-summary: "A practical guide to kickstart and Scale a Marketplace Business – Part 2: Cracking the Chicken-and-Egg Problem 🐣 - Supply vs. Demand, with takeaways on strategic decision-making, product design, and practical product lessons."
+summary: "A deep dive into Rare insights from 17 of today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more, covering strategic decision-making, product design, and practical product lessons."
 tags: ["strategy", "design", "newsletter", "growth", "b2c", "career"]
 word_count: 1234
 ---

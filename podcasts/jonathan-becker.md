@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=mmxTeS0AVMo"
 video_id: "mmxTeS0AVMo"
 description: "Jonathan Becker is the founder and president of Thrive Digital, where he and his team have deployed more than $3.5 billion in paid acquisition budgets for companies like Uber, Asana, Square, Tempur-Pedic, and MasterClass. He spent the first part of his career mastering SEO and is a world expert in DTC, lead generation, demand generation, and user acquisition. In today’s episode, we discuss:"
-summary: "Lenny talks with Jonathan Becker about mastering paid growth, including strategic decision-making, growth systems, and product design."
+summary: "A deep dive into Mastering paid growth, covering strategic decision-making, growth systems, and product design."
 tags: ["strategy", "growth", "design", "ai", "b2c", "engineering"]
 word_count: 15931
 ---

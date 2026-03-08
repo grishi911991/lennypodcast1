@@ -7,7 +7,7 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=vnW3zIkrOvY"
 video_id: "vnW3zIkrOvY"
 description: "Raaz Herzberg is the chief marketing officer and VP of product strategy at Wiz. Wiz hit $100 million ARR within 18 months (the fastest growth in startup history) and, five years in, is generating over $500 million ARR. It also serves over 45% of the Fortune 100. Raaz was one of the first five employees at Wiz, joining as the first product manager, and helped the team pivot to what may be the most intense PMF in history. Before Wiz, Raaz led security products at Microsoft, including Azure Sentine"
-summary: "Lenny talks with Raaz Herzberg about building Wiz: the fastest-growing startup in history, including product design, team leadership, and strategic decision-making."
+summary: "A deep dive into the fastest-growing startup in history, covering product design, team leadership, and strategic decision-making."
 tags: ["design", "leadership", "strategy", "startups", "product-management", "b2b"]
 word_count: 12260
 ---

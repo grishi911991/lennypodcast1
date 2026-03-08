@@ -3,7 +3,7 @@ title: "Hiring your early team"
 subtitle: "Part six of my seven-part series on kickstarting and scaling a B2B business"
 date: "2023-10-03"
 type: "newsletter"
-summary: "An exploration of hiring your early team, with takeaways on 1. Who to hire, Who to hire as employee #1, and The first three hires."
+summary: "A deep dive into Part six of my seven-part series on kickstarting and scaling a B2B business, covering 1. Who to hire, Who to hire as employee #1, and The first three hires."
 tags: ["startups", "design", "leadership", "engineering", "b2b", "career"]
 word_count: 7652
 ---

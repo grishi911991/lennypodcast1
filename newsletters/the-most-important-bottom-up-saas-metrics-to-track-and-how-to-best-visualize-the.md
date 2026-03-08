@@ -3,7 +3,7 @@ title: "The most important bottom-up SaaS metrics to track (and how to best visu
 subtitle: "Metrics to focus on, what tools to use, and how to best visualize and share these metrics"
 date: "2020-10-20"
 type: "newsletter"
-summary: "An exploration of the most important bottom-up SaaS metrics to track (and how to best visualize them), with takeaways on 1. Retention, 2. Virality within an organization, and 3. Top-of-funnel growth."
+summary: "A deep dive into Metrics to focus on, what tools to use, and how to best visualize and share these metrics, covering 1. Retention, 2. Virality within an organization, and 3. Top-of-funnel growth."
 tags: ["growth", "analytics", "pricing", "b2b", "startups", "design"]
 word_count: 877
 ---

@@ -3,7 +3,7 @@ title: "The Minto Pyramid Principle and the SCR Framework"
 subtitle: "Issue 71"
 date: "2021-03-30"
 type: "newsletter"
-summary: "An exploration of the Minto Pyramid Principle and the SCR Framework, with takeaways on Before Minto, After Minto, and Using this framework in your work."
+summary: "A deep dive into The Minto Pyramid Principle and the SCR Framework, covering Before Minto, After Minto, and Using this framework in your work."
 tags: ["leadership", "design", "strategy", "growth", "career", "b2b"]
 word_count: 2314
 ---

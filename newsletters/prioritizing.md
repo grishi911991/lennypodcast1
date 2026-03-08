@@ -3,7 +3,7 @@ title: "Prioritizing"
 subtitle: "Tips for prioritizing your roadmap"
 date: "2021-07-27"
 type: "newsletter"
-summary: "An exploration of prioritizing, with takeaways on A few templates to help you get started:, How do I estimate Impact and Cost?, and What about [RICE](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/)?."
+summary: "A deep dive into Prioritizing, covering A few templates to help you get started:, How do I estimate Impact and Cost?, and What about [RICE](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/)?."
 tags: ["product-management", "strategy", "leadership", "design", "newsletter", "analytics"]
 word_count: 1991
 ---
