@@ -1,3 +1,9 @@
 # Dataset Releases
 
+## 2026-03-08 21:29 UTC
+- Source commit: `26d6467`
+- Full archive: 356 newsletter posts and 308 podcast transcripts
+- Updated in this release: 0 newsletters, 0 podcasts, 1 metadata files
+- Refreshed artifacts: paid ZIP, starter ZIP, public starter repo
+- Workflow run: https://github.com/lennysan/lennys-newsletterpodcastdata-all/actions/runs/22830287394
 Automated dataset releases are recorded here after the full archive repo updates. Each entry corresponds to the workflow in `.github/workflows/publish-public-starter.yml`, which rebuilds the ZIP bundles, refreshes the public starter repo, uploads the latest artifacts to Railway Storage, and logs the result here.
