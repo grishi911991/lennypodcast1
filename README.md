@@ -72,9 +72,9 @@ word_count: 2144
 
 This archive is for paid subscribers only. See `LICENSE.md` for the full license.
 
-## Public starter publishing
+## Dataset release workflow
 
-The public starter repo is refreshed from this archive via:
+The public starter repo, paid ZIP, and starter ZIP are all released from this archive via:
 
 - `.github/workflows/publish-public-starter.yml`
 
@@ -84,8 +84,19 @@ That workflow checks out:
 - `lennys-newsletterpodcastdata-tools`
 - `lennys-newsletterpodcastdata`
 
-Required repo secret in `lennys-newsletterpodcastdata-all`:
+It performs four release actions:
+
+- builds the paid and starter ZIP bundles
+- uploads both ZIPs to Railway Storage
+- refreshes and pushes the public starter repo snapshot
+- records the release in `RELEASES.md`
+
+Required repo secrets in `lennys-newsletterpodcastdata-all`:
 
 - `STARTER_REPO_PUSH_TOKEN`
   - read access to `lennys-newsletterpodcastdata-tools`
   - write access to `lennys-newsletterpodcastdata`
+- `ZIP_BUCKET_ENDPOINT`
+- `ZIP_BUCKET_NAME`
+- `ZIP_BUCKET_ACCESS_KEY_ID`
+- `ZIP_BUCKET_SECRET_ACCESS_KEY`
