@@ -2,7 +2,10 @@
 title: "The Power of Performance Reviews: Use This System to Become a Better Manager 🤝"
 subtitle: "You owe your reports a better performance review"
 date: "2019-07-18"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of the Power of Performance Reviews: Use This System to Become a Better Manager 🤝, with takeaways on FOLLOW THIS THREE-STEP PERFORMANCE REVIEW SYSTEM, STEP 1: PREPARE, PREPARE, PREPARE, and team leadership."
+tags: ["leadership", "career", "engineering", "newsletter"]
+word_count: 1282
 ---
 
 Ever since my [first piece of writing](https://lenny.substack.com/p/what-seven-years-at-airbnb-taught) after leaving Airbnb, I’ve been wanting to do a deep dive into performance reviews. IMHO, they are the secret weapon of the best managers. **Done well, they improve performance, align expectations and accelerate your report's career. Done poorly, they accelerate their departure.** I’ve been fortunate to have amazing managers, like [Vlad](https://www.linkedin.com/in/vladimirloktev/), who showed me how powerful performance reviews can be, and so when the First Round Review reached out about doing a guest post, this felt like the perfect opportunity to share these learnings. Below is an excerpt from [the full article](https://firstround.com/review/the-power-of-performance-reviews-use-this-system-to-become-a-better-manager/) — enjoy!

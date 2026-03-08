@@ -1,10 +1,10 @@
 ---
-title: "Lenny's Newsletter and Podcast Content"
+title: "Lenny's Data Full Archive"
 ---
 
-# Lenny's Newsletter and Podcast Content
+# Lenny's Data Full Archive
 
-This repo is the generated archive only.
+This repo is the private full archive for paid subscribers.
 
 It should contain:
 - `index.json`
@@ -23,6 +23,7 @@ It should not contain:
 
 - `lennys-newsletterpodcastdata-tools`: archive generation, enrichment, ZIP packaging, MCP server
 - `lennys-newsletterpodcastdata-access`: subscriber access app
+- `lennys-newsletterpodcastdata`: public starter sample repo
 
 ## Contents
 

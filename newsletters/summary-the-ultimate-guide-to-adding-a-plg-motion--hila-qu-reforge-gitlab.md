@@ -1,7 +1,10 @@
 ---
 title: "Summary: The ultimate guide to adding a PLG motion | Hila Qu (Reforge, GitLab)"
 date: "2024-08-12"
-type: newsletter
+type: "newsletter"
+summary: "A guide to summary: The ultimate guide to adding a PLG motion | Hila Qu (Reforge, GitLab), with takeaways on [Why companies should have PLG and sales ▶️](https://www.youtube.com/watch?v=7l1fIxk7SnA&t=312s), [Common pitfalls in adding a PLG motion ▶️](https://www.youtube.com/watch?v=7l1fIxk7SnA&t=684s), and [The spectru"
+tags: ["growth", "b2b", "design", "leadership", "strategy", "pricing"]
+word_count: 4204
 ---
 
 Hila Qu is an Executive in Residence (EIR) at [Reforge](https://www.notion.so/WIP-The-ultimate-guide-to-adding-a-PLG-motion-Hila-Qu-Reforge-GitLab-311e0176f8d341ae80bdfe9e340eb7ed?pvs=21) as well as a renowned growth advisor, angel investor, and published [author](https://hilaqu.medium.com/) (her book about growth was named one of the top 10 business books of 2018 in China). Previously, she served as the Director of Growth at [GitLab](https://www.notion.so/WIP-The-ultimate-guide-to-adding-a-PLG-motion-Hila-Qu-Reforge-GitLab-311e0176f8d341ae80bdfe9e340eb7ed?pvs=21), where she implemented and scaled their PLG motion, and VP of Growth at Acorns, scaling them from 1 million to 5 million users.

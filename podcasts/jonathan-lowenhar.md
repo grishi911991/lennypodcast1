@@ -1,12 +1,15 @@
 ---
 title: "How a great founder becomes a great CEO | Jonathan Lowenhar (co-founder of Enjoy The Work)"
-guest: "Jonathan Lowenhar"
 publish_date: "2024-12-05"
-type: podcast
+type: "podcast"
+guest: "Jonathan Lowenhar"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=s0jn7eE33nk"
 video_id: "s0jn7eE33nk"
 description: "Jonathan Lowenhar is the co-founder of Enjoy The Work, an executive coaching firm that helps founders become great CEOs. Over the past decade, Enjoy The Work has supported over 165 founders on their journey to becoming better leaders. In our conversation, we discuss:"
+summary: "Lenny talks with Jonathan Lowenhar about how a great founder becomes a great CEO, including startup building, product design, and team leadership."
+tags: ["startups", "design", "leadership", "strategy", "engineering", "go-to-market"]
+word_count: 16945
 ---
 
 **Lenny Rachitsky** (00:00:00):

@@ -1,10 +1,13 @@
 ---
 title: "The art of building legendary brands | Arielle Jackson (Google, Square, Marketer in Residence at First Round Capital)"
-guest: "Arielle Jackson"
 publish_date: "2022-08-18"
-type: podcast
+type: "podcast"
+guest: "Arielle Jackson"
 channel: "Lenny's Podcast"
 description: "What makes a great brand? After working at Google and Square, Arielle Jackson has spent the past eight years consulting startups on how to create powerful messaging that works. In this jam-packed episode, she shares how to pick a winning name for your company, create a brand purpose that excites your team and customers, and position your company and its products for success. You don’t want to miss this one!"
+summary: "Lenny talks with Arielle Jackson about the art of building legendary brands, including strategic decision-making, startup building, and go-to-market execution."
+tags: ["strategy", "startups", "go-to-market", "design", "leadership", "career"]
+word_count: 15938
 ---
 
 **Arielle Jackson** (00:00:00):

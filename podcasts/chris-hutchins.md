@@ -1,12 +1,15 @@
 ---
 title: "Launching and growing a podcast | Chris Hutchins (All the Hacks, Wealthfront, Google)"
-guest: "Chris Hutchins"
 publish_date: "2022-12-18"
-type: podcast
+type: "podcast"
+guest: "Chris Hutchins"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=kc1XhB4k0Eg"
 video_id: "kc1XhB4k0Eg"
 description: "(09:25) Why storytelling and communication are every bit as important as the product"
+summary: "Lenny talks with Chris Hutchins about launching and growing a podcast, including product design, startup building, and strategic decision-making."
+tags: ["design", "startups", "strategy", "product-management", "b2b", "podcast"]
+word_count: 16642
 ---
 
 **Chris Hutchins** (00:00:00):

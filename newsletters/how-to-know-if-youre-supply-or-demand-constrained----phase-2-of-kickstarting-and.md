@@ -2,7 +2,10 @@
 title: "How To Know If You're Supply or Demand Constrained 🤹‍♂️ - Phase 2 of Kickstarting and Scaling a Marketplace Business"
 subtitle: "Insights from today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more"
 date: "2019-12-10"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to know If You're Supply or Demand Constrained 🤹‍♂️ - Phase 2 of Kickstarting and Scaling a Marketplace Business, with takeaways on Phase 2: Scale your marketplace 📈, Very few companies are always demand-constrained, and strategic decision-making."
+tags: ["strategy", "newsletter", "growth", "design", "startups", "go-to-market"]
+word_count: 2077
 ---
 
 > **“Lyft was always supply constrained. It was obvious to everyone.** You open up the app on a Friday night and there were no cars available. Instead, you got a Lyft message saying sorry, try again later. We eventually ended up having to build a waitlist for supply to catch up to demand.

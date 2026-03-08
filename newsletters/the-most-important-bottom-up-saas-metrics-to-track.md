@@ -1,7 +1,10 @@
 ---
 title: "The most important bottom-up SaaS metrics to track"
 date: "2020-10-20"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of the most important bottom-up SaaS metrics to track, with takeaways on 1. Retention, 2. Virality within an organization, and 3. Top-of-funnel growth."
+tags: ["growth", "analytics", "b2b", "startups", "pricing", "design"]
+word_count: 1500
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice 🤜🤛*

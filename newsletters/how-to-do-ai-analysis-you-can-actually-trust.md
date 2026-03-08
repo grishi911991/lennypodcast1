@@ -2,7 +2,10 @@
 title: "How to do AI analysis you can actually trust"
 subtitle: "Four prompting techniques to prevent AI’s most common mistakes"
 date: "2026-02-17"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to doing AI analysis you can actually trust, with takeaways on Why AI struggles with customer research data, What each LLM is best used for, and Failure mode #1: Invented evidence."
+tags: ["ai", "career", "design", "leadership", "b2b", "engineering"]
+word_count: 5662
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I answer reader questions about building product, driving growth, and accelerating your career. For more: [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [How I AI](https://www.youtube.com/@howiaipodcast) | My favorite [AI/PM courses](https://maven.com/lenny), [public speaking course](https://ultraspeaking.com/lennyslist?via=lenny), and [interview prep copilot](https://www.benerez.com/copilot/lenny)*

@@ -1,12 +1,15 @@
 ---
 title: "Improve strategy, influence, and decision-making by understanding your brain | Evan LaPointe (founder of CORE Sciences)"
-guest: "Evan LaPointe"
 publish_date: "2024-08-11"
-type: podcast
+type: "podcast"
+guest: "Evan LaPointe"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=GECtyEj9UPA"
 video_id: "GECtyEj9UPA"
 description: "Evan LaPointe is the founder of CORE Sciences, which teaches companies and individuals how our brains work and how that translates to improved collaboration, better products, faster decision-making, and more growth. Previously, Evan was the co-founder of Satellite, the fourth-largest analytics product on the internet today (it mostly runs behind the scenes, and pretty much everyone listening will have used it today without knowing it), which was acquired by Adobe, where he later ran product stra"
+summary: "Lenny talks with Evan LaPointe about improve strategy, influence, and decision-making by understanding your brain, including product design, team leadership, and measurement and analysis."
+tags: ["design", "leadership", "analytics", "startups", "podcast", "growth"]
+word_count: 23725
 ---
 
 **Evan LaPointe** (00:00:00):

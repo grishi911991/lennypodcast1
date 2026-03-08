@@ -2,7 +2,10 @@
 title: "How Notion builds product"
 subtitle: "Chief Product and Technology Officer Michael Manapat on Notion’s evolving internal processes, product reviews, planning cadences, and increasing shift to synchronous communication"
 date: "2023-05-30"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of how Notion builds product, with takeaways on 2. How many PMs do you have?, 3. Do you use OKRs in some form?, and 4. How do your product/design review meetings work?."
+tags: ["leadership", "design", "organization", "product-management", "newsletter", "engineering"]
+word_count: 4383
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

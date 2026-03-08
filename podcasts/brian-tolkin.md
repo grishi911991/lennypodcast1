@@ -1,12 +1,15 @@
 ---
 title: "Lessons from scaling Uber and Opendoor | Brian Tolkin (Head of Product at Opendoor, ex-Uber)"
-guest: "Brian Tolkin"
 publish_date: "2024-08-04"
-type: podcast
+type: "podcast"
+guest: "Brian Tolkin"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=sRukk520Fds"
 video_id: "sRukk520Fds"
 description: "Brian Tolkin is the Head of Product at Opendoor. Previously, he was one of the early employees at Uber, where he was instrumental in launching and growing UberPool, UberHop, and UberExpress and started one of the first product operations teams in tech. In our conversation, we dive into:"
+summary: "Lenny talks with Brian Tolkin about lessons from scaling Uber and Opendoor, including product design, team leadership, and go-to-market execution."
+tags: ["design", "leadership", "go-to-market", "product-management", "strategy", "pricing"]
+word_count: 13067
 ---
 
 **Lenny Rachitsky** (00:00:00):

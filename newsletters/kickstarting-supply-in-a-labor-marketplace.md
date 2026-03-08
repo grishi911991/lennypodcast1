@@ -2,7 +2,10 @@
 title: "Kickstarting supply in a labor marketplace"
 subtitle: "Growth lessons from over a dozen of today's fastest-growing labor marketplaces"
 date: "2021-07-13"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of kickstarting supply in a labor marketplace, with takeaways on How to kickstarting supply in a labor marketplace, 1. Job boards, and 2. Targeted direct outreach."
+tags: ["strategy", "design", "career", "growth", "b2c", "newsletter"]
+word_count: 2699
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to this month’s*✨ ***free edition*** ✨ *of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*

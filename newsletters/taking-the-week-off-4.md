@@ -2,7 +2,10 @@
 title: "Taking the week off"
 subtitle: "Back next week!"
 date: "2024-07-16"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of taking the week off, with takeaways on consumer products, operator lessons, and startup building."
+tags: ["b2c", "podcast", "startups", "design", "newsletter"]
+word_count: 218
 ---
 
 I’m taking this week off to be fully present on my trip to Wimbledon with my dad. I told my dad a decade ago that I’d take him to all of the Grand Slams of tennis, and with this trip, we’ve done them all.

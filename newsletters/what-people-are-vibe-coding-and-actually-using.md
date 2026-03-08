@@ -2,7 +2,10 @@
 title: "What people are vibe coding (and actually using)"
 subtitle: "50+ useful/fun/clever examples of what non-technical people are building—to inspire your own vibe-coding journey"
 date: "2025-07-08"
-type: newsletter
+type: "newsletter"
+summary: "An overview of what people are vibe coding (and actually using), with takeaways on Some high-level takeaways from the stories you shared:, Health, wellness, and style, and Carb counter, by [Morgan Brown](https://www.linkedin.com/in/morganb/) using Replit."
+tags: ["design", "ai", "engineering", "newsletter", "b2c", "career"]
+word_count: 4489
 ---
 
 *👋 Welcome to a **🔒 subscriber-only edition 🔒** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***

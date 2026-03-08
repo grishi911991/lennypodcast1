@@ -2,7 +2,10 @@
 title: "Startup to exit: Lessons from a first-time founder"
 subtitle: "Why VC funding is a drug, when building in stealth is a mistake, what to do when you lose conviction, how to approach selling your company, and more"
 date: "2022-11-22"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of startup to exit: Lessons from a first-time founder, with takeaways on 1. Don’t found a startup. Find a problem, 2. VC funding is my drug, and 3. In public we trust."
+tags: ["startups", "design", "strategy", "leadership", "newsletter", "growth"]
+word_count: 5855
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*

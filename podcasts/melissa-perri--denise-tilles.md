@@ -1,10 +1,13 @@
 ---
 title: "How to create a winning product strategy | Melissa Perri"
-guest: "Melissa Perri + Denise Tilles"
 publish_date: "2022-07-28"
-type: podcast
+type: "podcast"
+guest: "Melissa Perri + Denise Tilles"
 channel: "Lenny's Podcast"
 description: "Every company wants to develop a winning strategy—but what are signs your strategy isn’t working, and how do you change course? Melissa Perri has worked trained PMs and product leaders at nearly all the Fortune 100 companies, and in this conversation shares how to reset a struggling strategy, align your team, and build winning strategy. Join us."
+summary: "Lenny talks with Melissa Perri + Denise Tilles about how to create a winning product strategy, including product strategy and execution, team leadership, and product design."
+tags: ["product-management", "leadership", "design", "strategy", "growth", "career"]
+word_count: 15884
 ---
 
 **Melissa Perri** (00:00:00):

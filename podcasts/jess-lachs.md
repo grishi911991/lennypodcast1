@@ -1,12 +1,15 @@
 ---
 title: "Building a world-class data org | Jessica Lachs (VP of Analytics and Data Science at DoorDash)"
-guest: "Jess Lachs"
 publish_date: "2024-07-14"
-type: podcast
+type: "podcast"
+guest: "Jess Lachs"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=D4PDb_C8Dww"
 video_id: "D4PDb_C8Dww"
 description: "Jessica Lachs is the global head of analytics and data science at DoorDash, where she’s built one of the largest and most respected data organizations in tech. In her more than 10 years at DoorDash, she has served as the first general manager, responsible for launching new markets; the head of business ops and analytics; and the VP of analytics and data science. Previously, Jessica founded GiftSimple, a social gifting startup, and started her career at Lehman Brothers as an investment banking an"
+summary: "Lenny talks with Jess Lachs about building a world-class data org, including team leadership, measurement and analysis, and product design."
+tags: ["leadership", "analytics", "design", "strategy", "growth", "b2b"]
+word_count: 13650
 ---
 
 **Lenny Rachitsky** (00:00:00):

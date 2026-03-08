@@ -2,7 +2,10 @@
 title: "Saying no"
 subtitle: "A three-step framework for saying no effectively"
 date: "2021-09-28"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of saying no, with takeaways on Step 1: Listen, ask questions, Step 2: Form your point of view, and Step 3: Respond constructively."
+tags: ["leadership", "design", "strategy", "newsletter", "organization", "go-to-market"]
+word_count: 3021
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice. On to this week’s question!*

@@ -2,7 +2,10 @@
 title: "Ecosystem is the next big growth channel"
 subtitle: "How to stand out in a noisy landscape by leveraging partners who already have access and trust with your target audience"
 date: "2025-11-11"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of ecosystem is the next big growth channel, with takeaways on Ecosystem is a force multiplier and differentiator, Why ecosystem works, and 1. Your ecosystem makes every channel more effective."
+tags: ["growth", "design", "b2c", "strategy", "leadership", "ai"]
+word_count: 3371
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[AI/PM courses](https://maven.com/lenny) | [Public speaking course](https://ultraspeaking.com/lennyslist?via=lenny)***

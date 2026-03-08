@@ -2,7 +2,10 @@
 title: "Beyond vibe checks: A PM’s complete guide to evals"
 subtitle: "How to master the emerging skill that can make or break an AI product"
 date: "2025-04-08"
-type: newsletter
+type: "newsletter"
+summary: "A guide to beyond vibe checks: A PM’s complete guide to evals, with takeaways on Why evals matter, What exactly are evals?, and Getting started."
+tags: ["ai", "design", "engineering", "leadership", "organization", "analytics"]
+word_count: 3527
 ---
 
 *👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***

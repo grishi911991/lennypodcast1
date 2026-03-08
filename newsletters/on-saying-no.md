@@ -2,7 +2,10 @@
 title: "On saying no"
 subtitle: "Strategies, templates, and advice on how to stay focused while still being kind"
 date: "2024-05-21"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of on saying no, with takeaways on Why you should say no more often, Deciding when and why to say yes, and General strategies for saying no."
+tags: ["design", "newsletter", "startups", "career", "podcast", "ai"]
+word_count: 3066
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more help, check out my **[PM recruiting service](https://www.lennysjobs.com/)** (helping you hire Sr. PMs and VPs of Product), **[Lennybot](https://www.lennybot.com/)** (an AI chatbot trained on my newsletter posts, podcast interviews, and more), and my **[swag store](https://lennyswag.com/)****(great gifts for your favorite PM, or yourself!).*

@@ -2,7 +2,10 @@
 title: "A guide to AI prototyping for product managers"
 subtitle: "How to turn your idea into a working prototype in minutes"
 date: "2025-01-07"
-type: newsletter
+type: "newsletter"
+summary: "A guide to a guide to AI prototyping for product managers, with takeaways on Choosing your tooling, Chatbots (ChatGPT, Claude), and Cloud development environments (Replit, Bolt, v0, Lovable)."
+tags: ["design", "ai", "engineering", "leadership", "newsletter", "product-management"]
+word_count: 4277
 ---
 
 *👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Hire your next product leader](https://www.lennysjobs.com/)** | **[My favorite Maven courses](https://maven.com/lenny)** | **[Swag](https://lennyswag.com/)***

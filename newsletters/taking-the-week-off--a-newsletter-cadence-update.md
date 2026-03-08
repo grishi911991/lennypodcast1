@@ -2,7 +2,10 @@
 title: "Taking the week off + a newsletter cadence update"
 subtitle: "Back next week!"
 date: "2025-08-26"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of taking the week off + a newsletter cadence update, with takeaways on practical product lessons, operator lessons, and measurement and analysis."
+tags: ["newsletter", "podcast", "analytics", "b2c"]
+word_count: 244
 ---
 
 I’m taking this week off to recharge ✨

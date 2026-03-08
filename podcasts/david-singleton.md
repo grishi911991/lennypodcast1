@@ -1,12 +1,15 @@
 ---
 title: "Building a culture of excellence | David Singleton (CTO of Stripe)"
-guest: "David Singleton"
 publish_date: "2023-05-04"
-type: podcast
+type: "podcast"
+guest: "David Singleton"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=F0_IKKY3HCk"
 video_id: "F0_IKKY3HCk"
-description: "David Singleton is Chief Technology Officer at Stripe, where he oversees engineering and design teams. Since joining Stripe, David has helped grow the technology org across the U.S. and developed new engineering hubs in Singapore and Dublin as well as Stripe’s fifth hub, remote engineering, across the globe. Before Stripe, he spent 11 years at Google, where he was VP of Engineering, leading product development and coordinating more than 15 different hardware partnerships. In today’s episode, we "
+description: "David Singleton is Chief Technology Officer at Stripe, where he oversees engineering and design teams. Since joining Stripe, David has helped grow the technology org across the U.S. and developed new engineering hubs in Singapore and Dublin as well as Stripe’s fifth hub, remote engineering, across the globe. Before Stripe, he spent 11 years at Google, where he was VP of Engineering, leading product development and coordinating more than 15 different hardware partnerships. In today’s episode, we"
+summary: "Lenny talks with David Singleton about building a culture of excellence, including product design, team leadership, and career development."
+tags: ["design", "leadership", "career", "engineering", "podcast", "product-management"]
+word_count: 18045
 ---
 
 **David Singleton** (00:00:00):

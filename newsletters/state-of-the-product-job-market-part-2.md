@@ -2,7 +2,10 @@
 title: "State of the product job market, part 2"
 subtitle: "Which companies are hiring PMs, what hard skills are most in demand, trends in remote work, whether there’s been a shift to senior hires, what roles AI companies are hiring for, and so much more"
 date: "2024-09-24"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of state of the product job market, part 2, with takeaways on Some of my biggest takeaways from this data, How’s the PM job market looking overall?, and Which companies are hiring PMs most?."
+tags: ["product-management", "career", "leadership", "ai", "newsletter", "strategy"]
+word_count: 2272
 ---
 
 *👋 Hey, I’m Lenny, and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***

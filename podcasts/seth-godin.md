@@ -1,12 +1,15 @@
 ---
 title: "Seth Godin's best tactics for building remarkable products, strategies, brands and more"
-guest: "Seth Godin"
 publish_date: "2024-12-08"
-type: podcast
+type: "podcast"
+guest: "Seth Godin"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=UyWTDmDjNy4"
 video_id: "UyWTDmDjNy4"
 description: "Seth Godin is a legend. He’s a marketer, teacher, entrepreneur, and author of more than 20 books, including Purple Cow , Permission Marketing , and Linchpin . He also writes one of the most popular and longest-running blogs in the world (approaching publishing 10,000 in a row !) and continues to shape how we think about marketing, brand, product, and creating lasting change in the world. In our conversation, we discuss:"
+summary: "Lenny talks with Seth Godin about seth Godin's best tactics for building remarkable products, strategies, brands and more, including product design, team leadership, and strategic decision-making."
+tags: ["design", "leadership", "strategy", "product-management", "engineering", "ai"]
+word_count: 8572
 ---
 
 Lenny Rachitsky (00:00):

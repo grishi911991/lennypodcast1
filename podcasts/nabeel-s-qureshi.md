@@ -1,12 +1,15 @@
 ---
 title: "How Palantir built the ultimate founder factory | Nabeel S. Qureshi (founder, writer, ex-Palantir)"
-guest: "Nabeel S. Qureshi"
 publish_date: "2025-05-11"
-type: podcast
+type: "podcast"
+guest: "Nabeel S. Qureshi"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=xQkSenlJvwA"
 video_id: "xQkSenlJvwA"
 description: "WorkOS —Modern identity platform for B2B SaaS, free up to 1 million MAUs"
+summary: "Lenny talks with Nabeel S. Qureshi about how Palantir built the ultimate founder factory, including product design, startup building, and team leadership."
+tags: ["design", "startups", "leadership", "product-management", "career", "ai"]
+word_count: 19826
 ---
 
 **Lenny Rachitsky** (00:00:00):

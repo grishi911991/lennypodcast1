@@ -1,12 +1,15 @@
 ---
 title: "Jason Fried challenges your thinking on fundraising, goals, growth, and more"
-guest: "Jason Fried"
 publish_date: "2023-12-17"
-type: podcast
+type: "podcast"
+guest: "Jason Fried"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=dAnF0tk0di8"
 video_id: "dAnF0tk0di8"
 description: "Jason Fried is the co-founder and CEO of 37signals, the maker of Basecamp and HEY. 37signals is a very different kind of company. With fewer than 80 employees, they have over 100,000 customers, generate tens of millions of dollars in profit each year, and have no investors, board, or any plans to ever raise money or sell the company. In our conversation, we explore a path many tech founders never consider—bootstrapping. We discuss: • Why he and his team prioritize profit above all else • The une"
+summary: "Lenny talks with Jason Fried about jason Fried challenges your thinking on fundraising, goals, growth, and more, including product design, startup building, and B2B products."
+tags: ["design", "startups", "b2b", "growth", "leadership", "analytics"]
+word_count: 22265
 ---
 
 **Jason Fried** (00:00:00):

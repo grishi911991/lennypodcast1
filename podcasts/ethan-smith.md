@@ -1,12 +1,15 @@
 ---
 title: "The ultimate guide to AEO: How to get ChatGPT to recommend your product | Ethan Smith (Graphite)"
-guest: "Ethan Smith"
 publish_date: "2025-09-14"
-type: podcast
+type: "podcast"
+guest: "Ethan Smith"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=iT7kq-R3Gjc"
 video_id: "iT7kq-R3Gjc"
 description: "Watch on YouTube • Watch on Spotify • Listen on Apple"
+summary: "Lenny talks with Ethan Smith about the ultimate guide to AEO: How to get ChatGPT to recommend your product, including AI product work, product design, and practical product lessons."
+tags: ["ai", "design", "newsletter", "go-to-market", "podcast", "startups"]
+word_count: 14213
 ---
 
 **Lenny Rachitsky** (00:00:00):

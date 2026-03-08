@@ -1,12 +1,15 @@
 ---
 title: "Thinking like a gardener not a builder, organizing teams like slime mold, the adjacent possible, and other unconventional product advice | Alex Komoroske (Stripe, Google)"
-guest: "Alex Komoroske"
 publish_date: "2024-10-03"
-type: podcast
+type: "podcast"
+guest: "Alex Komoroske"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=PoWRYBWSqpU"
 video_id: "PoWRYBWSqpU"
 description: "Alex Komoroske is a strategic leader who merges the practice, theory, and mindset necessary to tackle complex problems. He spent 13 years at Google, where he worked on Search and DoubleClick and led Chrome’s Open Web Platform. He also spearheaded Augmented Reality in Google Maps and developed toolkits to align companywide strategy from the ground up. After serving as Head of Corporate Strategy at Stripe, he is now co-founding a startup aimed at reimagining the web for the AI era. Alex created th"
+summary: "Lenny talks with Alex Komoroske about thinking like a gardener not a builder, organizing teams like slime mold, the adjacent possible, and other unconventional product advice, including product design, AI product work, and team leadership."
+tags: ["design", "ai", "leadership", "startups", "strategy", "career"]
+word_count: 18708
 ---
 
 **Alex Komoroske** (00:00:00):

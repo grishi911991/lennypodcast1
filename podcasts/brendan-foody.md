@@ -1,12 +1,15 @@
 ---
 title: "Why experts writing AI evals is creating the fastest-growing companies in history | Brendan Foody (CEO of Mercor)"
-guest: "Brendan Foody"
 publish_date: "2025-09-18"
-type: podcast
+type: "podcast"
+guest: "Brendan Foody"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=ja6fWTDPQl4"
 video_id: "ja6fWTDPQl4"
 description: "( 05:38 ) → Why we’re entering the “era of evals”: Why evaluations aren’t just technical benchmarks, but the new PRDs and even the sales collateral for AI companies"
+summary: "Lenny talks with Brendan Foody about why experts writing AI evals is creating the fastest-growing companies in history, including AI product work, product design, and strategic decision-making."
+tags: ["ai", "design", "strategy", "pricing", "career", "startups"]
+word_count: 12086
 ---
 
 **Brendan Foody** (00:00:00):

@@ -2,7 +2,10 @@
 title: "How to pass any first-round interview (even in a terrible talent market)"
 subtitle: "Learn how to get that strong yes without burning yourself out with interview prep"
 date: "2023-07-04"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to pass any first-round interview (even in a terrible talent market), with takeaways on Why employers do first-round interviews, The logistics, and How to prepare."
+tags: ["career", "design", "leadership", "newsletter", "strategy", "engineering"]
+word_count: 4936
 ---
 
 *👋 Hey, Lenny here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

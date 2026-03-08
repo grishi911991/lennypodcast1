@@ -2,7 +2,10 @@
 title: "How to get into product management"
 subtitle: "Figure out if this role is for you, how to make the move, and what skills you’ll need to build in order to be successful"
 date: "2019-06-14"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to get into product management, with takeaways on 2. Executing, getting shit done ✅, 3. Communication 🗣, and 4. Leadership through influence 🤝."
+tags: ["leadership", "product-management", "strategy", "design", "career", "startups"]
+word_count: 3841
 ---
 
 ![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ca1f772a-0fac-45d7-a303-ca0d4db7edf4_2400x1600.jpeg)

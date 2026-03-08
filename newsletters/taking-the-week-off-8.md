@@ -2,7 +2,10 @@
 title: "Taking the week off"
 subtitle: "Back next week!"
 date: "2021-12-21"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of taking the week off, with takeaways on practical product lessons, strategic decision-making, and time."
+tags: ["newsletter", "strategy"]
+word_count: 59
 ---
 
 Taking this week off to spend time with family, friends, and getting outside. Happy holidays, and see you next week 👋

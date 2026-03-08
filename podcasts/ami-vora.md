@@ -1,12 +1,15 @@
 ---
 title: "Making an impact through authenticity and curiosity | Ami Vora (CPO at Faire, ex-WhatsApp, FB, IG)"
-guest: "Ami Vora"
 publish_date: "2024-06-23"
-type: podcast
+type: "podcast"
+guest: "Ami Vora"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=6UHAop9fhNU"
 video_id: "6UHAop9fhNU"
 description: "Ami Vora is the Chief Product Officer of Faire, which connects independent retailers and brands around the world. Before Faire, Ami spent over 15 years at Meta, including as VP of Product and Design for WhatsApp (2B+ users), VP of Product for Facebook’s ads system (now $130B of annual revenue), and director at Instagram. She began her career working on developer tools at Microsoft. In our conversation, we discuss:"
+summary: "Lenny talks with Ami Vora about making an impact through authenticity and curiosity, including product design, engineering tradeoffs, and go-to-market execution."
+tags: ["design", "engineering", "go-to-market", "b2b", "career", "growth"]
+word_count: 16347
 ---
 
 **Lenny Rachitsky** (00:00:00):

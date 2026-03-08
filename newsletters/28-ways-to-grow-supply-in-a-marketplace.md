@@ -2,7 +2,10 @@
 title: "28 Ways to Grow Supply in a Marketplace 📈"
 subtitle: "What I learned about growing supply at Airbnb that you can apply to your marketplace business"
 date: "2019-06-26"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of 28 Ways to Grow Supply in a Marketplace 📈, with takeaways on Tactic #3: Offer a referrals program 👭, Tactic #4: Run direct sales ☎️, and Tactic #5: Piggy-back off of existing networks 🔌."
+tags: ["growth", "strategy", "design", "b2c", "leadership", "b2b"]
+word_count: 6544
 ---
 
 *Yesterday I was fortunate enough to be a guest contributor to [Andrew Chen’s blog](https://andrewchen.co/grow-marketplace-supply/). The response has been amazing. Below I’ve included that entire post, along with a dozen bonus examples and tips that didn’t make it into the original post. My intention is to dive deeper into some of these tactics and strategies in future posts, so if there’s anything specific that you’d like to hear more about, I’d love to know. [Tweet me](https://twitter.com/lennysan) or leave a comment below.*

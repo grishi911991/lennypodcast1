@@ -1,12 +1,15 @@
 ---
 title: "Gokul Rajaram on designing your product development process, when and how to hire your first PM, a playbook for hiring leaders, getting ahead in you career, how to get started angel investing, more"
-guest: "Gokul Rajaram"
 publish_date: "2022-06-13"
-type: podcast
+type: "podcast"
+guest: "Gokul Rajaram"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=5p0VK_-BoJI"
 video_id: "5p0VK_-BoJI"
 description: "Gokul Rajaram serves on the executive team at DoorDash, where he leads the Caviar product line. Previously he worked at Square, where he was also on the executive team and led a number of key product lines, and as a product director at Facebook, where he helped the company transition its advertising business to become mobile-first. Earlier in his career, Gokul was a product director for Google AdSense, where he helped launch the product and grow it into a substantial portion of Google’s business"
+summary: "Lenny talks with Gokul Rajaram about gokul Rajaram on designing your product development process, when and how to hire your first PM, a playbook for hiring leaders, getting ahead in you career, how to get started angel investing, more, including product design, startup building, and career development."
+tags: ["design", "startups", "career", "leadership", "product-management", "strategy"]
+word_count: 12889
 ---
 
 **Lenny** (00:00:00):

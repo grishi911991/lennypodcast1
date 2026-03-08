@@ -2,7 +2,10 @@
 title: "Announcing the Lenny & Friends Summit 🙌"
 subtitle: "A one-day in-person event for senior product leaders"
 date: "2024-07-29"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of announcing the Lenny & Friends Summit 🙌, with takeaways on growth systems, career development, and product design."
+tags: ["growth", "career", "design", "leadership", "ai", "newsletter"]
+word_count: 331
 ---
 
 I’m thrilled to announce that I’ll be hosting a very special one-day conference this fall in San Francisco, on Thursday, October 24. I’ve curated a speaker lineup of product and growth leaders who I deeply respect, and we’re aiming to have 1,000 senior product people in attendance. Want to be one of them? [Apply to attend now](https://lennyssummit.com/).

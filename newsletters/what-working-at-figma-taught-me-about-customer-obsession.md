@@ -2,7 +2,10 @@
 title: "What working at Figma taught me about customer obsession"
 subtitle: "VP of Product Sho Kuwamoto on the importance of feel, service, and staying close to customers"
 date: "2023-06-02"
-type: newsletter
+type: "newsletter"
+summary: "An overview of what working at Figma taught me about customer obsession, with takeaways on Customer support is everyone’s job, Software as a service, and The importance of feel."
+tags: ["design", "leadership", "newsletter", "b2b", "b2c", "startups"]
+word_count: 3298
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a ✨ **bonus** **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

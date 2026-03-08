@@ -1,12 +1,15 @@
 ---
 title: "Building Lovable: $10M ARR in 60 days with 15 people | Anton Osika (co-founder and CEO)"
-guest: "Anton Osika"
 publish_date: "2025-03-09"
-type: podcast
+type: "podcast"
+guest: "Anton Osika"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=DZtGxNs9AVg"
 video_id: "DZtGxNs9AVg"
 description: "Anton Osika is the co-founder and CEO of Lovable, which is building what they call “the last piece of software”—an AI-powered tool that turns descriptions into working products without requiring any coding knowledge. Since launching three months ago, Lovable hit $4 million ARR in the first four weeks and $10 million ARR in two months with a team of just 15 people, making it Europe’s fastest-growing startup ever ."
+summary: "Lenny talks with Anton Osika about building Lovable: $10M ARR in 60 days with 15 people, including product design, AI product work, and engineering tradeoffs."
+tags: ["design", "ai", "engineering", "go-to-market", "leadership", "startups"]
+word_count: 11871
 ---
 
 **Anton Osika** (00:00:00):

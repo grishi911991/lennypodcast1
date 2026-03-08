@@ -2,7 +2,10 @@
 title: "How to find the perfect name"
 subtitle: "A step-by-step playbook for naming in a noisy and AI-driven product landscape"
 date: "2025-09-02"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to finding the perfect name, with takeaways on Why names must work harder than ever, The three pillars of effective naming, and 1. Build for trust."
+tags: ["design", "leadership", "newsletter", "career", "strategy", "b2c"]
+word_count: 2090
 ---
 
 *👋 Welcome to Lenny’s Newsletter. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny)***

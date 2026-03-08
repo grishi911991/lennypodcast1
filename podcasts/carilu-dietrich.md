@@ -1,12 +1,15 @@
 ---
 title: "How to achieve hypergrowth in your business and career | Carilu Dietrich (Atlassian, Miro, Segment, 1Password)"
-guest: "Carilu Dietrich"
 publish_date: "2023-04-30"
-type: podcast
+type: "podcast"
+guest: "Carilu Dietrich"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Pm7QSWDIEUc"
 video_id: "Pm7QSWDIEUc"
 description: "Carilu Dietrich is a former CMO, most notably the Head of Marketing who took Atlassian public. These days she’s an advisor to CEOs and CMOs of hypergrowth B2B companies and has worked with companies like Miro, Segment, Bill.com, 1Password, Productboard, Sprout Social, Weights & Biases, and more. In today’s episode, we discuss:"
+summary: "Lenny talks with Carilu Dietrich about how to achieve hypergrowth in your business and career, including career development, growth systems, and team leadership."
+tags: ["career", "growth", "leadership", "design", "strategy", "pricing"]
+word_count: 11797
 ---
 
 **Carilu Dietrich** (00:00:00):

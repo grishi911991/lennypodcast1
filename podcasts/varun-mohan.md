@@ -1,12 +1,15 @@
 ---
 title: "Building a magical AI code editor used by over 1 million developers in four months: The untold story of Windsurf | Varun Mohan (co-founder and CEO)"
-guest: "Varun Mohan"
 publish_date: "2025-04-20"
-type: podcast
+type: "podcast"
+guest: "Varun Mohan"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=5Z0RCxDZdrE"
 video_id: "5Z0RCxDZdrE"
 description: "Brex —The banking solution for startups Productboard —Make products that matter Coda —The all-in-one collaborative workspace"
+summary: "Lenny talks with Varun Mohan about building a magical AI code editor used by over 1 million developers in four months: The untold story of Windsurf, including engineering tradeoffs, product design, and AI product work."
+tags: ["engineering", "design", "ai", "startups", "b2b", "pricing"]
+word_count: 15852
 ---
 
 **Varun Mohan** (00:00:00):

@@ -2,7 +2,10 @@
 title: "How to get your marketing team to drive more impact"
 subtitle: "GACCS: A framework for aligning your marketing, product, and sales teams"
 date: "2022-09-27"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to get your marketing team to drive more impact, with takeaways on How to write a GACCS, Goals: Why should I do this now?, and Audience: Who is it for?."
+tags: ["strategy", "leadership", "organization", "design", "newsletter", "growth"]
+word_count: 3037
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*

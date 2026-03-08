@@ -2,7 +2,10 @@
 title: "My favorite decision-making frameworks"
 subtitle: "Templates and guides to help you make better decisions with less drama"
 date: "2024-02-06"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of my favorite decision-making frameworks, with takeaways on 1. S.P.A.D.E, 2. Coinbase’s decision-making framework, and 3. Dory and Pulse."
+tags: ["design", "leadership", "newsletter", "career", "b2b", "b2c"]
+word_count: 2087
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

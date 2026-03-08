@@ -1,12 +1,15 @@
 ---
 title: "Becoming more strategic, navigating difficult colleagues, harnessing founder mode, and more | Anneka Gupta (Chief Product Officer at Rubrik)"
-guest: "Anneka Gupta"
 publish_date: "2024-10-17"
-type: podcast
+type: "podcast"
+guest: "Anneka Gupta"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=E3dUveqt9Bw"
 video_id: "E3dUveqt9Bw"
 description: "Anneka Gupta is the Chief Product Officer at Rubrik, a leading B2B cybersecurity company. She previously spent 11 years at LiveRamp, where she was the President and Head of Product and Platforms leading product development and go-to-market operations and strategy. Anneka also sits on the board of directors for Tinuiti and teaches product management at Stanford University. In our conversation, we discuss:"
+summary: "Lenny talks with Anneka Gupta about becoming more strategic, navigating difficult colleagues, harnessing founder mode, and more, including startup building, team leadership, and strategic decision-making."
+tags: ["startups", "leadership", "strategy", "design", "career", "product-management"]
+word_count: 12996
 ---
 
 **Anneka Gupta** (00:00:00):

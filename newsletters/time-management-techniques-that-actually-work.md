@@ -2,7 +2,10 @@
 title: "Time management techniques that actually work"
 subtitle: "Ten tactics I use every single day"
 date: "2024-08-13"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of time management techniques that actually work, with takeaways on 1. Use your calendar for to-dos, 3. Keep a “waiting for” list, and 7. Keep Do Not Disturb mode on."
+tags: ["design", "newsletter", "leadership", "career", "product-management", "strategy"]
+word_count: 2802
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. If you’re not a subscriber, here’s what you missed this month:*

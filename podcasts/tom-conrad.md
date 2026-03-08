@@ -1,12 +1,15 @@
 ---
 title: "Billion dollar failures, and billion dollar success | Tom Conrad (Quibi, Pandora, Pets.com, Snap, Zero)"
-guest: "Tom Conrad"
 publish_date: "2023-11-26"
-type: podcast
+type: "podcast"
+guest: "Tom Conrad"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=maK0XD9ARoI"
 video_id: "maK0XD9ARoI"
 description: "Tom Conrad is the CEO of Zero and on the board of Sonos. He began his career in engineering at Apple, where he helped build key features that remain in iOS today. Tom was previously the VP of Product at Snap and the chief technology officer of Pandora. He also held leadership positions at notable tech flops Pets.com and Quibi, giving him a unique perspective not only on what it takes to build a successful company but also on lessons from failure. In today’s conversation, we discuss: • Lessons le"
+summary: "Lenny talks with Tom Conrad about billion dollar failures, and billion dollar success, including product design, team leadership, and career development."
+tags: ["design", "leadership", "career", "engineering", "product-management", "startups"]
+word_count: 17117
 ---
 
 **Tom Conrad** (00:00:00):

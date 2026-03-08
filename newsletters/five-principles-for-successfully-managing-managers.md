@@ -2,7 +2,10 @@
 title: "Five principles for successfully managing managers"
 subtitle: "Why skip leads are the load-bearing pillars of your organization"
 date: "2025-05-20"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of five principles for successfully managing managers, with takeaways on 2. Conduct the API endpoint experiment, 3. Never undermine, and 4. Never cover."
+tags: ["leadership", "design", "newsletter", "startups", "strategy", "analytics"]
+word_count: 3251
 ---
 
 *👋 Welcome to a **✨ free monthly edition ✨** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***

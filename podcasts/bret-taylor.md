@@ -1,12 +1,15 @@
 ---
 title: "He saved OpenAI, invented the “Like” button, and built Google Maps: Bret Taylor on the future of careers, coding, agents, and more"
-guest: "Bret Taylor"
 publish_date: "2025-07-31"
-type: podcast
+type: "podcast"
+guest: "Bret Taylor"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=qImgGtnNbx0"
 video_id: "qImgGtnNbx0"
 description: "CodeRabbit —Cut code review time and bugs in half. Instantly."
+summary: "Lenny talks with Bret Taylor about he saved OpenAI, invented the “Like” button, and built Google Maps: Bret Taylor on the future of careers, coding, agents, and more, including product design, team leadership, and product strategy and execution."
+tags: ["design", "leadership", "product-management", "ai", "b2b", "startups"]
+word_count: 16513
 ---
 
 **Lenny Rachitsky** (00:00:00):

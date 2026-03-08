@@ -1,12 +1,15 @@
 ---
 title: "Unpacking Amazon’s unique ways of working | Bill Carr (author of Working Backwards)"
-guest: "Bill Carr"
 publish_date: "2023-11-02"
-type: podcast
+type: "podcast"
+guest: "Bill Carr"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=S9WHQa_AJQo"
 video_id: "S9WHQa_AJQo"
 description: "( 18:07 ) Implementing a program orientation with single-threaded leadership"
+summary: "Lenny talks with Bill Carr about unpacking Amazon’s unique ways of working, including team leadership, measurement and analysis, and product design."
+tags: ["leadership", "analytics", "design", "engineering", "growth", "product-management"]
+word_count: 16217
 ---
 
 **Bill Carr** (00:00:00):

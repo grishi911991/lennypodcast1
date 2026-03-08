@@ -2,7 +2,10 @@
 title: "The Racecar Growth Framework—expanded and illustrated"
 subtitle: "The culmination of all my GTM and growth research in one image"
 date: "2022-10-11"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of the Racecar Growth Framework—expanded and illustrated, with takeaways on 1. The Growth Engine, 2. Kickstarts, and 3. Turbo boosts."
+tags: ["growth", "newsletter", "b2b", "strategy", "b2c", "go-to-market"]
+word_count: 1893
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*

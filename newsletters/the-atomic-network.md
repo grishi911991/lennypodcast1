@@ -2,7 +2,10 @@
 title: "The Atomic Network"
 subtitle: "Exclusive excerpt from Andrew Chen’s new book, The Cold Start Problem"
 date: "2021-12-09"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of the Atomic Network, with takeaways on Why Starting with a Niche Works, Picking Your Atomic Network, and The Power of Atomic Networks."
+tags: ["design", "leadership", "strategy", "product-management", "go-to-market", "growth"]
+word_count: 2254
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a ✨ **special edition**✨ of my weekly newsletter. Normally, each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. If you’re not a subscriber, here’s what you missed this month:*

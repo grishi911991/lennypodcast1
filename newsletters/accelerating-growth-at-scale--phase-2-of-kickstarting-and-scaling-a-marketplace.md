@@ -2,7 +2,10 @@
 title: "Accelerating Growth at Scale 🔥 Phase 2 of Kickstarting and Scaling a Marketplace Business"
 subtitle: "Insights from today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more"
 date: "2019-12-13"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of accelerating Growth at Scale 🔥 Phase 2 of Kickstarting and Scaling a Marketplace Business, with takeaways on Step 2: Accelerate growth at scale 🔥, 1. Performance marketing (70%), and 2. Expand geographically (65%)."
+tags: ["growth", "strategy", "newsletter", "design", "b2b", "go-to-market"]
+word_count: 1748
 ---
 
 > “Mike Pao, GM of Uber in Boston, was having trouble getting supply to show up at 3am when people were leaving bars. So he sent an email to all of the drivers in Boston: We will manually double your payments if you drive at night, ignore your receipts. It worked. All of the other cities started to copy it, and then eventually it was implemented in HQ. **That’s how surge pricing was invented.**”

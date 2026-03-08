@@ -2,7 +2,10 @@
 title: "Taking the week off"
 subtitle: "Back next week!"
 date: "2023-04-04"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of taking the week off, with takeaways on practical product lessons, product design, and posts."
+tags: ["newsletter", "design"]
+word_count: 177
 ---
 
 I’m taking this week off to recharge (and babymoon!!) in Big Sur. If you’re hankering for something to read, [check out this collection of my best stuff](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-d61) and [my most viewed posts](https://www.lennysnewsletter.com/archive?sort=top).

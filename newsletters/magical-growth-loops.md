@@ -1,7 +1,10 @@
 ---
 title: "Magical growth loops"
 date: "2020-11-17"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of magical growth loops, with takeaways on What makes these loops “magical”?, Type 1: Supply driving demand, and [Product Hunt](https://www.producthunt.com/)."
+tags: ["design", "growth", "strategy", "newsletter", "b2c", "startups"]
+word_count: 2232
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a **🔒 subscriber-only edition 🔒** of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice 🤜🤛*

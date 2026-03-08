@@ -2,7 +2,10 @@
 title: "On being funny at work"
 subtitle: "Seven strategies (and some stories) to help you harness the power of humor"
 date: "2024-11-05"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of on being funny at work, with takeaways on So how can you be funny?, Seven strategies to be funny in business, and 1. Nostalgia."
+tags: ["design", "strategy", "newsletter", "career", "go-to-market", "b2b"]
+word_count: 5478
 ---
 
 *👋 Hey, I’m Lenny, and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny and Friends Summit](https://lennyssummit.com/)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Top Maven courses](https://maven.com/lenny)** | **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Swag](https://lennyswag.com/)***

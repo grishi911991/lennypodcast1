@@ -1,12 +1,15 @@
 ---
 title: "Pattern Breakers: How to find a breakthrough startup idea | Mike Maples, Jr. (Founding Partner at Floodgate, ex-Product at Silicon Graphics)"
-guest: "Mike Maples Jr"
 publish_date: "2024-07-07"
-type: podcast
+type: "podcast"
+guest: "Mike Maples Jr"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=h9o6gPQA6LA"
 video_id: "h9o6gPQA6LA"
 description: "Mike Maples, Jr. is a legendary early-stage startup investor and a co-founder and partner at Floodgate. He’s made early bets on transformative companies like Twitter, Lyft, Twitch, Okta, Rappi, and Applied Intuition and is one of the pioneers of seed-stage investing as a category. He’s been on the Forbes Midas List eight times and enjoys sharing the lessons he’s learned from his years studying iconic companies. In his new book, Pattern Breakers: Why Some Start-Ups Change the Future , co-authored"
+summary: "Lenny talks with Mike Maples Jr about pattern Breakers: How to find a breakthrough startup idea, including startup building, product design, and career development."
+tags: ["startups", "design", "career", "leadership", "b2c", "growth"]
+word_count: 19571
 ---
 
 **Lenny Rachitsky** (00:00:00):

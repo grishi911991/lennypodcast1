@@ -1,12 +1,15 @@
 ---
 title: "How Intercom rose from the ashes by betting everything on AI | Eoghan McCabe (founder and CEO)"
-guest: "Eoghan McCabe"
 publish_date: "2025-08-21"
-type: podcast
+type: "podcast"
+guest: "Eoghan McCabe"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=0_opWSfmN8M"
 video_id: "0_opWSfmN8M"
 description: "Great Question —Empower everyone to run great research."
+summary: "Lenny talks with Eoghan McCabe about how Intercom rose from the ashes by betting everything on AI, including AI product work, pricing decisions, and product design."
+tags: ["ai", "pricing", "design", "startups", "b2b", "growth"]
+word_count: 13585
 ---
 
 **Eoghan McCabe** (00:00:00):

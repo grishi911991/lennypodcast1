@@ -2,7 +2,10 @@
 title: "Introducing the GAIN framework for feedback: an evidence-based approach to giving feedback that people love, appreciate, and act on"
 subtitle: "A step-by-step guide to crafting feedback you’ll want to give and people will want to get"
 date: "2025-09-30"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of introducing the GAIN framework for feedback: an evidence-based approach to giving feedback that people love, appreciate, and act on, with takeaways on Why GAIN? The evidence behind the framework, GAIN feedback principles and phrases, and G: The Goal."
+tags: ["leadership", "startups", "design", "newsletter", "ai", "growth"]
+word_count: 6992
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny)***

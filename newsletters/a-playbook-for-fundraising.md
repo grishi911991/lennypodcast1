@@ -2,7 +2,10 @@
 title: "A playbook for fundraising"
 subtitle: "Practical advice for navigating the fundraising process by Marc McCabe"
 date: "2020-09-01"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of a playbook for fundraising, with takeaways on Step 1: Preparation, Step 2: Outreach, and Step 3: Navigating the process."
+tags: ["startups", "design", "strategy", "growth", "career", "newsletter"]
+word_count: 4778
 ---
 
 *Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a**free monthly edition**of my weekly newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*

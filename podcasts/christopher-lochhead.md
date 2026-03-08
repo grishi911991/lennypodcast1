@@ -1,12 +1,15 @@
 ---
 title: "How to become a category pirate | Christopher Lochhead (author of Play Bigger, Niche Down, Category Pirates, more)"
-guest: "Christopher Lochhead"
 publish_date: "2023-09-17"
-type: podcast
+type: "podcast"
+guest: "Christopher Lochhead"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=mS4B541m9xg"
 video_id: "mS4B541m9xg"
 description: "(05:08) Why Chris shares his negative criticism on his website"
+summary: "Lenny talks with Christopher Lochhead about how to become a category pirate, including strategic decision-making, product design, and consumer products."
+tags: ["strategy", "design", "b2c", "startups", "leadership", "podcast"]
+word_count: 16366
 ---
 
 **Christopher Lochhead** (00:00:00):

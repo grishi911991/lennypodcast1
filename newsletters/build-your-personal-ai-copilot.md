@@ -2,7 +2,10 @@
 title: "Build your personal AI copilot"
 subtitle: "A guide to using AI as a long-term thinking partner (including prompts to get you started)"
 date: "2025-07-22"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of build your personal AI copilot, with takeaways on What are AI copilots good for?, How do I build an AI copilot?, and Step 1: “Hire” your AI copilot."
+tags: ["ai", "leadership", "design", "strategy", "newsletter", "engineering"]
+word_count: 6082
 ---
 
 *👋 Welcome to a **✨ free edition ✨** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***

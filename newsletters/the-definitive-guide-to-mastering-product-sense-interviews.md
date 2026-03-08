@@ -2,7 +2,10 @@
 title: "The definitive guide to mastering product sense interviews"
 subtitle: "A step-by-step playbook to help you ace your PM interview"
 date: "2025-04-01"
-type: newsletter
+type: "newsletter"
+summary: "A guide to the definitive guide to mastering product sense interviews, with takeaways on Understanding the product sense interview, A quick note about interviewer empathy, and Baseline skill: Clear communication."
+tags: ["career", "design", "product-management", "leadership", "ai", "newsletter"]
+word_count: 8992
 ---
 
 *👋 Welcome to a **✨ free edition ✨** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***

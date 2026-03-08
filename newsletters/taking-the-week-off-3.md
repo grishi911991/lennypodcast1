@@ -2,7 +2,10 @@
 title: "Taking the week off"
 subtitle: "Back next week!"
 date: "2024-05-28"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of taking the week off, with takeaways on practical product lessons, career development, and operator lessons."
+tags: ["newsletter", "career", "podcast"]
+word_count: 188
 ---
 
 I’m taking this week off to celebrate Memorial Day weekend with my family ([per my PTO policy](https://www.lennysnewsletter.com/about#§posting-schedule)).

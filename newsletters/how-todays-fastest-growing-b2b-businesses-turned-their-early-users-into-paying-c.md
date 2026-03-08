@@ -1,7 +1,10 @@
 ---
 title: "How today's fastest-growing B2B businesses turned their early users into paying customers – Issue 36"
 date: "2020-07-28"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of how today's fastest-growing B2B businesses turned their early users into paying customers – Issue 36, with takeaways on My biggest surprises and takeaways:, 1. Bottom-up + self-service, and 2. Bottom-up + support from inside sales."
+tags: ["b2b", "strategy", "leadership", "pricing", "go-to-market", "startups"]
+word_count: 1586
 ---
 
 *This is a peek at this week’s* 🔓 ***subscriber-only newsletter*** 🔓 If you’d like to read the full post you can [become a subscriber](https://www.lennyrachitsky.com/subscribe), or enjoy [the first part in this series](https://www.lennyrachitsky.com/p/how-todays-fastest-growing-b2b-businesses) for free.

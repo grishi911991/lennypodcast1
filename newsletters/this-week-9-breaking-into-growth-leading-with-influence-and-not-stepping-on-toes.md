@@ -2,7 +2,10 @@
 title: "This Week #9: Breaking into growth, leading with influence, and (not) stepping on toes 🦶"
 subtitle: "With special guest contributor Brian Balfour – Founder and CEO of Reforge"
 date: "2020-01-07"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of this Week #9: Breaking into growth, leading with influence, and (not) stepping on toes 🦶, with takeaways on How does one break into a “growth” role?, Inspirations for the week ahead 🧠, and team leadership."
+tags: ["leadership", "growth", "design", "newsletter", "startups", "strategy"]
+word_count: 2431
 ---
 
 Hello and welcome to this week’s edition of my humble newsletter, where I attempt to answer your questions and offer candid advice about building product, driving growth, working with other humans, and anything else that’s stressing you out at the office 🤝

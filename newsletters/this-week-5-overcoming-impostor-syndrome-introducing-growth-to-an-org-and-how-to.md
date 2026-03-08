@@ -1,7 +1,10 @@
 ---
 title: "This Week #5: Overcoming impostor syndrome, introducing growth to an org, and how to partner with your data scientist"
 date: "2019-10-15"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of this Week #5: Overcoming impostor syndrome, introducing growth to an org, and how to partner with your data scientist, with takeaways on Inspirations for the week ahead, growth systems, and team leadership."
+tags: ["growth", "leadership", "design", "strategy", "newsletter", "analytics"]
+word_count: 3129
 ---
 
 Hello and welcome to my humble newsletter, where I attempt to answer your questions and offer candid advice about building product, driving growth, working with other humans, and anything else that’s stressing you out at the office. 🤝

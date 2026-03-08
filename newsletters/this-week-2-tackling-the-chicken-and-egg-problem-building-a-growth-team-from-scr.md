@@ -1,7 +1,10 @@
 ---
 title: "This Week #2: Tackling the chicken-and-egg problem, building a growth team from scratch, and addressing overlap with PM peers 🤔"
 date: "2019-09-24"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of this Week #2: Tackling the chicken-and-egg problem, building a growth team from scratch, and addressing overlap with PM peers 🤔, with takeaways on team leadership, growth systems, and product design."
+tags: ["leadership", "growth", "design", "strategy", "newsletter", "product-management"]
+word_count: 1501
 ---
 
 Welcome to the third edition of the Q&A series! Thank you for all of the feedback and kind words so far. It means a lot. 💛

@@ -2,7 +2,10 @@
 title: "The top 5 things PMs should know about engineering"
 subtitle: "Guest post by Justin Gage, writer of Technically and growth at Retool"
 date: "2021-12-16"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of the top 5 things PMs should know about engineering, with takeaways on Learn #1: Your company’s tech stack, Learn #2: Sensitive points in the codebase, and Learn #3: Your build and deploy process."
+tags: ["engineering", "design", "leadership", "newsletter", "product-management", "analytics"]
+word_count: 2341
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to the ✨ **bonus free edition**✨ of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, working with humans, and anything else that’s stressing you out about work. If you’re not a subscriber, here’s what you missed this month:*

@@ -1,7 +1,10 @@
 ---
 title: "Turning around an underperforming team - Issue 17"
 date: "2020-03-10"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of turning around an underperforming team - Issue 17, with takeaways on 1. Set clear expectations with your manager 👀, 2. Set a high bar 🧐, and 3. Motivate the team to make change 🤗."
+tags: ["leadership", "newsletter", "strategy", "career", "growth", "design"]
+word_count: 1357
 ---
 
 Hello and welcome to another edition of my weekly newsletter. My name is [Lenny](https://twitter.com/lennysan), and each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.

@@ -1,12 +1,15 @@
 ---
 title: "An inside look at X’s Community Notes | Keith Coleman (VP of Product) and Jay Baxter (ML Lead)"
-guest: "Keith Coleman & Jay Baxter"
 publish_date: "2025-02-27"
-type: podcast
+type: "podcast"
+guest: "Keith Coleman & Jay Baxter"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=8dgyqYHLcCI"
 video_id: "8dgyqYHLcCI"
 description: "Keith Coleman (VP of product) and Jay Baxter (founding ML engineer), the minds behind Community Notes, reveal how a small, scrappy team inside Twitter/X built the most trusted crowdsourced information system on the internet—one that’s changing the way we understand truth online. What you’ll learn:"
+summary: "Lenny talks with Keith Coleman & Jay Baxter about an inside look at X’s Community Notes, including consumer products, product design, and AI product work."
+tags: ["b2c", "design", "ai", "leadership", "podcast", "newsletter"]
+word_count: 19828
 ---
 
 **Lenny Rachitsky** (00:00:00):

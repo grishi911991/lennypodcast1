@@ -1,12 +1,15 @@
 ---
 title: "Inside Linear: Building with taste, craft, and focus | Karri Saarinen (co-founder, designer, CEO)"
-guest: "Karri Saarinen"
 publish_date: "2023-10-08"
-type: podcast
+type: "podcast"
+guest: "Karri Saarinen"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=4muxFVZ4XfM"
 video_id: "4muxFVZ4XfM"
 description: "Karri Saarinen is the co-founder and CEO of Linear, an issue-tracking tool that has quickly become the fastest-growing and most beloved in the world. Before Linear, Karri was the principal designer and co-creator of design systems at Airbnb and the founding designer at Coinbase. In today’s episode, he shares: • How to prioritize craft in product development • The Linear method for modern software development • How Linear operates with only one PM • Why every product needs good design in 2023 • S"
+summary: "Lenny talks with Karri Saarinen about inside Linear: Building with taste, craft, and focus, including product design, team leadership, and startup building."
+tags: ["design", "leadership", "startups", "go-to-market", "career", "product-management"]
+word_count: 17615
 ---
 
 **Karri Saarinen** (00:00:00):

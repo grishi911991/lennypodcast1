@@ -1,12 +1,15 @@
 ---
 title: "Leaving big tech to build the #1 technology newsletter | Gergely Orosz (The Pragmatic Engineer)"
-guest: "Gergely"
 publish_date: "2022-11-17"
-type: podcast
+type: "podcast"
+guest: "Gergely"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=CtB0O0M7YS0"
 video_id: "CtB0O0M7YS0"
 description: "(08:59) Compensation with a subscription-based newsletter vs. his salaried position at Uber"
+summary: "Lenny talks with Gergely about leaving big tech to build the #1 technology newsletter, including practical product lessons, product design, and team leadership."
+tags: ["newsletter", "design", "leadership", "startups", "career", "growth"]
+word_count: 14806
 ---
 
 **Gergely Orosz** (00:00:00):

@@ -2,7 +2,10 @@
 title: "Announcing the greatest product bundle ever: Get a year free of Granola, Notion, Superhuman, Linear, and Perplexity with an annual subscription"
 subtitle: "New perk for paid subscribers of Lenny’s Newsletter"
 date: "2025-02-04"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of announcing the greatest product bundle ever: Get a year free of Granola, Notion, Superhuman, Linear, and Perplexity with an annual subscription, with takeaways on [See the updates to the deal here](https://www.lennysnewsletter.com/p/an-unbelievable-offer-now-get-one), (You can safely ignore everything"
+tags: ["newsletter", "engineering", "leadership", "pricing", "ai", "b2c"]
+word_count: 498
 ---
 
 # [See the updates to the deal here](https://www.lennysnewsletter.com/p/an-unbelievable-offer-now-get-one).

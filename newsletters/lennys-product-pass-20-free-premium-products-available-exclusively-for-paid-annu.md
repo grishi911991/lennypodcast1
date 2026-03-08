@@ -2,7 +2,10 @@
 title: "Lenny's Product Pass: 20+ free premium products, available exclusively for paid annual subscribers"
 subtitle: "Over $25,000 in value for just $350. All the tools, community, and advice you need to build and grow a world-class product and career."
 date: "2025-07-29"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of lenny's Product Pass: 20+ free premium products, available exclusively for paid annual subscribers, with takeaways on Why am I doing this?, Important offer details (read before subscribing):, and 💥 How to redeem the offer 💥."
+tags: ["newsletter", "engineering", "design", "b2c", "b2b", "career"]
+word_count: 1090
 ---
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/b3576ec2-7a10-4ad4-b57c-2446802ffe4f_1200x630.png)

@@ -2,7 +2,10 @@
 title: "How to build trust in a marketplace"
 subtitle: "Lessons from Lyft, Thumbtack, Rover, Snackpass, Peerspace, Shef, Good Dog, and Udemy"
 date: "2022-06-14"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to building trust in a marketplace, with takeaways on 1. Reviews, 2. Verify your supply, and 3. Lean on social proof."
+tags: ["design", "strategy", "b2c", "startups", "growth", "career"]
+word_count: 3495
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

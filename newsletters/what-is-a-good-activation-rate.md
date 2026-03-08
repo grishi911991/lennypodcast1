@@ -2,7 +2,10 @@
 title: "What is a good activation rate"
 subtitle: "Benchmarks and advice for increasing your activation rate, based on a survey of 500+ products"
 date: "2022-10-25"
-type: newsletter
+type: "newsletter"
+summary: "An overview of what is a good activation rate, with takeaways on 1. What is activation rate?, 2. What are examples of activation milestones?, and 3. What is a good activation rate?."
+tags: ["growth", "design", "b2b", "newsletter", "strategy", "leadership"]
+word_count: 3065
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*

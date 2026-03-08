@@ -1,12 +1,15 @@
 ---
 title: "Inside TikTok: Culture, strategy, monetization, and more | Ray Cao (Global Head of Monetization Product Strategy and Operations)"
-guest: "Ray Cao"
 publish_date: "2024-03-07"
-type: podcast
+type: "podcast"
+guest: "Ray Cao"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=RJ3iPWo3-8M"
 video_id: "RJ3iPWo3-8M"
 description: "Ray (Jiayi) Cao is the global head of product strategy and operations for monetization product at TikTok. Prior to TikTok, Ray spent six years at Google helping scale Google Shopping globally. In our conversation, we discuss:"
+summary: "Lenny talks with Ray Cao about inside TikTok: Culture, strategy, monetization, and more, including strategic decision-making, team leadership, and consumer products."
+tags: ["strategy", "leadership", "b2c", "design", "go-to-market", "pricing"]
+word_count: 13026
 ---
 
 **Lenny** (00:00:00):

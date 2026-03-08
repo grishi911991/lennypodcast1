@@ -1,8 +1,11 @@
 ---
 title: "Aishwarya Naresh Reganti + Kiriti Badam"
+type: "podcast"
 guest: "Aishwarya Naresh Reganti + Kiriti Badam"
-type: podcast
 channel: "Lenny's Podcast"
+summary: "Lenny talks with Aishwarya Naresh Reganti + Kiriti Badam about AI product work, product design, and team leadership."
+tags: ["ai", "design", "leadership", "podcast", "engineering", "go-to-market"]
+word_count: 16386
 ---
 
 **Lenny Rachitsky** (00:00:00):

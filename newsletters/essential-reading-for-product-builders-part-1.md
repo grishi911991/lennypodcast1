@@ -2,7 +2,10 @@
 title: "Essential reading for product builders—part 1"
 subtitle: "7 timeless essays you likely haven’t read but should"
 date: "2025-07-15"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of essential reading for product builders—part 1, with takeaways on 2. [On agency](https://www.henrikkarlsson.xyz/p/agency?publication_id=313411&post_id=167633827&isFreemail=true&r=13nam&triedRedirect=true), by Henrik Karlsson, 3. [On building good taste](https://www.youtube.com/watch?v=X2wLP0izeJE), by"
+tags: ["leadership", "design", "strategy", "newsletter", "startups", "career"]
+word_count: 2841
 ---
 
 *👋 Welcome to a **🔒 paid edition 🔒** of my weekly newsletter. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***

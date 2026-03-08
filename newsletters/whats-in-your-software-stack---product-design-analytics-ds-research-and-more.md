@@ -2,7 +2,10 @@
 title: "What's in your software stack — Product, Design, Analytics, DS, Research, and more"
 subtitle: "Issue 68"
 date: "2021-03-09"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of what's in your software stack — Product, Design, Analytics, DS, Research, and more, with takeaways on [What’s in your analytics stack?](https://twitter.com/lennysan/status/1331381900343083008), [What’s in your product management stack?](https://twitter.com/lennysan/status/1334535368457166853), and [Wh"
+tags: ["design", "engineering", "analytics", "career", "leadership", "newsletter"]
+word_count: 1211
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

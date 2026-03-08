@@ -1,8 +1,11 @@
 ---
 title: "Interview Q Compilation"
+type: "podcast"
 guest: "Interview Q Compilation"
-type: podcast
 channel: "Lenny's Podcast"
+summary: "Lenny talks with Interview Q Compilation about career development, measurement and analysis, and product design."
+tags: ["career", "analytics", "design", "growth", "leadership", "podcast"]
+word_count: 3806
 ---
 
 Lenny (00:03):

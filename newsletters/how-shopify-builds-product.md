@@ -2,7 +2,10 @@
 title: "How Shopify builds product"
 subtitle: "VP of Product Glen Coates on how Shopify plans around yearly themes, organizes around jobs to be done, tracks using a homegrown tool, why they shifted away from a GM structure, and much more"
 date: "2023-07-25"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of how Shopify builds product, with takeaways on 3. How do product/design review meetings work?, 6. What’s in your product team’s tool stack?, and 7. How many PMs are there at Shopify?."
+tags: ["design", "leadership", "newsletter", "organization", "engineering", "strategy"]
+word_count: 4554
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

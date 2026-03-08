@@ -2,7 +2,10 @@
 title: "Maintaining Quality 🏅 Phase 2 of Kickstarting and Scaling a Marketplace Business"
 subtitle: "Insights from today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more"
 date: "2019-12-17"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of maintaining Quality 🏅 Phase 2 of Kickstarting and Scaling a Marketplace Business, with takeaways on Step 3: Maintain quality 🏅, 1. Standards + penalties, and 2. Manually onboard early supply."
+tags: ["strategy", "leadership", "design", "b2b", "newsletter", "startups"]
+word_count: 3059
 ---
 
 > **“French fries and buffalo wings are the most difficult problem in the restaurant delivery industry today.** We are obsessed with challenging ourselves to consistently deliver them hot and crispy.”

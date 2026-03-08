@@ -2,7 +2,10 @@
 title: "Defending your big bets"
 subtitle: "Issue 69"
 date: "2021-03-16"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of defending your big bets, with takeaways on “Keep it small/avoid too much attention until ready.”, “Keep the emphasis on the why all along.”, and 📚 Additional reading."
+tags: ["leadership", "design", "product-management", "career", "newsletter", "engineering"]
+word_count: 1410
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

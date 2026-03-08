@@ -1,12 +1,15 @@
 ---
 title: "Microsoft CPO: If you aren’t prototyping with AI, you’re doing it wrong | Aparna Chennapragada"
-guest: "Aparna Chennapragada"
 publish_date: "2025-05-18"
-type: podcast
+type: "podcast"
+guest: "Aparna Chennapragada"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=HbbfXAWcuUo"
 video_id: "HbbfXAWcuUo"
 description: "Pragmatic Institute —Industry‑recognized product, marketing, and AI training and certifications"
+summary: "Lenny talks with Aparna Chennapragada about microsoft CPO: If you aren’t prototyping with AI, you’re doing it wrong, including AI product work, product design, and B2B products."
+tags: ["ai", "design", "b2b", "leadership", "strategy", "b2c"]
+word_count: 10599
 ---
 
 **Aparna Chennapragada** (00:00:00):

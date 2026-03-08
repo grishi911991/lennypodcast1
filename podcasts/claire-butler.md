@@ -1,12 +1,15 @@
 ---
 title: "An inside look at Figma’s unique GTM motion | Claire Butler (first GTM hire)"
-guest: "Claire Butler"
 publish_date: "2023-09-07"
-type: podcast
+type: "podcast"
+guest: "Claire Butler"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=UmirRfy-gzA"
 video_id: "UmirRfy-gzA"
 description: "(03:47) The huge branding decision that Claire made on day one at Figma"
+summary: "Lenny talks with Claire Butler about an inside look at Figma’s unique GTM motion, including product design, go-to-market execution, and strategic decision-making."
+tags: ["design", "go-to-market", "strategy", "b2c", "growth", "startups"]
+word_count: 19921
 ---
 
 **Claire Butler** (00:00:00):

@@ -1,7 +1,10 @@
 ---
 title: "Prioritizing conversion opportunities"
 date: "2020-05-26"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of prioritizing conversion opportunities, with takeaways on [Jeff Chang](https://www.growthengblog.com/) — Growth Engineer @ Pinterest, [Lex Roman](https://lexroman.com) — Growth Designer, and Inspiration for the week ahead 🧠."
+tags: ["growth", "design", "strategy", "go-to-market", "leadership", "b2c"]
+word_count: 1379
 ---
 
 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only weekly edition 🔒**of my newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice**.**

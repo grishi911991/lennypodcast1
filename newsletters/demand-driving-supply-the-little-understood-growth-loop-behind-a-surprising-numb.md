@@ -2,7 +2,10 @@
 title: "Demand driving supply: The little-understood growth loop behind a surprising number of iconic billion-dollar companies"
 subtitle: "Guest post by Brian Rothenberg, Partner at Defy.vc, former VP of Growth at Eventbrite, and two-time founder"
 date: "2021-09-14"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of demand driving supply: The little-understood growth loop behind a surprising number of iconic billion-dollar companies, with takeaways on How to identify this growth dynamic, Prioritizing focus when leaning into this growth loop, and How to measure."
+tags: ["growth", "design", "b2c", "strategy", "newsletter", "startups"]
+word_count: 5018
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. If you’re not a subscriber, here’s what you missed this month:*

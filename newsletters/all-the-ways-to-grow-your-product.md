@@ -2,7 +2,10 @@
 title: "All the ways to grow your product"
 subtitle: "Growth engines, turbo boosts, lubricants, kickstarts, and mid-stage accelerants"
 date: "2022-08-23"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of all the ways to grow your product, with takeaways on 🎖 Big week of milestones, [Turbo boosts](https://www.lennysnewsletter.com/i/57395431/turbo-boosts)—one-off growth spikes that quickly fade:, and 1. Channel partnerships."
+tags: ["growth", "newsletter", "strategy", "startups", "go-to-market", "design"]
+word_count: 2319
 ---
 
 *👋 Hey, I’m Lenny and welcome to a 🔒 **subscriber-only edition** 🔒 of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. If you know someone who would benefit from this, feel free to forward it along.*

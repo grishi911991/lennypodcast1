@@ -2,7 +2,10 @@
 title: "How to kickstart and scale a consumer business—Step 2: Identify your super-specific who"
 subtitle: "Lessons from Substack, Netflix, Yelp, Discord, TikTok, Instagram, Cameo, DoorDash, and dozens of others"
 date: "2022-07-12"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to kickstart and scale a consumer business—Step 2: Identify your super-specific who, with takeaways on How they found their super-specific who, How to identify your super-specific who, and What if you get it wrong?."
+tags: ["design", "startups", "b2c", "newsletter", "growth", "strategy"]
+word_count: 3546
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

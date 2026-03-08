@@ -2,7 +2,10 @@
 title: "I built a Lenny chatbot using GPT-3. Here’s how to build your own."
 subtitle: "A step-by-step guide to building an AI chatbot"
 date: "2023-02-07"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of i built a Lenny chatbot using GPT-3. Here’s how to build your own., with takeaways on How I built a Lenny chatbot, Preamble: GPT-3 vs. ChatGPT, and The basics of GPT-3."
+tags: ["ai", "design", "newsletter", "b2c", "startups", "growth"]
+word_count: 4392
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I humbly tackle reader questions about building product, driving growth, and working with humans.*

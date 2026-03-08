@@ -1,12 +1,15 @@
 ---
 title: "Behind the product: Duolingo streaks | Jackson Shuttleworth (Group PM, Retention Team)"
-guest: "Jackson Shuttleworth"
 publish_date: "2024-12-15"
-type: podcast
+type: "podcast"
+guest: "Jackson Shuttleworth"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=_CCwoQZH5hI"
 video_id: "_CCwoQZH5hI"
 description: "Jackson Shuttleworth is a Group PM at Duolingo, where he leads the retention team and the powerful streak feature. The streak feature, which gamifies consecutive days of learning, has been Duolingo’s most important and innovative growth lever and a key driver of their growth to a $14 billion business with almost 600 million users. In our conversation, we dive deep into the history and lessons of this feature:"
+summary: "Lenny talks with Jackson Shuttleworth about behind the product: Duolingo streaks, including growth systems, product design, and measurement and analysis."
+tags: ["growth", "design", "analytics", "leadership", "go-to-market", "product-management"]
+word_count: 17702
 ---
 
 **Jackson Shuttleworth** (00:00:00):

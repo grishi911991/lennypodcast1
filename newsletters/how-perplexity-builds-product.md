@@ -2,7 +2,10 @@
 title: "How Perplexity builds product"
 subtitle: "Johnny Ho, co-founder and head of product, explains how he organizes his teams like slime mold, uses AI to build their AI company, and much more"
 date: "2024-04-30"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of how Perplexity builds product, with takeaways on 2. How many PMs do you have?, 6. Do you use OKRs in some form?, and 7. How do your product/design review meetings work?."
+tags: ["design", "leadership", "newsletter", "product-management", "ai", "career"]
+word_count: 3455
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

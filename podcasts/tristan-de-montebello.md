@@ -1,12 +1,15 @@
 ---
 title: "Why most public speaking advice is wrong—and how to finally overcome your speaking anxiety | Tristan de Montebello (CEO & co-founder of Ultraspeaking)"
-guest: "Tristan de Montebello"
 publish_date: "2024-10-13"
-type: podcast
+type: "podcast"
+guest: "Tristan de Montebello"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=BQM3Yq93nVc"
 video_id: "BQM3Yq93nVc"
 description: "Tristan de Montebello is the co-creator of Ultraspeaking, the most effective method I’ve come across for rapidly improving communication and presentation skills. In 2017, Tristan became the fastest person ever to reach the finals of the World Championship of Public Speaking, achieving this feat in just seven months with no prior experience. In our conversation, we discuss:"
+summary: "Lenny talks with Tristan de Montebello about why most public speaking advice is wrong—and how to finally overcome your speaking anxiety, including product design, operator lessons, and consumer products."
+tags: ["design", "podcast", "b2c", "newsletter", "startups"]
+word_count: 21297
 ---
 
 **Tristan de Montebello** (00:00:00):

@@ -2,7 +2,10 @@
 title: "Make product management fun again with AI agents"
 subtitle: "A guide to AI agents for product managers"
 date: "2025-04-29"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of make product management fun again with AI agents, with takeaways on What is an AI agent?, Launch your first AI agent right now, and Plan your second AI agent."
+tags: ["ai", "design", "leadership", "product-management", "newsletter", "go-to-market"]
+word_count: 5553
 ---
 
 *👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***

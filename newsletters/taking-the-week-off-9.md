@@ -2,7 +2,10 @@
 title: "Taking the week off"
 subtitle: "Back next week!"
 date: "2022-10-04"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of taking the week off, with takeaways on practical product lessons, career development, and growth systems."
+tags: ["newsletter", "career", "growth", "leadership", "product-management", "strategy"]
+word_count: 107
 ---
 
 I’m taking this week off to recharge ([per my PTO policy](https://www.lennyrachitsky.com/pto-policy)), traveling through Colorado and Wyoming. If you’re yearning for something to read, here are a few older posts you may have missed:

@@ -1,10 +1,13 @@
 ---
 title: "Teresa Torres on how to interview customers, automating continuous discovery, the opportunity solution tree framework, making the case for user research, common interviewing mistakes, and much more"
-guest: "Teresa Torres"
 publish_date: "2022-06-30"
-type: podcast
+type: "podcast"
+guest: "Teresa Torres"
 channel: "Lenny's Podcast"
 description: "Teresa Torres is an internationally acclaimed author, speaker, and coach. She teaches a structured and sustainable system for continuous discovery that helps product teams infuse their daily product decisions with customer input. She’s coached hundreds of teams at companies of all sizes, from early-stage startups to global enterprises, in a variety of industries. She has taught over 11,000 product people discovery skills through the Product Talk Academy and hundreds through her coaching practice"
+summary: "Lenny talks with Teresa Torres about teresa Torres on how to interview customers, automating continuous discovery, the opportunity solution tree framework, making the case for user research, common interviewing mistakes, and much more, including product design, team leadership, and career development."
+tags: ["design", "leadership", "career", "product-management", "strategy", "b2c"]
+word_count: 9657
 ---
 
 Lenny (00:02):

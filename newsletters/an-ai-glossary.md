@@ -2,7 +2,10 @@
 title: "An AI glossary"
 subtitle: "The most common AI terms explained, simply"
 date: "2025-06-24"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of an AI glossary, with takeaways on LLM (large language model), Supervised learning, and Unsupervised learning."
+tags: ["ai", "engineering", "design", "newsletter", "b2b", "b2c"]
+word_count: 3313
 ---
 
 *👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Hire your next product leader](https://www.lennysjobs.com/)** | **[My favorite Maven courses](https://maven.com/lenny)** | **[Swag](https://lennyswag.com/)***

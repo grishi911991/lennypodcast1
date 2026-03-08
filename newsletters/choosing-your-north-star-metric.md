@@ -2,7 +2,10 @@
 title: "Choosing Your North Star Metric"
 subtitle: "A guest post on Future—a16z's new media site"
 date: "2021-06-16"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of choosing Your North Star Metric, with takeaways on strategic decision-making, measurement and analysis, and product design."
+tags: ["strategy", "analytics", "design", "newsletter", "growth"]
+word_count: 161
 ---
 
 This is just quick email to let you know [I wrote a guest post](https://future.a16z.com/north-star-metrics/) for [Future](https://future.a16z.com/) (a16z’s new media site) that I’m pretty excited about. It’s a guide for helping you choose your North Star Metric(s), based on a survey of current and past employees at over 40 of today’s most successful growth-stage companies. Check out the table below for a glimpse of what you’ll find. Your North Star Metric is your strategy, and your strategy is your North Star Metric. I hope this guide helps you choose wisely.

@@ -1,12 +1,15 @@
 ---
 title: "Driving alignment and urgency within teams, work-life balance, and the changing PM landscape | Nikita Miller (The Knot, Trello)"
-guest: "Nikita Miller"
 publish_date: "2023-04-06"
-type: podcast
+type: "podcast"
+guest: "Nikita Miller"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=4PhfAbRQpbI"
 video_id: "4PhfAbRQpbI"
 description: "Nikita Miller is a product leader, angel investor, and advisor. She has built and led product teams at companies ranging from early-stage startups to multinationals, and she is currently SVP of Product Management at The Knot Worldwide. Nikita is passionate about scaling product teams to support high-growth businesses and was a product leader at Trello and Atlassian for five years. In today’s podcast, we cover:"
+summary: "Lenny talks with Nikita Miller about driving alignment and urgency within teams, work-life balance, and the changing PM landscape, including team leadership, product design, and cross-functional alignment."
+tags: ["leadership", "design", "organization", "product-management", "strategy", "growth"]
+word_count: 11250
 ---
 
 Nikita Miller (00:00):

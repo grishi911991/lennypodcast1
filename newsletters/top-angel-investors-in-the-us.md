@@ -2,7 +2,10 @@
 title: "Top angel investors in the U.S."
 subtitle: "Inspiration for who to raise from when you’re raising your early rounds"
 date: "2024-12-24"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of top angel investors in the U.S., with takeaways on 2. [Gokul Rajaram](https://gokulrajaram.com/) 🥈, 3. [Elad Gil](https://eladgil.com/) 🥉, and 4. [Scott Belsky](https://www.scottbelsky.com/) 🏅."
+tags: ["startups", "design", "b2b", "ai", "leadership", "b2c"]
+word_count: 2639
 ---
 
 *👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Hire your next product leader](https://www.lennysjobs.com/)** | **[My favorite courses](https://maven.com/lenny)** | **[Swag](https://lennyswag.com/)***

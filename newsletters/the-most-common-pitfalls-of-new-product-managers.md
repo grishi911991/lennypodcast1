@@ -2,7 +2,10 @@
 title: "The most common pitfalls of new product managers"
 subtitle: "The Coordinator, The Dictator, The Dreamer, The Feature Factory, and The Busted Umbrella"
 date: "2021-12-07"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of the most common pitfalls of new product managers, with takeaways on Pitfall #1: The Coordinator, Pitfall #2: The Dictator, and Pitfall #3: The Dreamer."
+tags: ["leadership", "product-management", "strategy", "design", "newsletter", "organization"]
+word_count: 1694
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

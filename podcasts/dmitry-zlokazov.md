@@ -1,12 +1,15 @@
 ---
 title: "How Revolut trains world-class product managers: The “local CEO” model, raw intellect over experience, and a cultural obsession with building wow products | Dmitry Zlokazov (Head of Product)"
-guest: "Dmitry Zlokazov"
 publish_date: "2025-05-15"
-type: podcast
+type: "podcast"
+guest: "Dmitry Zlokazov"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=-kPpd21bFrE"
 video_id: "-kPpd21bFrE"
 description: "Dmitry Zlokazov is the head of product at Revolut, the $45 billion fintech giant operating in over 50 countries, serving more than 50 million customers, and producing some of the world’s top product leaders. Dmitry shares his hard-won lessons, contrarian org design principles, and day-to-day practices that power Revolut’s relentless shipping velocity, culture of ownership, and unparalleled “wow” product experience."
+summary: "Lenny talks with Dmitry Zlokazov about how Revolut trains world-class product managers: The “local CEO” model, raw intellect over experience, and a cultural obsession with building wow products, including team leadership, product design, and product strategy and execution."
+tags: ["leadership", "design", "product-management", "career", "go-to-market", "engineering"]
+word_count: 10749
 ---
 
 **Dmitry Zlokazov** (00:00:00):

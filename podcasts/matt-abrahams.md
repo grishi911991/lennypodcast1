@@ -1,12 +1,15 @@
 ---
 title: "How to speak more confidently and persuasively | Matt Abrahams (professor, podcast host, author, speaker)"
-guest: "Matt Abrahams"
 publish_date: "2024-03-31"
-type: podcast
+type: "podcast"
+guest: "Matt Abrahams"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=LpbBzmXrzEY"
 video_id: "LpbBzmXrzEY"
 description: "Matt Abrahams is a renowned communication expert, with decades of teaching, coaching, and consulting experience. At Stanford University, he teaches a business school class on strategic communication. Beyond academia, he’s a sought-after keynote speaker and consultant, guiding presenters from IPO road shows to prestigious platforms like TED, the World Economic Forum, and the United Nations. His acclaimed podcast, Think Fast, Talk Smart, garners millions of listeners, and his book, Think Faster, T"
+summary: "Lenny talks with Matt Abrahams about how to speak more confidently and persuasively, including career development, operator lessons, and product design."
+tags: ["career", "podcast", "design", "leadership", "strategy", "newsletter"]
+word_count: 14459
 ---
 
 **Matt Abrahams** (00:00:00):

@@ -1,10 +1,13 @@
 ---
 title: "Gibson Biddle on his DHM product strategy framework, GEM roadmap prioritization framework, 5 Netflix strategy mini case studies, building a personal board of directors, and much more"
-guest: "Gibson Biddle"
 publish_date: "2022-06-20"
-type: podcast
+type: "podcast"
+guest: "Gibson Biddle"
 channel: "Lenny's Podcast"
 description: "Before getting into teaching full-time, Gibson Biddle was VP of Product at Netflix and CPO at Chegg (a textbook rental and homework help company). He now spends his days speaking, writing, and hosting workshops on product leadership, strategy, and culture. There are very few people in the world who’ve worked with, and had an impact on, more product managers."
+summary: "Lenny talks with Gibson Biddle about gibson Biddle on his DHM product strategy framework, GEM roadmap prioritization framework, 5 Netflix strategy mini case studies, building a personal board of directors, and much more, including strategic decision-making, product design, and startup building."
+tags: ["strategy", "design", "startups", "growth", "newsletter", "analytics"]
+word_count: 12900
 ---
 
 Lenny (00:04):

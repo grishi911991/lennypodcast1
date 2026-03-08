@@ -1,8 +1,11 @@
 ---
 title: "Tobi Lutke"
+type: "podcast"
 guest: "Tobi Lutke"
-type: podcast
 channel: "Lenny's Podcast"
+summary: "Lenny talks with Tobi Lutke about product design, career development, and growth systems."
+tags: ["design", "career", "growth", "leadership", "startups", "analytics"]
+word_count: 16041
 ---
 
 **Tobi Lütke** (00:00:00):

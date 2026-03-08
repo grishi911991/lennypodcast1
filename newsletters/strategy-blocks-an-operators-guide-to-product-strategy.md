@@ -2,7 +2,10 @@
 title: "Strategy Blocks: An operator’s guide to product strategy"
 subtitle: "Five steps to map out and build alignment around the future of your company"
 date: "2025-02-25"
-type: newsletter
+type: "newsletter"
+summary: "A guide to strategy Blocks: An operator’s guide to product strategy, with takeaways on Basic definitions, 1. What exactly is product strategy?, and Step 1: Preparation (3-5 weeks)."
+tags: ["strategy", "leadership", "design", "career", "newsletter", "product-management"]
+word_count: 4858
 ---
 
 *👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***

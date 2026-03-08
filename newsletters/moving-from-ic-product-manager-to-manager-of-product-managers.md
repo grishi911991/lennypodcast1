@@ -2,7 +2,10 @@
 title: "Moving from IC product manager to manager of product managers"
 subtitle: "The biggest surprises about the switch, advice for setting yourself up for the move, and tips for being successful in the new role"
 date: "2020-10-13"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of moving from IC product manager to manager of product managers, with takeaways on Top five unexpected jobs of a PM manager, 1. 👏 Demonstrate that you can lead people, and 2. 📈 Demonstrate that you can deliver."
+tags: ["leadership", "product-management", "strategy", "design", "career", "growth"]
+word_count: 2077
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice 🤜🤛*

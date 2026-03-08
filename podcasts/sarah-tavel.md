@@ -1,12 +1,15 @@
 ---
 title: "The hierarchy of engagement | Sarah Tavel (Benchmark, Greylock, Pinterest)"
-guest: "Sarah Tavel"
 publish_date: "2023-12-27"
-type: podcast
+type: "podcast"
+guest: "Sarah Tavel"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=H9g4pzcz6Tk"
 video_id: "H9g4pzcz6Tk"
 description: "Sarah’s Hierarchy of Engagement framework for growing a consumer startup"
+summary: "Lenny talks with Sarah Tavel about the hierarchy of engagement, including product design, consumer products, and growth systems."
+tags: ["design", "b2c", "growth", "strategy", "leadership", "startups"]
+word_count: 19069
 ---
 
 **Sarah Tavel** (00:00:00):

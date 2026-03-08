@@ -1,7 +1,10 @@
 ---
 title: "Fostering a culture of experimentation"
 date: "2020-09-22"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of fostering a culture of experimentation, with takeaways on 2. 🔭 Align around a measurable north-star metric, 3. 🔗 Embed data scientists into your teams, and 4. 💞 Humanize the data."
+tags: ["leadership", "analytics", "design", "growth", "engineering", "strategy"]
+word_count: 2465
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice 🤜🤛*

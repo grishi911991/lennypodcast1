@@ -2,7 +2,10 @@
 title: "GTM motions of 30 B2B SaaS companies"
 subtitle: "Market segments, target personas, and sales motions—then and now"
 date: "2021-08-24"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of gTM motions of 30 B2B SaaS companies, with takeaways on Product-Led Growth vs. Sales-Led Growth, Top-Down vs. Bottom-Up, and Other terms."
+tags: ["b2b", "strategy", "design", "startups", "growth", "leadership"]
+word_count: 2705
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice. On to this week’s question!*

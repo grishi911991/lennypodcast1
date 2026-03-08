@@ -2,7 +2,10 @@
 title: "How much do U.S. product managers really make?"
 subtitle: "The rise of ICs, the unexpected salary dip for managers, why salary only moderately impacts satisfaction, and more revealing insights from our recent compensation survey."
 date: "2024-10-22"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of how much do U.S. product managers really make?, with takeaways on Key trends in salary data, 1. ICs can achieve significant salary gains, and Benchmarks for base salary for U.S. product managers."
+tags: ["leadership", "design", "newsletter", "product-management", "career", "strategy"]
+word_count: 2775
 ---
 
 *👋 Hey, Lenny here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. If you’re not a subscriber, here’s what you missed this month:*

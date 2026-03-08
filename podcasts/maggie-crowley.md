@@ -1,12 +1,15 @@
 ---
 title: "Mastering product strategy and growing as a PM | Maggie Crowley (Toast, Drift, Tripadvisor)"
-guest: "Maggie Crowley"
 publish_date: "2023-11-05"
-type: podcast
+type: "podcast"
+guest: "Maggie Crowley"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=4LjddcccYIo"
 video_id: "4LjddcccYIo"
 description: "Maggie Crowley is VP of product at Toast and previously vice president and head of product at Charlie Health, senior director of product management at Drift, and a PM at TripAdvisor. She’s also the host of Build , a podcast dedicated to product and product management. In today’s conversation, Maggie shares: • The value of building a broad-based PM skill set • Three qualities of the best product managers • A step-by-step guide for crafting a product strategy • How to break into PM • Why great wri"
+summary: "Lenny talks with Maggie Crowley about mastering product strategy and growing as a PM, including strategic decision-making, product strategy and execution, and team leadership."
+tags: ["strategy", "product-management", "leadership", "design", "startups", "b2b"]
+word_count: 16867
 ---
 
 **Maggie Crowley** (00:00:00):

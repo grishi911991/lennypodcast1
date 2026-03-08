@@ -2,7 +2,10 @@
 title: "How Linear builds product"
 subtitle: "Karri Saarinen, co-founder and CEO, on taste over metrics, product teams over product managers, strategy over OKRs—and the importance of craft, profitability, and good judgment"
 date: "2023-09-26"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of how Linear builds product, with takeaways on 2. How many PMs do you have?, 3. Do you use OKRs in some form?, and 5. How do your product/design review meetings work?."
+tags: ["leadership", "design", "product-management", "engineering", "organization", "strategy"]
+word_count: 3561
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

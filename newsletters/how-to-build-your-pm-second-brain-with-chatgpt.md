@@ -2,7 +2,10 @@
 title: "How to build your PM second brain with ChatGPT"
 subtitle: "Use AI to amplify your craft, not replace it"
 date: "2025-12-16"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to building your PM second brain with ChatGPT, with takeaways on Step 1: Create its personality, Step 2: Feed it information, and Step 3: Let it cook."
+tags: ["ai", "design", "product-management", "newsletter", "leadership", "strategy"]
+word_count: 3149
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[AI/PM courses](https://maven.com/lenny) | [Public speaking course](https://ultraspeaking.com/lennyslist?via=lenny)***

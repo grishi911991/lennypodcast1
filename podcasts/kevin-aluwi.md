@@ -1,12 +1,15 @@
 ---
 title: "Taxi mafias, cash vaults, and 100% MoM growth: The story behind Southeast Asia’s biggest startup | Kevin Aluwi (Gojek)"
-guest: "Kevin Aluwi"
 publish_date: "2023-03-26"
-type: podcast
+type: "podcast"
+guest: "Kevin Aluwi"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=HVB-dqjUJks"
 video_id: "HVB-dqjUJks"
 description: "Kevin Aluwi is the co-founder and former CEO of Gojek. With over 2.7 million drivers and over 3 billion orders completed, Gojek is the biggest startup in Indonesia and all of Southeast Asia. In today’s podcast, Kevin shares the story of how Gojek overcame endless obstacles—including being underfunded, being unable to send drivers payment, and the local motorcycle mafia coming after their drivers. We cover the importance of brand, the value of doing the hard things, how to be super-scrappy, and h"
+summary: "Lenny talks with Kevin Aluwi about taxi mafias, cash vaults, and 100% MoM growth: The story behind Southeast Asia’s biggest startup, including product design, growth systems, and startup building."
+tags: ["design", "growth", "startups", "b2c", "go-to-market", "leadership"]
+word_count: 9648
 ---
 
 **Kevin Aluwi** (00:00:00):

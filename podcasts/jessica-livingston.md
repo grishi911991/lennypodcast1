@@ -1,12 +1,15 @@
 ---
 title: "The social radar: Y Combinator’s secret weapon | Jessica Livingston (co-founder of Y Combinator, author, podcast host)"
-guest: "Jessica Livingston"
 publish_date: "2024-06-27"
-type: podcast
+type: "podcast"
+guest: "Jessica Livingston"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=h9MUuhsDJOM"
 video_id: "h9MUuhsDJOM"
 description: "Jessica Livingston is a co-founder of Y Combinator, the first and most successful startup accelerator. Y Combinator has funded over 5,000 companies, 200 of which are now unicorns, including Airbnb, Dropbox, DoorDash, Stripe, Coinbase, and Reddit. Jessica played a crucial role in YC’s early success, when she was nicknamed the “social radar” because of her uncanny ability to quickly evaluate people—an essential skill when investing in early-stage startups. She’s also the host of the popular podcas"
+summary: "Lenny talks with Jessica Livingston about the social radar: Y Combinator’s secret weapon, including startup building, consumer products, and product design."
+tags: ["startups", "b2c", "design", "career", "leadership", "engineering"]
+word_count: 14153
 ---
 
 **Lenny Rachitsky** (00:00:00):

@@ -2,7 +2,10 @@
 title: "Preparing for a PM interview"
 subtitle: "My favorite resources for getting ready for product interviews"
 date: "2022-04-19"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of preparing for a PM interview, with takeaways on 1. Research, 2. Practice, and 3. Study."
+tags: ["career", "product-management", "leadership", "strategy", "newsletter", "design"]
+word_count: 1293
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice. Now, on to this week's post…*

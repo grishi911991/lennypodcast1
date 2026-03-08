@@ -1,7 +1,10 @@
 ---
 title: "This Week #13: Balancing outcome-thinking with design and technical requirements ⚖️"
 date: "2020-02-11"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of this Week #13: Balancing outcome-thinking with design and technical requirements ⚖️, with takeaways on Inspirations for the week ahead 🧠, team leadership, and product design."
+tags: ["leadership", "design", "newsletter", "engineering", "growth", "strategy"]
+word_count: 955
 ---
 
 Hello and welcome to another edition of my weekly newsletter! Each week, I’ll tackle reader questions (keeping your name and company anonymous) about building product, driving growth, and anything else that’s stressing you out at the office. Send me your questions (just reply to this email or [DM me](https://twitter.com/lennysan)) and in return I’ll give you free actionable real-talk advice 🤝

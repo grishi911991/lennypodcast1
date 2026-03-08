@@ -1,12 +1,15 @@
 ---
 title: "AI prompt engineering in 2025: What works and what doesn’t | Sander Schulhoff (Learn Prompting, HackAPrompt)"
-guest: "Sander Schulhoff 2.0"
 publish_date: "2025-06-19"
-type: podcast
+type: "podcast"
+guest: "Sander Schulhoff 2.0"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=eKuFqQKYRrA"
 video_id: "eKuFqQKYRrA"
 description: "Stripe —Helping companies of all sizes grow revenue"
+summary: "Lenny talks with Sander Schulhoff 2.0 about aI prompt engineering in 2025: What works and what doesn’t, including AI product work, product design, and engineering tradeoffs."
+tags: ["ai", "design", "engineering", "leadership", "analytics", "organization"]
+word_count: 14141
 ---
 
 **Sander Schulhoff** (00:00:00):

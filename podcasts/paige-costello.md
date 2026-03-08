@@ -1,12 +1,15 @@
 ---
 title: "How to ask the right questions, project confidence, and win over skeptics | Paige Costello (Asana, Intercom, Intuit)"
-guest: "Paige Costello"
 publish_date: "2023-07-09"
-type: podcast
+type: "podcast"
+guest: "Paige Costello"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=N7S6nSmOsUI"
 video_id: "N7S6nSmOsUI"
 description: "Paige Costello is a beloved product leader with a reputation as a remarkable coach and mentor. She is currently the Head of Core Product at Asana, where she leads the group responsible for Asana’s web, desktop, and mobile apps. Prior to that role, she served as the Director of Product at Intercom and, before that, as a Group PM at Intuit, where she kickstarted her product career through their renowned APM program. In today’s episode, we discuss:"
+summary: "Lenny talks with Paige Costello about how to ask the right questions, project confidence, and win over skeptics, including team leadership, product design, and measurement and analysis."
+tags: ["leadership", "design", "analytics", "organization", "strategy", "b2b"]
+word_count: 10437
 ---
 
 **Lenny** (00:00:00):

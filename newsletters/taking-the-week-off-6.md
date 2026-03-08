@@ -2,7 +2,10 @@
 title: "Taking the week off"
 subtitle: "Back next week!"
 date: "2025-06-03"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of taking the week off, with takeaways on practical product lessons, career development, and team leadership."
+tags: ["newsletter", "career", "leadership", "product-management", "startups", "strategy"]
+word_count: 156
 ---
 
 I’m taking this week off to recharge ([per my PTO policy](https://www.lennysnewsletter.com/about#%C2%A7posting-schedule)). If you’re looking to learn something in the meantime, I encourage you to play around with [Lennybot](https://www.lennybot.com/). It’s trained on every single one of my newsletter posts and podcast interviews. It’s good. And totally free.

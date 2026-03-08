@@ -2,7 +2,10 @@
 title: "Types of business models"
 subtitle: "Issue 77"
 date: "2021-05-11"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of types of business models, with takeaways on The 8 business models, 1. Sell a thing, and 2. Rent a thing."
+tags: ["design", "leadership", "product-management", "strategy", "growth", "engineering"]
+word_count: 2042
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

@@ -2,7 +2,10 @@
 title: "Part 2 of how to get the most out of your product pass—and welcome, Stripe Atlas, to the bundle!"
 subtitle: "Tips for taking full advantage of the 17+ free premium products you have access to as a paid subscriber"
 date: "2025-11-04"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of part 2 of how to get the most out of your product pass—and welcome, Stripe Atlas, to the bundle!, with takeaways on 1. [Lovable](https://lovable.dev/lenny), What it is, and Why I love it."
+tags: ["design", "ai", "leadership", "newsletter", "startups", "engineering"]
+word_count: 2526
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[AI/PM courses](https://maven.com/lenny) | [Public speaking course](https://ultraspeaking.com/lennyslist?via=lenny)***

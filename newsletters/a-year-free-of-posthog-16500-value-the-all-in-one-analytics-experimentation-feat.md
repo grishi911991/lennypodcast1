@@ -2,7 +2,10 @@
 title: "A year free of PostHog ($16,500 value): The all-in-one analytics, experimentation, feature flag, surveys, session replay, error tracking, data warehouse, LLM analytics platform"
 subtitle: "A deal you won’t find anywhere else—bringing the total value of the Product Pass to over $25,000"
 date: "2025-12-02"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of a year free of PostHog ($16,500 value): The all-in-one analytics, experimentation, feature flag, surveys, session replay, error tracking, data warehouse, LLM analytics platform, with takeaways on practical product lessons, product design, and measurement and analysis."
+tags: ["newsletter", "design", "analytics", "startups", "b2b", "career"]
+word_count: 845
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Fav AI/PM courses](https://maven.com/lenny) | [Fav public speaking course](https://ultraspeaking.com/lennyslist?via=lenny)***

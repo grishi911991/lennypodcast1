@@ -2,7 +2,10 @@
 title: "I’ve launched a podcast!"
 subtitle: "And the first two episodes with Julie Zhuo and Shreyas Doshi are now live!"
 date: "2022-06-07"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of i’ve launched a podcast!, with takeaways on I’m so damn excited to introduce…, 📣 Join Lenny’s Talent Collective 📣, and 🔥 [Featured job openings](https://www.lennysjobs.com/)."
+tags: ["design", "leadership", "career", "growth", "newsletter", "podcast"]
+word_count: 799
 ---
 
 ## I’m so damn excited to introduce…

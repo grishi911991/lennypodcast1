@@ -2,7 +2,10 @@
 title: "General management, functional, and hybrid models: Which org design works best for top companies?"
 subtitle: "How stage, North Star metrics, and talent can impact this critical decision"
 date: "2024-06-25"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of general management, functional, and hybrid models: Which org design works best for top companies?, with takeaways on How company stage informs organizational design, How product and business model inform organizational structure, and Organizational structure’s downstream impact on teams and talent."
+tags: ["design", "growth", "leadership", "strategy", "engineering", "analytics"]
+word_count: 2580
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***

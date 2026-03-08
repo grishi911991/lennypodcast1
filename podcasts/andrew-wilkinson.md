@@ -1,12 +1,15 @@
 ---
 title: "I’ve run 75+ businesses. Here’s why you’re probably chasing the wrong idea. | Andrew Wilkinson (co‑founder of Tiny)"
-guest: "Andrew Wilkinson"
 publish_date: "2025-07-03"
-type: podcast
+type: "podcast"
+guest: "Andrew Wilkinson"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=VxAwUb86MUE"
 video_id: "VxAwUb86MUE"
 description: "Enterpret —Transform customer feedback into product growth"
+summary: "Lenny talks with Andrew Wilkinson about i’ve run 75+ businesses. Here’s why you’re probably chasing the wrong idea., including product design, startup building, and AI product work."
+tags: ["design", "startups", "ai", "strategy", "b2b", "b2c"]
+word_count: 16595
 ---
 
 **Andrew Wilkinson** (00:00:00):

@@ -1,12 +1,15 @@
 ---
 title: "Unconventional product lessons from Binance, N26, Google, more | Mayur Kamat (CPO at N26, ex-Binance Head of Product)"
-guest: "Mayur Kamat"
 publish_date: "2025-05-22"
-type: podcast
+type: "podcast"
+guest: "Mayur Kamat"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=UVyfuSBwbNA"
 video_id: "UVyfuSBwbNA"
 description: "WorkOS —Modern identity platform for B2B SaaS, free up to 1 million MAUs"
+summary: "Lenny talks with Mayur Kamat about unconventional product lessons from Binance, N26, Google, more, including team leadership, product strategy and execution, and AI product work."
+tags: ["leadership", "product-management", "ai", "career", "design", "strategy"]
+word_count: 17547
 ---
 
 **Mayur Kamat** (00:00:00):

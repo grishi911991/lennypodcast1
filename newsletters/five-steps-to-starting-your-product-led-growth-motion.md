@@ -2,7 +2,10 @@
 title: "Five steps to starting your product-led growth motion"
 subtitle: "An in-depth guide to getting started with PLG"
 date: "2023-01-10"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of five steps to starting your product-led growth motion, with takeaways on Step 1. Map your funnel, Step 2. Pick a starting point, and 1. Product-led acquisition."
+tags: ["growth", "b2b", "design", "leadership", "strategy", "engineering"]
+word_count: 4583
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*

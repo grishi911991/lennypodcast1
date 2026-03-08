@@ -1,7 +1,10 @@
 ---
 title: "Startup PM vs. big company PM"
 date: "2020-11-10"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of startup PM vs. big company PM, with takeaways on 🔥 Job opportunities, 🧠 Inspiration for the week ahead, and team leadership."
+tags: ["leadership", "product-management", "design", "growth", "engineering", "strategy"]
+word_count: 1508
 ---
 
 > ## **Q: I’m transitioning from being the first (and only) Product Manager at a small company to being a PM at a big company. How different will the job be?**

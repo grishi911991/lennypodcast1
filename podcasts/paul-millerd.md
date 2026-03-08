@@ -1,12 +1,15 @@
 ---
 title: "Redefining success, money, and belonging | Paul Millerd (The Pathless Path)"
-guest: "Paul Millerd"
 publish_date: "2023-11-19"
-type: podcast
+type: "podcast"
+guest: "Paul Millerd"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=yFckwBtiCUM"
 video_id: "yFckwBtiCUM"
 description: "Paul Millerd spent several years working in strategy consulting and on the “default path” before deciding to walk away to work on his own in 2017. His book, The Pathless Path , chronicles his own journey and deep dive into the history of work and has been read by more than 40,000 people. His podcast, The Pathless Path Podcast, highlights conversations with others following unconventional paths. He also runs the online training business StrategyU, helping people learn the skills of consulting wit"
+summary: "Lenny talks with Paul Millerd about redefining success, money, and belonging, including consumer products, product design, and team leadership."
+tags: ["b2c", "design", "leadership", "b2b", "newsletter", "startups"]
+word_count: 10937
 ---
 
 **Paul Millerd** (00:00:00):

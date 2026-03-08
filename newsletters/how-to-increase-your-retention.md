@@ -2,7 +2,10 @@
 title: "How to increase your retention"
 subtitle: "A peek at this week's 🔓 subscriber-only 🔓 post"
 date: "2020-08-25"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to increase your retention, with takeaways on First, how does one measure retention?, How does one improve retention?, and 1. 🛠 Improve your product."
+tags: ["growth", "analytics", "design", "newsletter", "strategy", "leadership"]
+word_count: 1591
 ---
 
 *Below is a peek at what paid subscribers received this week. If you’d like to read the full post, [consider upgrading](https://www.lennyrachitsky.com/subscribe). Many subscribers expense this newsletter to their team’s learning and development budget, and a growing number of fund are offering it as a value-add to their portfolio companies (just ask!). For everyone else, next week’s post will available to everyone (the free monthly post) and I’m super excited about it, so stay tuned for that!* ❤️

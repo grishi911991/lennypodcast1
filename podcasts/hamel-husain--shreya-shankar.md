@@ -1,12 +1,15 @@
 ---
 title: "Why AI evals are the hottest new skill for product builders | Hamel Husain & Shreya Shankar (creators of the #1 eval course)"
-guest: "Hamel Husain & Shreya Shankar"
 publish_date: "2025-09-25"
-type: podcast
+type: "podcast"
+guest: "Hamel Husain & Shreya Shankar"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=BsWxPI9UM4c"
 video_id: "BsWxPI9UM4c"
 description: "( 16:51 ) → Always start with error analysis (don’t jump into writing evals) → Before writing a single eval, Hamel kicks off by manually reviewing real user traces to uncover upstream issues and patterns."
+summary: "Lenny talks with Hamel Husain & Shreya Shankar about why AI evals are the hottest new skill for product builders, including AI product work, product design, and measurement and analysis."
+tags: ["ai", "design", "analytics", "leadership", "engineering", "b2c"]
+word_count: 19553
 ---
 
 **Lenny Rachitsky** (00:00:00):

@@ -1,7 +1,10 @@
 ---
 title: "A Three-Step Framework For Solving Problems 👌"
 date: "2019-06-14"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of a Three-Step Framework For Solving Problems 👌, with takeaways on A little bit of context first, Step 1: Crystallize the problem you are solving, and Description: What is it?."
+tags: ["leadership", "strategy", "design", "organization", "go-to-market", "newsletter"]
+word_count: 2902
 ---
 
 [![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ec85cabc-5222-4a71-9e48-159f1981c07e_1600x800.png)](https://substackcdn.com/image/fetch/$s_!z_HZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fec85cabc-5222-4a71-9e48-159f1981c07e_1600x800.png)

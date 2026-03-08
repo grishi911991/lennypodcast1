@@ -1,7 +1,10 @@
 ---
 title: "Surviving reorgs, tactically and emotionally - Issue 32"
 date: "2020-06-30"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of surviving reorgs, tactically and emotionally - Issue 32, with takeaways on Making the most of reorgs 🧗‍♀️, Surviving reorgs, emotionally 😰, and 1. Here’s how to think about change."
+tags: ["leadership", "design", "career", "newsletter", "strategy", "growth"]
+word_count: 2313
 ---
 
 *Hello and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. I’m [Lenny](https://twitter.com/lennysan), and each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice**.***

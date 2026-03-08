@@ -2,7 +2,10 @@
 title: "What to do if your product isn’t taking off"
 subtitle: "Seven steps you can take today to try to turn things around"
 date: "2024-01-09"
-type: newsletter
+type: "newsletter"
+summary: "An overview of what to do if your product isn’t taking off, with takeaways on 1. Talk to more users (actually do it), 2. Change your target audience/ICP, and 3. Change your positioning/messaging/pitch."
+tags: ["newsletter", "design", "startups", "b2c", "go-to-market", "growth"]
+word_count: 4496
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

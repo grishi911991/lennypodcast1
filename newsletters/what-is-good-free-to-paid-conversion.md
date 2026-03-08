@@ -2,7 +2,10 @@
 title: "What is good free-to-paid conversion"
 subtitle: "Benchmarks of good and great free-to-paid conversion rates based on a survey of 1,000+ products"
 date: "2023-08-01"
-type: newsletter
+type: "newsletter"
+summary: "An overview of what is good free-to-paid conversion, with takeaways on 1. What exactly is “free-to-paid conversion”?, 4. How do I increase my free-to-paid conversion?, and a. Sales outreach."
+tags: ["b2b", "growth", "design", "newsletter", "pricing", "strategy"]
+word_count: 2863
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

@@ -1,12 +1,15 @@
 ---
 title: "Anthropic’s CPO on what comes next | Mike Krieger (co-founder of Instagram)"
-guest: "Mike Krieger"
 publish_date: "2025-06-05"
-type: podcast
+type: "podcast"
+guest: "Mike Krieger"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=DKrBGOFs0GY"
 video_id: "DKrBGOFs0GY"
 description: "Stripe —Helping companies of all sizes grow revenue"
+summary: "Lenny talks with Mike Krieger about anthropic’s CPO on what comes next, including AI product work, product design, and engineering tradeoffs."
+tags: ["ai", "design", "engineering", "strategy", "newsletter", "startups"]
+word_count: 13926
 ---
 
 **Lenny Rachitsky** (00:00:00):

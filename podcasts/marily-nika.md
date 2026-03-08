@@ -1,12 +1,15 @@
 ---
 title: "AI and product management | Marily Nika (Meta, Google)"
-guest: "Marily Nika"
 publish_date: "2023-02-05"
-type: podcast
+type: "podcast"
+guest: "Marily Nika"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=qNPPoj1qUG0"
 video_id: "qNPPoj1qUG0"
 description: "Marily is a computer scientist and an AI Product Leader currently working for Meta’s reality labs. Previously, Marily was at Google for 8 years, and in 2014 she completed a PhD in Machine Learning. She is also an Executive Fellow at Harvard Business School and she has taught numerous courses, actively teaching AI Product Management on Maven and at Harvard. Marily joins us in today's episode to shed light on the role of AI in product management. She shares her insights on how AI is empowering her"
+summary: "Lenny talks with Marily Nika about aI and product management, including AI product work, product design, and measurement and analysis."
+tags: ["ai", "design", "analytics", "leadership", "product-management", "growth"]
+word_count: 9465
 ---
 
 Marily Nika (00:00):

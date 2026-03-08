@@ -1,12 +1,15 @@
 ---
 title: "LinkedIn’s product evolution and the art of building complex systems | Hari Srinivasan (LinkedIn)"
-guest: "Hari Srinivasan"
 publish_date: "2023-07-16"
-type: podcast
+type: "podcast"
+guest: "Hari Srinivasan"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=ZUwkTs_QWqg"
 video_id: "ZUwkTs_QWqg"
 description: "Hari Srinivasan is VP of Product at LinkedIn Talent Solutions, where he oversees LinkedIn Recruiter, LinkedIn Jobs, and LinkedIn Learning. He’s also a frequent guest lecturer at Stanford University. Previously, he served as the CEO and founder of We Created It, which was acquired by LinkedIn in 2014. Hari has a passion for building products, with experience ranging from creating the first U.S. hybrid SUV to developing a No. 1 app and writing a beloved children’s book. In today’s episode, we disc"
+summary: "Lenny talks with Hari Srinivasan about linkedIn’s product evolution and the art of building complex systems, including product design, strategic decision-making, and career development."
+tags: ["design", "strategy", "career", "leadership", "podcast", "product-management"]
+word_count: 14042
 ---
 
 **Hari Srinivasan** (00:00:00):

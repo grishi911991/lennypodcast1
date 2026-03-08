@@ -2,7 +2,10 @@
 title: "Why your AI product needs a different development lifecycle"
 subtitle: "Introducing the Continuous Calibration/Continuous Development (CC/CD) framework"
 date: "2025-08-19"
-type: newsletter
+type: "newsletter"
+summary: "An examination of why your AI product needs a different development lifecycle, with takeaways on 1. AI products are inherently non-deterministic, The Continuous Calibration/Continuous Development framework, and CD 1. Scope capability and curate data."
+tags: ["ai", "design", "leadership", "newsletter", "engineering", "b2b"]
+word_count: 4517
 ---
 
 *👋 Welcome to a **✨ free edition ✨** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny)***

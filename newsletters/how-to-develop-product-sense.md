@@ -2,7 +2,10 @@
 title: "How to develop product sense"
 subtitle: "With guest author Jules Walter"
 date: "2022-03-15"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to develop product sense, with takeaways on What exactly is product sense? 🤔, Building product sense, and 1. Observe people interacting with products 🕵🏾."
+tags: ["design", "b2c", "newsletter", "product-management", "analytics", "growth"]
+word_count: 4029
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a ✨ **monthly free edition**✨ of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, working with humans, and anything else that’s stressing you out about work.*

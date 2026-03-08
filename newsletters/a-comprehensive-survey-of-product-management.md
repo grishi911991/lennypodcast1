@@ -1,7 +1,10 @@
 ---
 title: "A comprehensive survey of Product Management"
 date: "2020-12-22"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of a comprehensive survey of Product Management, with takeaways on Who took the survey, Being a Product Manager, and Getting promoted."
+tags: ["leadership", "design", "product-management", "engineering", "newsletter", "analytics"]
+word_count: 1485
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a ✨ **once-a-month-free-edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*

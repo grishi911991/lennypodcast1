@@ -1,7 +1,10 @@
 ---
 title: "How to run SEO experiments"
 date: "2020-12-15"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to running SEO experiments, with takeaways on Running SEO Experiments, 4. What should I measure with SEO experiments?, and 5. How do I run an SEO experiment?."
+tags: ["analytics", "design", "b2c", "growth", "go-to-market", "newsletter"]
+word_count: 3728
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice 🤜🤛*

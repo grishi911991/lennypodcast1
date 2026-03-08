@@ -2,7 +2,10 @@
 title: "Introducing DRICE: a modern prioritization framework"
 subtitle: "Boost your experiment win rate and help your team drive more impact"
 date: "2023-11-07"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of introducing DRICE: a modern prioritization framework, with takeaways on Part 1: RICE, Example: “Checkout with PayPal” vs. “free-trial promo codes”, and Sizing heuristics."
+tags: ["leadership", "engineering", "design", "product-management", "growth", "pricing"]
+word_count: 3092
 ---
 
 *👋 Hey, I*’*m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

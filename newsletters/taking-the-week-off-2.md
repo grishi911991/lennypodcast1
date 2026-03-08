@@ -2,7 +2,10 @@
 title: "Taking the week off"
 subtitle: "Back next week!"
 date: "2024-03-19"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of taking the week off, with takeaways on I’m going on a trip (via [Google Trends](https://searchingthe.world/)), I don’t want to get sick (via [Substack](https://michellerial.substack.com/p/its-germ-season)), and I want to create great work (via [IG](https://www.instagram.com/michellerial/))."
+tags: ["newsletter", "organization"]
+word_count: 182
 ---
 
 I’m taking this week off to celebrate my wife’s birthday.

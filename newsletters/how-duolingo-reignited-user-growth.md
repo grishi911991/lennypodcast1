@@ -2,7 +2,10 @@
 title: "How Duolingo reignited user growth"
 subtitle: "The story behind Duolingo's 350% growth acceleration, leaderboards, streaks, notifications, and innovative growth model"
 date: "2023-02-28"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of how Duolingo reignited user growth, with takeaways on Phase 1: Increasing gamification, Phase 2: Referrals, and Time to regroup."
+tags: ["growth", "leadership", "design", "newsletter", "strategy", "analytics"]
+word_count: 4718
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*

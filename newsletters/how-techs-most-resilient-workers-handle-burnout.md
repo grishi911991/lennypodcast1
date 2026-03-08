@@ -2,7 +2,10 @@
 title: "How tech’s most resilient workers handle burnout"
 subtitle: "Introducing ARMOR: a new framework building on our tech worker sentiment survey insights"
 date: "2025-06-17"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of how tech’s most resilient workers handle burnout, with takeaways on Introducing ARMOR: five shields against burnout, A: Autonomy, and 2. Hit your goals to build trust."
+tags: ["newsletter", "design", "ai", "career", "engineering", "b2c"]
+word_count: 3224
 ---
 
 *👋 Welcome to a **🔒 subscriber-only edition 🔒** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***

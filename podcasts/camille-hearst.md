@@ -1,10 +1,13 @@
 ---
 title: "Monetizing passions, scaling marketplaces, and stories from a creator economy vet | Camille Hearst (Spotify, Patreon, Apple, YouTube)"
-guest: "Camille Hearst"
 publish_date: "2023-08-20"
-type: podcast
+type: "podcast"
+guest: "Camille Hearst"
 channel: "Lenny's Podcast"
 description: "(04:24) Camille’s role as Head of Fan Monetization at Spotify"
+summary: "Lenny talks with Camille Hearst about monetizing passions, scaling marketplaces, and stories from a creator economy vet, including consumer products, pricing decisions, and product design."
+tags: ["b2c", "pricing", "design", "strategy", "podcast", "leadership"]
+word_count: 11815
 ---
 
 **Camille Hearst** (00:00:00):

@@ -1,12 +1,15 @@
 ---
 title: "The one question that saves product careers | Matt LeMay"
-guest: "Matt LeMay"
 publish_date: "2025-08-14"
-type: podcast
+type: "podcast"
+guest: "Matt LeMay"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=ts9ZvlkeWGs"
 video_id: "ts9ZvlkeWGs"
 description: "Enterpret —Transform customer feedback into product growth"
+summary: "Lenny talks with Matt LeMay about the one question that saves product careers, including team leadership, product design, and product strategy and execution."
+tags: ["leadership", "design", "product-management", "career", "newsletter", "podcast"]
+word_count: 17480
 ---
 
 **Matt LeMay** (00:00:00):

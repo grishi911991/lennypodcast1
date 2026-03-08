@@ -2,7 +2,10 @@
 title: "How marketplaces win"
 subtitle: "Your three paths to marketplace success"
 date: "2021-08-03"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of how marketplaces win, with takeaways on Option 1: Convenience, Option 2: Price, and Option 3: Unlocking desirable supply."
+tags: ["strategy", "newsletter", "design", "leadership", "product-management", "startups"]
+word_count: 1658
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice. On to this week’s question!*

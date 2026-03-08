@@ -2,7 +2,10 @@
 title: "Why marketplaces fail"
 subtitle: "The top five marketplaces failure modes — lessons from 30+ marketplaces"
 date: "2021-04-13"
-type: newsletter
+type: "newsletter"
+summary: "An examination of why marketplaces fail, with takeaways on Sharingear: Rent musical instrument from other people, Neighborrow: Rent tools and appliances from your neighbors, and Kitchensurfing: A professional chef in your kitchen."
+tags: ["strategy", "design", "startups", "leadership", "pricing", "newsletter"]
+word_count: 3711
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

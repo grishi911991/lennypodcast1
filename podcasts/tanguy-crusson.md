@@ -1,12 +1,15 @@
 ---
 title: "Hard-won lessons building 0 to 1 inside Atlassian | Tanguy Crusson (Head of Jira Product Discovery)"
-guest: "Tanguy Crusson"
 publish_date: "2024-06-16"
-type: podcast
+type: "podcast"
+guest: "Tanguy Crusson"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=cZqpqb5qR5A"
 video_id: "cZqpqb5qR5A"
 description: "Why large companies with so many advantages still fail at creating new products"
+summary: "Lenny talks with Tanguy Crusson about hard-won lessons building 0 to 1 inside Atlassian, including product design, team leadership, and startup building."
+tags: ["design", "leadership", "startups", "strategy", "product-management", "b2b"]
+word_count: 21329
 ---
 
 **Tanguy Crusson** (00:00:00):

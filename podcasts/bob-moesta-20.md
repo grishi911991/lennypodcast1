@@ -1,12 +1,15 @@
 ---
 title: "The ultimate guide to JTBD | Bob Moesta (co-creator of the framework)"
-guest: "Bob Moesta 2.0"
 publish_date: "2023-08-24"
-type: podcast
+type: "podcast"
+guest: "Bob Moesta 2.0"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=xQV7HVyAJjc"
 video_id: "xQV7HVyAJjc"
 description: "(04:04) A simple explanation of the Jobs To Be Done framework"
+summary: "Lenny talks with Bob Moesta 2.0 about the ultimate guide to JTBD, including career development, product design, and startup building."
+tags: ["career", "design", "startups", "leadership", "podcast", "b2c"]
+word_count: 19156
 ---
 
 **Lenny Rachitsky** (00:00:00):

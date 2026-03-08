@@ -1,12 +1,15 @@
 ---
 title: "The ultimate guide to JTBD | Bob Moesta (co-creator of the framework)"
-guest: "Bob Moesta"
 publish_date: "2023-08-24"
-type: podcast
+type: "podcast"
+guest: "Bob Moesta"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=xQV7HVyAJjc"
 video_id: "xQV7HVyAJjc"
 description: "(04:04) A simple explanation of the Jobs To Be Done framework"
+summary: "Lenny talks with Bob Moesta about the ultimate guide to JTBD, including product design, B2B products, and product strategy and execution."
+tags: ["design", "b2b", "product-management", "startups", "podcast", "ai"]
+word_count: 13955
 ---
 
 **Bob Moesta** (00:00:00):

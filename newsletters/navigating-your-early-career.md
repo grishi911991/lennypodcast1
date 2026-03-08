@@ -1,7 +1,10 @@
 ---
 title: "Navigating your early career"
 date: "2020-08-11"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of navigating your early career, with takeaways on 1. Don’t over-optimize for the resume, 4. Work with great people, and 5. Never stop learning."
+tags: ["career", "design", "leadership", "newsletter", "engineering", "startups"]
+word_count: 2030
 ---
 
 *Hello and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. I’m [Lenny](https://twitter.com/lennysan), and each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice**.***

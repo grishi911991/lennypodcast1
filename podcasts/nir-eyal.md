@@ -1,12 +1,15 @@
 ---
 title: "Strategies for becoming less distracted and improving focus | Nir Eyal (author of Indistractable and Hooked)"
-guest: "Nir Eyal"
 publish_date: "2023-12-29"
-type: podcast
+type: "podcast"
+guest: "Nir Eyal"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=WSscIIY609c"
 video_id: "WSscIIY609c"
 description: "Nir Eyal is the author of two best-selling books, Hooked: How to Build Habit-Forming Products and Indistractable: How to Control Your Attention and Choose Your Life . He writes, consults, and teaches at the intersection of psychology, technology, and business. His books have sold over 1 million copies in more than 30 languages; he has taught at Stanford’s Graduate School of Business and its Design School; and he has started and sold two startups since 2003. In our conversation, we discuss: • Str"
+summary: "Lenny talks with Nir Eyal about strategies for becoming less distracted and improving focus, including strategic decision-making, product design, and consumer products."
+tags: ["strategy", "design", "b2c", "career", "growth", "podcast"]
+word_count: 18240
 ---
 
 **Nir Eyal** (00:00:00):

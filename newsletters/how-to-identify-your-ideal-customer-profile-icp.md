@@ -2,7 +2,10 @@
 title: "How to identify your ideal customer profile (ICP)"
 subtitle: "Part three of my seven-part series on kickstarting and scaling a B2B business"
 date: "2023-08-29"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to identify your ideal customer profile (ICP), with takeaways on How to identify your ICP, Eventually, you’ll be forced to figure it out, and Be careful not to pattern-match too quickly."
+tags: ["startups", "b2b", "leadership", "design", "engineering", "b2c"]
+word_count: 6598
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

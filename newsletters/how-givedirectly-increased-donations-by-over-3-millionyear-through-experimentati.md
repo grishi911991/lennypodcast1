@@ -2,7 +2,10 @@
 title: "How GiveDirectly increased donations by over $3 million/year through experimentation"
 subtitle: "Wins, misses, and lessons from GiveDirectly’s donation-optimizing journey"
 date: "2024-12-03"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of how GiveDirectly increased donations by over $3 million/year through experimentation, with takeaways on Homepage design and interactivity matter, How we tried matching donors and recipients—for real, and 2. Any initial increase in retention eventually faded."
+tags: ["design", "strategy", "analytics", "growth", "leadership", "ai"]
+word_count: 3268
 ---
 
 *👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Hire your next product leader](https://www.lennysjobs.com/)** | **[My favorite Maven courses](https://maven.com/lenny)** | **[Swag](https://lennyswag.com/)***

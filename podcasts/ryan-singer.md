@@ -1,12 +1,15 @@
 ---
 title: "A better way to plan, build, and ship products | Ryan Singer (creator of “Shape Up,” early employee at 37signals)"
-guest: "Ryan Singer"
 publish_date: "2025-03-30"
-type: podcast
+type: "podcast"
+guest: "Ryan Singer"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=GF-yUANql0c"
 video_id: "GF-yUANql0c"
 description: "WorkOS —Modern identity platform for B2B SaaS, free up to 1 million MAUs"
+summary: "Lenny talks with Ryan Singer about a better way to plan, build, and ship products, including product design, team leadership, and engineering tradeoffs."
+tags: ["design", "leadership", "engineering", "startups", "podcast", "ai"]
+word_count: 19695
 ---
 
 **Ryan Singer** (00:00:00):

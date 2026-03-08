@@ -1,12 +1,15 @@
 ---
 title: "4 questions Shreyas Doshi wishes he’d asked himself sooner | Former PM leader at Stripe, Twitter, Google"
-guest: "Shreyas Doshi"
 publish_date: "2024-10-31"
-type: podcast
+type: "podcast"
+guest: "Shreyas Doshi"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=atS060bNpE0"
 video_id: "atS060bNpE0"
 description: "Shreyas Doshi is a former product leader at Stripe, Twitter, Google, and Yahoo. He’s now a full-time advisor and coach to founders and executives. Shreyas is known for his incredibly insightful writing on products, which has garnered him a passionate following in the PM and startup community. Last week, we sat down together at the very first Lenny and Friends Summit in San Francisco for a special live episode. We covered:"
+summary: "Lenny talks with Shreyas Doshi about 4 questions Shreyas Doshi wishes he’d asked himself sooner, including team leadership, product design, and engineering tradeoffs."
+tags: ["leadership", "design", "engineering", "product-management", "b2b", "career"]
+word_count: 14194
 ---
 
 **Lenny** (00:00:03):

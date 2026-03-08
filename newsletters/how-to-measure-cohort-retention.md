@@ -2,7 +2,10 @@
 title: "How to measure cohort retention"
 subtitle: "A deep dive into the formulas, visualizations, and SQL you need to accurately measure and report on cohort retention—a guest post by Olga Berezovsky"
 date: "2022-08-30"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to measure cohort retention, with takeaways on Step 1. Define “active”, Step 2. Differentiate users from customers, and Step 3. Pick your retention type."
+tags: ["growth", "analytics", "b2c", "newsletter", "design", "b2b"]
+word_count: 4061
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*

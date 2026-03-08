@@ -1,12 +1,15 @@
 ---
 title: "Why great AI products are all about the data | Shaun Clowes (CPO Confluent, ex-Salesforce, Atlassian)"
-guest: "Shaun Clowes"
 publish_date: "2024-12-29"
-type: podcast
+type: "podcast"
+guest: "Shaun Clowes"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=yVS1gTAQYSU"
 video_id: "yVS1gTAQYSU"
 description: "Shaun Clowes is the chief product officer at Confluent and former CPO at Salesforce’s MuleSoft and at Metromile. He was also the first head of growth at Atlassian, where he led product for Jira Agile and built the first-ever B2B growth team. In our conversation, we discuss:"
+summary: "Lenny talks with Shaun Clowes about why great AI products are all about the data, including product strategy and execution, team leadership, and AI product work."
+tags: ["product-management", "leadership", "ai", "design", "career", "b2b"]
+word_count: 16459
 ---
 
 **Lenny Rachitsky** (00:00:00):

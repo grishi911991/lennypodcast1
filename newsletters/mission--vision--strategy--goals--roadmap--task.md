@@ -2,7 +2,10 @@
 title: "Mission → Vision → Strategy → Goals → Roadmap → Task"
 subtitle: "As taught to us by Oceans Eleven"
 date: "2022-10-18"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of mission → Vision → Strategy → Goals → Roadmap → Task, with takeaways on Where should you start?, Vision: Great wealth (and get back with Tess), and Goal: Walk out with $150,000,000."
+tags: ["strategy", "newsletter", "product-management", "design", "leadership", "go-to-market"]
+word_count: 1457
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, career, and anything else that’s stressing you out about your work.*

@@ -1,12 +1,15 @@
 ---
 title: "Brian Chesky's secret mentor who died 9 times, started the Burning Man board, and built the world's first midlife wisdom school | Chip Conley (founder of MEA)"
-guest: "Chip Conley"
 publish_date: "2025-08-03"
-type: podcast
+type: "podcast"
+guest: "Chip Conley"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=R5_ypwiRIyo"
 video_id: "R5_ypwiRIyo"
 description: "Great Question —Empower everyone to run great research"
+summary: "Lenny talks with Chip Conley about brian Chesky's secret mentor who died 9 times, started the Burning Man board, and built the world's first midlife wisdom school, including team leadership, product design, and startup building."
+tags: ["leadership", "design", "startups", "career", "product-management", "newsletter"]
+word_count: 13744
 ---
 
 **Lenny Rachitsky** (00:00:00):

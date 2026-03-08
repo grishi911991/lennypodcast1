@@ -2,7 +2,10 @@
 title: "What 5 years at Reddit taught us about building for a highly opinionated user base"
 subtitle: "A framework, from the front lines of Reddit, for turning a sometimes combative relationship with users into a strong, productive partnership"
 date: "2023-06-27"
-type: newsletter
+type: "newsletter"
+summary: "An overview of what 5 years at Reddit taught us about building for a highly opinionated user base, with takeaways on 1. Identify and measure your Trust Vault, 1. Assemble a representative group, and 3. Build process and cadence for connecting."
+tags: ["leadership", "design", "b2c", "go-to-market", "newsletter", "product-management"]
+word_count: 4547
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

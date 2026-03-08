@@ -2,7 +2,10 @@
 title: "How to win in consumer subscription"
 subtitle: "Learnings from Noom, Duolingo, Grammarly, Calm, Spotify, Future, Flo, and others"
 date: "2022-05-17"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to win in consumer subscription, with takeaways on Pattern #1: Obsession with efficiency, Bonus advice, and 1. Encourage longer plans."
+tags: ["growth", "design", "b2c", "leadership", "strategy", "startups"]
+word_count: 4700
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice. Now, on to this week’s post…*

@@ -1,12 +1,15 @@
 ---
 title: "The power of strategic narrative | Andy Raskin"
-guest: "Andy Raskin_"
 publish_date: "2023-05-28"
-type: podcast
+type: "podcast"
+guest: "Andy Raskin_"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=dkVJnaxDlXE"
 video_id: "dkVJnaxDlXE"
 description: "Andy Raskin helps CEOs align their leadership teams around a strategic narrative—a single story that powers success in sales, marketing, product, fundraising, and recruiting. His clients include Gong, Dropbox, Uber, Salesforce, Square, and IBM. In today’s episode, we discuss:"
+summary: "Lenny talks with Andy Raskin_ about the power of strategic narrative, including B2B products, strategic decision-making, and product design."
+tags: ["b2b", "strategy", "design", "leadership", "career", "podcast"]
+word_count: 10688
 ---
 
 **Andy Raskin** (00:00:00):

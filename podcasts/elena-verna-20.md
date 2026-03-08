@@ -1,10 +1,13 @@
 ---
 title: "Elena Verna on how B2B growth is changing, product-led growth, product-led sales, why you should go freemium not trial, what features to make free, and much more"
-guest: "Elena Verna 2.0"
 publish_date: "2022-06-23"
-type: podcast
+type: "podcast"
+guest: "Elena Verna 2.0"
 channel: "Lenny's Podcast"
 description: "Elena Verna has led growth at some of today’s most successful B2B businesses, including Miro as CMO, Surveymonkey as SVP of Growth, and now at Amplitude as interim Head of Growth. She’s also worked closely with over a dozen companies on growth and product strategy, including companies like MongoDB, Clockwise, and Netlify (where she sits on the board of directors). Elena is undoubtedly one of the smartest people on growth strategy in the world."
+summary: "Lenny talks with Elena Verna 2.0 about elena Verna on how B2B growth is changing, product-led growth, product-led sales, why you should go freemium not trial, what features to make free, and much more, including B2B products, growth systems, and product design."
+tags: ["b2b", "growth", "design", "leadership", "pricing", "podcast"]
+word_count: 12950
 ---
 
 **Elena Verna** (00:00:00):

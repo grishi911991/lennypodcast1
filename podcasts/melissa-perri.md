@@ -1,10 +1,13 @@
 ---
 title: "How to create a winning product strategy | Melissa Perri"
-guest: "Melissa Perri"
 publish_date: "2022-07-28"
-type: podcast
+type: "podcast"
+guest: "Melissa Perri"
 channel: "Lenny's Podcast"
 description: "Every company wants to develop a winning strategy—but what are signs your strategy isn’t working, and how do you change course? Melissa Perri has worked trained PMs and product leaders at nearly all the Fortune 100 companies, and in this conversation shares how to reset a struggling strategy, align your team, and build winning strategy. Join us."
+summary: "Lenny talks with Melissa Perri about how to create a winning product strategy, including product design, product strategy and execution, and team leadership."
+tags: ["design", "product-management", "leadership", "engineering", "strategy", "go-to-market"]
+word_count: 16582
 ---
 
 **Lenny Rachitsky** (00:00:00):

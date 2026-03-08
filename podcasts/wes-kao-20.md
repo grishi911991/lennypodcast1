@@ -1,12 +1,15 @@
 ---
 title: "Become a better communicator: Specific frameworks to improve your clarity, influence, and impact | Wes Kao (coach, entrepreneur, advisor)"
-guest: "Wes Kao 2.0"
 publish_date: "2025-04-06"
-type: podcast
+type: "podcast"
+guest: "Wes Kao 2.0"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=BIvVGhy_VxU"
 video_id: "BIvVGhy_VxU"
 description: "WorkOS —Modern identity platform for B2B SaaS, free up to 1 million MAUs"
+summary: "Lenny talks with Wes Kao 2.0 about become a better communicator: Specific frameworks to improve your clarity, influence, and impact, including team leadership, B2B products, and practical product lessons."
+tags: ["leadership", "b2b", "newsletter", "organization", "podcast", "strategy"]
+word_count: 17584
 ---
 
 **Wes Kao** (00:00:00):

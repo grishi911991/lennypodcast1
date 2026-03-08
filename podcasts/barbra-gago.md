@@ -1,12 +1,15 @@
 ---
 title: "Category creation and brand building | Barbra Gago (Pando, Miro, Greenhouse, Culture Amp)"
-guest: "Barbra Gago"
 publish_date: "2022-10-27"
-type: podcast
+type: "podcast"
+guest: "Barbra Gago"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=gCEaUfZUuI0"
 video_id: "gCEaUfZUuI0"
 description: "Barbra Gago is the founder and CEO of Pando, where she’s democratizing career progression. Previously she worked as the Chief Marketing Officer and Global Head of Marketing at Miro, where she helped create an entirely new software category for Miro, and also served as VP of Marketing at Greenhouse, where she led go-to-market strategy. In today’s episode, we cover three main topics: category creation, branding and rebranding, and building opinionated software. Barbra discusses how she was able to"
+summary: "Lenny talks with Barbra Gago about category creation and brand building, including product design, strategic decision-making, and team leadership."
+tags: ["design", "strategy", "leadership", "b2b", "engineering", "growth"]
+word_count: 10117
 ---
 
 Barbra Gago (00:00):

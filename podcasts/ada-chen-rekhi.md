@@ -1,12 +1,15 @@
 ---
 title: "How to make better decisions and build a joyful career | Ada Chen Rekhi (Notejoy, LinkedIn, SurveyMonkey)"
-guest: "Ada Chen Rekhi"
 publish_date: "2023-04-16"
-type: podcast
+type: "podcast"
+guest: "Ada Chen Rekhi"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=N64vIY2nJQo"
 video_id: "N64vIY2nJQo"
 description: "Ada Chen Rekhi is an executive coach and co-founder of Notejoy. She helps founders scale themselves alongside their teams. She has over a decade of experience leading teams through periods of rapid transition, from the chaos of founding early-stage startups to leadership roles in growing SurveyMonkey and LinkedIn. In today’s podcast, we discuss:"
+summary: "Lenny talks with Ada Chen Rekhi about how to make better decisions and build a joyful career, including product design, strategic decision-making, and career development."
+tags: ["design", "strategy", "career", "leadership", "startups", "growth"]
+word_count: 15592
 ---
 
 **Ada Chen Rekhi** (00:00:00):

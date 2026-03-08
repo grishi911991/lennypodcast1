@@ -2,7 +2,10 @@
 title: "AI tools are overdelivering: results from our large-scale AI productivity survey"
 subtitle: "What exactly AI is doing for people, which AI tools have product-market fit, where the biggest opportunities remain, and what it all means"
 date: "2025-12-23"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of aI tools are overdelivering: results from our large-scale AI productivity survey, with takeaways on Where are the opportunities for more AI help?, Which AI tools have product-market fit?, and The downsides of AI productivity."
+tags: ["ai", "design", "engineering", "startups", "strategy", "newsletter"]
+word_count: 4813
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Fav AI/PM courses](https://maven.com/lenny) | [Fav public speaking course](https://ultraspeaking.com/lennyslist?via=lenny)***

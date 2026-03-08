@@ -1,7 +1,10 @@
 ---
 title: "Flywheels, flywheels, flywheels"
 date: "2020-08-18"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of flywheels, flywheels, flywheels, with takeaways on How to create your own flywheel, 1. First, why create a flywheel?, and 2. Start with a list."
+tags: ["design", "leadership", "engineering", "growth", "b2b", "career"]
+word_count: 2035
 ---
 
 *Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a**🔒 subscriber-only edition 🔒**of my newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice* 🤜🤛

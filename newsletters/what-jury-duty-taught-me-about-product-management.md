@@ -2,7 +2,10 @@
 title: "What jury duty taught me about product management"
 subtitle: "Unexpected parallels and hidden lessons about leadership and product management from my experience on a jury"
 date: "2023-04-25"
-type: newsletter
+type: "newsletter"
+summary: "An overview of what jury duty taught me about product management, with takeaways on 1. Be super-selective about who’s in the room, 5. Influence = evidence + trust, and 📣 Join Lenny’s Talent Collective 📣."
+tags: ["leadership", "organization", "design", "newsletter", "career", "product-management"]
+word_count: 2144
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

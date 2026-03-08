@@ -1,12 +1,15 @@
 ---
 title: "How to build trust and grow as a product leader | Fareed Mosavat (Reforge, Slack, Instacart, Zynga, Pixar)"
-guest: "Fareed Mosavat"
 publish_date: "2022-10-23"
-type: podcast
+type: "podcast"
+guest: "Fareed Mosavat"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=oo0jSep7pzc"
 video_id: "oo0jSep7pzc"
 description: "Fareed Mosavat is the Chief Development officer at Reforge where he leads teams that help product managers in all stages in their career access tools to help them get even better. Fareed’s fascinating career began in engineering for Pixar, where he learned the art of storytelling and collaboration. In today’s episode, Fareed shares the most important skills to flex to earn the trust of your manager and co-workers, the four types of product work—and why you need to understand all four. He also pr"
+summary: "Lenny talks with Fareed Mosavat about how to build trust and grow as a product leader, including team leadership, product design, and growth systems."
+tags: ["leadership", "design", "growth", "analytics", "career", "engineering"]
+word_count: 13018
 ---
 
 **Fareed Mosavat** (00:00:00):

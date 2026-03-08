@@ -2,7 +2,10 @@
 title: "Growth inflections"
 subtitle: "Stories behind growth unlocks for Figma, Facebook, Airbnb, YouTube, Tinder, DoorDash, and others"
 date: "2023-02-14"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of growth inflections, with takeaways on 1. Product improvements, Figma (releasing team libraries), and Snap (launching ephemeral messaging, Stories, and face filters)."
+tags: ["growth", "go-to-market", "design", "strategy", "leadership", "newsletter"]
+word_count: 4797
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and working with humans.*

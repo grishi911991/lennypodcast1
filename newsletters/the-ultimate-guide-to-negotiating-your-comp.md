@@ -2,7 +2,10 @@
 title: "The ultimate guide to negotiating your comp"
 subtitle: "The step-by-step guide that’s helped hundreds of leaders secure life-changing compensation"
 date: "2025-05-06"
-type: newsletter
+type: "newsletter"
+summary: "A guide to the ultimate guide to negotiating your comp, with takeaways on Your negotiation playbook, G: Gather intelligence that others miss, and 1. Organization dynamics."
+tags: ["leadership", "design", "strategy", "career", "organization", "newsletter"]
+word_count: 6461
 ---
 
 *👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***

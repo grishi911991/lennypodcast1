@@ -2,7 +2,10 @@
 title: "How to describe your business as an equation"
 subtitle: "And why you don’t fully understand your business until you can"
 date: "2024-01-16"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to describe your business as an equation, with takeaways on How to make the most of this post, B2B SaaS equations, and 1. Bottom-up B2B SaaS with seat-based pricing."
+tags: ["b2b", "growth", "b2c", "strategy", "newsletter", "pricing"]
+word_count: 2919
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

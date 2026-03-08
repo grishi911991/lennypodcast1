@@ -2,7 +2,10 @@
 title: "My podcast tech stack, workflows, and lessons"
 subtitle: "Celebrating 10 million downloads 🎉"
 date: "2024-03-12"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of my podcast tech stack, workflows, and lessons, with takeaways on My podcasting lessons so far, 1. Become 100 people’s favorite podcast, and 2. Your audio is your product—make it A+."
+tags: ["career", "design", "newsletter", "podcast", "product-management", "go-to-market"]
+word_count: 4643
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

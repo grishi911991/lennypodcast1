@@ -1,8 +1,11 @@
 ---
 title: "Jeetu Patel"
+type: "podcast"
 guest: "Jeetu Patel"
-type: podcast
 channel: "Lenny's Podcast"
+summary: "Lenny talks with Jeetu Patel about AI product work, team leadership, and product design."
+tags: ["ai", "leadership", "design", "engineering", "b2b", "analytics"]
+word_count: 16199
 ---
 
 **Jeetu Patel** (00:00:00):

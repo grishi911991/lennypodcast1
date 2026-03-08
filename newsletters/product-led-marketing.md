@@ -2,7 +2,10 @@
 title: "Product-led marketing"
 subtitle: "How to get traffic and users for your product at a near-$0 CAC"
 date: "2023-03-28"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of product-led marketing, with takeaways on Examples of product-led marketing, 1. Organic search and SEO, and i. Free sidecar products built with marketing intent."
+tags: ["design", "growth", "strategy", "b2b", "newsletter", "engineering"]
+word_count: 3434
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

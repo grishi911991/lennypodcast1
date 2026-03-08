@@ -2,7 +2,10 @@
 title: "How to become a supermanager with AI"
 subtitle: "AI is ushering in an era of “super ICs.” What about managers?"
 date: "2024-11-19"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to becoming a supermanager with AI, with takeaways on Strategy 1: Level up your team’s writing skills, Strategy 2: Turn your team into debate champions, and Strategy 3: Help your team master synthesis skills."
+tags: ["leadership", "ai", "design", "product-management", "strategy", "newsletter"]
+word_count: 3836
 ---
 
 *👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Hire your next product leader](https://www.lennysjobs.com/)** | **[My favorite Maven courses](https://maven.com/lenny)** | **[Swag](https://lennyswag.com/)***

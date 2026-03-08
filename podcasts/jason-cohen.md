@@ -1,12 +1,15 @@
 ---
 title: "5 questions to ask when your product stops growing | Jason Cohen (2x unicorn founder)"
-guest: "Jason Cohen"
 publish_date: "2026-01-25"
-type: podcast
+type: "podcast"
+guest: "Jason Cohen"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=8xLquwfx6p0"
 video_id: "8xLquwfx6p0"
 description: "Jason’s five-step framework: logo retention, pricing, NRR, marketing channels, target market"
+summary: "Lenny talks with Jason Cohen about 5 questions to ask when your product stops growing, including growth systems, strategic decision-making, and startup building."
+tags: ["growth", "strategy", "startups", "design", "newsletter", "pricing"]
+word_count: 21523
 ---
 
 **Lenny Rachitsky** (00:00:00):

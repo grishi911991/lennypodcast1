@@ -1,12 +1,15 @@
 ---
 title: "The power user’s guide to Codex: parallelizing workflows, planning techniques, advanced context engineering tips, automating code reviews, and more | Alexander Embiricos"
-guest: "Alexander Embiricos"
 publish_date: "2026-01-12"
-type: podcast
+type: "podcast"
+guest: "Alexander Embiricos"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=xeZDHGjG5zM"
 video_id: "xeZDHGjG5zM"
 description: "How to set up and use Codex in VS Code and terminal environments for both simple and complex coding tasks"
+summary: "Lenny talks with Alexander Embiricos about the power user’s guide to Codex: parallelizing workflows, planning techniques, advanced context engineering tips, automating code reviews, and more, including engineering tradeoffs, product design, and AI product work."
+tags: ["engineering", "design", "ai", "leadership", "startups", "organization"]
+word_count: 17382
 ---
 
 **Lenny Rachitsky** (00:00:00):

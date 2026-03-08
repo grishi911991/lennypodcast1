@@ -1,8 +1,11 @@
 ---
 title: "Gustav Söderström"
+type: "podcast"
 guest: "Gustav Söderström"
-type: podcast
 channel: "Lenny's Podcast"
+summary: "Lenny talks with Gustav Söderström about product design, team leadership, and strategic decision-making."
+tags: ["design", "leadership", "strategy", "ai", "career", "podcast"]
+word_count: 15424
 ---
 
 **Gustav Söderström** (00:00:00):

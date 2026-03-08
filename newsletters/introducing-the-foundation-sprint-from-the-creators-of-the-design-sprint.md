@@ -2,7 +2,10 @@
 title: "Introducing the Foundation Sprint: From the creators of the Design Sprint"
 subtitle: "An exclusive first look at Jake Knapp and John Zeratsky’s new book, Click, and the new 2-day process for jump-starting big projects right"
 date: "2025-01-28"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of introducing the Foundation Sprint: From the creators of the Design Sprint, with takeaways on The Stockholm solution, The quest for the perfect start, and The Founding Hypothesis."
+tags: ["design", "leadership", "startups", "strategy", "career", "newsletter"]
+word_count: 4148
 ---
 
 *👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***

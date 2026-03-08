@@ -2,7 +2,10 @@
 title: "Essential reading for product builders—part 2"
 subtitle: "10 more timeless essays you probably haven’t read but should"
 date: "2025-08-12"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of essential reading for product builders—part 2, with takeaways on 1. [Building Products](https://medium.com/the-year-of-the-looking-glass/building-products-91aa93bea4bb), by Julie Zhuo, 2. [Communication Is the Job](https://boz.com/articles/communication-is-the-job), by Andrew Bosworth, and 4. [Distrib"
+tags: ["design", "newsletter", "startups", "strategy", "leadership", "growth"]
+word_count: 2218
 ---
 
 *👋 Welcome to a **🔒 paid edition 🔒** of my weekly newsletter. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny)***

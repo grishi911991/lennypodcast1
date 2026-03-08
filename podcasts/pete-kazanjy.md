@@ -1,12 +1,15 @@
 ---
 title: "Founder-led sales | Pete Kazanjy (Founding Sales, Atrium)"
-guest: "Pete Kazanjy"
 publish_date: "2022-12-15"
-type: podcast
+type: "podcast"
+guest: "Pete Kazanjy"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=cZd5234Eem0"
 video_id: "cZd5234Eem0"
 description: "Pete Kazanjy is the author of Founding Sales: The Early Stage Go-to-Market Handbook and the founder of Modern Sales Pros, an invite-only peer learning community focused on sales operations and sales leadership. He’s also the co-founder of Atrium, a B2B SaaS company that provides data-driven sales solutions. Pete got his start in product at VMware and then dove deep into the art and science of sales . In today’s episode, we talk about the importance of founder-led sales and how to methodically sc"
+summary: "Lenny talks with Pete Kazanjy about founder-led sales, including B2B products, startup building, and product design."
+tags: ["b2b", "startups", "design", "leadership", "strategy", "analytics"]
+word_count: 11193
 ---
 
 **Pete Kazanjy** (00:00:00):

@@ -2,7 +2,10 @@
 title: "On taking time off"
 subtitle: "By special guest contributor DJ DiDonna, founder of The Sabbatical Project"
 date: "2021-04-20"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of on taking time off, with takeaways on Sabbaticals: Time (Off) Well Spent, 1. Long enough to “be”, and 2. Cut loose."
+tags: ["career", "leadership", "design", "newsletter", "organization", "analytics"]
+word_count: 2744
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a ✨ **once-a-month-free-edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*

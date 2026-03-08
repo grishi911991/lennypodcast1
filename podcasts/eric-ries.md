@@ -1,12 +1,15 @@
 ---
 title: "Reflections on a movement | Eric Ries (creator of the Lean Startup methodology)"
-guest: "Eric Ries"
 publish_date: "2023-10-29"
-type: podcast
+type: "podcast"
+guest: "Eric Ries"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=xzebbzIntFc"
 video_id: "xzebbzIntFc"
 description: "Eric Ries is the creator of the Lean Startup methodology, author of the New York Times bestseller The Lean Startup , and founder of the Long-Term Stock Exchange (LTSE). He’s also a multi-time founder and currently advises startups, VC firms, and larger companies on business and product strategy. In today’s episode, we discuss: • The current state of the Lean Startup methodology • Common misconceptions about the Lean Startup methodology • Understanding how to actually think about MVPs (minimum vi"
+summary: "Lenny talks with Eric Ries about reflections on a movement, including startup building, product design, and team leadership."
+tags: ["startups", "design", "leadership", "analytics", "career", "ai"]
+word_count: 28624
 ---
 
 **Eric Ries** (00:00:00):

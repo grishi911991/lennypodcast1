@@ -2,7 +2,10 @@
 title: "Everyone should be using Claude Code more"
 subtitle: "How to get started, and 50 ways non-technical people are using Claude Code in their work and life"
 date: "2025-10-14"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of everyone should be using Claude Code more, with takeaways on 1. Clearing space on my computer, 2. Improving the image quality of screenshots, and 3. Downloading YouTube videos."
+tags: ["ai", "engineering", "design", "newsletter", "career", "leadership"]
+word_count: 3909
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Favorite AI and PM courses](https://maven.com/lenny) | [Favorite public speaking course](https://ultraspeaking.com/lennyslist?via=lenny)***

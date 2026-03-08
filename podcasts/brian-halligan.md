@@ -1,12 +1,15 @@
 ---
 title: "Sequoia CEO coach: Why it’s never been easier to start a company, and never been harder to scale one | Brian Halligan (co-founder, HubSpot)"
-guest: "Brian Halligan"
 publish_date: "2026-02-15"
-type: podcast
+type: "podcast"
+guest: "Brian Halligan"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=3UyitfSbY6c"
 video_id: "3UyitfSbY6c"
 description: "Brian Halligan co-founded HubSpot, ran it as CEO for about 15 years, and now coaches Sequoia’s fastest-growing founders as their in-house CEO coach."
+summary: "Lenny talks with Brian Halligan about sequoia CEO coach: Why it’s never been easier to start a company, and never been harder to scale one, including career development, team leadership, and startup building."
+tags: ["career", "leadership", "startups", "design", "engineering", "b2b"]
+word_count: 14630
 ---
 
 **Brian Halligan** (00:00:00):

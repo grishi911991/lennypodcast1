@@ -1,12 +1,15 @@
 ---
 title: "The rituals of great teams | Shishir Mehrotra of Coda, YouTube, Microsoft"
-guest: "Shishir Mehrotra"
 publish_date: "2022-08-14"
-type: podcast
+type: "podcast"
+guest: "Shishir Mehrotra"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=7uSuMIJhONA"
 video_id: "7uSuMIJhONA"
 description: "[4:13] Shishir’s background at Google and current role at Coda"
+summary: "Lenny talks with Shishir Mehrotra about the rituals of great teams, including product design, team leadership, and growth systems."
+tags: ["design", "leadership", "growth", "startups", "career", "podcast"]
+word_count: 19129
 ---
 
 **Lenny Rachitsky** (00:00:00):

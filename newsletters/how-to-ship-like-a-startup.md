@@ -2,7 +2,10 @@
 title: "How to ship like a startup"
 subtitle: "Seven lessons from the story of Figma Slides"
 date: "2025-03-25"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to shipping like a startup, with takeaways on 1. Replace your PRDs with prototypes, Create a prototyping culture, and Align in lo-fi."
+tags: ["design", "leadership", "go-to-market", "startups", "newsletter", "strategy"]
+word_count: 2945
 ---
 
 *👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***

@@ -1,12 +1,15 @@
 ---
 title: "How to build deeper, more robust relationships | Carole Robin (Stanford GSB professor, “Touchy Feely”)"
-guest: "Carole Robin"
 publish_date: "2024-04-25"
-type: podcast
+type: "podcast"
+guest: "Carole Robin"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Cew9-GlC_yk"
 video_id: "Cew9-GlC_yk"
 description: "Carole Robin spent over 20 years teaching the Stanford Graduate School of Business course Interpersonal Dynamics, affectionately known as “Touchy Feely.” After leaving Stanford, she founded a nonprofit called Leaders in Tech, which applies the Touchy Feely principles to help Silicon Valley executives build their leadership and interpersonal skills. Carole co-authored the popular book Connect: Building Exceptional Relationships with Family, Friends, and Colleagues , which shares key insights from"
+summary: "Lenny talks with Carole Robin about how to build deeper, more robust relationships, including product design, team leadership, and engineering tradeoffs."
+tags: ["design", "leadership", "engineering", "podcast", "startups", "growth"]
+word_count: 14273
 ---
 
 **Lenny Rachitsky** (00:00:00):

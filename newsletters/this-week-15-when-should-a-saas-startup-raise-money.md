@@ -1,7 +1,10 @@
 ---
 title: "This Week #15: When should a SaaS startup raise money 💰"
 date: "2020-02-25"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of this Week #15: When should a SaaS startup raise money 💰, with takeaways on [Source: Morgan Brown](https://growthmarketingconf.com/tag/growth/), Inspirations for the week ahead 🧠, and strategic decision-making."
+tags: ["strategy", "growth", "design", "startups", "leadership", "newsletter"]
+word_count: 883
 ---
 
 Hello and welcome to another edition of my weekly newsletter 👋

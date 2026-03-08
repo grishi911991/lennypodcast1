@@ -1,7 +1,10 @@
 ---
 title: "What Buddhism Taught Me About Product Management"
 date: "2019-06-14"
-type: newsletter
+type: "newsletter"
+summary: "An overview of what Buddhism Taught Me About Product Management, with takeaways on 1. There is suffering 😨, 2. All things are impermanent ❄️, and 3. There is no lasting self ⛄️."
+tags: ["leadership", "design", "product-management", "career", "ai", "growth"]
+word_count: 2097
 ---
 
 [![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b237910d-fa7d-453c-b37e-58abd0d8b596_1600x1199.jpeg)](https://substackcdn.com/image/fetch/$s_!3q3A!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb237910d-fa7d-453c-b37e-58abd0d8b596_1600x1199.jpeg)

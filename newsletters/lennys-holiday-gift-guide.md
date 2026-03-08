@@ -2,7 +2,10 @@
 title: "Lenny’s holiday gift guide"
 subtitle: "50+ gift ideas for your friends, family, and coworkers"
 date: "2021-11-25"
-type: newsletter
+type: "newsletter"
+summary: "A guide to lenny’s holiday gift guide, with takeaways on Focus and productivity, Newsletters (that aren’t already free), and Other great apps."
+tags: ["design", "engineering", "newsletter", "leadership", "b2c", "growth"]
+word_count: 1979
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a ✨ **special edition**✨ of my weekly newsletter. Normally I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. But this issue is a little different…*

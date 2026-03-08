@@ -2,7 +2,10 @@
 title: "This Week #11: What should new PMs over-index on, and empowering product in a sales-driven org"
 subtitle: "With guest contributor Jackie Bavaro - author of Cracking the PM Interview"
 date: "2020-01-21"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of this Week #11: What should new PMs over-index on, and empowering product in a sales-driven org, with takeaways on Inspirations for the week ahead 🧠, career development, and team leadership."
+tags: ["career", "leadership", "design", "newsletter", "product-management", "b2b"]
+word_count: 1857
 ---
 
 Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to another edition of my newsletter. Every week I will humbly answer your questions about building product, driving growth, working with other humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll give you practical real-talk advice 🤝

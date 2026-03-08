@@ -1,12 +1,15 @@
 ---
 title: "Inside Canva: Coaches not managers, giving away your Legos, and running profitably | Cameron Adams (co-founder and CPO)"
-guest: "Cam Adams"
 publish_date: "2024-06-02"
-type: podcast
+type: "podcast"
+guest: "Cam Adams"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=wgrJNHlYUA8"
 video_id: "wgrJNHlYUA8"
 description: "Cameron Adams is the co-founder and chief product officer of Canva. Canva is one of the world’s most valuable private software companies, used by 95% of Fortune 500 companies. Since its launch in 2013, Canva has grown to over 150 million monthly users in more than 190 countries, generating $2.3 billion in annual revenue. Prior to Canva, Cameron ran a design consultancy, worked at Google on Google Wave, and founded the email startup Fluent. He is also an author of five web design books and a regu"
+summary: "Lenny talks with Cam Adams about inside Canva: Coaches not managers, giving away your Legos, and running profitably, including team leadership, product design, and strategic decision-making."
+tags: ["leadership", "design", "strategy", "startups", "go-to-market", "product-management"]
+word_count: 11010
 ---
 
 **Lenny Rachitsky** (00:00:00):

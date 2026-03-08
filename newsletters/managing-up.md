@@ -1,7 +1,10 @@
 ---
 title: "Managing up"
 date: "2020-11-03"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of managing up, with takeaways on 1. 📢 Over-communicate, 2. 🤐 Set realistic expectations, and 3. 🔭 Be proactive."
+tags: ["leadership", "design", "engineering", "growth", "newsletter", "strategy"]
+word_count: 849
 ---
 
 > ## Q: I’m finding it tough to work with my manager. Do you have any advice for “managing up”?

@@ -1,12 +1,15 @@
 ---
 title: "Building Substack | Sachin Monga (Substack, Facebook)"
-guest: "Sachin Monga"
 publish_date: "2022-10-30"
-type: podcast
+type: "podcast"
+guest: "Sachin Monga"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=zKP2HrMc23s"
 video_id: "zKP2HrMc23s"
 description: "Sachin Monga is the Head of Product at Substack, a platform that I personally use every day, and love. Before Substack, Sachin co-founded an app called Cocoon, which he ended up selling to Substack. Before that, he spent over seven years at Facebook as a PM working on video and camera products, building out the developer platform, and leading the ads growth team. In today’s episode, we dive deep on all things Substack. Sachin shares what it’s like transitioning from a large product team at Faceb"
+summary: "Lenny talks with Sachin Monga about building Substack, including team leadership, product design, and growth systems."
+tags: ["leadership", "design", "growth", "startups", "product-management", "strategy"]
+word_count: 12639
 ---
 
 **Sachin Monga** (00:00:00):

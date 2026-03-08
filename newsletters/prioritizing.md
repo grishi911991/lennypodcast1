@@ -2,7 +2,10 @@
 title: "Prioritizing"
 subtitle: "Tips for prioritizing your roadmap"
 date: "2021-07-27"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of prioritizing, with takeaways on A few templates to help you get started:, How do I estimate Impact and Cost?, and What about [RICE](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/)?."
+tags: ["product-management", "strategy", "leadership", "design", "newsletter", "analytics"]
+word_count: 1991
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice. On to this weeks question…*

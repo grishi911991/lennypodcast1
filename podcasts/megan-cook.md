@@ -1,12 +1,15 @@
 ---
 title: "Lessons from Atlassian: Launching new products, getting buy-in, and staying ahead of the competition | Megan Cook (head of product, Jira)"
-guest: "Megan Cook"
 publish_date: "2024-02-04"
-type: podcast
+type: "podcast"
+guest: "Megan Cook"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=MQQ1wohqArk"
 video_id: "MQQ1wohqArk"
 description: "Megan Cook is the head of product for Atlassian’s Jira software, which is used by 75% of Fortune 500 companies, has over 125,000 customers globally, over 15 different products, and is by far the most popular project management tool in the world. Megan has been at Atlassian for just under 11 years, and before this role, she was an analyst, a developer, and an Agile coach. In our conversation, we discuss: • How to get buy-in for your ideas • The value of starting small • How, and why, creating spa"
+summary: "Lenny talks with Megan Cook about lessons from Atlassian: Launching new products, getting buy-in, and staying ahead of the competition, including team leadership, product strategy and execution, and product design."
+tags: ["leadership", "product-management", "design", "strategy", "engineering", "go-to-market"]
+word_count: 14778
 ---
 
 **Megan Cook** (00:00:00):

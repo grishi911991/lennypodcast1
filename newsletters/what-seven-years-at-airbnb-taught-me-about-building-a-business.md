@@ -2,7 +2,10 @@
 title: "What Seven Years at Airbnb Taught Me About Building a Business"
 subtitle: "Create strong culture, stay laser-focused on problems, and set wildly ambitious goals"
 date: "2019-06-14"
-type: newsletter
+type: "newsletter"
+summary: "An overview of what Seven Years at Airbnb Taught Me About Building a Business, with takeaways on Create strong culture, values, and rituals, Nail the problem statement, and Set wildly ambitious goals."
+tags: ["leadership", "design", "organization", "growth", "startups", "career"]
+word_count: 2970
 ---
 
 [![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9433a380-7255-4054-acb7-afae7b3d1165_3103x1813.png)](https://substackcdn.com/image/fetch/$s_!yFro!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9433a380-7255-4054-acb7-afae7b3d1165_3103x1813.png)

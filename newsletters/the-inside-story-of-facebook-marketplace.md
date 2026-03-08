@@ -2,7 +2,10 @@
 title: "The inside story of Facebook Marketplace"
 subtitle: "A guest post by Deb Liu"
 date: "2022-01-18"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of the inside story of Facebook Marketplace, with takeaways on The early days, The testing, and The pivot."
+tags: ["strategy", "design", "go-to-market", "leadership", "newsletter", "growth"]
+word_count: 3332
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to the ✨ **monthly free edition**✨ of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, working with humans, and anything else that’s stressing you out about work. If you’re not a subscriber, here’s what you missed this month:*

@@ -1,12 +1,15 @@
 ---
 title: "How to break out of autopilot and create the life you want | Graham Weaver (Stanford GSB professor, founder of Alpine Investors)"
-guest: "Graham Weaver"
 publish_date: "2025-01-16"
-type: podcast
+type: "podcast"
+guest: "Graham Weaver"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=UpGR9P0Ufts"
 video_id: "UpGR9P0Ufts"
 description: "Graham Weaver teaches a top-rated course at Stanford’s Graduate School of Business (GSB), where he often unexpectedly ends up helping students figure out what to do with their lives. He is also the founder and CEO of Alpine Investors, a people-driven private equity firm. In our conversation, we discuss:"
+summary: "Lenny talks with Graham Weaver about how to break out of autopilot and create the life you want, including product design, career development, and B2B products."
+tags: ["design", "career", "b2b", "startups", "b2c", "engineering"]
+word_count: 12853
 ---
 
 **Lenny Rachitsky** (00:00:00):

@@ -1,12 +1,15 @@
 ---
 title: "The full-stack PM | Anuj Rathi (Swiggy, Jupiter Money, Flipkart)"
-guest: "Anuj Rathi"
 publish_date: "2023-12-07"
-type: podcast
+type: "podcast"
+guest: "Anuj Rathi"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=1sClhfuCxP0"
 video_id: "1sClhfuCxP0"
 description: "( 08:34 ) When modern product thinking started to gain traction in India"
+summary: "Lenny talks with Anuj Rathi about the full-stack PM, including product design, product strategy and execution, and consumer products."
+tags: ["design", "product-management", "b2c", "leadership", "strategy", "b2b"]
+word_count: 13337
 ---
 
 **Anuj Rathi** (00:00:00):

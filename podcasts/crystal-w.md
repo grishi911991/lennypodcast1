@@ -1,10 +1,13 @@
 ---
 title: "How to scrappily hire for, measure, and unlock growth | Crystal Widjaja, Gojek and Kumu"
-guest: "Crystal W"
 publish_date: "2022-07-31"
-type: podcast
+type: "podcast"
+guest: "Crystal W"
 channel: "Lenny's Podcast"
 description: "[09:40] How Crystal decided to join a risky startup"
+summary: "Lenny talks with Crystal W about how to scrappily hire for, measure, and unlock growth, including product design, growth systems, and startup building."
+tags: ["design", "growth", "startups", "b2c", "strategy", "leadership"]
+word_count: 11004
 ---
 
 **Crystal Widjaja** (00:00:00):

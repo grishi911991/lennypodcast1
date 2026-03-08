@@ -2,7 +2,10 @@
 title: "Why now"
 subtitle: "Why it matters for startups to have a strong 'why now'—and also why it doesn't"
 date: "2021-07-21"
-type: newsletter
+type: "newsletter"
+summary: "An examination of why now, with takeaways on 3. Your why now can emerge later, 4. There are five sources of why now, and 📚 Further study."
+tags: ["design", "leadership", "startups", "product-management", "strategy", "newsletter"]
+word_count: 2231
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

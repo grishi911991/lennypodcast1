@@ -1,10 +1,13 @@
 ---
 title: "Merci Grace (ex-Head of Growth at Slack) on PLG, interviewing, storytelling, building a diverse team, hiring salespeople, building a growth team, and much more"
-guest: "Merci Grace"
 publish_date: "2022-07-11"
-type: podcast
+type: "podcast"
+guest: "Merci Grace"
 channel: "Lenny's Podcast"
 description: "Merci Grace has been a founder, an investor (at Lightspeed Ventures), head of product and growth (at Slack), and is now a founder again (Panobi). She’s also one of the co-founders of Women in Product, and Fast Company named her one of the Most Creative People in 2017."
+summary: "Lenny talks with Merci Grace about merci Grace (ex-Head of Growth at Slack) on PLG, interviewing, storytelling, building a diverse team, hiring salespeople, building a growth team, and much more, including startup building, product design, and team leadership."
+tags: ["startups", "design", "leadership", "b2c", "growth", "strategy"]
+word_count: 10566
 ---
 
 Lenny (00:03):

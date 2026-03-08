@@ -2,7 +2,10 @@
 title: "How today's fastest-growing B2B startups turned their early users into paying customers"
 subtitle: "Part two in our series on B2B growth strategy"
 date: "2020-07-28"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of how today's fastest-growing B2B startups turned their early users into paying customers, with takeaways on My biggest surprises and takeaways:, 1. Bottom-up + self-service, and 2. Bottom-up + support from inside sales."
+tags: ["b2b", "strategy", "leadership", "pricing", "design", "go-to-market"]
+word_count: 4538
 ---
 
 *Hello and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. I’m [Lenny](https://twitter.com/lennysan), and each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll offer actionable real-talk advice**.***

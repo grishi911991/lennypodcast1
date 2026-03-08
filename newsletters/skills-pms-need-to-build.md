@@ -2,7 +2,10 @@
 title: "Skills PMs need to build"
 subtitle: "What I learned from studying twenty PM career ladders"
 date: "2021-05-25"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of skills PMs need to build, with takeaways on The top 10 jobs of a product manager, 1. Leadership, and 2. Execution."
+tags: ["leadership", "strategy", "product-management", "design", "organization", "career"]
+word_count: 3558
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

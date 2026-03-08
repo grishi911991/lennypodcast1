@@ -1,12 +1,15 @@
 ---
 title: "Managing nerves, anxiety, and burnout | Jonny Miller (Nervous System Mastery)"
-guest: "Jonny Miller"
 publish_date: "2024-01-28"
-type: podcast
+type: "podcast"
+guest: "Jonny Miller"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=-kN8Agqee4w"
 video_id: "-kN8Agqee4w"
 description: "Jonny’s five-week boot camp, Nervous System Mastery, will equip you with evidence-backed protocols to cultivate greater calm and agency over your internal state. Learn to rewire maladaptive stress responses and improve your sleep ( use code LENNY for $250 discount ). Apply here ."
+summary: "Lenny talks with Jonny Miller about managing nerves, anxiety, and burnout, including operator lessons, startup building, and team leadership."
+tags: ["podcast", "startups", "leadership", "newsletter"]
+word_count: 13237
 ---
 
 **Jonny Miller** (00:00:00):

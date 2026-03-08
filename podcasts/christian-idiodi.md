@@ -1,12 +1,15 @@
 ---
 title: "The essence of product management | Christian Idiodi (SVPG)"
-guest: "Christian Idiodi"
 publish_date: "2023-12-21"
-type: podcast
+type: "podcast"
+guest: "Christian Idiodi"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=SXYc5RoU3Lg"
 video_id: "SXYc5RoU3Lg"
 description: "Christian Idiodi is a partner at Silicon Valley Product Group. After a long product career and founding multiple companies, Christian now spends his time working closely with product leaders at companies big and small to implement and improve their discipline of product management. In today’s episode, we discuss: • Why there’s often a negative perception of product managers, and how we can fix this • The four attributes of a product manager’s job: value, usability, viability, and feasibility • T"
+summary: "Lenny talks with Christian Idiodi about the essence of product management, including team leadership, product strategy and execution, and product design."
+tags: ["leadership", "product-management", "design", "b2b", "career", "growth"]
+word_count: 17954
 ---
 
 **Christian Idiodi** (00:00:00):

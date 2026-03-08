@@ -2,7 +2,10 @@
 title: "SEO keywords, career ladders, backlog tools, copywriting, OnlyFans, AMA with Pete Kazanjy and much more"
 subtitle: "🤩 Community Wisdom - Issue 12"
 date: "2020-12-04"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of sEO keywords, career ladders, backlog tools, copywriting, OnlyFans, AMA with Pete Kazanjy and much more, with takeaways on 💥 Top threads this week, 🤓 Top reads and listens, and 🎤 AMA with Pete Kazanjy (about sales)."
+tags: ["leadership", "design", "product-management", "career", "b2b", "newsletter"]
+word_count: 4196
 ---
 
 *👋 Hello and welcome to this week’s edition of ✨ **Community Wisdom** ✨ — a weekly email highlighting the most helpful advice from our subscriber Slack community. As always, a b​i​g thank you to [Kiyani](https://www.linkedin.com/in/kiyanibamba?originalSubdomain=ca) for pulling this email together.*

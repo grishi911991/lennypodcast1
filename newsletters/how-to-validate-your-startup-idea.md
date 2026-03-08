@@ -2,7 +2,10 @@
 title: "How to validate your startup idea"
 subtitle: "Lessons learned from Flexport, Vanta, Rec Room, LaunchDarkly, Pinwheel, Snackpass, Good Dog, and Cocoon—a guest post by Todd Jackson"
 date: "2022-05-10"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to validate your startup idea, with takeaways on What traps should I look out for?, Final thoughts, and 📣 Join Lenny’s Talent Collective 📣."
+tags: ["startups", "design", "strategy", "career", "go-to-market", "engineering"]
+word_count: 12713
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a ✨ **monthly free edition**✨ of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, working with humans, and anything else that’s stressing you out about work.*

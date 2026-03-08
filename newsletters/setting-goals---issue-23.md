@@ -1,7 +1,10 @@
 ---
 title: "Setting goals - Issue 23"
 date: "2020-04-29"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of setting goals - Issue 23, with takeaways on Why set goals?, How to set goals, and strategic decision-making."
+tags: ["strategy", "leadership", "design", "newsletter", "engineering", "organization"]
+word_count: 555
 ---
 
 🔐 *This is a preview of a subscriber-only post*🔐

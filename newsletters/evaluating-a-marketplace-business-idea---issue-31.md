@@ -2,7 +2,10 @@
 title: "Evaluating a (marketplace) business idea - Issue 31"
 subtitle: "A free preview of this week's subscriber-only post"
 date: "2020-06-23"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of evaluating a (marketplace) business idea - Issue 31, with takeaways on strategic decision-making, growth systems, and startup building."
+tags: ["strategy", "growth", "startups", "design", "leadership", "newsletter"]
+word_count: 797
 ---
 
 *Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔓FREE PREVIEW OF THIS WEEK’S SUBSCRIBER-ONLY EDITION 🔓** of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*

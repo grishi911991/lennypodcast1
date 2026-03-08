@@ -1,12 +1,15 @@
 ---
 title: "How Shopify builds a high-intensity culture | Farhan Thawar (VP and Head of Eng)"
-guest: "Farhan Thawar"
 publish_date: "2024-12-19"
-type: podcast
+type: "podcast"
+guest: "Farhan Thawar"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=C_lhMOjG7PE"
 video_id: "C_lhMOjG7PE"
 description: "Farhan Thawar is the head of engineering at Shopify, where he oversees more than 1,000 engineers and a platform that powers over 10% of all U.S. e-commerce. Before Shopify, he was VP of engineering at Pivotal Labs and Xtreme Labs, and co-founder of Helpful.com. In our conversation, Farhan shares:"
+summary: "Lenny talks with Farhan Thawar about how Shopify builds a high-intensity culture, including product design, engineering tradeoffs, and career development."
+tags: ["design", "engineering", "career", "leadership", "strategy", "b2b"]
+word_count: 22297
 ---
 
 **Farhan Thawar** (00:00:00):

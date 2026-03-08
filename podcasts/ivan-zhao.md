@@ -1,12 +1,15 @@
 ---
 title: "Notion’s lost years, its near collapse during Covid, staying small to move fast, the joy and suffering of building horizontal, more | Ivan Zhao (CEO and co-founder)"
-guest: "Ivan Zhao"
 publish_date: "2025-03-06"
-type: podcast
+type: "podcast"
+guest: "Ivan Zhao"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=IIPKMixTMfE"
 video_id: "IIPKMixTMfE"
 description: "Ivan Zhao is the co-founder and CEO of Notion. Ivan shares the untold story of Notion, from nearly running out of database space during Covid to finding product-market fit after several “lost years,” and the hard-won lessons along the way."
+summary: "Lenny talks with Ivan Zhao about notion’s lost years, its near collapse during Covid, staying small to move fast, the joy and suffering of building horizontal, more, including product design, engineering tradeoffs, and strategic decision-making."
+tags: ["design", "engineering", "strategy", "startups", "leadership", "b2b"]
+word_count: 12485
 ---
 
 **Lenny Rachitsky** (00:00:00):

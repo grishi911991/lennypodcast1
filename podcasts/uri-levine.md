@@ -1,12 +1,15 @@
 ---
 title: "Lessons from a two-time unicorn builder, 50-time startup advisor, and 20-time company board member | Uri Levine (co-founder of Waze)"
-guest: "Uri Levine"
 publish_date: "2024-06-09"
-type: podcast
+type: "podcast"
+guest: "Uri Levine"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Cj4ORGGEJcA"
 video_id: "Cj4ORGGEJcA"
 description: "Uri Levine is the co-founder of Waze, the world’s largest community-based traffic and navigation app, acquired by Google for over $1 billion. He’s also founded nine other companies, been on the board of 20 companies, and advised more than 50 companies. He’s most recently the author of Fall in Love with the Problem, Not the Solution: A Handbook for Entrepreneurs , hailed by Steve Wozniak as the “Bible for entrepreneurs.” Uri is dedicated to creating impactful startups that solve real-world proble"
+summary: "Lenny talks with Uri Levine about lessons from a two-time unicorn builder, 50-time startup advisor, and 20-time company board member, including startup building, product design, and career development."
+tags: ["startups", "design", "career", "ai", "b2c", "leadership"]
+word_count: 14653
 ---
 
 **Lenny Rachitsky** (00:00:00):

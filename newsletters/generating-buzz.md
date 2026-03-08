@@ -2,7 +2,10 @@
 title: "Generating buzz"
 subtitle: "Ten strategies and 49 examples of successful buzz making"
 date: "2020-12-08"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of generating buzz, with takeaways on 1. Release a remarkable video, 2. Create a remarkable product demo, and 3. Offer a remarkable value prop."
+tags: ["go-to-market", "design", "strategy", "growth", "newsletter", "startups"]
+word_count: 1995
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice 🤜🤛*

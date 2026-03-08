@@ -1,7 +1,10 @@
 ---
 title: "Leading a PM team meeting - Issue 19"
 date: "2020-03-24"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of leading a PM team meeting - Issue 19, with takeaways on Inspirations for the week ahead 🧠, team leadership, and product strategy and execution."
+tags: ["leadership", "product-management", "newsletter", "organization", "analytics", "b2c"]
+word_count: 856
 ---
 
 Hello and welcome to another edition of my weekly newsletter! My name is [Lenny](https://twitter.com/lennysan), and each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions (just reply to this email or [DM me](https://twitter.com/lennysan)) and in return, I’ll humbly share free real-talk advice**. 🤝**

@@ -1,12 +1,15 @@
 ---
 title: "The UX research reckoning is here | Judd Antin (Airbnb, Meta)"
-guest: "Judd Antin"
 publish_date: "2024-01-04"
-type: podcast
+type: "podcast"
+guest: "Judd Antin"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=L6RKi9ZvkT4"
 video_id: "L6RKi9ZvkT4"
 description: "Judd Antin has spent 15 years leading research and design teams at companies like Yahoo, Meta, and Airbnb. His direct reports have gone on to lead user research at Figma, Notion, Slack, Robinhood, Duolingo, AllTrails, and more. In our conversation, we unpack the transformation that the user-research field is experiencing. Specifically:"
+summary: "Lenny talks with Judd Antin about the UX research reckoning is here, including product design, team leadership, and strategic decision-making."
+tags: ["design", "leadership", "strategy", "career", "b2c", "growth"]
+word_count: 13642
 ---
 
 **Judd Antin** (00:00:00):

@@ -1,12 +1,15 @@
 ---
 title: "How to tell better stories | Matthew Dicks (Storyworthy)"
-guest: "Matthew Dicks"
 publish_date: "2023-12-15"
-type: podcast
+type: "podcast"
+guest: "Matthew Dicks"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=J4wguyJZI6A"
 video_id: "J4wguyJZI6A"
 description: "Matthew Dicks is a best-selling author, columnist, blogger, podcaster, playwright, and teacher. He wrote my all-time favorite book on storytelling, Storyworthy . He is an elementary school teacher by day and by night teaches storytelling and public speaking to individuals, corporations, universities, religious institutions, and school districts around the world. He’s taught storytelling at Yale, MIT, Harvard, and Purdue, along with Amazon, Salesforce, Slack, Lego, and others. In this conversatio"
+summary: "Lenny talks with Matthew Dicks about how to tell better stories, including product design, strategic decision-making, and B2B products."
+tags: ["design", "strategy", "b2b", "podcast"]
+word_count: 21195
 ---
 
 **Matthew Dicks** (00:00:00):

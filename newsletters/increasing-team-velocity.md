@@ -1,7 +1,10 @@
 ---
 title: "Increasing team velocity"
 date: "2021-01-12"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of increasing team velocity, with takeaways on Ways increase your team’s velocity, 1. 🔎 Narrow your team’s focus, and 2. 🛡 Protect deep work time."
+tags: ["leadership", "design", "engineering", "newsletter", "organization", "growth"]
+word_count: 1038
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice 🤜🤛*

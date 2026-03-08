@@ -1,12 +1,15 @@
 ---
 title: "Julie Zhuo on accelerating your career, impostor syndrome, writing, building product sense, using intuition vs. data, hiring designers, and moving into management"
-guest: "Julie Zhuo"
 publish_date: "2022-06-07"
-type: podcast
+type: "podcast"
+guest: "Julie Zhuo"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=YLsxHa1dhSw"
 video_id: "YLsxHa1dhSw"
 description: "Julie Zhuo is the co-founder of Sundial, a company that helps builders make meaningful use of data to fulfill their mission. With over 400K followers across social media, she is one of the most influential leaders in product design, and product thinking broadly."
+summary: "Lenny talks with Julie Zhuo about julie Zhuo on accelerating your career, impostor syndrome, writing, building product sense, using intuition vs. data, hiring designers, and moving into management, including product design, career development, and team leadership."
+tags: ["design", "career", "leadership", "startups", "engineering", "strategy"]
+word_count: 14406
 ---
 
 **Lenny** (00:00:06):

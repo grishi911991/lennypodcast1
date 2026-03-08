@@ -1,12 +1,15 @@
 ---
 title: "How have I been complicit in creating the conditions I say I don’t want? | Jerry Colonna (CEO of Reboot, executive coach, former VC)"
-guest: "Jerry Colonna"
 publish_date: "2025-05-08"
-type: podcast
+type: "podcast"
+guest: "Jerry Colonna"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=PJE7etZQ9us"
 video_id: "PJE7etZQ9us"
-description: "Jerry Colonna is a world-renowned executive coach, a former venture capitalist, and the co-founder and CEO of Reboot, an executive coaching firm that combines practical leadership development with deeper self-inquiry. With over 27 years of coaching experience, he has guided countless leaders through the challenges of scaling companies, building teams, and navigating the emotional complexities of leadership. Known for his radical-self-inquiry approach, Jerry helps leaders uncover the unconscious "
+description: "Jerry Colonna is a world-renowned executive coach, a former venture capitalist, and the co-founder and CEO of Reboot, an executive coaching firm that combines practical leadership development with deeper self-inquiry. With over 27 years of coaching experience, he has guided countless leaders through the challenges of scaling companies, building teams, and navigating the emotional complexities of leadership. Known for his radical-self-inquiry approach, Jerry helps leaders uncover the unconscious"
+summary: "Lenny talks with Jerry Colonna about how have I been complicit in creating the conditions I say I don’t want?, including product design, team leadership, and consumer products."
+tags: ["design", "leadership", "b2c", "career", "startups", "growth"]
+word_count: 11633
 ---
 
 **Jerry Colonna** (00:00:00):

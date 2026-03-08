@@ -2,7 +2,10 @@
 title: "How to accelerate growth by focusing on the features you already have"
 subtitle: "Introducing the ARIA framework"
 date: "2024-04-16"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to accelerate growth by focusing on the features you already have, with takeaways on The ARIA framework, Principle #1: Analyze, and 1.1 Identify key features correlated with growth."
+tags: ["growth", "design", "analytics", "leadership", "b2b", "newsletter"]
+word_count: 4006
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

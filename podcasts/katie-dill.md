@@ -1,12 +1,15 @@
 ---
 title: "Building beautiful products with Stripe’s Head of Design | Katie Dill (Stripe, Airbnb, Lyft)"
-guest: "Katie Dill"
 publish_date: "2023-10-15"
-type: podcast
+type: "podcast"
+guest: "Katie Dill"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=gfEEcssu304"
 video_id: "gfEEcssu304"
 description: "Katie Dill is the Head of Design at Stripe. Previously, she was Head of Experience Design at Airbnb and Head of Design at Lyft. Katie has been named one of Business Insider ’s 10 People Changing the Tech Industry as well as one of Fast Company ’s 100 Most Creative People in Business and received the Girls in Tech “Creator of the Year” award. In today’s episode, she shares:"
+summary: "Lenny talks with Katie Dill about building beautiful products with Stripe’s Head of Design, including product design, team leadership, and growth systems."
+tags: ["design", "leadership", "growth", "product-management", "b2c", "startups"]
+word_count: 16774
 ---
 
 **Katie Dill** (00:00:00):

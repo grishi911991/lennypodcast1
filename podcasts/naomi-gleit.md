@@ -1,12 +1,15 @@
 ---
 title: "Meta’s Head of Product (and 29th employee) on working with Mark Zuckerberg, early growth tactics, why PMs are like conductors, and more | Naomi Gleit"
-guest: "Naomi Gleit"
 publish_date: "2024-10-27"
-type: podcast
+type: "podcast"
+guest: "Naomi Gleit"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=sTYuKgzZoL8"
 video_id: "sTYuKgzZoL8"
 description: "Naomi Gleit is head of product at Meta, joined as employee #29, and is the longest-serving executive at Meta other than Mark Zuckerberg. She’s been at the center of some of the company’s most foundational products, including Facebook’s early growth team. In our conversation, we discuss:"
+summary: "Lenny talks with Naomi Gleit about meta’s Head of Product (and 29th employee) on working with Mark Zuckerberg, early growth tactics, why PMs are like conductors, and more, including product strategy and execution, team leadership, and strategic decision-making."
+tags: ["product-management", "leadership", "strategy", "design", "career", "engineering"]
+word_count: 18004
 ---
 
 **Naomi Gleit** (00:00:00):

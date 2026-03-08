@@ -1,10 +1,13 @@
 ---
 title: "How to launch and grow your product | Ryan Hoover of Product Hunt and Weekend Fund"
-guest: "Ryan Hoover"
 publish_date: "2022-08-07"
-type: podcast
+type: "podcast"
+guest: "Ryan Hoover"
 channel: "Lenny's Podcast"
 description: "Hey there! Did you know I have a podcast ? I do! Below you’ll find a peek at today’s episode."
+summary: "Lenny talks with Ryan Hoover about how to launch and grow your product, including pricing decisions, startup building, and product design."
+tags: ["pricing", "startups", "design", "growth", "strategy", "ai"]
+word_count: 15473
 ---
 
 [00:00:00] Ryan: I don't know how to articulate that- that feeling, but that flutter in your stomach that you wake up with in the morning of just anxiety and stress and- and worry. Um, being a CEO or founder makes it slightly harder, uh, in some ways, because you still have to put on this mask. You have to put on this space of confidence externally and- and internally as well, where people need to trust you. You also don't want to subject them to the same anxiety that you're feeling and be a 100% transparent. 

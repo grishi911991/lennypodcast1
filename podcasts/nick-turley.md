@@ -1,12 +1,15 @@
 ---
 title: "Inside ChatGPT: The fastest-growing product in history | Nick Turley (Head of ChatGPT at OpenAI)"
-guest: "Nick Turley"
 publish_date: "2025-08-09"
-type: podcast
+type: "podcast"
+guest: "Nick Turley"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=ixY2PvQJ0To"
 video_id: "ixY2PvQJ0To"
 description: "Orkes —The enterprise platform for reliable applications and agentic workflows"
+summary: "Lenny talks with Nick Turley about inside ChatGPT: The fastest-growing product in history, including AI product work, product design, and go-to-market execution."
+tags: ["ai", "design", "go-to-market", "strategy", "engineering", "newsletter"]
+word_count: 19140
 ---
 
 **Lenny Rachitsky** (00:00:00):

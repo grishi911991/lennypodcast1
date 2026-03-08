@@ -1,12 +1,15 @@
 ---
 title: "Building minimum lovable products, stories from WeWork and Airbnb, and thriving as a PM | Jiaona Zhang (Webflow, WeWork, Airbnb, Dropbox)"
-guest: "Jiaona Zhang"
 publish_date: "2023-07-02"
-type: podcast
+type: "podcast"
+guest: "Jiaona Zhang"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=gLFZNzeylCc"
 video_id: "gLFZNzeylCc"
 description: "Jiaona Zhang (JZ) is a product leader with a strong background in consumer products and extensive hiring and management experience. She is currently SVP of Product at Webflow as well as a lecturer at Stanford, where she teaches a graduate-level course on product management. Before Webflow, JZ was Head of Product for the Homes Platform at Airbnb and has also led product teams at Airbnb, WeWork, and Dropbox. In today’s episode, we discuss:"
+summary: "Lenny talks with Jiaona Zhang about building minimum lovable products, stories from WeWork and Airbnb, and thriving as a PM, including team leadership, product design, and product strategy and execution."
+tags: ["leadership", "design", "product-management", "strategy", "startups", "career"]
+word_count: 13989
 ---
 
 **Jiaona Zhang** (00:00:00):

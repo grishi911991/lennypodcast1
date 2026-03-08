@@ -1,12 +1,15 @@
 ---
 title: "An inside look at how CNN builds product | Upasna Gautam"
-guest: "Upasna Gautam"
 publish_date: "2023-02-23"
-type: podcast
+type: "podcast"
+guest: "Upasna Gautam"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=gRiCzfFEd7c"
 video_id: "gRiCzfFEd7c"
-description: "Upasna Gautam is a product manager at CNN Digital, where she works closely with editorial staff and journalists to build their internal content management system. She is also a longtime meditation coach and a board member of the News Product Alliance. In today’s episode, we delve into how product teams are structured and operate at CNN, how CNN uses OKRs and roadmaps, and the unique challenges and opportunities in designing a digital product for journalists. Upasna also shares a story about her "
+description: "Upasna Gautam is a product manager at CNN Digital, where she works closely with editorial staff and journalists to build their internal content management system. She is also a longtime meditation coach and a board member of the News Product Alliance. In today’s episode, we delve into how product teams are structured and operate at CNN, how CNN uses OKRs and roadmaps, and the unique challenges and opportunities in designing a digital product for journalists. Upasna also shares a story about her"
+summary: "Lenny talks with Upasna Gautam about an inside look at how CNN builds product, including product design, team leadership, and product strategy and execution."
+tags: ["design", "leadership", "product-management", "podcast", "b2b", "organization"]
+word_count: 10348
 ---
 
 Upasna Gautam (00:00):

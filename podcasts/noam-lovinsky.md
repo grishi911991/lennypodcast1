@@ -1,12 +1,15 @@
 ---
 title: "The happiness and pain of product management | Noam Lovinsky (Grammarly, Facebook, YouTube, Thumbtack)"
-guest: "Noam Lovinsky"
 publish_date: "2024-03-17"
-type: podcast
+type: "podcast"
+guest: "Noam Lovinsky"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=a_W5Rn0bJWE"
 video_id: "a_W5Rn0bJWE"
 description: "Noam Lovinsky has had a distinguished career in product, leaving an indelible mark at Facebook, YouTube, Thumbtack, and currently as the chief product officer at Grammarly. At Facebook, Noam helped establish the New Product Experimentation team; at Thumbtack, he was chief product officer; and at YouTube, he was one of the early product leaders overseeing the consumer experience. In our conversation, we discuss:"
+summary: "Lenny talks with Noam Lovinsky about the happiness and pain of product management, including team leadership, career development, and product design."
+tags: ["leadership", "career", "design", "b2c", "product-management", "growth"]
+word_count: 12254
 ---
 
 **Lenny** (00:00:00):

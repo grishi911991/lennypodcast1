@@ -1,7 +1,10 @@
 ---
 title: "What to ask your users about Product-Market Fit"
 date: "2020-06-02"
-type: newsletter
+type: "newsletter"
+summary: "An overview of what to ask your users about Product-Market Fit, with takeaways on Inspiration for the week ahead 🧠, strategic decision-making, and product design."
+tags: ["strategy", "design", "growth", "newsletter", "startups", "b2c"]
+word_count: 1594
 ---
 
 *Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice**.***

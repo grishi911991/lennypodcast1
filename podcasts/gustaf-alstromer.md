@@ -1,8 +1,11 @@
 ---
 title: "Gustaf Alstromer"
+type: "podcast"
 guest: "Gustaf Alstromer"
-type: podcast
 channel: "Lenny's Podcast"
+summary: "Lenny talks with Gustaf Alstromer about startup building, career development, and product design."
+tags: ["startups", "career", "design", "leadership", "strategy", "growth"]
+word_count: 16936
 ---
 
 **Gustaf Alströmer** (00:00:00):

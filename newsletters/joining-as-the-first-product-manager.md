@@ -2,7 +2,10 @@
 title: "Joining as the first product manager"
 subtitle: "And surviving it to tell the tale"
 date: "2020-05-05"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of joining as the first product manager, with takeaways on When to hire your first PM, What to expect as a first PM, and How to succeed as the first PM."
+tags: ["product-management", "leadership", "design", "startups", "career", "strategy"]
+word_count: 2385
 ---
 
 *Hello and welcome to **the subscriber-only edition** of my weekly newsletter. I’m [Lenny](https://twitter.com/lennysan), and each week I tackle your questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice**.** 🤜🤛*

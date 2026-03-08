@@ -2,7 +2,10 @@
 title: "Lessons learned from a startup that didn’t make it"
 subtitle: "What not to do when building a B2B startup"
 date: "2023-10-31"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of lessons learned from a startup that didn’t make it, with takeaways on 📣 Join Lenny’s Talent Collective 📣, strategic decision-making, and team leadership."
+tags: ["strategy", "leadership", "design", "startups", "newsletter", "b2b"]
+word_count: 2450
 ---
 
 *👋 Hey, Lenny here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. If you’re not a subscriber, here’s what you’ve missed:*

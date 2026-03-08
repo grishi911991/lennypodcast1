@@ -2,7 +2,10 @@
 title: "The Transition: Layering sales onto a bottom-up self-serve product"
 subtitle: "By Pete Kazanjy"
 date: "2020-11-24"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of the Transition: Layering sales onto a bottom-up self-serve product, with takeaways on 1. Is the product simple enough for self-serve?, 2. Is this truly new and differentiated?, and 4. Will you focus on small organizations?."
+tags: ["b2b", "growth", "strategy", "design", "leadership", "startups"]
+word_count: 6607
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a ✨ **once-a-month-free-edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing them out at the office.*

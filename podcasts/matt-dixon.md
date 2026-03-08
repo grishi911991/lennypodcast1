@@ -1,12 +1,15 @@
 ---
 title: "The surprising truth about what closes deals: Insights from 2.5m sales conversations | Matt Dixon (author of The Challenger Sale and The JOLT Effect)"
-guest: "Matt Dixon"
 publish_date: "2024-05-30"
-type: podcast
+type: "podcast"
+guest: "Matt Dixon"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=cUzEgRetmC4"
 video_id: "cUzEgRetmC4"
 description: "Matt Dixon is one of the world’s foremost experts in sales and the author of The Challenger Sale , which sold over a million copies worldwide and was a #1 Amazon and Wall Street Journal bestseller. His most recent book, The JOLT Effect , focuses on overcoming customer indecision—one of the biggest challenges to closing deals. Outside of writing, Matt co-founded DCM Insights, a boutique consultancy helping organizations understand customer behavior, and is a frequent contributor to the Harvard Bu"
+summary: "Lenny talks with Matt Dixon about the surprising truth about what closes deals: Insights from 2.5m sales conversations, including B2B products, product design, and team leadership."
+tags: ["b2b", "design", "leadership", "podcast", "strategy", "go-to-market"]
+word_count: 12272
 ---
 
 Matt Dixon (00:00):

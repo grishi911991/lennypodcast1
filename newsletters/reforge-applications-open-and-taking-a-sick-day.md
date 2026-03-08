@@ -1,7 +1,10 @@
 ---
 title: "Reforge applications open (and taking a sick day)"
 date: "2022-02-22"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of reforge applications open (and taking a sick day), with takeaways on 🚨 [Reforge Spring 2022 applications](https://program.reforge.com/apply) now open, 🧠 Inspiration for the week ahead, and 🔥 Featured job openings."
+tags: ["leadership", "product-management", "strategy", "growth", "design", "engineering"]
+word_count: 995
 ---
 
 Hey there,

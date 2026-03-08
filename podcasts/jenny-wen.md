@@ -1,8 +1,11 @@
 ---
 title: "Jenny Wen"
+type: "podcast"
 guest: "Jenny Wen"
-type: podcast
 channel: "Lenny's Podcast"
+summary: "Lenny talks with Jenny Wen about product design, AI product work, and engineering tradeoffs."
+tags: ["design", "ai", "engineering", "leadership", "strategy", "b2b"]
+word_count: 15002
 ---
 
 **Jenny Wen** (00:00:00):

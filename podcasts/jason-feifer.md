@@ -1,12 +1,15 @@
 ---
 title: "How to get press for your product | Jason Feifer (editor in chief of Entrepreneur magazine)"
-guest: "Jason Feifer"
 publish_date: "2023-10-12"
-type: podcast
+type: "podcast"
+guest: "Jason Feifer"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=LZLdoAq3R7Y"
 video_id: "LZLdoAq3R7Y"
 description: "Jason Feifer is the editor in chief of Entrepreneur magazine and a former editor at Fast Company . He’s also a podcast host, book author, keynote speaker, and startup advisor. Every week, he shares tips in his newsletter, One Thing Better , to help people become happier and more effective at work. In today’s episode, Jason draws upon his wealth of experience in media to share tactical insights on how to get press coverage. We discuss: • High-level steps to securing press coverage for your produc"
+summary: "Lenny talks with Jason Feifer about how to get press for your product, including startup building, practical product lessons, and strategic decision-making."
+tags: ["startups", "newsletter", "strategy", "b2b", "growth", "career"]
+word_count: 19559
 ---
 
 **Jason Feifer** (00:00:00):

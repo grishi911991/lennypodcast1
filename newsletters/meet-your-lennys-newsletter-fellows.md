@@ -2,7 +2,10 @@
 title: "Meet your Lenny’s Newsletter Fellows ✨"
 subtitle: "Welcome Tara Seshan, Natalie Rothfels, and Jules Walter 👏"
 date: "2024-07-01"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of meet your Lenny’s Newsletter Fellows ✨, with takeaways on product design, team leadership, and practical product lessons."
+tags: ["design", "leadership", "newsletter", "go-to-market", "startups", "ai"]
+word_count: 704
 ---
 
 When I announced [the launch of my fellowship program](https://x.com/lennysan/status/1777829703799418964) three months ago, I had no clue how this idea would land—much less how popular it would turn out to be. The caliber of applicants and the effort they all put into their applications was beyond anything I could’ve hoped for. I received over 1,600 applications, many of which came with heart-melting messages, laugh-out-loud-funny videos, and even a ChatGPT injection attempt 🤣

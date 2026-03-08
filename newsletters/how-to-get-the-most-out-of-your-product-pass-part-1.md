@@ -2,7 +2,10 @@
 title: "How to get the most out of your product pass, part 1"
 subtitle: "Tips for taking full advantage of the 15+ free premium products you have access to as a paid subscriber"
 date: "2025-09-23"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to get the most out of your product pass, part 1, with takeaways on 1. [Replit](https://replit.com/), What it is, and Why I love it."
+tags: ["design", "leadership", "ai", "podcast", "newsletter", "engineering"]
+word_count: 2293
 ---
 
 *👋 Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny)***

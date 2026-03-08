@@ -1,12 +1,15 @@
 ---
 title: "Taking control of your career | Ethan Evans (Amazon)"
-guest: "Ethan Evans 2.0"
 publish_date: "2024-01-14"
-type: podcast
+type: "podcast"
+guest: "Ethan Evans 2.0"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=GB0P0_nFPTA"
 video_id: "GB0P0_nFPTA"
 description: "The Magic Loop framework: a five-step process to grow your career"
+summary: "Lenny talks with Ethan Evans 2.0 about taking control of your career, including team leadership, career development, and practical product lessons."
+tags: ["leadership", "career", "newsletter", "design", "b2c", "growth"]
+word_count: 14656
 ---
 
 **Ethan Evans** (00:00:00):

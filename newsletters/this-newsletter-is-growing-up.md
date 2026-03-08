@@ -1,7 +1,10 @@
 ---
 title: "This newsletter is growing up 🌱"
 date: "2020-04-07"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of this newsletter is growing up 🌱, with takeaways on What’s changing?, Why should I subscribe?, and What will it cost?."
+tags: ["newsletter", "leadership", "strategy", "career", "growth", "product-management"]
+word_count: 787
 ---
 
 **tl;dr: I’m adding a paid subscription plan!**

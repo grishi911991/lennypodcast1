@@ -2,7 +2,10 @@
 title: "A holiday gift guide for tech people with taste 🤌"
 subtitle: "No slop here"
 date: "2025-11-18"
-type: newsletter
+type: "newsletter"
+summary: "A guide to a holiday gift guide for tech people with taste 🤌, with takeaways on For the home, For parents and kids, and For gadget lovers."
+tags: ["design", "newsletter", "startups", "b2c", "career", "growth"]
+word_count: 4606
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[My fav AI/PM courses](https://maven.com/lenny) | [My fav public speaking course](https://ultraspeaking.com/lennyslist?via=lenny)***

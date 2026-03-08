@@ -2,7 +2,10 @@
 title: "How to spot a top 1% startup early"
 subtitle: "Three key lessons from people who picked multiple iconic companies before they were obvious"
 date: "2025-12-09"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to spot a top 1% startup early, with takeaways on 1. Ambition bordering on “ludicrous”, How to judge ambition, and 2. Founders, founders, founders."
+tags: ["design", "startups", "leadership", "strategy", "career", "newsletter"]
+word_count: 2677
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[AI/PM courses](https://maven.com/lenny) | [Public speaking course](https://ultraspeaking.com/lennyslist?via=lenny)***

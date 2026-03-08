@@ -2,7 +2,10 @@
 title: "This Week #10: Keeping designers and engineers excited about metrics + Transitioning from DS to PM 🕺"
 subtitle: "With guest contributor Lex Roman - Growth Designer, Writer, Speaker"
 date: "2020-01-14"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of this Week #10: Keeping designers and engineers excited about metrics + Transitioning from DS to PM 🕺, with takeaways on 1. Define metrics together, 2. Review metrics together, and 3. Prioritize together."
+tags: ["leadership", "design", "analytics", "product-management", "newsletter", "growth"]
+word_count: 2019
 ---
 
 Hello and welcome to my humble newsletter where I attempt to answer your questions about building product, driving growth, working with other humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll give you candid real-talk advice 🤝

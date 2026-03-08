@@ -1,12 +1,15 @@
 ---
 title: "How Block is becoming the most AI-native enterprise in the world | Dhanji R. Prasanna"
-guest: "Dhanji R. Prasanna"
 publish_date: "2025-10-26"
-type: podcast
+type: "podcast"
+guest: "Dhanji R. Prasanna"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=JMeXWVw0r3E"
 video_id: "JMeXWVw0r3E"
 description: "Dhanji R. Prasanna is the chief technology officer at Block (formerly Square), where he’s managed more than 4,000 engineers over the past two years. Under his leadership, Block has become one of the most AI-native large companies in the world. Before becoming CTO, Dhanji wrote an “AI manifesto” to CEO Jack Dorsey that sparked a company-wide transformation (and his promotion to CTO)."
+summary: "Lenny talks with Dhanji R. Prasanna about how Block is becoming the most AI-native enterprise in the world, including team leadership, product design, and engineering tradeoffs."
+tags: ["leadership", "design", "engineering", "ai", "podcast", "analytics"]
+word_count: 14839
 ---
 
 **Lenny Rachitsky** (00:00:00):

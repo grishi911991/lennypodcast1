@@ -2,7 +2,10 @@
 title: "State of the product job market in 2025"
 subtitle: "There’s a lot to be optimistic about"
 date: "2025-05-13"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of state of the product job market in 2025, with takeaways on 2. AI roles are exploding, 3. Layoffs are slowing, and 4. Capital investment is increasing."
+tags: ["product-management", "newsletter", "ai", "career", "engineering", "strategy"]
+word_count: 1298
 ---
 
 *👋 Welcome to a **🔒 subscriber-only edition 🔒** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***

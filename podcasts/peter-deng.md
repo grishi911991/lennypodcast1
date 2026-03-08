@@ -1,12 +1,15 @@
 ---
 title: "From ChatGPT to Instagram to Uber: The quiet architect behind the world’s most popular products | Peter Deng"
-guest: "Peter Deng"
 publish_date: "2025-06-22"
-type: podcast
+type: "podcast"
+guest: "Peter Deng"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=8TpakBfsmcQ"
 video_id: "8TpakBfsmcQ"
 description: "Paragon —Ship every SaaS integration your customers want"
+summary: "Lenny talks with Peter Deng about from ChatGPT to Instagram to Uber: The quiet architect behind the world’s most popular products, including AI product work, product design, and team leadership."
+tags: ["ai", "design", "leadership", "b2b", "engineering", "product-management"]
+word_count: 22640
 ---
 
 **Lenny Rachitsky** (00:00:00):

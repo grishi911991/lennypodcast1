@@ -1,12 +1,15 @@
 ---
 title: "Lessons from scaling Stripe | Claire Hughes Johnson (former COO of Stripe)"
-guest: "Claire Hughes Johnson"
 publish_date: "2023-03-05"
-type: podcast
+type: "podcast"
+guest: "Claire Hughes Johnson"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Mv0o9o4MRh0"
 video_id: "Mv0o9o4MRh0"
 description: "Claire Hughes Johnson is the former COO at Stripe, which she helped scale from a small startup to the legendary company it is today. She also spent close to 10 years at Google, where she filled several executive roles, including VP of Global Online Sales and Director of Sales and Ops for Gmail, YouTube, Google Apps, and AdWords. Claire shares invaluable insights from her upcoming book, Scaling People , on how to successfully build and scale organizations. We talk about the importance of building"
+summary: "Lenny talks with Claire Hughes Johnson about lessons from scaling Stripe, including product design, team leadership, and career development."
+tags: ["design", "leadership", "career", "b2b", "newsletter", "startups"]
+word_count: 15194
 ---
 
 **Claire Hughes Johnson** (00:00:00):

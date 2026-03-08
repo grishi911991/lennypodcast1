@@ -2,7 +2,10 @@
 title: "How to kickstart and scale a consumer business—Step 3: Craft your pitch"
 subtitle: "Lessons from Pinterest, Netflix, Tinder, Dropbox, DoorDash, Robinhood, Amazon, WhatsApp, and dozens of today’s most successful consumer businesses"
 date: "2022-07-19"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to kickstart and scale a consumer business—Step 3: Craft your pitch, with takeaways on How to craft your hook, Strategy #1: What’s unique about your product?, and For more advice, check out these in-depth guides."
+tags: ["design", "go-to-market", "strategy", "b2c", "newsletter", "growth"]
+word_count: 2417
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

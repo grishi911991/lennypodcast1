@@ -2,7 +2,10 @@
 title: "In defense of feature team product managers"
 subtitle: "Why feature team PMs are real PMs"
 date: "2024-06-04"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of in defense of feature team product managers, with takeaways on What’s a feature factory?, Feature teams vs. empowered teams, and The role of feature team PMs."
+tags: ["leadership", "product-management", "design", "startups", "strategy", "newsletter"]
+word_count: 3119
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)** | **[Hire senior PMs](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***

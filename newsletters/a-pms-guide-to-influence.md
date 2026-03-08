@@ -2,7 +2,10 @@
 title: "A PM’s guide to influence"
 subtitle: "How to align stakeholders so decisions go your way"
 date: "2024-10-01"
-type: newsletter
+type: "newsletter"
+summary: "A guide to a PM’s guide to influence, with takeaways on Tactic 4: Make people feel heard and validated, Tactic 5: Manage the clock, and Practice your influencing skill."
+tags: ["leadership", "organization", "newsletter", "pricing", "strategy", "design"]
+word_count: 3049
 ---
 
 *👋 Hey, I’m Lenny, and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny and Friends Summit, happening October 24th](https://lennyssummit.com/)** | **[My recruiting service to hire your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***

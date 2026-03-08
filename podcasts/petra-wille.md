@@ -1,12 +1,15 @@
 ---
 title: "How to be the best coach to product people | Petra Wille (Strong Product People)"
-guest: "Petra Wille"
 publish_date: "2022-11-27"
-type: podcast
+type: "podcast"
+guest: "Petra Wille"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=4n3ybRqU5mU"
 video_id: "4n3ybRqU5mU"
 description: "Petra Wille is an independent product leadership coach who’s been helping product teams expand their skill sets since 2013. She’s also the author of Strong Product People, which she published in 2021. Alongside her freelance work, Petra curates and co-organizes Mind The Product Engage Hamburg. She started her career as a software developer and in 2008 went to work at Xing, a German social media site, where she learned from two incredible product leaders: Marty Cagan and Jason Goldberg. In today’"
+summary: "Lenny talks with Petra Wille about how to be the best coach to product people, including team leadership, product strategy and execution, and career development."
+tags: ["leadership", "product-management", "career", "design", "strategy", "b2c"]
+word_count: 13774
 ---
 
 **Petra Wille** (00:00:00):

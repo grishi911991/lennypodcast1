@@ -1,12 +1,15 @@
 ---
 title: "How to be more innovative | Sam Schillace (Microsoft deputy CTO, creator of Google Docs)"
-guest: "Sam Schillace"
 publish_date: "2024-01-11"
-type: podcast
+type: "podcast"
+guest: "Sam Schillace"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=IOWDoDpQ7Xg"
 video_id: "IOWDoDpQ7Xg"
 description: "The importance of taking risks, embracing failure, and finding joy in your work"
+summary: "Lenny talks with Sam Schillace about how to be more innovative, including product design, engineering tradeoffs, and AI product work."
+tags: ["design", "engineering", "ai", "b2c", "career", "newsletter"]
+word_count: 18052
 ---
 
 **Sam Schillace** (00:00:00):

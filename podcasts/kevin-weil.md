@@ -1,12 +1,15 @@
 ---
 title: "OpenAI’s CPO on how AI changes must-have skills, moats, coding, startup playbooks, more | Kevin Weil (CPO at OpenAI, ex-Instagram, Twitter)"
-guest: "Kevin Weil"
 publish_date: "2025-04-10"
-type: podcast
+type: "podcast"
+guest: "Kevin Weil"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=scsW6_2SPC4"
 video_id: "scsW6_2SPC4"
 description: "Persona —A global leader in digital identity verification"
+summary: "Lenny talks with Kevin Weil about openAI’s CPO on how AI changes must-have skills, moats, coding, startup playbooks, more, including AI product work, product design, and go-to-market execution."
+tags: ["ai", "design", "go-to-market", "b2c", "career", "leadership"]
+word_count: 17353
 ---
 
 **Kevin Weil** (00:00:00):

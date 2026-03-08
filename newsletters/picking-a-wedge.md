@@ -2,7 +2,10 @@
 title: "Picking a wedge"
 subtitle: "When, why, and how to pick a wedge for your product"
 date: "2021-10-26"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of picking a wedge, with takeaways on What exactly is a wedge?, Do I always need a wedge?, and When do I need a wedge?."
+tags: ["strategy", "design", "startups", "engineering", "b2b", "go-to-market"]
+word_count: 2854
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice. Now, on to this week’s question…*

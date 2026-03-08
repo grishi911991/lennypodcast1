@@ -1,12 +1,15 @@
 ---
 title: "Frameworks for product differentiation, team building, and thinking from first principles | Ayo Omojola (Carbon Health, Cash App)"
-guest: "Ayo Omojola"
 publish_date: "2023-05-14"
-type: podcast
+type: "podcast"
+guest: "Ayo Omojola"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=EW6K8ZOWoIs"
 video_id: "EW6K8ZOWoIs"
 description: "(04:13) The story of how Ayo used Quora for discoverability"
+summary: "Lenny talks with Ayo Omojola about frameworks for product differentiation, team building, and thinking from first principles, including product design, consumer products, and team leadership."
+tags: ["design", "b2c", "leadership", "podcast", "startups", "strategy"]
+word_count: 10202
 ---
 
 Ayo Omojola (00:00):

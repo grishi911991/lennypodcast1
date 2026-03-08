@@ -1,7 +1,10 @@
 ---
 title: "Communicating bad news - Issue 26"
 date: "2020-05-19"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of communicating bad news - Issue 26, with takeaways on Inspiration for the week ahead 🧠, Enjoying this newsletter?, and team leadership."
+tags: ["leadership", "newsletter", "analytics", "go-to-market", "design", "b2c"]
+word_count: 994
 ---
 
 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a **🔒 subscriber-only weekly edition 🔒** of my newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice**.**

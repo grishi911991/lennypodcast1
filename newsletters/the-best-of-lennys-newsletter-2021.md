@@ -2,7 +2,10 @@
 title: "The Best of Lenny’s Newsletter 2021"
 subtitle: "My all-time best posts"
 date: "2021-08-17"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of the Best of Lenny’s Newsletter 2021, with takeaways on 📈 Growth strategy, 🤌 Product management, the work, and 🦸‍♀️ Product management, the career."
+tags: ["newsletter", "strategy", "product-management", "leadership", "growth", "career"]
+word_count: 1381
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s*✨ ***free edition***✨ of my weekly newsletter*. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Subscribe to get this newsletter every week* 👇

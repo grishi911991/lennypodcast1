@@ -2,7 +2,10 @@
 title: "How to Kickstart and Scale a Marketplace Business – Part 4: Cracking the Chicken-and-Egg Problem 🐣 - Growing Initial Demand (plus a Bonus!)"
 subtitle: "Rare insights from today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more"
 date: "2019-12-03"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to kickstart and Scale a Marketplace Business – Part 4: Cracking the Chicken-and-Egg Problem 🐣 - Growing Initial Demand (plus a Bonus!), with takeaways on Step 4: Drive initial demand 👋, 1. Word of mouth, and 2. Supply driving demand."
+tags: ["strategy", "growth", "design", "newsletter", "go-to-market", "startups"]
+word_count: 5109
 ---
 
 > “We worked with restaurants who didn’t have websites, or had really poor websites, and helped them build a site. We ensured that every restaurant website would implement a booking module that used OpenTable. **It introduced the concept of online bookings to consumers, and introduced them specifically to OpenTable.** That’s where they landed when they clicked to reserve a table, and even the confirmation email they got was from us — so why not look at OpenTable in the future? This became the #1 driver of customer acquisition, and is even now.”

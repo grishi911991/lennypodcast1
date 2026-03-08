@@ -2,7 +2,10 @@
 title: "Why PMs are best positioned to thrive in an AI world"
 subtitle: "An optimistic case for the future of product management"
 date: "2024-08-20"
-type: newsletter
+type: "newsletter"
+summary: "An examination of why PMs are best positioned to thrive in an AI world, with takeaways on Product management is evolving, What about product-minded engineers?, and What about designers?."
+tags: ["design", "ai", "product-management", "newsletter", "leadership", "strategy"]
+word_count: 1670
 ---
 
 *👋 Hey, I’m Lenny, and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***

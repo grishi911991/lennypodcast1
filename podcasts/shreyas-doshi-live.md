@@ -1,8 +1,11 @@
 ---
 title: "Shreyas Doshi Live"
+type: "podcast"
 guest: "Shreyas Doshi Live"
-type: podcast
 channel: "Lenny's Podcast"
+summary: "Lenny talks with Shreyas Doshi Live about cross-functional alignment, product design, and product strategy and execution."
+tags: ["organization", "design", "product-management", "b2b", "career", "leadership"]
+word_count: 7124
 ---
 
 Lenny Rachitsky (00:02):

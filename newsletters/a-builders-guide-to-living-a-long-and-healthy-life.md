@@ -2,7 +2,10 @@
 title: "A builder’s guide to living a long and healthy life"
 subtitle: "For something a little different"
 date: "2025-10-28"
-type: newsletter
+type: "newsletter"
+summary: "A guide to a builder’s guide to living a long and healthy life, with takeaways on Toxin mitigation, Everyday items, and Handy summary of every product/brand mentioned above."
+tags: ["design", "newsletter", "career", "analytics", "strategy", "ai"]
+word_count: 5817
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[My favorite AI and PM courses](https://maven.com/lenny) | [My favorite public speaking course](https://ultraspeaking.com/lennyslist?via=lenny)***

@@ -1,12 +1,15 @@
 ---
 title: "The art and wisdom of changing teams | Heidi Helfand (author of Dynamic Reteaming)"
-guest: "Heidi Helfand"
 publish_date: "2024-01-18"
-type: podcast
+type: "podcast"
+guest: "Heidi Helfand"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=0wN5wSImUdY"
 video_id: "0wN5wSImUdY"
 description: "Change and growth are natural parts of company evolution. Don’t fear reteaming or reorgs; instead, embrace these changes, actively plan for them, and leverage the five reteaming patterns to create a dynamic and adaptive organizational culture."
+summary: "Lenny talks with Heidi Helfand about the art and wisdom of changing teams, including team leadership, product design, and strategic decision-making."
+tags: ["leadership", "design", "strategy", "career", "engineering", "startups"]
+word_count: 11391
 ---
 
 **Heidi Helfand** (00:00:00):

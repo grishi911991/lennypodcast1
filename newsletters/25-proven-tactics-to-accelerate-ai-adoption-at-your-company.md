@@ -2,7 +2,10 @@
 title: "25 proven tactics to accelerate AI adoption at your company"
 subtitle: "Practical advice from AI-forward companies like Shopify, Ramp, Zapier, Duolingo, Intercom, and Whoop"
 date: "2025-08-05"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of 25 proven tactics to accelerate AI adoption at your company, with takeaways on 1. Explain the how, 2. Track and reward adoption, and 3. Cut the red tape."
+tags: ["ai", "leadership", "design", "b2b", "newsletter", "engineering"]
+word_count: 2178
 ---
 
 *👋 Welcome to a **🔒 subscriber-only edition 🔒** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***

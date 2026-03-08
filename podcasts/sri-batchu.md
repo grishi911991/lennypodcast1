@@ -1,12 +1,15 @@
 ---
 title: "Lessons from scaling Ramp | Sri Batchu (Ramp, Instacart, Opendoor)"
-guest: "Sri Batchu"
 publish_date: "2023-06-25"
-type: podcast
+type: "podcast"
+guest: "Sri Batchu"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=RcYCU5UAZOk"
 video_id: "RcYCU5UAZOk"
 description: "(06:20) How Ramp set the stage for their remarkable growth"
+summary: "Lenny talks with Sri Batchu about lessons from scaling Ramp, including team leadership, growth systems, and B2B products."
+tags: ["leadership", "growth", "b2b", "startups", "strategy", "design"]
+word_count: 13918
 ---
 
 **Sri Batchu** (00:00:00):

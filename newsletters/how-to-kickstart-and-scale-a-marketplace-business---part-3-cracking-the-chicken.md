@@ -2,7 +2,10 @@
 title: "How to Kickstart and Scale a Marketplace Business – Part 3: Cracking the Chicken-and-Egg Problem 🐣 - Growing Initial Supply"
 subtitle: "Rare insights from 17 of today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more"
 date: "2019-11-25"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to kickstart and Scale a Marketplace Business – Part 3: Cracking the Chicken-and-Egg Problem 🐣 - Growing Initial Supply, with takeaways on Step 3: Drive initial supply 🐥, 1. Direct sales, and 2. Referrals."
+tags: ["strategy", "growth", "b2b", "design", "b2c", "newsletter"]
+word_count: 2951
 ---
 
 > **“Supply growth was all sales - door to door, walking into restaurants during their downtime, talking to owners**. It was very sales driven. What we did was take every excuse they had for not using GrubHub, and removed it as an obstacle. Fast forward to a couple of years later — you only pay when you receive orders, there are no hidden fees, you can cancel any time. We got to a place where there was zero downside to sign up and to give it a try.”

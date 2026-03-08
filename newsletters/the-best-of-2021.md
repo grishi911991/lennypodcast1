@@ -2,7 +2,10 @@
 title: "The Best of 2021"
 subtitle: "The most popular posts of the year, and a brief look back"
 date: "2021-12-28"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of the Best of 2021, with takeaways on 2021 in review, The 12 most viewed posts of 2021, and 1. [Choosing your North Star metric](https://future.a16z.com/north-star-metrics/)."
+tags: ["newsletter", "b2c", "growth", "design", "b2b", "go-to-market"]
+word_count: 708
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

@@ -1,7 +1,10 @@
 ---
 title: "This Week #3: Finding product/market fit, interviewing for a Director of PM role, and structuring discussions with senior leaders"
 date: "2019-10-01"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of this Week #3: Finding product/market fit, interviewing for a Director of PM role, and structuring discussions with senior leaders, with takeaways on team leadership, product design, and career development."
+tags: ["leadership", "design", "career", "strategy", "startups", "newsletter"]
+word_count: 1797
 ---
 
 Hello and welcome to my weekly newsletter, where I tackle your questions and share advice about building product, driving growth, managing humans, and anything else that’s challenging you at work. I’ll answer three questions each week (keeping your name and company anonymous) until you stop sending me questions. If you have anything you’d like advice on, or just want to say hi, simply reply to this email and ask! I won’t have all of the answers, and I’ve still got much to learn myself, but through this experience I hope that together we can all become better at whatever it is we do.

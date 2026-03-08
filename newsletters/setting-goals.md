@@ -1,7 +1,10 @@
 ---
 title: "Setting goals"
 date: "2020-04-28"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of setting goals, with takeaways on Why set goals?, How to set goals, and 1. Pick the metric."
+tags: ["leadership", "design", "strategy", "growth", "newsletter", "go-to-market"]
+word_count: 1609
 ---
 
 Hello and welcome to **a subscriber-only edition** of my weekly newsletter. I’m [Lenny](https://twitter.com/lennysan), and each week I tackle your questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice**. 🤜🤛**

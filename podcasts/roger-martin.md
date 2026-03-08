@@ -1,12 +1,15 @@
 ---
 title: "5 essential questions to craft a winning strategy | Roger Martin (author, advisor, speaker)"
-guest: "Roger Martin"
 publish_date: "2024-07-25"
-type: podcast
+type: "podcast"
+guest: "Roger Martin"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=y7SN4FK8noY"
 video_id: "y7SN4FK8noY"
 description: "Roger Martin is one of the world’s leading experts on strategy and the author of Playing to Win , one of the most beloved books on strategy. He’s written extensively for the Harvard Business Review ; consulted for dozens of Fortune 500 companies, including P&G, Lego, and Ford; and written 11 other books. In our conversation, we discuss:"
+summary: "Lenny talks with Roger Martin about 5 essential questions to craft a winning strategy, including strategic decision-making, product design, and team leadership."
+tags: ["strategy", "design", "leadership", "b2b", "go-to-market", "podcast"]
+word_count: 12638
 ---
 
 **Lenny Rachitsky** (00:00:00):

@@ -1,12 +1,15 @@
 ---
 title: "Zigging vs. zagging: How HubSpot built a $30B company | Dharmesh Shah (co-founder/CTO)"
-guest: "Dharmesh Shah"
 publish_date: "2024-04-04"
-type: podcast
+type: "podcast"
+guest: "Dharmesh Shah"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=dpw9Ue1HU48"
 video_id: "dpw9Ue1HU48"
 description: "Dharmesh Shah is the co-founder and CTO of HubSpot (currently valued at $30 billion) and one of the most fascinating founders I’ve ever met. Dharmesh is the keeper of HubSpot’s Culture Code, built ChatSpot (an AI chatbot built on top of HubSpot CRM) and a game called WordPlay (which grew to 16 million users), and also founded and writes for OnStartups , a top-ranking startup blog and community with more than 1M members. He’s also invested in 100+ startups including OpenAI, AngelList, Coinbase, a"
+summary: "Lenny talks with Dharmesh Shah about zigging vs. zagging: How HubSpot built a $30B company, including product design, startup building, and team leadership."
+tags: ["design", "startups", "leadership", "product-management", "podcast", "analytics"]
+word_count: 20749
 ---
 
 **Dharmesh Shah** (00:00:00):

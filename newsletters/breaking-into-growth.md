@@ -1,7 +1,10 @@
 ---
 title: "Breaking into growth"
 date: "2021-11-02"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of breaking into growth, with takeaways on Topics we'll cover, 1. Ask, and 2. Learn."
+tags: ["growth", "design", "newsletter", "leadership", "analytics", "product-management"]
+word_count: 1696
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

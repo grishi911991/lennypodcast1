@@ -2,7 +2,10 @@
 title: "Pulling back the curtain on the magic of Y Combinator"
 subtitle: "A first-of-its-kind deep dive into the data to see what’s really working for the industry’s biggest incubator"
 date: "2025-02-11"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of pulling back the curtain on the magic of Y Combinator, with takeaways on Key takeaways, What does YC success look like?, and Around 10% of YC companies achieve an exit."
+tags: ["startups", "design", "b2c", "b2b", "strategy", "growth"]
+word_count: 3172
 ---
 
 *👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***

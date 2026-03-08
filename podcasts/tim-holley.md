@@ -1,12 +1,15 @@
 ---
 title: "Inside Etsy’s product, growth, and marketplace evolution | Tim Holley (VP of Product)"
-guest: "Tim Holley"
 publish_date: "2023-09-03"
-type: podcast
+type: "podcast"
+guest: "Tim Holley"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=n4hRs2FsRug"
 video_id: "n4hRs2FsRug"
 description: "(04:23) Tim’s time away at SoulCycle and what led him back to Etsy"
+summary: "Lenny talks with Tim Holley about inside Etsy’s product, growth, and marketplace evolution, including product design, B2B products, and team leadership."
+tags: ["design", "b2b", "leadership", "strategy", "go-to-market", "growth"]
+word_count: 13338
 ---
 
 **Tim Holley** (00:00:00):

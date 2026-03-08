@@ -2,7 +2,10 @@
 title: "When they hired their first PM"
 subtitle: "Lessons, timelines, and stories from Pinterest, Looker, Instagram, Segment, Snap, Notion, and 25+ other top companies"
 date: "2023-11-14"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of when they hired their first PM, with takeaways on 📚 Further study, 🙄 Hiring? Or looking for a new job?, and product strategy and execution."
+tags: ["product-management", "startups", "leadership", "design", "strategy", "career"]
+word_count: 3604
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

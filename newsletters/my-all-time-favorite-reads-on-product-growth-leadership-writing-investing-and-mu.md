@@ -2,7 +2,10 @@
 title: "My all-time favorite reads on product, growth, leadership, writing, investing, and much more"
 subtitle: "200+ links to the most actionable, highest signal-to-noise content"
 date: "2021-10-05"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of my all-time favorite reads on product, growth, leadership, writing, investing, and much more, with takeaways on 🚀 Growth, Growth strategy, and B2B sales."
+tags: ["startups", "strategy", "b2b", "growth", "design", "newsletter"]
+word_count: 3762
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice. On to this week’s question!*

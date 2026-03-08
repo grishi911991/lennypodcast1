@@ -2,7 +2,10 @@
 title: "Prioritizing at startups"
 subtitle: "A guide for prioritizing at an early-stage B2B startup"
 date: "2022-01-04"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of prioritizing at startups, with takeaways on Most common prioritizing pitfalls at early-stage startups:, How to prioritize at a pre-PMF startup, and How do you make 10 customers very happy?."
+tags: ["design", "startups", "newsletter", "b2b", "product-management", "strategy"]
+word_count: 2441
 ---
 
 *Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

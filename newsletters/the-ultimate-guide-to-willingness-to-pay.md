@@ -2,7 +2,10 @@
 title: "The ultimate guide to willingness-to-pay"
 subtitle: "How to effectively run your own WTP study, with templates, guides, examples, and more"
 date: "2024-02-13"
-type: newsletter
+type: "newsletter"
+summary: "A guide to the ultimate guide to willingness-to-pay, with takeaways on Willingness-to-pay methods: The rundown, 1. The Van Westendorp, and 2. The Becker-DeGroot-Marschak."
+tags: ["pricing", "design", "newsletter", "leadership", "growth", "strategy"]
+word_count: 5386
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

@@ -2,7 +2,10 @@
 title: "How to build a killer sales pitch"
 subtitle: "And why your real competition is “no decision”"
 date: "2023-10-17"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to building a killer sales pitch, with takeaways on Selling is hard, but buying is harder, A typical B2B purchase process, and The origins of a better pitch structure."
+tags: ["b2b", "design", "go-to-market", "startups", "strategy", "newsletter"]
+word_count: 3819
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

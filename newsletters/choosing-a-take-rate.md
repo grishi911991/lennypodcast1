@@ -2,7 +2,10 @@
 title: "Choosing a take rate"
 subtitle: "Issue 72"
 date: "2021-04-06"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of choosing a take rate, with takeaways on 1. Take rates across the industry today, 2. The Take Rate Formula, and For example."
+tags: ["strategy", "design", "pricing", "b2b", "growth", "leadership"]
+word_count: 1874
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

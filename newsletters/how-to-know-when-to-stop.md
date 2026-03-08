@@ -2,7 +2,10 @@
 title: "How to know when to stop"
 subtitle: "A guide to avoiding burnout and establishing balance in your life—by guest author Andy Johns"
 date: "2022-04-12"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to know when to stop, with takeaways on Systemic imbalance, Part 1: Define your range of tolerance, and Where does life flourish?."
+tags: ["design", "newsletter", "career", "leadership", "startups", "growth"]
+word_count: 5900
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a ✨ **monthly free edition**✨ of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, working with humans, and anything else that’s stressing you out about work.*

@@ -1,12 +1,15 @@
 ---
 title: "Scaling Duolingo, embracing failure, and insight into Latin America’s tech scene | Gina Gotthilf (Latitud, Duolingo)"
-guest: "Gina Gotthilf"
 publish_date: "2023-10-19"
-type: podcast
+type: "podcast"
+guest: "Gina Gotthilf"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=sWClFYdbkRA"
 video_id: "sWClFYdbkRA"
-description: "Gina Gotthilf is a co-founder and the COO of Latitud, a startup platform supporting the next generation of iconic tech startups in Latin America. Previously, Gina led growth and marketing at Duolingo, which she helped grow from 3 million to 200 million users. She was recently named one of the 500 most influential people in all of Latin America by Bloomberg . In today’s episode, we discuss: • Behind the scenes of Duolingo’s early growth • How to balance the “A and B sides” of life • Stories from "
+description: "Gina Gotthilf is a co-founder and the COO of Latitud, a startup platform supporting the next generation of iconic tech startups in Latin America. Previously, Gina led growth and marketing at Duolingo, which she helped grow from 3 million to 200 million users. She was recently named one of the 500 most influential people in all of Latin America by Bloomberg . In today’s episode, we discuss: • Behind the scenes of Duolingo’s early growth • How to balance the “A and B sides” of life • Stories from"
+summary: "Lenny talks with Gina Gotthilf about scaling Duolingo, embracing failure, and insight into Latin America’s tech scene, including startup building, product design, and growth systems."
+tags: ["startups", "design", "growth", "strategy", "b2c", "career"]
+word_count: 19614
 ---
 
 **Gina Gotthilf** (00:00:00):

@@ -2,7 +2,10 @@
 title: "How to interview product managers"
 subtitle: "Interview structure, skills to test, questions to ask, project examples, and more"
 date: "2022-03-22"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to interview product managers, with takeaways on How to structure your PM interview process, What skills to interview for, and What interview questions to ask."
+tags: ["career", "leadership", "product-management", "design", "newsletter", "growth"]
+word_count: 4478
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice. Now, on to this week’s post…*

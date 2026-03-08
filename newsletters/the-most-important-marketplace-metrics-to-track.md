@@ -1,7 +1,10 @@
 ---
 title: "The most important marketplace metrics to track"
 date: "2022-03-29"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of the most important marketplace metrics to track, with takeaways on Additional metrics that everyone should be tracking, Other marketplace-specific metrics to consider tracking, and What is “liquidity”?."
+tags: ["strategy", "growth", "design", "analytics", "newsletter", "leadership"]
+word_count: 2479
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice. Now, on to this week's post…*

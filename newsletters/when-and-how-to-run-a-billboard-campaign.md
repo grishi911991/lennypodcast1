@@ -2,7 +2,10 @@
 title: "When and how to run a billboard campaign"
 subtitle: "Is $20K for a spot on Highway 101 worth it?"
 date: "2024-06-18"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of when and how to run a billboard campaign, with takeaways on Right places, Right placements, and Right time."
+tags: ["b2b", "startups", "strategy", "b2c", "growth", "newsletter"]
+word_count: 3945
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***

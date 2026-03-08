@@ -2,7 +2,10 @@
 title: "The secret to Duolingo’s exponential growth"
 subtitle: "Don’t kill the golden goose, maintain a sense of urgency to drive compounding growth, copy first, and more of their biggest growth lessons"
 date: "2024-04-02"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of the secret to Duolingo’s exponential growth, with takeaways on An example, 2. ♟️ Identify your strategic advantage, and 3. Copy first, then innovate."
+tags: ["analytics", "growth", "go-to-market", "strategy", "design", "leadership"]
+word_count: 5254
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

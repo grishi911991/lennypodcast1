@@ -1,12 +1,15 @@
 ---
 title: "Geoffrey Moore on finding your beachhead, crossing the chasm, and dominating a market"
-guest: "Geoffrey Moore"
 publish_date: "2024-01-25"
-type: podcast
+type: "podcast"
+guest: "Geoffrey Moore"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=RBbINB5HSHk"
 video_id: "RBbINB5HSHk"
 description: "The “chasm” is the gap between success with early adopters and success with the mainstream market. Crossing the chasm requires selling to “pragmatist customers” who, unlike early adopters, will not buy on the basis of a vision. Instead, pragmatists need a “compelling reason to buy” and a high degree of trust in the technology."
+summary: "Lenny talks with Geoffrey Moore about geoffrey Moore on finding your beachhead, crossing the chasm, and dominating a market, including strategic decision-making, product design, and go-to-market execution."
+tags: ["strategy", "design", "go-to-market", "pricing", "b2b", "b2c"]
+word_count: 15322
 ---
 
 **Geoffrey Moore** (00:00:00):

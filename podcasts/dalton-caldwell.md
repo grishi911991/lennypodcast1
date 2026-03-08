@@ -1,12 +1,15 @@
 ---
 title: "Lessons from 1,000+ YC startups: Resilience, tar pit ideas, pivoting, more | Dalton Caldwell (Y Combinator, Managing Director)"
-guest: "Dalton Caldwell"
 publish_date: "2024-04-18"
-type: podcast
+type: "podcast"
+guest: "Dalton Caldwell"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=m7LvNTbaqSI"
 video_id: "m7LvNTbaqSI"
 description: "Dalton Caldwell is Managing Director and Group Partner at Y Combinator. Prior to YC, he was the co-founder and CEO of imeem (acquired by MySpace in 2009) and the co-founder and CEO of App.net . During his time at YC, he’s advised more than 35 YC unicorns, including DoorDash, Amplitude, Webflow, and Retool, and has worked across 21 different YC batches. He’s also racked up more than 6,500 office hours with founders. In our conversation, we discuss:"
+summary: "Lenny talks with Dalton Caldwell about lessons from 1,000+ YC startups: Resilience, tar pit ideas, pivoting, more, including startup building, product design, and measurement and analysis."
+tags: ["startups", "design", "analytics", "career", "podcast"]
+word_count: 15463
 ---
 
 **Dalton Caldwell** (00:00:00):

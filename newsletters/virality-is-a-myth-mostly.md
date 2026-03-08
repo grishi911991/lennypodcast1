@@ -2,7 +2,10 @@
 title: "Virality is a myth (mostly)"
 subtitle: "And why you are probably under-investing in influencers and PR"
 date: "2023-01-03"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of virality is a myth (mostly), with takeaways on 📚 Further study, 📣 Join Lenny’s Talent Collective 📣, and 🔥 Featured job openings."
+tags: ["growth", "design", "strategy", "b2c", "career", "startups"]
+word_count: 3747
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, career, and everything else that’s stressing you out about work.*

@@ -2,7 +2,10 @@
 title: "What is a good growth rate"
 subtitle: "Benchmarks and insights from the world’s best investors"
 date: "2022-04-26"
-type: newsletter
+type: "newsletter"
+summary: "An overview of what is a good growth rate, with takeaways on 📚 Further study, 📣 Apply for Lenny’s Talent Collective 📣, and 🔥 Featured job openings."
+tags: ["growth", "b2c", "startups", "go-to-market", "pricing", "design"]
+word_count: 2798
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice. Now, on to this week’s post…*

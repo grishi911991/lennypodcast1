@@ -1,7 +1,10 @@
 ---
 title: "Summary: April Dunford on product positioning, segmentation, and optimizing your sales process"
 date: "2024-08-13"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of summary: April Dunford on product positioning, segmentation, and optimizing your sales process, with takeaways on [April’s background ▶](https://www.youtube.com/watch?v=hdjlCLb9Hl8&t=222s), [Company misalignment vs. positioning issues ▶](https://www.youtube.com/watch?v=hdjlCLb9Hl8&t=931s), and [Help S"
+tags: ["go-to-market", "b2b", "strategy", "podcast", "startups", "design"]
+word_count: 1431
 ---
 
 [April Dunford](https://www.aprildunford.com/obviously-awesome) is an expert at nailing positioning for scaling tech companies and wrote [Obviously Awesome](https://amzn.to/3KTzncy), a definitive guide to [product positioning](https://www.lennysnewsletter.com/p/positioning). She spent 25 years leading marketing, product, and sales teams and is now an independent consultant. April has worked hands-on with over 200 companies on positioning, including Google, IBM, Postman, and Epic Games.

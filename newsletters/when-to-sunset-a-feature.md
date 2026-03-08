@@ -2,7 +2,10 @@
 title: "When to sunset a feature"
 subtitle: "A handy checklist to help decide when it’s time to sunset a product or feature"
 date: "2022-09-13"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of when to sunset a feature, with takeaways on 1. Low usage, 2. High cost to maintain, and 3. Degrades the user experience."
+tags: ["design", "leadership", "strategy", "go-to-market", "growth", "newsletter"]
+word_count: 1842
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*

@@ -2,7 +2,10 @@
 title: "How to get better at influence"
 subtitle: "What Frodo Baggins from Lord of the Rings can teach us about influence"
 date: "2022-09-20"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to get better at influence, with takeaways on Strategy 1. Make their goals your goals, Strategy 2. Charge your trust battery, and Strategy 3. Help them see what you see."
+tags: ["leadership", "strategy", "design", "growth", "newsletter", "analytics"]
+word_count: 2736
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*

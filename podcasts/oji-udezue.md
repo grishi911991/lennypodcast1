@@ -1,12 +1,15 @@
 ---
 title: "Picking sharp problems, increasing virality, and unique product frameworks | Oji Udezue (Typeform, Twitter, Calendly, Atlassian)"
-guest: "Oji Udezue"
 publish_date: "2023-09-14"
-type: podcast
+type: "podcast"
+guest: "Oji Udezue"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=T8TQGbJhv6Q"
 video_id: "T8TQGbJhv6Q"
 description: "(03:38) Oji’s “Where to Fish to Land a Unicorn” framework"
+summary: "Lenny talks with Oji Udezue about picking sharp problems, increasing virality, and unique product frameworks, including B2B products, product design, and growth systems."
+tags: ["b2b", "design", "growth", "startups", "strategy", "leadership"]
+word_count: 13130
 ---
 
 **Oji Udezue** (00:00:00):

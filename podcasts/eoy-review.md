@@ -1,8 +1,11 @@
 ---
 title: "EOY Review"
+type: "podcast"
 guest: "EOY Review"
-type: podcast
 channel: "Lenny's Podcast"
+summary: "Lenny talks with EOY Review about product design, go-to-market execution, and strategic decision-making."
+tags: ["design", "go-to-market", "strategy", "analytics", "podcast", "b2b"]
+word_count: 10843
 ---
 
 **Lenny** (00:00:03):

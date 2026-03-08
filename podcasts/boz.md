@@ -1,12 +1,15 @@
 ---
 title: "Making Meta | Andrew ‘Boz’ Bosworth (CTO)"
-guest: "Boz"
 publish_date: "2024-03-03"
-type: podcast
+type: "podcast"
+guest: "Boz"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=_XqDB2Upr3s"
 video_id: "_XqDB2Upr3s"
 description: "Andrew Bosworth —or Boz, as most people know him—is the chief technology officer at Meta and head of Reality Labs, the company’s augmented reality/virtual reality (AR/VR) organization, which he created in 2017. Boz joined Facebook in 2006 as their approximately 10th engineer, and in his 18-year tenure he built the original News Feed, Messenger, and Groups, as well as many early anti-abuse and infrastructure systems. At various times he has been the engineering director overseeing Events, Places,"
+summary: "Lenny talks with Boz about making Meta, including startup building, product design, and team leadership."
+tags: ["startups", "design", "leadership", "b2c", "career", "engineering"]
+word_count: 21749
 ---
 
 **Lenny** (00:00:00):

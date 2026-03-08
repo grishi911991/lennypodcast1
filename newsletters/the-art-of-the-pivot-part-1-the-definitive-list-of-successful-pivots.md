@@ -2,7 +2,10 @@
 title: "The art of the pivot, part 1: The definitive list of successful pivots"
 subtitle: "Details behind 30+ pivots, including how they knew it was time to pivot, how long it took them to pivot, and much more"
 date: "2024-05-07"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of the art of the pivot, part 1: The definitive list of successful pivots, with takeaways on → [Check out the full document here](https://docs.google.com/spreadsheets/d/1OEJJbEF5LQS2edQNdJovoMKsbrZV_iEtpfUtU15ZwNs/edit#gid=246941585) ←, A few surprising takeaways, and 👀 Hiring? Or looking for a new job?."
+tags: ["newsletter", "startups", "b2b", "career", "design", "leadership"]
+word_count: 695
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

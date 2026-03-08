@@ -2,7 +2,10 @@
 title: "New data on the product job market"
 subtitle: "Who’s hiring, what roles are growing, the one role that’s disappearing, and more surprising insights"
 date: "2024-07-23"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of new data on the product job market, with takeaways on ✨ Photos from recent reader meetups, 2. Product management is doing fine, and 3. User research is resurgent."
+tags: ["growth", "leadership", "strategy", "design", "b2b", "product-management"]
+word_count: 1810
 ---
 
 *👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Find your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/) | [Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)***

@@ -2,7 +2,10 @@
 title: "How to Kickstart and Scale a Marketplace Business – Part 2: Cracking the Chicken-and-Egg Problem 🐣 - Supply vs. Demand"
 subtitle: "Rare insights from 17 of today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more"
 date: "2019-11-22"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to kickstart and Scale a Marketplace Business – Part 2: Cracking the Chicken-and-Egg Problem 🐣 - Supply vs. Demand, with takeaways on strategic decision-making, product design, and practical product lessons."
+tags: ["strategy", "design", "newsletter", "growth", "b2c", "career"]
+word_count: 1234
 ---
 
 > “When we were starting out, we looked at the biggest marketplace companies – eBay, Craigslist, Amazon. There were two things in common: (1) They had all the supply, and (2) they had ugly products and brand. **The lesson we took away from this was that all that matters is supply**. So we decided to focus on that above all else. We postponed building brand and delightful product until we had liquidity. Dozens of other startups took another direction. Case after case, it proved a mistake. Creating scaled supply early on matters more than anything.”

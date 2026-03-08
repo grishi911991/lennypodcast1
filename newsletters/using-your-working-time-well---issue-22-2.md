@@ -1,7 +1,10 @@
 ---
 title: "Using your working time well - Issue 22"
 date: "2020-04-21"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of using your working time well - Issue 22, with takeaways on practical product lessons, work, and deep."
+tags: ["newsletter"]
+word_count: 637
 ---
 
 🔐 *This is a free preview of a subscriber-only post* 🔐

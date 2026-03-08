@@ -1,8 +1,11 @@
 ---
 title: "Boris Cherny"
+type: "podcast"
 guest: "Boris Cherny"
-type: podcast
 channel: "Lenny's Podcast"
+summary: "Lenny talks with Boris Cherny about engineering tradeoffs, product design, and AI product work."
+tags: ["engineering", "design", "ai", "leadership", "go-to-market", "growth"]
+word_count: 19327
 ---
 
 **Boris Cherny** (00:00:00):

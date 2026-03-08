@@ -1,12 +1,15 @@
 ---
 title: "Unorthodox PM wisdom: Automating user insights, unselling job candidates, logging every decision, more | Kevin Yien (Stripe, Square, Mutiny)"
-guest: "Kevin Yien"
 publish_date: "2024-08-18"
-type: podcast
+type: "podcast"
+guest: "Kevin Yien"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=xOTO98MXG9o"
 video_id: "xOTO98MXG9o"
 description: "Kevin Yien leads product for merchant experiences at Stripe. Before that, he meandered his way from being a technical designer to a product manager, built the restaurants business and ecosystem team at Square, and most recently was head of product and design at Mutiny. He also makes ice cream and teaches for fun. In our conversation, we discuss:"
+summary: "Lenny talks with Kevin Yien about unorthodox PM wisdom: Automating user insights, unselling job candidates, logging every decision, more, including product design, product strategy and execution, and team leadership."
+tags: ["design", "product-management", "leadership", "b2b", "career", "organization"]
+word_count: 17128
 ---
 
 **Kevin Yien** (00:00:00):

@@ -1,12 +1,15 @@
 ---
 title: "The non-technical PM’s guide to building with Cursor | Zevi Arnovitz (Meta)"
-guest: "Zevi Arnovitz"
 publish_date: "2026-01-18"
-type: podcast
+type: "podcast"
+guest: "Zevi Arnovitz"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=1em64iUFt3U"
 video_id: "1em64iUFt3U"
 description: "The complete AI workflow that lets non-technical people build real products in Cursor"
+summary: "Lenny talks with Zevi Arnovitz about the non-technical PM’s guide to building with Cursor, including AI product work, engineering tradeoffs, and product design."
+tags: ["ai", "engineering", "design", "product-management", "newsletter", "podcast"]
+word_count: 14839
 ---
 
 **Lenny Rachitsky** (00:00:00):

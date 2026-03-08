@@ -2,7 +2,10 @@
 title: "How to build AI product sense"
 subtitle: "The secret is using Cursor for non-technical work (inside: 75 free days of Cursor Pro to try this out!)"
 date: "2026-02-03"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to building AI product sense, with takeaways on Step 1: Download Cursor, Step 2: Create a new project, and Step 3: Continue this post inside Cursor."
+tags: ["ai", "design", "engineering", "newsletter", "b2b", "leadership"]
+word_count: 6851
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I answer reader questions about building product, driving growth, and accelerating your career. For more: [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) | [How I AI](https://www.youtube.com/@howiaipodcast) | [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads) | [Favorite AI and PM courses](https://maven.com/lenny) | [Favorite public speaking course](https://ultraspeaking.com/lennyslist?via=lenny)*

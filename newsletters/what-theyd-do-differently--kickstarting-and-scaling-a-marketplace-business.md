@@ -2,7 +2,10 @@
 title: "What They'd Do Differently 🔮 Kickstarting and Scaling a Marketplace Business"
 subtitle: "Insights from today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more"
 date: "2019-12-19"
-type: newsletter
+type: "newsletter"
+summary: "An overview of what They'd Do Differently 🔮 Kickstarting and Scaling a Marketplace Business, with takeaways on 1. More focus, 2. Be more aggressive, and 3. Think longer-term."
+tags: ["growth", "strategy", "newsletter", "leadership", "design", "startups"]
+word_count: 2681
 ---
 
 > “At TaskRabbit, we scaled before we had product market fit. We should have focused on fill rate — the percentage of tasks posted that were complete. It was well under 100%, and people who didn’t get matched never came back. **The company instead skewed too far into top-line growth, and should have focused on this much earlier before scaling.**”

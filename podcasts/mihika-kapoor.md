@@ -1,12 +1,15 @@
 ---
 title: "Vision, conviction, and hype: How to build 0 to 1 inside a company | Mihika Kapoor (Product at Figma)"
-guest: "Mihika Kapoor"
 publish_date: "2024-04-21"
-type: podcast
+type: "podcast"
+guest: "Mihika Kapoor"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=uDq6_CPaRjM"
 video_id: "uDq6_CPaRjM"
-description: "Mihika Kapoor is a design-engineer-PM hybrid at Figma, where she was an early PM on FigJam and is now spearheading development on a new product at the company that’s coming out this June. She’s known as the go-to person at Figma for leading new 0-to-1 products, and, as you’ll hear in our conversation, beloved by everyone she works with. Her background includes founding Design Nation, a national nonprofit focused on democratizing design education for undergraduates; spearheading product launches "
+description: "Mihika Kapoor is a design-engineer-PM hybrid at Figma, where she was an early PM on FigJam and is now spearheading development on a new product at the company that’s coming out this June. She’s known as the go-to person at Figma for leading new 0-to-1 products, and, as you’ll hear in our conversation, beloved by everyone she works with. Her background includes founding Design Nation, a national nonprofit focused on democratizing design education for undergraduates; spearheading product launches"
+summary: "Lenny talks with Mihika Kapoor about vision, conviction, and hype: How to build 0 to 1 inside a company, including product design, team leadership, and strategic decision-making."
+tags: ["design", "leadership", "strategy", "product-management", "engineering", "go-to-market"]
+word_count: 18312
 ---
 
 **Lenny Rachitsky** (00:00:00):

@@ -2,7 +2,10 @@
 title: "Three myths about sabbatical programs"
 subtitle: "With return guest DJ DiDonna"
 date: "2021-04-27"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of three myths about sabbatical programs, with takeaways on 3 Myths of Corporate Sabbatical Policies, Myth #1: Everyone will leave!, and 🔥 Featured open roles."
+tags: ["leadership", "design", "growth", "startups", "newsletter", "career"]
+word_count: 3588
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

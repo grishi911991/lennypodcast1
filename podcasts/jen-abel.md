@@ -1,12 +1,15 @@
 ---
 title: "\"Sell the alpha, not the feature\": The enterprise sales playbook for $1M to $10M ARR | Jen Abel"
-guest: "Jen Abel"
 publish_date: "2025-11-09"
-type: podcast
+type: "podcast"
+guest: "Jen Abel"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=37fKFWdrMyA"
 video_id: "37fKFWdrMyA"
 description: "Jen Abel is GM of Enterprise at State Affairs and co-founded Jellyfish, a consultancy that helps founders learn zero-to-one enterprise sales. She’s one of the smartest people I’ve ever met on learning enterprise sales, and in this follow-up to our first chat two years ago (covering the zero to $1 million ARR founder-led sales phase), we focus on the skills founders need to learn to go from $1M to $10M ARR."
+summary: "Lenny talks with Jen Abel about \"Sell the alpha, not the feature\": The enterprise sales playbook for $1M to $10M ARR, including B2B products, startup building, and strategic decision-making."
+tags: ["b2b", "startups", "strategy", "design", "leadership", "podcast"]
+word_count: 14531
 ---
 
 **Lenny Rachitsky** (00:00:00):

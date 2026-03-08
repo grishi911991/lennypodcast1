@@ -1,12 +1,15 @@
 ---
 title: "How to find hidden growth opportunities in your product | Albert Cheng (Duolingo, Grammarly, Chess.com)"
-guest: "Albert Cheng"
 publish_date: "2025-10-05"
-type: podcast
+type: "podcast"
+guest: "Albert Cheng"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=2BKmNmnEj9w"
 video_id: "2BKmNmnEj9w"
 description: "Jira Product Discovery —Confidence to build the right thing"
+summary: "Lenny talks with Albert Cheng about how to find hidden growth opportunities in your product, including growth systems, measurement and analysis, and product design."
+tags: ["growth", "analytics", "design", "b2c", "leadership", "product-management"]
+word_count: 17085
 ---
 
 **Albert Cheng** (00:00:00):

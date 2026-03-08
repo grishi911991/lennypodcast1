@@ -1,12 +1,15 @@
 ---
 title: "The 10 traits of great PMs, how AI will impact your product, and Slack’s product development process | Noah Weiss (Slack, Foursquare, Google)"
-guest: "Noah Weiss"
 publish_date: "2023-07-23"
-type: podcast
+type: "podcast"
+guest: "Noah Weiss"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=XrRlVOWe5GE"
 video_id: "XrRlVOWe5GE"
 description: "Noah Weiss is Chief Product Officer at Slack, where he leads all aspects of the product organization, including the self-service SMB business, the team that launched Huddles and Clips, and the search and machine-learning teams. Prior to Slack, Noah served as SVP of Product at Foursquare. He started his career at Google, leading the structured data search team and working on display ads. In today’s episode, we explore:"
+summary: "Lenny talks with Noah Weiss about the 10 traits of great PMs, how AI will impact your product, and Slack’s product development process, including product design, startup building, and team leadership."
+tags: ["design", "startups", "leadership", "strategy", "b2c", "b2b"]
+word_count: 17338
 ---
 
 **Noah Weiss** (00:00:00):

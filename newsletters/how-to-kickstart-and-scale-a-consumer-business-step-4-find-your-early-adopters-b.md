@@ -2,7 +2,10 @@
 title: "How to kickstart and scale a consumer business—Step 4: Find your early adopters by doing things that don’t scale"
 subtitle: "Also, how today’s biggest consumer products got their first 1,000 users"
 date: "2022-07-26"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to kickstart and scale a consumer business—Step 4: Find your early adopters by doing things that don’t scale, with takeaways on How do you decide which tactic to pursue?, How to find your first 1,000 users, and Strategy 1: Reach out to friends and colleagues."
+tags: ["startups", "b2c", "newsletter", "design", "growth", "strategy"]
+word_count: 11937
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Subscribe to get each and every issue.*

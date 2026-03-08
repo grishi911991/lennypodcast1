@@ -2,7 +2,10 @@
 title: "Finding your distribution advantage"
 subtitle: "Seven ways to break through the noise"
 date: "2021-06-22"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of finding your distribution advantage, with takeaways on 1. Starting with a pre-existing audience, 2. Developing a unique viral loop, and 3. Being first on an emerging platform."
+tags: ["growth", "design", "strategy", "startups", "leadership", "b2c"]
+word_count: 2025
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

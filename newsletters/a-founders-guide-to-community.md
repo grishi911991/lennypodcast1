@@ -2,7 +2,10 @@
 title: "A founder’s guide to community"
 subtitle: "When to invest in community, how to get started, setting goals, crafting a strategy, hiring, scaling, and much more—guest post by David Spinks"
 date: "2021-11-30"
-type: newsletter
+type: "newsletter"
+summary: "A guide to a founder’s guide to community, with takeaways on 1. Should we even be investing in community?, Defining community, and Aligning community to business objectives."
+tags: ["b2c", "design", "growth", "startups", "leadership", "b2b"]
+word_count: 7260
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a ✨ **free monthly edition**✨ of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. [Subscribe](http://lennysnewsletter.com/subscribe) to get this newsletter weekly.*

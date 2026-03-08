@@ -1,12 +1,15 @@
 ---
 title: "How we restructured Airtable’s entire org for AI | Howie Liu (co-founder and CEO)"
-guest: "Howie Liu"
 publish_date: "2025-08-31"
-type: podcast
+type: "podcast"
+guest: "Howie Liu"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=GT0jtVjRy2E"
 video_id: "GT0jtVjRy2E"
 description: "( 08:07 ) → CEOs should become “IC CEOs” — leaders who roll up their sleeves and engage directly with building, coding, and experimenting"
+summary: "Lenny talks with Howie Liu about how we restructured Airtable’s entire org for AI, including AI product work, product design, and strategic decision-making."
+tags: ["ai", "design", "strategy", "leadership", "engineering", "podcast"]
+word_count: 17980
 ---
 
 **Howie Liu** (00:00:00):

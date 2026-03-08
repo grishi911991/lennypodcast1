@@ -1,12 +1,15 @@
 ---
 title: "Unorthodox frameworks for growing your product, career, and impact | Bangaly Kaba (YouTube, Instagram, Facebook, Instacart)"
-guest: "Bangaly Kaba"
 publish_date: "2024-05-26"
-type: podcast
+type: "podcast"
+guest: "Bangaly Kaba"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Ub9UkWByFIQ"
 video_id: "Ub9UkWByFIQ"
 description: "Bangaly Kaba was an early growth PM at Facebook, head of growth at Instagram, and VP of Product at Instacart and is currently Director of Product at YouTube overseeing a global team working on creator monetization. Bangaly has also been a growth advisor to dozens of companies, including Twitter, on the board of multiple companies, and is an active angel investor. In our conversation, we discuss:"
+summary: "Lenny talks with Bangaly Kaba about unorthodox frameworks for growing your product, career, and impact, including team leadership, growth systems, and product strategy and execution."
+tags: ["leadership", "growth", "product-management", "career", "design", "strategy"]
+word_count: 20104
 ---
 
 **Lenny Rachitsky** (00:00:00):

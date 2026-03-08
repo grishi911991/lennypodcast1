@@ -1,12 +1,15 @@
 ---
 title: "Relentless curiosity, radical accountability, and HubSpot’s winning growth formula | Christopher Miller (VP of Product, Growth and AI)"
-guest: "Christopher Miller"
 publish_date: "2023-08-10"
-type: podcast
+type: "podcast"
+guest: "Christopher Miller"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=SzKKJwuRFZI"
 video_id: "SzKKJwuRFZI"
 description: "Christopher Miller serves as the VP of Product for Growth and AI at HubSpot. Having spent the past seven years at HubSpot, Chris has been at the center of one of the biggest B2B growth stories in history—leading HubSpot’s early growth strategy, their shift to PLG, and now their investment in AI. Beyond his role at HubSpot, he lends his expertise to founders advising them on PLG and their growth strategy broadly. In today’s podcast, we discuss:"
+summary: "Lenny talks with Christopher Miller about relentless curiosity, radical accountability, and HubSpot’s winning growth formula, including growth systems, team leadership, and pricing decisions."
+tags: ["growth", "leadership", "pricing", "product-management", "strategy", "design"]
+word_count: 16934
 ---
 
 **Chris Miller** (00:00:00):

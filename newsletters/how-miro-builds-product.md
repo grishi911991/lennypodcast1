@@ -2,7 +2,10 @@
 title: "How Miro builds product"
 subtitle: "Varun Parmar, Chief Product Officer at Miro, shares what they've learned about OKRs, planning, design reviews, prioritization, rituals—plus tons of plug-and-play templates you can start using today"
 date: "2023-05-09"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of how Miro builds product, with takeaways on 1. How is the Miro product org structured?, 3. Do you use OKRs in some form?, and 6. How do your product/design review meetings work?."
+tags: ["leadership", "design", "strategy", "organization", "growth", "analytics"]
+word_count: 3613
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

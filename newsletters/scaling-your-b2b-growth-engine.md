@@ -2,7 +2,10 @@
 title: "Scaling your B2B growth engine"
 subtitle: "Part seven of my seven-part series on kickstarting and scaling a B2B business"
 date: "2023-10-24"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of scaling your B2B growth engine, with takeaways on Typical times to get to $1M ARR, How B2B startups grow as they scale, and 1. Organic inbound: Self-serve (aka Product-Led Growth)."
+tags: ["b2b", "growth", "newsletter", "startups", "design", "pricing"]
+word_count: 7271
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

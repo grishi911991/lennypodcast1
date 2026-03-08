@@ -1,8 +1,11 @@
 ---
 title: "Elena Verna 4.0"
+type: "podcast"
 guest: "Elena Verna 4.0"
-type: podcast
 channel: "Lenny's Podcast"
+summary: "Lenny talks with Elena Verna 4.0 about growth systems, product design, and pricing decisions."
+tags: ["growth", "design", "pricing", "strategy", "b2b", "b2c"]
+word_count: 17458
 ---
 
 **Lenny Rachitsky** (00:00:00):

@@ -2,7 +2,10 @@
 title: "What it feels like when you've found product-market fit"
 subtitle: "Stories from the founders of Netflix, Uber, Airbnb, Substack, Stripe, Datadog, GitHub, Segment, Dropbox, Superhuman, Instacart, Nextdoor, and many more"
 date: "2020-09-29"
-type: newsletter
+type: "newsletter"
+summary: "An overview of what it feels like when you've found product-market fit, with takeaways on Some of my biggest takeaways from these stories:, What is Product-Market fit anyway?, and 🔥 Job opportunities."
+tags: ["startups", "strategy", "go-to-market", "b2b", "b2c", "design"]
+word_count: 4268
 ---
 
 👋 Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a ✨ **once-a-month-free-edition** ✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.

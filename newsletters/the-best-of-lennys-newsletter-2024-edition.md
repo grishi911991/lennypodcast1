@@ -2,7 +2,10 @@
 title: "The Best of Lenny’s Newsletter—2024 Edition"
 subtitle: "My all-time best posts and podcast episodes, categorized by the problem you need solved"
 date: "2024-12-17"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of the Best of Lenny’s Newsletter—2024 Edition, with takeaways on I want to learn to build better products, I want to grow my product, and I want benchmarks."
+tags: ["newsletter", "growth", "design", "leadership", "career", "strategy"]
+word_count: 2083
 ---
 
 *👋 Welcome to this month’s ✨ **free edition** ✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. If you’re not a subscriber, here’s what you missed this month:*

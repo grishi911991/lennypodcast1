@@ -2,7 +2,10 @@
 title: "Counterintuitive advice for building AI products"
 subtitle: "Lessons from 20+ top product builders, including Scott Belsky, Elad Gil, Rahul Vohra, and Sarah Guo"
 date: "2024-07-02"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of counterintuitive advice for building AI products, with takeaways on 5. Be intentional about your initial wedge workflow, 9. Also anticipate the base model constantly improving, and 10. Watch out for scalability bottlenecks."
+tags: ["design", "ai", "startups", "growth", "newsletter", "analytics"]
+word_count: 3493
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***

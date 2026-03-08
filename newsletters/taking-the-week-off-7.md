@@ -2,7 +2,10 @@
 title: "Taking the week off"
 subtitle: "OOTO"
 date: "2021-10-19"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of taking the week off, with takeaways on practical product lessons, strategic decision-making, and next."
+tags: ["newsletter", "strategy"]
+word_count: 88
 ---
 
 I’m taking the week off—my first PTO since starting this newsletter! I’ll be back next week with an exciting new post. And per [my-PTO policy](https://www.lennysnewsletter.com/p/marketplace-city-expansion), I’ll make up for this week’s post later this year 🙏

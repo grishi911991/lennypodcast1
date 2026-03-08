@@ -1,12 +1,15 @@
 ---
 title: "Leading with empathy | Keith Yandell (DoorDash, Uber)"
-guest: "Keith Yandell"
 publish_date: "2023-02-09"
-type: podcast
+type: "podcast"
+guest: "Keith Yandell"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=tlCK9TuALtk"
 video_id: "tlCK9TuALtk"
 description: "Keith Yandell started at DoorDash as Chief Legal Officer and during his tenure has also led the HR, Customer Support, Marketing, and now Corporate Development teams. In today’s episode, we talk about leadership, and how to lead with empathy. We dig into DoorDash’s unique culture and touch on the WeDash program, which requires every employee to complete four deliveries a year in order to better understand the customer experience. Keith shares his “How to Work with Keith” document and discusses th"
+summary: "Lenny talks with Keith Yandell about leading with empathy, including team leadership, startup building, and career development."
+tags: ["leadership", "startups", "career", "design", "podcast", "engineering"]
+word_count: 11554
 ---
 
 Keith Yandell (00:00):

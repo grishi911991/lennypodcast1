@@ -1,12 +1,15 @@
 ---
 title: "A framework for finding product-market fit | Todd Jackson (First Round Capital)"
-guest: "Todd Jackson"
 publish_date: "2024-04-11"
-type: podcast
+type: "podcast"
+guest: "Todd Jackson"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=yc1Uwhfxacs"
 video_id: "yc1Uwhfxacs"
-description: "Todd Jackson is a Partner at First Round Capital. Before moving into venture capital, he played a crucial role as VP of Product and Design at Dropbox, guiding the company until its IPO in 2018. Prior to Dropbox, Todd led product management for Twitter’s Content and Discovery teams after selling his startup, Cover, to Twitter in 2014. Before Cover, Todd oversaw product development for Facebook’s Newsfeed, Photos, and Groups. He kickstarted his career at Google as an associate product manager and "
+description: "Todd Jackson is a Partner at First Round Capital. Before moving into venture capital, he played a crucial role as VP of Product and Design at Dropbox, guiding the company until its IPO in 2018. Prior to Dropbox, Todd led product management for Twitter’s Content and Discovery teams after selling his startup, Cover, to Twitter in 2014. Before Cover, Todd oversaw product development for Facebook’s Newsfeed, Photos, and Groups. He kickstarted his career at Google as an associate product manager and"
+summary: "Lenny talks with Todd Jackson about a framework for finding product-market fit, including startup building, strategic decision-making, and B2B products."
+tags: ["startups", "strategy", "b2b", "design", "leadership", "podcast"]
+word_count: 17233
 ---
 
 **Todd Jackson** (00:00:00):

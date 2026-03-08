@@ -2,7 +2,10 @@
 title: "How to be prepared for layoffs"
 subtitle: "What you can do today to avoid getting caught off guard in case layoffs come for you"
 date: "2023-02-21"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to be prepared for layoffs, with takeaways on 1. Save your accomplishments, 2. Build (and freshen up) your network, and 3. Update your resume."
+tags: ["career", "design", "newsletter", "b2b", "b2c", "growth"]
+word_count: 1485
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

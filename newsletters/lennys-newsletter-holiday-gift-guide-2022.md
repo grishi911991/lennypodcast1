@@ -1,7 +1,10 @@
 ---
 title: "Lenny’s Newsletter Holiday Gift Guide 2022"
 date: "2022-11-29"
-type: newsletter
+type: "newsletter"
+summary: "A guide to lenny’s Newsletter Holiday Gift Guide 2022, with takeaways on Sleep and health, Out and about, and Art, books, and misc."
+tags: ["design", "newsletter", "engineering", "analytics", "career", "growth"]
+word_count: 3054
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*

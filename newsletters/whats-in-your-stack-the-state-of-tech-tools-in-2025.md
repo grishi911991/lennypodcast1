@@ -2,7 +2,10 @@
 title: "What’s in your stack: The state of tech tools in 2025"
 subtitle: "Insights from 6,500 tech professionals on their favorite and least favorite tools"
 date: "2025-01-21"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of what’s in your stack: The state of tech tools in 2025, with takeaways on The evolution of tech tools: A five-year journey, What we asked and who responded, and The big 10 headlines 🗞️."
+tags: ["design", "ai", "leadership", "newsletter", "strategy", "engineering"]
+word_count: 4677
 ---
 
 *👋 Welcome to this month’s ✨ **free edition** ✨ of Lenny’s Newsletter. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. If you’re not a subscriber, here’s what you missed this month:*

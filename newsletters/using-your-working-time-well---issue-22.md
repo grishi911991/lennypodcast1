@@ -1,7 +1,10 @@
 ---
 title: "Using your working time well - Issue 22"
 date: "2020-04-21"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of using your working time well - Issue 22, with takeaways on 4. Prioritize and communicate, 5. Be prepared, and Inspiration for the week ahead 🧠."
+tags: ["leadership", "newsletter", "product-management", "design", "career", "growth"]
+word_count: 1758
 ---
 
 *Hello and welcome to a subscriber-only edition of my weekly newsletter. My name is [Lenny](https://twitter.com/lennysan), and each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice. 🤝*

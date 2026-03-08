@@ -1,12 +1,15 @@
 ---
 title: "An operator’s guide to product strategy | Chandra Janakiraman (CPO at VRChat, ex-Meta, Headspace, Zynga)"
-guest: "Chandra Janakiraman"
 publish_date: "2025-01-26"
-type: podcast
+type: "podcast"
+guest: "Chandra Janakiraman"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=WFLH8Af2f30"
 video_id: "WFLH8Af2f30"
 description: "The difference between “small s” and “big S” strategy"
+summary: "Lenny talks with Chandra Janakiraman about an operator’s guide to product strategy, including strategic decision-making, product design, and team leadership."
+tags: ["strategy", "design", "leadership", "product-management", "b2c", "organization"]
+word_count: 19014
 ---
 
 **Chandra Janakiraman** (00:00:00):

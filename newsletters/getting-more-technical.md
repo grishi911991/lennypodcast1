@@ -1,7 +1,10 @@
 ---
 title: "Getting more technical"
 date: "2021-09-21"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of getting more technical, with takeaways on 1. Learn the basics, 2. Ask questions, and 3. Build something yourself."
+tags: ["engineering", "product-management", "leadership", "design", "newsletter", "growth"]
+word_count: 1330
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice. Now, on to this week’s question.*

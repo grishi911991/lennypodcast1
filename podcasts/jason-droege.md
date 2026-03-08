@@ -1,12 +1,15 @@
 ---
 title: "First interview with Scale AI’s CEO: $14B Meta deal, what’s working in enterprise AI, and what frontier labs are building next | Jason Droege"
-guest: "Jason Droege"
 publish_date: "2025-10-09"
-type: podcast
+type: "podcast"
+guest: "Jason Droege"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=W99jdYZOlN0"
 video_id: "W99jdYZOlN0"
 description: "Jason Droege is the CEO of Scale AI, a company that provides foundational training data to every major AI lab. He previously co-founded Scour with Travis Kalanick and built Uber Eats from idea to $20 billion in revenue. In this conversation, Jason shares lessons from getting sued for $250 billion, discovering restaurant economics by weighing sandwich ingredients, and over 25 years of launching transformative technology businesses."
+summary: "Lenny talks with Jason Droege about first interview with Scale AI’s CEO: $14B Meta deal, what’s working in enterprise AI, and what frontier labs are building next, including AI product work, career development, and product design."
+tags: ["ai", "career", "design", "startups", "strategy", "leadership"]
+word_count: 16353
 ---
 
 **Lenny Rachitsky** (00:00:00):

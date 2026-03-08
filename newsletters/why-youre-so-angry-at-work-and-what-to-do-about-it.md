@@ -2,7 +2,10 @@
 title: "Why you’re so angry at work (and what to do about it)"
 subtitle: "A practical framework for transforming big feelings into wisdom"
 date: "2025-03-11"
-type: newsletter
+type: "newsletter"
+summary: "An examination of why you’re so angry at work (and what to do about it), with takeaways on Anger: an inherently useful emotion, Four steps to translate anger to wisdom, and 1. Recognize your alarm."
+tags: ["design", "leadership", "newsletter", "career", "product-management", "go-to-market"]
+word_count: 4260
 ---
 
 *👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***

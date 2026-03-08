@@ -1,12 +1,15 @@
 ---
 title: "Building a meaningful career | Jason Shah (Airbnb, Amazon, Microsoft, Alchemy)"
-guest: "Jason Shah"
 publish_date: "2022-09-18"
-type: podcast
+type: "podcast"
+guest: "Jason Shah"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=nMsA5VeLoOM"
 video_id: "nMsA5VeLoOM"
 description: "Jason Shah has led product teams at Amazon, Airbnb, Microsoft, and Yammer and currently leads the product team at Alchemy (one of the most important web3 infrastructure companies today). In addition, he’s an advisor, investor, and two-time founder. In today’s episode, Jason discusses what it’s like to be a PM in web3, why his role at Amazon made such a big impact on his life and career, what makes a great leader, and how to hire well. He also shares his unique perspective on building a meaningfu"
+summary: "Lenny talks with Jason Shah about building a meaningful career, including product design, team leadership, and product strategy and execution."
+tags: ["design", "leadership", "product-management", "go-to-market", "career", "podcast"]
+word_count: 14628
 ---
 
 **Jason Shah** (00:00:00):

@@ -2,7 +2,10 @@
 title: "A new perk for annual subscribers: A free year of some of the world's most beloved products (while supplies last)"
 subtitle: "And new products will continue to be added to this deal over time"
 date: "2025-04-15"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of a new perk for annual subscribers: A free year of some of the world's most beloved products (while supplies last), with takeaways on Important deal details:, How to redeem the deal:, and Specifics of what you get:."
+tags: ["newsletter", "engineering", "b2c", "leadership"]
+word_count: 529
 ---
 
 **Important: This original offer has now been replaced with a new offer—click the image below to learn more 👇**

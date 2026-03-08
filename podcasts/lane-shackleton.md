@@ -1,12 +1,15 @@
 ---
 title: "What sets great teams apart | Lane Shackleton (CPO of Coda)"
-guest: "Lane Shackleton"
 publish_date: "2023-10-01"
-type: podcast
+type: "podcast"
+guest: "Lane Shackleton"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=XmgetFMgQZ0"
 video_id: "XmgetFMgQZ0"
 description: "Lane Shackleton is CPO of Coda, where he’s been leading the product and design team for over eight years. Lane started his career as an Alaskan climbing guide and then as a manual reviewer of AdWords ads before becoming a product specialist at Google and later a Group PM at YouTube. He also writes a weekly newsletter with insights and rituals for PMs, product teams, and startups. In today’s conversation, we discuss: • Principles that set great PMs apart • Rituals of great product teams • The fin"
+summary: "Lenny talks with Lane Shackleton about what sets great teams apart, including product design, team leadership, and product strategy and execution."
+tags: ["design", "leadership", "product-management", "career", "ai", "engineering"]
+word_count: 15497
 ---
 
 **Lane Shackleton** (00:00:00):

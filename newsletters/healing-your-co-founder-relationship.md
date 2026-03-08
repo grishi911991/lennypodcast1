@@ -2,7 +2,10 @@
 title: "Healing your co-founder relationship"
 subtitle: "By special guest contributor Carole Robin, co-creator of Stanford's “Touchy Feely” GSB course"
 date: "2021-05-18"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of healing your co-founder relationship, with takeaways on When Co-Founder Relationships Go Sideways, Start by looking inward, and Explore the root causes of tension."
+tags: ["leadership", "product-management", "newsletter", "startups", "design", "growth"]
+word_count: 2617
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a ✨ **once-a-month-free-edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*

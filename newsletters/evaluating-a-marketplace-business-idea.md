@@ -2,7 +2,10 @@
 title: "Evaluating a (marketplace) business idea"
 subtitle: "The top seven things to look for when evaluating a marketplace business idea – or any business idea"
 date: "2020-06-23"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of evaluating a (marketplace) business idea, with takeaways on strategic decision-making, startup building, and product design."
+tags: ["strategy", "startups", "design", "growth", "leadership", "pricing"]
+word_count: 2590
 ---
 
 *Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*

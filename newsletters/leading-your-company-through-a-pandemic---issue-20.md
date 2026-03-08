@@ -1,7 +1,10 @@
 ---
 title: "Leading your company through a pandemic - Issue 20"
 date: "2020-03-31"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of leading your company through a pandemic - Issue 20, with takeaways on 2. Preserve optionality through scenario planning, 3. Create an incident response team, and 4. Make sure you have enough cash."
+tags: ["design", "growth", "strategy", "go-to-market", "b2c", "leadership"]
+word_count: 3285
 ---
 
 Hello and welcome to another edition of my weekly newsletter! My name is [Lenny](https://twitter.com/lennysan), and each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions (just reply to this email or [DM me](https://twitter.com/lennysan)) and in return, I’ll humbly offer some real-talk advice**. 🤝**

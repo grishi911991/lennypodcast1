@@ -1,12 +1,15 @@
 ---
 title: "Understanding the role of product ops | Christine Itwaru (Pendo)"
-guest: "Christine Itwaru"
 publish_date: "2023-02-16"
-type: podcast
+type: "podcast"
+guest: "Christine Itwaru"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=tGS-NhxrN_Q"
 video_id: "tGS-NhxrN_Q"
 description: "(02:34) How working with Ben Williams led Christine to Lenny’s Podcast"
+summary: "Lenny talks with Christine Itwaru about understanding the role of product ops, including team leadership, product strategy and execution, and growth systems."
+tags: ["leadership", "product-management", "growth", "strategy", "b2b", "design"]
+word_count: 12960
 ---
 
 **Christine Itwaru** (00:00:00):

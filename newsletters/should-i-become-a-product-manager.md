@@ -1,7 +1,10 @@
 ---
 title: "Should I become a product manager"
 date: "2021-01-19"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of should I become a product manager, with takeaways on 1. Shaping the product, 2. Shipping the product, and 3. Synchronizing the people."
+tags: ["leadership", "product-management", "design", "engineering", "strategy", "career"]
+word_count: 1456
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice 🤜🤛*

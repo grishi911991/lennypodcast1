@@ -2,7 +2,10 @@
 title: "What is good waitlist conversion"
 subtitle: "Benchmarks and advice for making the most of your waitlist"
 date: "2022-03-01"
-type: newsletter
+type: "newsletter"
+summary: "An overview of what is good waitlist conversion, with takeaways on A quick word on Ukraine, Factors that most influence conversion rates, and 1. Tenure on waitlist."
+tags: ["design", "leadership", "growth", "product-management", "newsletter", "startups"]
+word_count: 1685
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

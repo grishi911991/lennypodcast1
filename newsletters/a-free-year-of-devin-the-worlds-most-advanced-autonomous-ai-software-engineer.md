@@ -2,7 +2,10 @@
 title: "A free year of Devin: the world’s most advanced autonomous AI software engineer"
 subtitle: "Insider subscribers now get $1,350/year of Devin, on top of 15 additional premium products. All the advice, community, and tools you need to build and grow a world-class product (and career)."
 date: "2025-10-07"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of a free year of Devin: the world’s most advanced autonomous AI software engineer, with takeaways on What is Devin, Why I love Devin, and How you might use Devin."
+tags: ["newsletter", "design", "ai", "engineering", "leadership", "b2b"]
+word_count: 1079
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Favorite AI and PM courses](https://maven.com/lenny) | [Favorite public speaking course](https://ultraspeaking.com/lennyslist?via=lenny)***

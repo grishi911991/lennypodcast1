@@ -2,7 +2,10 @@
 title: "How tech workers really feel about work right now"
 subtitle: "Results from our first-ever large-scale tech worker sentiment survey"
 date: "2025-05-27"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of how tech workers really feel about work right now, with takeaways on Our biggest takeaways, How we ran the survey and who responded, and Takeaway 4: Managers need help."
+tags: ["leadership", "career", "design", "startups", "growth", "newsletter"]
+word_count: 3820
 ---
 
 *👋 Welcome to a **🔒 subscriber-only edition 🔒** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***

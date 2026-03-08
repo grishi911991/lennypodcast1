@@ -1,12 +1,15 @@
 ---
 title: "Failure"
-guest: "Failure"
 publish_date: "2023-12-13"
-type: podcast
+type: "podcast"
+guest: "Failure"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=9euy9gC48lc"
 video_id: "9euy9gC48lc"
 description: "In this special compilation episode, we delve into failure—an overlooked source of wisdom. From freezing onstage in front of thousands of people, to coworkers staging an intervention, to huge product investments that went to zero, we’ve pulled our favorite stories of failure from 100+ podcast episodes. I hope these stories serve as a gentle nudge to view failure not as a setback but as a crucial detour toward growth."
+summary: "Lenny talks with Failure about product design, team leadership, and career development."
+tags: ["design", "leadership", "career", "podcast", "b2c", "growth"]
+word_count: 11577
 ---
 
 **Lenny** (00:00:02):

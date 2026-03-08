@@ -1,7 +1,10 @@
 ---
 title: "Getting better at product strategy"
 date: "2020-09-08"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of getting better at product strategy, with takeaways on How do I get better at product strategy?, ✨ Strategy, and What is a strategy?."
+tags: ["strategy", "leadership", "design", "organization", "product-management", "newsletter"]
+word_count: 2936
 ---
 
 *Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a**🔒 subscriber-only edition 🔒**of my newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice*🤜🤛

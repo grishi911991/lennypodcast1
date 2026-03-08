@@ -2,7 +2,10 @@
 title: "The definitive guide to mastering analytical thinking interviews"
 subtitle: "A step-by-step playbook to help you ace your PM interviews"
 date: "2025-07-01"
-type: newsletter
+type: "newsletter"
+summary: "A guide to the definitive guide to mastering analytical thinking interviews, with takeaways on Understand the analytical thinking interview, Step 1: Assumptions and game plan, and Step 2: Product rationale."
+tags: ["career", "strategy", "design", "analytics", "b2c", "newsletter"]
+word_count: 5030
 ---
 
 *👋 Welcome to a **🔒 subscriber-only edition 🔒** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***

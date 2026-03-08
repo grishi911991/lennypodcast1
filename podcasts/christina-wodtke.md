@@ -1,12 +1,15 @@
 ---
 title: "The ultimate guide to OKRs | Christina Wodtke (Stanford)"
-guest: "Christina Wodtke"
 publish_date: "2023-03-16"
-type: podcast
+type: "podcast"
+guest: "Christina Wodtke"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=kvkL18Ue0dE"
 video_id: "kvkL18Ue0dE"
 description: "Christina Wodtke is an author, Stanford University professor, and speaker who teaches strategies for building high-performing teams. She’s also the author of Radical Focus , which some consider the de facto guide to OKRs. In today’s episode, we dive into OKRs and how they can be used to help your team achieve better results. Christina shares her expertise on crafting OKRs, how she uses them in her personal life, and common mistakes you should avoid when you sit down to write your own. She discus"
+summary: "Lenny talks with Christina Wodtke about the ultimate guide to OKRs, including product design, strategic decision-making, and practical product lessons."
+tags: ["design", "strategy", "newsletter", "product-management", "growth", "leadership"]
+word_count: 14831
 ---
 
 **Christina Wodtke** (00:00:00):

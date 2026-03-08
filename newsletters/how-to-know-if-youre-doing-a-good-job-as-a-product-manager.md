@@ -2,7 +2,10 @@
 title: "How to know if you're doing a good job as a product manager"
 subtitle: "The three things you need to get right"
 date: "2021-06-29"
-type: newsletter
+type: "newsletter"
+summary: "A practical guide to know if you're doing a good job as a product manager, with takeaways on 1. Is your team delivering business impact?, 3. Do stakeholders regard you highly?, and 📚 Further study."
+tags: ["leadership", "product-management", "newsletter", "design", "career", "organization"]
+word_count: 1425
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

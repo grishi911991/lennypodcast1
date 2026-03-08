@@ -1,12 +1,15 @@
 ---
 title: "The nature of product | Marty Cagan, Silicon Valley Product Group"
-guest: "Marty Cagan"
 publish_date: "2022-08-21"
-type: podcast
+type: "podcast"
+guest: "Marty Cagan"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=h-KVGHoQ_98"
 video_id: "h-KVGHoQ_98"
-description: "What are common diseases of product teams, and how do you avoid them? Why should you focus less on problem discovery and more on solution discovery? How do you maintain your product mojo? After working as a product leader for over 20 years, Marty Cagan started Silicon Valley Product Group to help product teams operate at a higher level. In this conversation, Marty shares what Steve Jobs can teach you about building product, how to structure your teams for innovation, how to improve your product "
+description: "What are common diseases of product teams, and how do you avoid them? Why should you focus less on problem discovery and more on solution discovery? How do you maintain your product mojo? After working as a product leader for over 20 years, Marty Cagan started Silicon Valley Product Group to help product teams operate at a higher level. In this conversation, Marty shares what Steve Jobs can teach you about building product, how to structure your teams for innovation, how to improve your product"
+summary: "Lenny talks with Marty Cagan about the nature of product, including team leadership, product design, and product strategy and execution."
+tags: ["leadership", "design", "product-management", "b2b", "engineering", "organization"]
+word_count: 10160
 ---
 
 Marty Cagan (00:00):

@@ -1,10 +1,13 @@
 ---
 title: "How to sell your ideas and rise within your company | Casey Winters, Eventbrite"
-guest: "Casey Winters_"
 publish_date: "2022-07-21"
-type: podcast
+type: "podcast"
+guest: "Casey Winters_"
 channel: "Lenny's Podcast"
 description: "[06:18] A look into the most-fulfilling and challenging roles Casey has energized"
+summary: "Lenny talks with Casey Winters_ about how to sell your ideas and rise within your company, including team leadership, product design, and startup building."
+tags: ["leadership", "design", "startups", "strategy", "product-management", "career"]
+word_count: 14644
 ---
 
 **Casey Winters** (00:00:00):

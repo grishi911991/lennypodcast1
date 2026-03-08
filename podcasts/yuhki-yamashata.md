@@ -1,8 +1,11 @@
 ---
 title: "Yuhki Yamashata"
+type: "podcast"
 guest: "Yuhki Yamashata"
-type: podcast
 channel: "Lenny's Podcast"
+summary: "Lenny talks with Yuhki Yamashata about product design, team leadership, and product strategy and execution."
+tags: ["design", "leadership", "product-management", "career", "strategy", "growth"]
+word_count: 12925
 ---
 
 **Lenny** (00:00:00):

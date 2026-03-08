@@ -1,12 +1,15 @@
 ---
 title: "Lessons on building product sense, navigating AI, optimizing the first mile, and making it through the messy middle | Scott Belsky (Adobe, Behance)"
-guest: "Scott Belsky"
 publish_date: "2023-05-18"
-type: podcast
+type: "podcast"
+guest: "Scott Belsky"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=HCKosdV1J-8"
 video_id: "HCKosdV1J-8"
 description: "Scott Belsky is an entrepreneur, author, investor, and currently Adobe’s Chief Strategy Officer and EVP of Design and Emerging Products. He founded Behance, an online platform for creative professionals to showcase and discover work, and served as CEO until its acquisition by Adobe. Scott is an early advisor and investor in several businesses at the intersection of technology and design, including Pinterest, Uber, Warby Parker, Airtable, and Flexport. He is also the author of two nationally best"
+summary: "Lenny talks with Scott Belsky about lessons on building product sense, navigating AI, optimizing the first mile, and making it through the messy middle, including product design, growth systems, and strategic decision-making."
+tags: ["design", "growth", "strategy", "leadership", "b2b", "b2c"]
+word_count: 11345
 ---
 
 **Scott Belsky** (00:00:00):

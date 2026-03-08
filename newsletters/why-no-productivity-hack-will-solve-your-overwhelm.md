@@ -2,7 +2,10 @@
 title: "Why no productivity hack will solve your overwhelm"
 subtitle: "How the Internal Family Systems model can help you listen to your inner wisdom and get unstuck"
 date: "2024-10-15"
-type: newsletter
+type: "newsletter"
+summary: "An examination of why no productivity hack will solve your overwhelm, with takeaways on A brief primer on Internal Family Systems, Step 1: Sense and name the competing parts, and Step 3: Pull the bus over and listen."
+tags: ["design", "leadership", "newsletter", "startups", "career", "product-management"]
+word_count: 5170
 ---
 
 *👋 Hey, I’m Lenny, and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny and Friends Summit](https://lennyssummit.com/)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[My favorite Maven courses](https://maven.com/lenny)** | **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Swag](https://lennyswag.com/)***

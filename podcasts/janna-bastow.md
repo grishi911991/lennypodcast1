@@ -1,12 +1,15 @@
 ---
 title: "Building better product roadmaps | Janna Bastow (Mind the Product, ProdPad)"
-guest: "Janna Bastow"
 publish_date: "2022-10-16"
-type: podcast
+type: "podcast"
+guest: "Janna Bastow"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=W3cvqPCGcck"
 video_id: "W3cvqPCGcck"
 description: "Janna Bastow is a former product manager, and currently the CEO and co-founder of ProdPad. She also co-founded Mind the Product, a community for PMs, which has grown to 300,000 members across the world. In today’s podcast, Janna discusses the limitations of timeline-based Gantt charts and her “Now/Next/Later” framework. She also shares stories about hosting conferences and gives some great tips on how to improve your presentation skills and cope with performance anxiety."
+summary: "Lenny talks with Janna Bastow about building better product roadmaps, including product design, consumer products, and product strategy and execution."
+tags: ["design", "b2c", "product-management", "leadership", "startups", "strategy"]
+word_count: 11596
 ---
 
 Janna Bastow (00:00):

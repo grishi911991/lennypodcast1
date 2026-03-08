@@ -2,7 +2,10 @@
 title: "Get Perplexity Pro free for 1 year"
 subtitle: "An exciting new perk for paid subscribers"
 date: "2024-09-23"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of get Perplexity Pro free for 1 year, with takeaways on practical product lessons, deal, and been."
+tags: ["newsletter"]
+word_count: 22
 ---
 
 **The Perplexity deal has been deprecated in favor of a much better deal 👇**

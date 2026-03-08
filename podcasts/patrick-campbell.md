@@ -1,12 +1,15 @@
 ---
 title: "10 lessons on bootstrapping a $200m business | Patrick Campbell (ProfitWell)"
-guest: "Patrick Campbell"
 publish_date: "2023-02-19"
-type: podcast
+type: "podcast"
+guest: "Patrick Campbell"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=FjLSCrSg5QY"
 video_id: "FjLSCrSg5QY"
 description: "Patrick Campbell is the founder and CEO of ProfitWell, which he bootstrapped and sold for over $200 million. In this special episode, we explore 10 big ideas from Patrick, including counterintuitive advice for hiring, setting company values, creating winning pricing and retention strategies, determining the right time to raise money, and more. Whether you’re just starting out or looking to scale your SaaS business, this must-listen episode offers practical and actionable advice that will help yo"
+summary: "Lenny talks with Patrick Campbell about 10 lessons on bootstrapping a $200m business, including team leadership, product design, and startup building."
+tags: ["leadership", "design", "startups", "career", "organization", "pricing"]
+word_count: 15216
 ---
 
 **Patrick Campbell** (00:00:00):

@@ -1,12 +1,15 @@
 ---
 title: "How to build a high-performing growth team | Adam Fishman (Patreon, Lyft, Imperfect Foods)"
-guest: "Adam Fishman"
 publish_date: "2022-10-13"
-type: podcast
+type: "podcast"
+guest: "Adam Fishman"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=wP8YyWH524A"
 video_id: "wP8YyWH524A"
 description: "Adam Fishman has decades of experience building and scaling some incredible businesses, like Lyft, Patreon, and Imperfect Foods. He is currently an Executive in Residence at Reforge and an advisor to numerous companies on growth, product, strategy, and company building. In today’s episode, Adam shares his growth PM competency model to help founders identify specific skills when hiring growth leaders, how to structure feedback, and how to identify gaps in your growth team. He also discusses the r"
+summary: "Lenny talks with Adam Fishman about how to build a high-performing growth team, including growth systems, team leadership, and career development."
+tags: ["growth", "leadership", "career", "startups", "strategy", "design"]
+word_count: 11930
 ---
 
 **Adam Fishman** (00:00:00):

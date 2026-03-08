@@ -2,7 +2,10 @@
 title: "My favorite product management templates"
 subtitle: "1-pagers, strategy, GTM, and more"
 date: "2020-08-04"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of my favorite product management templates, with takeaways on ✍️ 1-pagers/PRDs, 🤔 Strategy, and 🤩 Vision."
+tags: ["strategy", "design", "engineering", "leadership", "b2b", "go-to-market"]
+word_count: 1100
 ---
 
 *Hello and welcome to the**free monthly edition**of my weekly newsletter. I’m [Lenny](https://twitter.com/lennysan), and each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*

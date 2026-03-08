@@ -2,7 +2,10 @@
 title: "Five proven prompt engineering techniques (and a few more-advanced tactics)"
 subtitle: "How to get exactly what you want when working with AI"
 date: "2024-10-29"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of five proven prompt engineering techniques (and a few more-advanced tactics), with takeaways on My five favorite prompt engineering tactics, Tactic 1: Role-playing, and Tactic 2: Style unbundling."
+tags: ["ai", "engineering", "design", "leadership", "product-management", "career"]
+word_count: 3321
 ---
 
 *👋 Hey, I’m Lenny, and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Favorite Maven courses](https://maven.com/lenny)** | **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Swag](https://lennyswag.com/)***

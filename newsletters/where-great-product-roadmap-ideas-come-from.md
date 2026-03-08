@@ -2,7 +2,10 @@
 title: "Where Great Product Roadmap Ideas Come From"
 subtitle: "The fifteen best ways to inspire new ideas, and three to avoid"
 date: "2019-06-14"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of where Great Product Roadmap Ideas Come From, with takeaways on Where great ideas rarely come from, strategic decision-making, and product design."
+tags: ["strategy", "design", "leadership", "b2b", "product-management"]
+word_count: 303
 ---
 
 [![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b2d1fab9-9ee8-49d4-920d-33bdc6d0d8c6_2600x1966.jpeg)](https://substackcdn.com/image/fetch/$s_!Qty1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb2d1fab9-9ee8-49d4-920d-33bdc6d0d8c6_2600x1966.jpeg)

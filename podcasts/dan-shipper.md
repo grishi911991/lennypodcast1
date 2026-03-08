@@ -1,12 +1,15 @@
 ---
 title: "The AI-native startup: 5 products, 7-figure revenue, 100% AI-written code | Dan Shipper (co-founder/CEO of Every)"
-guest: "Dan Shipper"
 publish_date: "2025-07-17"
-type: podcast
+type: "podcast"
+guest: "Dan Shipper"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=crMrVozp_h8"
 video_id: "crMrVozp_h8"
 description: "CodeRabbit —Cut code review time and bugs in half. Instantly."
+summary: "Lenny talks with Dan Shipper about the AI-native startup: 5 products, 7-figure revenue, 100% AI-written code, including AI product work, engineering tradeoffs, and product design."
+tags: ["ai", "engineering", "design", "leadership", "startups", "career"]
+word_count: 19059
 ---
 
 **Lenny Rachitsky** (00:00:00):

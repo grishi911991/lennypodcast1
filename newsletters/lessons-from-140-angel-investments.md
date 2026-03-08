@@ -2,7 +2,10 @@
 title: "Lessons from 140+ angel investments"
 subtitle: "Biggest surprises, how to get started, what to look for when evaluating companies, plus a ton of advice from many smart investors"
 date: "2022-01-25"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of lessons from 140+ angel investments, with takeaways on My biggest surprises about angel investing so far, 3. Great deals are currency among investors, and 6. Follow high-signal leads. But not only."
+tags: ["startups", "design", "strategy", "growth", "career", "leadership"]
+word_count: 5872
 ---
 
 👋 *Hey,* *I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*

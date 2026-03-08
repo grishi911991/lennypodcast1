@@ -2,7 +2,10 @@
 title: "Positioning"
 subtitle: "By April Dunford"
 date: "2021-01-26"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of positioning, with takeaways on A quickstart guide to positioning, Positioning isn’t new—but it’s deeply misunderstood, and Defining positioning."
+tags: ["go-to-market", "strategy", "b2b", "design", "leadership", "startups"]
+word_count: 4159
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a ✨ **once-a-month free edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*

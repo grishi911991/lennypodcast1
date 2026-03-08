@@ -2,7 +2,10 @@
 title: "2020 Year in Review – Issue 58"
 subtitle: "Most popular posts, tweets, and a reflection on the year"
 date: "2020-12-29"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of 2020 Year in Review – Issue 58, with takeaways on Most popular posts this year, Most popular tweets this year, and Bonus: My favorite mother-in-law’s takeaways."
+tags: ["growth", "newsletter", "strategy", "b2c", "b2b", "design"]
+word_count: 973
 ---
 
 I started this newsletter a year and a half ago, as an experiment.

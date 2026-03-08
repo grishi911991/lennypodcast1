@@ -1,8 +1,11 @@
 ---
 title: "Alex Hardimen"
+type: "podcast"
 guest: "Alex Hardimen"
-type: podcast
 channel: "Lenny's Podcast"
+summary: "Lenny talks with Alex Hardimen about product design, career development, and team leadership."
+tags: ["design", "career", "leadership", "b2c", "product-management", "go-to-market"]
+word_count: 13211
 ---
 
 **Alex Hardiman** (00:00:00):

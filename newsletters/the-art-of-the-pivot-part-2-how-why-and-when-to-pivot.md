@@ -2,7 +2,10 @@
 title: "The art of the pivot, part 2: How, why, and when to pivot"
 subtitle: "Strategies from the data for your “pivotal” decision"
 date: "2024-05-14"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of the art of the pivot, part 2: How, why, and when to pivot, with takeaways on Why you should consider pivoting, How long to wait to pivot, and Sign #1: Persistent lukewarm interest."
+tags: ["startups", "design", "growth", "go-to-market", "strategy", "newsletter"]
+word_count: 6900
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*

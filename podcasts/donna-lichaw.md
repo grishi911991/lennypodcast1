@@ -1,12 +1,15 @@
 ---
 title: "How to discover your superpowers, own your story, and unlock personal growth | Donna Lichaw (author of The Leader’s Journey)"
-guest: "Donna Lichaw"
 publish_date: "2024-02-25"
-type: podcast
+type: "podcast"
+guest: "Donna Lichaw"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=7fA8DMMUNPI"
 video_id: "7fA8DMMUNPI"
 description: "Donna Lichaw is an internationally sought-after executive coach, keynote speaker, and best-selling author. She helps visionary founders, CEOs, and executive teams level up their leadership and scale their impact while staying true to their mission, purpose, and themselves. Donna works with leaders at companies like Google, Disney, Twitter, Microsoft, Mailchimp, and Adobe, as well as a plethora of mission-driven startups and nonprofits. In our conversation, we discuss:"
+summary: "Lenny talks with Donna Lichaw about how to discover your superpowers, own your story, and unlock personal growth, including team leadership, product design, and strategic decision-making."
+tags: ["leadership", "design", "strategy", "startups", "career", "podcast"]
+word_count: 14227
 ---
 
 **Donna Lichaw** (00:00:00):

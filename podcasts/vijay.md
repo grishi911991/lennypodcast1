@@ -1,12 +1,15 @@
 ---
 title: "An inside look at Mixpanel’s product journey | Vijay Iyengar (Head of Product)"
-guest: "Vijay"
 publish_date: "2023-01-26"
-type: podcast
+type: "podcast"
+guest: "Vijay"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=t-2oXtZrlEc"
 video_id: "t-2oXtZrlEc"
 description: "Vijay Iyengar is Head of Product at Mixpanel, and similar to myself, came from an engineering background before transitioning to product. In today’s episode, he explains how Mixpanel has evolved its growth strategy from a fast-paced, feature-focused approach to a more deliberate approach that prioritizes design and user experience. He also shares how Mixpanel irons out customer problems, including implementing internal tools that allow engineering and product teams to respond to customer feedbac"
+summary: "Lenny talks with Vijay about an inside look at Mixpanel’s product journey, including product design, team leadership, and measurement and analysis."
+tags: ["design", "leadership", "analytics", "engineering", "growth", "podcast"]
+word_count: 10163
 ---
 
 Vijay Iyengar (00:00):

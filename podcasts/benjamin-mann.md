@@ -1,8 +1,11 @@
 ---
 title: "Benjamin Mann"
+type: "podcast"
 guest: "Benjamin Mann"
-type: podcast
 channel: "Lenny's Podcast"
+summary: "Lenny talks with Benjamin Mann about AI product work, product design, and engineering tradeoffs."
+tags: ["ai", "design", "engineering", "leadership", "strategy", "newsletter"]
+word_count: 13064
 ---
 
 **Lenny Rachitsky** (00:00:00):

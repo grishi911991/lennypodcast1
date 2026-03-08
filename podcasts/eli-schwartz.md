@@ -1,12 +1,15 @@
 ---
 title: "Rethinking SEO in the age of AI | Eli Schwartz (SEO advisor, author)"
-guest: "Eli Schwartz"
 publish_date: "2024-09-19"
-type: podcast
+type: "podcast"
+guest: "Eli Schwartz"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Z71yGshPTwk"
 video_id: "Z71yGshPTwk"
 description: "Eli Schwartz is a leading SEO consultant and the author of Product-Led SEO. He has worked with industry giants like Zapier, Tinder, Coinbase, Quora, LinkedIn, and WordPress to build and execute global SEO strategies that significantly enhanced their organic visibility at scale. In our conversation, Eli shares:"
+summary: "Lenny talks with Eli Schwartz about rethinking SEO in the age of AI, including AI product work, go-to-market execution, and growth systems."
+tags: ["ai", "go-to-market", "growth", "newsletter", "design", "podcast"]
+word_count: 23526
 ---
 
 **Lenny Rachitsky** (00:00:00):

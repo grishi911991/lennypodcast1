@@ -2,7 +2,10 @@
 title: "How much product managers make in the U.S., Europe, and Canada"
 subtitle: "Comprehensive salary, equity, and total comp benchmarks for product managers"
 date: "2025-02-18"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of how much product managers make in the U.S., Europe, and Canada, with takeaways on Key takeaways, Product management compensation in the U.S, and Top takeaways."
+tags: ["leadership", "design", "product-management", "newsletter", "growth", "career"]
+word_count: 1741
 ---
 
 *👋 Welcome to a **🔒 subscriber-only edition 🔒** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***

@@ -2,7 +2,10 @@
 title: "Taking the week off (and thank you!)"
 subtitle: "Happy holidays, happy new year, and back next year (a.k.a. next week)!"
 date: "2023-12-26"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of taking the week off (and thank you!), with takeaways on practical product lessons, engineering tradeoffs, and operator lessons."
+tags: ["newsletter", "engineering", "podcast"]
+word_count: 284
 ---
 
 In the spirit of the holiday season, I want to say *thank you*.

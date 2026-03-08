@@ -1,8 +1,11 @@
 ---
 title: "Sherwin Wu_V2"
+type: "podcast"
 guest: "Sherwin Wu_V2"
-type: podcast
 channel: "Lenny's Podcast"
+summary: "Lenny talks with Sherwin Wu_V2 about engineering tradeoffs, AI product work, and team leadership."
+tags: ["engineering", "ai", "leadership", "design", "startups", "analytics"]
+word_count: 15667
 ---
 
 **Sherwin Wu** (00:00:00):

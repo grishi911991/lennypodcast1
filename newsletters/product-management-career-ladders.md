@@ -2,7 +2,10 @@
 title: "Product management career ladders"
 subtitle: "Examples, templates, titles, and attributes from 20+ companies, including Facebook, Google, DoorDash, Airbnb, Instacart, Lyft, Uber, and many more"
 date: "2022-05-24"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of product management career ladders, with takeaways on Takeaways from reviewing these career ladders, 📚 Further study, and 📣 Join Lenny’s Talent Collective 📣."
+tags: ["leadership", "product-management", "career", "newsletter", "strategy", "design"]
+word_count: 901
 ---
 
 *👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice. Now, on to this week’s post…*

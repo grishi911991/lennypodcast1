@@ -2,7 +2,10 @@
 title: "ChatGPT apps are about to be the next big distribution channel: Here’s how to build one"
 subtitle: "A step-by-step guide to jumping in and building your first ChatGPT app"
 date: "2026-01-20"
-type: newsletter
+type: "newsletter"
+summary: "An exploration of chatGPT apps are about to be the next big distribution channel: Here’s how to build one, with takeaways on How users find and use ChatGPT apps, How it works behind the scenes, and Building your first ChatGPT app."
+tags: ["ai", "design", "newsletter", "engineering", "b2b", "growth"]
+word_count: 3895
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Favorite AI and PM courses](https://maven.com/lenny) | [Favorite communication course](https://ultraspeaking.com/lennyslist?via=lenny)***
