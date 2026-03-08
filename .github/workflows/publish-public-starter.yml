@@ -1,0 +1,66 @@
+name: Publish Public Starter Repo
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - "LICENSE.md"
+      - "index.json"
+      - "newsletters/**"
+      - "podcasts/**"
+      - ".github/workflows/publish-public-starter.yml"
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout full archive
+        uses: actions/checkout@v4
+        with:
+          path: archive
+
+      - name: Checkout tools repo
+        uses: actions/checkout@v4
+        with:
+          repository: lennysan/lennys-newsletterpodcastdata-tools
+          token: ${{ secrets.STARTER_REPO_PUSH_TOKEN }}
+          path: tools
+
+      - name: Checkout public starter repo
+        uses: actions/checkout@v4
+        with:
+          repository: lennysan/lennys-newsletterpodcastdata
+          token: ${{ secrets.STARTER_REPO_PUSH_TOKEN }}
+          path: starter
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Export starter repo snapshot
+        run: |
+          python3 tools/scripts/build_content_zips.py \
+            --archive-dir archive \
+            --output-dir tools \
+            --public-repo-dir starter \
+            --only-public-repo
+
+      - name: Commit and push starter repo updates
+        working-directory: starter
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+
+          if git diff --cached --quiet; then
+            echo "No starter repo changes to publish."
+            exit 0
+          fi
+
+          git commit -m "Refresh starter dataset from full archive"
+          git push

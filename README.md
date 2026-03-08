@@ -71,3 +71,21 @@ word_count: 2144
 ## License
 
 This archive is for paid subscribers only. See `LICENSE.md` for the full license.
+
+## Public starter publishing
+
+The public starter repo is refreshed from this archive via:
+
+- `.github/workflows/publish-public-starter.yml`
+
+That workflow checks out:
+
+- `lennys-newsletterpodcastdata-all`
+- `lennys-newsletterpodcastdata-tools`
+- `lennys-newsletterpodcastdata`
+
+Required repo secret in `lennys-newsletterpodcastdata-all`:
+
+- `STARTER_REPO_PUSH_TOKEN`
+  - read access to `lennys-newsletterpodcastdata-tools`
+  - write access to `lennys-newsletterpodcastdata`
