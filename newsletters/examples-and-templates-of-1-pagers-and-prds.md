@@ -2,12 +2,10 @@
 title: "Examples and templates of 1-Pagers and PRDs"
 date: "2021-08-31"
 type: "newsletter"
-summary: "A deep dive into Examples and templates of 1-Pagers and PRDs, covering But first, what makes a great 1-Pager/PRD?, Examples of 1-Pagers/PRDs, and My favorite 1-Pager/PRD templates."
+summary: "An overview of > ## Q: Do you have any examples of great 1-Pagers/PRDs/product specs, covering But first, what makes a great 1-Pager/PRD?, Examples of 1-Pagers/PRDs, and My favorite 1-Pager/PRD templates."
 tags: ["design", "newsletter", "leadership", "product-management", "engineering", "growth"]
-word_count: 1322
+word_count: 1266
 ---
-
-*👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice. On to this week’s question!*
 
 > ## Q: Do you have any examples of great 1-Pagers/PRDs/product specs? I’m looking for a structure I can borrow and inspiration for what great looks like.
 

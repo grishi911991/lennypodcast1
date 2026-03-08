@@ -3,7 +3,7 @@ title: "Ethan Smith: The power of internal linking for SEO"
 subtitle: "SEO expert Ethan Smith shares actionable tips for using internal linking to improve your website's search rankings and drive traffic to your business."
 date: "2024-08-06"
 type: "newsletter"
-summary: "A deep dive into SEO expert Ethan Smith shares actionable tips for using internal linking to improve your website's search rankings and drive traffic to your business, covering What’s internal linking?, The different types of internal links, and The power of internal linking in SEO."
+summary: "An overview of articles, guides, and other content generated manually (written by a person) instead of automatically, covering What’s internal linking?, The different types of internal links, and The power of internal linking in SEO."
 tags: ["design", "growth", "ai", "strategy", "engineering", "b2b"]
 word_count: 1408
 ---
@@ -30,7 +30,7 @@ Internal links are part of both editorial and technical SEO. As the name suggest
 
 A site’s internal linking structure is one of Graphite’s key focuses when conducting SEO, says Ethan. “Consistently, we'll see [that] if you don't have good link spread, fixing it has significant opportunity.”
 
- “Of anything that I can recommend to companies, as the quick win, the thing to do at the start, it's this.”
+“Of anything that I can recommend to companies, as the quick win, the thing to do at the start, it's this.”
 
 ## The different types of internal links
 

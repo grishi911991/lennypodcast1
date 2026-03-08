@@ -3,12 +3,10 @@ title: "How Duolingo builds product"
 subtitle: "Cem Kansu on Duolingo’s unique team structure, steady planning cadence, design review process, OKR templates, team rituals, and more"
 date: "2023-03-21"
 type: "newsletter"
-summary: "A deep dive into Cem Kansu on Duolingo’s unique team structure, steady planning cadence, design review process, OKR templates, team rituals, and more, covering 2. Do you use OKRs in some form?, 4. How do your product/design review meetings work?, and One-pager: Get early feedback on a specific idea."
+summary: "An overview of and per usual, you’ll find plenty of templates, real-life examples, and inspiration for your own team, covering 2. Do you use OKRs in some form?, 4. How do your product/design review meetings work?, and One-pager: Get early feedback on a specific idea."
 tags: ["leadership", "design", "growth", "organization", "product-management", "engineering"]
-word_count: 4384
+word_count: 4356
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 On the heels of what is now my second most popular post of all time ([How Duolingo reignited user growth](https://www.lennysnewsletter.com/p/how-duolingo-reignited-user-growth) by [Jorge Mazal](https://www.linkedin.com/in/jorgemazal/) 🔥), I’m excited to share a deep dive into the day-to-day workings of how Duolingo builds product.
 
@@ -57,7 +55,7 @@ Obviously it’s harder to measure success with feature-based teams, but we’ve
 
 - Usage of features by Duos (Duolingo employees) and buzz around the features we are building. In other words, we look for how much Duos care about our features.
 
-  - Most of us use Duolingo daily and have long streaks. It’s always a good sign if Duos are actively using and talking about a feature.
+- Most of us use Duolingo daily and have long streaks. It’s always a good sign if Duos are actively using and talking about a feature.
 - User research studies on the features we are building.
 - Signals from public forums like Reddit and Twitter to see how our users are reacting to our features.
 - Results from long-term holdout experiments, where we launch the experiment condition to the majority of our users and hold a small percentage in the control condition for a long time (more than three months). Social features have long-term effects, since it takes time for learners to add friends and have meaningful interactions. We measure these effects with holdout experiments.
@@ -92,7 +90,7 @@ We use quarterly OKRs that have been tailored around what we’ve seen work at D
 
 We follow this OKR timeline closely but not super-strictly. In reality, the team and area OKRs happen in parallel. For example, areas would start writing their first draft when they review the first version of team OKRs. The only part we are strict about is the companywide OKR reviews with senior leadership always being on the first week of the quarter, as that keeps us on schedule.
 
- In writing OKRs, here is a summary of the best practices we follow:
+In writing OKRs, here is a summary of the best practices we follow:
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/91f91439-25d2-4812-9d5a-8c19f20faf0a_1600x900.png)
 
@@ -128,7 +126,7 @@ Product reviews typically have this core group attending the meetings:
 - Simmy, our VP of Design, representing Design
 - A rotational group of Product Area leads and me, representing Product Management
 
-  - Having rotational PM reviewers is a new process for us. Our goal is to have more PM leaders uplevel their product decision-making and in the future have them lead product reviews at the area level.
+- Having rotational PM reviewers is a new process for us. Our goal is to have more PM leaders uplevel their product decision-making and in the future have them lead product reviews at the area level.
 - Deanna, our Lead Product Ops Manager, who runs the meeting and coordinates the product review process
 
 About a year ago, Product Ops stepped in to own the product review process, and that has been transformative. We’ve standardized a lot of best practices: simplified our spec templates, standardized how things are presented, improved how the meeting itself runs, and started analyzing the quality of the decisions made in product review.
@@ -217,7 +215,7 @@ The product team likes to have fun, and I would say we have a long list of tradi
 
 - **Turning Slack into Instagram with #post-PTO-Mondays.** Every Monday, anyone who was on PTO the week before is encouraged to share a photo and update from their PTO. The goal is to remind ourselves to take time off and learn about what cool things the product team has been up to.
 
-  ![](https://substack-post-media.s3.amazonaws.com/public/images/571694f6-b455-4051-a29f-ef31deed8e1b_979x1600.png)
+![](https://substack-post-media.s3.amazonaws.com/public/images/571694f6-b455-4051-a29f-ef31deed8e1b_979x1600.png)
 
 ### **10. What would you say is most unique or core to your product team’s philosophy for building product?**
 

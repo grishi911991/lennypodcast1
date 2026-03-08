@@ -3,14 +3,10 @@ title: "How to ship like a startup"
 subtitle: "Seven lessons from the story of Figma Slides"
 date: "2025-03-25"
 type: "newsletter"
-summary: "A deep dive into Seven lessons from the story of Figma Slides, covering 1. Replace your PRDs with prototypes, Create a prototyping culture, and Align in lo-fi."
+summary: "An overview of below, Mihika shares the seven biggest lessons she’s learned about successfully pitching big ideas, getting buy-in, rallying a team, and getting new products out the door—essentially, how to keep shipping like a startup as a company grows, covering 1. Replace your PRDs with prototypes, Create a prototypi"
 tags: ["design", "leadership", "go-to-market", "startups", "newsletter", "strategy"]
-word_count: 2945
+word_count: 2860
 ---
-
-*👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***
-
-*Annual subscribers now get a free year of **[Perplexity Pro, Notion, Superhuman, Linear, and Granola](https://www.lennysnewsletter.com/p/announcing-the-greatest-product-bundle)**. [Subscribe now](https://www.lennysnewsletter.com/publish/post/https://www.lennysnewsletter.com/subscribe?).*
 
 [Mihika Kapoor](https://x.com/mihikapoor) is one of my all-time favorite podcast guests. Her passion, hustle, and ability to get sh\*t done have inspired so many listeners and readers to think bigger and bring more joy to their work. In fact, [her podcast episode](https://www.youtube.com/watch?v=uDq6_CPaRjM&t=583s) is the most popular episode I’ve ever done with a non-founder or non-exec.
 
@@ -96,10 +92,10 @@ At Figma, previous attempts to get buy-in for Figma Slides through traditional p
 
 1. **It was big.** Everyone expected small feature demos, not an entirely new product built in three days. One engineer even asked if we had 40 people working on it (in reality it was only eight).
 
-   ![](https://substack-post-media.s3.amazonaws.com/public/images/df48ae6b-c10e-4994-a0d1-89e9272c06f3_988x214.png)
+![](https://substack-post-media.s3.amazonaws.com/public/images/df48ae6b-c10e-4994-a0d1-89e9272c06f3_988x214.png)
 2. **It was funny.** We held a live vote for the product name, with ridiculous contenders like “Feck” (Figma x Deck), “Sligma” (Slides x Figma), and my personal favorite, “Flides.” The absurdity of these suggestions made it an instant hit.
 
-   ![](https://substack-post-media.s3.amazonaws.com/public/images/d40c10de-f850-4f72-8939-4788e9c3614f_495x536.png)
+![](https://substack-post-media.s3.amazonaws.com/public/images/d40c10de-f850-4f72-8939-4788e9c3614f_495x536.png)
 3. **It was relatable.** To set the scene, I pretended I was a hackathon attendee late for submitting my demo video for Maker Week and used Flides to help me out. The demo mimicked a real-world scenario—being late on a presentation deadline. It resonated because it was exactly how we worked.
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/270c533c-a08d-4e0c-9a70-51de6c8087ae_3024x1964.png)![](https://substack-post-media.s3.amazonaws.com/public/images/cafb31b9-ca86-4a46-aa97-3a71f77f3724_3024x1964.png)

@@ -3,12 +3,10 @@ title: "Lessons on building a viral consumer app: The story of Saturn"
 subtitle: "How single-player utility, hyper-personalization, doing things unscalably, and thinking long-term helped us bootstrap a brand-new social network"
 date: "2023-12-05"
 type: "newsletter"
-summary: "A deep dive into How single-player utility, hyper-personalization, doing things unscalably, and thinking long-term helped us bootstrap a brand-new social network, covering 5. Play the long game, 👀 Hiring? Or looking for a new job?, and product design."
+summary: "An overview of below, co-founders Dylan Diamond and Max Baron share their biggest lessons on building a viral social consumer app, including:, covering 5. Play the long game, 👀 Hiring? Or looking for a new job?, and product design."
 tags: ["design", "b2c", "go-to-market", "growth", "startups", "strategy"]
-word_count: 4146
+word_count: 4118
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 *P.S. Don’t miss [Lennybot](https://www.lennybot.com/), my AI chatbot that’s trained on every newsletter post and podcast interview.*
 

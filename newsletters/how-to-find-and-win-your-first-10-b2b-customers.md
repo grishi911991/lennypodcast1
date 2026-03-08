@@ -3,12 +3,10 @@ title: "How to find and win your first 10 B2B customers"
 subtitle: "Part four of my seven-part series on kickstarting and scaling a B2B business"
 date: "2023-09-05"
 type: "newsletter"
-summary: "A deep dive into Part four of my seven-part series on kickstarting and scaling a B2B business, covering My biggest takeaways from this step, 2. Go outbound, but be strategic about it, and 3. Tap your investors’ networks."
+summary: "An overview of welcome to part four of our series on how to kickstart and scale a B2B business:, covering My biggest takeaways from this step, 2. Go outbound, but be strategic about it, and 3. Tap your investors’ networks."
 tags: ["startups", "design", "b2b", "newsletter", "leadership", "growth"]
-word_count: 6625
+word_count: 6597
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/a0474f2c-61c5-4a7d-9655-52bc5f5c3a69_2014x1007.png)
 

@@ -3,7 +3,7 @@ title: "A playbook for fundraising"
 subtitle: "Practical advice for navigating the fundraising process by Marc McCabe"
 date: "2020-09-01"
 type: "newsletter"
-summary: "A deep dive into Practical advice for navigating the fundraising process by Marc McCabe, covering Step 1: Preparation, Step 2: Outreach, and Step 3: Navigating the process."
+summary: "An overview of not only did he agree, he ended up putting together the most comprehensive fundraising guide I’ve ever seen, which you’ll find below, covering Step 1: Preparation, Step 2: Outreach, and Step 3: Navigating the process."
 tags: ["startups", "design", "strategy", "growth", "career", "newsletter"]
 word_count: 4778
 ---

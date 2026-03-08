@@ -3,12 +3,10 @@ title: "The ultimate guide to willingness-to-pay"
 subtitle: "How to effectively run your own WTP study, with templates, guides, examples, and more"
 date: "2024-02-13"
 type: "newsletter"
-summary: "A practical guide to effectively run your own WTP study, with templates, guides, examples, and more, covering Willingness-to-pay methods: The rundown, 1. The Van Westendorp, and 2. The Becker-DeGroot-Marschak."
+summary: "An overview of below, based on her work and the latest research, Kristen shares the most in-depth and actionable guide I’ve come across on how to execute a pricing study (spoiler alert: there is way more than Van Westendorp), covering Willingness-to-pay methods: The rundown, 1. The Van Westendorp, and 2. The Becker-DeG"
 tags: ["pricing", "design", "newsletter", "leadership", "growth", "strategy"]
-word_count: 5386
+word_count: 5358
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 *P.S. Don’t miss* **[The Best of Lenny’s Newsletter](https://lennyswag.com/products/vol-1)** ***[book](https://lennyswag.com/products/vol-1)** (all proceeds going to charity), **[Lennybot](https://www.lennybot.com/)** (an AI chatbot trained on my newsletter posts, podcast interviews, and more), my **[recruiting service](https://www.lennysjobs.com/)** (focusing on Sr. PM and VP roles), and my new **[swag store](https://lennyswag.com/)****(great gifts for your favorite PM, or yourself!).*
 
@@ -57,7 +55,7 @@ But first, a **big** **disclaimer**: Most of the below methods hold the product 
 
 - Stories can add measurable value to seemingly worthless items. Someone paid $51 for this [yellow bear figure](https://significantobjects.com/2010/02/10/yellow-bear/). Why? The story makes it feel scarce.
 
-  ![](https://substack-post-media.s3.amazonaws.com/public/images/bf76ab35-7c58-4f62-9661-e3603404f156_1318x1048.png)
+![](https://substack-post-media.s3.amazonaws.com/public/images/bf76ab35-7c58-4f62-9661-e3603404f156_1318x1048.png)
 
 - [Pasta](https://www.amazon.com/SFOGLINI-Cascatelli-Pasta-16-OZ/dp/B09YB51CFT) that is described as “sauceable” commands an 80% higher price. Why? The adjective implies quality. If the marketing team asked customers, “What’s the most you’d pay for pasta?,” “sauceability” wouldn’t factor in—and the results would be off.
 
@@ -197,13 +195,13 @@ The choice of what method to use depends on what you’re selling.
 
 - Are you selling **frequently bought, familiar products**?
 
-  - Choose an open-ended method (Van Westendorp or BDM): Ask the series of four VW questions or just “What’s the most you would pay for this widget?” Your audience should already know how the widget can help them, so they’ll be able to give a reasonable answer.
+- Choose an open-ended method (Van Westendorp or BDM): Ask the series of four VW questions or just “What’s the most you would pay for this widget?” Your audience should already know how the widget can help them, so they’ll be able to give a reasonable answer.
 - Are you selling **unusual or high-ticket items**?
 
-  - Consider a choice-based method: Ask people to choose between different product bundles. Since your audience will likely not have experience buying your widget, they’ll need some comparison set to drive their valuation.
+- Consider a choice-based method: Ask people to choose between different product bundles. Since your audience will likely not have experience buying your widget, they’ll need some comparison set to drive their valuation.
 - Are you selling a **new product**?
 
-  - The direct methods (Van Westendorp and BDM) are particularly difficult for new-to-the-world products. Newness makes open-ended questions much harder to answer. Before ChatGPT launched, for instance, would you have known what you’d be willing to pay for it without having experienced its capabilities?
+- The direct methods (Van Westendorp and BDM) are particularly difficult for new-to-the-world products. Newness makes open-ended questions much harder to answer. Before ChatGPT launched, for instance, would you have known what you’d be willing to pay for it without having experienced its capabilities?
 
 And many times (if you have enough resources), the best approach could be to include multiple approaches. You can combine two or more of these methods into one longer survey. Overall, the goal of all of these questions is to help predict real-world behavior. The closer you get to achieving this, the better.
 

@@ -3,12 +3,10 @@ title: "Which companies accelerate PM careers most"
 subtitle: "A first-ever deep dive into the impact 50+ companies have had on alumni trajectories"
 date: "2024-12-10"
 type: "newsletter"
-summary: "A deep dive into A first-ever deep dive into the impact 50+ companies have had on alumni trajectories, covering My biggest surprises and takeaways, The raw data, and 1. [Revolut](https://www.revolut.com/)."
+summary: "An overview of the problem is, I’ve never really known which companies do this, covering My biggest surprises and takeaways, The raw data, and 1. [Revolut](https://www.revolut.com/)."
 tags: ["career", "design", "startups", "product-management", "leadership", "newsletter"]
-word_count: 2132
+word_count: 2075
 ---
-
-*👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Hire your next product leader](https://www.lennysjobs.com/)** | **[My favorite courses](https://maven.com/lenny)** | **[Swag](https://lennyswag.com/)***
 
 When people ask me where they should try to go work, outside of rolling the dice on the next rocket ship, I encourage them to find the company that (1) is best at teaching them the craft of product management and (2) has a track record of creating an inflection in the careers of the PMs who’ve worked there. The problem is, I’ve never really known which companies do this. Until now.
 
@@ -135,18 +133,18 @@ Discord is the smallest of the companies on this list to rank highly, and is pun
 
 1. **[Ramp](https://ramp.com/)** (~800 employees, founded 2019)**:** Particularly strong at creating founders—which is extra impressive since it’s so young.
 
-   1. Ranked 3rd at founder rate
+1. Ranked 3rd at founder rate
    2. Ranked 5th at first PM rate
    3. Ranked 10th at time-to-next-promotion after leaving
 2. **[Nubank](https://www.nubank.com/) (**~7,000 employees, founded 2013**):** Strong all around but not ranked highest on any specific dimension.
 
-   1. Ranked 6th at Head of Product rate
+1. Ranked 6th at Head of Product rate
    2. Ranked 7th at first PM rate
    3. Ranked 8th at fastest risers
    4. Ranked 9th at fastest promotion
 3. **[Notion](https://notion.so/)** (~500 employees, founded 2013): Especially strong at creating first PMs at other companies.
 
-   1. Ranked 2nd at first PM
+1. Ranked 2nd at first PM
    2. Ranked 4th at CPO rate
 
 #### **Disclaimer**

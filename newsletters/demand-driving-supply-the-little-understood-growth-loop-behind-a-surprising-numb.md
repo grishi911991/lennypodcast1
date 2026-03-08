@@ -3,7 +3,7 @@ title: "Demand driving supply: The little-understood growth loop behind a surpri
 subtitle: "Guest post by Brian Rothenberg, Partner at Defy.vc, former VP of Growth at Eventbrite, and two-time founder"
 date: "2021-09-14"
 type: "newsletter"
-summary: "A deep dive into Guest post by Brian Rothenberg, Partner at Defy.vc, former VP of Growth at Eventbrite, and two-time founder, covering How to identify this growth dynamic, Prioritizing focus when leaning into this growth loop, and How to measure."
+summary: "An overview of did you know that Andrew Chen has a book coming out, covering How to identify this growth dynamic, Prioritizing focus when leaning into this growth loop, and How to measure."
 tags: ["growth", "design", "b2c", "strategy", "newsletter", "startups"]
 word_count: 5018
 ---

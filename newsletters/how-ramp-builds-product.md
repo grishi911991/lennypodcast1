@@ -3,12 +3,10 @@ title: "How Ramp builds product"
 subtitle: "Geoff Charles, VP of Product, on Ramp's unique culture of velocity, efficiency, and empowerment"
 date: "2023-05-23"
 type: "newsletter"
-summary: "A deep dive into Geoff Charles, VP of Product, on Ramp's unique culture of velocity, efficiency, and empowerment, covering 2. Do you use OKRs in some form?, 3. How do your product/design review meetings work?, and 7. What’s in your product-team tool stack?."
+summary: "An overview of their unique product strategy framework, including this template, covering 2. Do you use OKRs in some form?, 3. How do your product/design review meetings work?, and 7. What’s in your product-team tool stack?."
 tags: ["design", "leadership", "strategy", "organization", "b2b", "engineering"]
-word_count: 5355
+word_count: 5327
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 I was talking to a prominent VC the other day about what startups he’s watching, and he told me that he’s seeing one company quickly becoming a gravity for the best talent: Ramp. If you’re not familiar with Ramp, they provide corporate cards and a spend management platform, helping startups save money and control spending. They were last valued at over $8 billion, are backed by Founders Fund, Redpoint, Stripe, and others, and in the past year grew 4x, to over $10 billion in annualized spending. **I believe they are also the fastest-growing SaaS company of all time, hitting a $100 million run rate in two years.** I’m not an investor, but I wish I were.
 
@@ -56,7 +54,7 @@ Here’s the way we plan:
 
 1. **Start with product strategy, bottom-up.** Define clearly what you want to achieve and why achieving this will lead to outsize outcomes for the customer and the company. The process of developing pod-level product roadmaps is almost entirely bottom-up. Once we align on our product vision and the top two or three goals we have as a company, we empower the folks closest to the problem to develop their own product roadmaps. Then we co-develop the top-level product strategy. The way we write out a product strategy is as follows:
 
-   1. **Goal** → What do you want to see in the world?
+1. **Goal** → What do you want to see in the world?
    2. **Hypothesis** → Why do you think this will work?
    3. **Right to Win** → Why are we uniquely positioned to do this?
    4. **Metric** → How will you measure that it does?
@@ -64,7 +62,7 @@ Here’s the way we plan:
    6. **Risks** → Why would we fail & what should we do about it?
    7. **Long Term Outcomes** → How will this work compound?
 
-   [Here’s a template](https://docs.google.com/document/d/1vQiTmIghKhCjlFU0HtdTmRNsyKmwv9gs/edit#heading=h.gjdgxs) of our planning doc.
+[Here’s a template](https://docs.google.com/document/d/1vQiTmIghKhCjlFU0HtdTmRNsyKmwv9gs/edit#heading=h.gjdgxs) of our planning doc.
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/b7645597-8418-4a73-b32a-6ef52d7ef575_1308x1472.png)
 
@@ -75,7 +73,7 @@ Here’s the way we plan:
 
 4. **Define company-level OKRs to mobilize cross-functional teams.** Timebox company OKR planning, and stay high-level. We realized that we were planning one month every quarter—that’s 33% of the time. We ended up switching to bi-annually (planning twice a year) and scoped it to be the top priorities for the entire company rather than a laundry list of what every team was doing. The point of the exercise is to make trade-offs—it should be painful. Not everything on the roadmap needs to be in the company-level OKRs. We limit them to a few large cross-functional projects or launches. Here’s a planning template filled out:
 
-   ![](https://substack-post-media.s3.amazonaws.com/public/images/e01af030-c97c-4ba3-8e33-86b862b84eda_1200x630.png)
+![](https://substack-post-media.s3.amazonaws.com/public/images/e01af030-c97c-4ba3-8e33-86b862b84eda_1200x630.png)
 
 5. **OKRs should not be used for** ***performance management*****.** Each team is assessed differently. For example, sales are based on quota attainment and “closed won” conversion. Support is based on “solves per hour” and “customer satisfaction.” None of these should be in OKRs. While everything is measured at Ramp through scorecards, we focus OKRs on things we want to *improve* vs. just *maintain*. To reach these goals requires deep collaboration between, say, engineering, product, marketing, and sales. If we don’t hit the goal, that does not necessarily mean everyone tied to the goal underperformed. You need to go to a level much deeper than that to assess performance.
 
@@ -113,7 +111,7 @@ One of the biggest impacts to velocity is how you organize product teams. Here i
 1. **Teams are organized based on customer or business outcomes** **above all else.** The team needs to be accountable for something big. That lights a fire behind a team and makes them want to run through walls. Years ago, we gave a team the mandate to drive 50% of our sales qualified leads by automating outbound emails. And they did. We gave a team three months to build a competitor to Bill.com. And they did. Big goals, tight timelines, and fully autonomous resourcing (remove as many dependencies as possible) were the common ingredients. The key here is for tech teams to deeply understand how the business functions.
 2. **Teams publish openly clear contracts with each other.** In order to exist, each team needs to publish, visibly and clearly, their contract and reason for existence to the rest of the org:
 
-   1. A goal: what they want to achieve
+1. A goal: what they want to achieve
    2. A strategy: how they will win (see template above)
    3. A roadmap: what they will build
    4. Metrics: how they are measured
@@ -161,7 +159,7 @@ There is so much to say here. I’ll leave it at a few principles:
 3. **Sell your first customer.** Oftentimes, PMs throw products over to sales to sell without actually having gone through the motions of positioning, pitching, listening, and iterating. I task my PMs to find, pitch, and close the first 5 to 10 customers for their products. This forces them to work with customers from the start and iterate until they get it right. If you can’t find 10 customers, you haven’t built something people want, and we are not going to waste the time of the go-to-market teams. We also believe PMs need to learn to sell, period, whether it’s the company vision, the product, or new candidates.
 4. **Think from first principles.** Thinking from first principles forces rigor and a complete understanding of a problem space. But you can’t think deeply about everything—you don’t have enough time. What’s most important is understanding *when* you should take the time to dive deep:
 
-   1. A critical user **experience** is dependent on it. Our payments PM understands what each line of an ACH payment file [represents](https://achdevguide.nacha.org/ach-file-overview#:~:text=An%20ACH%20file%20is%20a,must%20follow%20a%20specific%20order.); our head of design visited factory floors to choose the right premium metal card for our customers.
+1. A critical user **experience** is dependent on it. Our payments PM understands what each line of an ACH payment file [represents](https://achdevguide.nacha.org/ach-file-overview#:~:text=An%20ACH%20file%20is%20a,must%20follow%20a%20specific%20order.); our head of design visited factory floors to choose the right premium metal card for our customers.
    2. A high-cost business **decision** is dependent on it. For example, instead of taking legal counsel’s advice at face value, we read the statutes. How does the state of Texas define money transmission, and what does that mean for how we build the user experience of our compliance features?
    3. An important business **process** needs to be defined for scale. Hiring is the best example of this. Our hiring guides are long and exhaustive. We list out the highly specific behaviors and attitudes you need to see demonstrated in order to evaluate a candidate.
 

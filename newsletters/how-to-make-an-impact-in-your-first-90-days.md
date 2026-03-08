@@ -3,12 +3,10 @@ title: "How to make an impact in your first 90 days"
 subtitle: "25 quick wins from top leaders at Ramp, Canva, HubSpot, Wiz, Google Gemini, Dropbox, and more"
 date: "2024-04-23"
 type: "newsletter"
-summary: "A deep dive into 25 quick wins from top leaders at Ramp, Canva, HubSpot, Wiz, Google Gemini, Dropbox, and more, covering Find friction in the funnel (and fix it), 1. Audit the funnel looking for low-hanging fruit, and 2. Grow a backbone (in your copy)."
+summary: "An overview of i guarantee you’ll find at least one quick win you can implement this week that’ll make a big impression, covering Find friction in the funnel (and fix it), 1. Audit the funnel looking for low-hanging fruit, and 2. Grow a backbone (in your copy)."
 tags: ["design", "growth", "strategy", "pricing", "leadership", "newsletter"]
-word_count: 4228
+word_count: 4200
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 *P.S. Check out my **[PM recruiting service](https://www.lennysjobs.com/)** (helping you hire Sr. PMs and VPs), **[Lennybot](https://www.lennybot.com/)** (an AI chatbot trained on my newsletter posts, podcast interviews, and more), and my **[swag store](https://lennyswag.com/)****(great gifts for your favorite PM, or yourself!).*
 

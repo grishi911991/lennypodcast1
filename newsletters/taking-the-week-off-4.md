@@ -3,7 +3,7 @@ title: "Taking the week off"
 subtitle: "Back next week!"
 date: "2024-07-16"
 type: "newsletter"
-summary: "A deep dive into Taking the week off, covering consumer products, operator lessons, and startup building."
+summary: "An overview of i’m taking this week off to be fully present on my trip to Wimbledon with my dad, covering consumer products, operator lessons, and startup building."
 tags: ["b2c", "podcast", "startups", "design", "newsletter"]
 word_count: 218
 ---

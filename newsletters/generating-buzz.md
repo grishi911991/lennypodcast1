@@ -3,12 +3,10 @@ title: "Generating buzz"
 subtitle: "Ten strategies and 49 examples of successful buzz making"
 date: "2020-12-08"
 type: "newsletter"
-summary: "A deep dive into Ten strategies and 49 examples of successful buzz making, covering 1. Release a remarkable video, 2. Create a remarkable product demo, and 3. Offer a remarkable value prop."
+summary: "An overview of below, you’ll find the ten most common strategies for launching something worth remarking about (including 49 real-life examples), covering 1. Release a remarkable video, 2. Create a remarkable product demo, and 3. Offer a remarkable value prop."
 tags: ["go-to-market", "design", "strategy", "growth", "newsletter", "startups"]
-word_count: 1995
+word_count: 1943
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice 🤜🤛*
 
 > ## Q: I’m planning to launch my product soon, and wondering how companies generate buzz when they launch?
 

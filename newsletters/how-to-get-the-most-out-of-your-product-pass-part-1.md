@@ -3,7 +3,7 @@ title: "How to get the most out of your product pass, part 1"
 subtitle: "Tips for taking full advantage of the 15+ free premium products you have access to as a paid subscriber"
 date: "2025-09-23"
 type: "newsletter"
-summary: "A deep dive into Tips for taking full advantage of the 15+ free premium products you have access to as a paid subscriber, covering 1. [Replit](https://replit.com/), What it is, and Why I love it."
+summary: "An overview of after introducing the product pass a couple of months ago, the most common question I get—other than “Wait, is this for real??”—is how I and others use these tools, covering 1. [Replit](https://replit.com/), What it is, and Why I love it."
 tags: ["design", "leadership", "ai", "podcast", "newsletter", "engineering"]
 word_count: 2293
 ---

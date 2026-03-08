@@ -3,12 +3,10 @@ title: "On being funny at work"
 subtitle: "Seven strategies (and some stories) to help you harness the power of humor"
 date: "2024-11-05"
 type: "newsletter"
-summary: "A deep dive into Seven strategies (and some stories) to help you harness the power of humor, covering So how can you be funny?, Seven strategies to be funny in business, and 1. Nostalgia."
+summary: "An overview of so I asked Matt to share his favorite advice here in the newsletter, and he generously agreed to cover seven of his favorite techniques—including tons of examples, simple frameworks, and ideas you can put into practice immediately, covering So how can you be funny?, Seven strategies to be funny in busine"
 tags: ["design", "strategy", "newsletter", "career", "go-to-market", "b2b"]
-word_count: 5478
+word_count: 5410
 ---
-
-*👋 Hey, I’m Lenny, and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny and Friends Summit](https://lennyssummit.com/)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Top Maven courses](https://maven.com/lenny)** | **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Swag](https://lennyswag.com/)***
 
 *Reminder: If you live in the U.S., [don’t forget to vote](https://vote.gov/guide-to-voting) today!*
 
@@ -86,7 +84,6 @@ Why?
 1. Dopamine can enhance learning, motivation, and attention.
 2. Oxytocin is considered the “empathy hormone.” When it enters the bloodstream, it creates feelings of connection and relatability to the person producing the effect.
 3. Endorphins trigger feelings of pleasure.
-
 
 Other health benefits from laughter include stress relief, reduced anxiety, a sense of safety, and improved mood.
 

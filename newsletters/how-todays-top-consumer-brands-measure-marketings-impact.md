@@ -3,12 +3,10 @@ title: "How today’s top consumer brands measure marketing’s impact"
 subtitle: "Lessons from how 40+ brands measure their marketing impact, including McDonald’s, H&M, TikTok, Amazon, Airbnb, and Uber"
 date: "2023-07-18"
 type: "newsletter"
-summary: "A practical overview of lessons from how 40+ brands measure their marketing impact, including McDonald’s, H&M, TikTok, Amazon, Airbnb, and Uber, covering How do top consumer brands measure marketing?, 1. MTA: Multi-touch attribution/digital tracking, and How consumer brands use multi-touch attribution."
+summary: "An overview of building on this research, below, we demystify the complexity of each measurement technique and provide a guide on how they operate and, most importantly, how you can implement each of these methods yourself, covering How do top consumer brands measure marketing?, 1. MTA: Multi-touch attribution/digital"
 tags: ["strategy", "analytics", "design", "growth", "b2c", "leadership"]
-word_count: 5862
+word_count: 5834
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 You won’t succeed at growth long-term without deeply understanding and operationalizing attribution and incrementality. You risk endlessly spending money on seemingly good ideas that have exactly zero impact. [Michael Kaminsky](https://www.linkedin.com/in/michael-the-data-guy-kaminsky/) and [Mike Taylor](https://www.linkedin.com/in/mjt145/) are two of the most experienced people I’ve met on the dark arts of attribution and incrementality, and in today’s special guest post, they share the most in-depth and practical explanation I’ve ever seen on the topic. It’s based on primary research into how 40+ top brands measure their marketing efforts, and I’m very excited to share it with you.
 

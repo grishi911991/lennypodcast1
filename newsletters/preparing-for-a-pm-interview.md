@@ -3,12 +3,10 @@ title: "Preparing for a PM interview"
 subtitle: "My favorite resources for getting ready for product interviews"
 date: "2022-04-19"
 type: "newsletter"
-summary: "A deep dive into My favorite resources for getting ready for product interviews, covering 1. Research, 2. Practice, and 3. Study."
+summary: "An overview of disclaimer: This guide will help you prepare for an interview, but it won’t help you do the actual job, covering 1. Research, 2. Practice, and 3. Study."
 tags: ["career", "product-management", "leadership", "strategy", "newsletter", "design"]
-word_count: 1293
+word_count: 1240
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice. Now, on to this week's post…*
 
 > ## Q: I’m interviewing for a PM role. What should I do to prepare?
 
@@ -38,7 +36,7 @@ Start by doing your homework on the product, the company, and its interview proc
 2. **Research the company.** What’s its mission and vision? What has it launched recently? Who does it compete with? Where do you think it’s going next? Try to find someone at the company to get insight from.
 3. **Review common interview questions**. Skim questions on [Glassdoor](https://www.glassdoor.com/Interview/index.htm), [Exponent](https://www.tryexponent.com/questions?page=1&role=pm), and [PMExercises](https://www.productmanagementexercises.com/interview-questions). Identify the typical question structure, and the skill sets the company seems to care most about, e.g.:
 
-   1. Product design/sense
+1. Product design/sense
    2. Execution
    3. Strategy
    4. Leadership/behavioral
@@ -66,18 +64,18 @@ Finally, while you’re practicing, study up on frameworks, best practices, and 
 
 1. **Learn a few useful frameworks**
 
-   1. [CIRCLES](https://www.productplan.com/glossary/circles-method/), for product design questions
+1. [CIRCLES](https://www.productplan.com/glossary/circles-method/), for product design questions
    2. [STAR](https://www.thebalancecareers.com/what-is-the-star-interview-response-technique-2061629) and [DIGS](https://www.lewis-lin.com/blog/2019/9/16/what-is-the-digs-method), for behavioral questions
    3. [AARM](https://www.lewis-lin.com/blog/2017/11/3/what-is-the-aarm-method), for picking a metric for a product
    4. [RICE](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers), for prioritizing
    5. [Broad then deep](https://www.tryexponent.com/courses/general-interview/broad-then-deep), for any question
 2. **Read the two most popular books on PM interviewing**
 
-   1. *[Cracking the PM Interview](https://www.crackingthepminterview.com/)*
+1. *[Cracking the PM Interview](https://www.crackingthepminterview.com/)*
    2. *[Decode and Conquer](https://www.amazon.com/Decode-Conquer-Answers-Management-Interviews/dp/0615930417/ref=tmm_pap_swatch_0?_encoding=UTF8&qid=&sr=)*
 3. **Read up on the core PM skills**
 
-   1. [Ruthless prioritization](https://blackboxofpm.com/ruthless-prioritization-e4256e3520a9) by Brandon Chu
+1. [Ruthless prioritization](https://blackboxofpm.com/ruthless-prioritization-e4256e3520a9) by Brandon Chu
    2. [Prioritizing](https://www.lennysnewsletter.com/p/prioritizing?s=w) by me
    3. [WTF is strategy?](https://hackernoon.com/wtf-is-a-strategy-bcaa3fda9a31) by Vince Law
    4. [Getting better at product strategy](https://www.lennysnewsletter.com/p/getting-better-at-product-strategy) by me
@@ -88,7 +86,7 @@ Finally, while you’re practicing, study up on frameworks, best practices, and 
    9. [Building products](https://medium.com/the-year-of-the-looking-glass/building-products-91aa93bea4bb) by Julie Zhuo
 4. **Prepare stories and answers to common interview questions**
 
-   1. Walk me through your resume.
+1. Walk me through your resume.
    2. Why are you excited about this role?
    3. What’s your biggest weakness?
    4. What’s your favorite product and why?

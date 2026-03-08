@@ -3,12 +3,10 @@ title: "Hiring your early team"
 subtitle: "Part six of my seven-part series on kickstarting and scaling a B2B business"
 date: "2023-10-03"
 type: "newsletter"
-summary: "A deep dive into Part six of my seven-part series on kickstarting and scaling a B2B business, covering 1. Who to hire, Who to hire as employee #1, and The first three hires."
+summary: "An overview of when should I hire a salesperson (and what should I look for), covering 1. Who to hire, Who to hire as employee #1, and The first three hires."
 tags: ["startups", "design", "leadership", "engineering", "b2b", "career"]
-word_count: 7652
+word_count: 7624
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 Welcome to part six of our ongoing series on how to kickstart and scale a B2B business. Here’s where we’re at:
 
@@ -390,13 +388,13 @@ To close, here’s a quick recap of my biggest takeaways:
 3. Within your first 10 hires, in addition to engineers and designers, consider a recruiter, a PM, or a GTM person.
 4. To find your early employees, spend time in these four channels:
 
-   1. Friends and former colleagues
+1. Friends and former colleagues
    2. Cold outreach (mostly through LinkedIn and GitHub)
    3. Job boards
    4. Friends and former colleagues of your *employees*
 5. To convince candidates to join your risky startup, invest in:
 
-   1. A captivating vision
+1. A captivating vision
    2. An A++ early team
    3. Putting in the time
    4. Growing your network

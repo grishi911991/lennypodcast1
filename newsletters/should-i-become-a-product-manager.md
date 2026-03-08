@@ -2,12 +2,10 @@
 title: "Should I become a product manager"
 date: "2021-01-19"
 type: "newsletter"
-summary: "A deep dive into Should I become a product manager, covering 1. Shaping the product, 2. Shipping the product, and 3. Synchronizing the people."
+summary: "An overview of at one point our head of product pulled me aside and said: “Do you want to be a product manager, covering 1. Shaping the product, 2. Shipping the product, and 3. Synchronizing the people."
 tags: ["leadership", "product-management", "design", "engineering", "strategy", "career"]
-word_count: 1456
+word_count: 1404
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice 🤜🤛*
 
 > ## Q: I'm considering venturing into product management after being a software engineer for 3 years. Primarily, because I feel I would enjoy it more (based on my perception at least). What are some markers I should look for?
 

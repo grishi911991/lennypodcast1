@@ -3,12 +3,10 @@ title: "The art of the pivot, part 2: How, why, and when to pivot"
 subtitle: "Strategies from the data for your “pivotal” decision"
 date: "2024-05-14"
 type: "newsletter"
-summary: "A deep dive into Strategies from the data for your “pivotal” decision, covering Why you should consider pivoting, How long to wait to pivot, and Sign #1: Persistent lukewarm interest."
+summary: "An overview of today, I’m going to analyze this data and share the many lessons that emerged, covering Why you should consider pivoting, How long to wait to pivot, and Sign #1: Persistent lukewarm interest."
 tags: ["startups", "design", "growth", "go-to-market", "strategy", "newsletter"]
-word_count: 6900
+word_count: 6872
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 > ## Q: How do I know if I should pivot or stay the course?
 

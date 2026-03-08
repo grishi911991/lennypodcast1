@@ -3,12 +3,10 @@ title: "Freemium vs. trial"
 subtitle: "Going freemium, adding a trial, business model disruption, and more"
 date: "2022-03-08"
 type: "newsletter"
-summary: "A deep dive into Going freemium, adding a trial, business model disruption, and more, covering Two ways to use free to your advantage, When to go trial vs. freemium, and What to make free in your freemium product."
+summary: "An overview of and how do I decide between offering a free trial or having a freemium product, covering Two ways to use free to your advantage, When to go trial vs. freemium, and What to make free in your freemium product."
 tags: ["pricing", "design", "leadership", "b2b", "growth", "strategy"]
-word_count: 1991
+word_count: 1944
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: When does it make sense to make my product free? And how do I decide between offering a free trial or having a freemium product?
 

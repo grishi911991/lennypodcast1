@@ -3,12 +3,10 @@ title: "Why PMs are best positioned to thrive in an AI world"
 subtitle: "An optimistic case for the future of product management"
 date: "2024-08-20"
 type: "newsletter"
-summary: "A deep dive into An optimistic case for the future of product management, covering Product management is evolving, What about product-minded engineers?, and What about designers?."
+summary: "An overview of i’ve recently published a couple of pieces that have created anxiety in the PM community (i.e, covering Product management is evolving, What about product-minded engineers?, and What about designers?."
 tags: ["design", "ai", "product-management", "newsletter", "leadership", "strategy"]
-word_count: 1670
+word_count: 1606
 ---
-
-*👋 Hey, I’m Lenny, and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***
 
 I’ve recently published a couple of pieces that have created anxiety in the PM community (i.e. [how AI is getting closer to replacing PMs](https://www.lennysnewsletter.com/p/how-close-is-ai-to-replacing-product), [which parts of the job are most likely to be impacted](https://www.lennysnewsletter.com/p/how-ai-will-impact-product-management)), so I wanted to take this week to share an important message: **I believe that product managers are the** ***best*****-positioned role in tech to thrive in a world of AI.**
 
@@ -104,18 +102,18 @@ Simply being a great PM is going to set you up well. So keep it up! But if you a
 1. **Get your hands dirty:** Stop reading about AI and use it. Experiment with using [ChatGPT](https://www.lennysnewsletter.com/p/how-to-use-chatgpt-in-your-pm-work), [Perplexity](https://www.lennysnewsletter.com/p/how-to-use-perplexity-in-your-pm), and [Claude](https://claude.ai/) in your day-to-day work.
 2. **Watch and learn:**
 
-   1. Follow [Dan Shipper](https://x.com/danshipper)’s journey as he [builds AI products](https://x.com/danshipper/status/1803056709079834846) and [interviews people on how they use AI in their day-to-day work](https://www.youtube.com/watch?v=Vm49oIPtyRE).
+1. Follow [Dan Shipper](https://x.com/danshipper)’s journey as he [builds AI products](https://x.com/danshipper/status/1803056709079834846) and [interviews people on how they use AI in their day-to-day work](https://www.youtube.com/watch?v=Vm49oIPtyRE).
    2. Follow [Claire Vo](https://x.com/clairevo)’s journey [building and evolving ChatPRD](https://x.com/clairevo/status/1823375505187610729) as a side project that now generates six figures.
    3. Check out some of [Andrej Karpathy’s videos](https://www.youtube.com/andrejkarpathy) explaining how LLMs work.
    4. Check out [Andrew Ng](https://www.andrewng.org/courses/)’s online courses on machine learning, and AI for everyone.
 3. **Read about where things are heading:**
 
-   1. [The Rundown](https://www.therundown.ai/), [Superhuman AI](https://www.superhuman.ai/), and/or [Ben’s Bites](https://bensbites.com/) to stay up-to-date on what’s new in AI
+1. [The Rundown](https://www.therundown.ai/), [Superhuman AI](https://www.superhuman.ai/), and/or [Ben’s Bites](https://bensbites.com/) to stay up-to-date on what’s new in AI
    2. [No Priors](https://www.youtube.com/@NoPriorsPodcast) podcast with Sarah Guo and Elad Gil
    3. [Eric Schmidt’s AI prophecy: The next two years will shock you](https://www.exponentialview.co/p/eric-schmidts-ai-prophecy)
 4. **Strengthen the core PM skills that’ll matter most in an AI world:**
 
-   1. Identifying what to build (and being right)
+1. Identifying what to build (and being right)
    2. Distilling and communicating requirements
    3. Prioritizing everyone’s ideas to the highest-ROI opportunities
    4. Coordinating stakeholders, inputs, and conflicting needs

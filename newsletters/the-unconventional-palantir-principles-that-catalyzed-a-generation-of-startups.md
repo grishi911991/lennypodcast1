@@ -3,12 +3,10 @@ title: "The unconventional Palantir principles that catalyzed a generation of st
 subtitle: "How the principles we learned at Palantir spawned nine unicorns and 100+ venture-backed companies"
 date: "2023-06-13"
 type: "newsletter"
-summary: "A deep dive into How the principles we learned at Palantir spawned nine unicorns and 100+ venture-backed companies, covering 1. Forward-deploy your engineering, 3. Hire no salespeople—instead have engineers do sales, and 4. Experimenting with live products."
+summary: "An overview of below, Adam shares his most lasting lessons from his time at Palantir, covering 1. Forward-deploy your engineering, 3. Hire no salespeople—instead have engineers do sales, and 4. Experimenting with live products."
 tags: ["design", "leadership", "startups", "b2b", "career", "growth"]
-word_count: 4853
+word_count: 4825
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 Next in my special paternity-leave guest series, I’m excited to bring you an incredible post by [Adam Judelson](https://www.linkedin.com/in/adam-judelson-25441583/). Adam spent seven years at Palantir, where he led product for their flagship Gotham data platform. Below, Adam shares his most lasting lessons from his time at Palantir.
 

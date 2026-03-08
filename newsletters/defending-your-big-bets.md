@@ -3,12 +3,10 @@ title: "Defending your big bets"
 subtitle: "Issue 69"
 date: "2021-03-16"
 type: "newsletter"
-summary: "A deep dive into Defending your big bets, covering “Keep it small/avoid too much attention until ready.”, “Keep the emphasis on the why all along.”, and 📚 Additional reading."
+summary: "An overview of any advice for maintaining support for a big bet, covering “Keep it small/avoid too much attention until ready.”, “Keep the emphasis on the why all along.”, and 📚 Additional reading."
 tags: ["leadership", "design", "product-management", "career", "newsletter", "engineering"]
-word_count: 1410
+word_count: 1358
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: I work at a big company and my team and I keep trying to launch a “big bet” project (one with a lot of upside but that’ll take a while to build), and our resources keep getting pulled away. Any advice for maintaining support for a big bet?
 

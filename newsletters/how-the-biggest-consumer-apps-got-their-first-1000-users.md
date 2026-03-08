@@ -2,7 +2,7 @@
 title: "How the biggest consumer apps got their first 1,000 users"
 date: "2020-05-12"
 type: "newsletter"
-summary: "A deep dive into How the biggest consumer apps got their first 1,000 users, covering 👉 [Updated version of this post here](https://www.lennysnewsletter.com/p/consumer-business-find-first-users) 👈, My biggest takeaways from this research:, and 1. Go where your target users are, offline."
+summary: "An overview of the tactics that you use to get your first 1,000 users are very different from your next 10,000, covering 👉 [Updated version of this post here](https://www.lennysnewsletter.com/p/consumer-business-find-first-users) 👈, My biggest takeaways from this research:, and 1. Go where your target users are, offlin"
 tags: ["startups", "leadership", "strategy", "b2c", "design", "go-to-market"]
 word_count: 4922
 ---

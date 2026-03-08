@@ -3,7 +3,7 @@ title: "Ideal sprint length, designer vs. PM roles, running PM team meetings, ru
 subtitle: "🤩 Community Wisdom - Issue 13"
 date: "2020-12-11"
 type: "newsletter"
-summary: "A deep dive into 🤩 Community Wisdom - Issue 13, covering 💥 Top threads this week, 🤓 Top reads and listens, and team leadership."
+summary: "An overview of i'm curious, what cadence do you use for sprints in a startup of 2-3 people, covering 💥 Top threads this week, 🤓 Top reads and listens, and team leadership."
 tags: ["leadership", "design", "product-management", "engineering", "organization", "go-to-market"]
 word_count: 4523
 ---

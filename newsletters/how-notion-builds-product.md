@@ -3,12 +3,10 @@ title: "How Notion builds product"
 subtitle: "Chief Product and Technology Officer Michael Manapat on Notion’s evolving internal processes, product reviews, planning cadences, and increasing shift to synchronous communication"
 date: "2023-05-30"
 type: "newsletter"
-summary: "A deep dive into Chief Product and Technology Officer Michael Manapat on Notion’s evolving internal processes, product reviews, planning cadences, and increasing shift to synchronous communication, covering 2. How many PMs do you have?, 3. Do you use OKRs in some form?, and 4. How do your product/design review meetings"
+summary: "An overview of per usual, you’ll find tons of actionable lessons and frameworks, and more than any other edition, it’s jam-packed with plug-and-play templates, covering 2. How many PMs do you have?, 3. Do you use OKRs in some form?, and 4. How do your product/design review meetings work?."
 tags: ["leadership", "design", "organization", "product-management", "newsletter", "engineering"]
-word_count: 4383
+word_count: 4355
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 Last week I was working in my home office, and I heard my wife in the other room yell, “I love Notion!” I know what she means. With over 20 million people and hundreds of thousands of teams using Notion around the world to organize their work and get things done, she’s not alone. Notion is currently the [fourth fastest-growing app](https://www.okta.com/businesses-at-work/) in the world (it was [#1 last year)](https://www.okta.com/businesses-at-work/2022/) and, unsurprisingly, has also been the most requested team for me to chronicle in my ongoing series on how the best product teams build product.
 

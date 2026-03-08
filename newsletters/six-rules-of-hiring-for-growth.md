@@ -3,7 +3,7 @@ title: "Six rules of hiring for growth"
 subtitle: "How to hire and build your growth team—guest post by Elena Verna"
 date: "2021-11-09"
 type: "newsletter"
-summary: "A practical guide to hire and building your growth team—guest post by Elena Verna, covering Rule 1: Growth model before growth, 1. Product-led, and 2. Sales- and success-led."
+summary: "An overview of below, Elena generously shares her six hard-won lessons on growth hiring, covering Rule 1: Growth model before growth, 1. Product-led, and 2. Sales- and success-led."
 tags: ["growth", "leadership", "design", "strategy", "pricing", "b2b"]
 word_count: 3409
 ---
@@ -176,10 +176,10 @@ Most companies start with acquisition or retention (specifically onboarding), fo
 
 - We will accelerate acquisition from 50% to 75% by capturing SEO and kicking off paid marketing on Twitter: Marketing-led motion
 
-  - Hire a growth marketer under marketing
+- Hire a growth marketer under marketing
 - We will accelerate acquisition by introducing user referral loops and increasing collaborative feature adoption in the product: Product-led motion
 
-  - Hire a growth PM under product
+- Hire a growth PM under product
 - We will accelerate acquisition by hiring BDRs and increasing our outbound efforts: Sales-led motion
 
 Avoid hiring a growth marketer to solve your product-led motion. In addition to lacking the background to create the most value, they will spend much of their time spinning wheels outside their function in meetings with the product team because of the changes that person’s motions will require to the product.

@@ -3,12 +3,10 @@ title: "Top angel investors in the U.S."
 subtitle: "Inspiration for who to raise from when you’re raising your early rounds"
 date: "2024-12-24"
 type: "newsletter"
-summary: "A deep dive into Inspiration for who to raise from when you’re raising your early rounds, covering 2. [Gokul Rajaram](https://gokulrajaram.com/) 🥈, 3. [Elad Gil](https://eladgil.com/) 🥉, and 4. [Scott Belsky](https://www.scottbelsky.com/) 🏅."
+summary: "An overview of below, you’ll find a list of the top angel investors, and a few of my takeaways from this data, covering 2. [Gokul Rajaram](https://gokulrajaram.com/) 🥈, 3. [Elad Gil](https://eladgil.com/) 🥉, and 4. [Scott Belsky](https://www.scottbelsky.com/) 🏅."
 tags: ["startups", "design", "b2b", "ai", "leadership", "b2c"]
-word_count: 2639
+word_count: 2582
 ---
-
-*👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Hire your next product leader](https://www.lennysjobs.com/)** | **[My favorite courses](https://maven.com/lenny)** | **[Swag](https://lennyswag.com/)***
 
 My popular post on fundraising, [Raising a seed round 101](https://www.lennysnewsletter.com/p/raising-a-seed-round-101) by [Terrence Rohan](https://x.com/tmrohan) and [Jack Altman](https://x.com/jaltma), shared advice about every aspect of early-stage fundraising, except one: *who* to try to raise money from. The [top funds are a known quantity](https://www.forbes.com/lists/midas/), but the top angel investors are not. And that’s who generally makes up the majority of early-stage funding and cap tables. Especially if you’re trying to bootstrap and take just a few small checks.
 

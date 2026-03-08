@@ -2,7 +2,7 @@
 title: "This Week #7: Effectively communicating about a failure to execs, managing founder expectations, and hiring a Director of PM"
 date: "2019-10-29"
 type: "newsletter"
-summary: "A deep dive into Effectively communicating about a failure to execs, managing founder expectations, and hiring a Director of PM, covering Inspirations for the week ahead, team leadership, and career development."
+summary: "An overview of ### Q: What are your thoughts on communicating failure, like missing our team’s set goals, covering Inspirations for the week ahead, team leadership, and career development."
 tags: ["leadership", "career", "startups", "strategy", "design", "newsletter"]
 word_count: 2347
 ---
@@ -61,42 +61,42 @@ Now, what is different between hiring a Director of PM vs. an IC PM? I’d say t
 
 1. **Long-term strategic thinking**
 
-   1. Have them pick a 3+ month-long project they’ve led and are proud of, and to walk you through it from inception to completion. I jump in along the way to explore how they thought strategically about each step of the process.
+1. Have them pick a 3+ month-long project they’ve led and are proud of, and to walk you through it from inception to completion. I jump in along the way to explore how they thought strategically about each step of the process.
    2. Present them with a sample challenge that you’re facing at our company and have them talk through how they wouldd tackle this problem, from vision to strategy to through the execution.
    3. Taking the above concept further, I’ve found great signal in giving a candidate 2 hours to tackle a challenge, on their own at a desk in the office, and then to present their proposal to the interview panel.
 2. **People leadership**
 
-   1. “When I ask them, what would people you’ve managed in the past say about you? What about people your peers?”
+1. “When I ask them, what would people you’ve managed in the past say about you? What about people your peers?”
    2. ‘Tell me about a time you’ve had to deal with a low-performer. How did you communicate something was wrong? And what did you do to help them improve?”
    3. “Tell me about a time when a team you were leading didn’t gel. Why do you think that happened, and what have you learned?”
 3. **Stakeholder management**
 
-   1. “Tell me about a time you took the initiative and make something happen that needed to happen.”
+1. “Tell me about a time you took the initiative and make something happen that needed to happen.”
    2. “Tell me about a time you strongly disagreed with your manager. What did you do to convince them that you were right, and what happened?”
    3. “Tell me about a time you were behind schedule on a high-visibility project — how did you communicate the news to stakeholders? How’d it go?”
 4. **Impact**
 
-   1. “What measurable impact have you had at your previous companies?”
+1. “What measurable impact have you had at your previous companies?”
    2. “How do you measure the impact of someone in your role?”
    3. “Say we look back a year from now, what kind of impact would you like to have made?”
 5. **Communication**
 
-   1. “How do you keep your team updated on what’s happening higher up in the org?”
+1. “How do you keep your team updated on what’s happening higher up in the org?”
    2. “How do you keep your stakeholders updated on what’s happening within your team?”
    3. “Tell me about a time you messed up communicating something important to either your team or to execs — and what did you learn from that?”
 6. **Decision making**
 
-   1. “Tell me about a time you had to make a decision that was counter to what your team wanted. How did you work through that?”
+1. “Tell me about a time you had to make a decision that was counter to what your team wanted. How did you work through that?”
    2. “When do you wait for consensus vs. making a call yourself?”
    3. “Tell me about a time when you went against what the data was telling you?”
 7. **Vision**
 
-   1. “Tell me about a time you had to develop a vision for a product or team.”
+1. “Tell me about a time you had to develop a vision for a product or team.”
    2. “How important is it to have a vision for your product or team?”
    3. “What was the vision for your previous product or team?”
 8. **Hiring**
 
-   1. “Tell me about one of your favorite (or hardest) hiring experiences in the past — how’d you find them, how’d you close them?”
+1. “Tell me about one of your favorite (or hardest) hiring experiences in the past — how’d you find them, how’d you close them?”
    2. “How much of your time do you expect to spend hiring?”
    3. “What’s your standard interview loop process?”
 

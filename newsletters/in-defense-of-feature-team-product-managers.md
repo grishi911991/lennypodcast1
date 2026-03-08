@@ -3,12 +3,10 @@ title: "In defense of feature team product managers"
 subtitle: "Why feature team PMs are real PMs"
 date: "2024-06-04"
 type: "newsletter"
-summary: "An examination of Why feature team PMs are real PMs, covering What’s a feature factory?, Feature teams vs. empowered teams, and The role of feature team PMs."
+summary: "An overview of so I asked Ben to expand on his experience and insights in a guest post, which you’ll find below, covering What’s a feature factory?, Feature teams vs. empowered teams, and The role of feature team PMs."
 tags: ["leadership", "product-management", "design", "startups", "strategy", "newsletter"]
-word_count: 3119
+word_count: 3057
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)** | **[Hire senior PMs](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***
 
 After my [conversation with SVPG founder Marty Cagan](https://www.youtube.com/watch?v=9N4ZgNaWvI0) (currently the fifth most popular episode of the podcast and still growing), I saw many reactions to Marty’s difficult-to-hear advice. The strongest response came in [a thread by Ben Erez](https://www.linkedin.com/posts/benerez_i-used-to-think-the-feature-factory-was-activity-7168978777966891008-jh75/). Ben made the case that feature teams are not innately wrong, and that “feature factory” PMs are real PMs doing important work. More than 200 comments later, with lots of full-throated agreement from readers and listeners, I thought it was worth spending more time on this perspective.
 
@@ -160,7 +158,7 @@ There’s no silver-bullet advice here, but I’ll wrap up with food for thought
 3. Don’t beat yourself up if your environment makes empowered PM behavior impossible or risky. If you feel truly stuck on a feature team, there’s no shame in being a great feature team PM. However, if you have the opportunity to join an empowered team, it’s worth exploring!
 4. In interviews, no hiring manager will explicitly say the role is on a feature team. You’ll need to make your own assessment. Questions you can ask:
 
-   1. Can you tell me about a recent feature or product you shipped and how you measured success post-launch? Why’d you choose to work on it in the first place?
+1. Can you tell me about a recent feature or product you shipped and how you measured success post-launch? Why’d you choose to work on it in the first place?
    2. Which project is most exciting to you on the current roadmap? What’s the origin story of this project, and what’s its intended outcome?
    3. How do you evaluate and reward PMs?
 

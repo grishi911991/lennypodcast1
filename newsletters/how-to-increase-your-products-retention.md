@@ -2,7 +2,7 @@
 title: "How to increase your product's retention"
 date: "2020-08-25"
 type: "newsletter"
-summary: "A practical guide to increase your product's retention, covering First, how does one measure retention?, How does one improve retention?, and 1. 🛠 Improve your product."
+summary: "An overview of hello, I’m Lenny and welcome to a🔒 subscriber-only edition 🔒of my newsletter, covering First, how does one measure retention?, How does one improve retention?, and 1. 🛠 Improve your product."
 tags: ["growth", "analytics", "design", "newsletter", "strategy", "b2b"]
 word_count: 3044
 ---

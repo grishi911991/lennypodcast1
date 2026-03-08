@@ -2,7 +2,7 @@
 title: "This newsletter is growing up 🌱"
 date: "2020-04-07"
 type: "newsletter"
-summary: "A deep dive into This newsletter is growing up 🌱, covering What’s changing?, Why should I subscribe?, and What will it cost?."
+summary: "An overview of starting in two weeks, only paid subscribers will get this newsletter weekly, covering What’s changing?, Why should I subscribe?, and What will it cost?."
 tags: ["newsletter", "leadership", "strategy", "career", "growth", "product-management"]
 word_count: 787
 ---

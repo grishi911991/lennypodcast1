@@ -3,12 +3,10 @@ title: "How AI will impact product management"
 subtitle: "Which skills will be affected or replaced, and which will become even more valuable"
 date: "2024-04-09"
 type: "newsletter"
-summary: "A deep dive into Which skills will be affected or replaced, and which will become even more valuable, covering 1. Shape the product 🤖🤖🤖, 2. 🤖🤖🤖🤖 Setting goals: Significantly impacted, and 3. 🤖🤖🤖 Creating specs: Considerably facilitated."
+summary: "An overview of is the PM job one of the first to be replaced or one of the last, covering 1. Shape the product 🤖🤖🤖, 2. 🤖🤖🤖🤖 Setting goals: Significantly impacted, and 3. 🤖🤖🤖 Creating specs: Considerably facilitated."
 tags: ["ai", "design", "strategy", "product-management", "leadership", "newsletter"]
-word_count: 3130
+word_count: 3102
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 *P.S. Check out my **[PM recruiting service](https://www.lennysjobs.com/)** (helping you hire Sr. PMs and VPs), **[Lennybot](https://www.lennybot.com/)** (an AI chatbot trained on my newsletter posts, podcast interviews, and more), and my **[swag store](https://lennyswag.com/)****(great gifts for your favorite PM, or yourself!).*
 

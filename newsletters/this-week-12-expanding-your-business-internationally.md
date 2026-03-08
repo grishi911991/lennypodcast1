@@ -2,7 +2,7 @@
 title: "This Week #12: Expanding your business internationally 🌏"
 date: "2020-02-04"
 type: "newsletter"
-summary: "A deep dive into Expanding your business internationally 🌏, covering Inspirations for the week ahead 🧠, strategic decision-making, and product design."
+summary: "An overview of what should I be thinking about when making (and executing) this decision, covering Inspirations for the week ahead 🧠, strategic decision-making, and product design."
 tags: ["strategy", "design", "newsletter", "leadership", "career", "growth"]
 word_count: 1454
 ---
@@ -50,23 +50,23 @@ We like to follow a four-part framework that we’ve developed over the years. F
 
 1. **Business Model**
 
-   - What changes to our business model will we have to make?
+- What changes to our business model will we have to make?
    - What are the most important regulatory aspects that allow us to thrive in our home market and how do these differ?
    - Can I run a transaction fee marketplace and will I have to adjust take rates?
 2. **Product**
 
-   - How do we globalize, internationalize, localize?
+- How do we globalize, internationalize, localize?
    - How do we set up our infrastructure to make our product fast everywhere?
    - Payments!
 3. **Distribution**
 
-   - You will need to retrain the organizational “liquidity muscle”: dust off v1 of your old market development playbook, interview early employees and make a list of specific growth tactics that you tried in the early days.
+- You will need to retrain the organizational “liquidity muscle”: dust off v1 of your old market development playbook, interview early employees and make a list of specific growth tactics that you tried in the early days.
    - Be open to new ideas as technology and markets change: some things that worked a few years ago may no longer work. Others could work better now than they did then.
    - A good starting point for liquidity tactics that others have used is Lenny’s blogpost on [kickstarting marketplaces](https://www.lennyrachitsky.com/p/how-to-kickstart-and-scale-a-marketplace).
    - One of our favorite tactics is a divide and conquer cycle: Constrain geo, achieve liquidity, review geo (split or move). For example, if you want to launch in the UK, start with London. Achieve liquidity there - in my experience, it’s helpful to set a clear definition of liquidity based on GMV over time. I’ve found that $10k in GMV over a rolling 30 day period works well for many different businesses, though yours may differ. As that’s done, you either split London into 4-5 subregions and/or move to Birmingham, Manchester, Leeds & Liverpool or to Berlin, Paris & Amsterdam.
 4. **Organization**
 
-   - Remember that you are restarting a marketplace in a far away geography where many team members may not speak the local languages and cultural barriers turn out to be higher than expected.
+- Remember that you are restarting a marketplace in a far away geography where many team members may not speak the local languages and cultural barriers turn out to be higher than expected.
    - Use data AND do things that don’t scale: Speak to customers and make sure that your data infrastructure is set up to report on local progress.
    - What works will change over time. **Don’t** over-invest in long-term processes (for now). **Do** invest heavily in documentation, data gathering, and knowledge sharing.
 

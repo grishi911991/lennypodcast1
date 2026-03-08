@@ -3,7 +3,7 @@ title: "Product Pass drop: Canva, ElevenLabs, Manus, Factory, Amp, Railway, Fram
 subtitle: "23 premium tools, over $25,000 in value. The most epic bundle in history just keeps getting better."
 date: "2026-01-27"
 type: "newsletter"
-summary: "A deep dive into 23 premium tools, over $25,000 in value. The most epic bundle in history just keeps getting better, covering What are the new products?, What else should I know before I subscribe?, and product design."
+summary: "An overview of i’m excited to welcome seven new premium partners to the Lenny’s Newsletter Product Pass—bringing the total value of your paid newsletter subscription to over $25,000, covering What are the new products?, What else should I know before I subscribe?, and product design."
 tags: ["design", "engineering", "newsletter", "ai", "strategy", "b2c"]
 word_count: 2294
 ---

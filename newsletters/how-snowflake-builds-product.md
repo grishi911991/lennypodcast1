@@ -3,12 +3,10 @@ title: "How Snowflake builds product"
 subtitle: "An interview with Jeff Hollan, Director of Product for Snowflake’s Developer Platform and Ecosystem"
 date: "2023-07-11"
 type: "newsletter"
-summary: "A deep dive into An interview with Jeff Hollan, Director of Product for Snowflake’s Developer Platform and Ecosystem, covering 2. Do you use OKRs in some form?, 3. How do your product/design review meetings work?, and team leadership."
+summary: "An overview of how far out do you plan in detail, and how has that evolved over the years, covering 2. Do you use OKRs in some form?, 3. How do your product/design review meetings work?, and team leadership."
 tags: ["leadership", "design", "engineering", "organization", "strategy", "newsletter"]
-word_count: 3810
+word_count: 3782
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 Snowflake is the type of business every founder dreams of building. Nine years in, they’re generating $2B in revenue/year, with a net revenue retention of 150%, a market cap of $50B, growing 70% YoY (and 100% YoY the year before), and an NPS of 72. When they went public 2.5 years ago, they were in the upper percentiles of essentially every important business metric.
 

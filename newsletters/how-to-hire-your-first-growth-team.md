@@ -3,12 +3,10 @@ title: "How to hire your first growth team"
 subtitle: "Practical advice from 12 world-class growth experts, including Lauryn Isford, Casey Winters, Melissa Tan, Adam Fishman, Laura Schaffer, John Egan, Hila Qu, Adam Grenier, and Ben Williams"
 date: "2023-08-22"
 type: "newsletter"
-summary: "A practical overview of practical advice from 12 world-class growth experts, including Lauryn Isford, Casey Winters, Melissa Tan, Adam Fishman, Laura Schaffer, John Egan, Hila Qu, Adam Grenier, and Ben Williams, covering What does a growth team do?, How does growth look at different company stages?, and Before PMF: Dev"
+summary: "An overview of > ## Q: How do I hire and build my first growth team, covering What does a growth team do?, How does growth look at different company stages?, and Before PMF: Develop a growth model hypothesis."
 tags: ["growth", "leadership", "design", "startups", "strategy", "b2b"]
-word_count: 3867
+word_count: 3839
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 *Scheduling note: We’ll resume the “Kickstarting and scaling a B2B startup” series next week.*
 

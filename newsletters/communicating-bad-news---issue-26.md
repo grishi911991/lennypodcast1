@@ -2,7 +2,7 @@
 title: "Communicating bad news - Issue 26"
 date: "2020-05-19"
 type: "newsletter"
-summary: "A deep dive into Communicating bad news - Issue 26, covering Inspiration for the week ahead 🧠, Enjoying this newsletter?, and team leadership."
+summary: "An overview of ### Five tips for managing communication about a failed project, covering Inspiration for the week ahead 🧠, Enjoying this newsletter?, and team leadership."
 tags: ["leadership", "newsletter", "analytics", "go-to-market", "design", "b2c"]
 word_count: 994
 ---
@@ -45,7 +45,7 @@ That’s it for this week!
 2. **Scroll**: [Wealth shown to scale](https://mkorostoff.github.io/1-pixel-wealth/) — Spend sixty seconds on this page and try to keep your head from exploding
 3. **Watch**: A guy runs running a mile every hour for 26 hours (equaling a marathon), and in between every lap does household chores. Who’s more impressive, him, or [this guy](https://www.youtube.com/watch?v=SL05N7lagvg)? Hard to say.
 
-   [Watch on YouTube](https://www.youtube.com/watch?v=EvT5XS7j-Dc)
+[Watch on YouTube](https://www.youtube.com/watch?v=EvT5XS7j-Dc)
 
 ### **Enjoying this newsletter?**
 

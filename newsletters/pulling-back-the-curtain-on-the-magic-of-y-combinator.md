@@ -3,12 +3,10 @@ title: "Pulling back the curtain on the magic of Y Combinator"
 subtitle: "A first-of-its-kind deep dive into the data to see what’s really working for the industry’s biggest incubator"
 date: "2025-02-11"
 type: "newsletter"
-summary: "A deep dive into A first-of-its-kind deep dive into the data to see what’s really working for the industry’s biggest incubator, covering Key takeaways, What does YC success look like?, and Around 10% of YC companies achieve an exit."
+summary: "An overview of x25), I teamed up with past collaborator Palle Broe on the most in-depth and intriguing analysis you’ll find anywhere of the world’s most successful startup incubator, covering Key takeaways, What does YC success look like?, and Around 10% of YC companies achieve an exit."
 tags: ["startups", "design", "b2c", "b2b", "strategy", "growth"]
-word_count: 3172
+word_count: 3121
 ---
-
-*👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***
 
 *Annual subscription includes a free year of [Perplexity, Notion, Superhuman, Linear, and Granola](https://www.lennysnewsletter.com/p/announcing-the-greatest-product-bundle), along with access to the entire 5-year back catalog and a thriving members-only Slack community. [Subscribe now](https://www.lennysnewsletter.com/subscribe).*
 

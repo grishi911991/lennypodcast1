@@ -3,7 +3,7 @@ title: "How to describe your business as an equation"
 subtitle: "And why you don’t fully understand your business until you can"
 date: "2024-01-16"
 type: "newsletter"
-summary: "A deep dive into And why you don’t fully understand your business until you can, covering How to make the most of this post, B2B SaaS equations, and 1. Bottom-up B2B SaaS with seat-based pricing."
+summary: "An overview of welcome to this month’s ✨ free edition✨ of Lenny’s Newsletter, covering How to make the most of this post, B2B SaaS equations, and 1. Bottom-up B2B SaaS with seat-based pricing."
 tags: ["b2b", "growth", "b2c", "strategy", "newsletter", "pricing"]
 word_count: 2919
 ---
@@ -28,16 +28,16 @@ To help you flesh out your own business equation, [Dan Hockenmaier](https://www.
 
 1. **B2B SaaS**
 
-   1. Bottom-up B2B SaaS with seat-based pricing
+1. Bottom-up B2B SaaS with seat-based pricing
    2. Bottom-up B2B SaaS with usage-based pricing
    3. Top-down B2B SaaS
 2. **B2C/consumer**
 
-   1. B2C subscription (trial or freemium)
+1. B2C subscription (trial or freemium)
    2. B2C free (ads)
 3. **Marketplaces**
 
-   1. B2C marketplaces
+1. B2C marketplaces
    2. B2B marketplaces
 4. **DTC/e-commerce**
 
@@ -78,55 +78,55 @@ Below, we’ll look at the three most common B2B SaaS business models, sharing b
 
 - **New ARR** = New seats \* price per seat
 
-  - **New seats** = Visitors \* conversion to trial/freemium \* conversion to paid \* seats per account
+- **New seats** = Visitors \* conversion to trial/freemium \* conversion to paid \* seats per account
 
-    - **Visitors**
+- **Visitors**
 
-      - Paid ads
+- Paid ads
       - SEO
       - Direct (e.g. word of mouth, virality)
       - Referral (e.g. G2, social, articles)
       - [Turbo boosts](https://www.lennysnewsletter.com/i/75292796/turbo-boosts)
     - **Conversion to trial/freemium**
 
-      - Visit to CTA
+- Visit to CTA
       - CTA to signup
       - Signup to activation
     - **Conversion to paid**
 
-      - Awareness of paid plan
+- Awareness of paid plan
       - Starting the purchase process to completing the purchase process
       - Value of product
       - Lead nurturing
 - **Expansion ARR** = Accounts upsold \* average price increase
 
-  - **Accounts upsold**
+- **Accounts upsold**
 
-    - In-product upsells
+- In-product upsells
     - Outbound
     - Hitting limits
   - **Average price increase**
 
-    - Seat growth
+- Seat growth
 
-      - Headcount growth
+- Headcount growth
       - Internal virality
 
-        - Colleague invite rate
+- Colleague invite rate
         - Invite conversion rate
     - Cross-sold products (e.g. Figma -> FigJam)
     - Hitting more expensive tiers
     - Raising prices
 - **Reactivation ARR**
 
-  - Reactivated logos
+- Reactivated logos
   - Reactivated seats
 - **Churned ARR**
 
-  - Churned logos
+- Churned logos
 - **Contraction ARR**
 
-  - Seat contraction
+- Seat contraction
   - Downgrading tiers
   - Stopped using additional products
 
@@ -140,42 +140,42 @@ Below, we’ll look at the three most common B2B SaaS business models, sharing b
 
 - **New ARR** = New usage \* price for usage
 
-  - **New usage** = Visitors \* conversion to trial/freemium \* conversion to paid
+- **New usage** = Visitors \* conversion to trial/freemium \* conversion to paid
 
-    - **Visitors**
+- **Visitors**
 
-      - Paid ads
+- Paid ads
       - SEO
       - Direct (e.g. WOM, virality)
       - Referral (e.g. G2)
       - [Turbo boosts](https://www.lennysnewsletter.com/i/75292796/turbo-boosts)
     - **Conversion to trial/freemium**
 
-      - Visit to CTA
+- Visit to CTA
       - CTA to signup
       - Signup to activation
     - **Conversion to paid**
 
-      - Awareness of paid plan
+- Awareness of paid plan
       - Starting the purchase process to completing the purchase process
       - Value of product
       - Inbound sales/account managers nurturing leads
   - **Price for usage**
 - **Expansion ARR** = Accounts upsold \* average price increase
 
-  - **Accounts upsold**
+- **Accounts upsold**
 
-    - In-product upsells
+- In-product upsells
     - Outbound
     - Hitting limits
   - **Average price increase**
 
-    - Usage growth
+- Usage growth
 
-      - Headcount growth
+- Headcount growth
       - Internal virality
 
-        - Colleague invite rate
+- Colleague invite rate
         - Invite conversion rate
       - Data/customer/use-cases growth
     - Cross-sold products (e.g. Figma -> FigJam)
@@ -183,14 +183,14 @@ Below, we’ll look at the three most common B2B SaaS business models, sharing b
     - Raising prices
 - **Reactivation ARR**
 
-  - Reactivated logos
+- Reactivated logos
   - Reactivated users
 - **Churned ARR**
 
-  - Churned logos
+- Churned logos
 - **Contraction ARR**
 
-  - Reduced usage
+- Reduced usage
   - Downgrading tiers
   - Stopped using additional products
 
@@ -206,45 +206,45 @@ This category includes both seat-based and usage-based pricing and normally ends
 
 - **New ARR** = Leads \* qualified leads rate \* meeting booked rate \* win rate \* ACV
 
-  - **Leads =** Direct **+** indirect
+- **Leads =** Direct **+** indirect
 
-    - **Direct =** Outbound + inbound
+- **Direct =** Outbound + inbound
 
-      - **Outbound**
+- **Outbound**
 
-        - Cold emails
+- Cold emails
         - Cold calls
         - Cold DMs
         - Events
       - **Inbound**
 
-        - Paid ads
+- Paid ads
         - SEO
         - Referrals (e.g. G2, backlink, social mentions)
         - Direct (e.g. signs up for demo on website)
         - [Turbo boosts](https://www.lennysnewsletter.com/i/75292796/turbo-boosts)
     - **Indirect**
 
-      - Channel partnerships
+- Channel partnerships
 
-        - Number of partnerships
+- Number of partnerships
         - Leads per partner
         - Conversion rate
 - **Expansion ARR** = Accounts upsold \* average price increase
 
-  - **Accounts upsold**
+- **Accounts upsold**
 
-    - In-product upsells
+- In-product upsells
     - Sales nurturing
     - Hitting limits
   - **Average price increase**
 
-    - Seat/usage growth
+- Seat/usage growth
 
-      - Headcount growth
+- Headcount growth
       - Internal virality
 
-        - Colleague invite rate
+- Colleague invite rate
         - Invite conversion rate
       - Data/customer/use-cases growth
     - Cross-sold products (e.g. Figma -> FigJam)
@@ -252,14 +252,14 @@ This category includes both seat-based and usage-based pricing and normally ends
     - Raising prices
 - **Reactivation ARR**
 
-  - Reactivated logos
+- Reactivated logos
   - Reactivated users
 - **Churned ARR**
 
-  - Churned logos
+- Churned logos
 - **Contraction ARR**
 
-  - Reduced seats/usage
+- Reduced seats/usage
   - Downgrading tiers
   - Stopped using additional products
 
@@ -279,26 +279,26 @@ Consumer products typically monetize in one of two ways—*subscriptions* (e.g. 
 
 - **New subs = Traffic \* visit to trial/freemium conversion \* trial to paid conversion**
 
-  - **Traffic**
+- **Traffic**
 
-    - Paid ads
+- Paid ads
     - SEO
     - Direct/WOM
     - Referrals (i.e. invites)
     - [Turbo boosts](https://www.lennysnewsletter.com/i/75292796/turbo-boosts)
   - **Visit to trial/freemium conversion**
 
-    - Visit to onboarding
+- Visit to onboarding
     - Onboarding to activation
   - **Trial to paid conversion**
 
-    - Awareness of paid plan
+- Awareness of paid plan
     - Starting to purchase to completing purchase
 - **Retained subs**
 - **Reactivated subs**
 - **Average monthly revenue per sub**
 
-  - % annual vs. monthly subs
+- % annual vs. monthly subs
   - % premium vs. basic subs
 
 ### 5. B2C with ads (i.e. free for the user)
@@ -311,11 +311,11 @@ Consumer products typically monetize in one of two ways—*subscriptions* (e.g. 
 
 - **Active users = New users in period + retained users from prior periods**
 
-  - **New users =** Traffic \* conversion
+- **New users =** Traffic \* conversion
 
-    - **Traffic**
+- **Traffic**
 
-      - Paid ads
+- Paid ads
       - SEO
       - Direct/WOM
       - Organic social
@@ -323,27 +323,27 @@ Consumer products typically monetize in one of two ways—*subscriptions* (e.g. 
       - [Turbo boosts](https://www.lennysnewsletter.com/i/75292796/turbo-boosts)
     - **Conversion**
 
-      - Visit to onboarding
+- Visit to onboarding
       - Onboarding to activation
   - **Retained users from prior period**
 
-    - Quality of product and experience
+- Quality of product and experience
     - Re-engagement (upsell/cross-sell)
 
 - **Impressions per user =** Sessions \* impressions per session \* sessions per user
 
-  - **Sessions**
+- **Sessions**
 
-    - Pulling user back
+- Pulling user back
   - **Impressions per session**
 
-    - Ad load
+- Ad load
   - **Sessions per user**
 - **CPM/CPC/CPA**
 
-  - **User quality**
+- **User quality**
 
-    - Geo
+- Geo
     - Income
     - Profession
     - Conversion rate from click to purchase
@@ -368,20 +368,20 @@ There are two types of marketplaces—B2C marketplaces, which cater to individua
 
 - **Transactions** = (New traffic + returning customers) \* conversion to purchase
 
-  - **New traffic**
+- **New traffic**
 
-    - Paid ads
+- Paid ads
     - SEO
     - Direct/WOM
     - Referrals (i.e. invites)
     - [Turbo boosts](https://www.lennysnewsletter.com/i/75292796/turbo-boosts)
   - **Returning customers**
 
-    - Quality of product and experience
+- Quality of product and experience
     - Re-engagement (upsell/cross-sell)
   - **Conversion to purchase**
 
-    - Visit to search
+- Visit to search
     - Search to product page
     - Product page to start checkout
     - Start checkout to complete purchase
@@ -389,11 +389,11 @@ There are two types of marketplaces—B2C marketplaces, which cater to individua
 - **AOV**
 - **Take rate**
 
-  - Supply-side commission +
+- Supply-side commission +
   - Demand-side commission +
   - Additional revenue per transaction
 
-    - Subscriptions
+- Subscriptions
     - Financing fees
 
 ### 7. B2B marketplaces
@@ -406,47 +406,47 @@ There are two types of marketplaces—B2C marketplaces, which cater to individua
 
 - **Transactions =** Active customers \* transactions/customer
 
-  - **Active customers** = New activated customers + retained customers
+- **Active customers** = New activated customers + retained customers
 
-    - **New activated customers** = Signups \* conversion from signup to activation
+- **New activated customers** = Signups \* conversion from signup to activation
 
-      - **Signups**
+- **Signups**
 
-        - Inbound
+- Inbound
 
-          - Paid ads
+- Paid ads
           - SEO
           - Direct/WOM
           - Referrals (i.e. invites)
           - [Turbo boosts](https://www.lennysnewsletter.com/i/75292796/turbo-boosts)
         - Outbound
 
-          - Calls
+- Calls
           - Emails
           - DMs
       - **Conversion from signup to activation**
 
-        - Visit to search
+- Visit to search
         - Search to product page
         - Product page to start checkout
         - Start checkout to complete purchase
     - **Retained customers**
 
-      - Conversion of new to retained customers +
+- Conversion of new to retained customers +
       - Resurrection of previously active customers –
       - Churned customers
   - **Transactions/customer**
 
-    - Quality of product and experience
+- Quality of product and experience
     - Re-engagement (upsell/cross-sell)
 - **AOV**
 - **Take rate**
 
-  - Supply-side commission +
+- Supply-side commission +
   - Demand-side commission +
   - Additional revenue per transaction
 
-    - Subscriptions
+- Subscriptions
     - Financing fees
 
 ## 8. DTC/e-commerce equation
@@ -459,21 +459,21 @@ Finally, we have direct-to-consumer (DTC) and e-commerce businesses, which sell 
 
 - **Transactions = Traffic \* conversion rate**
 
-  - **Traffic =** New traffic + returning traffic
+- **Traffic =** New traffic + returning traffic
 
-    - **New traffic**
+- **New traffic**
 
-      - Paid ads
+- Paid ads
       - SEO
       - Direct (e.g. WOM, virality)
       - [Turbo boosts](https://www.lennysnewsletter.com/i/75292796/turbo-boosts)
     - **Returning traffic**
 
-      - Quality of product and experience
+- Quality of product and experience
       - Re-engagement (upsell/cross-sell)
   - **Conversion rate**
 
-    - Visit to search
+- Visit to search
     - Search to product page
     - Product page to start checkout
     - Start checkout to complete purchase

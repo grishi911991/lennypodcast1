@@ -2,7 +2,7 @@
 title: "Building a referrals program"
 date: "2020-03-03"
 type: "newsletter"
-summary: "A deep dive into Building a referrals program, covering WHAT is a referral program, WHY build a referral program, and WHO should invest in a referral program:."
+summary: "An overview of below, you’ll find the WHAT, WHY, WHO, and HOW of referral programs, along with a bunch of pro tips, covering WHAT is a referral program, WHY build a referral program, and WHO should invest in a referral program:."
 tags: ["design", "growth", "leadership", "strategy", "newsletter", "analytics"]
 word_count: 1360
 ---
@@ -41,17 +41,17 @@ At Airbnb, we went through three phases:
 
 1. **It exists!**
 
-   1. Simple incentive: $25 flat-fee travel credit for new guests (both referer and referee), and $75 travel credit for driving new hosts.
+1. Simple incentive: $25 flat-fee travel credit for new guests (both referer and referee), and $75 travel credit for driving new hosts.
    2. Limited discoverability: In the nav and footer
    3. Limited platforms: Just web
 2. **Optimized (on the guest side)**
 
-   1. Increase discoverability: Added many more touchpoints throughout the guest experience, plus added to mobile
+1. Increase discoverability: Added many more touchpoints throughout the guest experience, plus added to mobile
    2. Optimized messaging: Tested and optimized the pitch
    3. Dedicated resources: Fully dedicated a team to this program
 3. **Expanded (to host side)**
 
-   1. Expanded program: Made the host referral pitch a first-class citizen, including its own landing page
+1. Expanded program: Made the host referral pitch a first-class citizen, including its own landing page
    2. Improved incentive: Made it a cash award (vs. travel credit) – flat $100 for referer, $50 for the referee
    3. Increased efficiency: Created a personalized referral amount based on the LTV of supply you are likely to drive
 
@@ -59,11 +59,11 @@ At Airbnb, we went through three phases:
 
 1. **Output metrics**
 
-   1. New listings (that came through a referral)
+1. New listings (that came through a referral)
    2. Bookings (to a listing that came through a referral)
 2. **Input**
 
-   1. Visits to the referral landing page
+1. Visits to the referral landing page
    2. Total invites sent
    3. Invites sent per user
    4. Conversion of an invite to signup

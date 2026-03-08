@@ -3,12 +3,10 @@ title: "What's in your software stack — Product, Design, Analytics, DS, Resear
 subtitle: "Issue 68"
 date: "2021-03-09"
 type: "newsletter"
-summary: "A deep dive into What's in your software stack — Product, Design, Analytics, DS, Research, and more, covering [What’s in your analytics stack?](https://twitter.com/lennysan/status/1331381900343083008), [What’s in your product management stack?](https://twitter.com/lennysan/status/1334535368457166853), and [What’s in yo"
+summary: "An overview of below, you’ll find (non-scientific but illuminating) answers to the following questions:, covering [What’s in your analytics stack?](https://twitter.com/lennysan/status/1331381900343083008), [What’s in your product management stack?](https://twitter.com/lennysan/status/1334535368457166853), and [What’s i"
 tags: ["design", "engineering", "analytics", "career", "leadership", "newsletter"]
-word_count: 1211
+word_count: 1159
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: What software do startups find most essential? What should I check out as I’m building my company?
 

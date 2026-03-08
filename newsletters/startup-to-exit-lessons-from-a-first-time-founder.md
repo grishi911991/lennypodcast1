@@ -3,7 +3,7 @@ title: "Startup to exit: Lessons from a first-time founder"
 subtitle: "Why VC funding is a drug, when building in stealth is a mistake, what to do when you lose conviction, how to approach selling your company, and more"
 date: "2022-11-22"
 type: "newsletter"
-summary: "An examination of Why VC funding is a drug, when building in stealth is a mistake, what to do when you lose conviction, how to approach selling your company, and more, covering 1. Don’t found a startup. Find a problem, 2. VC funding is my drug, and 3. In public we trust."
+summary: "An overview of discussion: What book most helped you become a better product manager, covering 1. Don’t found a startup. Find a problem, 2. VC funding is my drug, and 3. In public we trust."
 tags: ["startups", "design", "strategy", "leadership", "newsletter", "growth"]
 word_count: 5855
 ---

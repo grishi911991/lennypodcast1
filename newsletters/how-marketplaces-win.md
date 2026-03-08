@@ -3,12 +3,10 @@ title: "How marketplaces win"
 subtitle: "Your three paths to marketplace success"
 date: "2021-08-03"
 type: "newsletter"
-summary: "A deep dive into Your three paths to marketplace success, covering Option 1: Convenience, Option 2: Price, and Option 3: Unlocking desirable supply."
+summary: "An overview of > ## Q: I read your post on why marketplaces fail, but I’m curious about the flip side—how do marketplaces win, covering Option 1: Convenience, Option 2: Price, and Option 3: Unlocking desirable supply."
 tags: ["strategy", "newsletter", "design", "leadership", "product-management", "startups"]
-word_count: 1658
+word_count: 1601
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice. On to this week’s question!*
 
 > ## Q: I read your post on [why marketplaces fail](https://www.lennysnewsletter.com/p/why-marketplaces-fail), but I’m curious about the flip side—how do marketplaces *win*? What do new marketplaces need to get right in order to succeed?
 

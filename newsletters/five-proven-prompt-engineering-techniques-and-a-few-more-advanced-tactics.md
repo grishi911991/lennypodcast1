@@ -3,12 +3,10 @@ title: "Five proven prompt engineering techniques (and a few more-advanced tacti
 subtitle: "How to get exactly what you want when working with AI"
 date: "2024-10-29"
 type: "newsletter"
-summary: "A practical guide to get exactly what you want when working with AI, covering My five favorite prompt engineering tactics, Tactic 1: Role-playing, and Tactic 2: Style unbundling."
+summary: "An overview of but most of the time when I try using ChatGPT/Claude/Gemini, I get very meh results, covering My five favorite prompt engineering tactics, Tactic 1: Role-playing, and Tactic 2: Style unbundling."
 tags: ["ai", "engineering", "design", "leadership", "product-management", "career"]
-word_count: 3321
+word_count: 3260
 ---
-
-*👋 Hey, I’m Lenny, and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Favorite Maven courses](https://maven.com/lenny)** | **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Swag](https://lennyswag.com/)***
 
 ### ❤️‍🔥 A quick note on the Lenny and Friends Summit
 
@@ -57,7 +55,7 @@ Role-playing is the technique we already demonstrated, where you instruct the AI
 - **Prompt template:** “You are an expert in [field] known for [key adjective]. Help me [task].”
 - **Example:**
 
-  - **Situation:** You’re preparing for a crucial meeting with the engineering team to discuss a new feature’s technical feasibility.
+- **Situation:** You’re preparing for a crucial meeting with the engineering team to discuss a new feature’s technical feasibility.
   - **Problem:** You’re not confident in your ability to articulate the technical requirements clearly and persuasively.
   - **Prompt:** “You are an *expert software architect* known for bridging the gap between product vision and technical implementation. Help me prepare talking points for a meeting with our engineering team about the technical feasibility of our new AI-powered recommendation engine.”
 - **Try it with ChatGPT:** <https://chatgpt.com/share/67070632-89d8-800d-b153-83c8a743b819>
@@ -71,15 +69,15 @@ Style unbundling involves breaking down the key elements of a particular expert�
 
 - **Prompt templates:**
 
-  - “Describe the key elements of [expert]’s style/skill in bullet points.”
+- “Describe the key elements of [expert]’s style/skill in bullet points.”
   - “Do [task] in the following style: [style].” *Note: The key-element bullet points we get in response to the first prompt go into the second prompt as the style guide.*
 - **Example:**
 
-  - **Situation:** You admire how a competitor’s product manager communicates product updates, but you don’t want to copy their style directly.
+- **Situation:** You admire how a competitor’s product manager communicates product updates, but you don’t want to copy their style directly.
   - **Problem:** You’re struggling to pinpoint what makes their communication effective.
   - **Prompts:**
 
-    - “Describe the key elements of Apple’s product announcement style in bullet points. Focus on how they communicate new features and benefits to users.” *Note: the output of this prompt becomes the bullet points in the second prompt below.*
+- “Describe the key elements of Apple’s product announcement style in bullet points. Focus on how they communicate new features and benefits to users.” *Note: the output of this prompt becomes the bullet points in the second prompt below.*
     - “Write a product announcement for our new project management software feature in the following style:
       *- Simplicity: Clear messaging without technical jargon
       - Storytelling: Narratives highlighting user benefits
@@ -103,7 +101,7 @@ Emotion prompting is a technique that involves adding emotional context or stake
 - **Prompt template:** “Help me [task]. Please make sure [attribute]. This task is very important for my career.”
 - **Example:**
 
-  - **Situation:** You need to write a compelling product roadmap presentation for the executive team.
+- **Situation:** You need to write a compelling product roadmap presentation for the executive team.
   - **Problem:** You’re concerned that your presentation might not convey the urgency and importance of your proposed initiatives.
   - **Prompt:** “Help me draft a product roadmap presentation that will resonate with our executive team. Please make sure it conveys a sense of urgency and highlights the strategic importance of each initiative. *This task is very important for my career.*”
 - **Try it with ChatGPT:** <https://chatgpt.com/share/6707074a-c83c-800d-9654-0aca023fc523>
@@ -118,7 +116,7 @@ Few-shot learning, also known as in-context learning, is a technique where you p
 - **Prompt template:** “Here are some examples of [task]. Generate a [task] for [new context].”
 - **Example:**
 
-  - **Situation:** You need to write user stories for a new feature, but you’re new to the team and unsure of their preferred format.
+- **Situation:** You need to write user stories for a new feature, but you’re new to the team and unsure of their preferred format.
   - **Problem:** You want to ensure that your user stories align with the team’s existing style and structure.
   - **Prompt:** “Here are some examples of user stories from our backlog:
     *- As a user, I want to reset my password so that I can regain access to my account if I forget it.
@@ -135,15 +133,15 @@ Synthetic bootstrap is a practical technique where you use the AI to generate mu
 
 - **Prompt templates:**
 
-  - “Generate ten examples of [examples] for [context]. Here are the inputs: [inputs].”
+- “Generate ten examples of [examples] for [context]. Here are the inputs: [inputs].”
   - “Generate [task] using [examples].”
 - **Example:**
 
-  - **Situation:** You’re creating personas for a new target market, but you lack real user data.
+- **Situation:** You’re creating personas for a new target market, but you lack real user data.
   - **Problem:** You need diverse, realistic personas to guide product development, but you don’t have the resources for extensive user research.
   - **Prompts:**
 
-    - “*Generate ten examples* of user personas for our new fitness tracking app. Here are the inputs:
+- “*Generate ten examples* of user personas for our new fitness tracking app. Here are the inputs:
       - Name and age
       - Occupation
       - Fitness goal
@@ -169,7 +167,7 @@ The chain-of-thought technique encourages the AI to break down complex problems 
 - **Prompt template:** “Think this through step-by-step: [describe problem].”
 - **Example:**
 
-  - **Situation:** You’re trying to decide whether to prioritize feature A or feature B for the next sprint.
+- **Situation:** You’re trying to decide whether to prioritize feature A or feature B for the next sprint.
   - **Problem:** The decision is complex, involving multiple factors such as development time, user impact, and strategic alignment.
   - **Prompt:** “*Think this through step-by-step*: We need to decide whether to prioritize feature A (advanced reporting) or feature B (integration with a popular third-party tool) for our next sprint. Consider development time, potential user impact, strategic alignment with our product roadmap, and revenue potential for each feature.”
 - **Try it with ChatGPT:** <https://chatgpt.com/share/6707083b-0b40-800d-8fc0-b2e1f0d4188f>
@@ -184,7 +182,7 @@ RAG is a technique that involves providing the AI with relevant contextual infor
 - **Prompt template:** “Based on [relevant document(s)], answer this question: [question].”
 - **Example:**
 
-  - **Situation:** You’re drafting a competitive-analysis report, but you’re not sure you have the most up-to-date information on the market.
+- **Situation:** You’re drafting a competitive-analysis report, but you’re not sure you have the most up-to-date information on the market.
   - **Problem:** You need to ensure that your analysis is based on current market conditions and competitor offerings.
   - **Prompt:** “Based on Seeking Alpha’s Tesla report, answer this question: How does Tesla’s performance compare with competitors like BYD?” ([source](https://seekingalpha.com/article/4666977-tesla-stock-q4-earnings-results-still-long-term-buy))
 - **Try it with ChatGPT:** <https://chatgpt.com/share/6707087a-32c8-800d-89d4-ac3fd691adb1>
@@ -200,15 +198,15 @@ Human feedback is expensive and slow, so it’s common practice among AI practit
 
 - **Prompt templates:**
 
-  - “Generate [task].”
+- “Generate [task].”
   - “Please rate the output on a scale of 1 to 5 based on [criteria]: [output of task]. For each rating, provide a brief explanation of the score.”
 - **Example:**
 
-  - **Situation:** You’ve written several versions of a product description for your landing page.
+- **Situation:** You’ve written several versions of a product description for your landing page.
   - **Problem:** You’re not sure which version will be most effective in conveying the product’s value to potential customers.
   - **Prompts:**
 
-    - “Generate five diverse product descriptions for a pair of shoes that fits any foot size.”
+- “Generate five diverse product descriptions for a pair of shoes that fits any foot size.”
     - “Please rate each of the product descriptions on a scale of 1 to 5 based on clarity, persuasiveness, and how well it conveys the product’s unique value proposition. For each rating, provide a brief explanation of the score.”
 - **Try it with ChatGPT:** <https://chatgpt.com/share/670708d3-1c54-800d-b638-8e9a1c3e89ae>
 - **Source**: <https://arxiv.org/abs/2306.05685>

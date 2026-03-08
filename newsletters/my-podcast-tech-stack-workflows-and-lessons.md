@@ -3,7 +3,7 @@ title: "My podcast tech stack, workflows, and lessons"
 subtitle: "Celebrating 10 million downloads 🎉"
 date: "2024-03-12"
 type: "newsletter"
-summary: "A deep dive into My podcast tech stack, workflows, and lessons, covering My podcasting lessons so far, 1. Become 100 people’s favorite podcast, and 2. Your audio is your product—make it A+."
+summary: "An overview of in today’s post, I share my podcasting lessons (so far), along with my tech stack, workflows, things I wish I’d known when I started, and advice to anyone thinking about starting a podcast, covering My podcasting lessons so far, 1. Become 100 people’s favorite podcast, and 2. Your audio is your product—m"
 tags: ["career", "design", "newsletter", "podcast", "product-management", "go-to-market"]
 word_count: 4643
 ---
@@ -75,7 +75,7 @@ But when it comes to interviewing, I’ve picked up a few tips (and have *so* mu
 3. **Look for “dropped facts.**” I learned this trick from [a book on interviewing](https://www.amazon.com/Stop-Asking-Questions-High-Impact-Entrepreneurs-ebook/dp/B09HRJ4SMX/ref=tmm_kin_swatch_0?qid=1667606471&sr=1-3). Guests sometimes mention something offhand that sounds interesting but then quickly move on for one reason or another (e.g. they don’t want to go off track, they don’t want to keep talking endlessly, they don’t want to sound egotistical). Come back to this “dropped fact” and see if there’s more *there* there. Often, the guest very much wants to talk about it.
 4. **Prepare.** Come into the conversation with a good sense of where the gold is going to be. I spend one to two hours preparing for each guest (more if they’re famous/fancy). I read all of their public posts and social media, listen to past interviews, and explore their LinkedIn. I also ask the guest a set of questions before the interview to help me uncover the juiciest bits to probe. Here are the questions I send every guest beforehand:
 
-   1. Are there 2-3 topics you’d especially love to talk about?
+1. Are there 2-3 topics you’d especially love to talk about?
    2. Are there any frameworks, methods, or processes you’ve found to be especially useful in your work that others may find useful, too?
    3. Is there anything you have a contrarian opinion about that would be fun to share?
    4. Any super-fun, surprising, or wild stories from your career, or life?

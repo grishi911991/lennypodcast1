@@ -3,12 +3,10 @@ title: "New data on the product job market"
 subtitle: "Who’s hiring, what roles are growing, the one role that’s disappearing, and more surprising insights"
 date: "2024-07-23"
 type: "newsletter"
-summary: "A deep dive into Who’s hiring, what roles are growing, the one role that’s disappearing, and more surprising insights, covering ✨ Photos from recent reader meetups, 2. Product management is doing fine, and 3. User research is resurgent."
+summary: "An overview of is the market particularly rough for your role right now or is it just you, covering ✨ Photos from recent reader meetups, 2. Product management is doing fine, and 3. User research is resurgent."
 tags: ["growth", "leadership", "strategy", "design", "b2b", "product-management"]
-word_count: 1810
+word_count: 1750
 ---
-
-*👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Find your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/) | [Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)***
 
 ### ✨ Photos from recent reader meetups
 
@@ -115,7 +113,7 @@ I hope you found this deep dive into the data as illuminating as I did. I plan t
 3. **Design:** Product Designer, UX Designer, Senior Designer, Lead Product Designer
 4. **Growth:** Head of Growth, Chief Growth Officer, Growth Manager, Director of Growth, Growth, Growth Marketer, Growth Lead, Growth Specialist,
 
-   VP of Growth
+VP of Growth
 5. **User research:** UX Researcher, User Experience Researcher, Senior UX Researcher, User Researcher, Lead UX Researcher, Senior UX Researcher, UX Research Lead
 6. **Data science:** Data Analyst, Data Scientist, Senior Data Scientist, Lead Data Scientist, Business Data Analyst, Data Science Manager, Principal Data Scientist, Junior Data Analyst, Data Scientist II
 7. **Sales:** Account Executive, Sales Associate, Sales Manager, Sales Representative, Sales Development Representative, Senior Account Executive, Regional Sales Manager, Sales Consultant, Enterprise Account Executive

@@ -3,7 +3,7 @@ title: "Taking the week off (and thank you!)"
 subtitle: "Happy holidays, happy new year, and back next year (a.k.a. next week)!"
 date: "2023-12-26"
 type: "newsletter"
-summary: "A deep dive into Happy holidays, happy new year, and back next year (a.k.a. next week)!, covering practical product lessons, engineering tradeoffs, and operator lessons."
+summary: "An overview of in the spirit of the holiday season, I want to say thank you, covering practical product lessons, engineering tradeoffs, and operator lessons."
 tags: ["newsletter", "engineering", "podcast"]
 word_count: 284
 ---
@@ -32,7 +32,7 @@ A post shared by [@michellerial](https://instagram.com/michellerial)
 
 3. **Here are, in my opinion, the most underrated podcast episodes this year:**
 
-   1. [How to get press | Jason Feifer (editor in chief of Entrepreneur magazine)](https://www.youtube.com/watch?v=LZLdoAq3R7Y)
+1. [How to get press | Jason Feifer (editor in chief of Entrepreneur magazine)](https://www.youtube.com/watch?v=LZLdoAq3R7Y)
    2. [How to tell better stories | Matthew Dicks (Storyworthy)](https://youtu.be/J4wguyJZI6A?si=AuTXzWQn349WDdGF)
    3. [How to drive word of mouth | Nilan Peiris (CPO of Wise)](https://youtu.be/xZifSLGOrrw?si=nfwGZWsdcB9XYXdm)
 

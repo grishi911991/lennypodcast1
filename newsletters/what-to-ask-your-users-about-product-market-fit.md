@@ -2,12 +2,10 @@
 title: "What to ask your users about Product-Market Fit"
 date: "2020-06-02"
 type: "newsletter"
-summary: "An overview of What to ask your users about Product-Market Fit, covering Inspiration for the week ahead 🧠, strategic decision-making, and product design."
+summary: "An overview of he generously agreed to share his wisdom on this topic, which you’ll find below, covering Inspiration for the week ahead 🧠, strategic decision-making, and product design."
 tags: ["strategy", "design", "growth", "newsletter", "startups", "b2c"]
-word_count: 1594
+word_count: 1542
 ---
-
-*Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice**.***
 
 > ## **Q: I'm struggling to know whether my product has Product-Market Fit. When I talk to my users, do you have any advice on what questions I should ask them to help me know if I’m on the right track?**
 
@@ -27,13 +25,13 @@ Product-market fit happens only when a set of underlying assumptions end up bein
 
 1. **How would you feel if you could no longer use this product: Very Disappointed, Somewhat Disappointed, Not Disappointed?**
 
-   *You may have already done some Googling and stumbled upon this question credited to [Sean Ellis](https://blog.growthhackers.com/using-product-market-fit-to-drive-sustainable-growth-58e9124ee8db), and recently popularized by [Rahul Vohra](https://firstround.com/review/how-superhuman-built-an-engine-to-find-product-market-fit/). Ellis claims 40% of users answering “very disappointed” is the critical threshold for his question. This directionally makes sense to me.*
+*You may have already done some Googling and stumbled upon this question credited to [Sean Ellis](https://blog.growthhackers.com/using-product-market-fit-to-drive-sustainable-growth-58e9124ee8db), and recently popularized by [Rahul Vohra](https://firstround.com/review/how-superhuman-built-an-engine-to-find-product-market-fit/). Ellis claims 40% of users answering “very disappointed” is the critical threshold for his question. This directionally makes sense to me.*
 2. **Compared to other ways you do X [where X is some essential function of your product], using this product to do X is generally: Much Better, Somewhat Better, Neither better nor worse, Somewhat Worse, Much Worse?**
 
-   *What you’ll want to see are non-trivial skews in a positive direction towards your product — even if they’re not majorities.*
+*What you’ll want to see are non-trivial skews in a positive direction towards your product — even if they’re not majorities.*
 3. **The last time you did X, what product or tool did you use to do it, and why? [Leave this one open ended]**
 
-   *This third question is useful because it's behavioral. It will give you a rough signal of whether or not your product is actually being used at the times you think it should be— something your logs can't see. You’ll want to look for evidence that could suggest people are choosing an alternative to do the job you want your product to do for them. For example, if this question had revealed a plurality of early Airbnb guests saying that they had booked their last vacation on VRBO because they thought it offered more choices for non-urban travel destinations, I’d have told the co-founders that they had a problem on their hands.*
+*This third question is useful because it's behavioral. It will give you a rough signal of whether or not your product is actually being used at the times you think it should be— something your logs can't see. You’ll want to look for evidence that could suggest people are choosing an alternative to do the job you want your product to do for them. For example, if this question had revealed a plurality of early Airbnb guests saying that they had booked their last vacation on VRBO because they thought it offered more choices for non-urban travel destinations, I’d have told the co-founders that they had a problem on their hands.*
 
 Ellis' question is a measure of user affection for your product, the second question is a measure of relative utility, and like I said the third is behavioral. **While product-market fit looks different for every product, it’s hard to imagine a scenario where you’ll attain PMF if people don’t feel some degree of affection for your product, don’t find it useful, and don’t use it 😉**
 
@@ -45,10 +43,10 @@ Ask questions along the lines of:
 
 1. **Walk me through the last time you did X [where X is some essential function of your product]. For each key decision you made along the way, tell me a bit about why you made those decisions.**
 
-   *You’ll notice this question doesn’t even refer to your product at all – ask it to understand how people typically go about the key task your product is meant to enable. Then ask the following questions to see how well-suited your product is to replacing or improving that work.*
+*You’ll notice this question doesn’t even refer to your product at all – ask it to understand how people typically go about the key task your product is meant to enable. Then ask the following questions to see how well-suited your product is to replacing or improving that work.*
 2. **What are the different products you use to do X? What are the best and worst parts of using those products? The last time you did X using this product, why did you use it instead of something else?**
 
-   *Again, where X is some essential function of your product.*
+*Again, where X is some essential function of your product.*
 3. **Why did you try this product in the first place? What were you hoping it would do for you? How well has it delivered on that hope?**
 
 You’ll want to keep an ear out for two things that may signal product-market fit: **a recognition of explicit, superior value relative to competitors or alternatives, and genuine enthusiasm.** There should be clear, qualitative daylight between the ways that people talk about using your product and the ways they use alternatives, and people should have no trouble articulating detailed specifics of why your product is preferable.
@@ -59,10 +57,10 @@ You’ll want to keep an ear out for two things that may signal product-market f
 
 1. **NPS (Net Promoter Score), or "How likely are you to recommend this product to a friend?**
 
-   *While touted as a panacea by what a former Airbnb colleague calls "the NPS Industrial Complex," both the underlying science and the practical utility of this question are debatable at best.*
+*While touted as a panacea by what a former Airbnb colleague calls "the NPS Industrial Complex," both the underlying science and the practical utility of this question are debatable at best.*
 2. **What people want, so that you can go blindly build it**
 
-   *This is why you'll rarely hear user researchers wasting energy debating the tired old tropes about how Henry Ford or Steve Jobs would never listen to research: it's just blatantly, obviously true that people sometimes don't know what they want until they see it. Asking people what they want isn't research.*
+*This is why you'll rarely hear user researchers wasting energy debating the tired old tropes about how Henry Ford or Steve Jobs would never listen to research: it's just blatantly, obviously true that people sometimes don't know what they want until they see it. Asking people what they want isn't research.*
 
 So, as I said at the outset, there are many questions you can ask...but there's no magic single question that’ll tell you everything you want to know. Using multiple approaches and triangulating between them is your best bet.
 

@@ -3,12 +3,10 @@ title: "Prioritizing at startups"
 subtitle: "A guide for prioritizing at an early-stage B2B startup"
 date: "2022-01-04"
 type: "newsletter"
-summary: "A deep dive into A guide for prioritizing at an early-stage B2B startup, covering Most common prioritizing pitfalls at early-stage startups:, How to prioritize at a pre-PMF startup, and How do you make 10 customers very happy?."
+summary: "An overview of > ## Q: I find most of the prioritization frameworks are for larger companies with an established set of features, covering Most common prioritizing pitfalls at early-stage startups:, How to prioritize at a pre-PMF startup, and How do you make 10 customers very happy?."
 tags: ["design", "startups", "newsletter", "b2b", "product-management", "strategy"]
-word_count: 2441
+word_count: 2398
 ---
-
-*Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: I find most of the prioritization frameworks are for larger companies with an established set of features. Apart from user feedback, research, and my gut, I’d love to understand if there is a framework you’ve seen work at early-stage companies trying to hit product-market fit. For context, I’m a first-time founder building in the B2B space.
 
@@ -85,7 +83,7 @@ You’ll never find a magical prioritization framework that tells you exactly wh
 
 1. **Increase the value of your product (~80% of your time):** Put most of your resources into reducing your users’ pain, saving them time, and helping them do better work. Look for:
 
-   - **Blockers:** What’s keeping your users from quickly accomplishing the task they want to accomplish?
+- **Blockers:** What’s keeping your users from quickly accomplishing the task they want to accomplish?
    - **Retentive features:** What features would keep the largest number of people using your product longer? Retention is the ultimate sign of happiness. When people churn, use the opportunity to identify what’s missing. What one feature would directly lead to the *most* customers sticking around?
    - **Acquisition features**: Similarly, what one feature would directly lead to the most *new* customers? Specifically, what’s getting in the way of the most potential customers (1) being able to use your product and (2) wanting to use your product?
    - **Differentiators:** Double down on what makes your product different from alternatives. You often win not by being better but by being different.

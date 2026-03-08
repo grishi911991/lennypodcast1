@@ -3,12 +3,10 @@ title: "Your startup idea probably isn’t venture-scale"
 subtitle: "And that’s OK"
 date: "2023-05-16"
 type: "newsletter"
-summary: "A deep dive into Your startup idea probably isn’t venture-scale, covering Making something people want is not enough, How to tell if your idea is venture-scale, and Alternatives to the venture route."
+summary: "An overview of > ## Q: I’m told my idea isn’t “venture-scale.” What does that mean, covering Making something people want is not enough, How to tell if your idea is venture-scale, and Alternatives to the venture route."
 tags: ["startups", "design", "strategy", "pricing", "growth", "leadership"]
-word_count: 2621
+word_count: 2592
 ---
-
-*👋 Hey, I*’*m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 > ## Q: I’m told my idea isn’t “venture-scale.” What does that mean?
 

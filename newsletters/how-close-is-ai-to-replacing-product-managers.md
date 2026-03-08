@@ -3,7 +3,7 @@ title: "How close is AI to replacing product managers?"
 subtitle: "Closer than you think"
 date: "2024-07-09"
 type: "newsletter"
-summary: "A deep dive into How close is AI to replacing product managers?, covering Sourcing hard tasks, Our method for testing AI performance, and Finding training and evaluation data."
+summary: "An overview of general management, functional, and hybrid models: Which org design works best for top companies, covering Sourcing hard tasks, Our method for testing AI performance, and Finding training and evaluation data."
 tags: ["ai", "strategy", "product-management", "newsletter", "design", "career"]
 word_count: 6840
 ---
@@ -214,7 +214,7 @@ Lenny [once defined](https://www.lennysnewsletter.com/p/what-is-product-manageme
 
 1. **Shape the product**
 
-   1. Developing a product strategy and vision
+1. Developing a product strategy and vision
    2. Setting goals
    3. Creating specs
    4. Discovery
@@ -222,14 +222,14 @@ Lenny [once defined](https://www.lennysnewsletter.com/p/what-is-product-manageme
    6. Giving product/design feedback
 2. **Ship the product**
 
-   1. Quality assurance
+1. Quality assurance
    2. Fighting for budget/resources
    3. Unblocking blockers
    4. GTM
    5. Adjusting resources/priorities when things come up
 3. **Sync the people**
 
-   1. Running meetings
+1. Running meetings
    2. Communicating important information up and down the ladder
    3. Aligning stakeholders
    4. Aligning your team
@@ -251,7 +251,7 @@ There are plenty of prompt engineering techniques and tactics to employ to get b
 2. Copy and paste the task into ChatGPT (it helps to convert to [markdown](https://word2md.com/) first)
 3. Prompting ChatGPT:
 
-   1. *“Make up a version of this but for a fake product, using the exact same structure.”*
+1. *“Make up a version of this but for a fake product, using the exact same structure.”*
    2. *“Make it sound more authentic,” to avoid AI speak.*
    3. *“Write brief instructions for someone who hasn’t seen this example to replicate its structure and style. Do not number your instructions. Only return the instructions.”*
 4. Add the instructions and the example plus a role (“As a product manager…”) to create the prompt template

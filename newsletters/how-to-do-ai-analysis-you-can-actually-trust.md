@@ -3,7 +3,7 @@ title: "How to do AI analysis you can actually trust"
 subtitle: "Four prompting techniques to prevent AI’s most common mistakes"
 date: "2026-02-17"
 type: "newsletter"
-summary: "A deep dive into Four prompting techniques to prevent AI’s most common mistakes, covering Why AI struggles with customer research data, What each LLM is best used for, and Failure mode #1: Invented evidence."
+summary: "An overview of the problem with AI is that the output always looks confident—even when it’s full of lies: made-up quotes, false insights, and completely wrong conclusions, covering Why AI struggles with customer research data, What each LLM is best used for, and Failure mode #1: Invented evidence."
 tags: ["ai", "career", "design", "leadership", "b2b", "engineering"]
 word_count: 5662
 ---

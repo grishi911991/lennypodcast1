@@ -3,12 +3,10 @@ title: "When and how to run a billboard campaign"
 subtitle: "Is $20K for a spot on Highway 101 worth it?"
 date: "2024-06-18"
 type: "newsletter"
-summary: "A deep dive into Is $20K for a spot on Highway 101 worth it?, covering Right places, Right placements, and Right time."
+summary: "An overview of so when I came across Reed McGinley-Stempel (CEO and founder of Stytch) sharing his experience of running billboards for his startup, I immediately pinged him to see if he’d be up for expanding on his lessons, covering Right places, Right placements, and Right time."
 tags: ["b2b", "startups", "strategy", "b2c", "growth", "newsletter"]
-word_count: 3945
+word_count: 3881
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***
 
 When I see billboard ads as I drive around the Bay Area, I often wonder about the ROI behind these investments. As someone who’s always worked on product-oriented growth, I’ve never had a chance to understand the logic behind advertising out in the real world, and what kind of impact startups see from these levers. So when I came across [Reed McGinley-Stempel](https://www.linkedin.com/in/reed-mcginley-stempel-17362245/) (CEO and founder of [Stytch](https://stytch.com/)) [sharing his experience](https://www.linkedin.com/posts/reed-mcginley-stempel-17362245_are-billboard-campaigns-worth-it-we-run-activity-7193326973123715073-0TPu/) of running billboards for his startup, I immediately pinged him to see if he’d be up for expanding on his lessons.
 

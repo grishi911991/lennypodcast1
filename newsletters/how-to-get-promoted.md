@@ -3,12 +3,10 @@ title: "How to get promoted"
 subtitle: "7 concrete actions you can take to increase your odds"
 date: "2022-02-01"
 type: "newsletter"
-summary: "A deep dive into 7 concrete actions you can take to increase your odds, covering 1. Deliver more impact, 2. Take on more scope, and 3. Demonstrate that you’ve addressed a gap."
+summary: "An overview of what advice do you have for getting promoted, covering 1. Deliver more impact, 2. Take on more scope, and 3. Demonstrate that you’ve addressed a gap."
 tags: ["leadership", "career", "product-management", "design", "newsletter", "strategy"]
-word_count: 2138
+word_count: 2088
 ---
-
-*👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice 🤜 🤛*
 
 > ## Q: I’ve been stuck at the same level for a few years now. What advice do you have for getting promoted?
 

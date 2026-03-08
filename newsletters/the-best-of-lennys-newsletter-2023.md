@@ -3,7 +3,7 @@ title: "The Best of Lenny’s Newsletter 2023"
 subtitle: "The single best way to discover my all-time best stuff across both the newsletter and podcast"
 date: "2023-12-12"
 type: "newsletter"
-summary: "A deep dive into The single best way to discover my all-time best stuff across both the newsletter and podcast, covering 🎖️ The Best of Lenny’s Newsletter, 1. I want to hone my product skills, and 2. I want to grow my product."
+summary: "An overview of welcome to this month’s ✨ free edition✨ of Lenny’s Newsletter, covering 🎖️ The Best of Lenny’s Newsletter, 1. I want to hone my product skills, and 2. I want to grow my product."
 tags: ["newsletter", "design", "growth", "strategy", "product-management", "career"]
 word_count: 2479
 ---
@@ -42,7 +42,7 @@ My mind is endlessly boggled by how far this newsletter and community have come,
 
 1. **Fundamentals**
 
-   1. [Mission → Vision → Strategy → Goals → Roadmap → Task](https://www.lennysnewsletter.com/p/mission-vision-strategy-goals-roadmap) 🎖️
+1. [Mission → Vision → Strategy → Goals → Roadmap → Task](https://www.lennysnewsletter.com/p/mission-vision-strategy-goals-roadmap) 🎖️
    2. [How to develop product sense](https://www.lennysnewsletter.com/p/product-sense)
    3. [How to get better at product strategy](https://www.lennysnewsletter.com/p/getting-better-at-product-strategy) (plus [this](https://www.lennyspodcast.com/mastering-product-strategy-and-growing-as-a-pm-maggie-crowley-toast-drift-tripadvisor/) and [this](https://www.lennyspodcast.com/building-your-product-strategy-stack-ravi-mehta-tinder-facebook-tripadvisor-outpace/) podcast episode)
    4. [How to get better at influence](https://www.lennysnewsletter.com/p/how-to-get-better-at-influence)
@@ -51,7 +51,7 @@ My mind is endlessly boggled by how far this newsletter and community have come,
    7. [Building beautiful products with Stripe’s Head of Design Katie Dill](https://www.lennyspodcast.com/building-beautiful-products-with-stripes-head-of-design-katie-dill-stripe-airbnb-lyft/)
 2. **Frameworks and templates**
 
-   1. [My favorite product management templates](https://www.lennysnewsletter.com/p/my-favorite-templates-issue-37) 🎖️
+1. [My favorite product management templates](https://www.lennysnewsletter.com/p/my-favorite-templates-issue-37) 🎖️
    2. [The ultimate guide to JTBD | Bob Moesta (co-creator of the framework)](https://www.lennyspodcast.com/the-ultimate-guide-to-jtbd-bob-moesta-co-creator-of-the-framework/)
    3. [The ultimate guide to OKRs | Christina Wodtke (Stanford)](https://www.lennyspodcast.com/the-ultimate-guide-to-okrs-christina-wodtke-stanford/)
    4. [Build better products with continuous product discovery | Teresa Torres](https://www.lennyspodcast.com/teresa-torres-on-how-to-interview-customers-automating-continuous-discovery-the-opportunity-solution-tree-framework-making-the-case-for-user-research-common-interviewing-mistakes-and-much-more/)
@@ -60,61 +60,61 @@ My mind is endlessly boggled by how far this newsletter and community have come,
 
 1. **Growth strategy**
 
-   1. [The Racecar Growth Framework](https://www.lennysnewsletter.com/p/the-racecar-growth-frameworkexpanded)
+1. [The Racecar Growth Framework](https://www.lennysnewsletter.com/p/the-racecar-growth-frameworkexpanded)
    2. [Choosing your north-star metric](https://future.a16z.com/north-star-metrics/) 🎖️
    3. [Winning at SEO](https://www.lennysnewsletter.com/p/crafting-an-seo-strategy-issue-34) (plus [podcast](https://www.lennyspodcast.com/videos/the-ultimate-guide-to-seo-ethan-smith-graphite/)) 🎖️
    4. [Winning at content-driven growth](https://www.lennysnewsletter.com/p/content-driven-growth-strategy)
    5. [Picking a wedge](https://www.lennysnewsletter.com/p/wedge)
 2. **Come up with growth ideas**
 
-   1. [Growth ideas](https://www.lennysnewsletter.com/p/growth-ideas)
+1. [Growth ideas](https://www.lennysnewsletter.com/p/growth-ideas)
    2. [Generating buzz](https://www.lennysnewsletter.com/p/creating-buzz-at-launch-preview)
 3. **Optimize funnels**
 
-   1. [Improving retention](https://www.lennysnewsletter.com/p/how-to-increase-your-products-retention)
+1. [Improving retention](https://www.lennysnewsletter.com/p/how-to-increase-your-products-retention)
    2. [Improving conversion](https://www.lennysnewsletter.com/p/this-week-21-strategy-and-tactics)
    3. [Increasing virality](https://www.lennysnewsletter.com/p/increasing-virality)
    4. [Building a referrals program](https://www.lennysnewsletter.com/p/this-week-16-building-a-referrals)
 4. **Marketing**
 
-   1. [Crafting your positioning](https://www.lennysnewsletter.com/p/positioning) (plus [podcast](https://www.lennysnewsletter.com/p/april-dunford-on-product-positioning#details))
+1. [Crafting your positioning](https://www.lennysnewsletter.com/p/positioning) (plus [podcast](https://www.lennysnewsletter.com/p/april-dunford-on-product-positioning#details))
    2. [How to get press](https://www.lennyspodcast.com/how-to-get-press-for-your-product-jason-feifer-editor-in-chief-of-entrepreneur-magazine/https://www.lennyspodcast.com/how-to-get-press-for-your-product-jason-feifer-editor-in-chief-of-entrepreneur-magazine/https://www.lennyspodcast.com/how-to-get-press-for-your-product-jason-feifer-editor-in-chief-of-entrepreneur-magazine/)
    3. [How today’s top consumer brands measure marketing’s impact](https://www.lennysnewsletter.com/p/how-todays-top-consumer-brands-measure)
 5. **B2B growth**
 
-   1. [GTM motions of 30 B2B SaaS companies](https://www.lennysnewsletter.com/p/gtm-motions)
+1. [GTM motions of 30 B2B SaaS companies](https://www.lennysnewsletter.com/p/gtm-motions)
    2. [Five steps to starting your product-led growth motion](https://www.lennysnewsletter.com/p/five-steps-to-starting-your-plg-motion) (plus [podcast](https://www.lennyspodcast.com/the-ultimate-guide-to-adding-a-plg-motion-hila-qu-reforge-gitlab/))
    3. [The ultimate guide to product-led sales | Elena Verna](https://www.lennyspodcast.com/the-ultimate-guide-to-product-led-sales-elena-verna/)
    4. [B2B growth with Elena Verna (Amplitude, Miro, SurveyMonkey)](https://www.lennysnewsletter.com/p/elena-verna-on-why-every-company#details)
 6. **B2C growth**
 
-   1. [How the biggest consumer apps got their first 1,000 users](https://www.lennysnewsletter.com/p/consumer-business-find-first-users) 🎖️
+1. [How the biggest consumer apps got their first 1,000 users](https://www.lennysnewsletter.com/p/consumer-business-find-first-users) 🎖️
    2. [Virality is a myth (mostly)](https://www.lennysnewsletter.com/p/virality-is-a-myth-mostly)
    3. [Growth inflections](https://www.lennysnewsletter.com/p/growth-inflections)
 7. **Marketplace growth**
 
-   1. [Developing a growth model and marketplace growth strategy, with Dan Hockenmaier (Faire, Thumbtack, Reforge)](https://www.lennysnewsletter.com/p/developing-a-growth-model-marketplace#details)
+1. [Developing a growth model and marketplace growth strategy, with Dan Hockenmaier (Faire, Thumbtack, Reforge)](https://www.lennysnewsletter.com/p/developing-a-growth-model-marketplace#details)
    2. [Marketplace lessons from Uber, Airbnb, Bumble, and more | Ramesh Johari (Stanford professor, startup advisor)](https://www.lennyspodcast.com/marketplace-lessons-from-uber-airbnb-bumble-and-more-ramesh-johari-stanford-professor-startup/)
 
 ### 3. Help me kickstart and scale my startup
 
 1. **Guides**
 
-   1. [How to kickstart and scale a B2B business](https://www.lennysnewsletter.com/p/how-the-most-successful-b2b-startups) (7-part series) 🎖️
+1. [How to kickstart and scale a B2B business](https://www.lennysnewsletter.com/p/how-the-most-successful-b2b-startups) (7-part series) 🎖️
    2. [How to kickstart and scale a B2C business](https://www.lennysnewsletter.com/p/kickstarting-and-scaling-a-consumer) (6-part series) 🎖️
    3. [How to kickstart and scale a marketplace business](https://www.lennysnewsletter.com/p/how-to-kickstart-and-scale-a-marketplace) (8-part series)
    4. [A guide for finding product-market fit in B2B](https://www.lennysnewsletter.com/p/finding-product-market-fit) 🎖️
    5. [A guide for finding product-market fit in B2C](https://www.lennysnewsletter.com/i/48314350/how-do-i-know-if-i-have-product-market-fit)
 2. **Improve your execution**
 
-   1. [Increasing team velocity](https://www.lennysnewsletter.com/p/increasing-velocity-issue-61)
+1. [Increasing team velocity](https://www.lennysnewsletter.com/p/increasing-velocity-issue-61)
    2. [The secret to a great planning process](https://review.firstround.com/the-secret-to-a-great-planning-process-lessons-from-airbnb-and-eventbrite)
    3. [Lessons from working with 600+ YC startups | Gustaf Alströmer (Y Combinator, Airbnb)](https://www.lennyspodcast.com/lessons-from-working-with-600-yc-startups-gustaf-alstromer-y-combinator-airbnb/) 🎖️
    4. [The ultimate guide to A/B testing | Ronny Kohavi (Airbnb, Microsoft, Amazon)](https://www.lennyspodcast.com/the-ultimate-guide-to-ab-testing-ronny-kohavi-airbnb-microsoft-amazon/)🎖️
    5. [Reflections on a movement | Eric Ries (creator of the Lean Startup methodology)](https://www.lennyspodcast.com/reflections-on-a-movement-eric-ries-creator-of-the-lean-startup-methodology/)
 3. **Fundraising**
 
-   1. [Your startup idea probably isn’t venture-scale](https://www.lennysnewsletter.com/p/your-startup-idea-probably-isnt-venture)
+1. [Your startup idea probably isn’t venture-scale](https://www.lennysnewsletter.com/p/your-startup-idea-probably-isnt-venture)
    2. [How to activate your investor network](https://www.lennysnewsletter.com/p/how-to-activate-your-investor-network)
    3. [A fundraising playbook](https://www.lennysnewsletter.com/p/a-playbook-for-fundraising)
 
@@ -129,25 +129,25 @@ My mind is endlessly boggled by how far this newsletter and community have come,
 
 1. **Fundamentals**
 
-   1. [14 habits of highly effective product managers](https://www.lennysnewsletter.com/p/14-habits-of-highly-effective-product)
+1. [14 habits of highly effective product managers](https://www.lennysnewsletter.com/p/14-habits-of-highly-effective-product)
    2. [How to know if you’re doing a good job as a product manager](https://www.lennysnewsletter.com/p/doing-a-good-job-product-manager)
    3. [What is product management](https://www.lennysnewsletter.com/p/what-is-product-management)
    4. [How to get into product management (and thrive)](https://www.lennysnewsletter.com/p/how-to-get-into-product-management)
    5. [Should I become a product manager?](https://www.lennysnewsletter.com/p/become-a-product-manager)
 2. **Inspiration**
 
-   1. [The nature of product with Marty Cagan](https://www.lennysnewsletter.com/p/the-nature-of-product-marty-cagan#details) 🎖️
+1. [The nature of product with Marty Cagan](https://www.lennysnewsletter.com/p/the-nature-of-product-marty-cagan#details) 🎖️
    2. [The art of product management with Shreyas Doshi](https://www.lennysnewsletter.com/p/episode-3-shreyas-doshi#details) 🎖️
    3. [Building a long and meaningful career | Nikhyl Singhal (Meta, Google)](https://www.lennyspodcast.com/building-a-long-and-meaningful-career-nikhyl-singhal-meta-google/) 🎖️
    4. [Building a meaningful career | Jason Shah (Airbnb, Amazon, Microsoft, Alchemy)](https://www.lennysnewsletter.com/p/building-a-meaningful-career-jason)
 3. **What’s changing in product management**
 
-   1. [How to use ChatGPT in your PM work](https://www.lennysnewsletter.com/p/how-to-use-chatgpt-in-your-pm-work) 🎖️
+1. [How to use ChatGPT in your PM work](https://www.lennysnewsletter.com/p/how-to-use-chatgpt-in-your-pm-work) 🎖️
    2. [AI and product management | Marily Nika (Meta, Google)](https://www.lennyspodcast.com/ai-and-product-management-marily-nika-meta-google/) 🎖️
    3. [The ultimate guide to product operations | Melissa Perri and Denise Tilles](https://www.lennyspodcast.com/the-ultimate-guide-to-product-operations-melissa-perri-and-denise-tilles/)
 4. **Getting promoted**
 
-   1. [The Magic Loop: A framework for rapid career growth](https://www.lennysnewsletter.com/p/the-magic-loop) 🎖️
+1. [The Magic Loop: A framework for rapid career growth](https://www.lennysnewsletter.com/p/the-magic-loop) 🎖️
    2. [Managing up](https://www.lennysnewsletter.com/p/managing-up)
    3. [Becoming a senior product manager](https://www.lennysnewsletter.com/p/senior-product-manager)
    4. [Product management career ladders](https://www.lennysnewsletter.com/p/jobs-of-product-manager)
@@ -162,7 +162,7 @@ My mind is endlessly boggled by how far this newsletter and community have come,
 2. [How Duolingo reignited user growth](https://www.lennysnewsletter.com/p/how-duolingo-reignited-user-growth) 🎖️ ←*Most popular post of all time*
 3. **How they build product**
 
-   1. [How Linear builds product](https://www.lennysnewsletter.com/p/how-linear-builds-product) (plus [podcast](https://www.lennyspodcast.com/inside-linear-building-with-taste-craft-and-focus-karri-saarinen-co-founder-designer-ceo/)) 🎖️
+1. [How Linear builds product](https://www.lennysnewsletter.com/p/how-linear-builds-product) (plus [podcast](https://www.lennyspodcast.com/inside-linear-building-with-taste-craft-and-focus-karri-saarinen-co-founder-designer-ceo/)) 🎖️
    2. [How Shopify builds product](https://www.lennysnewsletter.com/p/how-shopify-builds-product) 🎖️
    3. [How Ramp builds product](https://www.lennysnewsletter.com/p/how-ramp-builds-product) (plus [podcast](https://www.lennyspodcast.com/velocity-over-everything-how-ramp-became-the-fastest-growing-saas-startup-of-all-time-geoff-charl/)) 🎖️
    4. [How Notion builds product](https://www.lennysnewsletter.com/p/how-notion-builds-product)
@@ -170,7 +170,7 @@ My mind is endlessly boggled by how far this newsletter and community have come,
    6. [How Figma builds product](https://www.lennysnewsletter.com/p/how-figma-builds-product) (plus [podcast](https://www.lennyspodcast.com/videos/an-inside-look-at-how-figma-builds-product-yuhki-yamashita-cpo-of-figma/)) 🎖️
 4. **Additional inside stories from great companies**
 
-   1. [Lessons from scaling Stripe | Claire Hughes Johnson (ex-COO of Stripe)](https://www.lennyspodcast.com/lessons-from-scaling-stripe-claire-hughes-johnson-ex-coo-of-stripe/) 🎖️
+1. [Lessons from scaling Stripe | Claire Hughes Johnson (ex-COO of Stripe)](https://www.lennyspodcast.com/lessons-from-scaling-stripe-claire-hughes-johnson-ex-coo-of-stripe/) 🎖️
    2. [The unconventional Palantir principles that catalyzed a generation of startups](https://www.lennysnewsletter.com/p/the-unconventional-palantir-principles)
    3. [An inside look at Deel’s unprecedented growth | Meltem Kuran Berkowitz (Head of Growth)](https://www.lennyspodcast.com/an-inside-look-at-deels-unprecedented-growth-meltem-kuran-berkowitz-head-of-growth/)
    4. [What working at Figma taught me about customer obsession](https://www.lennysnewsletter.com/p/what-working-at-figma-taught-me-about)
@@ -178,7 +178,7 @@ My mind is endlessly boggled by how far this newsletter and community have come,
    6. [What 5 years at Reddit taught us about building for a highly opinionated user base](https://www.lennysnewsletter.com/p/what-5-years-at-reddit-taught-us)
 5. **Learning from failure**
 
-   1. [Lessons learned from a startup that didn’t make it](https://www.lennysnewsletter.com/p/lessons-learned-from-a-startup-that)
+1. [Lessons learned from a startup that didn’t make it](https://www.lennysnewsletter.com/p/lessons-learned-from-a-startup-that)
    2. [Lessons from going freemium: a decision that broke our business](https://www.lennysnewsletter.com/p/lessons-from-going-freemium-a-decision)
 
 ### 7. I want to become a better leader

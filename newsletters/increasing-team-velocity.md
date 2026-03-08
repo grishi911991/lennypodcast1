@@ -2,12 +2,10 @@
 title: "Increasing team velocity"
 date: "2021-01-12"
 type: "newsletter"
-summary: "A deep dive into Increasing team velocity, covering Ways increase your team’s velocity, 1. 🔎 Narrow your team’s focus, and 2. 🛡 Protect deep work time."
+summary: "An overview of below, you’ll find twelve concrete ways to increase your team’s velocity, including dozens of examples from founders and product leaders, covering Ways increase your team’s velocity, 1. 🔎 Narrow your team’s focus, and 2. 🛡 Protect deep work time."
 tags: ["leadership", "design", "engineering", "newsletter", "organization", "growth"]
-word_count: 1038
+word_count: 986
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice 🤜🤛*
 
 > ## Q: I’m constantly feeling like my team is moving too slowly. How can I help my team move faster?
 

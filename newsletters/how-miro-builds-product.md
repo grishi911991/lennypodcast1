@@ -3,12 +3,10 @@ title: "How Miro builds product"
 subtitle: "Varun Parmar, Chief Product Officer at Miro, shares what they've learned about OKRs, planning, design reviews, prioritization, rituals—plus tons of plug-and-play templates you can start using today"
 date: "2023-05-09"
 type: "newsletter"
-summary: "A deep dive into Varun Parmar, Chief Product Officer at Miro, shares what they've learned about OKRs, planning, design reviews, prioritization, rituals—plus tons of plug-and-play templates you can start using today, covering 1. How is the Miro product org structured?, 3. Do you use OKRs in some form?, and 6. How do you"
+summary: "An overview of varun Parmar’s podcast appearance about Miro’s unique approach to product got so much love that I knew I needed to go deeper, covering 1. How is the Miro product org structured?, 3. Do you use OKRs in some form?, and 6. How do your product/design review meetings work?."
 tags: ["leadership", "design", "strategy", "organization", "growth", "analytics"]
-word_count: 3613
+word_count: 3585
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 Varun Parmar’s [podcast appearance](https://www.youtube.com/watch?v=furNg4njlsg) about Miro’s unique approach to product got so much love that I knew I needed to go deeper. In part four of an ongoing series on how the best product teams build product (don’t miss [Figma](https://www.lennysnewsletter.com/p/how-figma-builds-product), [Coda](https://www.lennysnewsletter.com/p/how-coda-builds-product), and [Duolingo](https://www.lennysnewsletter.com/p/how-duolingo-builds-product)), Varun delves into Miro’s OKR process, planning systems, design reviews, product building philosophy, and, as always, shares tons of plug-and-play templates you can start using today. With over 50 million users, and a valuation of $17.5 billion (making it one of the 10 most valuable U.S. startups), there’s a lot we can learn from Miro’s journey.
 
@@ -61,7 +59,7 @@ The painted picture informs our annual strategy, which sets the direction for th
 - **First, the Product Leadership Team identifies priorities for the year** (e.g. outcomes we need to achieve) and an initial list of initiatives we want to pursue. This is the stage where we also select initiatives from the past year that should continue or stop and add new initiatives. The leaders consult their teams and represent their views in discussions.
 - **Next, the AMPED leaders come together to refine our priorities, discuss conflicts, and make tradeoff decisions.** Typically, this group meets at an in-person offsite and dedicates four or five days to finalizing the product strategy. We also start thinking about staffing needs here to ensure that our most important initiatives are staffed appropriately across all functions.
 
-  Our last offsite was in Barcelona in mid-December—we had a lot of deep discussions, ensured that leaders understood many areas of the product, not just their streams, and also managed to spend some time at the Joan Miró museum for inspiration! The in-person discussions also made alignment a lot easier.
+Our last offsite was in Barcelona in mid-December—we had a lot of deep discussions, ensured that leaders understood many areas of the product, not just their streams, and also managed to spend some time at the Joan Miró museum for inspiration! The in-person discussions also made alignment a lot easier.
 - **Finally, the full 700-plus AMPED org reviews the product strategy.** The product strategy document is shared with everyone; I present the strategy at an all-hands meeting, and we hold Q&A sessions where AMPED leaders (not just product leaders) answer questions. This phase is about building broad awareness and providing teams with clarity on what we want to do. We got (and answered) more than 1,000 questions in the most recent iteration and refined the details based on the team’s input.
 
 Each stream takes the annual strategy as input and identifies which outcomes they will support and what initiatives they will drive. Teams also identify the estimated impact of their initiatives—this is helpful when we’re trading off between different opportunities they could pursue. The identified initiatives go into our product roadmap.
@@ -174,11 +172,11 @@ My favorite rituals are those that bring us together to learn from and create wi
 
 - **“Miro Connect,”** which started as a small experiment within the Product organization for teams to get together and showcase the cool stuff they’ve been working on. The teams loved it as a low-stress way to brainstorm, test their pitch, and get feedback. It became so popular, with over 140 teams presenting, that we’ve since opened it up to the full company across three locations the first Friday of every month. If I am in the office when Miro Connect is happening, I never miss attending because it’s so great to experience the energy.
 
-  ![](https://substack-post-media.s3.amazonaws.com/public/images/35520daa-8139-4f4b-a8b6-e715433e38c9_1600x1234.png)
+![](https://substack-post-media.s3.amazonaws.com/public/images/35520daa-8139-4f4b-a8b6-e715433e38c9_1600x1234.png)
 - **“Voice of the Customer” all-hands**, hosted by our fabulous UX Research team, features insights from their research as well as that of the Marketing Insights and wider Marketing team that, in turn, drive product and business decisions.
 - **Semi-annual hackathons** are a blast. Over two or three days, cross-functional teams transform an idea into a functional, user-tested prototype, many of which eventually make it to our public product release. It’s a great way to unlock creativity, meet new people, and have some fun along the way.
 
-  ![](https://substack-post-media.s3.amazonaws.com/public/images/693f1328-e32b-4238-b560-c70653beb0ae_1031x648.png)
+![](https://substack-post-media.s3.amazonaws.com/public/images/693f1328-e32b-4238-b560-c70653beb0ae_1031x648.png)
 - **In-person offsites** bring together teams from Miro’s global hubs to take a step back and focus on the big picture, alignment, planning, and bonding. At the company level, we hosted our first post-pandemic, in-person MiroFest in September last year (see photo at top of this post); we gathered global employees in three hubs across three continents for a two-day event, full of keynotes from and panels with company leaders, ice-breaker activities and workshops, and socializing. Later in the year, AMPED leadership came together in Barcelona to build out our annual product strategy. In addition to productive breakout sessions and workshops, we visited the Miró museum, celebrated a team member’s birthday, and had a lot of deep conversations.
 
 ## Bonus: Select clips from my conversation with Varun

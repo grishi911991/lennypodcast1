@@ -2,7 +2,7 @@
 title: "This Week #0: Advice on growth, product, and leadership"
 date: "2019-09-12"
 type: "newsletter"
-summary: "A deep dive into Advice on growth, product, and leadership, covering team leadership, strategic decision-making, and product design."
+summary: "An overview of a few behaviors and tactics that have helped me over the years:, covering team leadership, strategic decision-making, and product design."
 tags: ["leadership", "strategy", "design", "growth", "newsletter", "analytics"]
 word_count: 1011
 ---

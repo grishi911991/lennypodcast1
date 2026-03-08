@@ -3,12 +3,10 @@ title: "The most important consumer metrics to track"
 subtitle: "Which metrics matter most when building a B2C product"
 date: "2021-11-23"
 type: "newsletter"
-summary: "A deep dive into Which metrics matter most when building a B2C product, covering Summary image for reference, 📚 Further study, and 🔥 Featured job openings."
+summary: "An overview of > ## Q: I’m building a consumer app and wondering what metrics I should focus on, covering Summary image for reference, 📚 Further study, and 🔥 Featured job openings."
 tags: ["growth", "analytics", "design", "b2c", "leadership", "newsletter"]
-word_count: 1081
+word_count: 1031
 ---
-
-*👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: I’m building a consumer app and wondering what metrics I should focus on.
 

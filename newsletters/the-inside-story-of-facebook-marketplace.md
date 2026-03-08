@@ -3,7 +3,7 @@ title: "The inside story of Facebook Marketplace"
 subtitle: "A guest post by Deb Liu"
 date: "2022-01-18"
 type: "newsletter"
-summary: "A deep dive into A guest post by Deb Liu, covering The early days, The testing, and The pivot."
+summary: "An overview of welcome to the ✨ monthly free edition✨ of my weekly newsletter, covering The early days, The testing, and The pivot."
 tags: ["strategy", "design", "go-to-market", "leadership", "newsletter", "growth"]
 word_count: 3332
 ---

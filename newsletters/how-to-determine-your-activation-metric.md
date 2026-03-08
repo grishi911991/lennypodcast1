@@ -3,12 +3,10 @@ title: "How to determine your activation metric"
 subtitle: "Including a deep dive into multi-player B2B SaaS products featuring Figma, Linear, Snyk, Airtable, Slack, Asana, and Sprig"
 date: "2022-11-08"
 type: "newsletter"
-summary: "A deep dive into Including a deep dive into multi-player B2B SaaS products featuring Figma, Linear, Snyk, Airtable, Slack, Asana, and Sprig, covering How readers tactically correlate a milestone to retention, Deep dive on multi-player B2B SaaS, and [Ben Williams](https://www.linkedin.com/in/ben96/?originalSubdomain=uk)"
+summary: "An overview of but can you dive deeper into how to quantitatively determine your activation milestone, covering How readers tactically correlate a milestone to retention, Deep dive on multi-player B2B SaaS, and [Ben Williams](https://www.linkedin.com/in/ben96/?originalSubdomain=uk) (VP of Product at Snyk)."
 tags: ["growth", "leadership", "b2b", "analytics", "design", "newsletter"]
-word_count: 3839
+word_count: 3805
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*
 
 > ## Q: Learned a lot from your post on [what is a good activation rate](https://www.lennysnewsletter.com/p/what-is-a-good-activation-rate). But can you dive deeper into how to quantitatively determine your activation milestone? I’m building a multi-player B2B SaaS product.
 

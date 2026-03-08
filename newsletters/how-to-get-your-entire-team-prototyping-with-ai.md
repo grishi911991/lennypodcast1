@@ -3,14 +3,10 @@ title: "How to get your entire team prototyping with AI"
 subtitle: "A guide to creating AI prototypes that match your brand and are integrated into every step of your development lifecycle"
 date: "2025-06-10"
 type: "newsletter"
-summary: "A deep dive into A guide to creating AI prototypes that match your brand and are integrated into every step of your development lifecycle, covering Component libraries, Method 1: Screenshots, and Method 2: Chrome extensions."
+summary: "An overview of since I first shared a guide to AI prototyping for product managers in January, AI prototyping tools have become immensely popular, covering Component libraries, Method 1: Screenshots, and Method 2: Chrome extensions."
 tags: ["design", "ai", "leadership", "engineering", "newsletter", "organization"]
-word_count: 4426
+word_count: 4333
 ---
-
-*👋 Welcome to a **🔒 subscriber-only edition 🔒** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***
-
-*Annual subscribers now get a free year of [Bolt, Perplexity Pro, Notion, Superhuman, Linear, Granola, and more](https://www.lennysnewsletter.com/p/announcing-the-greatest-product-bundle). **[Subscribe now](https://www.lennysnewsletter.com/subscribe?).***
 
 [Colin Matthews](https://www.linkedin.com/in/colinmatthews-pm/) holds the distinct honor of having not one but *two* posts in my top 10 [most popular posts of all time](https://www.lennysnewsletter.com/?sort=top). Today he’s back with a post that I suspect will make it three.
 

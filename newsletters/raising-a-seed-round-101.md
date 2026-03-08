@@ -3,12 +3,10 @@ title: "Raising a seed round 101"
 subtitle: "The whys, whats, and hows of seed funding, with advice from the founders of Notion, Linear, Figma, Ramp, Instacart, 37signals, and more"
 date: "2024-09-17"
 type: "newsletter"
-summary: "A deep dive into The whys, whats, and hows of seed funding, with advice from the founders of Notion, Linear, Figma, Ramp, Instacart, 37signals, and more, covering Should my company raise venture capital at all?, How much should I raise?, and 1. Plan your raise."
+summary: "An overview of to make this guide even more practical, they’ve integrated anecdotes and advice from the founders of some of today’s most iconic companies, covering Should my company raise venture capital at all?, How much should I raise?, and 1. Plan your raise."
 tags: ["startups", "design", "newsletter", "strategy", "b2b", "b2c"]
-word_count: 5455
+word_count: 5391
 ---
-
-*👋 Hey, I’m Lenny, and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***
 
 > ## **Q: I’m a founder and I’m planning to raise a seed round. What do I need to understand to raise a great round?**
 

@@ -3,12 +3,10 @@ title: "The Minto Pyramid Principle and the SCR Framework"
 subtitle: "Issue 71"
 date: "2021-03-30"
 type: "newsletter"
-summary: "A deep dive into The Minto Pyramid Principle and the SCR Framework, covering Before Minto, After Minto, and Using this framework in your work."
+summary: "An overview of > ## Q: My manager recommended I learn the “Pyramid Principle.” I tried to look into it, but I don’t really understand it, or how to apply it in my job, covering Before Minto, After Minto, and Using this framework in your work."
 tags: ["leadership", "design", "strategy", "growth", "career", "b2b"]
-word_count: 2314
+word_count: 2262
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: My manager recommended I learn the “Pyramid Principle.” I tried to look into it, but I don’t really understand it, or how to apply it in my job. What am I missing?
 
@@ -162,7 +160,7 @@ Again, once you learn this, you’ll start seeing it everywhere.
 
 1. **Crafting**: Whenever you are putting together a proposal or asking for something (e.g. you have 24 hours to draft your strategy, or you’re emailing your manager for more resources), open up a new document and start with this structure:
 
-   1. **Situation:** *What is the state of affairs today? What are the facts that everyone will agree with?*
+1. **Situation:** *What is the state of affairs today? What are the facts that everyone will agree with?*
    2. **Complication**: *What has changed that requires action?*
    3. **Resolution**: *What do you recommend we do to resolve this complication? Minto Pyramid-style: answer-first followed by supporting arguments.*
 2. **Listening**: When listening to a presentation, say a design review or a strategy proposal, encourage the speaker to present in an SCR flow. Suggest they first share the context on where things stand today (i.e. the Situation), then the Complication (i.e. “What problem are we solving?”), and then get right to the recommendation before sharing all of the supporting arguments.

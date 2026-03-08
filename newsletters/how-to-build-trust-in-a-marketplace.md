@@ -3,12 +3,10 @@ title: "How to build trust in a marketplace"
 subtitle: "Lessons from Lyft, Thumbtack, Rover, Snackpass, Peerspace, Shef, Good Dog, and Udemy"
 date: "2022-06-14"
 type: "newsletter"
-summary: "A practical overview of lessons from Lyft, Thumbtack, Rover, Snackpass, Peerspace, Shef, Good Dog, and Udemy, covering 1. Reviews, 2. Verify your supply, and 3. Lean on social proof."
+summary: "An overview of i was expecting to hear “reviews” and maybe a couple of other tactics, covering 1. Reviews, 2. Verify your supply, and 3. Lean on social proof."
 tags: ["design", "strategy", "b2c", "startups", "growth", "career"]
-word_count: 3495
+word_count: 3448
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: I’m building a marketplace startup. How do I build trust for my new marketplace?
 

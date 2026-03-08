@@ -2,12 +2,10 @@
 title: "Magical growth loops"
 date: "2020-11-17"
 type: "newsletter"
-summary: "A deep dive into Magical growth loops, covering What makes these loops “magical”?, Type 1: Supply driving demand, and [Product Hunt](https://www.producthunt.com/)."
+summary: "An overview of however, if you’re building a product like DoorDash, Faire, Substack, Dropbox, Eventbrite, and many of the companies you’ll find below, a very cool thing can happen: your users grow your business for you, covering What makes these loops “magical”?, Type 1: Supply driving demand, and [Product Hunt](https:"
 tags: ["design", "growth", "strategy", "newsletter", "b2c", "startups"]
-word_count: 2232
+word_count: 2180
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a **🔒 subscriber-only edition 🔒** of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice 🤜🤛*
 
 > ## Q: Can you share examples of companies that found innovative growth loops, like marketplaces convincing their supply to drive their demand, or platforms where demand drove more demand?
 
@@ -324,7 +322,7 @@ If you know of any other examples of these loops in action, please let me know!
 
 1. **Learn**: [Julian Shapiro](https://twitter.com/Julian) (growth-expert and community member) tracked down ex-LinkedIn employees and Product Hunt experts and got them to share how the LinkedIn and Product Hunt algorithm ranks organic content. He wrote these two amazing guides and is giving our community access:
 
-   1. [LinkedIn guide](https://demandcurve.com/playbooks/linkedin-organic) (password = Tokyo)
+1. [LinkedIn guide](https://demandcurve.com/playbooks/linkedin-organic) (password = Tokyo)
    2. [Product Hunt guide](https://demandcurve.com/playbooks/product-hunt) (password = Amsterdam)
 2. **Watch**: A group of Swedish skiers and snowboarders travel by train and boat from Stockholm, through Russia, to Japan, all in search of deep powder (via [The Viewer](https://theviewer.is/graph-ski-menshevik-origin-stellar/))
 

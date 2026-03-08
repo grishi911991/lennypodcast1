@@ -3,7 +3,7 @@ title: "How to validate your startup idea"
 subtitle: "Lessons learned from Flexport, Vanta, Rec Room, LaunchDarkly, Pinwheel, Snackpass, Good Dog, and Cocoon—a guest post by Todd Jackson"
 date: "2022-05-10"
 type: "newsletter"
-summary: "A deep dive into Lessons learned from Flexport, Vanta, Rec Room, LaunchDarkly, Pinwheel, Snackpass, Good Dog, and Cocoon—a guest post by Todd Jackson, covering What traps should I look out for?, Final thoughts, and 📣 Join Lenny’s Talent Collective 📣."
+summary: "A practical guide to how these companies come up with their idea, validated it, and gained traction—along with a host of lessons learned along the way, covering What traps should I look out for?, Final thoughts, and 📣 Join Lenny’s Talent Collective 📣."
 tags: ["startups", "design", "strategy", "career", "go-to-market", "engineering"]
 word_count: 12713
 ---

@@ -3,7 +3,7 @@ title: "How to spot a top 1% startup early"
 subtitle: "Three key lessons from people who picked multiple iconic companies before they were obvious"
 date: "2025-12-09"
 type: "newsletter"
-summary: "A deep dive into Three key lessons from people who picked multiple iconic companies before they were obvious, covering 1. Ambition bordering on “ludicrous”, How to judge ambition, and 2. Founders, founders, founders."
+summary: "An overview of how do these rare folks keep joining world-changing companies before most of the world even notices them, covering 1. Ambition bordering on “ludicrous”, How to judge ambition, and 2. Founders, founders, founders."
 tags: ["design", "startups", "leadership", "strategy", "career", "newsletter"]
 word_count: 2677
 ---

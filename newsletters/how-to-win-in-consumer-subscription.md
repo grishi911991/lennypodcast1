@@ -3,12 +3,10 @@ title: "How to win in consumer subscription"
 subtitle: "Learnings from Noom, Duolingo, Grammarly, Calm, Spotify, Future, Flo, and others"
 date: "2022-05-17"
 type: "newsletter"
-summary: "A deep dive into Learnings from Noom, Duolingo, Grammarly, Calm, Spotify, Future, Flo, and others, covering Pattern #1: Obsession with efficiency, Bonus advice, and 1. Encourage longer plans."
+summary: "An overview of but these tips will certainly help your odds, covering Pattern #1: Obsession with efficiency, Bonus advice, and 1. Encourage longer plans."
 tags: ["growth", "design", "b2c", "leadership", "strategy", "startups"]
-word_count: 4700
+word_count: 4647
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice. Now, on to this week’s post…*
 
 > ## Q: I’m building an app targeted at consumers, and plan to charge a monthly fee. I’d love your advice around what it takes to build a durable business as a B2C subscription app.
 

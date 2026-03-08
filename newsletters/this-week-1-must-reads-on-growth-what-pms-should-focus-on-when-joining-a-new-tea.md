@@ -2,7 +2,7 @@
 title: "This Week #1: Must reads on growth, what PMs should focus on when joining a new team, and the value of an MBA"
 date: "2019-09-17"
 type: "newsletter"
-summary: "A deep dive into Must reads on growth, what PMs should focus on when joining a new team, and the value of an MBA, covering team leadership, growth systems, and product strategy and execution."
+summary: "An overview of note: If you find this valuable, can you do me a favor and click the little gray heart below the title above, covering team leadership, growth systems, and product strategy and execution."
 tags: ["leadership", "growth", "product-management", "design", "career", "strategy"]
 word_count: 1476
 ---

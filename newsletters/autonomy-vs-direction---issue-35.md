@@ -2,12 +2,10 @@
 title: "Autonomy vs. direction - Issue 35"
 date: "2020-07-21"
 type: "newsletter"
-summary: "A deep dive into Autonomy vs. direction - Issue 35, covering 1. Align on the facts 🔬, 4. Use the 90/10 rule 👌, and 5. Always have a point-of-view 🤔."
+summary: "An overview of doing what you believe is right (and thus, in your eyes, increasing the odds of success), covering 1. Align on the facts 🔬, 4. Use the 90/10 rule 👌, and 5. Always have a point-of-view 🤔."
 tags: ["leadership", "design", "newsletter", "b2b", "engineering", "career"]
-word_count: 2173
+word_count: 2120
 ---
-
-*Hello and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. I’m [Lenny](https://twitter.com/lennysan), and each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll offer actionable real-talk advice**.***
 
 If you find this newsletter valuable, consider sharing it with friends, or subscribe if you haven’t already 👇
 

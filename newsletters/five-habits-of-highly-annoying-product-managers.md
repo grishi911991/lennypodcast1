@@ -3,12 +3,10 @@ title: "Five habits of highly annoying product managers"
 subtitle: "How to not be an annoying PM"
 date: "2021-08-10"
 type: "newsletter"
-summary: "A practical guide to not be an annoying PM, covering Five habits of highly annoying PMs, 2. Prioritizing impulsively, and 3. Expecting everything to be quick."
+summary: "An overview of to help you avoid becoming an annoying PM, below I’ll cover the five most annoying PMs habits, and how to avoid them:, covering Five habits of highly annoying PMs, 2. Prioritizing impulsively, and 3. Expecting everything to be quick."
 tags: ["leadership", "design", "product-management", "newsletter", "career", "engineering"]
-word_count: 1671
+word_count: 1614
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice. On to this week’s question!*
 
 > ## Q: I’m new to product management and I worry sometimes that I’m frustrating or annoying my team without knowing it. I want to avoid that, while still delivering impact. What should I be watchful for?
 

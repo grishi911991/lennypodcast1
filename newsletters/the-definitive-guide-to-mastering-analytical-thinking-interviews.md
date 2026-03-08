@@ -3,14 +3,10 @@ title: "The definitive guide to mastering analytical thinking interviews"
 subtitle: "A step-by-step playbook to help you ace your PM interviews"
 date: "2025-07-01"
 type: "newsletter"
-summary: "A deep dive into A step-by-step playbook to help you ace your PM interviews, covering Understand the analytical thinking interview, Step 1: Assumptions and game plan, and Step 2: Product rationale."
+summary: "An overview of in my ongoing efforts to help you land your dream job, I’m excited to bring you this truly epic guide by Ben Erez, covering Understand the analytical thinking interview, Step 1: Assumptions and game plan, and Step 2: Product rationale."
 tags: ["career", "strategy", "design", "analytics", "b2c", "newsletter"]
-word_count: 5030
+word_count: 4937
 ---
-
-*👋 Welcome to a **🔒 subscriber-only edition 🔒** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***
-
-*Annual subscribers now get a free year of [Bolt, Perplexity Pro, Notion, Superhuman, Linear, Granola, and more](https://www.lennysnewsletter.com/p/announcing-the-greatest-product-bundle). **[Subscribe now](https://www.lennysnewsletter.com/subscribe?).***
 
 In my ongoing efforts to help you land your dream job, I’m excited to bring you this truly epic guide by [Ben Erez](https://www.linkedin.com/in/benerez). Below you’ll find everything you need to know to nail your analytical thinking interview—a staple of most product interview loops. I’ve never seen a guide this in-depth, specific, and full of so many real-life examples. I hope this helps them see exactly why you’re the perfect fit for the role.
 
@@ -76,11 +72,11 @@ The assumptions below focus on the core consumer-facing music streaming service 
 
 - ***Question: You’re a PM at Meta. Set a goal for Instagram Reels**.*
 
-  - Assumptions[here](https://docs.google.com/spreadsheets/d/1IW89pLp9S-pgieiyVmFLHmf5rfc50zoTbuELyC7ishQ/edit?usp=sharing) acknowledge Reels’s worldwide reach, concentrating on mobile because that’s where the primary user engagement happens.
+- Assumptions[here](https://docs.google.com/spreadsheets/d/1IW89pLp9S-pgieiyVmFLHmf5rfc50zoTbuELyC7ishQ/edit?usp=sharing) acknowledge Reels’s worldwide reach, concentrating on mobile because that’s where the primary user engagement happens.
   - We also choose to focus on the current state of the product to ensure alignment with the interviewer that we’re not measuring success at launch.
 - **Question:** ***What should be the North Star metric for DoorDash?***
 
-  - Assumptions [here](https://docs.google.com/spreadsheets/d/1658kGtofGK8FOTlWAKnhmlbgtYxhpZQxm5LeFHDzPwE/edit?usp=sharing) mention customers, restaurants, and dashers up front, signaling that you think about the entire marketplace.
+- Assumptions [here](https://docs.google.com/spreadsheets/d/1658kGtofGK8FOTlWAKnhmlbgtYxhpZQxm5LeFHDzPwE/edit?usp=sharing) mention customers, restaurants, and dashers up front, signaling that you think about the entire marketplace.
   - Focusing on the U.S. market prevents overwhelming complexity, and including all platforms/devices keeps the exercise comprehensive.
 
 After stating assumptions, share your game plan for the interview to make sure you’re on the same page as the interviewer about how you’ll spend your time together:
@@ -127,12 +123,12 @@ The rationale below articulates the core problem Spotify solved (music piracy an
 
 - **Question:** ***You’re a PM at Meta. Set a goal for Instagram Reels.***
 
-  - The framework [here](https://docs.google.com/spreadsheets/d/1IW89pLp9S-pgieiyVmFLHmf5rfc50zoTbuELyC7ishQ/edit?usp=sharing) demonstrates how to craft a product rationale that connects product-level purpose to company-level strategy.
+- The framework [here](https://docs.google.com/spreadsheets/d/1IW89pLp9S-pgieiyVmFLHmf5rfc50zoTbuELyC7ishQ/edit?usp=sharing) demonstrates how to craft a product rationale that connects product-level purpose to company-level strategy.
   - Note how it establishes the market context (shift to short-form video content), competitive positioning against TikTok and YouTube Shorts, and Meta’s unique advantages.
   - It also explicitly connects Reels to Meta’s broader mission of building human connection, creating a clear throughline from company vision to specific feature.
 - **Question:** ***What should be the North Star metric for DoorDash?***
 
-  - The framework [here](https://docs.google.com/spreadsheets/d/1658kGtofGK8FOTlWAKnhmlbgtYxhpZQxm5LeFHDzPwE/edit?usp=sharing) demonstrates how to address multiple stakeholders in a marketplace.
+- The framework [here](https://docs.google.com/spreadsheets/d/1658kGtofGK8FOTlWAKnhmlbgtYxhpZQxm5LeFHDzPwE/edit?usp=sharing) demonstrates how to address multiple stakeholders in a marketplace.
   - Notice how it explicitly identifies the problem solved for each ecosystem player: convenience for customers, expanded reach for restaurants, and flexible earnings for drivers.
   - It also acknowledges the product’s maturity stage and expansion opportunities beyond its core offering.
   - The mission statement elegantly captures the multi-sided value proposition in a single sentence.
@@ -170,12 +166,12 @@ The framework below organizes metrics by players (listeners, creators, advertise
 
 - **Question:** ***You’re a PM at Meta. Set a goal for Instagram Reels.***
 
-  - The framework [here](https://docs.google.com/spreadsheets/d/1IW89pLp9S-pgieiyVmFLHmf5rfc50zoTbuELyC7ishQ/edit?usp=sharing) balances adoption indicators (daily Reels viewers) with engagement depth (watch time).
+- The framework [here](https://docs.google.com/spreadsheets/d/1IW89pLp9S-pgieiyVmFLHmf5rfc50zoTbuELyC7ishQ/edit?usp=sharing) balances adoption indicators (daily Reels viewers) with engagement depth (watch time).
   - The North Star metric “total Reels watch time per week” captures the core value: engaging short-form video.
   - Guardrail metrics prevent optimizing watch time at the expense of content quality or broad user adoption.
 - **Question:** ***What should be the North Star metric for DoorDash?***
 
-  - The framework [here](https://docs.google.com/spreadsheets/d/1658kGtofGK8FOTlWAKnhmlbgtYxhpZQxm5LeFHDzPwE/edit?usp=sharing) measures marketplace success by tracking key indicators for all players: customers placing orders, restaurants fulfilling them, and dashers delivering.
+- The framework [here](https://docs.google.com/spreadsheets/d/1658kGtofGK8FOTlWAKnhmlbgtYxhpZQxm5LeFHDzPwE/edit?usp=sharing) measures marketplace success by tracking key indicators for all players: customers placing orders, restaurants fulfilling them, and dashers delivering.
   - The North Star metric, “total completed deliveries per week,” captures the core transaction creating value across all sides.
   - Guardrail metrics prevent pitfalls of pursuing delivery volume alone: order satisfaction for quality, retention rates for sustainability, and profit margins to avoid unprofitable growth.
 
@@ -215,13 +211,13 @@ Additional examples:
 
 - **Question:** ***You’re a PM at Meta. Set a goal for Instagram Reels.***
 
-  - The framework [here](https://docs.google.com/spreadsheets/d/1IW89pLp9S-pgieiyVmFLHmf5rfc50zoTbuELyC7ishQ/edit?usp=sharing) showcases how to identify the critical leverage point in a content platform.
+- The framework [here](https://docs.google.com/spreadsheets/d/1IW89pLp9S-pgieiyVmFLHmf5rfc50zoTbuELyC7ishQ/edit?usp=sharing) showcases how to identify the critical leverage point in a content platform.
   - By focusing on new-creator retention, it recognizes that content supply is the foundation for viewer engagement.
   - The analysis maps the creator journey, evaluates three potential goals using consistent criteria, and selects improving second Reel creation.
   - This demonstrates strategic understanding of the “cold start” problem—many creators post once but never return.
 - **Question:** ***What should be the North Star metric for DoorDash?***
 
-  - The framework [here](https://docs.google.com/spreadsheets/d/1658kGtofGK8FOTlWAKnhmlbgtYxhpZQxm5LeFHDzPwE/edit?usp=sharing) focuses on cart-to-checkout conversion, a high-leverage point in the ordering funnel with direct impact on the NSM.
+- The framework [here](https://docs.google.com/spreadsheets/d/1658kGtofGK8FOTlWAKnhmlbgtYxhpZQxm5LeFHDzPwE/edit?usp=sharing) focuses on cart-to-checkout conversion, a high-leverage point in the ordering funnel with direct impact on the NSM.
   - The analysis considers both ability to influence (team control over checkout) and potential impact (direct precursor to delivery completion).
   - What makes this example strong is its specificity—rather than broadly targeting “customer experience,” it identifies a precise friction point where abandoned carts represent existing intent that can be captured.
 
@@ -261,11 +257,11 @@ The analysis below frames the core tension between user breadth and engagement d
 
 - **Question:** ***You’re a PM at Meta. Set a goal for Instagram Reels.***
 
-  - The tradeoff framework [here](https://docs.google.com/spreadsheets/d/1IW89pLp9S-pgieiyVmFLHmf5rfc50zoTbuELyC7ishQ/edit?usp=sharing) explores a tension between strengthening social connections (Stories) versus prioritizing entertainment and discovery (Reels).
+- The tradeoff framework [here](https://docs.google.com/spreadsheets/d/1IW89pLp9S-pgieiyVmFLHmf5rfc50zoTbuELyC7ishQ/edit?usp=sharing) explores a tension between strengthening social connections (Stories) versus prioritizing entertainment and discovery (Reels).
   - What makes this analysis particularly strong is how it explicitly connects the decision back to Meta’s mission of building human connection, providing a strategic anchor for the recommendation.
 - **Question:** ***What should be the North Star metric for DoorDash?***
 
-  - The tradeoff framework [here](https://docs.google.com/spreadsheets/d/1658kGtofGK8FOTlWAKnhmlbgtYxhpZQxm5LeFHDzPwE/edit?usp=sharing) explores a tension between the North Star metric (completed deliveries) and a key guardrail metric (average order value).
+- The tradeoff framework [here](https://docs.google.com/spreadsheets/d/1658kGtofGK8FOTlWAKnhmlbgtYxhpZQxm5LeFHDzPwE/edit?usp=sharing) explores a tension between the North Star metric (completed deliveries) and a key guardrail metric (average order value).
   - What makes this analysis particularly strong is its consideration of second-order effects across all ecosystem players: customer ordering behavior, restaurant economics, and operational efficiency.
   - The decision to roll out the change shows alignment with the North Star while providing clear thresholds that would trigger reconsideration.
 

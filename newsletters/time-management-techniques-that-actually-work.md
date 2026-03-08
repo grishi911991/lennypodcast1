@@ -3,7 +3,7 @@ title: "Time management techniques that actually work"
 subtitle: "Ten tactics I use every single day"
 date: "2024-08-13"
 type: "newsletter"
-summary: "A deep dive into Ten tactics I use every single day, covering 1. Use your calendar for to-dos, 3. Keep a “waiting for” list, and 7. Keep Do Not Disturb mode on."
+summary: "An overview of > ## Q: I’m overwhelmed with work and wondering if you have any productivity tips that help you stay above water, covering 1. Use your calendar for to-dos, 3. Keep a “waiting for” list, and 7. Keep Do Not Disturb mode on."
 tags: ["design", "newsletter", "leadership", "career", "product-management", "strategy"]
 word_count: 2802
 ---
@@ -144,10 +144,10 @@ To help you say no more often, I pulled some tactical advice from previous piece
 1. **Filter asks through your priorities:** What are the two or three things you must do well to be successful in your work and life? For me, if I can produce a great newsletter post and prepare well for each podcast interview, then my business will grow. If I take my eye off the ball there, it will decline. So I say no to almost anything that isn’t furthering these priorities.
 2. **Prioritize** ***and*** **communicate:**Often, your manager has no idea what you’re trading when they add something to your plate. They just want something done. And when we get the ask, we often make one of two mistakes:
 
-   1. Communicating but not prioritizing—saying yes, jumping on it, and dealing with the consequences later
+1. Communicating but not prioritizing—saying yes, jumping on it, and dealing with the consequences later
    2. Prioritizing but not communicating—saying no to avoid slowing down other work, but without a great explanation as to why
 
-   Instead, try prioritizing *and* communicating. Let your manager know what tradeoff you’re making to do this ask and, most importantly, confirm they’re OK with it. They’ll tell you if they aren’t.
+Instead, try prioritizing *and* communicating. Let your manager know what tradeoff you’re making to do this ask and, most importantly, confirm they’re OK with it. They’ll tell you if they aren’t.
 3. **Imagine if there were no emotion involved:** I ask myself, “If I didn’t care whether the other person felt disappointed or sad when I said no, what would I do?” Then I do that. Once the decision is clear, it simply becomes a matter of how to break the news to them most kindly.
 4. **Ask yourself, What if you had to do it tomorrow?:** It’s incredibly easy to say yes to something that’s months in the future. Then all of a sudden that talk is next week, and 100% of the time I’m thinking, “WTF was I thinking?” Now I always ask myself, “Would I be excited about this if it were tomorrow?” The answer is almost always no.
 

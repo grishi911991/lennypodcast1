@@ -3,12 +3,10 @@ title: "Introducing the Foundation Sprint: From the creators of the Design Sprin
 subtitle: "An exclusive first look at Jake Knapp and John Zeratsky’s new book, Click, and the new 2-day process for jump-starting big projects right"
 date: "2025-01-28"
 type: "newsletter"
-summary: "A deep dive into An exclusive first look at Jake Knapp and John Zeratsky’s new book, Click, and the new 2-day process for jump-starting big projects right, covering The Stockholm solution, The quest for the perfect start, and The Founding Hypothesis."
+summary: "An overview of jake and John created the Foundation Sprint based on lessons from working with over 300 companies in the past 20 years, covering The Stockholm solution, The quest for the perfect start, and The Founding Hypothesis."
 tags: ["design", "leadership", "startups", "strategy", "career", "newsletter"]
-word_count: 4148
+word_count: 4097
 ---
-
-*👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***
 
 Everyone working in product today knows about the Design Sprint—a five-day method for teams to design, prototype, and test new products. The process goes back to 2010, when [Jake Knapp](https://www.linkedin.com/in/jake-knapp/) came up with the steps while helping build Gmail and Google Meet. His *New York Times* best-selling book, *Sprint,* has sold over 500,000 copies, been translated into more than 20 languages, and is a staple of product team bookshelves worldwide.
 

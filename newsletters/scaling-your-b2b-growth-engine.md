@@ -3,12 +3,10 @@ title: "Scaling your B2B growth engine"
 subtitle: "Part seven of my seven-part series on kickstarting and scaling a B2B business"
 date: "2023-10-24"
 type: "newsletter"
-summary: "A deep dive into Part seven of my seven-part series on kickstarting and scaling a B2B business, covering Typical times to get to $1M ARR, How B2B startups grow as they scale, and 1. Organic inbound: Self-serve (aka Product-Led Growth)."
+summary: "An overview of - GTM motions of 30 B2B SaaS companies - Picking a wedge - Differentiating - Positioning - The Racecar Framework - What is good retention - What is a good activation rate - What is a good payback period - On sales, covering Typical times to get to $1M ARR, How B2B startups grow as they scale, and 1. Orga"
 tags: ["b2b", "growth", "newsletter", "startups", "design", "pricing"]
-word_count: 7271
+word_count: 7243
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 Welcome to part seven of our (now complete!) seven-part series on kickstarting and scaling a B2B business 🥳
 
@@ -32,7 +30,7 @@ For reference, here are some puzzle pieces I’ve already put into place to help
 
 - **On growth and GTM**
 
-  - [GTM motions of 30 B2B SaaS companies](https://www.lennysnewsletter.com/p/gtm-motions)
+- [GTM motions of 30 B2B SaaS companies](https://www.lennysnewsletter.com/p/gtm-motions)
   - [Picking a wedge](https://www.lennysnewsletter.com/p/wedge)
   - [Differentiating](https://www.lennysnewsletter.com/p/how-to-differentiate)
   - [Positioning](https://www.lennysnewsletter.com/p/positioning)
@@ -42,18 +40,18 @@ For reference, here are some puzzle pieces I’ve already put into place to help
   - [What is a good payback period](https://www.lennysnewsletter.com/p/payback-period)
 - **On sales**
 
-  - [How to do founder-led sales](https://www.youtube.com/watch?v=cZd5234Eem0)
+- [How to do founder-led sales](https://www.youtube.com/watch?v=cZd5234Eem0)
   - [How to build a killer sales pitch](https://www.lennysnewsletter.com/p/how-to-build-a-killer-sales-pitch)
   - [Layering sales on top of a PLG motion](https://www.lennysnewsletter.com/p/sales-bottom-up)
   - [Adding a PLG motion on top of a sales-led motion](https://www.lennysnewsletter.com/p/five-steps-to-starting-your-plg-motion)
   - [How to hit revenue targets in a recession](https://www.youtube.com/watch?v=pYZ0S7a72po&t=1s)
 - **On pricing strategy**
 
-  - [The art and science of pricing](https://www.youtube.com/watch?v=A6veeCbKIzw)
+- [The art and science of pricing](https://www.youtube.com/watch?v=A6veeCbKIzw)
   - [Pricing strategy for your SaaS product](https://www.lennysnewsletter.com/p/saas-pricing-strategy)
 - **On fundraising**
 
-  - [A playbook for fundraising](https://www.lennysnewsletter.com/p/a-playbook-for-fundraising)
+- [A playbook for fundraising](https://www.lennysnewsletter.com/p/a-playbook-for-fundraising)
   - [Your startup idea probably isn’t venture-scale](https://www.lennysnewsletter.com/p/your-startup-idea-probably-isnt-venture)
 
 Today, I’ll answer four additional questions:

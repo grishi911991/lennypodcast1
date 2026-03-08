@@ -2,12 +2,10 @@
 title: "Winning at SEO"
 date: "2020-07-14"
 type: "newsletter"
-summary: "A deep dive into Winning at SEO, covering What kind of pages should I create?, How do I create high-quality pages programmatically?, and Closing Thoughts."
+summary: "An overview of that’s not to say that this guide isn’t useful for B2B, but you’ll have to get more creative about how you leverage the advice given here, covering What kind of pages should I create?, How do I create high-quality pages programmatically?, and Closing Thoughts."
 tags: ["design", "strategy", "startups", "newsletter", "b2b", "growth"]
-word_count: 3240
+word_count: 3187
 ---
-
-*Hello and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. I’m [Lenny](https://twitter.com/lennysan), and each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll offer actionable real-talk advice**.***
 
 **If you find this newsletter valuable, consider sharing it with friends, or subscribe if you haven’t already 👇**
 

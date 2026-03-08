@@ -3,12 +3,10 @@ title: "Marketplace city expansion strategy"
 subtitle: "How marketplaces like Instacart, OpenTable, Caviar, Grubhub, and others approached expanding into additional markets"
 date: "2021-09-07"
 type: "newsletter"
-summary: "A deep dive into How marketplaces like Instacart, OpenTable, Caviar, Grubhub, and others approached expanding into additional markets, covering 🌅 My new PTO policy, What should your launch team look like?, and What does a launch playbook look like?."
+summary: "An overview of > ## Q: How do marketplaces expand from a single market to new markets, covering 🌅 My new PTO policy, What should your launch team look like?, and What does a launch playbook look like?."
 tags: ["strategy", "go-to-market", "leadership", "b2b", "design", "growth"]
-word_count: 3645
+word_count: 3594
 ---
-
-*👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 ### 🌅 My new PTO policy
 

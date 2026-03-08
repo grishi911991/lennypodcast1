@@ -3,7 +3,7 @@ title: "The definitive guide to mastering product sense interviews"
 subtitle: "A step-by-step playbook to help you ace your PM interview"
 date: "2025-04-01"
 type: "newsletter"
-summary: "A deep dive into A step-by-step playbook to help you ace your PM interview, covering Understanding the product sense interview, A quick note about interviewer empathy, and Baseline skill: Clear communication."
+summary: "An overview of here’s a link to part 2 of this series—[The definitive guide to mastering analytical thinking interviews—which was published after this came out], covering Understanding the product sense interview, A quick note about interviewer empathy, and Baseline skill: Clear communication."
 tags: ["career", "design", "product-management", "leadership", "ai", "newsletter"]
 word_count: 8992
 ---

@@ -3,12 +3,10 @@ title: "Which companies produce the best product managers"
 subtitle: "Part two in my exploration of the companies that find and develop the best PMs"
 date: "2025-03-18"
 type: "newsletter"
-summary: "A deep dive into Part two in my exploration of the companies that find and develop the best PMs, covering In this post, we’ll look at:, Which companies accelerate PM careers most?, and Which companies create the most product leaders?."
+summary: "An overview of we arrived at the answer by triangulating a bunch of juicy data, covering In this post, we’ll look at:, Which companies accelerate PM careers most?, and Which companies create the most product leaders?."
 tags: ["design", "startups", "career", "product-management", "leadership", "newsletter"]
-word_count: 1725
+word_count: 1679
 ---
-
-*👋 Welcome to a **🔒 subscriber-only edition 🔒** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. Annual subscribers now get a free year of **[Perplexity Pro, Notion Plus, Superhuman, Linear, and Granola](https://www.lennysnewsletter.com/p/announcing-the-greatest-product-bundle).***
 
 *For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***
 

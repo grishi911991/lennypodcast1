@@ -3,12 +3,10 @@ title: "How to identify your ideal customer profile (ICP)"
 subtitle: "Part three of my seven-part series on kickstarting and scaling a B2B business"
 date: "2023-08-29"
 type: "newsletter"
-summary: "A deep dive into Part three of my seven-part series on kickstarting and scaling a B2B business, covering How to identify your ICP, Eventually, you’ll be forced to figure it out, and Be careful not to pattern-match too quickly."
+summary: "An overview of below, I’ll share a guide for nailing your ideal customer profile (ICP), dozens of stories of how founders identified their ICP, and as always, templates and tons of examples, covering How to identify your ICP, Eventually, you’ll be forced to figure it out, and Be careful not to pattern-match too quickly"
 tags: ["startups", "b2b", "leadership", "design", "engineering", "b2c"]
-word_count: 6598
+word_count: 6570
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/c572ff61-0f24-4cf5-b1f1-4e705e9fd94a_2014x1007.png)
 
@@ -44,7 +42,7 @@ Below, I’ll share a guide for nailing your ideal customer profile (ICP), dozen
 3. Data from *outbound sales* is the best signal for what’s working, versus leads from investors and friends.
 4. There are four common signs that you’re getting closer to your ICP:
 
-   1. A significant increase in your conversion rate
+1. A significant increase in your conversion rate
    2. A significant increase in enthusiasm
    3. A much stronger desire to take action now
    4. The nod (see below)
@@ -356,7 +354,7 @@ To support each point, I’ve included select segments of the quotes above here 
 
 1. Start by taking your best shot at picking the three most *unique* and *important* characteristics of your potential ideal customer [using this template](https://docs.google.com/spreadsheets/d/1DAajOv4KKm_cVMFgA694sP7mfFvieAPasWZVK_9TOcg/edit#gid=0):
 
-   1. Company size (e.g. 1,000-5,000 employees)
+1. Company size (e.g. 1,000-5,000 employees)
    2. Job title (e.g. engineering manager, social media manager)
    3. Pain point you’re solving (e.g. compliance, internal transparency)
    4. Company’s unique way of working (e.g. design-driven, operationally heavy)
@@ -367,7 +365,7 @@ To support each point, I’ve included select segments of the quotes above here 
    9. A unique place the user spends time (e.g. Node.js community)
 2. Signs you’re on the right track
 
-   1. Increased conversion rate
+1. Increased conversion rate
    2. Increased enthusiasm
    3. Desire to take action now
    4. The nod

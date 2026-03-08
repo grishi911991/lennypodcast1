@@ -3,7 +3,7 @@ title: "Lenny's Product Pass: 20+ free premium products, available exclusively f
 subtitle: "Over $25,000 in value for just $350. All the tools, community, and advice you need to build and grow a world-class product and career."
 date: "2025-07-29"
 type: "newsletter"
-summary: "A deep dive into Over $25,000 in value for just $350. All the tools, community, and advice you need to build and grow a world-class product and career, covering Why am I doing this?, Important offer details (read before subscribing):, and 💥 How to redeem the offer 💥."
+summary: "An overview of build: Lovable\\, Replit\\, Bolt\\, n8n, Amp, Factory, Devin\\, Warp, Magic Patterns, ElevenLabs\\ 4, covering Why am I doing this?, Important offer details (read before subscribing):, and 💥 How to redeem the offer 💥."
 tags: ["newsletter", "engineering", "design", "b2c", "b2b", "career"]
 word_count: 1090
 ---

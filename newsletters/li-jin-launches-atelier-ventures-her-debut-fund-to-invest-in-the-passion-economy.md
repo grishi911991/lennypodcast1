@@ -3,7 +3,7 @@ title: "Li Jin launches Atelier Ventures, her debut fund to invest in the passio
 subtitle: "A special edition of Lenny's Newsletter"
 date: "2021-02-16"
 type: "newsletter"
-summary: "A deep dive into A special edition of Lenny's Newsletter, covering Interview with Li Jin, founder of Atelier Ventures, What’s the story behind the name “Atelier”?, and Getting in touch with Li and Atelier Ventures."
+summary: "An overview of 👋 Hello, I’m Lenny, and welcome to a ✨ special edition ✨ of my weekly newsletter, covering Interview with Li Jin, founder of Atelier Ventures, What’s the story behind the name “Atelier”?, and Getting in touch with Li and Atelier Ventures."
 tags: ["startups", "b2c", "design", "strategy", "leadership", "newsletter"]
 word_count: 3028
 ---

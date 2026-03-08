@@ -3,7 +3,7 @@ title: "2020 Year in Review – Issue 58"
 subtitle: "Most popular posts, tweets, and a reflection on the year"
 date: "2020-12-29"
 type: "newsletter"
-summary: "A deep dive into Most popular posts, tweets, and a reflection on the year, covering Most popular posts this year, Most popular tweets this year, and Bonus: My favorite mother-in-law’s takeaways."
+summary: "An overview of a personally curated guide of the best resources for anything product, growth, startups, working with humans, or anything else that stresses you out at the office 4, covering Most popular posts this year, Most popular tweets this year, and Bonus: My favorite mother-in-law’s takeaways."
 tags: ["growth", "newsletter", "strategy", "b2c", "b2b", "design"]
 word_count: 973
 ---

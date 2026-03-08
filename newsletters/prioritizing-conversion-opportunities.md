@@ -2,7 +2,7 @@
 title: "Prioritizing conversion opportunities"
 date: "2020-05-26"
 type: "newsletter"
-summary: "A deep dive into Prioritizing conversion opportunities, covering [Jeff Chang](https://www.growthengblog.com/) — Growth Engineer @ Pinterest, [Lex Roman](https://lexroman.com) — Growth Designer, and Inspiration for the week ahead 🧠."
+summary: "An overview of below, you’ll find my suggestions, PLUS as a big bonus, I’ve asked three super-smart growth friends (Lex Roman, Jeff Chang, and Isaac Silverman) to share their perspectives, covering [Jeff Chang](https://www.growthengblog.com/) — Growth Engineer @ Pinterest, [Lex Roman](https://lexroman.com) — Growth Des"
 tags: ["growth", "design", "strategy", "go-to-market", "leadership", "b2c"]
 word_count: 1379
 ---
@@ -90,7 +90,7 @@ Thanks, friends!
 1. **Read**: [In a First, Renewable Energy Is Poised to Eclipse Coal in U.S.](https://www.nytimes.com/2020/05/13/climate/coronavirus-coal-electricity-renewables.html)
 2. **Build**: [IKEA Released Instructions on How to Build the 6 Best Blanket Forts For Your Home Quarantine](https://www.goodnewsnetwork.org/ikea-releases-6-blanket-fort-instructions/)
 
-   [![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f71af0e7-b76b-483b-b87f-2c6fbc49aaf0_800x800.jpeg)](https://substackcdn.com/image/fetch/$s_!ePqk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff71af0e7-b76b-483b-b87f-2c6fbc49aaf0_800x800.jpeg)
+[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f71af0e7-b76b-483b-b87f-2c6fbc49aaf0_800x800.jpeg)](https://substackcdn.com/image/fetch/$s_!ePqk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff71af0e7-b76b-483b-b87f-2c6fbc49aaf0_800x800.jpeg)
 3. **Watch:** [The Miracle Sudoku](https://www.youtube.com/watch?v=yKf9aUIxdb4&feature=youtu.be) — If you never thought a game of Sudoku could make you tear up, you’re wrong
 
 [Watch on YouTube](https://www.youtube.com/watch?v=yKf9aUIxdb4)

@@ -3,7 +3,7 @@ title: "Building AI product sense, part 2"
 subtitle: "A weekly ritual to help you understand and design trustworthy AI products for a messy world"
 date: "2026-02-10"
 type: "newsletter"
-summary: "A deep dive into A weekly ritual to help you understand and design trustworthy AI products for a messy world, covering Map the failure modes (and the intended behavior), Define a minimum viable quality (MVQ), and Acceptable bar."
+summary: "An overview of in part two of our in-depth series on building AI product sense (don’t miss part one), Dr, covering Map the failure modes (and the intended behavior), Define a minimum viable quality (MVQ), and Acceptable bar."
 tags: ["design", "ai", "product-management", "newsletter", "career", "leadership"]
 word_count: 3906
 ---
@@ -285,15 +285,15 @@ In the first section, you surfaced *where* the system breaks. Now you’ll decid
 
 - Take a real, messy input—a meeting transcript, a Slack thread, a support log—and feed it into the same AI chat multiple times. Ask the same question each time, for example:
 
-  - *“What were the top 5 decisions?”*
+- *“What were the top 5 decisions?”*
 - Then compare the answers side by side. Look for:
 
-  - *Did it pick different “decisions” each time?*
+- *Did it pick different “decisions” each time?*
   - *Did it invent decisions that weren’t in the text?*
   - *Did it miss the same important decision repeatedly?*
 - Mark what changed (and why it matters) and ask yourself:
 
-  - If a user saw the worst version of these 10 outputs, would they still trust the product?
+- If a user saw the worst version of these 10 outputs, would they still trust the product?
 - Add one guardrail based on what you saw:
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/053acaeb-c35f-45c6-a9e8-04f4b27a45f0_1456x1007.png)

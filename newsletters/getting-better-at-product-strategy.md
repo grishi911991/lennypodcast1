@@ -2,7 +2,7 @@
 title: "Getting better at product strategy"
 date: "2020-09-08"
 type: "newsletter"
-summary: "A deep dive into Getting better at product strategy, covering How do I get better at product strategy?, ✨ Strategy, and What is a strategy?."
+summary: "An overview of eventually, we took a step back and went through a thought exercise: what would the ideal guest experience look like, covering How do I get better at product strategy?, ✨ Strategy, and What is a strategy?."
 tags: ["strategy", "leadership", "design", "organization", "product-management", "newsletter"]
 word_count: 2936
 ---
@@ -189,7 +189,7 @@ Let’s look at this through the lens of the Instant Book example:
 3. **Solution**: Transition the marketplace to an “Instant Book’ model, by getting every host and guest to use Instant Book.
 4. **How do we achieve it:** We invest in three areas:
 
-   1. Give hosts all of the essential tools they need to be successful with Instant Book
+1. Give hosts all of the essential tools they need to be successful with Instant Book
    2. Incentivize hosts to enable Instant Book
    3. Encourage guests to choose Instant Book
 

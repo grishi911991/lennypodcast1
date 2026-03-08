@@ -3,12 +3,10 @@ title: "The Magic Loop"
 subtitle: "A framework for rapid career growth"
 date: "2023-09-19"
 type: "newsletter"
-summary: "A deep dive into A framework for rapid career growth, covering Asking to do more, Why the magic works, and The core loop."
+summary: "An overview of below, for the first time publicly, Ethan shares one of his most important career frameworks, The Magic Loop, covering Asking to do more, Why the magic works, and The core loop."
 tags: ["leadership", "career", "design", "growth", "engineering", "newsletter"]
-word_count: 5140
+word_count: 5112
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 I’m thrilled to bring you an important guest post by [Ethan Evans](https://www.linkedin.com/in/ethanevansvp/). During his 15 years at Amazon, Ethan helped invent Prime Video, Amazon Video, the Amazon Appstore, Prime Gaming (formerly Twitch Prime), and Twitch Commerce. He led global teams of over 800, holds more than 70 patents, and helped draft one of Amazon’s 14 core Leadership Principles, “Ownership.”
 

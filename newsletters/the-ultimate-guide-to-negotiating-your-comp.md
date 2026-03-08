@@ -3,14 +3,10 @@ title: "The ultimate guide to negotiating your comp"
 subtitle: "The step-by-step guide that’s helped hundreds of leaders secure life-changing compensation"
 date: "2025-05-06"
 type: "newsletter"
-summary: "A deep dive into The step-by-step guide that’s helped hundreds of leaders secure life-changing compensation, covering Your negotiation playbook, G: Gather intelligence that others miss, and 1. Organization dynamics."
+summary: "An overview of i’m excited to share the most practical and specific guide to negotiating comp that I’ve ever seen, covering Your negotiation playbook, G: Gather intelligence that others miss, and 1. Organization dynamics."
 tags: ["leadership", "design", "strategy", "career", "organization", "newsletter"]
-word_count: 6461
+word_count: 6369
 ---
-
-*👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***
-
-*Annual subscribers now get a free year of [Perplexity Pro, Notion, Superhuman, Linear, Granola, and more](https://www.lennysnewsletter.com/p/announcing-the-greatest-product-bundle). **[Subscribe now](https://www.lennysnewsletter.com/subscribe?).***
 
 I’m excited to share the most practical and specific guide to negotiating comp that I’ve ever seen. This approach is targeted at leaders (e.g., senior ICs and managers), but no matter your role, anyone can benefit from this incredibly pragmatic, direct, and practical collection of tactics and advice.
 

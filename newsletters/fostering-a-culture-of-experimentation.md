@@ -2,7 +2,7 @@
 title: "Fostering a culture of experimentation"
 date: "2020-09-22"
 type: "newsletter"
-summary: "A deep dive into Fostering a culture of experimentation, covering 2. 🔭 Align around a measurable north-star metric, 3. 🔗 Embed data scientists into your teams, and 4. 💞 Humanize the data."
+summary: "An overview of ## Q: My team is placing a much larger focus on experimentation and testing, and I was curious – how did Airbnb build such a strong culture of experimentation and data, covering 2. 🔭 Align around a measurable north-star metric, 3. 🔗 Embed data scientists into your teams, and 4. 💞 Humanize the data."
 tags: ["leadership", "analytics", "design", "growth", "engineering", "strategy"]
 word_count: 2465
 ---
@@ -145,7 +145,7 @@ See you next week!
 
 2. **Dance**: [iLe - Tu Rumba](https://www.youtube.com/watch?v=RTzL-G2kIA8) (via Tim Ferriss)
 
-   [Watch on YouTube](https://www.youtube.com/watch?v=RTzL-G2kIA8)
+[Watch on YouTube](https://www.youtube.com/watch?v=RTzL-G2kIA8)
 3. **Get feedback**: [Discovery Assist](https://discoveryassist.firstround.com/) — a new offering by [First Round Capital](https://firstround.com/) that gives founders free access to companies to do customer discovery and feedback
 
 These paid editions are intended for a single recipient, but occasional sharing is totally fine. If you would like to order multiple subscriptions for your team with a group discount (min 5) just reply to this email.

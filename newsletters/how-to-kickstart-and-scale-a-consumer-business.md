@@ -3,7 +3,7 @@ title: "How to kickstart and scale a consumer business"
 subtitle: "Step 1: Come up with an idea"
 date: "2022-07-05"
 type: "newsletter"
-summary: "A deep dive into Step 1: Come up with an idea, covering High-level takeaways, How to come up with a startup idea, and Warby Parker."
+summary: "An overview of later this year, I’ll share a similar playbook for B2B businesses, covering High-level takeaways, How to come up with a startup idea, and Warby Parker."
 tags: ["startups", "design", "b2c", "newsletter", "strategy", "growth"]
 word_count: 14533
 ---

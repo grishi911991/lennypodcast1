@@ -3,12 +3,10 @@ title: "Product management career ladders"
 subtitle: "Examples, templates, titles, and attributes from 20+ companies, including Facebook, Google, DoorDash, Airbnb, Instacart, Lyft, Uber, and many more"
 date: "2022-05-24"
 type: "newsletter"
-summary: "A deep dive into Examples, templates, titles, and attributes from 20+ companies, including Facebook, Google, DoorDash, Airbnb, Instacart, Lyft, Uber, and many more, covering Takeaways from reviewing these career ladders, 📚 Further study, and 📣 Join Lenny’s Talent Collective 📣."
+summary: "An overview of leveling frameworks, career tracks, competencies, etc.) have long been secretive and mysterious, covering Takeaways from reviewing these career ladders, 📚 Further study, and 📣 Join Lenny’s Talent Collective 📣."
 tags: ["leadership", "product-management", "career", "newsletter", "strategy", "design"]
-word_count: 901
+word_count: 848
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice. Now, on to this week’s post…*
 
 > ## Q: I’m working on our product management career ladder, and I’m looking for examples of how other companies do it.
 
@@ -36,12 +34,12 @@ I’ve collected dozens of career ladders from all of the big companies, and tho
 2. When there’s a manager track, you can switch at L6 (i.e. Sr. Product Manager)
 3. The most common title sequences:
 
-   1. **IC:** Associate Product Manager (L3) → Product Manager (L4-L5) → Sr. Product Manager (L6) → Principal Product Manager (L7)
+1. **IC:** Associate Product Manager (L3) → Product Manager (L4-L5) → Sr. Product Manager (L6) → Principal Product Manager (L7)
    2. **Manager:** Group Product Manager (L7) → Director of Product Management (L8) → Sr. Director of Product Management (L9) → VP (L10)
    3. **Single track:** Associate Product Manager (L3) → Product Manager (L4) → Sr. Product Manager (L5) → Group Product Manager (L6) → Director of Product Management (L7) → Sr. Director of Product Management (L8) → VP (L9)
 4. Most common attributes/competencies/skills (in order):
 
-   1. Leadership
+1. Leadership
    2. Impact
    3. Scope
    4. Execution

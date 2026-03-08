@@ -3,7 +3,7 @@ title: "How to kickstart and scale a marketplace business"
 subtitle: "Insights from 17 of today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more"
 date: "2019-11-20"
 type: "newsletter"
-summary: "A practical overview of insights from 17 of today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more, covering What is a marketplace business, anyway?, Why are marketplaces great businesses?, and Important disclaimers."
+summary: "An overview of i’ve consolidated their learnings into a sort-of-playbook to kickstart and grow a successful marketplace business — which I’ll be sharing as bite-sized posts over the next few weeks:, covering What is a marketplace business, anyway?, Why are marketplaces great businesses?, and Important disclaimers."
 tags: ["strategy", "growth", "newsletter", "design", "startups", "career"]
 word_count: 2533
 ---

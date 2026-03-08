@@ -3,12 +3,10 @@ title: "How to build a killer sales pitch"
 subtitle: "And why your real competition is “no decision”"
 date: "2023-10-17"
 type: "newsletter"
-summary: "A deep dive into And why your real competition is “no decision”, covering Selling is hard, but buying is harder, A typical B2B purchase process, and The origins of a better pitch structure."
+summary: "An overview of i suspect this post will transform how you pitch your product, covering Selling is hard, but buying is harder, A typical B2B purchase process, and The origins of a better pitch structure."
 tags: ["b2b", "design", "go-to-market", "startups", "strategy", "newsletter"]
-word_count: 3819
+word_count: 3791
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 I suck at selling. I bet you do too. But if you’re building a startup, or leading a product team, you need to build this muscle. We saw in [last week’s post](https://www.lennysnewsletter.com/i/135973645/always-start-with-founder-led-sales) how important founder-led sales is in the early days of a startup, and as we’ll see in next week’s post, it only gets more critical as your product grows. Thus, I’m always on the lookout for actionable advice on how to get better at sales. When I heard that [April Dunford](https://www.aprildunford.com/about) ([frequent](https://www.lennysnewsletter.com/p/positioning) [collaborator](https://www.lennysnewsletter.com/p/april-dunford-on-product-positioning#details), and author of the amazing bestseller *[Obviously Awesome](https://www.amazon.com/Obviously-Awesome-Product-Positioning-Customers/dp/1999023005)*) was working on a new book about sales, I knew it would be outstanding (it is). So I convinced her to write a guest post sharing some of the best advice from the book. Per usual, she overdelivered. I suspect this post will transform how you pitch your product.
 
@@ -104,12 +102,12 @@ Using the improved sales pitch structure, the flow would look more like this:
 1. We know from working with e-commerce businesses like yours that customer service can drive brand loyalty and growth.
 2. You have choices in the approach you take to customer service. Here’s what we have seen with our customers:
 
-   1. **Use a shared inbox:** Service users love it because it’s easy to get started. The downside is, as you grow, you will want more advanced service features, like assignments and prioritization, and you will have to move to something else.
+1. **Use a shared inbox:** Service users love it because it’s easy to get started. The downside is, as you grow, you will want more advanced service features, like assignments and prioritization, and you will have to move to something else.
    2. **Use a traditional help-desk tool:** This gives you all the features a growing customer service group needs; unfortunately, it’s a lot harder for the team to use. The bigger issue here is that these tools were designed to reduce costs—by driving customers to lower-cost channels and minimizing their time with agents—not to give customers an amazing experience.
 3. We think what e-comm businesses really need is an easy-to-use tool that has advanced features so they never outgrow it, but was designed from the ground up to provide an amazing customer experience. Would you agree with that?
 4. Let me show you how we do that (this is the follow-through and can be a demo):
 
-   1. Show how easy it is to use
+1. Show how easy it is to use
    2. Show the advanced features, emphasizing that you won’t outgrow it
    3. Show the features oriented around giving a great customer experience—a customer chooses the channel, is not assigned a “ticket” number, etc.
    4. Show case study examples that demonstrate the improvement in customer loyalty and revenue
@@ -181,13 +179,13 @@ Using the improved sales pitch structure, the flow would look more like this:
 2. Today, APIs are built, managed, and distributed using a siloed set of tools, each used by separate teams across the API lifecycle, which allows individual teams to choose a tool that is specific to their task. This siloed approach, however, makes it impossible to govern API quality across the lifecycle. This often leads to APIs that are badly designed, inconsistent, and poorly documented, resulting in their being difficult to use and understand. [*alternative approaches*]
 3. If we believe APIs are important to our business, we need to take an API-first approach—one that would:
 
-   1. provide an integrated set of tools across the entire lifecycle to improve API quality
+1. provide an integrated set of tools across the entire lifecycle to improve API quality
    2. allow teams to efficiently collaborate to solve problems quickly
    3. provide a repository for APIs with documentation, test cases, and anything else consumers need to make it easy for customers to use and consume the APIs
    4. Would you agree with this? [*perfect world*]
    5. Let me show you how we do that [*differentiated value*]:
 
-      1. Show the integrated toolset, including what gets replaced and what Postman integrates with. Show how governance allows for higher-quality APIs
+1. Show the integrated toolset, including what gets replaced and what Postman integrates with. Show how governance allows for higher-quality APIs
       2. Show collaboration and how that allows teams to ship faster
       3. Show collections and the experience for API consumers
       4. Show case study examples and call out the ROI achieved and impact to the business

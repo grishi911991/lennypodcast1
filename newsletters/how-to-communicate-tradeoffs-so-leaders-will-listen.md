@@ -3,12 +3,10 @@ title: "How to communicate tradeoffs so leaders will listen"
 subtitle: "Tactical tips for teeing up critical decisions without pissing leaders off"
 date: "2024-09-10"
 type: "newsletter"
-summary: "A deep dive into Tactical tips for teeing up critical decisions without pissing leaders off, covering How to frame tradeoffs effectively, 1. Repetition doesn’t spoil the prayer, and 3. Company first, team second."
+summary: "An overview of below, she shares her hard-earned playbook for making tradeoffs crystal clear to even the busiest leaders, covering How to frame tradeoffs effectively, 1. Repetition doesn’t spoil the prayer, and 3. Company first, team second."
 tags: ["leadership", "product-management", "newsletter", "design", "strategy", "organization"]
-word_count: 4848
+word_count: 4784
 ---
-
-*👋 Hey, I’m Lenny, and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***
 
 We all know that sinking feeling you get when everything is on track, your team is humming—and then an exec drops a high-priority feature request on your team. How you handle that ask, and how well you’re able to articulate the tradeoffs required to take on this new work, is a PM superpower. It’s one that can save you and your team from unnecessary stress while helping you do what’s best for the company’s future.
 

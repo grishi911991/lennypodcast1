@@ -3,14 +3,10 @@ title: "Make product management fun again with AI agents"
 subtitle: "A guide to AI agents for product managers"
 date: "2025-04-29"
 type: "newsletter"
-summary: "A deep dive into A guide to AI agents for product managers, covering What is an AI agent?, Launch your first AI agent right now, and Plan your second AI agent."
+summary: "An overview of now he’s back with a guide to using AI agents to make PMing fun again, which I predict will be in the top 5 most popular posts of all time, covering What is an AI agent?, Launch your first AI agent right now, and Plan your second AI agent."
 tags: ["ai", "design", "leadership", "product-management", "newsletter", "go-to-market"]
-word_count: 5553
+word_count: 5473
 ---
-
-*👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***
-
-*Annual subscribers now get a free year of [Superhuman, Notion, Linear, Perplexity Pro, Granola, and more](https://www.lennysnewsletter.com/p/announcing-the-greatest-product-bundle). **[Subscribe now](https://www.lennysnewsletter.com/subscribe?).***
 
 Tal Raviv’s [last guest post](https://www.lennysnewsletter.com/p/product-manager-is-an-unfair-role) on working “unfairly” as a PM is my fourth most popular of all time, and [his podcast episode](https://www.youtube.com/watch?v=wFhurV1l6Jk) is a huge fan favorite. Now he’s back with a guide to using AI agents to make PMing fun again, which I predict will be in the top 5 most popular posts of all time. [Editor’s note: this prediction proved to be true].
 
@@ -425,7 +421,7 @@ So implement your ~~first~~ second agent today. Then your third. Not only will y
 
 - PMs
 
-  - Ursula Sage
+- Ursula Sage
   - Amir Klein
   - Tony Privitelli
   - Eliran Zagbiv
@@ -433,7 +429,7 @@ So implement your ~~first~~ second agent today. Then your third. Not only will y
   - Orr Weil
 - AI agent product leaders
 
-  - Jacob Bank ([Relay App](https://www.relay.app/))
+- Jacob Bank ([Relay App](https://www.relay.app/))
   - Justin Fineberg and Jake Rosenthal ([Cassidy AI](https://www.cassidyai.com/))
   - Max Brodeur-Urbas ([Gumloop](https://www.gumloop.com/))
   - Flo Crivello ([Lindy AI](https://lindy.ai/))

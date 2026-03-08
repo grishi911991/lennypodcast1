@@ -3,12 +3,10 @@ title: "Growth inflections"
 subtitle: "Stories behind growth unlocks for Figma, Facebook, Airbnb, YouTube, Tinder, DoorDash, and others"
 date: "2023-02-14"
 type: "newsletter"
-summary: "A deep dive into Stories behind growth unlocks for Figma, Facebook, Airbnb, YouTube, Tinder, DoorDash, and others, covering 1. Product improvements, Figma (releasing team libraries), and Snap (launching ephemeral messaging, Stories, and face filters)."
+summary: "An overview of what have you found most often precedes an inflection in growth, covering 1. Product improvements, Figma (releasing team libraries), and Snap (launching ephemeral messaging, Stories, and face filters)."
 tags: ["growth", "go-to-market", "design", "strategy", "leadership", "newsletter"]
-word_count: 4797
+word_count: 4769
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and working with humans.*
 
 > ## Q: My product is growing, but slowly. I’m wondering if growth will ever take off. What have you found most often precedes an inflection in growth?
 

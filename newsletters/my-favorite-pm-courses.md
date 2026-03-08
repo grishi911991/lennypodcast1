@@ -3,12 +3,10 @@ title: "My favorite PM courses"
 subtitle: "Five courses for senior PMs, and five for up-and-coming PMs"
 date: "2022-12-20"
 type: "newsletter"
-summary: "A deep dive into Five courses for senior PMs, and five for up-and-coming PMs, covering 5 courses to check out for senior PMs, Honorable mentions, and 📣 Join Lenny’s Talent Collective 📣."
+summary: "An overview of > ## Q: What are the best PM courses out there, covering 5 courses to check out for senior PMs, Honorable mentions, and 📣 Join Lenny’s Talent Collective 📣."
 tags: ["product-management", "design", "growth", "career", "leadership", "analytics"]
-word_count: 1176
+word_count: 1141
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 paid subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*
 
 > ## Q: What are the best PM courses out there?
 
@@ -43,12 +41,12 @@ Here are some additional courses to check out, including a few that are self-pac
 
 1. Reforge courses
 
-   1. **[Mastering Product Management](https://www.reforge.com/programs/mastering-product-management)**
+1. **[Mastering Product Management](https://www.reforge.com/programs/mastering-product-management)**
    2. **[Experimentation + Testing](https://www.reforge.com/programs/experimentation-testing)**
    3. **[Retention + Engagement](https://www.reforge.com/programs/retention-and-engagement)**
 2. Maven courses
 
-   1. **[Break into AI Product Management & Get Certified](https://maven.com/marily-nika/technical-product-management)** by [Marily Nika](https://www.linkedin.com/in/marilynika/)
+1. **[Break into AI Product Management & Get Certified](https://maven.com/marily-nika/technical-product-management)** by [Marily Nika](https://www.linkedin.com/in/marilynika/)
    2. **[Launch Your Product Management Career](https://maven.com/peter-yang/launch-your-product-management-career)** by [Peter Yang](https://twitter.com/petergyang)
    3. **[Building B2B Marketing](https://maven.com/mkt1/building-marketing)** by [Emily Kramer](https://www.linkedin.com/in/emilykramer/)
    4. **[Product Psychology Bootcamp](https://maven.com/behavioral-design/bd-bootcamp)** by [Nir Eyal](https://www.nirandfar.com/)

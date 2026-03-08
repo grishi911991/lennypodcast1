@@ -3,7 +3,7 @@ title: "The Best of Lenny’s Newsletter 2021"
 subtitle: "My all-time best posts"
 date: "2021-08-17"
 type: "newsletter"
-summary: "A deep dive into The Best of Lenny’s Newsletter 2021, covering 📈 Growth strategy, 🤌 Product management, the work, and 🦸‍♀️ Product management, the career."
+summary: "An overview of the Minto Pyramid Principle and the SCR framework 7, covering 📈 Growth strategy, 🤌 Product management, the work, and 🦸‍♀️ Product management, the career."
 tags: ["newsletter", "strategy", "product-management", "leadership", "growth", "career"]
 word_count: 1381
 ---

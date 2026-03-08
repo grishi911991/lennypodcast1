@@ -3,12 +3,10 @@ title: "My favorite PM interview questions"
 subtitle: "Ten great interview questions for product managers, plus my favorite generalist questions"
 date: "2021-06-15"
 type: "newsletter"
-summary: "A deep dive into Ten great interview questions for product managers, plus my favorite generalist questions, covering 1. Impact, 2. Collaboration, and 3. Ownership."
+summary: "An overview of > ## Q: What are your favorite interview questions when interviewing senior Product Managers, covering 1. Impact, 2. Collaboration, and 3. Ownership."
 tags: ["leadership", "career", "product-management", "design", "newsletter", "strategy"]
-word_count: 1872
+word_count: 1820
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 [Share Lenny's Newsletter](https://www.lennysnewsletter.com/?action=share)
 

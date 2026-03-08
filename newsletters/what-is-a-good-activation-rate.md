@@ -3,7 +3,7 @@ title: "What is a good activation rate"
 subtitle: "Benchmarks and advice for increasing your activation rate, based on a survey of 500+ products"
 date: "2022-10-25"
 type: "newsletter"
-summary: "A deep dive into Benchmarks and advice for increasing your activation rate, based on a survey of 500+ products, covering 1. What is activation rate?, 2. What are examples of activation milestones?, and 3. What is a good activation rate?."
+summary: "An overview of the Racecar Growth Framework—expanded and illustrated, covering 1. What is activation rate?, 2. What are examples of activation milestones?, and 3. What is a good activation rate?."
 tags: ["growth", "design", "b2b", "newsletter", "strategy", "leadership"]
 word_count: 3065
 ---
@@ -258,29 +258,29 @@ Here are direct quotes from survey responders sharing what most helped them incr
 
 1. Personalization
 
-   1. “Personalized product tour depending on user’s goal”
+1. “Personalized product tour depending on user’s goal”
    2. “Personalized onboarding and recommendations”
    3. “Personalize first product experience based on user profile/interests”
    4. “Customized pitch to every potential client”
 2. Checklists
 
-   1. “Dashboard with checklists and help resources (our solution is all-in-one and there are lots of features, so it takes time for new users to adopt the main ones; that’s why they need additional resources)”
+1. “Dashboard with checklists and help resources (our solution is all-in-one and there are lots of features, so it takes time for new users to adopt the main ones; that’s why they need additional resources)”
    2. “Embedded checklists”
    3. “Adding guided onboarding to the product with a checklist and limiting the number of actions for users at the beginning of their journey”
    4. “Adding an onboarding section describing the steps needed to activate”
 3. Social proof
 
-   1. “Social proof/create peer confidence”
+1. “Social proof/create peer confidence”
    2. “Testimonials on checkout page”
    3. “New content with high-profile instructors”
    4. “User reviews”
 4. Marketplace dynamics
 
-   1. “Adding supply”
+1. “Adding supply”
    2. “Limiting supply entering the marketplace. Too much supply for too little demand meant less activation”
 5. Dedicated resources
 
-   1. “A team dedicated to onboarding”
+1. “A team dedicated to onboarding”
    2. “Hiring more people to build out additional tests, new page design, additional labor to process leads”
 6. “Improving install speed”
 7. “Dropping users in the community directly after onboarding”

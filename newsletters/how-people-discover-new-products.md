@@ -3,7 +3,7 @@ title: "How people discover new products"
 subtitle: "The seven places we learn about new stuff"
 date: "2021-06-08"
 type: "newsletter"
-summary: "A deep dive into The seven places we learn about new stuff, covering How people learn about new products, 1. Friends or colleagues tell you about it, and Where to go next."
+summary: "An overview of > ## Q: I’m thinking about my growth strategy, and I know the obvious ways to grow, like Facebook ads and SEO, but what else should I be thinking about when it comes to building awareness for my product, covering How people learn about new products, 1. Friends or colleagues tell you about it, and Where t"
 tags: ["growth", "design", "b2b", "newsletter", "leadership", "b2c"]
 word_count: 2170
 ---

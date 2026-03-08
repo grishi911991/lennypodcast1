@@ -3,12 +3,10 @@ title: "Skills PMs need to build"
 subtitle: "What I learned from studying twenty PM career ladders"
 date: "2021-05-25"
 type: "newsletter"
-summary: "An overview of What I learned from studying twenty PM career ladders, covering The top 10 jobs of a product manager, 1. Leadership, and 2. Execution."
+summary: "An overview of if you’re lucky, your manager has shared what’s called a career ladder (also known as a leveling framework, career map, role guideline, competencies, or attributes list), which lays out the concrete expectations for your role at your level, covering The top 10 jobs of a product manager, 1. Leadership, an"
 tags: ["leadership", "strategy", "product-management", "design", "organization", "career"]
-word_count: 3558
+word_count: 3506
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: I’ve been a PM at a mid-sized company for a couple of years now, and I’m still not sure what skills I should be building to be super-successful long term. What are the most important set of skills a PM needs to develop?
 

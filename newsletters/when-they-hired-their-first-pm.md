@@ -3,12 +3,10 @@ title: "When they hired their first PM"
 subtitle: "Lessons, timelines, and stories from Pinterest, Looker, Instagram, Segment, Snap, Notion, and 25+ other top companies"
 date: "2023-11-14"
 type: "newsletter"
-summary: "A deep dive into Lessons, timelines, and stories from Pinterest, Looker, Instagram, Segment, Snap, Notion, and 25+ other top companies, covering 📚 Further study, 🙄 Hiring? Or looking for a new job?, and product strategy and execution."
+summary: "An overview of > ## Q: When do companies typically hire their first product manager, covering 📚 Further study, 🙄 Hiring? Or looking for a new job?, and product strategy and execution."
 tags: ["product-management", "startups", "leadership", "design", "strategy", "career"]
-word_count: 3604
+word_count: 3576
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 *P.S. Don’t miss [Lennybot](https://www.lennybot.com/)—my AI chatbot that’s trained on every newsletter post and podcast interview. It’s very good.*
 
@@ -27,7 +25,7 @@ I reached out to 30 companies to find this out, and here you go:
 7. **In terms of timing, there’s no one way to do it.** Companies that hired a PM early did great (e.g. [Snyk](https://snyk.io/), [Ramp](https://ramp.com/), [Slack](http://slack.com/)), and companies that waited a long time (e.g. [Stripe](https://stripe.com/), [Figma](https://figma.com/), Notion) did great.
 8. Companies that waited a long time to hire their PM had different reasons to wait:
 
-   1. Notion spent much of that time (about three years) looking for product-market fit.
+1. Notion spent much of that time (about three years) looking for product-market fit.
    2. Stripe was building an engineering-oriented product and hired top-tier product-minded engineers, so they didn’t have a strong need for PMs.
    3. [Snap](https://snap.com/en-US) hired designers who took on the PM duties, which, from what I hear, ended up being fairly chaotic. They eventually hired a PM to lead their initial monetization efforts.
 9. **Companies that hired a PM early, like [Ramp](https://ramp.com/) and [Snyk](https://snyk.io/), did so because they didn’t have the skills or time to do the product job well**, and they knew their product would make or break the business. More on this below.

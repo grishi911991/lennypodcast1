@@ -3,7 +3,7 @@ title: "Kickstarting supply in a labor marketplace"
 subtitle: "Growth lessons from over a dozen of today's fastest-growing labor marketplaces"
 date: "2021-07-13"
 type: "newsletter"
-summary: "A deep dive into Growth lessons from over a dozen of today's fastest-growing labor marketplaces, covering How to kickstarting supply in a labor marketplace, 1. Job boards, and 2. Targeted direct outreach."
+summary: "An overview of > ## Q: I’m building a labor marketplace (kind of like Thumbtack or Hired) and I’m wondering—how do labor marketplaces generally find their supply, covering How to kickstarting supply in a labor marketplace, 1. Job boards, and 2. Targeted direct outreach."
 tags: ["strategy", "design", "career", "growth", "b2c", "newsletter"]
 word_count: 2699
 ---

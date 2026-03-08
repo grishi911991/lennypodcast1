@@ -2,7 +2,7 @@
 title: "This Week #3: Finding product/market fit, interviewing for a Director of PM role, and structuring discussions with senior leaders"
 date: "2019-10-01"
 type: "newsletter"
-summary: "A deep dive into Finding product/market fit, interviewing for a Director of PM role, and structuring discussions with senior leaders, covering team leadership, product design, and career development."
+summary: "An overview of what should I be asking them to know if I have Product/Market Fit, covering team leadership, product design, and career development."
 tags: ["leadership", "design", "career", "strategy", "startups", "newsletter"]
 word_count: 1797
 ---

@@ -3,7 +3,7 @@ title: "Five principles for successfully managing managers"
 subtitle: "Why skip leads are the load-bearing pillars of your organization"
 date: "2025-05-20"
 type: "newsletter"
-summary: "An examination of Why skip leads are the load-bearing pillars of your organization, covering 2. Conduct the API endpoint experiment, 3. Never undermine, and 4. Never cover."
+summary: "An overview of after stepping down a few weeks ago, he’s spending his newfound time crystallizing his most important leadership lessons learned over the past decade, covering 2. Conduct the API endpoint experiment, 3. Never undermine, and 4. Never cover."
 tags: ["leadership", "design", "newsletter", "startups", "strategy", "analytics"]
 word_count: 3251
 ---

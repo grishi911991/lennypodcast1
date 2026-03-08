@@ -2,12 +2,10 @@
 title: "Differentiating your product"
 date: "2022-01-11"
 type: "newsletter"
-summary: "A deep dive into Differentiating your product, covering 1. Be the cheapest, 2. Be the highest quality, and 3. Be the most convenient."
+summary: "An overview of > ## Q: I know differentiation is important, but why is that, and what are ways we can differentiate our product, covering 1. Be the cheapest, 2. Be the highest quality, and 3. Be the most convenient."
 tags: ["strategy", "design", "go-to-market", "newsletter", "leadership", "product-management"]
-word_count: 2060
+word_count: 2015
 ---
-
-*Hey there 👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: **I know differentiation is important, but why is that, and what are ways we can differentiate our product?**
 

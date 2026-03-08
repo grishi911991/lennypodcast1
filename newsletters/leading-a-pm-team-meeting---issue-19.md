@@ -2,7 +2,7 @@
 title: "Leading a PM team meeting - Issue 19"
 date: "2020-03-24"
 type: "newsletter"
-summary: "A deep dive into Leading a PM team meeting - Issue 19, covering Inspirations for the week ahead 🧠, team leadership, and product strategy and execution."
+summary: "An overview of ### My top five tips for leading effective PM team meetings:, covering Inspirations for the week ahead 🧠, team leadership, and product strategy and execution."
 tags: ["leadership", "product-management", "newsletter", "organization", "analytics", "b2c"]
 word_count: 856
 ---
@@ -71,7 +71,7 @@ Give these tips a shot and let me know how it goes. And if you have any other ti
 
 1. **Listen**: [The Rotterdam Philharmonic Orchestra](https://www.youtube.com/watch?v=3eXT60rbBVk) adjusting to their new reality — warning: you may tear up (via Omaira, my mother-in-law)
 
-   [Watch on YouTube](https://www.youtube.com/watch?v=3eXT60rbBVk)
+[Watch on YouTube](https://www.youtube.com/watch?v=3eXT60rbBVk)
 2. **Watch**: [This commentator’s got no live sport so he’s commentating on everyday life](https://www.thepoke.co.uk/2020/03/20/this-commentators-got-no-live-sport-left-so-hes-commentating-on-everyday-life-and-its-brilliant/) (via [my sister](https://twitter.com/yelenart))
 3. **Read:** [Coronavirus pandemic leading to huge drop in air pollution](https://www.theguardian.com/environment/2020/mar/23/coronavirus-pandemic-leading-to-huge-drop-in-air-pollution) — “Largest scale experiment ever” shows what is possible.
 

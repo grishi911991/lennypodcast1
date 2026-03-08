@@ -3,12 +3,10 @@ title: "What 5 years at Reddit taught us about building for a highly opinionated
 subtitle: "A framework, from the front lines of Reddit, for turning a sometimes combative relationship with users into a strong, productive partnership"
 date: "2023-06-27"
 type: "newsletter"
-summary: "A deep dive into A framework, from the front lines of Reddit, for turning a sometimes combative relationship with users into a strong, productive partnership, covering 1. Identify and measure your Trust Vault, 1. Assemble a representative group, and 3. Build process and cadence for connecting."
+summary: "An overview of we both spent more than five years at Reddit, and through blood, sweat, and tears, we developed a framework that helped turn a sometimes combative relationship with users into a strong, productive partnership most of the time, covering 1. Identify and measure your Trust Vault, 1. Assemble a representativ"
 tags: ["leadership", "design", "b2c", "go-to-market", "newsletter", "product-management"]
-word_count: 4547
+word_count: 4519
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 For this week’s guest series, I’m excited to bring you an incredible post by [Evan Hamilton](https://www.linkedin.com/in/evanhamilton/) and [Tyler Swartz](https://twitter.com/tylerswartz), on a topic that is both timely and near and dear to my heart. While leading the Airbnb host team, I had to learn to deal with a highly vocal Airbnb host community while making constant changes to the product. Although Airbnb hosts aren’t as opinionated as Reddit users, their homes and livelihoods are on the line, so the stakes are high for them. I truly wish I’d had this guide then. Thank you, Evan and Tyler, for sharing your story.
 

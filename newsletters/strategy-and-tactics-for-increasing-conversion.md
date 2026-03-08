@@ -2,7 +2,7 @@
 title: "Strategy and tactics for increasing conversion"
 date: "2020-04-14"
 type: "newsletter"
-summary: "A deep dive into Strategy and tactics for increasing conversion, covering 1. Keeping users in the flow, 2. Bringing users back into the flow, and Inspiration for the week ahead 🧠."
+summary: "An overview of what had the most impact on conversion at Airbnb, covering 1. Keeping users in the flow, 2. Bringing users back into the flow, and Inspiration for the week ahead 🧠."
 tags: ["growth", "analytics", "leadership", "newsletter", "strategy", "design"]
 word_count: 1498
 ---

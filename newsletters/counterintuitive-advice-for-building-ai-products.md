@@ -3,12 +3,10 @@ title: "Counterintuitive advice for building AI products"
 subtitle: "Lessons from 20+ top product builders, including Scott Belsky, Elad Gil, Rahul Vohra, and Sarah Guo"
 date: "2024-07-02"
 type: "newsletter"
-summary: "A practical overview of lessons from 20+ top product builders, including Scott Belsky, Elad Gil, Rahul Vohra, and Sarah Guo, covering 5. Be intentional about your initial wedge workflow, 9. Also anticipate the base model constantly improving, and 10. Watch out for scalability bottlenecks."
+summary: "An overview of but most of the advice out there is full of big, lofty ideas and light on tactics rooted in actual experience that you can implement today, covering 5. Be intentional about your initial wedge workflow, 9. Also anticipate the base model constantly improving, and 10. Watch out for scalability bottlenecks."
 tags: ["design", "ai", "startups", "growth", "newsletter", "analytics"]
-word_count: 3493
+word_count: 3429
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***
 
 You’re either building AI into your product now or you will be soon. And you’re probably already swimming in advice on the subject. But most of the advice out there is full of big, lofty ideas and light on tactics rooted in actual experience that you can implement today. So I teamed up with frequent collaborator [Kyle Poyar](https://www.linkedin.com/in/kyle-poyar/) to interview more than 20 successful builders and founders—people who have learned about building AI products the hard way—to share their biggest surprises and counterintuitive lessons. Many of these insights surprised me and got me thinking in a different way. I hope they will for you too.
 

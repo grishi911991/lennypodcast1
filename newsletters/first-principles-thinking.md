@@ -3,12 +3,10 @@ title: "First-principles thinking"
 subtitle: "What it means, how to apply it, and tons of examples of first-principles thinking in action"
 date: "2023-12-19"
 type: "newsletter"
-summary: "An overview of What it means, how to apply it, and tons of examples of first-principles thinking in action, covering Examples, big and small, Example 1: Building the Square Cash Card—[Ayo Omojola](https://www.linkedin.com/in/omojola), and Example 2: Building OpenAI—[Ilya Sutskever](https://www.linkedin.com/in/ilya-suts"
+summary: "An overview of > ## Q: I’ve heard your podcast guests occasionally mention “first-principles thinking.” What exactly is first-principles thinking, and how do I use it in my work, covering Examples, big and small, Example 1: Building the Square Cash Card—[Ayo Omojola](https://www.linkedin.com/in/omojola), and Example 2:"
 tags: ["design", "career", "ai", "b2c", "growth", "newsletter"]
-word_count: 4774
+word_count: 4746
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 *P.S. Don’t miss **[Lennybot](https://www.lennybot.com/)** ✨ (an AI chatbot trained on my newsletter posts, podcast interviews, and more) and my new **[Swag Store](https://lennyswag.com/)** (great gifts for your favorite PMs, or yourself!).*
 
@@ -183,9 +181,9 @@ In the most quoted example of all, here’s a one-minute clip of Elon explaining
 2. **Identify each lever/component that is keeping you from achieving this goal/vision (e.g. lowest prices, fastest delivery, highest selection)**
 3. **Systematically question every assumption that you and your colleagues have about what is keeping you from moving these levers**
 
-   1. **Ask fertile questions**
+1. **Ask fertile questions**
 
-      1. Confirming questions: “Are we sure that’s true?”
+1. Confirming questions: “Are we sure that’s true?”
       2. What-if questions: “*What if* this were possible?”
       3. Possibility questions: “What would need to be true for this to be possible?”
       4. Confidence questions: “How confident are you in that conclusion?”
@@ -197,14 +195,14 @@ In the most quoted example of all, here’s a one-minute clip of Elon explaining
       10. Certainty questions: “What do we know to be absolutely true?”
    2. **Go to the source**
 
-      1. Visit the factory
+1. Visit the factory
       2. Read the primary research
       3. Talk to the people making the raw ingredients (or APIs)
       4. Push back on gatekeepers
       5. Question “authority”—remember that we have a [bias to trust authority](https://en.wikipedia.org/wiki/Authority_bias)
    3. **Try it before you conclude it’s not possible**
 
-      1. Run a quick experiment
+1. Run a quick experiment
       2. Crunch your own numbers
       3. Put together a skunkworks team to give it a shot
 
@@ -241,7 +239,7 @@ Tl;dr: Think different.
 4. *[Where Good Ideas Come From](https://www.amazon.com/Where-Good-Ideas-Come-Innovation/dp/1594485380)* [by Steven Johnson](https://www.amazon.com/Where-Good-Ideas-Come-Innovation/dp/1594485380)
 5. Listen to folks who’ve come on my podcast who think very differently:
 
-   1. [Brian Chesky](https://www.lennyspodcast.com/brian-cheskys-new-playbook/)
+1. [Brian Chesky](https://www.lennyspodcast.com/brian-cheskys-new-playbook/)
    2. [Jason Fried](https://www.lennyspodcast.com/jason-fried-challenges-your-thinking-on-fundraising-goals-growth-and-more/?)
    3. [Karri Saarinen](https://www.lennyspodcast.com/inside-linear-building-with-taste-craft-and-focus-karri-saarinen-co-founder-designer-ceo/)
    4. [Claire Hughes Johnson](https://youtu.be/Mv0o9o4MRh0?si=a1WpyCta0WU4EcKh)

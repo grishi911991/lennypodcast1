@@ -3,7 +3,7 @@ title: "Becoming a senior Product Manager"
 subtitle: "by Jackie Bavaro"
 date: "2021-02-09"
 type: "newsletter"
-summary: "A deep dive into Becoming a senior Product Manager, covering In summary, start these three things today, 🔥 Job opening of the week: Bubble, and 🧠 Inspiration for the week ahead."
+summary: "An overview of > ## Q: What does it take to become a “senior” Product Manager, covering In summary, start these three things today, 🔥 Job opening of the week: Bubble, and 🧠 Inspiration for the week ahead."
 tags: ["strategy", "leadership", "product-management", "career", "design", "go-to-market"]
 word_count: 2515
 ---

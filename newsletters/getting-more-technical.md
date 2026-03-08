@@ -2,12 +2,10 @@
 title: "Getting more technical"
 date: "2021-09-21"
 type: "newsletter"
-summary: "A deep dive into Getting more technical, covering 1. Learn the basics, 2. Ask questions, and 3. Build something yourself."
+summary: "An overview of how can I level up my tech skills to become a more effective PM, covering 1. Learn the basics, 2. Ask questions, and 3. Build something yourself."
 tags: ["engineering", "product-management", "leadership", "design", "newsletter", "growth"]
-word_count: 1330
+word_count: 1273
 ---
-
-*👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice. Now, on to this week’s question.*
 
 > ## Q: I don’t have a technical background, and I find it hard to follow what my engineers are saying sometimes and, even worse, to make informed trade-off decisions. How can I level up my tech skills to become a more effective PM?
 

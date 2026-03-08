@@ -3,7 +3,7 @@ title: "A founder’s guide to community"
 subtitle: "When to invest in community, how to get started, setting goals, crafting a strategy, hiring, scaling, and much more—guest post by David Spinks"
 date: "2021-11-30"
 type: "newsletter"
-summary: "A deep dive into When to invest in community, how to get started, setting goals, crafting a strategy, hiring, scaling, and much more—guest post by David Spinks, covering 1. Should we even be investing in community?, Defining community, and Aligning community to business objectives."
+summary: "An overview of below, you’ll find a plug-and-play comprehensive guide to building your product community, covering 1. Should we even be investing in community?, Defining community, and Aligning community to business objectives."
 tags: ["b2c", "design", "growth", "startups", "leadership", "b2b"]
 word_count: 7260
 ---
@@ -266,13 +266,13 @@ For **value** and **belonging**, you can answer these questions through intervie
 
 1. For **value**, we use Net Promoter Score (NPS) as one measure of the value members get from the community that we can track over time. We’ll also ask two questions in surveys:
 
-   1. What value do you expect to get from the community?
+1. What value do you expect to get from the community?
    2. On a scale of 1-10, to what extent do you feel you’re getting that value?
 
-   Both NPS and the 1-10 rating give us a measurable way to track the value of our community over time.
+Both NPS and the 1-10 rating give us a measurable way to track the value of our community over time.
 2. For **belonging**, we ask members to provide ratings (1-10) on questions like:
 
-   1. Do you feel safe in the CMX community?
+1. Do you feel safe in the CMX community?
    2. Do you feel like your voice is heard?
    3. Have you formed relationships with other members of the community?
    4. Do you feel included?

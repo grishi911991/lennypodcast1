@@ -3,7 +3,7 @@ title: "This Week #10: Keeping designers and engineers excited about metrics + T
 subtitle: "With guest contributor Lex Roman - Growth Designer, Writer, Speaker"
 date: "2020-01-14"
 type: "newsletter"
-summary: "A deep dive into With guest contributor Lex Roman - Growth Designer, Writer, Speaker, covering 1. Define metrics together, 2. Review metrics together, and 3. Prioritize together."
+summary: "An overview of any advice for getting everyone aligned around outcomes, covering 1. Define metrics together, 2. Review metrics together, and 3. Prioritize together."
 tags: ["leadership", "design", "analytics", "product-management", "newsletter", "growth"]
 word_count: 2019
 ---
@@ -44,17 +44,17 @@ Designers and engineers are most engaged when they are involved in goal setting 
 
 1. ***Review last quarter***
 
-   1. Revisit goals and see how we tracked against them
+1. Revisit goals and see how we tracked against them
    2. Revisit major releases or experiments and how they performed according to their success criteria
    3. Discuss what went well and what didn’t (with a focus on goals and what helped or hindered progress towards them)
 2. ***Review company overall goals***
 
-   1. Look at the company’s overall goals
+1. Look at the company’s overall goals
    2. Review how those goals are being measured and where
    3. Discuss what teams are involved in each goal and where those teams focus their work
 3. ***Define our next quarter***
 
-   1. Review team mission and how the team measures success for that mission
+1. Review team mission and how the team measures success for that mission
    2. Discuss what levers are at play that help you reach that mission metric (for example - what parts of your product are involved? What actions do you need users to take? What indicates you’re on the path to your mission metric?)\*\*
    3. Define where you should focus to have the biggest impact on your mission metric
 

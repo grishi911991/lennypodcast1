@@ -3,12 +3,10 @@ title: "Examples of great job postings"
 subtitle: "Issue 66"
 date: "2021-02-23"
 type: "newsletter"
-summary: "A deep dive into Examples of great job postings, covering 1. Superhuman ([link](https://superhuman.com/roles?gh_jid=2444377)), 2. Basecamp ([link](https://m.signalvnoise.com/basecamp-is-hiring-a-head-of-marketing/)), and 3. DelightChat ([link](https://www.notion.so/Are-you-a-Senior-Backend-Engineer-04a9f65a1ae14605a848"
+summary: "An overview of > ## Q: I need to write a job description for the first time and I’m looking for inspiration, covering 1. Superhuman ([link](https://superhuman.com/roles?gh_jid=2444377)), 2. Basecamp ([link](https://m.signalvnoise.com/basecamp-is-hiring-a-head-of-marketing/)), and 3. DelightChat ([link](https://www.noti"
 tags: ["career", "leadership", "design", "growth", "engineering", "newsletter"]
-word_count: 1280
+word_count: 1228
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: I need to write a job description for the first time and I’m looking for inspiration. Every job description I read is so boring. Have you seen any that stand out?
 
@@ -131,7 +129,7 @@ That’s it for this week! May you have a productive and fulfilling week 👋
 
 1. **Watch**: [Tadpoles: The Big Little Migration](https://kottke.org/21/02/tadpoles-the-big-little-migration)
 
-   [Watch on YouTube](https://www.youtube.com/watch?v=5S-lZtE1J6M)
+[Watch on YouTube](https://www.youtube.com/watch?v=5S-lZtE1J6M)
 2. **Listen**: [Katie Haun on the Dark Web, Gangs, Investigating Bitcoin, and The New Magic of “Nifties” (NFTs)](https://podcasts.apple.com/us/podcast/499-katie-haun-on-dark-web-gangs-investigating-bitcoin/id863897795?i=1000509727539) by Tim Ferriss
 3. **Read**: [American Idle](https://www.eugenewei.com/blog/2021/2/15/american-idle) by Eugene Wei
 

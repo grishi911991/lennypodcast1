@@ -3,12 +3,10 @@ title: "Introducing Core 4: The best way to measure and improve your product vel
 subtitle: "A unified developer productivity framework from the creators of DORA, SPACE, and DevEx"
 date: "2025-01-14"
 type: "newsletter"
-summary: "A deep dive into A unified developer productivity framework from the creators of DORA, SPACE, and DevEx, covering How to measure product velocity, How to measure your Core 4 baseline today, and Calculating your Core 4 metrics."
+summary: "An overview of so I’ve been on the hunt for a framework that actually helps you measure and increase your velocity, covering How to measure product velocity, How to measure your Core 4 baseline today, and Calculating your Core 4 metrics."
 tags: ["engineering", "analytics", "leadership", "design", "newsletter", "career"]
-word_count: 3757
+word_count: 3699
 ---
-
-*👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Hire your next product leader](https://www.lennysjobs.com/)** | **[My favorite Maven courses](https://maven.com/lenny)** | **[Swag](https://lennyswag.com/)***
 
 I talk a lot on my podcast and in this newsletter about the correlation between successful companies and an obsession with velocity. So I’ve been on the hunt for a framework that actually helps you measure and increase your velocity. I’ve finally found it. From the creators of DORA, SPACE, and DevEx, and in collaboration with [Laura Tacho](https://www.linkedin.com/in/lauratacho/) and the team at [DX](https://getdx.com/), I’m excited to introduce you to **Core 4**.
 

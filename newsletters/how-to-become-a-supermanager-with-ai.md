@@ -3,12 +3,10 @@ title: "How to become a supermanager with AI"
 subtitle: "AI is ushering in an era of “super ICs.” What about managers?"
 date: "2024-11-19"
 type: "newsletter"
-summary: "A deep dive into AI is ushering in an era of “super ICs.” What about managers?, covering Strategy 1: Level up your team’s writing skills, Strategy 2: Turn your team into debate champions, and Strategy 3: Help your team master synthesis skills."
+summary: "An overview of these tactics and tools are practical and actionable, and you can start experimenting with them today, even if you’re not managing, covering Strategy 1: Level up your team’s writing skills, Strategy 2: Turn your team into debate champions, and Strategy 3: Help your team master synthesis skills."
 tags: ["leadership", "ai", "design", "product-management", "strategy", "newsletter"]
-word_count: 3836
+word_count: 3778
 ---
-
-*👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Hire your next product leader](https://www.lennysjobs.com/)** | **[My favorite Maven courses](https://maven.com/lenny)** | **[Swag](https://lennyswag.com/)***
 
 [Last week’s guest post](https://www.lennysnewsletter.com/p/product-manager-is-an-unfair-role) about tactics for becoming a “super IC” is on track to being my most popular post of all time, so I’m thrilled to bring you a follow-up that’s designed specifically for *managers*. In spite of what you may hear, we will still need (great) managers in the future—to scale (well-functioning) teams, to mentor and coach individuals, and to think beyond the day-to-day. Below, [Hilary Gridley](https://www.linkedin.com/in/hilarygridley/), director of product management at WHOOP, shares strategies she’s learned to leverage the latest AI tools to not just become a better manager but to level up her entire team. These tactics and tools are practical and actionable, and you can start experimenting with them today, even if you’re not managing. This post blew my mind when I first read it, and I’m very excited to share it with you.
 

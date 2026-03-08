@@ -2,12 +2,10 @@
 title: "Using your working time well - Issue 22"
 date: "2020-04-21"
 type: "newsletter"
-summary: "A deep dive into Using your working time well - Issue 22, covering 4. Prioritize and communicate, 5. Be prepared, and Inspiration for the week ahead 🧠."
+summary: "An overview of what tips do you have for managing your time and workload, covering 4. Prioritize and communicate, 5. Be prepared, and Inspiration for the week ahead 🧠."
 tags: ["leadership", "newsletter", "product-management", "design", "career", "growth"]
-word_count: 1758
+word_count: 1703
 ---
-
-*Hello and welcome to a subscriber-only edition of my weekly newsletter. My name is [Lenny](https://twitter.com/lennysan), and each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice. 🤝*
 
 ## **Q: We all know how crazy and busy it is to be a PM. What tips do you have for managing your time and workload?**
 

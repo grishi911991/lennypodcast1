@@ -3,14 +3,10 @@ title: "How tech’s most resilient workers handle burnout"
 subtitle: "Introducing ARMOR: a new framework building on our tech worker sentiment survey insights"
 date: "2025-06-17"
 type: "newsletter"
-summary: "A deep dive into Introducing ARMOR: a new framework building on our tech worker sentiment survey insights, covering Introducing ARMOR: five shields against burnout, A: Autonomy, and 2. Hit your goals to build trust."
+summary: "An overview of three weeks ago, we shared the results of our first-ever large-scale tech worker sentiment survey, covering Introducing ARMOR: five shields against burnout, A: Autonomy, and 2. Hit your goals to build trust."
 tags: ["newsletter", "design", "ai", "career", "engineering", "b2c"]
-word_count: 3224
+word_count: 3131
 ---
-
-*👋 Welcome to a **🔒 subscriber-only edition 🔒** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***
-
-*Annual subscribers now get a free year of [Bolt, Perplexity Pro, Notion, Superhuman, Linear, Granola, and more](https://www.lennysnewsletter.com/p/announcing-the-greatest-product-bundle). **[Subscribe now](https://www.lennysnewsletter.com/subscribe?).***
 
 Three weeks ago, we shared the results of our first-ever large-scale [tech worker sentiment survey](https://www.lennysnewsletter.com/p/how-tech-workers-really-feel-about). The post generated [tons of conversations](https://www.linkedin.com/search/results/content/?keywords=lenny+tech+worker+sentiment+burnout&origin=SWITCH_SEARCH_VERTICAL&sid=AF5), in particular about burnout. Readers asked, “Who *are* these people who *aren’t* burned-out?”
 

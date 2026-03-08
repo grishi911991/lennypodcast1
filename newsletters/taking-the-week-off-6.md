@@ -3,7 +3,7 @@ title: "Taking the week off"
 subtitle: "Back next week!"
 date: "2025-06-03"
 type: "newsletter"
-summary: "A deep dive into Taking the week off, covering practical product lessons, career development, and team leadership."
+summary: "An overview of - What are some great interview questions for product managers, covering practical product lessons, career development, and team leadership."
 tags: ["newsletter", "career", "leadership", "product-management", "startups", "strategy"]
 word_count: 156
 ---

@@ -3,7 +3,7 @@ title: "A year free of PostHog ($16,500 value): The all-in-one analytics, experi
 subtitle: "A deal you won’t find anywhere else—bringing the total value of the Product Pass to over $25,000"
 date: "2025-12-02"
 type: "newsletter"
-summary: "A deep dive into A deal you won’t find anywhere else—bringing the total value of the Product Pass to over $25,000, covering practical product lessons, product design, and measurement and analysis."
+summary: "An overview of this Giving Tuesday, I’m partnering again with GiveDirectly and over two dozen other Substack writers to send cash to every family across three villages in rural Rwanda, covering practical product lessons, product design, and measurement and analysis."
 tags: ["newsletter", "design", "analytics", "startups", "b2b", "career"]
 word_count: 845
 ---
@@ -39,7 +39,7 @@ In addition to all the wonderful products PostHog offers, there’s so much to l
 3. Their [vibes](https://posthog.com/community/profiles/27732) are hilarious.
 4. Their [company blog](https://posthog.com/blog) is one of the most genuinely useful and high-signal-to-noise company blogs out there. A model for how to do content marketing. Some examples:
 
-   1. [I’ve consistently underestimated how important communication is as a CEO](https://posthog.com/blog/ceo-diary-6)
+1. [I’ve consistently underestimated how important communication is as a CEO](https://posthog.com/blog/ceo-diary-6)
    2. [How we got our first 1,000 users](https://posthog.com/founders/first-1000-users)
    3. [How to do startup sales with no experience](https://posthog.com/founders/startup-sales-strategy)
    4. [Job interview questions engineers should ask (but don’t)](https://posthog.com/newsletter/job-interview-questions-engineers)

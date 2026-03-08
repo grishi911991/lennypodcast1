@@ -3,12 +3,10 @@ title: "Introducing DRICE: a modern prioritization framework"
 subtitle: "Boost your experiment win rate and help your team drive more impact"
 date: "2023-11-07"
 type: "newsletter"
-summary: "A deep dive into Boost your experiment win rate and help your team drive more impact, covering Part 1: RICE, Example: “Checkout with PayPal” vs. “free-trial promo codes”, and Sizing heuristics."
+summary: "An overview of below, Darius Contractor and Alexey Komissarouk share a brand-new framework that will make you significantly better at prioritizing, covering Part 1: RICE, Example: “Checkout with PayPal” vs. “free-trial promo codes”, and Sizing heuristics."
 tags: ["leadership", "engineering", "design", "product-management", "growth", "pricing"]
-word_count: 3092
+word_count: 3063
 ---
-
-*👋 Hey, I*’*m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 If you boil down a product manager’s job to just one task, it’s making sure everyone on your team knows what to do next—and that it’s the most impactful work they can be doing.
 

@@ -3,7 +3,7 @@ title: "How to measure cohort retention"
 subtitle: "A deep dive into the formulas, visualizations, and SQL you need to accurately measure and report on cohort retention—a guest post by Olga Berezovsky"
 date: "2022-08-30"
 type: "newsletter"
-summary: "A deep dive into A deep dive into the formulas, visualizations, and SQL you need to accurately measure and report on cohort retention—a guest post by Olga Berezovsky, covering Step 1. Define “active”, Step 2. Differentiate users from customers, and Step 3. Pick your retention type."
+summary: "An overview of > ## Q: You talk about retention a lot, but how do I actually measure retention, covering Step 1. Define “active”, Step 2. Differentiate users from customers, and Step 3. Pick your retention type."
 tags: ["growth", "analytics", "b2c", "newsletter", "design", "b2b"]
 word_count: 4061
 ---
@@ -179,7 +179,7 @@ Here is a sample SQL to replicate the cohorted table above:
 ```
 WITH new_user_activity AS (
 
-  SELECT
+SELECT
     a.*
   FROM activity a
   JOIN signups s

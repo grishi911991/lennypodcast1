@@ -3,12 +3,10 @@ title: "Lessons from going freemium: a decision that broke our business"
 subtitle: "How freemium and no-friction onboarding reversed our growth, and how we got back on track"
 date: "2023-11-28"
 type: "newsletter"
-summary: "A deep dive into How freemium and no-friction onboarding reversed our growth, and how we got back on track, covering How it all started, Everyone wanted less friction, and Introducing freemium (and removing a lot of friction)."
+summary: "An overview of i’m increasingly on the lookout for stories of failures, because failure can hold the most enduring lessons, covering How it all started, Everyone wanted less friction, and Introducing freemium (and removing a lot of friction)."
 tags: ["design", "b2b", "growth", "startups", "pricing", "analytics"]
-word_count: 3222
+word_count: 3194
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 *P.S. Don’t miss [Lennybot](https://www.lennybot.com/), my AI chatbot that’s trained on every newsletter post and every podcast interview.*
 

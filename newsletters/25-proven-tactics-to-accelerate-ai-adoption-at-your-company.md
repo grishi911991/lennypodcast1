@@ -3,14 +3,10 @@ title: "25 proven tactics to accelerate AI adoption at your company"
 subtitle: "Practical advice from AI-forward companies like Shopify, Ramp, Zapier, Duolingo, Intercom, and Whoop"
 date: "2025-08-05"
 type: "newsletter"
-summary: "A practical playbook for accelerating AI adoption at your company, with practical advice from AI-forward companies like Shopify, Ramp, Zapier, Duolingo, Intercom, and Whoop, covering 1. Explain the how, 2. Track and reward adoption, and 3. Cut the red tape."
+summary: "A practical guide to driving employee AI adoption at your company, covering 1. Explain the how, 2. Track and reward adoption, and 3. Cut the red tape."
 tags: ["ai", "leadership", "design", "b2b", "newsletter", "engineering"]
-word_count: 2178
+word_count: 2073
 ---
-
-*👋 Welcome to a **🔒 subscriber-only edition 🔒** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***
-
-*Annual subscribers get a free year of **[Lovable, Bolt, n8n, Replit, Wispr Flow, Descript, Linear, Gamma, Superhuman, Granola, Warp, Perplexity, Raycast, Magic Patterns, Mobbin, and ChatPRD](https://www.lennysnewsletter.com/p/productpass)** (while supplies last). **[Subscribe now](https://www.lennysnewsletter.com/subscribe?).***
 
 What does it take to drive employee AI adoption at your company?
 

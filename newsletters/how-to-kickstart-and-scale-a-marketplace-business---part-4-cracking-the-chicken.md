@@ -3,7 +3,7 @@ title: "How to Kickstart and Scale a Marketplace Business – Part 4: Cracking t
 subtitle: "Rare insights from today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more"
 date: "2019-12-03"
 type: "newsletter"
-summary: "A deep dive into Rare insights from today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more, covering Step 4: Drive initial demand 👋, 1. Word of mouth, and 2. Supply driving demand."
+summary: "An overview of that’s where they landed when they clicked to reserve a table, and even the confirmation email they got was from us — so why not look at OpenTable in the future, covering Step 4: Drive initial demand 👋, 1. Word of mouth, and 2. Supply driving demand."
 tags: ["strategy", "growth", "design", "newsletter", "go-to-market", "startups"]
 word_count: 5109
 ---

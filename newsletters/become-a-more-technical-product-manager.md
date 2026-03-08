@@ -3,12 +3,10 @@ title: "Become a more technical product manager"
 subtitle: "Technical foundations for product managers"
 date: "2024-03-26"
 type: "newsletter"
-summary: "A deep dive into Become a more technical product manager, covering Application architecture and APIs, What is an API?, and Wait, so what exactly is the API?."
+summary: "An overview of this quick guide will help get you up to speed and start building your skills with hands-on practice, covering Application architecture and APIs, What is an API?, and Wait, so what exactly is the API?."
 tags: ["engineering", "design", "leadership", "newsletter", "product-management", "ai"]
-word_count: 2946
+word_count: 2918
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 *P.S. Don’t miss my **[PM recruiting service](https://www.lennysjobs.com/)** (to hire your next Sr. PM or VP), **[Lennybot](https://www.lennybot.com/)** (an AI chatbot trained on my newsletter posts, podcast interviews, and more), and my **[swag store](https://lennyswag.com/)****(great gifts for your favorite PM, or yourself!)*
 
@@ -145,7 +143,7 @@ Want to try a request for yourself? Follow along to generate your own images usi
 3. Using [Postman](https://www.postman.com/) or a web-based API request tool ([here’s a free one](https://stackblitz.com/edit/github-18edst?embed=1&file=README.md&hideExplorer=1&view=preview)), make a POST request to **<https://api.openai.com/v1/images/generations>**
 4. Add the following Headers
 
-   1. Authorization: Bearer [your-api-key]
+1. Authorization: Bearer [your-api-key]
    2. Content-Type: application/json
 
 5. Add the following body in JSON
@@ -172,28 +170,28 @@ Now that we understand the basics of application architecture and APIs, we can t
 
 1. Plan
 
-   - What outcome are you trying to achieve?
+- What outcome are you trying to achieve?
    - What solution(s) will get you there?
    - What customer problems align to business goals?
    - How will customers know you offer the solution?
 2. Design
 
-   - What will you build?
+- What will you build?
    - How will it work?
 3. **Implement**
 
-   - **Engineers write the code**
+- **Engineers write the code**
 4. **Test**
 
-   - **Does the code match the specifications?**
+- **Does the code match the specifications?**
    - **Do our systems work together as intended?**
    - **Can customers use our feature to accomplish their goal?**
 5. **Deploy**
 
-   - **Move code from local through dev, staging, and production**
+- **Move code from local through dev, staging, and production**
 6. Maintain
 
-   - Resolve bugs
+- Resolve bugs
    - Handle customer support
 
 You’re likely familiar with Planning and Design, but how well do you understand the processes of **Implementation**, **Testing**, and **Deployment** that engineers go through?

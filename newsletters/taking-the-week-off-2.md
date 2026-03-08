@@ -3,7 +3,7 @@ title: "Taking the week off"
 subtitle: "Back next week!"
 date: "2024-03-19"
 type: "newsletter"
-summary: "A deep dive into Taking the week off, covering I’m going on a trip (via [Google Trends](https://searchingthe.world/)), I don’t want to get sick (via [Substack](https://michellerial.substack.com/p/its-germ-season)), and I want to create great work (via [IG](https://www.instagram.com/michellerial/))."
+summary: "An overview of in the meantime, to give you something fun to explore, here’s some of my brilliant wife’s best work, as a writer and illustrator, categorized by their jobs-to-be-done, covering I’m going on a trip (via [Google Trends](https://searchingthe.world/)), I don’t want to get sick (via [Substack](https://michell"
 tags: ["newsletter", "organization"]
 word_count: 182
 ---

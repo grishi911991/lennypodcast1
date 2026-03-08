@@ -3,12 +3,10 @@ title: "Mission → Vision → Strategy → Goals → Roadmap → Task"
 subtitle: "As taught to us by Oceans Eleven"
 date: "2022-10-18"
 type: "newsletter"
-summary: "A deep dive into As taught to us by Oceans Eleven, covering Where should you start?, Vision: Great wealth (and get back with Tess), and Goal: Walk out with $150,000,000."
+summary: "An overview of > ## Q: How do strategy, vision, mission, goals, and roadmap all work together, covering Where should you start?, Vision: Great wealth (and get back with Tess), and Goal: Walk out with $150,000,000."
 tags: ["strategy", "newsletter", "product-management", "design", "leadership", "go-to-market"]
-word_count: 1457
+word_count: 1424
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, career, and anything else that’s stressing you out about your work.*
 
 > ## Q: How do strategy, vision, mission, goals, and roadmap all work together? Where should I start?
 

@@ -3,7 +3,7 @@ title: "Taking the week off"
 subtitle: "Back next week!"
 date: "2022-10-04"
 type: "newsletter"
-summary: "A deep dive into Taking the week off, covering practical product lessons, career development, and growth systems."
+summary: "An overview of the Minto Pyramid Principle and the SCR Framework 2, covering practical product lessons, career development, and growth systems."
 tags: ["newsletter", "career", "growth", "leadership", "product-management", "strategy"]
 word_count: 107
 ---

@@ -3,7 +3,7 @@ title: "Lenny’s Newsletter holiday gift guide 2024"
 subtitle: "Art, gadgets, household items, health and wellness ideas, kids’ stuff, and more"
 date: "2024-11-26"
 type: "newsletter"
-summary: "A deep dive into Art, gadgets, household items, health and wellness ideas, kids’ stuff, and more, covering My wife’s recommendations, Health and wellness, and Kids’ stuff."
+summary: "An overview of five proven prompt engineering techniques (and a few more-advanced tactics) 4, covering My wife’s recommendations, Health and wellness, and Kids’ stuff."
 tags: ["design", "newsletter", "leadership", "engineering", "ai", "growth"]
 word_count: 3027
 ---
@@ -33,7 +33,7 @@ P.S. Don’t sleep on [my swag store](https://www.lennyslightninground.com/produ
 
 1. **[Aarke stainless-steel hot water kettle](https://www.amazon.com/Aarke-Kettle-Stainless-Steel-Swivel/dp/B0CWHK6XZP):** Plastic-free, beautiful, and fast. I love it.
 
-   ![Aarke Electric Stainless Steel Kettle](https://substack-post-media.s3.amazonaws.com/public/images/cbfb72a3-49e9-47ab-b65e-2fce32f2478a_1500x1500.webp)
+![Aarke Electric Stainless Steel Kettle](https://substack-post-media.s3.amazonaws.com/public/images/cbfb72a3-49e9-47ab-b65e-2fce32f2478a_1500x1500.webp)
 2. **[HOTO portable tire inflator](https://www.amazon.com/HOTO-Inflator-Portable-Compressor-Motorcycle/dp/B0CQ1RCJV7):** You’ll never want to inflate your bike tires, car tires, or balls any other way. HOTO has [all kinds of other cool stuff](https://hototools.com/) too. [Thanks, [Anirudh](https://x.com/anirudh_twt/status/1857536319922057605), for the tip.]
 
 ![HOTO Air Pump Pro, Portable Tire Inflator](https://substack-post-media.s3.amazonaws.com/public/images/5be10a96-08d7-4e03-b14d-1564eac84d2f_750x1000.jpeg)
@@ -107,7 +107,7 @@ I sent a draft of this list to my [wife](https://www.amazon.com/stores/Michelle-
 
 13. **Whimsical art**
 
-    1. [“It’s a Miracle We Ever Met” by Hallie Bateman](https://buyolympia.com/Item/hallie-bateman-its-a-miracle-we-ever-met-print)
+1. [“It’s a Miracle We Ever Met” by Hallie Bateman](https://buyolympia.com/Item/hallie-bateman-its-a-miracle-we-ever-met-print)
     2. [“Hobbies” by Hiller Goodspeed](https://buyolympia.com/Item/hiller-goodspeed-hobbies-golden-screenprint)
     3. [“Advice from the Beatles” by Michelle Rial](https://buyolympia.com/Item/michelle-rial-beatles-advice-color-print) (my wife!)
     4. [Custom song painting by Kristin Texeira](https://www.kristintexeira.com/song-paintings/custom-song-painting)
@@ -115,7 +115,7 @@ I sent a draft of this list to my [wife](https://www.amazon.com/stores/Michelle-
     6. [La Slow Galerie](https://www.slowgalerie.com/en/14-eshop) (quirky original art, prints that aren’t from the poster club)
 14. **Books**
 
-    1. *[Commune: Made in California](https://communedesign.shop/products/commune-made-in-california)*: For friends with an empty coffee table.
+1. *[Commune: Made in California](https://communedesign.shop/products/commune-made-in-california)*: For friends with an empty coffee table.
     2. *[The Art Book for Children](https://www.amazon.com/Art-Book-Children-Ferren-Gipson/dp/1838667873)*: I learned a lot myself from this kids’ art book.
     3. *[The Creative Act](https://sites.prh.com/thecreativeact)* [by Rick Rubin](https://sites.prh.com/thecreativeact): Everyone loves this book.
 

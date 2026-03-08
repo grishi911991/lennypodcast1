@@ -2,7 +2,7 @@
 title: "This Week #4: Motivating engineers to hit deadlines, PM career ladders, and aligning with execs"
 date: "2019-10-08"
 type: "newsletter"
-summary: "A deep dive into Motivating engineers to hit deadlines, PM career ladders, and aligning with execs, covering Inspirations for the week ahead, team leadership, and product design."
+summary: "An overview of look at other teams — Are your engineers working slower than those on other teams within the org, covering Inspirations for the week ahead, team leadership, and product design."
 tags: ["leadership", "design", "newsletter", "career", "analytics", "engineering"]
 word_count: 2445
 ---
@@ -37,7 +37,7 @@ Following this, assuming you are still feeling like the team can work harder and
 4. **Make sure you have buy-in**: Are your team members actually bought into these timelines? Do they feel like they actually committed to these dates? If not, then it’s obvious why they aren’ hitting them — they never said they would. If that’s the issue, when you are setting timelines, ask your team members how long they expect something to take. It’s OK to push back occasionally, but generally, just trust them. Then, work out the sequencing based on everyone’s direct estimates, confirm everyone feels good about the plan, lock it in, and then share it widely. Check-in on how things are going in your regular team syncs.
 5. **Align incentives**: People respond to incentives, so figure out how to incentivize hitting dates. In addition to the other points noted above and below, a few additional incentives to explore:
 
-   1. Connect impact to employee performance: Does delivering impact on the business reflect on people’s performance review? If so, shipping quickly will directly follow. If not, make sure it does. This is critical.
+1. Connect impact to employee performance: Does delivering impact on the business reflect on people’s performance review? If so, shipping quickly will directly follow. If not, make sure it does. This is critical.
    2. Status: When someone hits a public deadline, celebrate them publicly. But be careful punishing people who don’t — otherwise people will pad deadlines or ship crappy code.
    3. Autonomy: Make it clear the more frequently they hit dates, the more freedom and autonomy they’ll have going forward. Which is true — if you do well, you move up the ranks, and you have more autonomy.
    4. Financial: If they are hitting dates reliably, they’ll be more likely to be promoted. Which leads to a raise. An occasional spot-bonus helps too.

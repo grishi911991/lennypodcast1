@@ -3,12 +3,10 @@ title: "Joining as the first product manager"
 subtitle: "And surviving it to tell the tale"
 date: "2020-05-05"
 type: "newsletter"
-summary: "A deep dive into And surviving it to tell the tale, covering When to hire your first PM, What to expect as a first PM, and How to succeed as the first PM."
+summary: "An overview of i've read your past advice on what to focus on as new PM, however do you have any specific advice for someone joining as the first product hire, covering When to hire your first PM, What to expect as a first PM, and How to succeed as the first PM."
 tags: ["product-management", "leadership", "design", "startups", "career", "strategy"]
-word_count: 2385
+word_count: 2332
 ---
-
-*Hello and welcome to **the subscriber-only edition** of my weekly newsletter. I’m [Lenny](https://twitter.com/lennysan), and each week I tackle your questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice**.** 🤜🤛*
 
 ***If you find this newsletter valuable, consider [sharing it with friends](https://www.lennyrachitsky.com/)***
 

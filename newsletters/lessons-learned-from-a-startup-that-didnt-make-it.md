@@ -3,7 +3,7 @@ title: "Lessons learned from a startup that didn’t make it"
 subtitle: "What not to do when building a B2B startup"
 date: "2023-10-31"
 type: "newsletter"
-summary: "An overview of What not to do when building a B2B startup, covering 📣 Join Lenny’s Talent Collective 📣, strategic decision-making, and team leadership."
+summary: "An overview of recently, in the process of shutting down his startup, Jake Fuentes (co-founder and CEO of Cascade) jotted down his biggest lessons from the journey, covering 📣 Join Lenny’s Talent Collective 📣, strategic decision-making, and team leadership."
 tags: ["strategy", "leadership", "design", "startups", "newsletter", "b2b"]
 word_count: 2450
 ---

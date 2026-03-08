@@ -3,12 +3,10 @@ title: "Types of business models"
 subtitle: "Issue 77"
 date: "2021-05-11"
 type: "newsletter"
-summary: "A deep dive into Types of business models, covering The 8 business models, 1. Sell a thing, and 2. Rent a thing."
+summary: "An overview of > ## Q: I’m working on a startup idea and it got me thinking—what are the types of business models out there, covering The 8 business models, 1. Sell a thing, and 2. Rent a thing."
 tags: ["design", "leadership", "product-management", "strategy", "growth", "engineering"]
-word_count: 2042
+word_count: 1990
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: I’m working on a startup idea and it got me thinking—what are the types of business models out there? Are there any creative ways to design our business model?
 
@@ -55,7 +53,7 @@ Let’s get in there.
 - **Ideal for**: Products/services that people need regularly
 - **Types of subscription models**:
 
-  - Flat fee (e.g. Superhuman)
+- Flat fee (e.g. Superhuman)
   - Tiered plans (e.g. Notion)
   - Per seat (e.g. Figma)
   - Per host (e.g. Datadog, New Relic)
@@ -70,7 +68,7 @@ Let’s get in there.
 - **Ideal for**: Infrastructure products
 - **Types of usage-based models**:
 
-  - One-off cost (e.g. Twilio)
+- One-off cost (e.g. Twilio)
   - Per second usage cost (e.g. AWS EC2, S3)
   - Per mile (e.g. Metromile)
 - **Business strategy:** Build a valuable product —> Get people to try it out at a small scale —> Get them hooked and scale with them

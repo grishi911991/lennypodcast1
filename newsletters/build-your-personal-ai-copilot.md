@@ -3,7 +3,7 @@ title: "Build your personal AI copilot"
 subtitle: "A guide to using AI as a long-term thinking partner (including prompts to get you started)"
 date: "2025-07-22"
 type: "newsletter"
-summary: "A deep dive into A guide to using AI as a long-term thinking partner (including prompts to get you started), covering What are AI copilots good for?, How do I build an AI copilot?, and Step 1: “Hire” your AI copilot."
+summary: "An overview of one of my favorite collaborators, Tal Raviv, is back with another incredible piece that will change how many of you operate at work, covering What are AI copilots good for?, How do I build an AI copilot?, and Step 1: “Hire” your AI copilot."
 tags: ["ai", "leadership", "design", "strategy", "newsletter", "engineering"]
 word_count: 6082
 ---

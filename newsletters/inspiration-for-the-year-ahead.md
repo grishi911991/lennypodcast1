@@ -3,12 +3,10 @@ title: "Inspiration for the year ahead"
 subtitle: "Powerful life mottos shared by my podcast guests"
 date: "2024-01-02"
 type: "newsletter"
-summary: "A deep dive into Powerful life mottos shared by my podcast guests, covering 4. “The world is run by insecure overachievers.”, 6. “Slow is smooth, and smooth is fast.”, and 9. “Tomorrow is today.”."
+summary: "An overview of it’s something that guides me in my life.” [Full clip] > > —Itamar Gilad, the author of Evidence-Guided: Creating High-Impact Products in the Face of Uncertainty, covering 4. “The world is run by insecure overachievers.”, 6. “Slow is smooth, and smooth is fast.”, and 9. “Tomorrow is today.”."
 tags: ["design", "strategy", "product-management", "startups", "growth", "leadership"]
-word_count: 4774
+word_count: 4746
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 *P.S. Don’t miss **[Lennybot](https://www.lennybot.com/)** ✨ (an AI chatbot trained on my newsletter posts, podcast interviews, and more) and my new **[swag store](https://lennyswag.com/)** (great gifts for your favorite PMs, or yourself!).*
 

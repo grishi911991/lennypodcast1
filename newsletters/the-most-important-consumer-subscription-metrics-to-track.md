@@ -2,12 +2,10 @@
 title: "The most important consumer subscription metrics to track"
 date: "2021-01-05"
 type: "newsletter"
-summary: "A deep dive into The most important consumer subscription metrics to track, covering Software subscription businesses, Content subscription businesses, and Physical goods subscription businesses."
+summary: "An overview of below, you’ll find tall of the most important metrics to watch and optimize across these six buckets, but if you want the short answer on metrics to track, here’s where I’d start:, covering Software subscription businesses, Content subscription businesses, and Physical goods subscription businesses."
 tags: ["growth", "analytics", "b2c", "design", "pricing", "newsletter"]
-word_count: 1560
+word_count: 1508
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice 🤜🤛*
 
 > ## Q: I read your post about [the most important bottom-up SaaS metrics to track](https://www.lennyrachitsky.com/p/the-most-important-bottom-up-saas), and I was wondering – do you have the same kind of advice but for a consumer subscription business?
 

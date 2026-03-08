@@ -3,7 +3,7 @@ title: "How the most successful B2B startups came up with their original idea"
 subtitle: "Part one of my seven-part series on kickstarting and scaling a B2B business"
 date: "2023-08-08"
 type: "newsletter"
-summary: "A deep dive into Part one of my seven-part series on kickstarting and scaling a B2B business, covering What makes a great B2B startup idea, Ingredient 1: The problem is important to people, and Ingredient 2: The market is underserved."
+summary: "An overview of over the next two months, I’m going to share a multi-party in-depth playbook for kickstarting and scaling a B2B business, covering What makes a great B2B startup idea, Ingredient 1: The problem is important to people, and Ingredient 2: The market is underserved."
 tags: ["startups", "design", "b2b", "newsletter", "strategy", "leadership"]
 word_count: 9034
 ---
@@ -301,21 +301,21 @@ And famously, for **Slack**, the big idea came from noticing one feature being i
 1. Look for ideas that are (1) **important**, (2) **underserved**, and (3) **you’re excited** to solve.
 2. Pick one of these routes and ask yourself these questions:
 
-   1. **Past pain**
+1. **Past pain**
 
-      1. What did you or others build at previous jobs that proved to be incredibly valuable to the company or your teammates?
+1. What did you or others build at previous jobs that proved to be incredibly valuable to the company or your teammates?
       2. What’s a tool you wish you had (and would have paid a lot of money for) at your previous companies?
       3. What internal products have you built again and again at past companies?
    2. **Ponder and probe**
 
-      1. What’s a trend that’s emerging but underserved (e.g. security, collaboration)?
+1. What’s a trend that’s emerging but underserved (e.g. security, collaboration)?
       2. What’s a transformative technology that’s emerging that’s underutilized (e.g. data scalability)?
       3. How many potential customers have you spoken with about your idea?
       4. How important to potential customers is the problem you’re exploring, on a scale of 1 to 10?
       5. How underserved is the current market, on a scale of 1 to 10? And where would your solution rank? Look for a delta of at least 4.
    3. **Present pull**
 
-      1. Of all the things you’ve built, what one feature is showing the most pull?
+1. Of all the things you’ve built, what one feature is showing the most pull?
       2. What problem are you currently facing with your startup that you wish someone would solve? Explore solving it yourself.
       3. What’s a side project you’ve been wanting to build that you haven’t?
 3. You know you’re on to something when you notice *pull* and *pain*.

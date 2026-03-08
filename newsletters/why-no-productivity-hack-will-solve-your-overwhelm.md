@@ -3,12 +3,10 @@ title: "Why no productivity hack will solve your overwhelm"
 subtitle: "How the Internal Family Systems model can help you listen to your inner wisdom and get unstuck"
 date: "2024-10-15"
 type: "newsletter"
-summary: "A deep dive into How the Internal Family Systems model can help you listen to your inner wisdom and get unstuck, covering A brief primer on Internal Family Systems, Step 1: Sense and name the competing parts, and Step 3: Pull the bus over and listen."
+summary: "An overview of when I was working on a post about productivity tactics (which went on to become one of my all-time most popular), I shared a draft with my Newsletter Fellow Natalie Rothfels, covering A brief primer on Internal Family Systems, Step 1: Sense and name the competing parts, and Step 3: Pull the bus over and"
 tags: ["design", "leadership", "newsletter", "startups", "career", "product-management"]
-word_count: 5170
+word_count: 5101
 ---
-
-*👋 Hey, I’m Lenny, and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny and Friends Summit](https://lennyssummit.com/)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[My favorite Maven courses](https://maven.com/lenny)** | **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Swag](https://lennyswag.com/)***
 
 When I was working on a post about [productivity tactics](https://www.lennysnewsletter.com/p/time-management-techniques-that-actually) (which went on to become one of my all-time most popular), I shared a draft with my Newsletter Fellow [Natalie Rothfels](https://www.linkedin.com/in/nrothfels). She is a former product leader and now a full-time exec coach, and I had a feeling she’d have thoughts. Boy did she:
 

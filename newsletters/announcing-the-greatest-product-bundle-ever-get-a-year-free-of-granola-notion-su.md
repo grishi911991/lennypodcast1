@@ -3,7 +3,7 @@ title: "Announcing the greatest product bundle ever: Get a year free of Granola,
 subtitle: "New perk for paid subscribers of Lenny’s Newsletter"
 date: "2025-02-04"
 type: "newsletter"
-summary: "A deep dive into New perk for paid subscribers of Lenny’s Newsletter, covering [See the updates to the deal here](https://www.lennysnewsletter.com/p/an-unbelievable-offer-now-get-one), (You can safely ignore everything below), and Important deal details."
+summary: "An overview of i’ve partnered with my favorite product companies to offer annual newsletter subscribers a deal you won’t find anywhere else, covering [See the updates to the deal here](https://www.lennysnewsletter.com/p/an-unbelievable-offer-now-get-one), (You can safely ignore everything below), and Important deal det"
 tags: ["newsletter", "engineering", "leadership", "pricing", "ai", "b2c"]
 word_count: 498
 ---
@@ -37,7 +37,7 @@ This bundle is worth over $13,000, all for just $200. Many subscribers expense t
 3. If you request a refund or chargeback for your subscription early, **your codes will be deactivated**.
 4. What you get:
 
-   1. **[Granola](http://granola.ai/lenny)**: One year of the Business plan for you and your team (up to 100 seats)
+1. **[Granola](http://granola.ai/lenny)**: One year of the Business plan for you and your team (up to 100 seats)
    2. **[Notion](https://www.notion.com/pricing)**: One year of the Plus plan (plus unlimited AI) for you and your team (up to 10 seats)
    3. **[Linear](https://linear.app/)**: One year of the Business plan (two seats)
    4. **[Superhuman](https://superhuman.com/)**: One year of the Starter plan

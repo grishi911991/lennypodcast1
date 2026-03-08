@@ -2,7 +2,7 @@
 title: "Summary: The ultimate guide to adding a PLG motion | Hila Qu (Reforge, GitLab)"
 date: "2024-08-12"
 type: "newsletter"
-summary: "A guide to adding a PLG motion | Hila Qu (Reforge, GitLab), covering [Why companies should have PLG and sales ▶️](https://www.youtube.com/watch?v=7l1fIxk7SnA&t=312s), [Common pitfalls in adding a PLG motion ▶️](https://www.youtube.com/watch?v=7l1fIxk7SnA&t=684s), and [The spectrum of when PLG makes sense ▶️](https://yo"
+summary: "An overview of you can also see the episode transcript and Hila’s references, covering [Why companies should have PLG and sales ▶️](https://www.youtube.com/watch?v=7l1fIxk7SnA&t=312s), [Common pitfalls in adding a PLG motion ▶️](https://www.youtube.com/watch?v=7l1fIxk7SnA&t=684s), and [The spectrum of when PLG makes se"
 tags: ["growth", "b2b", "design", "leadership", "strategy", "pricing"]
 word_count: 4204
 ---
@@ -33,10 +33,10 @@ If you are in a sales motion dominated traditional B2B software industry, you’
 
 - **Make your product more accessible:** A big pitfall for many B2B companies is that the entry point to product-led growth (PLG) is often cut off. Their "biggest CTA is called book demo," which means you have to submit a form before even getting a taste of the product.
 
-  - The first step is you need to either have a free product, free trial, some sort of a low barrier entry for anyone who stumble upon this product to give it a try.
+- The first step is you need to either have a free product, free trial, some sort of a low barrier entry for anyone who stumble upon this product to give it a try.
 - **Commit to the process:** Some companies may think a simple three-month free trial will bring in leads and conversions, but that's not the case.
 
-  - They think the leads will come, conversion will come, self-service revenue will come. It's not that easy.
+- They think the leads will come, conversion will come, self-service revenue will come. It's not that easy.
   - PLG is a complete motion that requires commitment and a well-thought-out roadmap, potentially spanning a year or more.
 - **Don't just go 'free', go 'data-led':** Companies that want to do PLG but lack usage data are setting themselves up for failure. When offering a free product, the two returns you want are broader reach and user data. Without that you're basically giving away your product for nothing.
 
@@ -46,7 +46,7 @@ If you are in a sales motion dominated traditional B2B software industry, you’
 - **Have a dedicated team:** If you're serious about PLG, then a dedicated team is necessary. Assigning just one person to manage all the different stakeholders and parts of PLG won't cut it. Hila notes, "The person needs to be a magician in order to be successful."
 - **Consider the fit for your business:** It's essential to contemplate if PLG is actually a good fit for your type of business. For example, if your product requires extensive customization for the customer to see value, or if you are targeting only a handful of large companies, then PLG may not be the best approach.
 
-  - …Or defense companies, only three target customer exist in the entire world, you don't probably want to do PLG.
+- …Or defense companies, only three target customer exist in the entire world, you don't probably want to do PLG.
 - **Remember, PLG is a spectrum:** Not every company needs to add a PLG piece, it's a spectrum. However, the majority of B2B software companies fall somewhere in the middle of this spectrum and can benefit from integrating elements of PLG into their growth strategy.
 
 ### [What you need to be successful in a product-led growth strategy ▶️](https://www.youtube.com/watch?v=7l1fIxk7SnA&t=1204s)
@@ -107,14 +107,14 @@ After mapping out these broad components, the team should then dive deeper to id
 - **Data Analysis:** Pair the audit with data on how many people are on your website, how many go through the signup process, how many reach the 'aha' moment, and how many are successful in self-checkout. This combination of data and user experience will help identify the most significant areas of opportunity, often activation and conversion.
 - **Understand your Product’s ‘Aha Moment’:** The 'aha' moment refers to the first time a user experiences value from your product. This concept originated from Facebook's early growth strategy where if a user added 10 friends within 7 days, they were more likely to continue using the platform.
 
-  - GitLab defined their 'aha' moment as "two users using two features within 14 days". This indicates that the initial user found value in the product and was confident enough to invite a coworker, demonstrating the platform's collaborative nature.
+- GitLab defined their 'aha' moment as "two users using two features within 14 days". This indicates that the initial user found value in the product and was confident enough to invite a coworker, demonstrating the platform's collaborative nature.
 - **Validate Your Aha Moment with Experiments:** Correlation doesn't imply causation. Just because users who perform a certain action are more likely to convert doesn't mean they will.
 
-  - You just saw people who are doing this are more likely to convert. But it doesn't mean if you get people to do that, they will convert.
+- You just saw people who are doing this are more likely to convert. But it doesn't mean if you get people to do that, they will convert.
 - **Audit Your Product’s User Experience:** Audit your product by assessing the excitement it generates on the landing page, its usability, and if the user can get to the 'Aha Moment' and purchase the product all by themselves. Look at the initial emails sent to the user as well.
 - **Use Data to Identify Opportunities for Growth:** By mapping out the user's journey and analyzing data at each step, you can spot areas that have the biggest opportunities for improvement. Usually, areas like activation (users taking meaningful action in your product) and conversion are common starting places for growth.
 
-  - Obtain data on website traffic, sign-up rates, aha moment achievement, and self-checkout success to spot the biggest opportunities for growth
+- Obtain data on website traffic, sign-up rates, aha moment achievement, and self-checkout success to spot the biggest opportunities for growth
 
 ### [Activation and conversion ▶️](https://youtu.be/7l1fIxk7SnA?t=2851)
 
@@ -129,14 +129,14 @@ After mapping out these broad components, the team should then dive deeper to id
 
 - **Start with activation:** Historically, B2B software hasn't been designed for quick use, but that's changing with successful PLG companies. The speed at which a user can go from signing up to actually using the product (time-to-value) is critical.
 
-  - "Think about Miro, as an example. If you go through their activation experience and sign up to usage, they ask very limited questions, very targeted... they quickly gave you templates to get started**."**
+- "Think about Miro, as an example. If you go through their activation experience and sign up to usage, they ask very limited questions, very targeted... they quickly gave you templates to get started**."**
 - **Improve the conversion process:** This means making the self-checkout flow as smooth and easy as possible. The goal is to make sure your users don't get confused about pricing or where to find things.
 
-  - "You can actually go to any E-commerce website, like, I don't know, go to Lululemon, go to Amazon, make your conversion process as easy as theirs."
+- "You can actually go to any E-commerce website, like, I don't know, go to Lululemon, go to Amazon, make your conversion process as easy as theirs."
 - **Invest in PQL/PQA after establishing activation and self-checkout:** This is a more complex process and you might want to wait until you have a reasonable number of users and a well-functioning activation and self-checkout process before you invest time and resources into this area.
 - Leverage product-led acquisition if your product encourages collaboration: If your product has inherent, internal viral components (i.e., the product encourages users to invite others to use it as well), investing in product-led acquisition is a smart move.
 
-  - "Think about Figma, think about Calendly even, right? It can spread. This product is so easy. You can build something to allow it to spread on its own."
+- "Think about Figma, think about Calendly even, right? It can spread. This product is so easy. You can build something to allow it to spread on its own."
 
 ### [How Hila made an impact on retention at Acorns](https://www.youtube.com/watch?v=7l1fIxk7SnA&t=3634s)
 
@@ -190,17 +190,17 @@ The overarching theme is that businesses need to be serious about investing in t
 
 - **Initial Team Roles:** The most critical role for an MVP PLG team is the growth PM (Product Manager) who leads the team. A growth PM is similar to a traditional PM but is more focused on analytics, experimentation, and data-driven decisions.
 
-  - In addition to the growth PM, she recommends hiring a data analyst as one of the very first hires for the team.
+- In addition to the growth PM, she recommends hiring a data analyst as one of the very first hires for the team.
   - Engineers and designers are also necessary, although designers may not need to be dedicated full time in the early days.
 - **Internal vs External Hiring:** Hire internally if possible, as individuals already within the company might have a better understanding of its systems, culture, and products. This could be a PM who wants to focus on growth, an analyst who wants a more product-oriented role, or even someone from a different department who has strong analytical skills.
 
-  - If internal hiring isn't feasible, she suggests finding an external hire with experience related to the company's initial growth focus area, be it activation, conversion, or acquisition.
+- If internal hiring isn't feasible, she suggests finding an external hire with experience related to the company's initial growth focus area, be it activation, conversion, or acquisition.
 
 ### [Lightning round ▶️](https://www.youtube.com/watch?v=7l1fIxk7SnA&t=5271s)
 
 - Recommended Books:
 
-  - "[The Almanack of Naval](https://amzn.to/3DwLAR0)," which she found life-changing and helped her understand the importance of leverage in life and business.
+- "[The Almanack of Naval](https://amzn.to/3DwLAR0)," which she found life-changing and helped her understand the importance of leverage in life and business.
   - "[How Women Rise](https://amzn.to/47dkBYn)," which she found very educational and often gifts to her female team members.
   - The last one is her own book, currently only available in Chinese, which is reported to boost email campaign conversion rates just by its presence.
 - **Favorite Movie or TV Show:** A Chinese sci-fi movie, "The Wandering Earth 2," written by Cixin Liu, the author of the "Three Body Problem" series.

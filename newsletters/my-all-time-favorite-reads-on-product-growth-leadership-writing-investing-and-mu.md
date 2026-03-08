@@ -3,12 +3,10 @@ title: "My all-time favorite reads on product, growth, leadership, writing, inve
 subtitle: "200+ links to the most actionable, highest signal-to-noise content"
 date: "2021-10-05"
 type: "newsletter"
-summary: "A deep dive into 200+ links to the most actionable, highest signal-to-noise content, covering 🚀 Growth, Growth strategy, and B2B sales."
+summary: "An overview of > ## Q: I’m taking some time off and looking to study up on all things product and company building, covering 🚀 Growth, Growth strategy, and B2B sales."
 tags: ["startups", "strategy", "b2b", "growth", "design", "newsletter"]
-word_count: 3762
+word_count: 3706
 ---
-
-*👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice. On to this week’s question!*
 
 > ## Q: I’m taking some time off and looking to study up on all things product and company building. Any recommendations?
 

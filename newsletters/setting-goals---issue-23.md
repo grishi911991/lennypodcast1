@@ -2,7 +2,7 @@
 title: "Setting goals - Issue 23"
 date: "2020-04-29"
 type: "newsletter"
-summary: "A deep dive into Setting goals - Issue 23, covering Why set goals?, How to set goals, and strategic decision-making."
+summary: "An overview of below, I share a framework that I’ve used to set goals and institute them across an organization, covering Why set goals?, How to set goals, and strategic decision-making."
 tags: ["strategy", "leadership", "design", "newsletter", "engineering", "organization"]
 word_count: 555
 ---
@@ -35,7 +35,7 @@ Let's look at [Tesla](https://www.tesla.com/about):
 - **Vision**: Create the most compelling car company of the 21st century by driving the world's transition to electric vehicles
 - **Strategy**
 
-  - Build a sports car
+- Build a sports car
   - Use that money to build an affordable car
   - Use that money to build an even more affordable car
   - While doing above, also provide zero-emission electric power generation options

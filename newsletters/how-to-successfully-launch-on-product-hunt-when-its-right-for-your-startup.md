@@ -3,12 +3,10 @@ title: "How to successfully launch on Product Hunt (when it’s right for your s
 subtitle: "Seven tips and five myths"
 date: "2024-03-05"
 type: "newsletter"
-summary: "A practical guide to successfully launch on Product Hunt (when it’s right for your startup), covering The hard truth about Product Hunt launches, The insider’s guide to winning Product Hunt, and 1. Use time zones to your advantage."
+summary: "An overview of this is the most actionable and high-signal-to-noise guide for successfully launching on Product Hunt you’ll find, covering The hard truth about Product Hunt launches, The insider’s guide to winning Product Hunt, and 1. Use time zones to your advantage."
 tags: ["go-to-market", "startups", "b2c", "growth", "design", "b2b"]
-word_count: 4811
+word_count: 4783
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 *P.S. Don’t miss **[Lennybot](https://www.lennybot.com/)** (an AI chatbot trained on my newsletter posts, podcast interviews, and more), my **[PM recruiting service](https://www.lennysjobs.com/)** (helping you hire Sr. PMs and VPs), and my **[swag store](https://lennyswag.com/)****(great gifts for your favorite PM, or yourself!).*
 

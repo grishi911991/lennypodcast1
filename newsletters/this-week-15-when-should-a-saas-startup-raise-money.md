@@ -2,7 +2,7 @@
 title: "This Week #15: When should a SaaS startup raise money 💰"
 date: "2020-02-25"
 type: "newsletter"
-summary: "A deep dive into When should a SaaS startup raise money 💰, covering [Source: Morgan Brown](https://growthmarketingconf.com/tag/growth/), Inspirations for the week ahead 🧠, and strategic decision-making."
+summary: "An overview of when you were building Localmind – at what point did you put your foot down on the hiring, covering [Source: Morgan Brown](https://growthmarketingconf.com/tag/growth/), Inspirations for the week ahead 🧠, and strategic decision-making."
 tags: ["strategy", "growth", "design", "startups", "leadership", "newsletter"]
 word_count: 883
 ---
@@ -58,7 +58,7 @@ Good luck!
 1. **Read**: [A flight-tested framework for effective goal-setting](https://mixpanel.com/innovators/a-flight-tested-framework-for-effective-goal-setting/) — By me!
 2. **Read**: The folks at Andreessen Horowitz put out a motherload of juicy marketplace content:
 
-   1. [Required reading for marketplace entrepreneurs](https://a16z.com/2020/02/19/required-marketplace-reading/) (Notice anyone you know?)
+1. [Required reading for marketplace entrepreneurs](https://a16z.com/2020/02/19/required-marketplace-reading/) (Notice anyone you know?)
    2. [Four paths to marketplace success](https://a16z.com/2020/02/20/marketplace-engagement/) (Profoundly insightful)
    3. [A rank of the top 100 biggest private marketplace companies](https://a16z.com/2020/02/18/marketplace-100/) (Many surprises)
    4. [13 metrics for marketplace companies](https://a16z.com/2020/02/21/marketplace-metrics/)

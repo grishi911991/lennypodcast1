@@ -3,7 +3,7 @@ title: "How behavioral science can boost your conversion rates"
 subtitle: "Guest post by Kristen Berman, co-founder of Irrational Labs"
 date: "2021-09-17"
 type: "newsletter"
-summary: "A deep dive into Guest post by Kristen Berman, co-founder of Irrational Labs, covering 4. Get commitments on day one: mental models, 5 actionable behavioral design strategies, and 🔥 Featured job opportunities."
+summary: "An overview of i’ve already read your post on conversion, and it was great, but do you have any other suggestions, covering 4. Get commitments on day one: mental models, 5 actionable behavioral design strategies, and 🔥 Featured job opportunities."
 tags: ["design", "analytics", "leadership", "b2b", "engineering", "growth"]
 word_count: 3008
 ---
@@ -120,15 +120,15 @@ Using [behavioral design](https://irrationallabs.com/learn/our-method/) to asses
 
 1. **A literature review:** Unless you’re working on self-driving planes, you’re not the first person to study your problem. Spending a day getting up to speed on existing research insights will help you develop your hypothesis. We find that too many teams start cold and conduct focused interview groups. User interviews can be helpful, but small samples are noisy, and even one misguided answer can lead to misdirection at the critical early stages.
 
-   *[A 5-step guide to doing a literature review](https://irrationallabs.com/content/uploads/2020/04/Literature-Review-101.pdf)*
+*[A 5-step guide to doing a literature review](https://irrationallabs.com/content/uploads/2020/04/Literature-Review-101.pdf)*
 
 ![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/82b88cc0-b2b4-417e-bbde-5b7d1371d859_754x522.png)
 
 2. **Pick a key behavior:** This is the number one place we think PMs should spend more time with their teams. When designing for behavior change, the most important thing is—quite literally—to pick the behavior you want to change. Most teams we work with focus on engagement and retention but fail to make a clear and unified hypothesis about the most important action to drive this. As behavioral scientists, we get uncomfortably specific about this.
 
-   Imagine you’re a PM at Airtable. You say that you want new users to create more workspaces. This is interesting, but it’s not clear exactly what you mean. How quickly? How many? From scratch? An uncomfortably specific key behavior looks more like: *Within one week of joining, users start to fill in one workspace via a pre-existing template and invite two collaborators.*
+Imagine you’re a PM at Airtable. You say that you want new users to create more workspaces. This is interesting, but it’s not clear exactly what you mean. How quickly? How many? From scratch? An uncomfortably specific key behavior looks more like: *Within one week of joining, users start to fill in one workspace via a pre-existing template and invite two collaborators.*
 
-   By outlining these specifics, the team can now debate how to design a successful intervention.
+By outlining these specifics, the team can now debate how to design a successful intervention.
 3. **Behavioral map:** After aligning on a key behavior, it’s time to map the environment of decision-making. What is every single step someone needs to do to get to your key behavior? These are cognitive steps (making decisions) and logistical ones (filling out a form field). This is different from any “journey map” we’ve seen, in that it’s wildly more detailed. Doing this usually leads to several “ahas” for marketing and product teams.
 
 ![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9c8bdff3-9bf7-4025-b307-755dac68c593_972x1114.png)

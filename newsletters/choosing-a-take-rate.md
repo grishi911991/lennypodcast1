@@ -3,12 +3,10 @@ title: "Choosing a take rate"
 subtitle: "Issue 72"
 date: "2021-04-06"
 type: "newsletter"
-summary: "A deep dive into Choosing a take rate, covering 1. Take rates across the industry today, 2. The Take Rate Formula, and For example."
+summary: "An overview of > ## Q: I’m building a marketplace and I’m struggling to pick my take rate, covering 1. Take rates across the industry today, 2. The Take Rate Formula, and For example."
 tags: ["strategy", "design", "pricing", "b2b", "growth", "leadership"]
-word_count: 1874
+word_count: 1822
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: I’m building a marketplace and I’m struggling to pick my take rate. How do I decide what % to charge?
 
@@ -135,7 +133,7 @@ Coming back to [the list of take rates](https://docs.google.com/spreadsheets/d/1
 6. Cameo has the opportunity to charge a higher take rate, since as far as I can tell there is no competition for their supply.
 7. Companies like Upwork, Patreon, StockX, Doordash, Uber Eats, and Grubhub take advantage of The Take Rate Formula by offering different take rates for more or less Convenience and Demand. For example:
 
-   ![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/386a85e0-c059-4c04-83a0-b3d1a77042ce_2366x1182.png)
+![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/386a85e0-c059-4c04-83a0-b3d1a77042ce_2366x1182.png)
 
 ![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/81752c56-e9e1-42bc-842b-9f837170b627_1866x1352.png)
 

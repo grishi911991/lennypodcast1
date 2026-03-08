@@ -3,12 +3,10 @@ title: "Prioritizing"
 subtitle: "Tips for prioritizing your roadmap"
 date: "2021-07-27"
 type: "newsletter"
-summary: "A deep dive into Prioritizing, covering A few templates to help you get started:, How do I estimate Impact and Cost?, and What about [RICE](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/)?."
+summary: "An overview of which prioritization framework do you recommend for a team within a mid-sized company, covering A few templates to help you get started:, How do I estimate Impact and Cost?, and What about [RICE](https://www.intercom.com/blog/rice-simple-prioritization-for-product-managers/)?."
 tags: ["product-management", "strategy", "leadership", "design", "newsletter", "analytics"]
-word_count: 1991
+word_count: 1932
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice. On to this weeks question…*
 
 > ## Q: How do you prioritize your roadmap? Which prioritization framework do you recommend for a team within a mid-sized company?
 
@@ -29,7 +27,6 @@ I’ve tried so many frameworks over the years, constantly hoping to make the pr
 For that reason, I prefer using T-shirt sizes instead of a 1-5 rating (which many people prefer) because it forces me to manually sort the list, and thus keeps me from expecting a magical math formula to give me the answers.
 
 Throughout this process, it’s essential that you get your team’s input before finalizing anything. You most likely missed something along the way, and your team won’t feel bought-in if they don’t have a chance to share their perspective. Here’s one way to ask for their feedback:
-
 
 > *Hey team,*
 >

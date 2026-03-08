@@ -2,12 +2,10 @@
 title: "One team, one roadmap - Issue 30"
 date: "2020-06-16"
 type: "newsletter"
-summary: "A deep dive into One team, one roadmap - Issue 30, covering Inspiration for the week ahead 🧠, team leadership, and product strategy and execution."
+summary: "An overview of to zoom out, what's even the point of a roadmap doc, covering Inspiration for the week ahead 🧠, team leadership, and product strategy and execution."
 tags: ["leadership", "product-management", "design", "newsletter", "organization", "growth"]
-word_count: 812
+word_count: 760
 ---
-
-*Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice**.***
 
 **If you find this newsletter valuable, consider sharing it with friends or subscribe if you haven’t already 👇**
 

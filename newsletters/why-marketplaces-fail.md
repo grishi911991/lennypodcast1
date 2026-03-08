@@ -3,12 +3,10 @@ title: "Why marketplaces fail"
 subtitle: "The top five marketplaces failure modes — lessons from 30+ marketplaces"
 date: "2021-04-13"
 type: "newsletter"
-summary: "A deep dive into The top five marketplaces failure modes — lessons from 30+ marketplaces, covering Sharingear: Rent musical instrument from other people, Neighborrow: Rent tools and appliances from your neighbors, and Kitchensurfing: A professional chef in your kitchen."
+summary: "An overview of in a past post, I shared my framework for evaluating marketplace ideas, but in this post, I’m going zero in on your specific question: why do marketplaces fail, covering Sharingear: Rent musical instrument from other people, Neighborrow: Rent tools and appliances from your neighbors, and Kitchensurfing:"
 tags: ["strategy", "design", "startups", "leadership", "pricing", "newsletter"]
-word_count: 3711
+word_count: 3659
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: I’m building a marketplace and wondering what is most likely to kill my business. What should I be watching out for?
 
@@ -216,10 +214,10 @@ Have a productive and fulfilling week 🙏
 
 1. **Watch**: Monkey MindPong by Neuralink
 
-   [Watch on YouTube](https://www.youtube.com/watch?v=rsCul1sp4hQ)
+[Watch on YouTube](https://www.youtube.com/watch?v=rsCul1sp4hQ)
 2. **Feel**: Sometimes you just need a hug
 
-   3. **Read**: [Return/Hybrid/Remote](https://avc.com/2021/03/return-hybrid-remote/) by Fred Wilson
+3. **Read**: [Return/Hybrid/Remote](https://avc.com/2021/03/return-hybrid-remote/) by Fred Wilson
 
 #### **How would you rate this week's newsletter? 🤔**
 

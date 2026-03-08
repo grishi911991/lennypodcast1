@@ -3,12 +3,10 @@ title: "How to know if you're doing a good job as a product manager"
 subtitle: "The three things you need to get right"
 date: "2021-06-29"
 type: "newsletter"
-summary: "A deep dive into The three things you need to get right, covering 1. Is your team delivering business impact?, 3. Do stakeholders regard you highly?, and 📚 Further study."
+summary: "An overview of although I’ve written about the 10 jobs of a product manager and the 14 habits of highly effective product managers, those are a lot of things to keep in your head day to day, covering 1. Is your team delivering business impact?, 3. Do stakeholders regard you highly?, and 📚 Further study."
 tags: ["leadership", "product-management", "newsletter", "design", "career", "organization"]
-word_count: 1425
+word_count: 1373
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: I recently transitioned into a PM role, and I never quite know if I’m doing a good job. We have career ladders and performance reviews, but day to day, how can I tell if I’m doing what I should be doing?
 

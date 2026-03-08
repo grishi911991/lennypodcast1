@@ -2,12 +2,10 @@
 title: "Breaking into growth"
 date: "2021-11-02"
 type: "newsletter"
-summary: "A deep dive into Breaking into growth, covering Topics we'll cover, 1. Ask, and 2. Learn."
+summary: "An overview of become a more confident PM, armed with a toolkit full of actionable advice, tactics and frameworks to immediately put into action, covering Topics we'll cover, 1. Ask, and 2. Learn."
 tags: ["growth", "design", "newsletter", "leadership", "analytics", "product-management"]
-word_count: 1696
+word_count: 1646
 ---
-
-*👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 ## ✨ Announcement: Applications for my [PM course](https://maven.com/lenny/product-management-fundamentals?custom=true) now open ✨
 

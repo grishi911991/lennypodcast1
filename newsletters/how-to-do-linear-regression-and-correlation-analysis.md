@@ -3,7 +3,7 @@ title: "How to do linear regression and correlation analysis"
 subtitle: "Steps, methods, tools, and use cases for locating predictable user actions and improving retention"
 date: "2023-05-02"
 type: "newsletter"
-summary: "A deep dive into Steps, methods, tools, and use cases for locating predictable user actions and improving retention, covering There is a “positive” and “negative” correlation, The difference between linear regression and correlation analysis, and Running analysis using product analytics tools."
+summary: "An overview of discussion: How and where are you finding the best job opportunities, covering There is a “positive” and “negative” correlation, The difference between linear regression and correlation analysis, and Running analysis using product analytics tools."
 tags: ["growth", "analytics", "newsletter", "design", "ai", "product-management"]
 word_count: 3521
 ---
@@ -105,7 +105,7 @@ To prove that food logging has an impact on user retention, I will be running bo
 
 1. Correlation analysis to confirm:
 
-   1. There is a relationship between logging foods and retention.
+1. There is a relationship between logging foods and retention.
    2. The relationship is strong, and the correlation is positive.
 
 2. If there is a relationship, and it’s strong, then take the next step with regression to validate that an increase in the number of users who log a meal has the opportunity to increase active user retention.

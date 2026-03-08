@@ -3,12 +3,10 @@ title: "Five steps to starting your product-led growth motion, part 2"
 subtitle: "A guide to setting up your PLG infrastructure, tool stack, and team"
 date: "2023-01-17"
 type: "newsletter"
-summary: "A deep dive into A guide to setting up your PLG infrastructure, tool stack, and team, covering Step 4. Set up the infrastructure, 1. PLG infrastructure, and 2. PLG tool stack."
+summary: "An overview of if you’re just joining us, make sure to read part one of this series, where I cover the first three steps of starting your PLG motion:, covering Step 4. Set up the infrastructure, 1. PLG infrastructure, and 2. PLG tool stack."
 tags: ["growth", "leadership", "b2b", "design", "engineering", "analytics"]
-word_count: 2628
+word_count: 2594
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, career, and anything else else that’s stressing you out about your work.*
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/9a771aa5-d4c1-410b-a496-6cdcf340ff69_4000x2000.png)
 
@@ -172,7 +170,7 @@ If you’re looking for a new gig, apply to join! You’ll get personalized oppo
 
 1. **Watch:** [Basic needs—extreme happiness](https://youtu.be/vC8gJ0_9o4M)
 
-   “This is day 86 on my full return South Pole Expedition. I’m quite hungry and about to pick up my last cache, which I left on the way in. As a part of my motivational plan, I have on purpose not made notes on what goodies I have left behind in the cache. And on this last one, I didn’t expect very much.” (via Nels)
+“This is day 86 on my full return South Pole Expedition. I’m quite hungry and about to pick up my last cache, which I left on the way in. As a part of my motivational plan, I have on purpose not made notes on what goodies I have left behind in the cache. And on this last one, I didn’t expect very much.” (via Nels)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=vC8gJ0_9o4M)
 

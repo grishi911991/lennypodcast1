@@ -2,12 +2,10 @@
 title: "Lenny’s Newsletter Holiday Gift Guide 2022"
 date: "2022-11-29"
 type: "newsletter"
-summary: "A guide to Lenny’s Newsletter Holiday Gift Guide 2022, covering Sleep and health, Out and about, and Art, books, and misc."
+summary: "An overview of last year, I experimented with a holiday gift guide, and it proved to be quite popular (and really fun to do), covering Sleep and health, Out and about, and Art, books, and misc."
 tags: ["design", "newsletter", "engineering", "analytics", "career", "growth"]
-word_count: 3054
+word_count: 3020
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*
 
 Last year, I experimented with a [holiday gift guide](https://www.lennysnewsletter.com/p/lennys-holiday-gift-guide), and it proved to be quite popular (and really fun to do). So here we go again 🎁 🎉 🥳
 
@@ -150,7 +148,6 @@ Products I haven’t yet tried but I’m excited to get or gift.
 3. **[Silver Mushroom Disco Ball](https://www.etsy.com/listing/1168967179/the-original-silver-mushroom-disco-ball?click_key=8d4e15f12ad8120783a10544c9cae5688001bdf4%3A1168967179&click_sum=ffa178f7&ga_order=most_relevant&ga_search_type=all&ga_view_type=gallery&ga_search_query=sofiest+designs&organic_search_click=1&etp=1&edd=1&awc=6220_1669564008_d69697bb2f22d934b595d71dde136932)** via [@aleenah\_ansari](https://twitter.com/aleenah_ansari/status/1592642961804005378?s=20&t=46MWQJSf3R4CGw4UANdF4g)
 
 ![Size large, small, and x-small
-
 
 Background by artist Showmemars from Society6](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ba563307-2b2c-4a99-bee6-22022313c4ae_794x727.jpeg)
 

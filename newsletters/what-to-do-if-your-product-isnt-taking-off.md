@@ -3,12 +3,10 @@ title: "What to do if your product isn’t taking off"
 subtitle: "Seven steps you can take today to try to turn things around"
 date: "2024-01-09"
 type: "newsletter"
-summary: "A deep dive into Seven steps you can take today to try to turn things around, covering 1. Talk to more users (actually do it), 2. Change your target audience/ICP, and 3. Change your positioning/messaging/pitch."
+summary: "An overview of what are my options if my product isn’t taking off, covering 1. Talk to more users (actually do it), 2. Change your target audience/ICP, and 3. Change your positioning/messaging/pitch."
 tags: ["newsletter", "design", "startups", "b2c", "go-to-market", "growth"]
-word_count: 4496
+word_count: 4468
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 *P.S. [New swag drop](https://lennyswag.com/)*
 
@@ -104,11 +102,11 @@ Enable 3rd party cookies or use another browser
 
 3. **Early adopters get your flywheel spinning:** As Geoffrey Moore taught us over 30 years ago, most people aren’t early adopters. Instead, they wait for others to tell them a new product is worth their time. They wait for social proof. Early adopters, on the other hand, love new stuff. They’re less focused on pain points, and mostly just want to stay ahead. But once they get excited, they tell others. That’s how you cross the “chasm.”
 
-   “We want to light a billion-dollar bonfire. How do you light a billion-dollar bonfire if all you have is a match? You don’t hold it under a big log. You get some kindling together, you bunch some paper underneath it, you get your match, and you light the corner of the paper under the kindling, under the log.
+“We want to light a billion-dollar bonfire. How do you light a billion-dollar bonfire if all you have is a match? You don’t hold it under a big log. You get some kindling together, you bunch some paper underneath it, you get your match, and you light the corner of the paper under the kindling, under the log.
 
-   Until I get the fire started somewhere, I shouldn’t try to spread my heat.”
+Until I get the fire started somewhere, I shouldn’t try to spread my heat.”
 
-   —[Geoffrey Moore](https://www.youtube.com/watch?v=4RFBdcJRdbA)
+—[Geoffrey Moore](https://www.youtube.com/watch?v=4RFBdcJRdbA)
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/821c6166-2a3a-4dae-abb2-633ef08bf4c4_640x431.png)
 

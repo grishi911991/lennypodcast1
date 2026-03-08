@@ -3,7 +3,7 @@ title: "This Week #8: Splitting equity with late-joining co-founders, favorite r
 subtitle: "With special guest contributor Hunter Walk!"
 date: "2019-11-12"
 type: "newsletter"
-summary: "A deep dive into With special guest contributor Hunter Walk!, covering Inspirations for the week ahead, team leadership, and product design."
+summary: "An overview of issuing him preferred instead of vested common stock for his work/contributions), covering Inspirations for the week ahead, team leadership, and product design."
 tags: ["leadership", "design", "startups", "engineering", "newsletter", "product-management"]
 word_count: 2033
 ---
@@ -72,19 +72,19 @@ I asked this question of you all last week, and you delivered 💛 We got a boat
 8. **“Created a deck on business terms used at our company** that many may not be familiar with. Things like MRR, ACV, CAC, CTR, ASO, etc. The idea was to enable everyone to be more proactively involved in discussions whenever these terms are thrown around. Now we showcase this deck to every new joinee at the company during their onboarding! [Public link to the deck](https://docs.google.com/presentation/d/1tC_p-ukMd8QMEFEU7bwUywB42-huKbF9H0K115gEqXg/edit).” — Sudeep Shukla
 9. “Normally developers would do a ‘Technical Conception’ before a project begins, and that would take a few days or weeks. **What I now do as a Product Manager is a ‘Pre-Technical Conception & Legacy study’**, where I:
 
-   - Study the legacy product where the team will have to work on. I study all functional aspects, write documentation (super important) to keep track of my studies,and explain how the features & logic work.
+- Study the legacy product where the team will have to work on. I study all functional aspects, write documentation (super important) to keep track of my studies,and explain how the features & logic work.
    - While studying the function, I also take time to note down all technical aspects that I can understand (ex: database structure of this functional perimeter, API calls during feature interactions, workflow, etc) or any leads/suggestions I can give to the developer so that can help them do the Technical Conception faster.
    - This is a totally new process I created in my team & company. Not only did it benefit a lot the team, but it made the project deliveries significantly faster by making the developers obtain knowledge in advance and do very fast Technical Conceptions.
 
-   Our development time of projects went 300% faster.” — Chaz
+Our development time of projects went 300% faster.” — Chaz
 10. “After reading 📚 UX for startups and other UX books in my first 2 weeks after joining the startup, **we experimented with setting aside a day where all engineers 👨‍💻 focused on a certain list full of UX annoyances** (not bugs) then send out an email with all improvements as we ate pizza 🍕 while solving them
 
-    - 🚨On D-day, there was only 1 engineer who was available because the rest had emergencies.
+- 🚨On D-day, there was only 1 engineer who was available because the rest had emergencies.
     - We (me as UX & Front-end of course after discussions with the PM) moved the tickets from: 'Design in progress' 👉'Ready for Dev' 👉 'In Progress' 👉 'Code Review' 👉 'QA' 👉 'Done'
     - 🎉We managed to address 10% of all the UX annoyances.
     - After reflecting with the team 🧠, because we work in an agile way, we all decided that for every sprint ♺, we will be picking 1-2 UX Annoyances 😡 and adding them to the Backlog.
 
-    This was a victory for the team! 🙌 Now we are not just looking at Painkillers (PM vs UX) but also Vitamins!” — Lewis Kang'ethe Ngugi
+This was a victory for the team! 🙌 Now we are not just looking at Painkillers (PM vs UX) but also Vitamins!” — Lewis Kang'ethe Ngugi
 
 Thank you all for your ideas! [Read the full list here](https://www.lennyrachitsky.com/p/-share-one-thing-that-youve-changed/comments), share yours if the mood strikes.
 

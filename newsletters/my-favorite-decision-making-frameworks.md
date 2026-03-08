@@ -3,12 +3,10 @@ title: "My favorite decision-making frameworks"
 subtitle: "Templates and guides to help you make better decisions with less drama"
 date: "2024-02-06"
 type: "newsletter"
-summary: "A deep dive into Templates and guides to help you make better decisions with less drama, covering 1. S.P.A.D.E, 2. Coinbase’s decision-making framework, and 3. Dory and Pulse."
+summary: "An overview of > ## Q: What are your favorite decision-making frameworks, covering 1. S.P.A.D.E, 2. Coinbase’s decision-making framework, and 3. Dory and Pulse."
 tags: ["design", "leadership", "newsletter", "career", "b2b", "b2c"]
-word_count: 2087
+word_count: 2059
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 > ## Q: What are your favorite decision-making frameworks?
 
@@ -114,13 +112,13 @@ For extra credit, skim this additional reading to level up your decision-making 
 
 1. **See the problem more clearly**
 
-   1. **[Eigenquestions](https://coda.io/@shishir/eigenquestions-the-art-of-framing-problems)** by[Shishir Mehrotra](https://twitter.com/shishirmehrotra)
+1. **[Eigenquestions](https://coda.io/@shishir/eigenquestions-the-art-of-framing-problems)** by[Shishir Mehrotra](https://twitter.com/shishirmehrotra)
    2. **[One-way-door vs. two-way-door decisions](https://fs.blog/reversible-irreversible-decisions/)** [(aka Type 1 vs. Type 2 decisions](https://fs.blog/reversible-irreversible-decisions/)[)](http://1-way-door and 2-way-door decisions) by [Jeff Bezos](https://en.wikipedia.org/wiki/Jeff_Bezos)
    3. **[Cynefin Framework](https://www.youtube.com/watch?v=N7oz366X0-8)** (pronounced ku-*nev*-in) by [Dave Snowden](https://en.wikipedia.org/wiki/Dave_Snowden)
    4. **[A Leader’s Guide to Deciding: What, When, and How to Decide](https://medium.learningbyshipping.com/a-leader-s-guide-to-deciding-what-when-and-how-to-decide-f6caf659fa7e)** by [Steven Sinofsky](https://www.linkedin.com/in/sinofsky/)
 2. **See the opportunities more clearly**
 
-   1. **[SWOT analysis](https://asana.com/resources/swot-analysis)**
+1. **[SWOT analysis](https://asana.com/resources/swot-analysis)**
    2. **[McKinsey’s 7S Model](https://www.investopedia.com/terms/m/mckinsey-7s-model.asp)**
    3. ***[Thinking in Bets](https://www.amazon.com/Thinking-Bets-Making-Smarter-Decisions/dp/0735216355)***by [Annie Duke](https://www.amazon.com/Thinking-Bets-Making-Smarter-Decisions/dp/0735216355)
    4. **[The 10-10-10 decision-making technique](https://www.reddit.com/r/LifeProTips/comments/13tuoo8/lpt_use_the_101010_rule_to_make_better_decisions/)** by [Suzy Welch](https://www.amazon.com/10-10-10-Life-Transforming-Idea-Suzy-Welch/dp/1416591826)

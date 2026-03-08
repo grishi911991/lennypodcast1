@@ -2,7 +2,7 @@
 title: "Startup PM vs. big company PM"
 date: "2020-11-10"
 type: "newsletter"
-summary: "A deep dive into Startup PM vs. big company PM, covering 🔥 Job opportunities, 🧠 Inspiration for the week ahead, and team leadership."
+summary: "An overview of this framework is an excellent tool for laying out your pitch, and a few more helpful guides can be found here and here, covering 🔥 Job opportunities, 🧠 Inspiration for the week ahead, and team leadership."
 tags: ["leadership", "product-management", "design", "growth", "engineering", "strategy"]
 word_count: 1508
 ---
@@ -17,14 +17,14 @@ I joined Airbnb as one of the first few product managers, and by the time I left
 
 1. **Communication**: Everything you do as a product manager is done through writing, speaking, and meetings. As [Boz](https://twitter.com/boztank) puts it, “[communication](http://boz.com/articles/communication-is-the-job.html)*[is](http://boz.com/articles/communication-is-the-job.html)*[the job](http://boz.com/articles/communication-is-the-job.html).” It’s very difficult to over-communicate, and you can never be too good at it. Particularly at a big company where you’ll be working with many more (and different types of) people. Recommendations for developing your communication skill, particularly writing:
 
-   1. **Emails**: Force yourself to look at every email at least once before you send it. There’s always something you can cut or clarify. [Here’s an email strategy](https://hbr.org/2016/11/how-to-write-email-with-military-precision) I love courtesy of the military.
+1. **Emails**: Force yourself to look at every email at least once before you send it. There’s always something you can cut or clarify. [Here’s an email strategy](https://hbr.org/2016/11/how-to-write-email-with-military-precision) I love courtesy of the military.
    2. **Docs**: Always ask for feedback from at least one person before sharing a doc widely. Focus on clean and consistent formatting. Close out comments before sharing with execs. Make it easy to scan. Keep pushing yourself to learn to write better.
    3. **Meetings**: Include the goal of the meeting in your invite, ideally along with an agenda. If you attend a meeting that doesn’t feel productive, call it out. Invite as few people as possible. Leave with clear action items. Follow up over email with the action items and owners. Read [How to Run a Quarterly Product Strategy Meeting](https://medium.com/speroventures/how-to-run-a-quarterly-product-strategy-meeting-a-board-meeting-for-product-3a14c4d53d1b) by [Gibson Biddle](https://medium.com/u/370100ca0fe1).
    4. **Presentations**: Make sure your audience knows the goal of the presentation —  are you looking for a decision or general feedback, or purely sharing information? It’s not as obvious as you think. Get feedback on your presentation; fresh eyes always catch the glaring issues. And keep it short — no one ever wished that presentation went longer. Also, are you sure you need to do a presentation versus an email?
    5. **Storytelling**: This is a meta-skill that will make you better at all of the above. [This](https://speakingsherpa.com/how-to-tell-a-business-story-using-the-mckinsey-situation-complication-resolution-scr-framework/) framework is an excellent tool for laying out your pitch, and a few more helpful guides can be found [here](https://hbr.org/2014/03/the-irresistible-power-of-storytelling-as-a-strategic-business-tool) and [here](https://www.fastcompany.com/40480193/5-ways-charity-water-uses-storytelling-to-inspire-more-giving).
 2. **Influence**: The best PMs quickly become the de-facto leaders of their cross-functional teams, not because of any actual authority, but because they help everyone on the team do the best work of their lives. Recommendations for developing your influence skill:
 
-   1. Watch successful PMs at your new gig closely — how do they get things done when they don’t actually manage anyone on the team?
+1. Watch successful PMs at your new gig closely — how do they get things done when they don’t actually manage anyone on the team?
    2. Foster a strong team culture. Establish fun rituals, plan outings, and create a lasting identity for your team.
    3. Read [10 Traits of Great PMs](https://medium.com/@noah_weiss/10-traits-of-great-pms-a7776cd3d9cd) by [Noah Weiss](https://medium.com/@noah_weiss)
    4. Read [What distinguishes the Top 1% of product managers from the Top 10%?](https://www.quora.com/What-distinguishes-the-Top-1-of-product-managers-from-the-Top-10/answer/Ian-McAllister?srid=3wR&st=ns) by [Ian McAllister](https://medium.com/@ianmcall)
@@ -34,7 +34,7 @@ I joined Airbnb as one of the first few product managers, and by the time I left
    8. Read [Product Management skills NO ONE talks about](https://hackernoon.com/product-management-skills-no-one-talks-about-5d50debfb815) by [Taruna Manchanda](https://medium.com/@Taruna2309)
 3. **Data**: Teams generally look to the PM to help them reach decisions. You’ll be making dozens of decisions daily on behalf of the team. Your best friend in making decisions at large companies is a clear set of [principles](https://medium.com/the-mission/this-principle-from-amazon-s-team-will-change-your-life-e8e02220007b) and hard data. The fewer opinions you have to rely on, and the more facts you can lean on, the easier your life will be. Recommendations for developing your data skill:
 
-   1. Study how successful companies make decisions through experimentation ([Airbnb](https://medium.com/airbnb-engineering/experiments-at-airbnb-e2db3abf39e7), [Uber](https://eng.uber.com/xp/), [Netflix](https://medium.com/netflix-techblog/its-all-a-bout-testing-the-netflix-experimentation-platform-4e1ca458c15), [Pinterest](https://medium.com/@Pinterest_Engineering/building-pinterests-a-b-testing-platform-ab4934ace9f4)), and find a way to launch an experiment or two where you work today.
+1. Study how successful companies make decisions through experimentation ([Airbnb](https://medium.com/airbnb-engineering/experiments-at-airbnb-e2db3abf39e7), [Uber](https://eng.uber.com/xp/), [Netflix](https://medium.com/netflix-techblog/its-all-a-bout-testing-the-netflix-experimentation-platform-4e1ca458c15), [Pinterest](https://medium.com/@Pinterest_Engineering/building-pinterests-a-b-testing-platform-ab4934ace9f4)), and find a way to launch an experiment or two where you work today.
    2. Watch successful leaders at your new organization making decisions — how quickly are they making decisions, what do they ask about before making a decision, how do they communicate their reasoning?
    3. Always have a perspective on a decision (your own POV), but also be ready to change your mind given new information.
    4. Read about [Type-1 and Type-2 decisions](https://www.inc.com/jeff-haden/amazon-founder-jeff-bezos-this-is-how-successful-people-make-such-smart-decisions.html)

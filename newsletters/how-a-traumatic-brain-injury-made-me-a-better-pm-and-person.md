@@ -3,7 +3,7 @@ title: "How a traumatic brain injury made me a better PM—and person"
 subtitle: "Takeaways from a period of extreme adversity"
 date: "2023-06-06"
 type: "newsletter"
-summary: "A deep dive into Takeaways from a period of extreme adversity, covering Lessons from the journey, The autonomic nervous system, and Managing energy."
+summary: "An overview of each week I tackle reader questions about building product, driving growth, and accelerating your career, covering Lessons from the journey, The autonomic nervous system, and Managing energy."
 tags: ["design", "newsletter", "product-management", "growth", "leadership", "organization"]
 word_count: 6092
 ---

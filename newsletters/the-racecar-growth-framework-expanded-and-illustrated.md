@@ -3,12 +3,10 @@ title: "The Racecar Growth Framework—expanded and illustrated"
 subtitle: "The culmination of all my GTM and growth research in one image"
 date: "2022-10-11"
 type: "newsletter"
-summary: "A deep dive into The culmination of all my GTM and growth research in one image, covering 1. The Growth Engine, 2. Kickstarts, and 3. Turbo boosts."
+summary: "An overview of > ## Q: Can you go one level deeper on the Racecar Growth Framework—how do I actually use it in practice, covering 1. The Growth Engine, 2. Kickstarts, and 3. Turbo boosts."
 tags: ["growth", "newsletter", "b2b", "strategy", "b2c", "go-to-market"]
-word_count: 1893
+word_count: 1859
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*
 
 > ## Q: Can you go one level deeper on the [Racecar Growth Framework](https://www.reforge.com/blog/racecar-growth-framework)—how do I actually use it in practice?
 
@@ -66,13 +64,13 @@ P.S. In the B2C list, you’ll notice there’s one additional growth engine, �
 1. [Share with friends and colleagues](https://www.lennysnewsletter.com/i/38506758/strategy-reach-out-to-friends-and-colleagues)
 2. [Reach out to targeted strangers](https://www.lennysnewsletter.com/i/38506758/strategy-reach-out-to-targeted-strangers)
 
-   1. Cold DM (e.g. [Cameo](https://www.lennysnewsletter.com/i/38506758/cameo-supply-side-dms))
+1. Cold DM (e.g. [Cameo](https://www.lennysnewsletter.com/i/38506758/cameo-supply-side-dms))
    2. Cold email (e.g. [YouTube](https://www.lennysnewsletter.com/i/38506758/youtube-supply-side-email))
    3. Phone call (e.g. [Airbnb](https://www.lennysnewsletter.com/i/38506758/airbnb-supply-side-phone-email))
    4. Door to door (e.g. [DoorDash](https://www.lennysnewsletter.com/i/38506758/doordash-supply-side-door-to-door-phone))
 3. [Go pitch your target audience where they hang out](https://www.lennysnewsletter.com/i/38506758/strategy-go-where-your-target-audience-hangs-out-online-or-offline)
 
-   1. Online communities (e.g. Dropbox and HackerNews, Discord and Reddit, Netflix and niche forums)
+1. Online communities (e.g. Dropbox and HackerNews, Discord and Reddit, Netflix and niche forums)
    2. Offline communities (e.g. Etsy and craft fairs)
    3. Retailers/malls (e.g. Hipcamp and REI, Pinterest and Apple stores, Snapchat and malls)
    4. High schools (e.g. Snapchat)
@@ -82,18 +80,18 @@ P.S. In the B2C list, you’ll notice there’s one additional growth engine, �
    8. Transit hubs (e.g. Uber and CalTrans station)
 4. [Enlist influencers](https://www.lennysnewsletter.com/i/38506758/strategy-enlist-influencers-paid-or-organically)
 
-   1. Paid
+1. Paid
    2. Organically fans
 5. [Get press](https://www.lennysnewsletter.com/i/38506758/strategy-get-press)
 6. [Create viral content](https://www.lennysnewsletter.com/i/38506758/strategy-create-viral-content)
 
-   1. Blog post (e.g. [Superhuman](https://www.lennysnewsletter.com/i/38506758/superhuman))
+1. Blog post (e.g. [Superhuman](https://www.lennysnewsletter.com/i/38506758/superhuman))
    2. Video (e.g. [Duolingo](https://www.lennysnewsletter.com/i/38506758/duolingo))
    3. One-off website (e.g. [Calm](https://www.lennysnewsletter.com/i/38506758/calm))
    4. Tweet
 7. [Get physical placement](https://www.lennysnewsletter.com/i/38506758/strategy-get-physical-placement)
 
-   1. Flyers/handouts (e.g. [DoorDash](https://www.lennysnewsletter.com/i/38506758/doordash))
+1. Flyers/handouts (e.g. [DoorDash](https://www.lennysnewsletter.com/i/38506758/doordash))
    2. Table or booth at a physical location (e.g. [Hipcamp](https://www.lennysnewsletter.com/i/38506758/hipcamp-rei-offline))
    3. Signs (e.g. [Tinder](https://www.lennysnewsletter.com/i/38506758/tinder))
    4. Stickers (e.g. [Grubhub](https://www.lennysnewsletter.com/i/38506758/grubhub))

@@ -3,14 +3,10 @@ title: "Why you’re so angry at work (and what to do about it)"
 subtitle: "A practical framework for transforming big feelings into wisdom"
 date: "2025-03-11"
 type: "newsletter"
-summary: "A deep dive into A practical framework for transforming big feelings into wisdom, covering Anger: an inherently useful emotion, Four steps to translate anger to wisdom, and 1. Recognize your alarm."
+summary: "An overview of below, she shares a guide to identifying and then transforming anger into wisdom that she’s been putting into practice with her clients, covering Anger: an inherently useful emotion, Four steps to translate anger to wisdom, and 1. Recognize your alarm."
 tags: ["design", "leadership", "newsletter", "career", "product-management", "go-to-market"]
-word_count: 4260
+word_count: 4181
 ---
-
-*👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***
-
-*Annual subscribers now get a free year of [Perplexity Pro, Notion, Superhuman, Linear, and Granola](https://www.lennysnewsletter.com/p/announcing-the-greatest-product-bundle). **[Subscribe now](https://www.lennysnewsletter.com/subscribe).***
 
 Recently, executive coach [Natalie Rothfels](https://www.linkedin.com/in/nrothfels) has noticed a concerning pattern across all of her co-founder and executive clients: everyone’s angry. Very angry. Below, she shares a guide to identifying and then transforming anger into wisdom that she’s been putting into practice with her clients. It honestly made me well up the first time I read it. This post may completely change your relationship with work.
 
@@ -46,11 +42,11 @@ When the anger “alarm” goes off, it triggers different unconscious reactions
 
 - **Exploding**
 
-  - Getting bigger: aggression, control, over-functioning
+- Getting bigger: aggression, control, over-functioning
   - Pushing outward: blame, criticism, punishment of others
 - **Withdrawing**
 
-  - Getting smaller: shutdown, under-functioning
+- Getting smaller: shutdown, under-functioning
   - Turning inward: self-criticism, perfectionism
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/62b829e0-e6e3-4f43-b529-6e3f7f080b81_1996x830.png)
@@ -164,7 +160,7 @@ When I asked Etienne to check in with his body, he noticed constriction, physica
 - Think about the past couple of times you felt angry at work (roadmap presentation to execs? scope negotiation with engineering?). Do you tend to respond to your alarm with hot anger or cold anger?
 - Keep a simple anger log for a week (see example below)
 
-  - What patterns trigger your anger (e.g. scope changes, dismissed research, bypassed processes, boss interrupting you)?
+- What patterns trigger your anger (e.g. scope changes, dismissed research, bypassed processes, boss interrupting you)?
   - How does your body signal anger in these situations? Pay attention to your physiology (e.g. clenched fists, tight chest, internal screaming voice).
   - What’s your default response pattern in different contexts (e.g. outward expression, inward expression, gossiping, crying, biting your tongue)? Patterns will emerge.
 
@@ -188,7 +184,7 @@ Doing a U-turn is vulnerable and counterintuitive, especially if you believe you
 
 - Use [Tara Brach’s RAIN](https://www.tarabrach.com/rain/) system, a super-powerful tool for doing the U-turn.
 
-  - Recognize what’s happening (“I am getting defensive.”)
+- Recognize what’s happening (“I am getting defensive.”)
   - Allow it to be as it is (“It’s OK to feel this way.”)
   - Investigate with interest (“What’s underneath this anger? What hurts right now?”)
   - Nurture with self-compassion (“This is hard, and I’m doing my best.”)
@@ -199,7 +195,7 @@ Doing a U-turn is vulnerable and counterintuitive, especially if you believe you
 - Pick three emotions using the [Feelings Wheel](http://feelingswheel.com).
 - Journal for three minutes each, writing freely without editing
 
-  - “I’m [emotion 1] because…”
+- “I’m [emotion 1] because…”
   - “I’m [emotion 2] because…”
   - “I’m [emotion 3] because…”
 - Get curious. What need might these emotions be pointing to?
@@ -252,11 +248,11 @@ Not every work environment allows for the vulnerability of speaking from needs. 
 
 - Journal in two three-minute sessions:
 
-  - Prompt 1: “From my anger, I want to say...”
+- Prompt 1: “From my anger, I want to say...”
   - Prompt 2: “What I really need is...”
 - Draft two versions of your response: one from anger, one from your identified need
 
-  - *Example from anger: “When my roadmap gets changed without consultation, I want to say…”*
+- *Example from anger: “When my roadmap gets changed without consultation, I want to say…”*
   - *Example from identified need: “What I really need in stakeholder relationships is a sense of collaboration and mutual respect.”*
 - Consider sharing: “I’ve been reflecting on [situation], and I realized I need [x] to do my best work. Could we discuss how to make that possible?”
 

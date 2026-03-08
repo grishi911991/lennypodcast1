@@ -3,12 +3,10 @@ title: "Lessons from 140+ angel investments"
 subtitle: "Biggest surprises, how to get started, what to look for when evaluating companies, plus a ton of advice from many smart investors"
 date: "2022-01-25"
 type: "newsletter"
-summary: "A deep dive into Biggest surprises, how to get started, what to look for when evaluating companies, plus a ton of advice from many smart investors, covering My biggest surprises about angel investing so far, 3. Great deals are currency among investors, and 6. Follow high-signal leads. But not only."
+summary: "An overview of how does one get started, and what’s surprised you most about it so far, covering My biggest surprises about angel investing so far, 3. Great deals are currency among investors, and 6. Follow high-signal leads. But not only."
 tags: ["startups", "design", "strategy", "growth", "career", "leadership"]
-word_count: 5872
+word_count: 5825
 ---
-
-👋 *Hey,* *I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: I want to get into angel investing. How does one get started, and what’s surprised you most about it so far?
 

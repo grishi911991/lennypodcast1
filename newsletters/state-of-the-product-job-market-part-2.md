@@ -3,12 +3,10 @@ title: "State of the product job market, part 2"
 subtitle: "Which companies are hiring PMs, what hard skills are most in demand, trends in remote work, whether there’s been a shift to senior hires, what roles AI companies are hiring for, and so much more"
 date: "2024-09-24"
 type: "newsletter"
-summary: "A deep dive into Which companies are hiring PMs, what hard skills are most in demand, trends in remote work, whether there’s been a shift to senior hires, what roles AI companies are hiring for, and so much more, covering Some of my biggest takeaways from this data, How’s the PM job market looking overall?, and Which c"
+summary: "An overview of lots of questions came up after publishing my last product jobs report, so I’m back with a follow-up, covering Some of my biggest takeaways from this data, How’s the PM job market looking overall?, and Which companies are hiring PMs most?."
 tags: ["product-management", "career", "leadership", "ai", "newsletter", "strategy"]
-word_count: 2272
+word_count: 2208
 ---
-
-*👋 Hey, I’m Lenny, and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***
 
 Lots of questions came up after publishing [my last product jobs report](https://www.lennysnewsletter.com/p/new-data-on-the-product-job-market), so I’m back with a follow-up.
 
@@ -161,7 +159,7 @@ Two that I want to follow:
 1. **AI product managers:** Of the 456 open AI PM roles mentioned above, 178 are at AI-first companies, and the remaining 278 roles are at tech companies that are not primarily AI-focused but have PM roles dedicated to AI projects. It’ll be interesting to see how quickly these PM roles grow.
 2. **Prompt engineer:** This is still a relatively rare role, but I want to see if this becomes a thing or stays tiny. For now, here are a few open roles for prompt engineers:
 
-   1. [Amazon—Sr. Prompt Engineer](https://www.amazon.jobs/en/jobs/2724134/sr-prompt-engineer-selling-partner-protection-operations-sepo-product-team)
+1. [Amazon—Sr. Prompt Engineer](https://www.amazon.jobs/en/jobs/2724134/sr-prompt-engineer-selling-partner-protection-operations-sepo-product-team)
    2. [TikTok—Product Operation Manager, AI Ops (Prompt Engineering Specialization)](https://careers.tiktok.com/position/7353507805650127154/detail)
    3. [Klarity—GenAI Automation–Prompt Engineer](https://jobs.ashbyhq.com/klarity/9b1a72b6-285a-4e07-91bd-c5300d2e684f)
 

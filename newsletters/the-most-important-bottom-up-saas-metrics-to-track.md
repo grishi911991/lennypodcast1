@@ -2,12 +2,10 @@
 title: "The most important bottom-up SaaS metrics to track"
 date: "2020-10-20"
 type: "newsletter"
-summary: "A deep dive into The most important bottom-up SaaS metrics to track, covering 1. Retention, 2. Virality within an organization, and 3. Top-of-funnel growth."
+summary: "An overview of below you’ll find answers to the following three questions, covering 1. Retention, 2. Virality within an organization, and 3. Top-of-funnel growth."
 tags: ["growth", "analytics", "b2b", "startups", "pricing", "design"]
-word_count: 1500
+word_count: 1448
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice 🤜🤛*
 
 > ## Q: I’m curious what metrics early-stage bottom-up SaaS startups track and how they visualize these metrics –– especially metrics other than MRR and revenue?
 

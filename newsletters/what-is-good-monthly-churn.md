@@ -3,12 +3,10 @@ title: "What is good monthly churn"
 subtitle: "Benchmarks for good and great monthly churn, broken down by segment and price point"
 date: "2022-02-08"
 type: "newsletter"
-summary: "A deep dive into Benchmarks for good and great monthly churn, broken down by segment and price point, covering What is GOOD and GREAT monthly churn, Disclaimers and advice, and Bonus: What is GOOD and GREAT cohort retention."
+summary: "An overview of > ## Q: What is a good monthly churn for a SaaS business, covering What is GOOD and GREAT monthly churn, Disclaimers and advice, and Bonus: What is GOOD and GREAT cohort retention."
 tags: ["growth", "b2b", "design", "newsletter", "b2c", "analytics"]
-word_count: 2363
+word_count: 2316
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: What is a good monthly churn for a SaaS business?
 

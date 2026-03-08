@@ -3,14 +3,10 @@ title: "Strategy Blocks: An operator’s guide to product strategy"
 subtitle: "Five steps to map out and build alignment around the future of your company"
 date: "2025-02-25"
 type: "newsletter"
-summary: "A deep dive into Five steps to map out and build alignment around the future of your company, covering Basic definitions, 1. What exactly is product strategy?, and Step 1: Preparation (3-5 weeks)."
+summary: "An overview of below, you’ll find what I believe is the most actionable, specific, and straightforward framework for crafting a strategy, for both your product and your company, covering Basic definitions, 1. What exactly is product strategy?, and Step 1: Preparation (3-5 weeks)."
 tags: ["strategy", "leadership", "design", "career", "newsletter", "product-management"]
-word_count: 4858
+word_count: 4759
 ---
-
-*👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***
-
-*Annual subscribers get a free year of [Perplexity Pro, Notion, Superhuman, Linear, and Granola](https://www.lennysnewsletter.com/p/announcing-the-greatest-product-bundle), along with access to the entire 5-year back catalog and a thriving members-only Slack community. [Subscribe now](https://www.lennysnewsletter.com/publish/post/https://www.lennysnewsletter.com/subscribe?).*
 
 Below, you’ll find what I believe is the most actionable, specific, and straightforward framework for crafting a strategy, for both your product and your company. [Chandra Janakiraman](https://www.linkedin.com/in/chandramohanj/) came on [my podcast](https://www.youtube.com/watch?v=WFLH8Af2f30) to share it, and afterward, we realized that it would be 10x more helpful as a newsletter post. So we teamed up to make that happen.
 
@@ -34,12 +30,12 @@ Strategy has benefited from several excellent foundational frameworks over the y
 - **Strategy exists to force a disciplined choice to deploy scarce resources for maximum impact.** Regardless of the size of a company, the resource pool and capacity to get work done is **always constrained** relative to the universe of work that could be done—making this choice a critical decision in every single context.
 - **A good strategy articulation typically includes three components**:
 
-  - 3 to 5 areas for the company or the team to focus on, which we will henceforth refer to as **strategic pillars**
+- 3 to 5 areas for the company or the team to focus on, which we will henceforth refer to as **strategic pillars**
   - Several areas that should explicitly *not* be the focus
   - A clear set of explanations for why these choices were made
 - **Strategy Blocks consists of two sub-parts:**
 
-  - **Part 1:** The crafting of a 2-year strategy, which is typically focused on solving problems with the current product, henceforth referred to as **small “s” strategy**
+- **Part 1:** The crafting of a 2-year strategy, which is typically focused on solving problems with the current product, henceforth referred to as **small “s” strategy**
   - **Part 2:** The crafting of a 3/5/10-year strategy, focused on aspirational futures, henceforth referred to as **big “S” strategy**
 
 ## Part 1: Crafting the 2-year strategy (small “s” strategy)
@@ -68,18 +64,18 @@ The preparation step is a foundational effort where a lot of the groundwork and 
 
 2. **Discrete action items:** An important element of the kickoff meeting is assigning discrete action items to the different members of the strategy working group and making expectations clear on the output needed from each person.
 
-   1. **Behavioral insights:** The data lead is responsible for producing a comprehensive meta-analysis of past behavioral analyses available at the company. Some net-new work could be commissioned to close critical gaps in understanding user behaviors, especially if these gaps are identified early.
+1. **Behavioral insights:** The data lead is responsible for producing a comprehensive meta-analysis of past behavioral analyses available at the company. Some net-new work could be commissioned to close critical gaps in understanding user behaviors, especially if these gaps are identified early.
    2. **UXR insights:** The design lead or the user researcher (if available) is responsible for producing a comprehensive meta-analysis of past research and user insights work (both qualitative and quantitative). There is usually not enough time in the preparation step to commission net-new research work, but scrappy studies could be mobilized to close any critical gaps in understanding users.
    3. **Leadership interviews:** This is a critical input to the process and is often forgotten or skipped for various reasons. Key leaders like founders/CEO have really important nuggets of wisdom tucked away in their back pockets, which structured leadership interviews can unearth. And I’ve found that these leaders typically enjoy engaging in these kinds of conversations as a creative outlet, and a channel for their desires and frustrations. Since there are typically multiple leaders that need to be interviewed, this load should be distributed across the strategy working group members as distinct one-on-one sessions. Some of the questions that I recommend asking are:
 
-      1. **What does success look like? What does failure look like?**
+1. **What does success look like? What does failure look like?**
       2. **What are some measures of success?**
       3. **What are principles to keep in mind while building the product?**
       4. **Why have things not worked in the past?**
       5. **What are some of the leader’s favorite/pet ideas?**
    4. **Competitive and comparables analysis:** Competitors are players operating in the same space in an effort to win a similar set of customers. Comparables are players that are tackling similar problems but perhaps in a different market/space. Both should be included in this analysis. The product lead or the product marketing lead (if available) should run this analysis with a clear output consisting of the following components:
 
-      1. A head-to-head summary comparison of the features and strengths of each player, with color coding or a heat map to easily understand areas of strengths and weakness
+1. A head-to-head summary comparison of the features and strengths of each player, with color coding or a heat map to easily understand areas of strengths and weakness
       2. Commentary of where each player seems to be focusing and their themes of investment
       3. Key feature deconstructs and screenshots
    5. **Adjacent roadmaps:** This is applicable only in large companies where one team’s strategy could be influenced by an adjacent team’s investments and roadmap. When this is the case, it’s important for the team to download adjacent teams’ strategies and roadmaps as a key consideration. Sometimes these can amplify certain areas of investment or discourage other areas of investment.
@@ -97,19 +93,19 @@ The strategy sprint is the heart of the strategy process. This is where strategy
 
 2. **Core process:** Day 2 of the strategy sprint is the single most important day of the whole 8-to-12-week strategy process. This is where the actual strategic pillars are selected. Let’s walk through the steps to get there:
 
-   ![](https://substack-post-media.s3.amazonaws.com/public/images/b6b6c198-1fa2-4d36-993c-1d1140fcb178_1456x1378.jpeg)
+![](https://substack-post-media.s3.amazonaws.com/public/images/b6b6c198-1fa2-4d36-993c-1d1140fcb178_1456x1378.jpeg)
    1. **The first step is for the team to generate a list of problems based on the notes from day 1.** Each member of the strategy working group adds their problem statements to a shared repository (e.g. Google Sheets). Typically anywhere between 50 and 150 problem statements should be collected this way. The importance and quality of each problem is not important in this first step. Focus on generating a high volume of problem statements.
 
-      1. **Next, cluster related problems into broader themes, and give each theme a relatively short and pithy name.** Typically, 10 to 15 problem clusters emerge from 50 to 150 problem statements.
+1. **Next, cluster related problems into broader themes, and give each theme a relatively short and pithy name.** Typically, 10 to 15 problem clusters emerge from 50 to 150 problem statements.
       2. Flip each problem cluster into an opportunity framing (e.g. difficulty finding features → discovery, unwanted content → relevance, etc.).
       3. **Next, score each opportunity area along four key dimensions:**
 
-         1. **Expected impact:** Think about the number of people impacted by the problem, the frequency of impact, and the relative pain that people experience in that area.
+1. **Expected impact:** Think about the number of people impacted by the problem, the frequency of impact, and the relative pain that people experience in that area.
          2. **Certainty of impact:** Establish if the need is well-proven or more speculative at this stage.
          3. **Clarity of levers:** Understand if the team has a rough sense of the levers that could be deployed to improve the situation.
          4. **Uniqueness of levers:** Assess if the levers can have a unique and differentiated experience as a result of being built by the team/company. This usually relates to unique competencies or pre-existing advantages the team/company might have (e.g. brand advantage, network advantage, skill advantage, technical advantage, process advantage—some secret sauce that has helped the company differentiate in the past that can also be applicable to these levers).
 
-            ![](https://substack-post-media.s3.amazonaws.com/public/images/7e40c9be-77d0-4a54-842c-f70ea8cca3d8_1236x824.png)
+![](https://substack-post-media.s3.amazonaws.com/public/images/7e40c9be-77d0-4a54-842c-f70ea8cca3d8_1236x824.png)
       4. In situations where hard data isn’t available, qualitative scores based on team debate are a reasonable fallback. Evidence will eventually come with execution.
       5. Once these scores are generated across the 10 to 15 opportunity areas, a simple sum of scores and a sort based on totals helps automatically bubble up the top three opportunity areas. These become the **strategic pillars**.
       6. For each strategic pillar, generate about three “how might we’s” as a way to spark ideation. This is a preparatory step for the next step, the design sprint.
@@ -134,7 +130,6 @@ The final step is to roll out and operationalize the strategy. A few key steps a
 2. Once you have gatekeeper alignment, call for a **group review among all key stakeholders**, and drive toward alignment. This could include other functional leaders and partner team leaders.
 3. Next, run through **team roadshows**, in groups of 8 to 10 team members each, to encourage more participation and dialogue. During these team roadshow sessions, mainly check for clarity of the document, and adjust phrasing to improve clarity. Do not tinker with the strategic pillars unless some dramatically new signal is unearthed at this point. Defend the strategic pillars through the clear framework for selection that you’ve established earlier.
 4. And finally, **empower your teams** to build roadmaps with the strategy document as a key input and reference, and iterate from there.
-
 
 The advantages of this approach are that:
 
@@ -161,7 +156,7 @@ Let’s dive into detailed guidance for each step.
 3. Run some lightweight analysis on long-term cultural, social, competitive, and technological trends that are particularly relevant to the product space. It is OK to use external research or AI tools to quickly gain some of these insights.
 4. Conduct interviews with senior leaders and stakeholders to understand their desire for the long-term direction of the company/product. Some questions to consider during these interviews are:
 
-   1. What does a day in the life of a user look like in 3/5/10 years?
+1. What does a day in the life of a user look like in 3/5/10 years?
    2. What does the product look like in 3/5/10 years?
    3. Why is the world better in 3/5/10 years as a result of our efforts?
    4. What is the most exciting version of that view?
@@ -170,7 +165,7 @@ Let’s dive into detailed guidance for each step.
 
 1. Synthesize all of the above information by clustering related ideas into cohesive narratives and fiction pieces. Generate at least three fairly distinct descriptions of a future where the product is significantly different and has a major impact on the world. As a hypothetical example, imagine if we were doing big “S” strategy work for a company plotting the future of transportation. One could imagine three distinct futures.
 
-   1. Fully autonomous travel: An experience where people can move from point A to point B through fully automated systems
+1. Fully autonomous travel: An experience where people can move from point A to point B through fully automated systems
    2. Extreme-speed travel: An experience where cross-world travel can be achieved at a fraction of time and cost relative to what is possible today
    3. Virtual travel: An experience where physical travel would be substituted by virtual travel in a large number of use cases due to the maturity of AR/VR technology
 2. Once these distinct futures are generated, outline a set of learning goals or key questions associated with each of the distinct futures. These should help to uncover the assumptions and parameters that would make each future widely adopted and commercially viable.

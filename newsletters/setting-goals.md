@@ -2,12 +2,10 @@
 title: "Setting goals"
 date: "2020-04-28"
 type: "newsletter"
-summary: "A deep dive into Setting goals, covering Why set goals?, How to set goals, and 1. Pick the metric."
+summary: "An overview of below, I share a framework that I’ve used to set goals and institute them across an organization, covering Why set goals?, How to set goals, and 1. Pick the metric."
 tags: ["leadership", "design", "strategy", "growth", "newsletter", "go-to-market"]
-word_count: 1609
+word_count: 1556
 ---
-
-Hello and welcome to **a subscriber-only edition** of my weekly newsletter. I’m [Lenny](https://twitter.com/lennysan), and each week I tackle your questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice**. 🤜🤛**
 
 **If you find this newsletter valuable, consider [sharing it with friends](https://www.lennyrachitsky.com/)**
 
@@ -37,7 +35,7 @@ Let's look at [Tesla](https://www.tesla.com/about):
 - **Vision**: Create the most compelling car company of the 21st century by driving the world's transition to electric vehicles
 - **Strategy**
 
-  - Build a sports car
+- Build a sports car
   - Use that money to build an affordable car
   - Use that money to build an even more affordable car
   - While doing above, also provide zero-emission electric power generation options

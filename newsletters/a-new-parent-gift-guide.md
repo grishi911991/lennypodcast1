@@ -3,12 +3,10 @@ title: "A new-parent gift guide"
 subtitle: "My favorite products for early parenthood to help your kid hit their KPIs"
 date: "2023-11-21"
 type: "newsletter"
-summary: "A deep dive into My favorite products for early parenthood to help your kid hit their KPIs, covering Preparing yourself for baby, Helping baby sleep, and Everyday essentials."
+summary: "An overview of for something a little different, and fun, I’m combining my yearly tradition of a holiday gift guide (here’s 2021 and 2022) with the fact that my son is leaving his newborn stage, to collect an evergreen new-parent gift guide, covering Preparing yourself for baby, Helping baby sleep, and Everyday essenti"
 tags: ["design", "newsletter", "engineering", "career", "ai", "b2c"]
-word_count: 2675
+word_count: 2647
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 *P.S. Don’t miss [Lennybot](https://www.lennybot.com/), my AI chatbot that’s trained on every newsletter post and podcast interview.*
 
@@ -60,7 +58,7 @@ If you want a sense for how much your life is about to change, just consider a p
 6. **[Hooga Clip-On Blue-Blocking Amber LED Light](https://www.amazon.com/Blocking-Rechargeable-Battery-Adjustable-Brightness/dp/B07Q87WJ7M?linkCode=df0&hvadid=343161280953&hvadid=343161280953&hvpos=&hvpos=&hvnetw=g&hvnetw=g&hvrand=144947304343770102&hvrand=144947304343770102&hvpone=&hvpone=&hvptwo=&hvptwo=&hvqmt=&hvqmt=&hvdev=c&hvdev=c&hvdvcmdl=&hvdvcmdl=&hvlocint=&hvlocint=&hvlocphy=9032091&hvlocphy=9032091&hvtargid=pla-699875264606&hvtargid=pla-699875264606&mcid=5ffa2a0adf6235ed8f26f17421d1ef4c&adgrpid=70737352722):** Perfect for creating just enough light in the nursery for late-night feedings, diaper changes, etc. However, turning it off makes a slight clicking noise that may or may not jolt your baby awake after he’s just dozed off.
 7. **Portable noise machines:** We’ve tried a bunch; here are my favorites in descending order:
 
-   1. [Frida Baby 2-in-1 Portable Sound Machine + Nightlight](https://www.amazon.com/gp/product/B099FH2XKH)
+1. [Frida Baby 2-in-1 Portable Sound Machine + Nightlight](https://www.amazon.com/gp/product/B099FH2XKH)
    2. [Babelio Mini Sound Machine](https://www.amazon.com/gp/product/B0BRB6S14Y?th=1)
    3. [Yogasleep Hushh+ Portable White Noise Machine](https://www.amazon.com/dp/B0BMCY5C48)
    4. [Dreamegg White Noise Machine](https://www.amazon.ca/gp/aw/d/B0B6G2BV9W?th=1) [Haven’t tried this one but seems great]

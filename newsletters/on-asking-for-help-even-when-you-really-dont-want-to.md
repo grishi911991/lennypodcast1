@@ -3,12 +3,10 @@ title: "On asking for help (even when you really don’t want to)"
 subtitle: "Step-by-step tactics for facing your fears and making the ask—including templates and example scripts"
 date: "2024-08-06"
 type: "newsletter"
-summary: "A deep dive into Step-by-step tactics for facing your fears and making the ask—including templates and example scripts, covering Photos from recent reader meetups 🥰, Step 1: Navigate the fear, and Phase 1: Increase awareness of your emotions."
+summary: "An overview of if you’d like to attend (or host!) a meetup, join our paid subscriber Slack and find your local city channel, covering Photos from recent reader meetups 🥰, Step 1: Navigate the fear, and Phase 1: Increase awareness of your emotions."
 tags: ["leadership", "design", "newsletter", "career", "analytics", "product-management"]
-word_count: 4633
+word_count: 4573
 ---
-
-*👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***
 
 ### Photos from recent reader meetups 🥰
 

@@ -3,12 +3,10 @@ title: "Kickstarting and scaling a consumer business—Step 6: SCALE: Build your
 subtitle: "How products grow, how your product will grow, and the GTM motions of today’s biggest consumer apps"
 date: "2022-08-16"
 type: "newsletter"
-summary: "A deep dive into How products grow, how your product will grow, and the GTM motions of today’s biggest consumer apps, covering How products grow, GTM motions of today’s biggest consumer apps, and 2. SEO."
+summary: "An overview of welcome to part six (!!!) of our six-part series on kickstarting and scaling a consumer business, covering How products grow, GTM motions of today’s biggest consumer apps, and 2. SEO."
 tags: ["growth", "startups", "b2c", "design", "strategy", "go-to-market"]
-word_count: 5410
+word_count: 5348
 ---
-
-*👋 Hey, I’m Lenny and welcome to a 🔒 **subscriber-only edition** 🔒 of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice. If you know someone who would benefit from this, feel free to forward it along.*
 
 ![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/79703730-2e8c-4cc7-8e68-75ac38d2d1e0_4096x2048.png)
 

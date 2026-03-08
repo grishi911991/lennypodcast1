@@ -3,12 +3,10 @@ title: "Part 2: Time management techniques that actually work"
 subtitle: "Seven more tactics for making the most of your precious time"
 date: "2024-08-27"
 type: "newsletter"
-summary: "A deep dive into Seven more tactics for making the most of your precious time, covering 1. Set arbitrary deadlines, 6. Do a time and energy audit, and 7. Set up your environment for flow."
+summary: "An overview of since I left a bunch of tactics out of that post to keep it from feeling overwhelming, I’ve got seven more productivity tricks for you that I use regularly:, covering 1. Set arbitrary deadlines, 6. Do a time and energy audit, and 7. Set up your environment for flow."
 tags: ["newsletter", "design", "career", "leadership", "startups", "growth"]
-word_count: 2070
+word_count: 2006
 ---
-
-*👋 Hey, I’m Lenny, and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***
 
 ## 🚨 Enter to **win an all-expenses-paid ticket to the Lenny & Friends Summit**
 

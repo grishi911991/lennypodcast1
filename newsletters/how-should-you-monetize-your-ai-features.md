@@ -3,12 +3,10 @@ title: "How should you monetize your AI features?"
 subtitle: "What we can learn from the monetization strategies of leading tech companies, including GitHub, Zapier, Adobe, Loom, and Microsoft"
 date: "2024-07-30"
 type: "newsletter"
-summary: "An overview of What we can learn from the monetization strategies of leading tech companies, including GitHub, Zapier, Adobe, Loom, and Microsoft, covering 1. Direct and indirect monetization strategies, What companies are doing now, and 2. Direct monetization deep dive."
+summary: "An overview of based on that data and my own experience in pricing, I’ve put together a framework for you to help make strategic decisions for your own AI products and features, covering 1. Direct and indirect monetization strategies, What companies are doing now, and 2. Direct monetization deep dive."
 tags: ["ai", "pricing", "strategy", "design", "newsletter", "b2b"]
-word_count: 3494
+word_count: 3430
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***
 
 > ## Q: What trends are you seeing in how incumbents are pricing AI features and products? Have you seen any innovation in how companies charge?
 

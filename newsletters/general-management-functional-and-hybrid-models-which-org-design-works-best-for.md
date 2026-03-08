@@ -3,12 +3,10 @@ title: "General management, functional, and hybrid models: Which org design work
 subtitle: "How stage, North Star metrics, and talent can impact this critical decision"
 date: "2024-06-25"
 type: "newsletter"
-summary: "A deep dive into How stage, North Star metrics, and talent can impact this critical decision, covering How company stage informs organizational design, How product and business model inform organizational structure, and Organizational structure’s downstream impact on teams and talent."
+summary: "An overview of when (and why) do companies generally make this move, and what are some tips for making the transition successful, covering How company stage informs organizational design, How product and business model inform organizational structure, and Organizational structure’s downstream impact on teams and talent"
 tags: ["design", "growth", "leadership", "strategy", "engineering", "analytics"]
-word_count: 2580
+word_count: 2516
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Best of Lenny’s Newsletter](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-2023)** | **[Hire your next product leader](https://www.lennysjobs.com/)** | **[Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [Swag](https://lennyswag.com/)***
 
 > ## Q: I’m trying to decide if we should switch to a GM model. When (and why) do companies generally make this move, and what are some tips for making the transition successful?
 

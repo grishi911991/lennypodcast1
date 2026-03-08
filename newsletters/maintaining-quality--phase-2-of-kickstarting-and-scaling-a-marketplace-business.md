@@ -3,7 +3,7 @@ title: "Maintaining Quality 🏅 Phase 2 of Kickstarting and Scaling a Marketpla
 subtitle: "Insights from today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more"
 date: "2019-12-17"
 type: "newsletter"
-summary: "A practical overview of insights from today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more, covering Step 3: Maintain quality 🏅, 1. Standards + penalties, and 2. Manually onboard early supply."
+summary: "An overview of > “French fries and buffalo wings are the most difficult problem in the restaurant delivery industry today, covering Step 3: Maintain quality 🏅, 1. Standards + penalties, and 2. Manually onboard early supply."
 tags: ["strategy", "leadership", "design", "b2b", "newsletter", "startups"]
 word_count: 3059
 ---

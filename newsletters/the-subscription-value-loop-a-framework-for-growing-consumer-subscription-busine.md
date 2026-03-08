@@ -3,7 +3,7 @@ title: "The Subscription Value Loop: A framework for growing consumer subscripti
 subtitle: "Including case studies, templates, and 10 proven growth tactics from top consumer subscription apps like Duolingo, Spotify, Tinder, and Calm"
 date: "2024-09-03"
 type: "newsletter"
-summary: "A deep dive into Including case studies, templates, and 10 proven growth tactics from top consumer subscription apps like Duolingo, Spotify, Tinder, and Calm, covering Photos from recent reader meetups 🥰, Top 10 levers for growing consumer subscription apps, and Specific tactics."
+summary: "An overview of over the past year, Phil Carter has been developing a framework for growing consumer subscription businesses, called the Subscription Value Loop, covering Photos from recent reader meetups 🥰, Top 10 levers for growing consumer subscription apps, and Specific tactics."
 tags: ["b2c", "growth", "design", "b2b", "pricing", "startups"]
 word_count: 7023
 ---
@@ -202,14 +202,14 @@ The next step is to refine your paywall design to maximize conversion. The two m
 
 - **Visuals**
 
-  - Try using “feature cards” highlighting your best premium features with images.
+- Try using “feature cards” highlighting your best premium features with images.
   - Incorporate a high-production-value video recording of your app with overlays that highlight specific features to bring your premium value promise to life.
   - Use high-contrast colors for CTAs like “Start Trial” or “Subscribe” so they stand out.
   - If you have multiple subscription tiers, highlight the one you want users to purchase using colorful tags like “Best Deal,” “Most Popular,” or “Recommended.”
   - If you offer a free trial, use the [“Blinkist paywall”](https://growth.design/case-studies/trial-paywall-challenge) that shows users a clear timeline of when their trial will end and they will be charged. In this [podcast episode](https://open.spotify.com/episode/76PUXDldlJhxhAorm693fF), former Blinkist designer [Jaycee Day](https://www.linkedin.com/in/jayceeannday/) explains how this pattern boosted Blinkist’s trial start rate by 23%, cut cancellations by 4%, and increased subscriber conversion by 9%.
 - **Copy**
 
-  - Ask users why they love your app in interviews, and incorporate their language.
+- Ask users why they love your app in interviews, and incorporate their language.
   - Lead with an emotional appeal to excite users before asking them to subscribe.
   - Explain your premium features concisely to avoid overwhelming users.
   - If you offer annual and monthly subscription plans and the effective monthly price of your annual plan is cheaper, do the math for users with a direct comparison.

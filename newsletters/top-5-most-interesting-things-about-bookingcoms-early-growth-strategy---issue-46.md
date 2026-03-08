@@ -3,12 +3,10 @@ title: "Top 5 most interesting things about Booking.com's early growth strategy 
 subtitle: "An exclusive companion piece to today's First Round Review"
 date: "2020-10-06"
 type: "newsletter"
-summary: "A deep dive into An exclusive companion piece to today's First Round Review, covering An inside look at Booking.com's early growth strategy, 3. They obsessed over Product-Channel Fit, and 4. They turned disadvantages into advantages."
+summary: "An overview of ### ✨ Special edition: This is a companion piece to today’s First Round Review ✨, covering An inside look at Booking.com's early growth strategy, 3. They obsessed over Product-Channel Fit, and 4. They turned disadvantages into advantages."
 tags: ["growth", "strategy", "leadership", "design", "engineering", "b2c"]
-word_count: 1805
+word_count: 1753
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice 🤜🤛*
 
 ### ✨ Special edition: This is a companion piece to today’s First Round Review ✨
 

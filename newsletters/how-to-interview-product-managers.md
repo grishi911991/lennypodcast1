@@ -3,12 +3,10 @@ title: "How to interview product managers"
 subtitle: "Interview structure, skills to test, questions to ask, project examples, and more"
 date: "2022-03-22"
 type: "newsletter"
-summary: "A deep dive into Interview structure, skills to test, questions to ask, project examples, and more, covering How to structure your PM interview process, What skills to interview for, and What interview questions to ask."
+summary: "An overview of i can understand why so many people are befuddled by interviewing product managers—the role is so endlessly undefined, how can non-PMs possibly know what to interview for, covering How to structure your PM interview process, What skills to interview for, and What interview questions to ask."
 tags: ["career", "leadership", "product-management", "design", "newsletter", "growth"]
-word_count: 4478
+word_count: 4425
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice. Now, on to this week’s post…*
 
 > ## Q: How should I structure my PM interview process?
 
@@ -34,7 +32,7 @@ High-level, I’d set up your interview process like so:
 2. **Hiring manager phone screen [30 minutes]:** Make sure there is a strong chance that the candidate is a fit for the role. Focus on getting to know the person as a human, the role, and a couple skills or attributes that you believe to be most important to this role (more on this below). About 40% to 50% of candidates should make it through this step.
 3. **A full-day interview [4-5 hours]:** The day is made up of two parts:
 
-   1. **A project** (done at home before arriving, in the office, or live), sharing what they came up with, with a group of potential colleagues
+1. **A project** (done at home before arriving, in the office, or live), sharing what they came up with, with a group of potential colleagues
    2. **Three to six 1:1 interviews** with potential colleagues, each testing for a key PM skill
 4. **Post-interview panel discussion [30-60 minutes]:** Each interviewer blind votes Strong No, No, Yes, or Strong Yes. Share your vote, discuss, and then the hiring manager makes a decision.
 5. **Reference checks:** Ping their references (and backchannel) to make sure you aren’t missing anything.

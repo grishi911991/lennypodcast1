@@ -3,14 +3,10 @@ title: "How tech workers really feel about work right now"
 subtitle: "Results from our first-ever large-scale tech worker sentiment survey"
 date: "2025-05-27"
 type: "newsletter"
-summary: "A deep dive into Results from our first-ever large-scale tech worker sentiment survey, covering Our biggest takeaways, How we ran the survey and who responded, and Takeaway 4: Managers need help."
+summary: "An overview of it’s hard to imagine a more intense time to be working in technology, so Noam and I wanted to capture a rich picture of tech workers’ sentiment—at this moment, and going forward, covering Our biggest takeaways, How we ran the survey and who responded, and Takeaway 4: Managers need help."
 tags: ["leadership", "career", "design", "startups", "growth", "newsletter"]
-word_count: 3820
+word_count: 3727
 ---
-
-*👋 Welcome to a **🔒 subscriber-only edition 🔒** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***
-
-*Annual subscribers now get a free year of [Bolt, Perplexity Pro, Notion, Superhuman, Linear, Granola, and more](https://www.lennysnewsletter.com/p/announcing-the-greatest-product-bundle). **[Subscribe now](https://www.lennysnewsletter.com/subscribe?).***
 
 Today, with insights from over 8,200 of you (thank you to everyone who participated!), we’re excited to share the results of our first-ever large-scale tech worker sentiment survey.
 
@@ -58,7 +54,7 @@ Finally, we explored how people feel about their work environments, how engaged 
 
 - Not surprisingly, there’s a clear business impact of burnout:
 
-  - Burnout strongly correlates with quitting intentions—67.8% of workers who are actively exploring new opportunities or considering quitting are highly burned-out.
+- Burnout strongly correlates with quitting intentions—67.8% of workers who are actively exploring new opportunities or considering quitting are highly burned-out.
   - Burnout also strongly correlates with worker engagement. High burnout dominates among workers with low engagement, with close to 30% (!) of not-engaged workers saying they’re *completely* burned-out.
 
 ## Takeaway 2: Tech workers are more optimistic than we expected—but optimism is declining
@@ -150,7 +146,7 @@ But when we dove deeper, we revealed some unexpected patterns:
 - We asked respondents directly how their work setup has impacted their feelings about their job. **People working hybrid (mostly from home) felt** ***much*** **better about their job than those who work in-office, a 21% difference in sentiment.**
 - **However, when it comes to feelings about the** ***future*****:**
 
-  - In-office workers were slightly more optimistic about the future of their *career* compared with fully remote or even hybrid workers.
+- In-office workers were slightly more optimistic about the future of their *career* compared with fully remote or even hybrid workers.
   - In-office workers were also slightly more optimistic about the future of their *job function* in light of the rise of AI.
 
 In other words, hybrid workers are feeling *a lot* better about their job, but in-office workers feel better about their *career prospects*.

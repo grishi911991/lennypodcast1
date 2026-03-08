@@ -3,12 +3,10 @@ title: "Adding a work trial to your interview process"
 subtitle: "Lessons from Linear, Automattic, 37signals, Gumroad, Auth0, and PostHog"
 date: "2024-01-30"
 type: "newsletter"
-summary: "A practical overview of lessons from Linear, Automattic, 37signals, Gumroad, Auth0, and PostHog, covering What exactly is a “work trial”?, Why do a work trial?, and What are examples of good trial projects?."
+summary: "An overview of to get you an answer, I interviewed the founders of the six companies most known for work trials, and from their collective wisdom put together a guide for building your own work trial process:, covering What exactly is a “work trial”?, Why do a work trial?, and What are examples of good trial projects?."
 tags: ["career", "design", "leadership", "engineering", "startups", "newsletter"]
-word_count: 7259
+word_count: 7231
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 *P.S. Don’t miss [Lennybot](https://www.lennybot.com/) ✨ (an AI chatbot trained on my newsletter posts, podcast interviews, and more) and my new [swag store](https://lennyswag.com/)(makes great gifts!).*
 

@@ -3,12 +3,10 @@ title: "What is a good growth rate"
 subtitle: "Benchmarks and insights from the world’s best investors"
 date: "2022-04-26"
 type: "newsletter"
-summary: "A deep dive into Benchmarks and insights from the world’s best investors, covering 📚 Further study, 📣 Apply for Lenny’s Talent Collective 📣, and 🔥 Featured job openings."
+summary: "An overview of > ## Q: What growth rates do investors expect at each stage of the business, covering 📚 Further study, 📣 Apply for Lenny’s Talent Collective 📣, and 🔥 Featured job openings."
 tags: ["growth", "b2c", "startups", "go-to-market", "pricing", "design"]
-word_count: 2798
+word_count: 2745
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice. Now, on to this week’s post…*
 
 > ## Q: What growth rates do investors expect at each stage of the business?
 
@@ -211,7 +209,7 @@ If you’re hiring, [apply](https://www.lennysjobs.com/talent/welcome) to start 
 1. **Read:** [How People Think](https://www.collaborativefund.com/blog/think/) by Morgan Housel
 2. **Watch:** [Feynman’s Ode to the Wonder of Life](https://kottke.org/) via Kottke
 
-   **3. Listen:** *[CODA](https://www.youtube.com/watch?v=VJjvTcnPtJk)* [(2021) Audition at Berklee](https://www.youtube.com/watch?v=VJjvTcnPtJk)
+**3. Listen:** *[CODA](https://www.youtube.com/watch?v=VJjvTcnPtJk)* [(2021) Audition at Berklee](https://www.youtube.com/watch?v=VJjvTcnPtJk)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=VJjvTcnPtJk)
 

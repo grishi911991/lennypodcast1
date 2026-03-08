@@ -3,12 +3,10 @@ title: "How GiveDirectly increased donations by over $3 million/year through exp
 subtitle: "Wins, misses, and lessons from GiveDirectly’s donation-optimizing journey"
 date: "2024-12-03"
 type: "newsletter"
-summary: "A deep dive into Wins, misses, and lessons from GiveDirectly’s donation-optimizing journey, covering Homepage design and interactivity matter, How we tried matching donors and recipients—for real, and 2. Any initial increase in retention eventually faded."
+summary: "An overview of i’m a huge fan of the work they do, so I’m also kicking off a campaign through GiveDirectly to raise $100,000 to bring a rural village in Kenya out of poverty, covering Homepage design and interactivity matter, How we tried matching donors and recipients—for real, and 2. Any initial increase in retention"
 tags: ["design", "strategy", "analytics", "growth", "leadership", "ai"]
-word_count: 3268
+word_count: 3210
 ---
-
-*👋 Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Hire your next product leader](https://www.lennysjobs.com/)** | **[My favorite Maven courses](https://maven.com/lenny)** | **[Swag](https://lennyswag.com/)***
 
 Happy Giving Tuesday! Today is the biggest donation day of the year, and, to celebrate, I’m sharing a unique and inspiring guest post by the team at GiveDirectly, a nonprofit that sends cash directly to people in need.
 
@@ -35,11 +33,11 @@ Here’s the GiveDirectly team on the benefits of a cash-based donation approach
 
 1. ***Cash works.** It’s among the most data-driven ways to help ([more than 500 academic studies](https://www.givedirectly.org/research-on-cash-transfers/)—basically A/B tests for charity interventions), and GiveDirectly is building this evidence base by running the [world’s largest UBI study](https://www.givedirectly.org/2023-ubi-results/), among other research.*
 
-   1. *It’s proven to work in some ways you might expect—e.g. income, psychological well-being, food security, entrepreneurship, education boosts.*
+1. *It’s proven to work in some ways you might expect—e.g. income, psychological well-being, food security, entrepreneurship, education boosts.*
    2. *And some you might not—e.g. improvement in gender equity, reduction in domestic violence, reduction in alcohol and drug use.*
 2. ***It’s tech-enabled.** Donations are sent directly to families in extreme poverty via mobile money technology, making it more scalable than other poverty solutions.*
 
-   1. *It also lends itself to innovative approaches, e.g. [using AI for targeting](https://www.givedirectly.org/hurricane-relief-2022/) to deliver emergency cash faster or even [before disasters](https://www.givedirectly.org/flood-pilots/).*
+1. *It also lends itself to innovative approaches, e.g. [using AI for targeting](https://www.givedirectly.org/hurricane-relief-2022/) to deliver emergency cash faster or even [before disasters](https://www.givedirectly.org/flood-pilots/).*
 3. ***It’s respectful and anti-paternalistic.** Too often, “experts” have said people in poverty need [laptops](https://www.theverge.com/2018/4/16/17233946/olpcs-100-laptop-education-where-is-it-now?_hsenc=p2ANqtz-8xaRn9Gvc8DDjisHc2gr13NE60xo1Xe5aYwrKoXUhAdWD-SRCsNvwXZo0dqNqNhv1_6joF), [water pumps](https://www.theguardian.com/commentisfree/2009/nov/24/africa-charity-water-pumps-roundabouts?_hsenc=p2ANqtz-8xaRn9Gvc8DDjisHc2gr13NE60xo1Xe5aYwrKoXUhAdWD-SRCsNvwXZo0dqNqNhv1_6joF), or [chickens](https://www.vox.com/the-big-idea/2017/3/14/14914996/bill-gates-chickens-cash-africa-poor-development?_hsenc=p2ANqtz-8xaRn9Gvc8DDjisHc2gr13NE60xo1Xe5aYwrKoXUhAdWD-SRCsNvwXZo0dqNqNhv1_6joF)—top-down decisions that haven’t worked. Rather than [“teaching a man to fish,”](https://twitter.com/GiveDirectly/status/1630212646346653696) consider that often people know how to fish but cannot afford the boat. They want to sell cassava, say, or go back to school.*
 4. ***It’s simple.** Sometimes people who don’t have money just need money!*
 

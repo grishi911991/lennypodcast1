@@ -3,12 +3,10 @@ title: "A guide for finding product-market fit in B2B"
 subtitle: "Part five of my seven-part series on kickstarting and scaling a B2B business"
 date: "2023-09-12"
 type: "newsletter"
-summary: "A deep dive into Part five of my seven-part series on kickstarting and scaling a B2B business, covering Step 5: Keep growing consistently, 📚 Further study, and 📣 Join Lenny’s Talent Collective 📣."
+summary: "An overview of if you’ve come here looking for a step-by-step guaranteed guide to finding product-market fit, you’re going to be disappointed, covering Step 5: Keep growing consistently, 📚 Further study, and 📣 Join Lenny’s Talent Collective 📣."
 tags: ["startups", "strategy", "design", "b2b", "newsletter", "leadership"]
-word_count: 8056
+word_count: 8028
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 Welcome to part five of our ongoing series on how to kickstart and scale a B2B business:
 
@@ -43,7 +41,7 @@ Here’s an overview of how long it took 24 of today’s top B2B startups to get
 4. **A few companies—Figma, Airtable, Slack—took 4+ years to find PMF**, but they were the exceptions, and Slack was working on a completely different product (a game) before [pivoting to what became Slack](https://www.lennysnewsletter.com/p/how-the-most-successful-b2b-startups#:~:text=And%20famously%2C%20for%20Slack%2C%20the%20big%20idea%20came%20from%20noticing%20one%20feature%20being%20incredibly%20popular%20within%20their%20ill%2Dfated%20video%20game%3A).
 5. **Additional takeaways and surprises from the insights below**
 
-   1. If you build it, they *will* come—if you have strong product-market fit.
+1. If you build it, they *will* come—if you have strong product-market fit.
    2. Stop thinking of product-market fit as a *yes* or *no* question—but instead as a process of finding fit with more segments of the market.
    3. Surprisingly, no founders I spoke with used retention as their signal of PMF. It might have been implicit, but if you read the quotes, that wasn’t really ever the main story.
    4. The journey to PMF starts by finding just one company to truly love your product.

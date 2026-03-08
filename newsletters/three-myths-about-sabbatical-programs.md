@@ -3,12 +3,10 @@ title: "Three myths about sabbatical programs"
 subtitle: "With return guest DJ DiDonna"
 date: "2021-04-27"
 type: "newsletter"
-summary: "A deep dive into Three myths about sabbatical programs, covering 3 Myths of Corporate Sabbatical Policies, Myth #1: Everyone will leave!, and 🔥 Featured open roles."
+summary: "An overview of how do you structure a sabbatical program to make them work for both the person and the company, covering 3 Myths of Corporate Sabbatical Policies, Myth #1: Everyone will leave!, and 🔥 Featured open roles."
 tags: ["leadership", "design", "growth", "startups", "newsletter", "career"]
-word_count: 3588
+word_count: 3536
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: I read your post last week about sabbaticals, and as a manager, I’m definitely worried about giving people many months off. How do you structure a sabbatical program to make them work for both the person and the company?
 

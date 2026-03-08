@@ -2,7 +2,7 @@
 title: "What COVID taught me about product management"
 date: "2022-06-21"
 type: "newsletter"
-summary: "An overview of What COVID taught me about product management, covering 📣 [Join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/) 📣, 🔥 [Featured job openings](https://www.lennysjobs.com/jobs), and strategic decision-making."
+summary: "An overview of i caught COVID over the weekend and I’m taking the week off, covering 📣 [Join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/) 📣, 🔥 [Featured job openings](https://www.lennysjobs.com/jobs), and strategic decision-making."
 tags: ["strategy", "leadership", "product-management", "growth", "design", "career"]
 word_count: 489
 ---
@@ -20,15 +20,15 @@ So far it’s been fairly mild, but I’m forcing myself to take it easy.
 1. Stay tuned for possibly the best thing I’ve ever written shipping in two weeks.
 2. Don’t miss my latest [podcast interview with Gibson Biddle](https://link.chtbl.com/LennysPodcastGibsonBiddle). We cover:
 
-   ✔️ 5 real-life Netflix strategy case studies
+✔️ 5 real-life Netflix strategy case studies
 
-   ✔️ The DHM product strategy framework
+✔️ The DHM product strategy framework
 
-   ✔️ Roadmap prioritization using GEM
+✔️ Roadmap prioritization using GEM
 
-   ✔️ Why build a personal board of directors
+✔️ Why build a personal board of directors
 
-   ✔️ What it takes to become a CPO someday
+✔️ What it takes to become a CPO someday
 
 ![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/aff438be-b9cc-4223-a699-174755068d3f_4096x4096.png)
 

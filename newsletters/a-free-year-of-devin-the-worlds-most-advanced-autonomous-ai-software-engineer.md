@@ -3,7 +3,7 @@ title: "A free year of Devin: the world’s most advanced autonomous AI software
 subtitle: "Insider subscribers now get $1,350/year of Devin, on top of 15 additional premium products. All the advice, community, and tools you need to build and grow a world-class product (and career)."
 date: "2025-10-07"
 type: "newsletter"
-summary: "A deep dive into Insider subscribers now get $1,350/year of Devin, on top of 15 additional premium products. All the advice, community, and tools you need to build and grow a world-class product (and career), covering What is Devin, Why I love Devin, and How you might use Devin."
+summary: "An overview of the team behind Devin has never offered a deal like this before, covering What is Devin, Why I love Devin, and How you might use Devin."
 tags: ["newsletter", "design", "ai", "engineering", "leadership", "b2b"]
 word_count: 1079
 ---
@@ -38,7 +38,7 @@ It’s the most widely deployed enterprise-ready AI engineer on the market, and 
 
 1. [Claire Vo](https://www.linkedin.com/in/clairevo/) told me that Devin is the #2 contributor to her six-figure [ChatPRD](https://www.chatprd.ai/) business (behind only her, for now) and touches 100% of their PRs, by reviewing code, updating documentation, or writing all of the code. [Here’s Claire’s interview with Devin co-creator Scott Wu](https://www.youtube.com/watch?v=7m_xKFqSxTo).
 
-   ![](https://substack-post-media.s3.amazonaws.com/public/images/75d136d7-3d1c-4525-a55c-1e4ac5a09f40_1836x482.png)
+![](https://substack-post-media.s3.amazonaws.com/public/images/75d136d7-3d1c-4525-a55c-1e4ac5a09f40_1836x482.png)
 2. [Sahil Lavingia](https://x.com/shl) has been proudly sharing that Devin is [Gumroad](https://gumroad.com/)’s #1 contributor of code, with over 1,500 merged PRs (averaging 10 per day).
 3. [Dan Shipper](https://x.com/danshipper) said, “Working with Devin is familiar because it feels like adding a few junior engineers to your team. You toss them tasks, and they’ll get started with enthusiasm . . . It’s programming leverage—it’s productivity power.” [Here’s Dan’s chat with Scott Wu](https://youtu.be/ectyyex0IBo?si=CPiMhXm-uKbScnlC&t=1773) comparing Devin to Claude Code.
 

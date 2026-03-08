@@ -3,7 +3,7 @@ title: "Pricing your SaaS product"
 subtitle: "By Patrick Campbell, CEO of ProfitWell"
 date: "2020-10-27"
 type: "newsletter"
-summary: "A deep dive into By Patrick Campbell, CEO of ProfitWell, covering How to price your SaaS product, Step 1: Determine your Value Metric, and How to determine your value metric."
+summary: "An overview of 👋 Hello, I’m Lenny and welcome to a ✨ once-a-month-free-edition✨ of my newsletter, covering How to price your SaaS product, Step 1: Determine your Value Metric, and How to determine your value metric."
 tags: ["pricing", "b2b", "strategy", "analytics", "growth", "leadership"]
 word_count: 4035
 ---

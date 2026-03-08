@@ -3,12 +3,10 @@ title: "Winning at early-stage hiring"
 subtitle: "Hiring advice from founders who are crushing it"
 date: "2021-07-06"
 type: "newsletter"
-summary: "A deep dive into Hiring advice from founders who are crushing it, covering 1. Captivating vision, 2. A++ early team, and 3. Putting in the work."
+summary: "An overview of what have you seen work best for startups within your network, covering 1. Captivating vision, 2. A++ early team, and 3. Putting in the work."
 tags: ["leadership", "startups", "career", "design", "product-management", "strategy"]
-word_count: 2359
+word_count: 2307
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: I’m the founder of a small startup and I’m having a really hard time hiring. What have you seen work best for startups within your network?
 

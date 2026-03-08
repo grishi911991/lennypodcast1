@@ -3,12 +3,10 @@ title: "How to kickstart and scale a consumer business—Step 2: Identify your s
 subtitle: "Lessons from Substack, Netflix, Yelp, Discord, TikTok, Instagram, Cameo, DoorDash, and dozens of others"
 date: "2022-07-12"
 type: "newsletter"
-summary: "A practical overview of lessons from Substack, Netflix, Yelp, Discord, TikTok, Instagram, Cameo, DoorDash, and dozens of others, covering How they found their super-specific who, How to identify your super-specific who, and What if you get it wrong?."
+summary: "An overview of the main question we’ll be answering in today’s post: Why (and how) do you target a very narrow set of early adopters, covering How they found their super-specific who, How to identify your super-specific who, and What if you get it wrong?."
 tags: ["design", "startups", "b2c", "newsletter", "growth", "strategy"]
-word_count: 3546
+word_count: 3499
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 ![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/53899ed0-931b-4572-9e69-9c2fdbfe51e5_4096x2048.png)
 

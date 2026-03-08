@@ -2,12 +2,10 @@
 title: "When NOT to run an experiment – Issue 54"
 date: "2020-12-01"
 type: "newsletter"
-summary: "A deep dive into When NOT to run an experiment – Issue 54, covering Why run an experiment at all?, What are the downsides of running an experiment?, and When should you NOT run an experiment?."
+summary: "An overview of > ## Q: Should I always run an experiment when I make a change to my product, covering Why run an experiment at all?, What are the downsides of running an experiment?, and When should you NOT run an experiment?."
 tags: ["analytics", "design", "growth", "leadership", "newsletter", "engineering"]
-word_count: 1689
+word_count: 1637
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice 🤜🤛*
 
 > ## Q: Should I always run an experiment when I make a change to my product? If not, when should I not?
 

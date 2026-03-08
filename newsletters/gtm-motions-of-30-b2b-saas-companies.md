@@ -3,12 +3,10 @@ title: "GTM motions of 30 B2B SaaS companies"
 subtitle: "Market segments, target personas, and sales motions—then and now"
 date: "2021-08-24"
 type: "newsletter"
-summary: "A deep dive into Market segments, target personas, and sales motions—then and now, covering Product-Led Growth vs. Sales-Led Growth, Top-Down vs. Bottom-Up, and Other terms."
+summary: "An overview of > ## Q: I’m building a B2B SaaS startup and I’m trying to decide which market segment to go after (e.g, covering Product-Led Growth vs. Sales-Led Growth, Top-Down vs. Bottom-Up, and Other terms."
 tags: ["b2b", "strategy", "design", "startups", "growth", "leadership"]
-word_count: 2705
+word_count: 2649
 ---
-
-*👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice. On to this week’s question!*
 
 > ## Q: I’m building a B2B SaaS startup and I’m trying to decide which market segment to go after (e.g. Mid-market, Enterprise, etc.) and how to get to them (product-led vs. sales-led). Do you have any advice?
 
@@ -166,17 +164,17 @@ When planning your GTM motion, you basically have three decisions, each of which
 
 1. **What market segment to go after**
 
-   1. VSB
+1. VSB
    2. SMB
    3. Mid-market
    4. Enterprise
 2. **Who to go after within the organization**
 
-   1. **Top-down:** Founders, VP of x, Head of y, etc.
+1. **Top-down:** Founders, VP of x, Head of y, etc.
    2. **Bottom-up:** Internal tools engineers, IC designers, etc.
 3. **How to get to them**
 
-   1. **Product-led:** A self-serve product that users discover through SEO, ads, or referrals
+1. **Product-led:** A self-serve product that users discover through SEO, ads, or referrals
    2. **Sales-led:** A gated product that users discover through outbound sales
 
 I hope this post gives you a better sense of where your product fits, and thus where to get started 🙏

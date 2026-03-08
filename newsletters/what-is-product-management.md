@@ -3,12 +3,10 @@ title: "What is product management"
 subtitle: "My take on the PM role"
 date: "2021-11-16"
 type: "newsletter"
-summary: "A deep dive into My take on the PM role, covering The job of a product manager, 1. Deliver business impact, and 2. Marshaling the resources of your team."
+summary: "An overview of > ## Q: What exactly is the job of a product manager, covering The job of a product manager, 1. Deliver business impact, and 2. Marshaling the resources of your team."
 tags: ["product-management", "leadership", "newsletter", "career", "strategy", "startups"]
-word_count: 1445
+word_count: 1395
 ---
-
-*👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Send me your questions and in return I’ll humbly offer actionable real-talk advice.*
 
 > ## Q: What exactly is the job of a product manager?
 

@@ -3,12 +3,10 @@ title: "How Shopify builds product"
 subtitle: "VP of Product Glen Coates on how Shopify plans around yearly themes, organizes around jobs to be done, tracks using a homegrown tool, why they shifted away from a GM structure, and much more"
 date: "2023-07-25"
 type: "newsletter"
-summary: "A deep dive into VP of Product Glen Coates on how Shopify plans around yearly themes, organizes around jobs to be done, tracks using a homegrown tool, why they shifted away from a GM structure, and much more, covering 3. How do product/design review meetings work?, 6. What’s in your product team’s tool stack?, and 7. H"
+summary: "An overview of their AAA framework for handling stakeholders—Aiming, Assembling, and Achieving 7, covering 3. How do product/design review meetings work?, 6. What’s in your product team’s tool stack?, and 7. How many PMs are there at Shopify?."
 tags: ["design", "leadership", "newsletter", "organization", "engineering", "strategy"]
-word_count: 4554
+word_count: 4526
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 Shopify has always done things a bit differently. They’ve been remote-friendly long before Covid, recently [canceled all of their recurring meetings](https://www.fastcompany.com/90888605/shopify-exec-this-is-what-happened-when-we-canceled-all-meetings) (and now even [show how much each meeting is costing attendees](https://qz.com/if-you-want-fewer-meetings-measure-them-in-cash-1850632407)!), and famously are on a mission to “[arm the rebels](https://qz.com/1954108/shopify-is-arming-the-rebels-against-amazon).”
 

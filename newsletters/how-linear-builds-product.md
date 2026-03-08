@@ -3,12 +3,10 @@ title: "How Linear builds product"
 subtitle: "Karri Saarinen, co-founder and CEO, on taste over metrics, product teams over product managers, strategy over OKRs—and the importance of craft, profitability, and good judgment"
 date: "2023-09-26"
 type: "newsletter"
-summary: "A deep dive into Karri Saarinen, co-founder and CEO, on taste over metrics, product teams over product managers, strategy over OKRs—and the importance of craft, profitability, and good judgment, covering 2. How many PMs do you have?, 3. Do you use OKRs in some form?, and 5. How do your product/design review meetings wo"
+summary: "An overview of how far out do you plan in detail, and how has that evolved over the years, covering 2. How many PMs do you have?, 3. Do you use OKRs in some form?, and 5. How do your product/design review meetings work?."
 tags: ["leadership", "design", "product-management", "engineering", "organization", "strategy"]
-word_count: 3561
+word_count: 3533
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 [Linear](https://linear.app/) is a story I’ve been wanting to tell for a long time. Not only are they [the #1 most requested startup for me to include in this series](https://x.com/lennysan/status/1705298041555780033?s=20), they’re also building the product that a growing number of teams are using to build their own product. And they are doing so in incredibly unique ways:
 

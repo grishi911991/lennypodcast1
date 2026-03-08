@@ -3,12 +3,10 @@ title: "Why cash is king"
 subtitle: "The first set of results from our inaugural compensation survey reveals the need for stable income above all else"
 date: "2024-10-08"
 type: "newsletter"
-summary: "A deep dive into The first set of results from our inaugural compensation survey reveals the need for stable income above all else, covering What matters most: salary, salary, salary, 1. Salary = stability, and 2. Equity skepticism is real."
+summary: "An overview of but what really matters to people today when they receive offers and try to negotiate, covering What matters most: salary, salary, salary, 1. Salary = stability, and 2. Equity skepticism is real."
 tags: ["design", "startups", "leadership", "growth", "career", "newsletter"]
-word_count: 2635
+word_count: 2559
 ---
-
-*👋 Hey, I’m Lenny, and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny and Friends Summit, happening October 24th](https://lennyssummit.com/)** | **[My recruiting service to hire your next product leader](https://www.lennysjobs.com/)** | **[My favorite Maven courses](https://maven.com/lenny)** | **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Swag](https://lennyswag.com/)***
 
 Last month, I announced our inaugural Lenny’s Newsletter Compensation Survey, and the response was far beyond what I’d hoped for. Readers immediately jumped in to share raw numbers and what matters most to them when it comes to comp—and many told us things I didn’t anticipate.
 

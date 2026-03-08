@@ -3,7 +3,7 @@ title: "You should be playing with GPTs at work"
 subtitle: "20 examples of how people are using custom GPTs to make their teams more productive"
 date: "2024-02-20"
 type: "newsletter"
-summary: "A deep dive into 20 examples of how people are using custom GPTs to make their teams more productive, covering What are GPTs?, How to create your own GPT, and 20 ways to use custom GPTs at work."
+summary: "An overview of welcome to this month’s ✨ free edition✨ of Lenny’s Newsletter, covering What are GPTs?, How to create your own GPT, and 20 ways to use custom GPTs at work."
 tags: ["ai", "design", "leadership", "analytics", "newsletter", "product-management"]
 word_count: 3387
 ---

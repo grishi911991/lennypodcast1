@@ -3,12 +3,10 @@ title: "How to validate your B2B startup idea"
 subtitle: "Part two of my seven-part series on how to kickstart and scale a B2B business"
 date: "2023-08-15"
 type: "newsletter"
-summary: "A deep dive into Part two of my seven-part series on how to kickstart and scale a B2B business, covering Some of my biggest takeaways and surprises:, Four strategies for validating your B2B startup idea, and 4. Just launch and see how it goes."
+summary: "An overview of welcome to part two of kickstarting and scaling a B2B business, covering Some of my biggest takeaways and surprises:, Four strategies for validating your B2B startup idea, and 4. Just launch and see how it goes."
 tags: ["startups", "design", "b2b", "newsletter", "career", "engineering"]
-word_count: 8487
+word_count: 8459
 ---
-
-*👋 Hey, I’m Lenny and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/b9c06d49-2beb-4de4-80b0-c9e0e9ad565e_2014x1007.png)
 
@@ -55,7 +53,7 @@ The question we’ll be tackling in today’s post is this: Once you have your s
 4. There are four ways to validate your startup idea—and it’s fairly clear which path you should take depending on your product and your experience in the problem space.
 5. There are four signs your idea has legs:
 
-   1. **People pay you money:** Several people start to pay for your product, ideally people you don’t have a direct connection to
+1. **People pay you money:** Several people start to pay for your product, ideally people you don’t have a direct connection to
    2. **Continued usage:** People continue to use your prototype product, even if it’s hacky
    3. **Strong emotion:** You’re hearing hatred for the incumbents (i.e. pain) or a deep and strong emotional reaction to your idea (i.e. pull)
    4. **Cold inbound interest:** You’re seeing cold inbound interest in your product

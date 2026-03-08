@@ -3,12 +3,10 @@ title: "Moving from IC product manager to manager of product managers"
 subtitle: "The biggest surprises about the switch, advice for setting yourself up for the move, and tips for being successful in the new role"
 date: "2020-10-13"
 type: "newsletter"
-summary: "A deep dive into The biggest surprises about the switch, advice for setting yourself up for the move, and tips for being successful in the new role, covering Top five unexpected jobs of a PM manager, 1. 👏 Demonstrate that you can lead people, and 2. 📈 Demonstrate that you can deliver."
+summary: "An overview of below, I’ll share the top five things I found most surprising about the switch to managing PMs, advice for setting yourself up for the move, and tips for being successful in the new role, covering Top five unexpected jobs of a PM manager, 1. 👏 Demonstrate that you can lead people, and 2. 📈 Demonstrate th"
 tags: ["leadership", "product-management", "strategy", "design", "career", "growth"]
-word_count: 2077
+word_count: 2025
 ---
-
-*👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice 🤜🤛*
 
 ## **Q: What, in concrete terms, does the jump from Senior PM to manager of PMs look like and how do you set yourself up for that move?**
 
@@ -157,7 +155,7 @@ Finally, and often forgotten: make sure your manager knows you want to get into 
 2. [Applying Leverage as a Product Manager](https://blackboxofpm.com/applying-leverage-as-a-product-manager-ffad4a99db24) by Brandon Chu
 3. My favorite books for new PM managers
 
-   1. [The Making of a Manager](https://www.amazon.com/Making-Manager-What-Everyone-Looks/dp/0735219567/ref=sr_1_3?crid=3EQRJFF2WFOAY&dchild=1&keywords=making+of+a+manager&qid=1601843586&s=books&sprefix=making+of+a+manager%2Cstripbooks%2C225&sr=1-3) by Julie Zhou
+1. [The Making of a Manager](https://www.amazon.com/Making-Manager-What-Everyone-Looks/dp/0735219567/ref=sr_1_3?crid=3EQRJFF2WFOAY&dchild=1&keywords=making+of+a+manager&qid=1601843586&s=books&sprefix=making+of+a+manager%2Cstripbooks%2C225&sr=1-3) by Julie Zhou
    2. [Quiet Leadership](https://www.amazon.com/Quiet-Leadership-Steps-Transforming-Performance/dp/0060835915/ref=sr_1_2?crid=373XOZP4JJ4YR&dchild=1&keywords=quiet+leadership+by+david+rock&qid=1601843612&s=books&sprefix=quiet+lead%2Cstripbooks%2C221&sr=1-2) by David Rock
    3. [Radical Candor](https://www.amazon.com/Radical-Candor-Kim-Scott/dp/B01KTIEFEE) by Kim Scott
    4. [Drive](https://www.amazon.com/Drive-Surprising-Truth-About-Motivates-ebook/dp/B004P1JDJO/ref=sr_1_1?crid=1ILQNR7RB1FFY&dchild=1&keywords=drive+daniel+pink&qid=1601843740&s=digital-text&sprefix=drive+dan%2Cdigital-text%2C214&sr=1-1) by Dan Pink

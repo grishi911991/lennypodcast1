@@ -2,12 +2,10 @@
 title: "Navigating your early career"
 date: "2020-08-11"
 type: "newsletter"
-summary: "A deep dive into Navigating your early career, covering 1. Don’t over-optimize for the resume, 4. Work with great people, and 5. Never stop learning."
+summary: "An overview of ## Q: How can one plan a better career path when I’m in my early 20s, covering 1. Don’t over-optimize for the resume, 4. Work with great people, and 5. Never stop learning."
 tags: ["career", "design", "leadership", "newsletter", "engineering", "startups"]
-word_count: 2030
+word_count: 1977
 ---
-
-*Hello and welcome to a**🔒 subscriber-only edition 🔒**of my weekly newsletter. I’m [Lenny](https://twitter.com/lennysan), and each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice**.***
 
 ## **Q: How can one plan a better career path when I’m in my early 20s? Things like knowing what role to be in a company, when to quit a job, when and set out for another new adventure?**
 
@@ -152,7 +150,7 @@ Till next week!
 
 2. **Listen**: [How to get rich](https://nav.al/rich) by Naval
 
-   [Watch on YouTube](https://www.youtube.com/watch?v=1-TZqOsVCNM)
+[Watch on YouTube](https://www.youtube.com/watch?v=1-TZqOsVCNM)
 3. **Read**: [The Shortness of Life: Seneca on Busyness and the Art of Living Wide Rather Than Living Long](https://www.brainpickings.org/2014/09/01/seneca-on-the-shortness-of-life/)
 
 **If you’re finding this newsletter valuable, consider [sharing it with friends](https://www.lennyrachitsky.com/), or subscribing if you aren’t already.**
