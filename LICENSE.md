@@ -12,7 +12,7 @@ This archive is provided exclusively for the personal use of paid subscribers to
 
 - **Use with AI tools** — Load this content into AI assistants (Claude, ChatGPT, etc.), RAG pipelines, or any other AI tools for your own personal or hobby use
 - **Train models** — Fine-tune, train, or build personal AI models and embeddings using this content, for non-commercial purposes
-- **Build on top of it** — Create personal projects, tools, apps, or prototypes that use this archive as a data source, as long as you don't charge for them
+- **Build on top of it** — Create personal projects, tools, apps, or prototypes that use this archive as a data source, and share those projects publicly, as long as you do not charge for access to the archive or redistribute the raw files
 - **Adapt and remix** — Create derivative works (summaries, guides, analyses) for your own personal use
 
 ### What you CANNOT do
@@ -24,7 +24,7 @@ This archive is provided exclusively for the personal use of paid subscribers to
 
 ### In short
 
-This archive is yours to learn from, build with, and feed to AI tools for personal and hobby projects. Just don't share the raw content with others or use it to make money.
+This archive is yours to learn from, build with, and feed to AI tools for personal and hobby projects, including projects you share publicly. Just don't share the raw content with others or use the archive itself to make money.
 
 ### Questions?
 
