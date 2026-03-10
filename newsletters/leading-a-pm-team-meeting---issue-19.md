@@ -2,7 +2,6 @@
 title: "Leading a PM team meeting - Issue 19"
 date: "2020-03-24"
 type: "newsletter"
-summary: "An overview of ### My top five tips for leading effective PM team meetings:, covering Inspirations for the week ahead 🧠, team leadership, and product strategy and execution."
 tags: ["leadership", "product-management", "newsletter", "organization", "analytics", "b2c"]
 word_count: 856
 ---

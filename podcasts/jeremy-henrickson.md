@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=CsruQYKISYI"
 video_id: "CsruQYKISYI"
 description: "Jeremy Henrickson is Rippling’s SVP of Product, responsible for scaling their product and design team across three continents. Previously, as Chief Product Officer at Coinbase, he oversaw 10x growth of the product and engineering organization and transformed a scrappy startup into a global cryptocurrency platform with tens of millions of users. He began his career at Apple in the 1990s and holds a BS and MS in computer science from Stanford. In today’s episode, we discuss:"
-summary: "A deep dive into Moving fast and navigating uncertainty, covering product design, team leadership, and growth systems."
 tags: ["design", "leadership", "growth", "strategy", "career", "engineering"]
 word_count: 13817
 ---

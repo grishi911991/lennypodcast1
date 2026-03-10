@@ -3,7 +3,6 @@ title: "A PM’s guide to influence"
 subtitle: "How to align stakeholders so decisions go your way"
 date: "2024-10-01"
 type: "newsletter"
-summary: "An overview of in this article, I’ll share five proven tactics I’ve used to drive alignment on complex initiatives at Slack, YouTube, and now Gemini, that you can leverage in your own work, covering Tactic 4: Make people feel heard and validated, Tactic 5: Manage the clock, and Practice your influencing skill."
 tags: ["leadership", "organization", "newsletter", "pricing", "strategy", "design"]
 word_count: 2981
 ---

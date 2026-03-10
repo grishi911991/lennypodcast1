@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=awcd3P1DnX4"
 video_id: "awcd3P1DnX4"
 description: "Ryan J. Salva is the VP of Product at GitHub, where he led the incubation and launch of Copilot . Copilot uses OpenAI’s ML engine to suggest code and entire functions in real time, right from your editor, and is changing the way we build software. Ryan is an experienced developer and product manager, with over a decade of experience working for Microsoft before moving to lead the GitHub product team. In today’s episode, he shares how Copilot got its start, how it moved from prototype to live pro"
-summary: "A deep dive into The role of AI in product development, covering engineering tradeoffs, product design, and AI product work."
 tags: ["engineering", "design", "ai", "b2c", "startups", "go-to-market"]
 word_count: 9940
 ---

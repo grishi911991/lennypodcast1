@@ -2,7 +2,6 @@
 title: "Differentiating your product"
 date: "2022-01-11"
 type: "newsletter"
-summary: "An overview of > ## Q: I know differentiation is important, but why is that, and what are ways we can differentiate our product, covering 1. Be the cheapest, 2. Be the highest quality, and 3. Be the most convenient."
 tags: ["strategy", "design", "go-to-market", "newsletter", "leadership", "product-management"]
 word_count: 2015
 ---

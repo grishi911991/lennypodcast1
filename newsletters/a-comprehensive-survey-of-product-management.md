@@ -2,7 +2,6 @@
 title: "A comprehensive survey of Product Management"
 date: "2020-12-22"
 type: "newsletter"
-summary: "An overview of > ## Q: What is the product manager role like at different companies, covering Who took the survey, Being a Product Manager, and Getting promoted."
 tags: ["leadership", "design", "product-management", "engineering", "newsletter", "analytics"]
 word_count: 1485
 ---

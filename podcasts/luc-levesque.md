@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Xf_ZXIGCQb0"
 video_id: "Xf_ZXIGCQb0"
 description: "Luc Levesque is Chief Growth Officer at Shopify and has advised companies like Canva, Twitter, Pinterest, and Patreon on growth and product strategy. Previously he served as an executive at TripAdvisor, where he built and led the growth team that helped it become the world’s largest travel site. Luc was then recruited by Mark Zuckerberg to Facebook, where he was an executive and held senior product and engineering leadership roles. In today’s episode, we discuss:"
-summary: "A deep dive into Leveraging growth advisors, hiring well, mastering SEO, and honing your craft, covering team leadership, product design, and strategic decision-making."
 tags: ["leadership", "design", "strategy", "career", "growth", "podcast"]
 word_count: 16079
 ---

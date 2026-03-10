@@ -3,7 +3,6 @@ title: "How should you monetize your AI features?"
 subtitle: "What we can learn from the monetization strategies of leading tech companies, including GitHub, Zapier, Adobe, Loom, and Microsoft"
 date: "2024-07-30"
 type: "newsletter"
-summary: "An overview of based on that data and my own experience in pricing, I’ve put together a framework for you to help make strategic decisions for your own AI products and features, covering 1. Direct and indirect monetization strategies, What companies are doing now, and 2. Direct monetization deep dive."
 tags: ["ai", "pricing", "strategy", "design", "newsletter", "b2b"]
 word_count: 3430
 ---

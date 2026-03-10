@@ -2,7 +2,6 @@
 title: "This Week #2: Tackling the chicken-and-egg problem, building a growth team from scratch, and addressing overlap with PM peers 🤔"
 date: "2019-09-24"
 type: "newsletter"
-summary: "An overview of ### Q: When creating a new product, what are some strategies and tactics for minimizing the cold start problem — making the product useful with zero users and data, covering team leadership, growth systems, and product design."
 tags: ["leadership", "growth", "design", "strategy", "newsletter", "product-management"]
 word_count: 1501
 ---

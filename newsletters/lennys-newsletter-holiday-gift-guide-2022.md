@@ -2,7 +2,6 @@
 title: "Lenny’s Newsletter Holiday Gift Guide 2022"
 date: "2022-11-29"
 type: "newsletter"
-summary: "An overview of last year, I experimented with a holiday gift guide, and it proved to be quite popular (and really fun to do), covering Sleep and health, Out and about, and Art, books, and misc."
 tags: ["design", "newsletter", "engineering", "analytics", "career", "growth"]
 word_count: 3020
 ---

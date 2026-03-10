@@ -3,7 +3,6 @@ title: "Time management techniques that actually work"
 subtitle: "Ten tactics I use every single day"
 date: "2024-08-13"
 type: "newsletter"
-summary: "An overview of > ## Q: I’m overwhelmed with work and wondering if you have any productivity tips that help you stay above water, covering 1. Use your calendar for to-dos, 3. Keep a “waiting for” list, and 7. Keep Do Not Disturb mode on."
 tags: ["design", "newsletter", "leadership", "career", "product-management", "strategy"]
 word_count: 2802
 ---

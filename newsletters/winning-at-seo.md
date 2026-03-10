@@ -2,7 +2,6 @@
 title: "Winning at SEO"
 date: "2020-07-14"
 type: "newsletter"
-summary: "An overview of that’s not to say that this guide isn’t useful for B2B, but you’ll have to get more creative about how you leverage the advice given here, covering What kind of pages should I create?, How do I create high-quality pages programmatically?, and Closing Thoughts."
 tags: ["design", "strategy", "startups", "newsletter", "b2b", "growth"]
 word_count: 3187
 ---

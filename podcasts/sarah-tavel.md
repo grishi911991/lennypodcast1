@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=H9g4pzcz6Tk"
 video_id: "H9g4pzcz6Tk"
 description: "Sarah’s Hierarchy of Engagement framework for growing a consumer startup"
-summary: "A deep dive into The hierarchy of engagement, covering product design, consumer products, and growth systems."
 tags: ["design", "b2c", "growth", "strategy", "leadership", "startups"]
 word_count: 19069
 ---

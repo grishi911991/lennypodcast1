@@ -5,7 +5,6 @@ type: "podcast"
 guest: "Melissa"
 channel: "Lenny's Podcast"
 description: "Every company wants to develop a winning strategy—but what are signs your strategy isn’t working, and how do you change course? Melissa Perri has worked trained PMs and product leaders at nearly all the Fortune 100 companies, and in this conversation shares how to reset a struggling strategy, align your team, and build winning strategy. Join us."
-summary: "A practical guide to creating a winning product strategy, covering team leadership, strategic decision-making, and product strategy and execution."
 tags: ["leadership", "strategy", "product-management", "design", "growth", "pricing"]
 word_count: 10900
 ---

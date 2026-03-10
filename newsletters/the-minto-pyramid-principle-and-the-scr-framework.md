@@ -3,7 +3,6 @@ title: "The Minto Pyramid Principle and the SCR Framework"
 subtitle: "Issue 71"
 date: "2021-03-30"
 type: "newsletter"
-summary: "An overview of > ## Q: My manager recommended I learn the “Pyramid Principle.” I tried to look into it, but I don’t really understand it, or how to apply it in my job, covering Before Minto, After Minto, and Using this framework in your work."
 tags: ["leadership", "design", "strategy", "growth", "career", "b2b"]
 word_count: 2262
 ---

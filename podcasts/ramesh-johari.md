@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=BVzTfsUMaK8"
 video_id: "BVzTfsUMaK8"
 description: "Ramesh Johari is a professor at Stanford University focusing on data science methods and practice, as well as the design and operation of online markets and platforms. Beyond academia, Ramesh has advised some incredible startups, including Airbnb, Uber, Bumble, and Stitch Fix. Today we discuss: • What exactly a marketplace is, if you boil it down • What you need to get right to build a successful marketplace • How to optimize any marketplace • An easy litmus test to see if there’s an opportunity"
-summary: "A deep dive into Marketplace lessons from Uber, Airbnb, Bumble, and more, covering strategic decision-making, product design, and measurement and analysis."
 tags: ["strategy", "design", "analytics", "career", "startups", "leadership"]
 word_count: 15967
 ---

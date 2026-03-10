@@ -3,7 +3,6 @@ title: "The Atomic Network"
 subtitle: "Exclusive excerpt from Andrew Chen’s new book, The Cold Start Problem"
 date: "2021-12-09"
 type: "newsletter"
-summary: "An overview of this aligns with my own research, and gives you a guide for getting your business off the ground, covering Why Starting with a Niche Works, Picking Your Atomic Network, and The Power of Atomic Networks."
 tags: ["design", "leadership", "strategy", "product-management", "go-to-market", "growth"]
 word_count: 2254
 ---

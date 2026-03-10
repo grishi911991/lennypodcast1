@@ -3,7 +3,6 @@ title: "How Ramp builds product"
 subtitle: "Geoff Charles, VP of Product, on Ramp's unique culture of velocity, efficiency, and empowerment"
 date: "2023-05-23"
 type: "newsletter"
-summary: "An overview of their unique product strategy framework, including this template, covering 2. Do you use OKRs in some form?, 3. How do your product/design review meetings work?, and 7. What’s in your product-team tool stack?."
 tags: ["design", "leadership", "strategy", "organization", "b2b", "engineering"]
 word_count: 5327
 ---

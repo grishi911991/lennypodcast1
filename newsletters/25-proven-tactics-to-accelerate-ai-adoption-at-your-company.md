@@ -3,7 +3,6 @@ title: "25 proven tactics to accelerate AI adoption at your company"
 subtitle: "Practical advice from AI-forward companies like Shopify, Ramp, Zapier, Duolingo, Intercom, and Whoop"
 date: "2025-08-05"
 type: "newsletter"
-summary: "A practical guide to driving employee AI adoption at your company, covering 1. Explain the how, 2. Track and reward adoption, and 3. Cut the red tape."
 tags: ["ai", "leadership", "design", "b2b", "newsletter", "engineering"]
 word_count: 2073
 ---

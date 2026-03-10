@@ -2,7 +2,6 @@
 title: "This Week #4: Motivating engineers to hit deadlines, PM career ladders, and aligning with execs"
 date: "2019-10-08"
 type: "newsletter"
-summary: "An overview of look at other teams — Are your engineers working slower than those on other teams within the org, covering Inspirations for the week ahead, team leadership, and product design."
 tags: ["leadership", "design", "newsletter", "career", "analytics", "engineering"]
 word_count: 2445
 ---

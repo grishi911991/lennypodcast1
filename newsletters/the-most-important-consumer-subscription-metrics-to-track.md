@@ -2,7 +2,6 @@
 title: "The most important consumer subscription metrics to track"
 date: "2021-01-05"
 type: "newsletter"
-summary: "An overview of below, you’ll find tall of the most important metrics to watch and optimize across these six buckets, but if you want the short answer on metrics to track, here’s where I’d start:, covering Software subscription businesses, Content subscription businesses, and Physical goods subscription businesses."
 tags: ["growth", "analytics", "b2c", "design", "pricing", "newsletter"]
 word_count: 1508
 ---

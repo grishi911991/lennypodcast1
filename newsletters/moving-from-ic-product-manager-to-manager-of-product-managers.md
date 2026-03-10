@@ -3,7 +3,6 @@ title: "Moving from IC product manager to manager of product managers"
 subtitle: "The biggest surprises about the switch, advice for setting yourself up for the move, and tips for being successful in the new role"
 date: "2020-10-13"
 type: "newsletter"
-summary: "An overview of below, I’ll share the top five things I found most surprising about the switch to managing PMs, advice for setting yourself up for the move, and tips for being successful in the new role, covering Top five unexpected jobs of a PM manager, 1. 👏 Demonstrate that you can lead people, and 2. 📈 Demonstrate th"
 tags: ["leadership", "product-management", "strategy", "design", "career", "growth"]
 word_count: 2025
 ---

@@ -3,7 +3,6 @@ title: "This Week #11: What should new PMs over-index on, and empowering product
 subtitle: "With guest contributor Jackie Bavaro - author of Cracking the PM Interview"
 date: "2020-01-21"
 type: "newsletter"
-summary: "An overview of how do I get buy-in from leadership to empower product teams, covering Inspirations for the week ahead 🧠, career development, and team leadership."
 tags: ["career", "leadership", "design", "newsletter", "product-management", "b2b"]
 word_count: 1857
 ---

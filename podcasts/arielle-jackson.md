@@ -5,7 +5,6 @@ type: "podcast"
 guest: "Arielle Jackson"
 channel: "Lenny's Podcast"
 description: "What makes a great brand? After working at Google and Square, Arielle Jackson has spent the past eight years consulting startups on how to create powerful messaging that works. In this jam-packed episode, she shares how to pick a winning name for your company, create a brand purpose that excites your team and customers, and position your company and its products for success. You don’t want to miss this one!"
-summary: "A deep dive into The art of building legendary brands, covering strategic decision-making, startup building, and go-to-market execution."
 tags: ["strategy", "startups", "go-to-market", "design", "leadership", "career"]
 word_count: 15938
 ---

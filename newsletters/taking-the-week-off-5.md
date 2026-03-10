@@ -3,7 +3,6 @@ title: "Taking the week off 🎄🕎🎁"
 subtitle: "Back next week!"
 date: "2024-12-31"
 type: "newsletter"
-summary: "An overview of i’m taking the week off to rest, spend time with family, and reflect, covering practical product lessons, best, and chance."
 tags: ["newsletter"]
 word_count: 65
 ---

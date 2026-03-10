@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=1sClhfuCxP0"
 video_id: "1sClhfuCxP0"
 description: "( 08:34 ) When modern product thinking started to gain traction in India"
-summary: "A deep dive into The full-stack PM, covering product design, product strategy and execution, and consumer products."
 tags: ["design", "product-management", "b2c", "leadership", "strategy", "b2b"]
 word_count: 13337
 ---

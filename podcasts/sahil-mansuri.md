@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=pYZ0S7a72po"
 video_id: "pYZ0S7a72po"
 description: "Sahil Mansuri is the CEO of Bravado, the world’s largest online sales community. Sahil is passionate about sales, and his experience dates all the way back to 2008, working for Obama’s presidential campaign. During his time at Glassdoor, Sahil was able to close some incredible accounts, including Facebook, Google, Microsoft, and Amazon. In today’s podcast, we talk about why sales is a crucial part of any business and how to continue selling successfully through a recession. We get super-specific"
-summary: "A practical guide to hit revenue targets in a recession, covering B2B products, team leadership, and strategic decision-making."
 tags: ["b2b", "leadership", "strategy", "b2c", "design", "startups"]
 word_count: 16270
 ---

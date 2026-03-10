@@ -3,7 +3,6 @@ title: "GTM motions of 30 B2B SaaS companies"
 subtitle: "Market segments, target personas, and sales motions—then and now"
 date: "2021-08-24"
 type: "newsletter"
-summary: "An overview of > ## Q: I’m building a B2B SaaS startup and I’m trying to decide which market segment to go after (e.g, covering Product-Led Growth vs. Sales-Led Growth, Top-Down vs. Bottom-Up, and Other terms."
 tags: ["b2b", "strategy", "design", "startups", "growth", "leadership"]
 word_count: 2649
 ---

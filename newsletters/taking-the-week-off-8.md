@@ -3,7 +3,6 @@ title: "Taking the week off"
 subtitle: "Back next week!"
 date: "2021-12-21"
 type: "newsletter"
-summary: "An overview of taking this week off to spend time with family, friends, and getting outside, covering practical product lessons, strategic decision-making, and time."
 tags: ["newsletter", "strategy"]
 word_count: 59
 ---

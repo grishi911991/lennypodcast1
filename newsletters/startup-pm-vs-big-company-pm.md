@@ -2,7 +2,6 @@
 title: "Startup PM vs. big company PM"
 date: "2020-11-10"
 type: "newsletter"
-summary: "An overview of this framework is an excellent tool for laying out your pitch, and a few more helpful guides can be found here and here, covering 🔥 Job opportunities, 🧠 Inspiration for the week ahead, and team leadership."
 tags: ["leadership", "product-management", "design", "growth", "engineering", "strategy"]
 word_count: 1508
 ---

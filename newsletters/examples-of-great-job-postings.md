@@ -3,7 +3,6 @@ title: "Examples of great job postings"
 subtitle: "Issue 66"
 date: "2021-02-23"
 type: "newsletter"
-summary: "An overview of > ## Q: I need to write a job description for the first time and I’m looking for inspiration, covering 1. Superhuman ([link](https://superhuman.com/roles?gh_jid=2444377)), 2. Basecamp ([link](https://m.signalvnoise.com/basecamp-is-hiring-a-head-of-marketing/)), and 3. DelightChat ([link](https://www.noti"
 tags: ["career", "leadership", "design", "growth", "engineering", "newsletter"]
 word_count: 1228
 ---

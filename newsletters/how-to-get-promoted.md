@@ -3,7 +3,6 @@ title: "How to get promoted"
 subtitle: "7 concrete actions you can take to increase your odds"
 date: "2022-02-01"
 type: "newsletter"
-summary: "An overview of what advice do you have for getting promoted, covering 1. Deliver more impact, 2. Take on more scope, and 3. Demonstrate that you’ve addressed a gap."
 tags: ["leadership", "career", "product-management", "design", "newsletter", "strategy"]
 word_count: 2088
 ---

@@ -3,7 +3,6 @@ title: "Part 2: Time management techniques that actually work"
 subtitle: "Seven more tactics for making the most of your precious time"
 date: "2024-08-27"
 type: "newsletter"
-summary: "An overview of since I left a bunch of tactics out of that post to keep it from feeling overwhelming, I’ve got seven more productivity tricks for you that I use regularly:, covering 1. Set arbitrary deadlines, 6. Do a time and energy audit, and 7. Set up your environment for flow."
 tags: ["newsletter", "design", "career", "leadership", "startups", "growth"]
 word_count: 2006
 ---

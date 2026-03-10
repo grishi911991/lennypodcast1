@@ -3,7 +3,6 @@ title: "First-principles thinking"
 subtitle: "What it means, how to apply it, and tons of examples of first-principles thinking in action"
 date: "2023-12-19"
 type: "newsletter"
-summary: "An overview of > ## Q: I’ve heard your podcast guests occasionally mention “first-principles thinking.” What exactly is first-principles thinking, and how do I use it in my work, covering Examples, big and small, Example 1: Building the Square Cash Card—[Ayo Omojola](https://www.linkedin.com/in/omojola), and Example 2:"
 tags: ["design", "career", "ai", "b2c", "growth", "newsletter"]
 word_count: 4746
 ---

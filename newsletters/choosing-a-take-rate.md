@@ -3,7 +3,6 @@ title: "Choosing a take rate"
 subtitle: "Issue 72"
 date: "2021-04-06"
 type: "newsletter"
-summary: "An overview of > ## Q: I’m building a marketplace and I’m struggling to pick my take rate, covering 1. Take rates across the industry today, 2. The Take Rate Formula, and For example."
 tags: ["strategy", "design", "pricing", "b2b", "growth", "leadership"]
 word_count: 1822
 ---

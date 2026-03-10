@@ -3,7 +3,6 @@ title: "My favorite decision-making frameworks"
 subtitle: "Templates and guides to help you make better decisions with less drama"
 date: "2024-02-06"
 type: "newsletter"
-summary: "An overview of > ## Q: What are your favorite decision-making frameworks, covering 1. S.P.A.D.E, 2. Coinbase’s decision-making framework, and 3. Dory and Pulse."
 tags: ["design", "leadership", "newsletter", "career", "b2b", "b2c"]
 word_count: 2059
 ---

@@ -3,7 +3,6 @@ title: "How the most successful B2B startups came up with their original idea"
 subtitle: "Part one of my seven-part series on kickstarting and scaling a B2B business"
 date: "2023-08-08"
 type: "newsletter"
-summary: "An overview of over the next two months, I’m going to share a multi-party in-depth playbook for kickstarting and scaling a B2B business, covering What makes a great B2B startup idea, Ingredient 1: The problem is important to people, and Ingredient 2: The market is underserved."
 tags: ["startups", "design", "b2b", "newsletter", "strategy", "leadership"]
 word_count: 9034
 ---

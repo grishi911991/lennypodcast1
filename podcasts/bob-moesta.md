@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=xQV7HVyAJjc"
 video_id: "xQV7HVyAJjc"
 description: "(04:04) A simple explanation of the Jobs To Be Done framework"
-summary: "A guide to JTBD, covering product design, B2B products, and product strategy and execution."
 tags: ["design", "b2b", "product-management", "startups", "podcast", "ai"]
 word_count: 13955
 ---

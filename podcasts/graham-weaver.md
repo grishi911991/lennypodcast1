@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=UpGR9P0Ufts"
 video_id: "UpGR9P0Ufts"
 description: "Graham Weaver teaches a top-rated course at Stanford’s Graduate School of Business (GSB), where he often unexpectedly ends up helping students figure out what to do with their lives. He is also the founder and CEO of Alpine Investors, a people-driven private equity firm. In our conversation, we discuss:"
-summary: "A practical guide to break out of autopilot and creating the life you want, covering product design, career development, and B2B products."
 tags: ["design", "career", "b2b", "startups", "b2c", "engineering"]
 word_count: 12853
 ---

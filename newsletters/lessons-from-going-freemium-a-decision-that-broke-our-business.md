@@ -3,7 +3,6 @@ title: "Lessons from going freemium: a decision that broke our business"
 subtitle: "How freemium and no-friction onboarding reversed our growth, and how we got back on track"
 date: "2023-11-28"
 type: "newsletter"
-summary: "An overview of i’m increasingly on the lookout for stories of failures, because failure can hold the most enduring lessons, covering How it all started, Everyone wanted less friction, and Introducing freemium (and removing a lot of friction)."
 tags: ["design", "b2b", "growth", "startups", "pricing", "analytics"]
 word_count: 3194
 ---

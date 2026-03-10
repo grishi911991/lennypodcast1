@@ -2,7 +2,6 @@
 title: "What COVID taught me about product management"
 date: "2022-06-21"
 type: "newsletter"
-summary: "An overview of i caught COVID over the weekend and I’m taking the week off, covering 📣 [Join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/) 📣, 🔥 [Featured job openings](https://www.lennysjobs.com/jobs), and strategic decision-making."
 tags: ["strategy", "leadership", "product-management", "growth", "design", "career"]
 word_count: 489
 ---

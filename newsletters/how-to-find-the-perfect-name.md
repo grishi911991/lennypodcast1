@@ -3,7 +3,6 @@ title: "How to find the perfect name"
 subtitle: "A step-by-step playbook for naming in a noisy and AI-driven product landscape"
 date: "2025-09-02"
 type: "newsletter"
-summary: "An overview of building on his popular recent podcast appearance, David breaks down his tried-and-tested step-by-step naming process, including a four-part framework you can use with your team to find the perfect name for any product or company, covering Why names must work harder than ever, The three pillars of effect"
 tags: ["design", "leadership", "newsletter", "career", "strategy", "b2c"]
 word_count: 2090
 ---

@@ -3,7 +3,6 @@ title: "Finding your distribution advantage"
 subtitle: "Seven ways to break through the noise"
 date: "2021-06-22"
 type: "newsletter"
-summary: "An overview of > ## Q: This tweet by Justin Kan has stuck with me ever since I saw it: > > ## Do you agree with it, and if so, how does one win at distribution, covering 1. Starting with a pre-existing audience, 2. Developing a unique viral loop, and 3. Being first on an emerging platform."
 tags: ["growth", "design", "strategy", "startups", "leadership", "b2c"]
 word_count: 1973
 ---

@@ -3,7 +3,6 @@ title: "How Figma builds product"
 subtitle: "Yuhki Yamashita, Chief Product Officer at Figma, shares lessons learned, plug-and-play templates, and fresh insights into how Figma builds product"
 date: "2022-11-15"
 type: "newsletter"
-summary: "An overview of what better way to learn than by studying best-in-class companies, covering 3. How do your product/design review meetings work?, 5. For product reviews, same question, and 6. How many PMs do you have?."
 tags: ["design", "leadership", "product-management", "organization", "b2c", "career"]
 word_count: 2285
 ---

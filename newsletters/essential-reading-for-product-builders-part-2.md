@@ -3,7 +3,6 @@ title: "Essential reading for product builders—part 2"
 subtitle: "10 more timeless essays you probably haven’t read but should"
 date: "2025-08-12"
 type: "newsletter"
-summary: "An overview of if the audience you are building for is narrowly defined (and one that you are a part of), then you may be able to rely on your intuition to guide your product decision-making, covering 1. [Building Products](https://medium.com/the-year-of-the-looking-glass/building-products-91aa93bea4bb), by Julie Zhuo,"
 tags: ["design", "newsletter", "startups", "strategy", "leadership", "growth"]
 word_count: 2218
 ---

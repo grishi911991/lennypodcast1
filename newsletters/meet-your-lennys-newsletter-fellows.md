@@ -3,7 +3,6 @@ title: "Meet your Lenny’s Newsletter Fellows ✨"
 subtitle: "Welcome Tara Seshan, Natalie Rothfels, and Jules Walter 👏"
 date: "2024-07-01"
 type: "newsletter"
-summary: "An overview of when I announced the launch of my fellowship program three months ago, I had no clue how this idea would land—much less how popular it would turn out to be, covering product design, team leadership, and practical product lessons."
 tags: ["design", "leadership", "newsletter", "go-to-market", "startups", "ai"]
 word_count: 704
 ---

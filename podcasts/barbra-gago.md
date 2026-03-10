@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=gCEaUfZUuI0"
 video_id: "gCEaUfZUuI0"
 description: "Barbra Gago is the founder and CEO of Pando, where she’s democratizing career progression. Previously she worked as the Chief Marketing Officer and Global Head of Marketing at Miro, where she helped create an entirely new software category for Miro, and also served as VP of Marketing at Greenhouse, where she led go-to-market strategy. In today’s episode, we cover three main topics: category creation, branding and rebranding, and building opinionated software. Barbra discusses how she was able to"
-summary: "A deep dive into Category creation and brand building, covering product design, strategic decision-making, and team leadership."
 tags: ["design", "strategy", "leadership", "b2b", "engineering", "growth"]
 word_count: 10117
 ---

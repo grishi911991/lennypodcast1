@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=J4wguyJZI6A"
 video_id: "J4wguyJZI6A"
 description: "Matthew Dicks is a best-selling author, columnist, blogger, podcaster, playwright, and teacher. He wrote my all-time favorite book on storytelling, Storyworthy . He is an elementary school teacher by day and by night teaches storytelling and public speaking to individuals, corporations, universities, religious institutions, and school districts around the world. He’s taught storytelling at Yale, MIT, Harvard, and Purdue, along with Amazon, Salesforce, Slack, Lego, and others. In this conversatio"
-summary: "A practical guide to tell better stories, covering product design, strategic decision-making, and B2B products."
 tags: ["design", "strategy", "b2b", "podcast"]
 word_count: 21195
 ---

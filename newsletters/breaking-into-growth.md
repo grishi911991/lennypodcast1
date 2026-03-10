@@ -2,7 +2,6 @@
 title: "Breaking into growth"
 date: "2021-11-02"
 type: "newsletter"
-summary: "An overview of become a more confident PM, armed with a toolkit full of actionable advice, tactics and frameworks to immediately put into action, covering Topics we'll cover, 1. Ask, and 2. Learn."
 tags: ["growth", "design", "newsletter", "leadership", "analytics", "product-management"]
 word_count: 1646
 ---

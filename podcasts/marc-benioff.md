@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=tOGK1nlHdFo"
 video_id: "tOGK1nlHdFo"
 description: "Marc Benioff is the co-founder and CEO of Salesforce, the second-largest software company in the world. He started programming at age 15, selling his first program for $75, and went on to build Salesforce into a company worth more than $300 billion that also owns Slack, Tableau, Quip, and MuleSoft. Marc is known as a marketing legend, and is now leading Salesforce into the era of AI agents. In our conversation, we discuss:"
-summary: "A deep dive into marc is known as a marketing legend, and is now leading Salesforce into the era of AI agents, covering B2B products, product design, and team leadership."
 tags: ["b2b", "design", "leadership", "ai", "strategy", "podcast"]
 word_count: 10741
 ---

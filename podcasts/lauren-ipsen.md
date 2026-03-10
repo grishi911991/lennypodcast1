@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=v3pofqabzhs"
 video_id: "v3pofqabzhs"
 description: "Lauren Ipsen is one of the most well-known and respected executive recruiters in the industry, having placed over 90 senior product leaders at companies including Twitter, Reddit, Opendoor, Postmates, Nextdoor, and many others. She is currently the Director of Executive Talent at General Catalyst, and prior to that was a senior leader at Daversa Partners. In today’s podcast, Lauren shares advice for founders on hiring senior product leaders, tips for product leaders on finding better opportuniti"
-summary: "A deep dive into Lessons from one of the world’s top executive recruiters, covering product design, team leadership, and career development."
 tags: ["design", "leadership", "career", "startups", "strategy", "podcast"]
 word_count: 13543
 ---

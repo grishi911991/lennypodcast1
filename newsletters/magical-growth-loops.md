@@ -2,7 +2,6 @@
 title: "Magical growth loops"
 date: "2020-11-17"
 type: "newsletter"
-summary: "An overview of however, if you’re building a product like DoorDash, Faire, Substack, Dropbox, Eventbrite, and many of the companies you’ll find below, a very cool thing can happen: your users grow your business for you, covering What makes these loops “magical”?, Type 1: Supply driving demand, and [Product Hunt](https:"
 tags: ["design", "growth", "strategy", "newsletter", "b2c", "startups"]
 word_count: 2180
 ---

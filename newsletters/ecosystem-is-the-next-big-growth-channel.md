@@ -3,7 +3,6 @@ title: "Ecosystem is the next big growth channel"
 subtitle: "How to stand out in a noisy landscape by leveraging partners who already have access and trust with your target audience"
 date: "2025-11-11"
 type: "newsletter"
-summary: "An overview of so in this new competitive, AI-driven landscape, how do you get your great product noticed, covering Ecosystem is a force multiplier and differentiator, Why ecosystem works, and 1. Your ecosystem makes every channel more effective."
 tags: ["growth", "design", "b2c", "strategy", "leadership", "ai"]
 word_count: 3371
 ---

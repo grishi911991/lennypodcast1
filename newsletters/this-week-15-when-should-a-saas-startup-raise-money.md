@@ -2,7 +2,6 @@
 title: "This Week #15: When should a SaaS startup raise money 💰"
 date: "2020-02-25"
 type: "newsletter"
-summary: "An overview of when you were building Localmind – at what point did you put your foot down on the hiring, covering [Source: Morgan Brown](https://growthmarketingconf.com/tag/growth/), Inspirations for the week ahead 🧠, and strategic decision-making."
 tags: ["strategy", "growth", "design", "startups", "leadership", "newsletter"]
 word_count: 883
 ---

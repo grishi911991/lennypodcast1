@@ -3,7 +3,6 @@ title: "Which companies accelerate PM careers most"
 subtitle: "A first-ever deep dive into the impact 50+ companies have had on alumni trajectories"
 date: "2024-12-10"
 type: "newsletter"
-summary: "An overview of the problem is, I’ve never really known which companies do this, covering My biggest surprises and takeaways, The raw data, and 1. [Revolut](https://www.revolut.com/)."
 tags: ["career", "design", "startups", "product-management", "leadership", "newsletter"]
 word_count: 2075
 ---

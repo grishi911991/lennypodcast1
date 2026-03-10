@@ -3,7 +3,6 @@ title: "How to build your PM second brain with ChatGPT"
 subtitle: "Use AI to amplify your craft, not replace it"
 date: "2025-12-16"
 type: "newsletter"
-summary: "An overview of lucky for us, Amir Klein is already that person and has written a guide for the rest of us, covering Step 1: Create its personality, Step 2: Feed it information, and Step 3: Let it cook."
 tags: ["ai", "design", "product-management", "newsletter", "leadership", "strategy"]
 word_count: 3149
 ---

@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=8TpakBfsmcQ"
 video_id: "8TpakBfsmcQ"
 description: "Paragon —Ship every SaaS integration your customers want"
-summary: "A deep dive into From ChatGPT to Instagram to Uber: The quiet architect behind the world’s most popular products, covering AI product work, product design, and team leadership."
 tags: ["ai", "design", "leadership", "b2b", "engineering", "product-management"]
 word_count: 22640
 ---

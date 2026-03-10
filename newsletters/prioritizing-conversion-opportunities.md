@@ -2,7 +2,6 @@
 title: "Prioritizing conversion opportunities"
 date: "2020-05-26"
 type: "newsletter"
-summary: "An overview of below, you’ll find my suggestions, PLUS as a big bonus, I’ve asked three super-smart growth friends (Lex Roman, Jeff Chang, and Isaac Silverman) to share their perspectives, covering [Jeff Chang](https://www.growthengblog.com/) — Growth Engineer @ Pinterest, [Lex Roman](https://lexroman.com) — Growth Des"
 tags: ["growth", "design", "strategy", "go-to-market", "leadership", "b2c"]
 word_count: 1379
 ---

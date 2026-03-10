@@ -3,7 +3,6 @@ title: "Three myths about sabbatical programs"
 subtitle: "With return guest DJ DiDonna"
 date: "2021-04-27"
 type: "newsletter"
-summary: "An overview of how do you structure a sabbatical program to make them work for both the person and the company, covering 3 Myths of Corporate Sabbatical Policies, Myth #1: Everyone will leave!, and 🔥 Featured open roles."
 tags: ["leadership", "design", "growth", "startups", "newsletter", "career"]
 word_count: 3536
 ---

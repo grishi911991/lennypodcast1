@@ -3,7 +3,6 @@ title: "How to accelerate growth by focusing on the features you already have"
 subtitle: "Introducing the ARIA framework"
 date: "2024-04-16"
 type: "newsletter"
-summary: "An overview of but surprisingly, I’ve never seen a great framework for how to think about this work, covering The ARIA framework, Principle #1: Analyze, and 1.1 Identify key features correlated with growth."
 tags: ["growth", "design", "analytics", "leadership", "b2b", "newsletter"]
 word_count: 3978
 ---

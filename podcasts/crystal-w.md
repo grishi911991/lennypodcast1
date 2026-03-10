@@ -5,7 +5,6 @@ type: "podcast"
 guest: "Crystal W"
 channel: "Lenny's Podcast"
 description: "[09:40] How Crystal decided to join a risky startup"
-summary: "A practical guide to scrappily hire for, measure, and unlock growth, covering product design, growth systems, and startup building."
 tags: ["design", "growth", "startups", "b2c", "strategy", "leadership"]
 word_count: 11004
 ---

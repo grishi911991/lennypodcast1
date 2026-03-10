@@ -3,7 +3,6 @@ title: "Raising a seed round 101"
 subtitle: "The whys, whats, and hows of seed funding, with advice from the founders of Notion, Linear, Figma, Ramp, Instacart, 37signals, and more"
 date: "2024-09-17"
 type: "newsletter"
-summary: "An overview of to make this guide even more practical, they’ve integrated anecdotes and advice from the founders of some of today’s most iconic companies, covering Should my company raise venture capital at all?, How much should I raise?, and 1. Plan your raise."
 tags: ["startups", "design", "newsletter", "strategy", "b2b", "b2c"]
 word_count: 5391
 ---

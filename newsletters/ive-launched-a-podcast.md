@@ -3,7 +3,6 @@ title: "I’ve launched a podcast!"
 subtitle: "And the first two episodes with Julie Zhuo and Shreyas Doshi are now live!"
 date: "2022-06-07"
 type: "newsletter"
-summary: "An overview of fWIW, I tried to call it something more creative, but y’all convinced me to go with the obvious choice 😛, covering I’m so damn excited to introduce…, 📣 Join Lenny’s Talent Collective 📣, and 🔥 [Featured job openings](https://www.lennysjobs.com/)."
 tags: ["design", "leadership", "career", "growth", "newsletter", "podcast"]
 word_count: 799
 ---

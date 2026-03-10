@@ -3,7 +3,6 @@ title: "How Duolingo builds product"
 subtitle: "Cem Kansu on Duolingo’s unique team structure, steady planning cadence, design review process, OKR templates, team rituals, and more"
 date: "2023-03-21"
 type: "newsletter"
-summary: "An overview of and per usual, you’ll find plenty of templates, real-life examples, and inspiration for your own team, covering 2. Do you use OKRs in some form?, 4. How do your product/design review meetings work?, and One-pager: Get early feedback on a specific idea."
 tags: ["leadership", "design", "growth", "organization", "product-management", "engineering"]
 word_count: 4356
 ---

@@ -3,7 +3,6 @@ title: "What is a good growth rate"
 subtitle: "Benchmarks and insights from the world’s best investors"
 date: "2022-04-26"
 type: "newsletter"
-summary: "An overview of > ## Q: What growth rates do investors expect at each stage of the business, covering 📚 Further study, 📣 Apply for Lenny’s Talent Collective 📣, and 🔥 Featured job openings."
 tags: ["growth", "b2c", "startups", "go-to-market", "pricing", "design"]
 word_count: 2745
 ---

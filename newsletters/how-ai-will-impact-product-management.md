@@ -3,7 +3,6 @@ title: "How AI will impact product management"
 subtitle: "Which skills will be affected or replaced, and which will become even more valuable"
 date: "2024-04-09"
 type: "newsletter"
-summary: "An overview of is the PM job one of the first to be replaced or one of the last, covering 1. Shape the product 🤖🤖🤖, 2. 🤖🤖🤖🤖 Setting goals: Significantly impacted, and 3. 🤖🤖🤖 Creating specs: Considerably facilitated."
 tags: ["ai", "design", "strategy", "product-management", "leadership", "newsletter"]
 word_count: 3102
 ---

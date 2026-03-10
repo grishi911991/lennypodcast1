@@ -3,7 +3,6 @@ title: "Kickstarting and scaling a consumer business—Step 6: SCALE: Build your
 subtitle: "How products grow, how your product will grow, and the GTM motions of today’s biggest consumer apps"
 date: "2022-08-16"
 type: "newsletter"
-summary: "An overview of welcome to part six (!!!) of our six-part series on kickstarting and scaling a consumer business, covering How products grow, GTM motions of today’s biggest consumer apps, and 2. SEO."
 tags: ["growth", "startups", "b2c", "design", "strategy", "go-to-market"]
 word_count: 5348
 ---

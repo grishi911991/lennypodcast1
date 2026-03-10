@@ -3,7 +3,6 @@ title: "SEO keywords, career ladders, backlog tools, copywriting, OnlyFans, AMA 
 subtitle: "🤩 Community Wisdom - Issue 12"
 date: "2020-12-04"
 type: "newsletter"
-summary: "An overview of > > The problem is in step 3: which parameter (volume, CPC, difficulty) should we give more importance in T0 since we are justing starting (have a low domain score) and need to convert ASAP, covering 💥 Top threads this week, 🤓 Top reads and listens, and 🎤 AMA with Pete Kazanjy (about sales)."
 tags: ["leadership", "design", "product-management", "career", "b2b", "newsletter"]
 word_count: 4196
 ---

@@ -3,7 +3,6 @@ title: "Announcing the greatest product bundle ever: Get a year free of Granola,
 subtitle: "New perk for paid subscribers of Lenny’s Newsletter"
 date: "2025-02-04"
 type: "newsletter"
-summary: "An overview of i’ve partnered with my favorite product companies to offer annual newsletter subscribers a deal you won’t find anywhere else, covering [See the updates to the deal here](https://www.lennysnewsletter.com/p/an-unbelievable-offer-now-get-one), (You can safely ignore everything below), and Important deal det"
 tags: ["newsletter", "engineering", "leadership", "pricing", "ai", "b2c"]
 word_count: 498
 ---

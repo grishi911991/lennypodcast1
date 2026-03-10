@@ -3,7 +3,6 @@ title: "How to find and win your first 10 B2B customers"
 subtitle: "Part four of my seven-part series on kickstarting and scaling a B2B business"
 date: "2023-09-05"
 type: "newsletter"
-summary: "An overview of welcome to part four of our series on how to kickstart and scale a B2B business:, covering My biggest takeaways from this step, 2. Go outbound, but be strategic about it, and 3. Tap your investors’ networks."
 tags: ["startups", "design", "b2b", "newsletter", "leadership", "growth"]
 word_count: 6597
 ---

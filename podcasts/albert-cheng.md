@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=2BKmNmnEj9w"
 video_id: "2BKmNmnEj9w"
 description: "Jira Product Discovery —Confidence to build the right thing"
-summary: "A practical guide to finding hidden growth opportunities in your product, covering growth systems, measurement and analysis, and product design."
 tags: ["growth", "analytics", "design", "b2c", "leadership", "product-management"]
 word_count: 17085
 ---

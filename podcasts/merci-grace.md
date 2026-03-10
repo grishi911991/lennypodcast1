@@ -5,7 +5,6 @@ type: "podcast"
 guest: "Merci Grace"
 channel: "Lenny's Podcast"
 description: "Merci Grace has been a founder, an investor (at Lightspeed Ventures), head of product and growth (at Slack), and is now a founder again (Panobi). She’s also one of the co-founders of Women in Product, and Fast Company named her one of the Most Creative People in 2017."
-summary: "A deep dive into Merci Grace (ex-Head of Growth at Slack) on PLG, interviewing, storytelling, building a diverse team, hiring salespeople, building a growth team, and much more, covering startup building, product design, and team leadership."
 tags: ["startups", "design", "leadership", "b2c", "growth", "strategy"]
 word_count: 10566
 ---

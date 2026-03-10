@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=hEzpiDuYFoE"
 video_id: "hEzpiDuYFoE"
 description: "Ronny Kohavi , PhD, is a consultant, teacher, and leading expert on the art and science of A/B testing. Previously, Ronny was Vice President and Technical Fellow at Airbnb, Technical Fellow and corporate VP at Microsoft (where he led the Experimentation Platform team), and Director of Data Mining and Personalization at Amazon. He was also honored with a lifetime achievement award by the Experimentation Culture Awards in September 2020 and teaches a popular course on experimentation on Maven. In"
-summary: "A guide to A/B testing, covering measurement and analysis, pricing decisions, and product design."
 tags: ["analytics", "pricing", "design", "leadership", "go-to-market", "engineering"]
 word_count: 14338
 ---

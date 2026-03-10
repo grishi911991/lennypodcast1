@@ -3,7 +3,6 @@ title: "Mission → Vision → Strategy → Goals → Roadmap → Task"
 subtitle: "As taught to us by Oceans Eleven"
 date: "2022-10-18"
 type: "newsletter"
-summary: "An overview of > ## Q: How do strategy, vision, mission, goals, and roadmap all work together, covering Where should you start?, Vision: Great wealth (and get back with Tess), and Goal: Walk out with $150,000,000."
 tags: ["strategy", "newsletter", "product-management", "design", "leadership", "go-to-market"]
 word_count: 1424
 ---

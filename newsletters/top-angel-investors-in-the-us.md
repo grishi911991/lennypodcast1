@@ -3,7 +3,6 @@ title: "Top angel investors in the U.S."
 subtitle: "Inspiration for who to raise from when you’re raising your early rounds"
 date: "2024-12-24"
 type: "newsletter"
-summary: "An overview of below, you’ll find a list of the top angel investors, and a few of my takeaways from this data, covering 2. [Gokul Rajaram](https://gokulrajaram.com/) 🥈, 3. [Elad Gil](https://eladgil.com/) 🥉, and 4. [Scott Belsky](https://www.scottbelsky.com/) 🏅."
 tags: ["startups", "design", "b2b", "ai", "leadership", "b2c"]
 word_count: 2582
 ---

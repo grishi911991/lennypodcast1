@@ -2,7 +2,6 @@
 title: "When NOT to run an experiment – Issue 54"
 date: "2020-12-01"
 type: "newsletter"
-summary: "An overview of > ## Q: Should I always run an experiment when I make a change to my product, covering Why run an experiment at all?, What are the downsides of running an experiment?, and When should you NOT run an experiment?."
 tags: ["analytics", "design", "growth", "leadership", "newsletter", "engineering"]
 word_count: 1637
 ---

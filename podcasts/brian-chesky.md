@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=R5_ypwiRIyo"
 video_id: "R5_ypwiRIyo"
 description: "Great Question —Empower everyone to run great research"
-summary: "A deep dive into Brian Chesky's secret mentor who died 9 times, started the Burning Man board, and built the world's first midlife wisdom school, covering product design, strategic decision-making, and product strategy and execution."
 tags: ["design", "strategy", "product-management", "leadership", "startups", "engineering"]
 word_count: 13702
 ---

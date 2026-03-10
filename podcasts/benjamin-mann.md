@@ -3,7 +3,6 @@ title: "Benjamin Mann"
 type: "podcast"
 guest: "Benjamin Mann"
 channel: "Lenny's Podcast"
-summary: "A deep dive into ultimately, people think about this as probably going to hit a wall because if the model isn't good enough to see its own mistakes, then how could it improve, covering AI product work, product design, and engineering tradeoffs."
 tags: ["ai", "design", "engineering", "leadership", "strategy", "newsletter"]
 word_count: 13064
 ---

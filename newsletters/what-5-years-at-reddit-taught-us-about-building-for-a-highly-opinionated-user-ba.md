@@ -3,7 +3,6 @@ title: "What 5 years at Reddit taught us about building for a highly opinionated
 subtitle: "A framework, from the front lines of Reddit, for turning a sometimes combative relationship with users into a strong, productive partnership"
 date: "2023-06-27"
 type: "newsletter"
-summary: "An overview of we both spent more than five years at Reddit, and through blood, sweat, and tears, we developed a framework that helped turn a sometimes combative relationship with users into a strong, productive partnership most of the time, covering 1. Identify and measure your Trust Vault, 1. Assemble a representativ"
 tags: ["leadership", "design", "b2c", "go-to-market", "newsletter", "product-management"]
 word_count: 4519
 ---

@@ -3,7 +3,6 @@ title: "A guide for finding product-market fit in B2B"
 subtitle: "Part five of my seven-part series on kickstarting and scaling a B2B business"
 date: "2023-09-12"
 type: "newsletter"
-summary: "An overview of if you’ve come here looking for a step-by-step guaranteed guide to finding product-market fit, you’re going to be disappointed, covering Step 5: Keep growing consistently, 📚 Further study, and 📣 Join Lenny’s Talent Collective 📣."
 tags: ["startups", "strategy", "design", "b2b", "newsletter", "leadership"]
 word_count: 8028
 ---

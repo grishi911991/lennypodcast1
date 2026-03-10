@@ -3,7 +3,6 @@ title: "How to know if you're doing a good job as a product manager"
 subtitle: "The three things you need to get right"
 date: "2021-06-29"
 type: "newsletter"
-summary: "An overview of although I’ve written about the 10 jobs of a product manager and the 14 habits of highly effective product managers, those are a lot of things to keep in your head day to day, covering 1. Is your team delivering business impact?, 3. Do stakeholders regard you highly?, and 📚 Further study."
 tags: ["leadership", "product-management", "newsletter", "design", "career", "organization"]
 word_count: 1373
 ---

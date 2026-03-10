@@ -3,7 +3,6 @@ title: "Interview Q Compilation"
 type: "podcast"
 guest: "Interview Q Compilation"
 channel: "Lenny's Podcast"
-summary: "A deep dive into because I think humble people will always say \"luck\" in some way, and I always kind of want to know, how self-aware are you, basically, and how curious are you, covering career development, measurement and analysis, and product design."
 tags: ["career", "analytics", "design", "growth", "leadership", "podcast"]
 word_count: 3806
 ---

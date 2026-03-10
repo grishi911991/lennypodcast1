@@ -3,7 +3,6 @@ title: "The art of the pivot, part 1: The definitive list of successful pivots"
 subtitle: "Details behind 30+ pivots, including how they knew it was time to pivot, how long it took them to pivot, and much more"
 date: "2024-05-07"
 type: "newsletter"
-summary: "An overview of for part one (this post), I’ve spent the past few weeks combing through my podcast episodes, newsletters, and online interviews to put together the most definitive and detailed breakdown of startup pivots you’ll find anywhere, covering → [Check out the full document here](https://docs.google.com/spreadsh"
 tags: ["newsletter", "startups", "b2b", "career", "design", "leadership"]
 word_count: 667
 ---

@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=V7tnbx-6Ayc"
 video_id: "V7tnbx-6Ayc"
 description: "Kim Scott is the author of Radical Candor , currently the #1 most recommended book on this podcast. The book has sold over 1 million copies and has been translated into 23 languages. Before writing, Kim was a CEO coach at Dropbox, Qualtrics, Twitter, and other tech companies. She was also a member of the faculty at Apple University and before that led AdSense, YouTube, and DoubleClick teams at Google. This spring she’ll be launching Radical Respect , which she considers to be a prequel to Radica"
-summary: "A deep dive into From theory to practice with author Kim Scott, covering team leadership, product design, and startup building."
 tags: ["leadership", "design", "startups", "career", "podcast", "ai"]
 word_count: 16136
 ---

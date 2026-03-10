@@ -3,7 +3,6 @@ title: "A free year of Devin: the world’s most advanced autonomous AI software
 subtitle: "Insider subscribers now get $1,350/year of Devin, on top of 15 additional premium products. All the advice, community, and tools you need to build and grow a world-class product (and career)."
 date: "2025-10-07"
 type: "newsletter"
-summary: "An overview of the team behind Devin has never offered a deal like this before, covering What is Devin, Why I love Devin, and How you might use Devin."
 tags: ["newsletter", "design", "ai", "engineering", "leadership", "b2b"]
 word_count: 1079
 ---

@@ -2,7 +2,6 @@
 title: "Increasing team velocity"
 date: "2021-01-12"
 type: "newsletter"
-summary: "An overview of below, you’ll find twelve concrete ways to increase your team’s velocity, including dozens of examples from founders and product leaders, covering Ways increase your team’s velocity, 1. 🔎 Narrow your team’s focus, and 2. 🛡 Protect deep work time."
 tags: ["leadership", "design", "engineering", "newsletter", "organization", "growth"]
 word_count: 986
 ---

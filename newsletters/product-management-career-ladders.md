@@ -3,7 +3,6 @@ title: "Product management career ladders"
 subtitle: "Examples, templates, titles, and attributes from 20+ companies, including Facebook, Google, DoorDash, Airbnb, Instacart, Lyft, Uber, and many more"
 date: "2022-05-24"
 type: "newsletter"
-summary: "An overview of leveling frameworks, career tracks, competencies, etc.) have long been secretive and mysterious, covering Takeaways from reviewing these career ladders, 📚 Further study, and 📣 Join Lenny’s Talent Collective 📣."
 tags: ["leadership", "product-management", "career", "newsletter", "strategy", "design"]
 word_count: 848
 ---

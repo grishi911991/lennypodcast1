@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=CtB0O0M7YS0"
 video_id: "CtB0O0M7YS0"
 description: "(08:59) Compensation with a subscription-based newsletter vs. his salaried position at Uber"
-summary: "A deep dive into Leaving big tech to build the #1 technology newsletter, covering practical product lessons, product design, and team leadership."
 tags: ["newsletter", "design", "leadership", "startups", "career", "growth"]
 word_count: 14806
 ---

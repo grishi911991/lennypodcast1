@@ -2,7 +2,6 @@
 title: "One team, one roadmap - Issue 30"
 date: "2020-06-16"
 type: "newsletter"
-summary: "An overview of to zoom out, what's even the point of a roadmap doc, covering Inspiration for the week ahead 🧠, team leadership, and product strategy and execution."
 tags: ["leadership", "product-management", "design", "newsletter", "organization", "growth"]
 word_count: 760
 ---

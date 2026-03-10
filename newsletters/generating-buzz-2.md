@@ -3,7 +3,6 @@ title: "Generating buzz"
 subtitle: "This is a peek at this week’s 🔒 subscriber-only 🔒 post."
 date: "2020-12-08"
 type: "newsletter"
-summary: "An overview of below, you’ll find the ten most common strategies for launchingsomething worth remarking about (including 49 real-life examples), covering 1. Release a remarkable video, 2. Create a remarkable product demo, and 3. Offer a remarkable value prop."
 tags: ["go-to-market", "b2b", "design", "leadership", "startups", "b2c"]
 word_count: 902
 ---

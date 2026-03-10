@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=xOTO98MXG9o"
 video_id: "xOTO98MXG9o"
 description: "Kevin Yien leads product for merchant experiences at Stripe. Before that, he meandered his way from being a technical designer to a product manager, built the restaurants business and ecosystem team at Square, and most recently was head of product and design at Mutiny. He also makes ice cream and teaches for fun. In our conversation, we discuss:"
-summary: "A deep dive into Automating user insights, unselling job candidates, logging every decision, more, covering product design, product strategy and execution, and team leadership."
 tags: ["design", "product-management", "leadership", "b2b", "career", "organization"]
 word_count: 17128
 ---

@@ -3,7 +3,6 @@ title: "How close is AI to replacing product managers?"
 subtitle: "Closer than you think"
 date: "2024-07-09"
 type: "newsletter"
-summary: "An overview of general management, functional, and hybrid models: Which org design works best for top companies, covering Sourcing hard tasks, Our method for testing AI performance, and Finding training and evaluation data."
 tags: ["ai", "strategy", "product-management", "newsletter", "design", "career"]
 word_count: 6840
 ---

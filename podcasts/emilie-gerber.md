@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=jW9GzaaRPxk"
 video_id: "jW9GzaaRPxk"
 description: "Emilie Gerber is the founder and CEO of Six Eastern , a top PR agency that’s worked with over 100 tech companies, from stealth startups to publicly traded companies. Before starting her own firm, she worked at Uber, where she led PR for the business development team and B2B programs. Prior to that, she worked at Box on product communications, with a focus on product launches and partnership announcements. In our conversation, we discuss:"
-summary: "A guide to PR, covering B2B products, product design, and growth systems."
 tags: ["b2b", "design", "growth", "startups", "strategy", "b2c"]
 word_count: 18501
 ---

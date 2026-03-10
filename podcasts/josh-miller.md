@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=AZpo5785v8A"
 video_id: "AZpo5785v8A"
 description: "Josh Miller is the CEO and co-founder of The Browser Company, where he helped build Arc, my go-to web browser. In today’s episode, we get an inside look at the unique structure and values of The Browser Company and how their company culture has helped them land some of the best talent in tech. Josh shares ways that his company embraces experimentation, including their “optimizing for feelings” approach to building, and explains why extreme transparency is at the forefront of everything they do."
-summary: "A deep dive into An inside look at how The Browser Company builds product, covering growth systems, product design, and measurement and analysis."
 tags: ["growth", "design", "analytics", "leadership", "career", "product-management"]
 word_count: 15885
 ---

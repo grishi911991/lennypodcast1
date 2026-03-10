@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=4uWKEG0s9Kc"
 video_id: "4uWKEG0s9Kc"
 description: "Goals, ambitions, visions, missions, values—none of these things are a strategy. Strategies are fundamentally about what you’ll do in response to a challenge. Richard says you should replace the term strategy altogether and just call it an “action agenda.”"
-summary: "A deep dive into Good Strategy, Bad Strategy, covering strategic decision-making, product design, and growth systems."
 tags: ["strategy", "design", "growth", "newsletter", "ai", "engineering"]
 word_count: 14960
 ---

@@ -3,7 +3,6 @@ title: "A year free of PostHog ($16,500 value): The all-in-one analytics, experi
 subtitle: "A deal you won’t find anywhere else—bringing the total value of the Product Pass to over $25,000"
 date: "2025-12-02"
 type: "newsletter"
-summary: "An overview of this Giving Tuesday, I’m partnering again with GiveDirectly and over two dozen other Substack writers to send cash to every family across three villages in rural Rwanda, covering practical product lessons, product design, and measurement and analysis."
 tags: ["newsletter", "design", "analytics", "startups", "b2b", "career"]
 word_count: 845
 ---

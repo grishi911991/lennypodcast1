@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=kOnsqqVbIeY"
 video_id: "kOnsqqVbIeY"
 description: "Robby Stein is VP of Product at Google, where he oversees the core products of Google Search—including the new AI Overviews, AI Mode, search ranking, Google Lens, and more. Previously, he led consumer products at Instagram, where he and his teams built Stories, Reels, Close Friends, and other key features now used by billions."
-summary: "A deep dive into The rise of AI Mode, strategy behind AI Overviews, and their vision for AI-powered search, covering AI product work, product design, and growth systems."
 tags: ["ai", "design", "growth", "b2c", "go-to-market", "strategy"]
 word_count: 17522
 ---

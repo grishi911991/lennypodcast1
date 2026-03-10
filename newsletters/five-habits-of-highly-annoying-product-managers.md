@@ -3,7 +3,6 @@ title: "Five habits of highly annoying product managers"
 subtitle: "How to not be an annoying PM"
 date: "2021-08-10"
 type: "newsletter"
-summary: "An overview of to help you avoid becoming an annoying PM, below I’ll cover the five most annoying PMs habits, and how to avoid them:, covering Five habits of highly annoying PMs, 2. Prioritizing impulsively, and 3. Expecting everything to be quick."
 tags: ["leadership", "design", "product-management", "newsletter", "career", "engineering"]
 word_count: 1614
 ---

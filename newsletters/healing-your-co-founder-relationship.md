@@ -3,7 +3,6 @@ title: "Healing your co-founder relationship"
 subtitle: "By special guest contributor Carole Robin, co-creator of Stanford's “Touchy Feely” GSB course"
 date: "2021-05-18"
 type: "newsletter"
-summary: "An overview of 14 habits of highly effective Product Managers 2, covering When Co-Founder Relationships Go Sideways, Start by looking inward, and Explore the root causes of tension."
 tags: ["leadership", "product-management", "newsletter", "startups", "design", "growth"]
 word_count: 2617
 ---

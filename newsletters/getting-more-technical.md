@@ -2,7 +2,6 @@
 title: "Getting more technical"
 date: "2021-09-21"
 type: "newsletter"
-summary: "An overview of how can I level up my tech skills to become a more effective PM, covering 1. Learn the basics, 2. Ask questions, and 3. Build something yourself."
 tags: ["engineering", "product-management", "leadership", "design", "newsletter", "growth"]
 word_count: 1273
 ---

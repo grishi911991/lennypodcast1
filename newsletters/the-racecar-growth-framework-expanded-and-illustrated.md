@@ -3,7 +3,6 @@ title: "The Racecar Growth Framework—expanded and illustrated"
 subtitle: "The culmination of all my GTM and growth research in one image"
 date: "2022-10-11"
 type: "newsletter"
-summary: "An overview of > ## Q: Can you go one level deeper on the Racecar Growth Framework—how do I actually use it in practice, covering 1. The Growth Engine, 2. Kickstarts, and 3. Turbo boosts."
 tags: ["growth", "newsletter", "b2b", "strategy", "b2c", "go-to-market"]
 word_count: 1859
 ---

@@ -2,7 +2,6 @@
 title: "Managing up"
 date: "2020-11-03"
 type: "newsletter"
-summary: "An overview of below are five tactics I’ve found to be most effective in managing up:, covering 1. 📢 Over-communicate, 2. 🤐 Set realistic expectations, and 3. 🔭 Be proactive."
 tags: ["leadership", "design", "engineering", "growth", "newsletter", "strategy"]
 word_count: 849
 ---

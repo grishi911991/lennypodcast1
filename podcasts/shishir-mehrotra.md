@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=7uSuMIJhONA"
 video_id: "7uSuMIJhONA"
 description: "[4:13] Shishir’s background at Google and current role at Coda"
-summary: "A deep dive into The rituals of great teams, covering product design, team leadership, and growth systems."
 tags: ["design", "leadership", "growth", "startups", "career", "podcast"]
 word_count: 19129
 ---

@@ -3,7 +3,6 @@ title: "How Snowflake builds product"
 subtitle: "An interview with Jeff Hollan, Director of Product for Snowflake’s Developer Platform and Ecosystem"
 date: "2023-07-11"
 type: "newsletter"
-summary: "An overview of how far out do you plan in detail, and how has that evolved over the years, covering 2. Do you use OKRs in some form?, 3. How do your product/design review meetings work?, and team leadership."
 tags: ["leadership", "design", "engineering", "organization", "strategy", "newsletter"]
 word_count: 3782
 ---

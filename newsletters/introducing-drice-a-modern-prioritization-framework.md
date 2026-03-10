@@ -3,7 +3,6 @@ title: "Introducing DRICE: a modern prioritization framework"
 subtitle: "Boost your experiment win rate and help your team drive more impact"
 date: "2023-11-07"
 type: "newsletter"
-summary: "An overview of below, Darius Contractor and Alexey Komissarouk share a brand-new framework that will make you significantly better at prioritizing, covering Part 1: RICE, Example: “Checkout with PayPal” vs. “free-trial promo codes”, and Sizing heuristics."
 tags: ["leadership", "engineering", "design", "product-management", "growth", "pricing"]
 word_count: 3063
 ---

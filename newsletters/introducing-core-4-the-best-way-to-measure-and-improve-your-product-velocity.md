@@ -3,7 +3,6 @@ title: "Introducing Core 4: The best way to measure and improve your product vel
 subtitle: "A unified developer productivity framework from the creators of DORA, SPACE, and DevEx"
 date: "2025-01-14"
 type: "newsletter"
-summary: "An overview of so I’ve been on the hunt for a framework that actually helps you measure and increase your velocity, covering How to measure product velocity, How to measure your Core 4 baseline today, and Calculating your Core 4 metrics."
 tags: ["engineering", "analytics", "leadership", "design", "newsletter", "career"]
 word_count: 3699
 ---

@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=5Z0RCxDZdrE"
 video_id: "5Z0RCxDZdrE"
 description: "Brex —The banking solution for startups Productboard —Make products that matter Coda —The all-in-one collaborative workspace"
-summary: "A deep dive into Building a magical AI code editor used by over 1 million developers in four months: The untold story of Windsurf, covering engineering tradeoffs, product design, and AI product work."
 tags: ["engineering", "design", "ai", "startups", "b2b", "pricing"]
 word_count: 15852
 ---

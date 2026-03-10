@@ -5,7 +5,6 @@ type: "podcast"
 guest: "Brandon Chu"
 channel: "Lenny's Podcast"
 description: "Brandon Chu is VP of Product at Shopify, where he leads the app platform ecosystem, new initiatives group, and M&A investments. Brandon helped scale Shopify’s PM team from five to hundreds, and worked his way up from an IC Senior PM. Prior to Shopify, he was a Director of PM at FreshBooks and, before that, a founder. Brandon might be best known for his writing on the art and science of product management as part of a collection on Medium he calls “The Black Box of Product Management.”"
-summary: "A deep dive into building product at Shopify, how writing changed the trajectory of his career, the habits that make you a great PM, pros and cons of being a platform PM, how Shopify got through Covid, covering team leadership, product design, and product strategy and execution."
 tags: ["leadership", "design", "product-management", "engineering", "startups", "career"]
 word_count: 10075
 ---

@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=aNJDZ_RzTVk"
 video_id: "aNJDZ_RzTVk"
 description: "Geoff Charles is VP of Product at Ramp—the fastest-growing SaaS startup of all time, Fast Company ’s #1 Most Innovative Company in North America, and a company I believe we should all study for how they operate, execute, and hire. At Ramp, Geoff has led the product team from the early days, including the development and release of 60+ products and features in the past year alone. He has been building financial services for over a decade, and his interview in Lenny’s Newsletter quickly became one"
-summary: "A deep dive into How Ramp became the fastest-growing SaaS startup of all time, covering team leadership, product design, and strategic decision-making."
 tags: ["leadership", "design", "strategy", "b2b", "newsletter", "pricing"]
 word_count: 13692
 ---

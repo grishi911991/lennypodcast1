@@ -2,7 +2,6 @@
 title: "Communicating bad news - Issue 26"
 date: "2020-05-19"
 type: "newsletter"
-summary: "An overview of what would you want to know ifyouwere in charge, covering team leadership, measurement and analysis, and practical product lessons."
 tags: ["leadership", "analytics", "newsletter", "design", "go-to-market", "product-management"]
 word_count: 295
 ---

@@ -3,7 +3,6 @@ title: "Ethan Smith: The power of internal linking for SEO"
 subtitle: "SEO expert Ethan Smith shares actionable tips for using internal linking to improve your website's search rankings and drive traffic to your business."
 date: "2024-08-06"
 type: "newsletter"
-summary: "An overview of articles, guides, and other content generated manually (written by a person) instead of automatically, covering What’s internal linking?, The different types of internal links, and The power of internal linking in SEO."
 tags: ["design", "growth", "ai", "strategy", "engineering", "b2b"]
 word_count: 1408
 ---

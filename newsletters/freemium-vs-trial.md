@@ -3,7 +3,6 @@ title: "Freemium vs. trial"
 subtitle: "Going freemium, adding a trial, business model disruption, and more"
 date: "2022-03-08"
 type: "newsletter"
-summary: "An overview of and how do I decide between offering a free trial or having a freemium product, covering Two ways to use free to your advantage, When to go trial vs. freemium, and What to make free in your freemium product."
 tags: ["pricing", "design", "leadership", "b2b", "growth", "strategy"]
 word_count: 1944
 ---

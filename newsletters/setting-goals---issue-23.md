@@ -2,7 +2,6 @@
 title: "Setting goals - Issue 23"
 date: "2020-04-29"
 type: "newsletter"
-summary: "An overview of below, I share a framework that I’ve used to set goals and institute them across an organization, covering Why set goals?, How to set goals, and strategic decision-making."
 tags: ["strategy", "leadership", "design", "newsletter", "engineering", "organization"]
 word_count: 555
 ---

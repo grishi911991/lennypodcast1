@@ -3,7 +3,6 @@ title: "How to be prepared for layoffs"
 subtitle: "What you can do today to avoid getting caught off guard in case layoffs come for you"
 date: "2023-02-21"
 type: "newsletter"
-summary: "An overview of what can I be doing to prepare in case I get laid off, covering 1. Save your accomplishments, 2. Build (and freshen up) your network, and 3. Update your resume."
 tags: ["career", "design", "newsletter", "b2b", "b2c", "growth"]
 word_count: 1457
 ---

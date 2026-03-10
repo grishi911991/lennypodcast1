@@ -3,7 +3,6 @@ title: "The ultimate guide to willingness-to-pay"
 subtitle: "How to effectively run your own WTP study, with templates, guides, examples, and more"
 date: "2024-02-13"
 type: "newsletter"
-summary: "An overview of below, based on her work and the latest research, Kristen shares the most in-depth and actionable guide I’ve come across on how to execute a pricing study (spoiler alert: there is way more than Van Westendorp), covering Willingness-to-pay methods: The rundown, 1. The Van Westendorp, and 2. The Becker-DeG"
 tags: ["pricing", "design", "newsletter", "leadership", "growth", "strategy"]
 word_count: 5358
 ---

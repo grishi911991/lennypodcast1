@@ -3,7 +3,6 @@ title: "Scaling your B2B growth engine"
 subtitle: "Part seven of my seven-part series on kickstarting and scaling a B2B business"
 date: "2023-10-24"
 type: "newsletter"
-summary: "An overview of - GTM motions of 30 B2B SaaS companies - Picking a wedge - Differentiating - Positioning - The Racecar Framework - What is good retention - What is a good activation rate - What is a good payback period - On sales, covering Typical times to get to $1M ARR, How B2B startups grow as they scale, and 1. Orga"
 tags: ["b2b", "growth", "newsletter", "startups", "design", "pricing"]
 word_count: 7243
 ---

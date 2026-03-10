@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=D4PDb_C8Dww"
 video_id: "D4PDb_C8Dww"
 description: "Jessica Lachs is the global head of analytics and data science at DoorDash, where she’s built one of the largest and most respected data organizations in tech. In her more than 10 years at DoorDash, she has served as the first general manager, responsible for launching new markets; the head of business ops and analytics; and the VP of analytics and data science. Previously, Jessica founded GiftSimple, a social gifting startup, and started her career at Lehman Brothers as an investment banking an"
-summary: "A deep dive into Building a world-class data org, covering team leadership, measurement and analysis, and product design."
 tags: ["leadership", "analytics", "design", "strategy", "growth", "b2b"]
 word_count: 13650
 ---

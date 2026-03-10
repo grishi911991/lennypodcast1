@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=WFLH8Af2f30"
 video_id: "WFLH8Af2f30"
 description: "The difference between “small s” and “big S” strategy"
-summary: "A guide to product strategy, covering strategic decision-making, product design, and team leadership."
 tags: ["strategy", "design", "leadership", "product-management", "b2c", "organization"]
 word_count: 19014
 ---

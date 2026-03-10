@@ -3,7 +3,6 @@ title: "Five proven prompt engineering techniques (and a few more-advanced tacti
 subtitle: "How to get exactly what you want when working with AI"
 date: "2024-10-29"
 type: "newsletter"
-summary: "An overview of but most of the time when I try using ChatGPT/Claude/Gemini, I get very meh results, covering My five favorite prompt engineering tactics, Tactic 1: Role-playing, and Tactic 2: Style unbundling."
 tags: ["ai", "engineering", "design", "leadership", "product-management", "career"]
 word_count: 3260
 ---

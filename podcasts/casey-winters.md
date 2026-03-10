@@ -5,7 +5,6 @@ type: "podcast"
 guest: "Casey Winters"
 channel: "Lenny's Podcast"
 description: "[06:18] A look into the most-fulfilling and challenging roles Casey has energized"
-summary: "A practical guide to sell your ideas and rise within your company, covering team leadership, growth systems, and product design."
 tags: ["leadership", "growth", "design", "strategy", "startups", "newsletter"]
 word_count: 10480
 ---

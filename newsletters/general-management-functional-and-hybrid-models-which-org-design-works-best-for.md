@@ -3,7 +3,6 @@ title: "General management, functional, and hybrid models: Which org design work
 subtitle: "How stage, North Star metrics, and talent can impact this critical decision"
 date: "2024-06-25"
 type: "newsletter"
-summary: "An overview of when (and why) do companies generally make this move, and what are some tips for making the transition successful, covering How company stage informs organizational design, How product and business model inform organizational structure, and Organizational structure’s downstream impact on teams and talent"
 tags: ["design", "growth", "leadership", "strategy", "engineering", "analytics"]
 word_count: 2516
 ---

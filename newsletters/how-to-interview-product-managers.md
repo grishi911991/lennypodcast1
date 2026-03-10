@@ -3,7 +3,6 @@ title: "How to interview product managers"
 subtitle: "Interview structure, skills to test, questions to ask, project examples, and more"
 date: "2022-03-22"
 type: "newsletter"
-summary: "An overview of i can understand why so many people are befuddled by interviewing product managers—the role is so endlessly undefined, how can non-PMs possibly know what to interview for, covering How to structure your PM interview process, What skills to interview for, and What interview questions to ask."
 tags: ["career", "leadership", "product-management", "design", "newsletter", "growth"]
 word_count: 4425
 ---

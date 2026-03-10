@@ -3,7 +3,6 @@ title: "Lessons on building a viral consumer app: The story of Saturn"
 subtitle: "How single-player utility, hyper-personalization, doing things unscalably, and thinking long-term helped us bootstrap a brand-new social network"
 date: "2023-12-05"
 type: "newsletter"
-summary: "An overview of below, co-founders Dylan Diamond and Max Baron share their biggest lessons on building a viral social consumer app, including:, covering 5. Play the long game, 👀 Hiring? Or looking for a new job?, and product design."
 tags: ["design", "b2c", "go-to-market", "growth", "startups", "strategy"]
 word_count: 4118
 ---

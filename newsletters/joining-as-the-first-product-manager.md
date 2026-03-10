@@ -3,7 +3,6 @@ title: "Joining as the first product manager"
 subtitle: "And surviving it to tell the tale"
 date: "2020-05-05"
 type: "newsletter"
-summary: "An overview of i've read your past advice on what to focus on as new PM, however do you have any specific advice for someone joining as the first product hire, covering When to hire your first PM, What to expect as a first PM, and How to succeed as the first PM."
 tags: ["product-management", "leadership", "design", "startups", "career", "strategy"]
 word_count: 2332
 ---

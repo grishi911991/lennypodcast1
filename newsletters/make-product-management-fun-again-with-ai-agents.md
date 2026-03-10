@@ -3,7 +3,6 @@ title: "Make product management fun again with AI agents"
 subtitle: "A guide to AI agents for product managers"
 date: "2025-04-29"
 type: "newsletter"
-summary: "An overview of now he’s back with a guide to using AI agents to make PMing fun again, which I predict will be in the top 5 most popular posts of all time, covering What is an AI agent?, Launch your first AI agent right now, and Plan your second AI agent."
 tags: ["ai", "design", "leadership", "product-management", "newsletter", "go-to-market"]
 word_count: 5473
 ---

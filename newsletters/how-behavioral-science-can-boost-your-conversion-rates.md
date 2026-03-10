@@ -3,7 +3,6 @@ title: "How behavioral science can boost your conversion rates"
 subtitle: "Guest post by Kristen Berman, co-founder of Irrational Labs"
 date: "2021-09-17"
 type: "newsletter"
-summary: "An overview of i’ve already read your post on conversion, and it was great, but do you have any other suggestions, covering 4. Get commitments on day one: mental models, 5 actionable behavioral design strategies, and 🔥 Featured job opportunities."
 tags: ["design", "analytics", "leadership", "b2b", "engineering", "growth"]
 word_count: 3008
 ---

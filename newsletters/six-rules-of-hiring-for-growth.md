@@ -3,7 +3,6 @@ title: "Six rules of hiring for growth"
 subtitle: "How to hire and build your growth team—guest post by Elena Verna"
 date: "2021-11-09"
 type: "newsletter"
-summary: "An overview of below, Elena generously shares her six hard-won lessons on growth hiring, covering Rule 1: Growth model before growth, 1. Product-led, and 2. Sales- and success-led."
 tags: ["growth", "leadership", "design", "strategy", "pricing", "b2b"]
 word_count: 3409
 ---

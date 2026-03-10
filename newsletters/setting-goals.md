@@ -2,7 +2,6 @@
 title: "Setting goals"
 date: "2020-04-28"
 type: "newsletter"
-summary: "An overview of below, I share a framework that I’ve used to set goals and institute them across an organization, covering Why set goals?, How to set goals, and 1. Pick the metric."
 tags: ["leadership", "design", "strategy", "growth", "newsletter", "go-to-market"]
 word_count: 1556
 ---

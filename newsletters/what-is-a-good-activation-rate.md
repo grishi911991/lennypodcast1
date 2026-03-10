@@ -3,7 +3,6 @@ title: "What is a good activation rate"
 subtitle: "Benchmarks and advice for increasing your activation rate, based on a survey of 500+ products"
 date: "2022-10-25"
 type: "newsletter"
-summary: "An overview of the Racecar Growth Framework—expanded and illustrated, covering 1. What is activation rate?, 2. What are examples of activation milestones?, and 3. What is a good activation rate?."
 tags: ["growth", "design", "b2b", "newsletter", "strategy", "leadership"]
 word_count: 3065
 ---

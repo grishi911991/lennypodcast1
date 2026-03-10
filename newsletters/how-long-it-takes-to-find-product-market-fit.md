@@ -3,7 +3,6 @@ title: "How long it takes to find Product-Market Fit"
 subtitle: "Stories from Cameo, DoorDash, Uber, Faire, Hipcamp, and more"
 date: "2021-06-01"
 type: "newsletter"
-summary: "An overview of > ## Q: I’m working on a marketplace startup and I’m wondering, how long does it usually take to find Product-Market Fit, covering Caviar: 3 months, Outschool: 6-9 months, and Faire: 9 months."
 tags: ["startups", "strategy", "growth", "leadership", "design", "go-to-market"]
 word_count: 2262
 ---

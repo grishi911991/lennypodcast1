@@ -3,7 +3,6 @@ title: "Virality is a myth (mostly)"
 subtitle: "And why you are probably under-investing in influencers and PR"
 date: "2023-01-03"
 type: "newsletter"
-summary: "An overview of why do some songs, books, movies, and products win, while others don’t, covering 📚 Further study, 📣 Join Lenny’s Talent Collective 📣, and 🔥 Featured job openings."
 tags: ["growth", "design", "strategy", "b2c", "career", "startups"]
 word_count: 3715
 ---

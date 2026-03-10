@@ -3,7 +3,6 @@ title: "How to make an impact in your first 90 days"
 subtitle: "25 quick wins from top leaders at Ramp, Canva, HubSpot, Wiz, Google Gemini, Dropbox, and more"
 date: "2024-04-23"
 type: "newsletter"
-summary: "An overview of i guarantee you’ll find at least one quick win you can implement this week that’ll make a big impression, covering Find friction in the funnel (and fix it), 1. Audit the funnel looking for low-hanging fruit, and 2. Grow a backbone (in your copy)."
 tags: ["design", "growth", "strategy", "pricing", "leadership", "newsletter"]
 word_count: 4200
 ---

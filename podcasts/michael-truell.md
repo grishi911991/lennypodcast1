@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=En5cSXgGvZM"
 video_id: "En5cSXgGvZM"
 description: "Michael Truell is the co-founder and CEO of Anysphere, the company behind Cursor—the fastest-growing AI code editor in the world, reaching $300 million in annual recurring revenue just two years after its launch. In this conversation, Michael shares his vision for the future, lessons learned, and advice for preparing for the fast-approaching AI future."
-summary: "A deep dive into The $300M ARR AI tool that engineers can’t stop using, covering product design, engineering tradeoffs, and AI product work."
 tags: ["design", "engineering", "ai", "strategy", "leadership", "startups"]
 word_count: 13291
 ---

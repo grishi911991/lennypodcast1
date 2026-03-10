@@ -3,7 +3,6 @@ title: "Evaluating a (marketplace) business idea"
 subtitle: "The top seven things to look for when evaluating a marketplace business idea – or any business idea"
 date: "2020-06-23"
 type: "newsletter"
-summary: "An overview of ⚙️ Business model: Can this become a fast growing, efficient business, covering strategic decision-making, startup building, and product design."
 tags: ["strategy", "startups", "design", "growth", "leadership", "pricing"]
 word_count: 2551
 ---

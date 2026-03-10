@@ -2,7 +2,6 @@
 title: "Building a referrals program"
 date: "2020-03-03"
 type: "newsletter"
-summary: "An overview of below, you’ll find the WHAT, WHY, WHO, and HOW of referral programs, along with a bunch of pro tips, covering WHAT is a referral program, WHY build a referral program, and WHO should invest in a referral program:."
 tags: ["design", "growth", "leadership", "strategy", "newsletter", "analytics"]
 word_count: 1360
 ---

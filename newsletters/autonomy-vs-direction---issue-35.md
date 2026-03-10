@@ -2,7 +2,6 @@
 title: "Autonomy vs. direction - Issue 35"
 date: "2020-07-21"
 type: "newsletter"
-summary: "An overview of doing what you believe is right (and thus, in your eyes, increasing the odds of success), covering 1. Align on the facts 🔬, 4. Use the 90/10 rule 👌, and 5. Always have a point-of-view 🤔."
 tags: ["leadership", "design", "newsletter", "b2b", "engineering", "career"]
 word_count: 2120
 ---

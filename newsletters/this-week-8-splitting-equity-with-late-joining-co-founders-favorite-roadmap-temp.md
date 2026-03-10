@@ -3,7 +3,6 @@ title: "This Week #8: Splitting equity with late-joining co-founders, favorite r
 subtitle: "With special guest contributor Hunter Walk!"
 date: "2019-11-12"
 type: "newsletter"
-summary: "An overview of issuing him preferred instead of vested common stock for his work/contributions), covering Inspirations for the week ahead, team leadership, and product design."
 tags: ["leadership", "design", "startups", "engineering", "newsletter", "product-management"]
 word_count: 2033
 ---

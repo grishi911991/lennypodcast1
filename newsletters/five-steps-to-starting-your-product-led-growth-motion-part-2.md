@@ -3,7 +3,6 @@ title: "Five steps to starting your product-led growth motion, part 2"
 subtitle: "A guide to setting up your PLG infrastructure, tool stack, and team"
 date: "2023-01-17"
 type: "newsletter"
-summary: "An overview of if you’re just joining us, make sure to read part one of this series, where I cover the first three steps of starting your PLG motion:, covering Step 4. Set up the infrastructure, 1. PLG infrastructure, and 2. PLG tool stack."
 tags: ["growth", "leadership", "b2b", "design", "engineering", "analytics"]
 word_count: 2594
 ---

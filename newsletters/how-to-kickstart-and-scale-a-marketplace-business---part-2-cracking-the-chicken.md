@@ -3,7 +3,6 @@ title: "How to Kickstart and Scale a Marketplace Business – Part 2: Cracking t
 subtitle: "Rare insights from 17 of today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more"
 date: "2019-11-22"
 type: "newsletter"
-summary: "An overview of > “When we were starting out, we looked at the biggest marketplace companies – eBay, Craigslist, Amazon, covering strategic decision-making, product design, and practical product lessons."
 tags: ["strategy", "design", "newsletter", "growth", "b2c", "career"]
 word_count: 1234
 ---

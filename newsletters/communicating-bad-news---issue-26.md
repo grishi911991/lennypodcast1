@@ -2,7 +2,6 @@
 title: "Communicating bad news - Issue 26"
 date: "2020-05-19"
 type: "newsletter"
-summary: "An overview of ### Five tips for managing communication about a failed project, covering Inspiration for the week ahead 🧠, Enjoying this newsletter?, and team leadership."
 tags: ["leadership", "newsletter", "analytics", "go-to-market", "design", "b2c"]
 word_count: 994
 ---

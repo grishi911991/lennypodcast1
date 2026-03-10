@@ -2,7 +2,6 @@
 title: "Summary: Lessons from working with 600+ YC startups | Gustaf Alströmer (Y Combinator, Airbnb)"
 date: "2024-08-13"
 type: "newsletter"
-summary: "An overview of gustaf Alströmer is a Group Partner at Y Combinator, where he has worked with over 600 startups, covering [What made Airbnb so special? ▶️](https://www.youtube.com/watch?v=ZoKLofsp8u0&t=441s), [Motivations for starting companies ▶️](https://www.youtube.com/watch?v=ZoKLofsp8u0&t=631s), and [Common reasons"
 tags: ["startups", "engineering", "design", "strategy", "leadership", "podcast"]
 word_count: 1734
 ---

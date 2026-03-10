@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Y4PdUItyXUk"
 video_id: "Y4PdUItyXUk"
 description: "John Cutler writes the popular and beloved product newsletter The Beautiful Mess. For many years, he was a Product Evangelist at Amplitude, which led him to meeting and working with a large number of product teams around the world. Through this role, he gained unique insight into how the best product teams operate. In today’s episode, John reflects on leaving his role at Amplitude, and explains the attributes that the top 1% of product teams share. We also go deep into some of his favorite frame"
-summary: "An overview of What differentiates the highest-performing product teams, covering team leadership, strategic decision-making, and growth systems."
 tags: ["leadership", "strategy", "growth", "podcast", "career", "design"]
 word_count: 20074
 ---

@@ -3,7 +3,6 @@ title: "Preparing for a PM interview"
 subtitle: "My favorite resources for getting ready for product interviews"
 date: "2022-04-19"
 type: "newsletter"
-summary: "An overview of disclaimer: This guide will help you prepare for an interview, but it won’t help you do the actual job, covering 1. Research, 2. Practice, and 3. Study."
 tags: ["career", "product-management", "leadership", "strategy", "newsletter", "design"]
 word_count: 1240
 ---

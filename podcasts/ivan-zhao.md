@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=IIPKMixTMfE"
 video_id: "IIPKMixTMfE"
 description: "Ivan Zhao is the co-founder and CEO of Notion. Ivan shares the untold story of Notion, from nearly running out of database space during Covid to finding product-market fit after several “lost years,” and the hard-won lessons along the way."
-summary: "A deep dive into Notion’s lost years, its near collapse during Covid, staying small to move fast, the joy and suffering of building horizontal, more, covering product design, engineering tradeoffs, and strategic decision-making."
 tags: ["design", "engineering", "strategy", "startups", "leadership", "b2b"]
 word_count: 12485
 ---

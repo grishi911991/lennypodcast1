@@ -2,7 +2,6 @@
 title: "Leading your company through a pandemic - Issue 20"
 date: "2020-03-31"
 type: "newsletter"
-summary: "An overview of to that point, below you’ll find advice from folks at Reforge, Harvard Business Review, Sequoia, Dan Hockenmaier, Elena Vern, Patrick Campbell, Cyan Banister, and a bunch of other smart people, covering 2. Preserve optionality through scenario planning, 3. Create an incident response team, and 4. Make su"
 tags: ["design", "growth", "strategy", "go-to-market", "b2c", "leadership"]
 word_count: 3285
 ---

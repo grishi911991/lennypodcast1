@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=iT7kq-R3Gjc"
 video_id: "iT7kq-R3Gjc"
 description: "Watch on YouTube • Watch on Spotify • Listen on Apple"
-summary: "A guide to AEO: How to get ChatGPT to recommend your product, covering AI product work, product design, and practical product lessons."
 tags: ["ai", "design", "newsletter", "go-to-market", "podcast", "startups"]
 word_count: 14213
 ---

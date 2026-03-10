@@ -3,7 +3,6 @@ title: "The definitive guide to mastering analytical thinking interviews"
 subtitle: "A step-by-step playbook to help you ace your PM interviews"
 date: "2025-07-01"
 type: "newsletter"
-summary: "An overview of in my ongoing efforts to help you land your dream job, I’m excited to bring you this truly epic guide by Ben Erez, covering Understand the analytical thinking interview, Step 1: Assumptions and game plan, and Step 2: Product rationale."
 tags: ["career", "strategy", "design", "analytics", "b2c", "newsletter"]
 word_count: 4937
 ---

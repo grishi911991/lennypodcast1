@@ -3,7 +3,6 @@ title: "Taking the week off"
 subtitle: "Back next week!"
 date: "2023-04-04"
 type: "newsletter"
-summary: "A deep dive into Taking the week off, covering practical product lessons, product design, and posts."
 tags: ["newsletter", "design"]
 word_count: 177
 ---

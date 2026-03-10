@@ -2,7 +2,6 @@
 title: "Should I become a product manager"
 date: "2021-01-19"
 type: "newsletter"
-summary: "An overview of at one point our head of product pulled me aside and said: “Do you want to be a product manager, covering 1. Shaping the product, 2. Shipping the product, and 3. Synchronizing the people."
 tags: ["leadership", "product-management", "design", "engineering", "strategy", "career"]
 word_count: 1404
 ---

@@ -3,7 +3,6 @@ title: "Counterintuitive advice for building AI products"
 subtitle: "Lessons from 20+ top product builders, including Scott Belsky, Elad Gil, Rahul Vohra, and Sarah Guo"
 date: "2024-07-02"
 type: "newsletter"
-summary: "An overview of but most of the advice out there is full of big, lofty ideas and light on tactics rooted in actual experience that you can implement today, covering 5. Be intentional about your initial wedge workflow, 9. Also anticipate the base model constantly improving, and 10. Watch out for scalability bottlenecks."
 tags: ["design", "ai", "startups", "growth", "newsletter", "analytics"]
 word_count: 3429
 ---

@@ -3,7 +3,6 @@ title: "When they hired their first PM"
 subtitle: "Lessons, timelines, and stories from Pinterest, Looker, Instagram, Segment, Snap, Notion, and 25+ other top companies"
 date: "2023-11-14"
 type: "newsletter"
-summary: "An overview of > ## Q: When do companies typically hire their first product manager, covering 📚 Further study, 🙄 Hiring? Or looking for a new job?, and product strategy and execution."
 tags: ["product-management", "startups", "leadership", "design", "strategy", "career"]
 word_count: 3576
 ---

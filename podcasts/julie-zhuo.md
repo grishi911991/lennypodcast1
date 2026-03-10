@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=YLsxHa1dhSw"
 video_id: "YLsxHa1dhSw"
 description: "Julie Zhuo is the co-founder of Sundial, a company that helps builders make meaningful use of data to fulfill their mission. With over 400K followers across social media, she is one of the most influential leaders in product design, and product thinking broadly."
-summary: "A deep dive into accelerating your career, impostor syndrome, writing, building product sense, using intuition vs. data, hiring designers, and moving into management, covering product design, career development, and team leadership."
 tags: ["design", "career", "leadership", "startups", "engineering", "strategy"]
 word_count: 14406
 ---

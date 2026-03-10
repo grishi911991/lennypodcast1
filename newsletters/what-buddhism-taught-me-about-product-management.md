@@ -2,7 +2,6 @@
 title: "What Buddhism Taught Me About Product Management"
 date: "2019-06-14"
 type: "newsletter"
-summary: "An overview of the Buddha would have made an excellent product manager 🤩️.He was obsessed with solving people’s problems, he summarized his ideas into handy lists, and he developed simple frameworks for achieving his vision, covering 1. There is suffering 😨, 2. All things are impermanent ❄️, and 3. There is no lasting"
 tags: ["leadership", "design", "product-management", "career", "ai", "growth"]
 word_count: 2097
 ---

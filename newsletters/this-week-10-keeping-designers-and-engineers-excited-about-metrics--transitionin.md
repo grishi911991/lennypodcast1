@@ -3,7 +3,6 @@ title: "This Week #10: Keeping designers and engineers excited about metrics + T
 subtitle: "With guest contributor Lex Roman - Growth Designer, Writer, Speaker"
 date: "2020-01-14"
 type: "newsletter"
-summary: "An overview of any advice for getting everyone aligned around outcomes, covering 1. Define metrics together, 2. Review metrics together, and 3. Prioritize together."
 tags: ["leadership", "design", "analytics", "product-management", "newsletter", "growth"]
 word_count: 2019
 ---

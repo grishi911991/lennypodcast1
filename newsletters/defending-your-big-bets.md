@@ -3,7 +3,6 @@ title: "Defending your big bets"
 subtitle: "Issue 69"
 date: "2021-03-16"
 type: "newsletter"
-summary: "An overview of any advice for maintaining support for a big bet, covering “Keep it small/avoid too much attention until ready.”, “Keep the emphasis on the why all along.”, and 📚 Additional reading."
 tags: ["leadership", "design", "product-management", "career", "newsletter", "engineering"]
 word_count: 1358
 ---

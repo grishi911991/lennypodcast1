@@ -3,7 +3,6 @@ title: "How GiveDirectly increased donations by over $3 million/year through exp
 subtitle: "Wins, misses, and lessons from GiveDirectly’s donation-optimizing journey"
 date: "2024-12-03"
 type: "newsletter"
-summary: "An overview of i’m a huge fan of the work they do, so I’m also kicking off a campaign through GiveDirectly to raise $100,000 to bring a rural village in Kenya out of poverty, covering Homepage design and interactivity matter, How we tried matching donors and recipients—for real, and 2. Any initial increase in retention"
 tags: ["design", "strategy", "analytics", "growth", "leadership", "ai"]
 word_count: 3210
 ---

@@ -3,7 +3,6 @@ title: "What is product management"
 subtitle: "My take on the PM role"
 date: "2021-11-16"
 type: "newsletter"
-summary: "An overview of > ## Q: What exactly is the job of a product manager, covering The job of a product manager, 1. Deliver business impact, and 2. Marshaling the resources of your team."
 tags: ["product-management", "leadership", "newsletter", "career", "strategy", "startups"]
 word_count: 1395
 ---

@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=xvQadImf568"
 video_id: "xvQadImf568"
 description: "Naomi Ionita is a Partner at the venture capital firm, Menlo Ventures. She started her career in engineering in 2002, shifted to product in 2006, and built product growth and monetization teams starting over a decade ago as one of the first PLG leaders in B2B. She was an early mentor at Reforge and her expertise is in building full-stack growth teams and cultures, launching new products, and helping existing products monetize and retain their users. Consider today’s episode a master class on mon"
-summary: "A practical guide to price your product, covering product design, pricing decisions, and growth systems."
 tags: ["design", "pricing", "growth", "startups", "leadership", "b2b"]
 word_count: 10531
 ---

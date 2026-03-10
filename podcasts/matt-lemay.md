@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=ts9ZvlkeWGs"
 video_id: "ts9ZvlkeWGs"
 description: "Enterpret —Transform customer feedback into product growth"
-summary: "A deep dive into The one question that saves product careers, covering team leadership, product design, and product strategy and execution."
 tags: ["leadership", "design", "product-management", "career", "newsletter", "podcast"]
 word_count: 17480
 ---

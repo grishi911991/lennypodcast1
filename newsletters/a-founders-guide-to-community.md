@@ -3,7 +3,6 @@ title: "A founder’s guide to community"
 subtitle: "When to invest in community, how to get started, setting goals, crafting a strategy, hiring, scaling, and much more—guest post by David Spinks"
 date: "2021-11-30"
 type: "newsletter"
-summary: "An overview of below, you’ll find a plug-and-play comprehensive guide to building your product community, covering 1. Should we even be investing in community?, Defining community, and Aligning community to business objectives."
 tags: ["b2c", "design", "growth", "startups", "leadership", "b2b"]
 word_count: 7260
 ---

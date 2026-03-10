@@ -3,7 +3,6 @@ title: "How tech workers really feel about work right now"
 subtitle: "Results from our first-ever large-scale tech worker sentiment survey"
 date: "2025-05-27"
 type: "newsletter"
-summary: "An overview of it’s hard to imagine a more intense time to be working in technology, so Noam and I wanted to capture a rich picture of tech workers’ sentiment—at this moment, and going forward, covering Our biggest takeaways, How we ran the survey and who responded, and Takeaway 4: Managers need help."
 tags: ["leadership", "career", "design", "startups", "growth", "newsletter"]
 word_count: 3727
 ---

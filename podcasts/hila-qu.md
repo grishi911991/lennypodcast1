@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=7l1fIxk7SnA"
 video_id: "7l1fIxk7SnA"
 description: "Hila Qu is an Executive in Residence at Reforge as well as a renowned growth advisor, angel investor, and published author (her book about growth was named one of the top 10 business books of 2018 in China). Previously, she served as the Director of Growth at GitLab, where she implemented and scaled their PLG motion, and VP of Growth at Acorns, scaling them from 1 million to 5 million users. In today’s episode, we discuss: • The importance of having both a product-led and a sales-led motion for"
-summary: "A guide to adding a PLG motion, covering B2B products, growth systems, and team leadership."
 tags: ["b2b", "growth", "leadership", "design", "podcast", "b2c"]
 word_count: 15746
 ---

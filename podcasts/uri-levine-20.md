@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Cj4ORGGEJcA"
 video_id: "Cj4ORGGEJcA"
 description: "Uri Levine is the co-founder of Waze, the world’s largest community-based traffic and navigation app, acquired by Google for over $1 billion. He’s also founded nine other companies, been on the board of 20 companies, and advised more than 50 companies. He’s most recently the author of Fall in Love with the Problem, Not the Solution: A Handbook for Entrepreneurs , hailed by Steve Wozniak as the “Bible for entrepreneurs.” Uri is dedicated to creating impactful startups that solve real-world proble"
-summary: "A deep dive into Lessons from a two-time unicorn builder, 50-time startup advisor, and 20-time company board member, covering startup building, strategic decision-making, and product design."
 tags: ["startups", "strategy", "design", "pricing", "go-to-market", "leadership"]
 word_count: 13787
 ---

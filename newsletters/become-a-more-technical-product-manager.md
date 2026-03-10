@@ -3,7 +3,6 @@ title: "Become a more technical product manager"
 subtitle: "Technical foundations for product managers"
 date: "2024-03-26"
 type: "newsletter"
-summary: "An overview of this quick guide will help get you up to speed and start building your skills with hands-on practice, covering Application architecture and APIs, What is an API?, and Wait, so what exactly is the API?."
 tags: ["engineering", "design", "leadership", "newsletter", "product-management", "ai"]
 word_count: 2918
 ---

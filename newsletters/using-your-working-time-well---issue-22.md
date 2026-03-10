@@ -2,7 +2,6 @@
 title: "Using your working time well - Issue 22"
 date: "2020-04-21"
 type: "newsletter"
-summary: "An overview of what tips do you have for managing your time and workload, covering 4. Prioritize and communicate, 5. Be prepared, and Inspiration for the week ahead 🧠."
 tags: ["leadership", "newsletter", "product-management", "design", "career", "growth"]
 word_count: 1703
 ---

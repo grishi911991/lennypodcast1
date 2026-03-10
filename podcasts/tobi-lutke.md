@@ -3,7 +3,6 @@ title: "Tobi Lutke"
 type: "podcast"
 guest: "Tobi Lutke"
 channel: "Lenny's Podcast"
-summary: "A deep dive into yeah, again, I only lived one life, so I can't Monte Carlo all the decisions I make and just figure out which ones ended up being load baring, right, covering product design, career development, and growth systems."
 tags: ["design", "career", "growth", "leadership", "startups", "analytics"]
 word_count: 16041
 ---

@@ -5,7 +5,6 @@ type: "podcast"
 guest: "Sanchan Saxena"
 channel: "Lenny's Podcast"
 description: "Sanchan Saxena is VP of Product at Coinbase. Before Coinbase, Sanchan was Head of Product and GM at Airbnb, founder and Head of Product of Instagram Shopping, Director of Product Management at Yahoo, and Lead PM at Microsoft."
-summary: "A deep dive into Sanchan Saxena (VP of Product at Coinbase) on the inside story of how Airbnb made it through Covid; what he’s learned from Brian Chesky, Brian Armstrong, and Kevin Systrom; much more, covering product design, product strategy and execution, and career development."
 tags: ["design", "product-management", "career", "startups", "leadership", "engineering"]
 word_count: 13454
 ---

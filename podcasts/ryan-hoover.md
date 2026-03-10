@@ -5,7 +5,6 @@ type: "podcast"
 guest: "Ryan Hoover"
 channel: "Lenny's Podcast"
 description: "Hey there! Did you know I have a podcast ? I do! Below you’ll find a peek at today’s episode."
-summary: "A practical guide to launch and grow your product, covering pricing decisions, startup building, and product design."
 tags: ["pricing", "startups", "design", "growth", "strategy", "ai"]
 word_count: 15473
 ---

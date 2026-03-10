@@ -2,7 +2,6 @@
 title: "Summary: AI and product management | Marily Nika (Meta, Google)"
 date: "2024-08-13"
 type: "newsletter"
-summary: "An overview of marily Nika is an AI Product Lead at Meta and previously worked at Google’s Assistant and AR/VR teams, covering [Staying informed on AI developments ▶](https://youtu.be/qNPPoj1qUG0?t=200), [Using ChatGPT for work ▶](https://youtu.be/qNPPoj1qUG0?t=361), and [Why all PMs will be AI PMs ▶](https://youtu.be/"
 tags: ["ai", "product-management", "career", "design", "leadership", "engineering"]
 word_count: 1991
 ---

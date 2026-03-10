@@ -3,7 +3,6 @@ title: "How to increase your retention"
 subtitle: "A peek at this week's 🔓 subscriber-only 🔓 post"
 date: "2020-08-25"
 type: "newsletter"
-summary: "An overview of below is a peek at what paid subscribers received this week, covering First, how does one measure retention?, How does one improve retention?, and 1. 🛠 Improve your product."
 tags: ["growth", "analytics", "design", "newsletter", "strategy", "leadership"]
 word_count: 1591
 ---

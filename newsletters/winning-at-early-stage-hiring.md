@@ -3,7 +3,6 @@ title: "Winning at early-stage hiring"
 subtitle: "Hiring advice from founders who are crushing it"
 date: "2021-07-06"
 type: "newsletter"
-summary: "An overview of what have you seen work best for startups within your network, covering 1. Captivating vision, 2. A++ early team, and 3. Putting in the work."
 tags: ["leadership", "startups", "career", "design", "product-management", "strategy"]
 word_count: 2307
 ---

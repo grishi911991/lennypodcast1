@@ -3,7 +3,6 @@ title: "My podcast tech stack, workflows, and lessons"
 subtitle: "Celebrating 10 million downloads 🎉"
 date: "2024-03-12"
 type: "newsletter"
-summary: "An overview of in today’s post, I share my podcasting lessons (so far), along with my tech stack, workflows, things I wish I’d known when I started, and advice to anyone thinking about starting a podcast, covering My podcasting lessons so far, 1. Become 100 people’s favorite podcast, and 2. Your audio is your product—m"
 tags: ["career", "design", "newsletter", "podcast", "product-management", "go-to-market"]
 word_count: 4643
 ---

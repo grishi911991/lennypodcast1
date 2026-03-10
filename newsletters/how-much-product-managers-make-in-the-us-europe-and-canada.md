@@ -3,7 +3,6 @@ title: "How much product managers make in the U.S., Europe, and Canada"
 subtitle: "Comprehensive salary, equity, and total comp benchmarks for product managers"
 date: "2025-02-18"
 type: "newsletter"
-summary: "An overview of here’s how the 12 levels you’ll find below map to seniority:, covering Key takeaways, Product management compensation in the U.S, and Top takeaways."
 tags: ["leadership", "design", "product-management", "newsletter", "growth", "career"]
 word_count: 1642
 ---

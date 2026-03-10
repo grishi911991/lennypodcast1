@@ -3,7 +3,6 @@ title: "How to ship like a startup"
 subtitle: "Seven lessons from the story of Figma Slides"
 date: "2025-03-25"
 type: "newsletter"
-summary: "An overview of below, Mihika shares the seven biggest lessons she’s learned about successfully pitching big ideas, getting buy-in, rallying a team, and getting new products out the door—essentially, how to keep shipping like a startup as a company grows, covering 1. Replace your PRDs with prototypes, Create a prototypi"
 tags: ["design", "leadership", "go-to-market", "startups", "newsletter", "strategy"]
 word_count: 2860
 ---

@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=h-KVGHoQ_98"
 video_id: "h-KVGHoQ_98"
 description: "What are common diseases of product teams, and how do you avoid them? Why should you focus less on problem discovery and more on solution discovery? How do you maintain your product mojo? After working as a product leader for over 20 years, Marty Cagan started Silicon Valley Product Group to help product teams operate at a higher level. In this conversation, Marty shares what Steve Jobs can teach you about building product, how to structure your teams for innovation, how to improve your product"
-summary: "A deep dive into The nature of product, covering team leadership, product strategy and execution, and consumer products."
 tags: ["leadership", "product-management", "b2c", "career", "design", "podcast"]
 word_count: 14329
 ---

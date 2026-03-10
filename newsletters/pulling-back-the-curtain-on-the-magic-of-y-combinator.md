@@ -3,7 +3,6 @@ title: "Pulling back the curtain on the magic of Y Combinator"
 subtitle: "A first-of-its-kind deep dive into the data to see what’s really working for the industry’s biggest incubator"
 date: "2025-02-11"
 type: "newsletter"
-summary: "An overview of x25), I teamed up with past collaborator Palle Broe on the most in-depth and intriguing analysis you’ll find anywhere of the world’s most successful startup incubator, covering Key takeaways, What does YC success look like?, and Around 10% of YC companies achieve an exit."
 tags: ["startups", "design", "b2c", "b2b", "strategy", "growth"]
 word_count: 3121
 ---

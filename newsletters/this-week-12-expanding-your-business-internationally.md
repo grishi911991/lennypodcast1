@@ -2,7 +2,6 @@
 title: "This Week #12: Expanding your business internationally 🌏"
 date: "2020-02-04"
 type: "newsletter"
-summary: "An overview of what should I be thinking about when making (and executing) this decision, covering Inspirations for the week ahead 🧠, strategic decision-making, and product design."
 tags: ["strategy", "design", "newsletter", "leadership", "career", "growth"]
 word_count: 1454
 ---

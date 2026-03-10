@@ -3,7 +3,6 @@ title: "How to get your entire team prototyping with AI"
 subtitle: "A guide to creating AI prototypes that match your brand and are integrated into every step of your development lifecycle"
 date: "2025-06-10"
 type: "newsletter"
-summary: "An overview of since I first shared a guide to AI prototyping for product managers in January, AI prototyping tools have become immensely popular, covering Component libraries, Method 1: Screenshots, and Method 2: Chrome extensions."
 tags: ["design", "ai", "leadership", "engineering", "newsletter", "organization"]
 word_count: 4333
 ---

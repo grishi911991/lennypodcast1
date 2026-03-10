@@ -3,7 +3,6 @@ title: "How to win in consumer subscription"
 subtitle: "Learnings from Noom, Duolingo, Grammarly, Calm, Spotify, Future, Flo, and others"
 date: "2022-05-17"
 type: "newsletter"
-summary: "An overview of but these tips will certainly help your odds, covering Pattern #1: Obsession with efficiency, Bonus advice, and 1. Encourage longer plans."
 tags: ["growth", "design", "b2c", "leadership", "strategy", "startups"]
 word_count: 4647
 ---

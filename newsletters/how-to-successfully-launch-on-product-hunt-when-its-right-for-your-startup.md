@@ -3,7 +3,6 @@ title: "How to successfully launch on Product Hunt (when it’s right for your s
 subtitle: "Seven tips and five myths"
 date: "2024-03-05"
 type: "newsletter"
-summary: "An overview of this is the most actionable and high-signal-to-noise guide for successfully launching on Product Hunt you’ll find, covering The hard truth about Product Hunt launches, The insider’s guide to winning Product Hunt, and 1. Use time zones to your advantage."
 tags: ["go-to-market", "startups", "b2c", "growth", "design", "b2b"]
 word_count: 4783
 ---

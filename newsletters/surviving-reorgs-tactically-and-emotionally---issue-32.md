@@ -2,7 +2,6 @@
 title: "Surviving reorgs, tactically and emotionally - Issue 32"
 date: "2020-06-30"
 type: "newsletter"
-summary: "An overview of would you rather your company just keep doing what it’s been doing because it’s easy, covering Making the most of reorgs 🧗‍♀️, Surviving reorgs, emotionally 😰, and 1. Here’s how to think about change."
 tags: ["leadership", "design", "career", "newsletter", "strategy", "growth"]
 word_count: 2259
 ---

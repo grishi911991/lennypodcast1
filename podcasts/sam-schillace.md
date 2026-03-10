@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=IOWDoDpQ7Xg"
 video_id: "IOWDoDpQ7Xg"
 description: "The importance of taking risks, embracing failure, and finding joy in your work"
-summary: "A practical guide to be more innovative, covering product design, engineering tradeoffs, and AI product work."
 tags: ["design", "engineering", "ai", "b2c", "career", "newsletter"]
 word_count: 18052
 ---

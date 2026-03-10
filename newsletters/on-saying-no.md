@@ -3,7 +3,6 @@ title: "On saying no"
 subtitle: "Strategies, templates, and advice on how to stay focused while still being kind"
 date: "2024-05-21"
 type: "newsletter"
-summary: "An overview of > ## Q: This may seem weird, but the skill I’m working on most right now is simply saying no, covering Why you should say no more often, Deciding when and why to say yes, and General strategies for saying no."
 tags: ["design", "newsletter", "startups", "career", "podcast", "ai"]
 word_count: 2984
 ---

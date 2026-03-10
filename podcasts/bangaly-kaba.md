@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Ub9UkWByFIQ"
 video_id: "Ub9UkWByFIQ"
 description: "Bangaly Kaba was an early growth PM at Facebook, head of growth at Instagram, and VP of Product at Instacart and is currently Director of Product at YouTube overseeing a global team working on creator monetization. Bangaly has also been a growth advisor to dozens of companies, including Twitter, on the board of multiple companies, and is an active angel investor. In our conversation, we discuss:"
-summary: "A deep dive into Unorthodox frameworks for growing your product, career, and impact, covering team leadership, growth systems, and product strategy and execution."
 tags: ["leadership", "growth", "product-management", "career", "design", "strategy"]
 word_count: 20104
 ---

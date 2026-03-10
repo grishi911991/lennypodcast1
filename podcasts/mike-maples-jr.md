@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=h9o6gPQA6LA"
 video_id: "h9o6gPQA6LA"
 description: "Mike Maples, Jr. is a legendary early-stage startup investor and a co-founder and partner at Floodgate. He’s made early bets on transformative companies like Twitter, Lyft, Twitch, Okta, Rappi, and Applied Intuition and is one of the pioneers of seed-stage investing as a category. He’s been on the Forbes Midas List eight times and enjoys sharing the lessons he’s learned from his years studying iconic companies. In his new book, Pattern Breakers: Why Some Start-Ups Change the Future , co-authored"
-summary: "A practical guide to finding a breakthrough startup idea, covering startup building, product design, and career development."
 tags: ["startups", "design", "career", "leadership", "b2c", "growth"]
 word_count: 19571
 ---

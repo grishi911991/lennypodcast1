@@ -3,7 +3,6 @@ title: "Growth ideas"
 subtitle: "A long and growing list of ideas to inspire your team’s thinking on increasing top-of-funnel, monetization, conversion, retention, and velocity"
 date: "2023-03-14"
 type: "newsletter"
-summary: "An overview of > ## Q: Love your frameworks, but I could use some concrete growth ideas, covering Drive more top-of-funnel (short-term), Drive more top-of-funnel (long-term), and Improve monetization."
 tags: ["newsletter", "design", "growth", "b2b", "go-to-market", "leadership"]
 word_count: 1561
 ---

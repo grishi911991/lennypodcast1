@@ -3,7 +3,6 @@ title: "Part 2 of how to get the most out of your product pass—and welcome, St
 subtitle: "Tips for taking full advantage of the 17+ free premium products you have access to as a paid subscriber"
 date: "2025-11-04"
 type: "newsletter"
-summary: "An overview of next is the second part of my comprehensive guide for getting the most out of the product pass products, covering 1. [Lovable](https://lovable.dev/lenny), What it is, and Why I love it."
 tags: ["design", "ai", "leadership", "newsletter", "startups", "engineering"]
 word_count: 2526
 ---

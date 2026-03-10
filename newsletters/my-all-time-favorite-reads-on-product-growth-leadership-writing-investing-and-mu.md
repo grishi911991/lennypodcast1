@@ -3,7 +3,6 @@ title: "My all-time favorite reads on product, growth, leadership, writing, inve
 subtitle: "200+ links to the most actionable, highest signal-to-noise content"
 date: "2021-10-05"
 type: "newsletter"
-summary: "An overview of > ## Q: I’m taking some time off and looking to study up on all things product and company building, covering 🚀 Growth, Growth strategy, and B2B sales."
 tags: ["startups", "strategy", "b2b", "growth", "design", "newsletter"]
 word_count: 3706
 ---

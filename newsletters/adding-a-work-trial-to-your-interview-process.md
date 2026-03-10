@@ -3,7 +3,6 @@ title: "Adding a work trial to your interview process"
 subtitle: "Lessons from Linear, Automattic, 37signals, Gumroad, Auth0, and PostHog"
 date: "2024-01-30"
 type: "newsletter"
-summary: "An overview of to get you an answer, I interviewed the founders of the six companies most known for work trials, and from their collective wisdom put together a guide for building your own work trial process:, covering What exactly is a “work trial”?, Why do a work trial?, and What are examples of good trial projects?."
 tags: ["career", "design", "leadership", "engineering", "startups", "newsletter"]
 word_count: 7231
 ---

@@ -3,7 +3,6 @@ title: "Prioritizing at startups"
 subtitle: "A guide for prioritizing at an early-stage B2B startup"
 date: "2022-01-04"
 type: "newsletter"
-summary: "An overview of > ## Q: I find most of the prioritization frameworks are for larger companies with an established set of features, covering Most common prioritizing pitfalls at early-stage startups:, How to prioritize at a pre-PMF startup, and How do you make 10 customers very happy?."
 tags: ["design", "startups", "newsletter", "b2b", "product-management", "strategy"]
 word_count: 2398
 ---

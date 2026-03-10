@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=GB0P0_nFPTA"
 video_id: "GB0P0_nFPTA"
 description: "The Magic Loop framework: a five-step process to grow your career"
-summary: "A deep dive into Taking control of your career, covering team leadership, career development, and practical product lessons."
 tags: ["leadership", "career", "newsletter", "design", "b2c", "growth"]
 word_count: 14656
 ---

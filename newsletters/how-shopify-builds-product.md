@@ -3,7 +3,6 @@ title: "How Shopify builds product"
 subtitle: "VP of Product Glen Coates on how Shopify plans around yearly themes, organizes around jobs to be done, tracks using a homegrown tool, why they shifted away from a GM structure, and much more"
 date: "2023-07-25"
 type: "newsletter"
-summary: "An overview of their AAA framework for handling stakeholders—Aiming, Assembling, and Achieving 7, covering 3. How do product/design review meetings work?, 6. What’s in your product team’s tool stack?, and 7. How many PMs are there at Shopify?."
 tags: ["design", "leadership", "newsletter", "organization", "engineering", "strategy"]
 word_count: 4526
 ---

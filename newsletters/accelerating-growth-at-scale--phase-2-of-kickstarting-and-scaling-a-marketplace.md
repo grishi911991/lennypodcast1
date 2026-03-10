@@ -3,7 +3,6 @@ title: "Accelerating Growth at Scale 🔥 Phase 2 of Kickstarting and Scaling a 
 subtitle: "Insights from today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more"
 date: "2019-12-13"
 type: "newsletter"
-summary: "An overview of welcome to the second part of Phase 2 of our deep dive into marketplace growth — Scaling Your Marketplace 📈 Below, I’ll share the levers and tactics that today’s biggest marketplaces currently rely on to drive growth, covering Step 2: Accelerate growth at scale 🔥, 1. Performance marketing (70%), and 2. E"
 tags: ["growth", "strategy", "newsletter", "design", "b2b", "go-to-market"]
 word_count: 1748
 ---

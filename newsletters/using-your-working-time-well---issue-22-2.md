@@ -2,7 +2,6 @@
 title: "Using your working time well - Issue 22"
 date: "2020-04-21"
 type: "newsletter"
-summary: "An overview of what tips do you have for managing your time and workload, covering practical product lessons, work, and deep."
 tags: ["newsletter"]
 word_count: 637
 ---

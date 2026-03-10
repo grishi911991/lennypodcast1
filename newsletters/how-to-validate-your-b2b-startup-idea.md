@@ -3,7 +3,6 @@ title: "How to validate your B2B startup idea"
 subtitle: "Part two of my seven-part series on how to kickstart and scale a B2B business"
 date: "2023-08-15"
 type: "newsletter"
-summary: "An overview of welcome to part two of kickstarting and scaling a B2B business, covering Some of my biggest takeaways and surprises:, Four strategies for validating your B2B startup idea, and 4. Just launch and see how it goes."
 tags: ["startups", "design", "b2b", "newsletter", "career", "engineering"]
 word_count: 8459
 ---

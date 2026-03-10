@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=UVyfuSBwbNA"
 video_id: "UVyfuSBwbNA"
 description: "WorkOS —Modern identity platform for B2B SaaS, free up to 1 million MAUs"
-summary: "A deep dive into Unconventional product lessons from Binance, N26, Google, more, covering team leadership, product strategy and execution, and AI product work."
 tags: ["leadership", "product-management", "ai", "career", "design", "strategy"]
 word_count: 17547
 ---

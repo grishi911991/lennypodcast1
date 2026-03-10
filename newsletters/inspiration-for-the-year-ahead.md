@@ -3,7 +3,6 @@ title: "Inspiration for the year ahead"
 subtitle: "Powerful life mottos shared by my podcast guests"
 date: "2024-01-02"
 type: "newsletter"
-summary: "An overview of it’s something that guides me in my life.” [Full clip] > > —Itamar Gilad, the author of Evidence-Guided: Creating High-Impact Products in the Face of Uncertainty, covering 4. “The world is run by insecure overachievers.”, 6. “Slow is smooth, and smooth is fast.”, and 9. “Tomorrow is today.”."
 tags: ["design", "strategy", "product-management", "startups", "growth", "leadership"]
 word_count: 4746
 ---

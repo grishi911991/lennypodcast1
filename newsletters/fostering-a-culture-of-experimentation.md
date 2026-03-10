@@ -2,7 +2,6 @@
 title: "Fostering a culture of experimentation"
 date: "2020-09-22"
 type: "newsletter"
-summary: "An overview of ## Q: My team is placing a much larger focus on experimentation and testing, and I was curious – how did Airbnb build such a strong culture of experimentation and data, covering 2. 🔭 Align around a measurable north-star metric, 3. 🔗 Embed data scientists into your teams, and 4. 💞 Humanize the data."
 tags: ["leadership", "analytics", "design", "growth", "engineering", "strategy"]
 word_count: 2465
 ---

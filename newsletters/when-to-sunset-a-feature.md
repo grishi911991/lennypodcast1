@@ -3,7 +3,6 @@ title: "When to sunset a feature"
 subtitle: "A handy checklist to help decide when it’s time to sunset a product or feature"
 date: "2022-09-13"
 type: "newsletter"
-summary: "An overview of five percent is a good starting point, but I encourage you to think about it this way: if you were to launch a new product/feature, what percentage of adoption would you consider success, covering 1. Low usage, 2. High cost to maintain, and 3. Degrades the user experience."
 tags: ["design", "leadership", "strategy", "go-to-market", "growth", "newsletter"]
 word_count: 1808
 ---

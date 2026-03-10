@@ -3,7 +3,6 @@ title: "How to create an exceptional coverage plan for your parental leave"
 subtitle: "A step-by-step guide and plug-and-play template for going on leave with peace of mind"
 date: "2023-06-20"
 type: "newsletter"
-summary: "An overview of imagine that you’re snuggling with your precious newborn while he or she is napping in your arms, covering 1. Start early and socialize often, 2. Determine your parental leave timeline, and 3. Outline a coverage plan."
 tags: ["leadership", "design", "career", "newsletter", "organization", "b2c"]
 word_count: 2810
 ---

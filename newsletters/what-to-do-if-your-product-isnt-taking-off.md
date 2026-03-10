@@ -3,7 +3,6 @@ title: "What to do if your product isn’t taking off"
 subtitle: "Seven steps you can take today to try to turn things around"
 date: "2024-01-09"
 type: "newsletter"
-summary: "An overview of what are my options if my product isn’t taking off, covering 1. Talk to more users (actually do it), 2. Change your target audience/ICP, and 3. Change your positioning/messaging/pitch."
 tags: ["newsletter", "design", "startups", "b2c", "go-to-market", "growth"]
 word_count: 4468
 ---

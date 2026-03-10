@@ -3,7 +3,6 @@ title: "How to get your marketing team to drive more impact"
 subtitle: "GACCS: A framework for aligning your marketing, product, and sales teams"
 date: "2022-09-27"
 type: "newsletter"
-summary: "An overview of i’m excited to share this framework, and all of the insights Emily has about building an effective marketing organization, to save everyone countless hours of running in circles, covering How to write a GACCS, Goals: Why should I do this now?, and Audience: Who is it for?."
 tags: ["strategy", "leadership", "organization", "design", "newsletter", "growth"]
 word_count: 3037
 ---

@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=etVCBDRXUH8"
 video_id: "etVCBDRXUH8"
 description: "Jeffrey Pfeffer teaches the single most popular (and somewhat controversial) class at Stanford’s Graduate School of Business: The Paths to Power. He’s also the author of 16 books, including 7 Rules of Power: Surprising—But True—Advice on How to Get Things Done and Advance Your Career . He has taught at Harvard, the London Business School, and IESE and has written for publications like Fortune and the Washington Post . Recognized by the Academy of Management and listed in the Thinkers50 Hall of F"
-summary: "A practical guide to grow your influence and advance your career, covering product design, career development, and startup building."
 tags: ["design", "career", "startups", "b2c", "leadership", "podcast"]
 word_count: 14192
 ---

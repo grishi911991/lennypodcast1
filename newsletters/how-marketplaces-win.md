@@ -3,7 +3,6 @@ title: "How marketplaces win"
 subtitle: "Your three paths to marketplace success"
 date: "2021-08-03"
 type: "newsletter"
-summary: "An overview of > ## Q: I read your post on why marketplaces fail, but I’m curious about the flip side—how do marketplaces win, covering Option 1: Convenience, Option 2: Price, and Option 3: Unlocking desirable supply."
 tags: ["strategy", "newsletter", "design", "leadership", "product-management", "startups"]
 word_count: 1601
 ---

@@ -3,7 +3,6 @@ title: "How tech’s most resilient workers handle burnout"
 subtitle: "Introducing ARMOR: a new framework building on our tech worker sentiment survey insights"
 date: "2025-06-17"
 type: "newsletter"
-summary: "An overview of three weeks ago, we shared the results of our first-ever large-scale tech worker sentiment survey, covering Introducing ARMOR: five shields against burnout, A: Autonomy, and 2. Hit your goals to build trust."
 tags: ["newsletter", "design", "ai", "career", "engineering", "b2c"]
 word_count: 3131
 ---

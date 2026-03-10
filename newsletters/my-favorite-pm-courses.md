@@ -3,7 +3,6 @@ title: "My favorite PM courses"
 subtitle: "Five courses for senior PMs, and five for up-and-coming PMs"
 date: "2022-12-20"
 type: "newsletter"
-summary: "An overview of > ## Q: What are the best PM courses out there, covering 5 courses to check out for senior PMs, Honorable mentions, and 📣 Join Lenny’s Talent Collective 📣."
 tags: ["product-management", "design", "growth", "career", "leadership", "analytics"]
 word_count: 1141
 ---

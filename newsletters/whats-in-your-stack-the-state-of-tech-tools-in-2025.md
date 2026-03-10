@@ -3,7 +3,6 @@ title: "What’s in your stack: The state of tech tools in 2025"
 subtitle: "Insights from 6,500 tech professionals on their favorite and least favorite tools"
 date: "2025-01-21"
 type: "newsletter"
-summary: "An overview of a guide to AI prototyping for product managers 2, covering The evolution of tech tools: A five-year journey, What we asked and who responded, and The big 10 headlines 🗞️."
 tags: ["design", "ai", "leadership", "newsletter", "strategy", "engineering"]
 word_count: 4677
 ---

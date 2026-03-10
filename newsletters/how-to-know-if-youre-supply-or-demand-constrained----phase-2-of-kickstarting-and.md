@@ -3,7 +3,6 @@ title: "How To Know If You're Supply or Demand Constrained 🤹‍♂️ - Phase
 subtitle: "Insights from today's biggest marketplaces, including Airbnb, DoorDash, Thumbtack, Etsy, Uber and many more"
 date: "2019-12-10"
 type: "newsletter"
-summary: "An overview of around this time, you will also begin to find that your early tactics and assumptions become increasingly less effective, covering Phase 2: Scale your marketplace 📈, Very few companies are always demand-constrained, and strategic decision-making."
 tags: ["strategy", "newsletter", "growth", "design", "startups", "go-to-market"]
 word_count: 2077
 ---

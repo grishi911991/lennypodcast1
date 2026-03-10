@@ -2,7 +2,6 @@
 title: "How to run SEO experiments"
 date: "2020-12-15"
 type: "newsletter"
-summary: "An overview of setting up an SEO experimentation framework 2, covering Running SEO Experiments, 4. What should I measure with SEO experiments?, and 5. How do I run an SEO experiment?."
 tags: ["analytics", "design", "b2c", "growth", "go-to-market", "newsletter"]
 word_count: 3676
 ---

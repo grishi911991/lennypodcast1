@@ -3,7 +3,6 @@ title: "The Secret to a Great Planning Process — Lessons from Airbnb and Event
 subtitle: "An excerpt from a new essay about yearly and quarterly planning just published by First Round Review"
 date: "2019-09-26"
 type: "newsletter"
-summary: "An overview of working without an agreed-upon framework can often be a recipe for disaster, covering cross-functional alignment, team leadership, and product design."
 tags: ["organization", "leadership", "design", "strategy", "pricing", "b2b"]
 word_count: 644
 ---

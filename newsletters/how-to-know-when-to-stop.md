@@ -3,7 +3,6 @@ title: "How to know when to stop"
 subtitle: "A guide to avoiding burnout and establishing balance in your life—by guest author Andy Johns"
 date: "2022-04-12"
 type: "newsletter"
-summary: "An overview of below, you’ll find what I genuinely believe to be one of the most important posts this newsletter has ever seen, covering Systemic imbalance, Part 1: Define your range of tolerance, and Where does life flourish?."
 tags: ["design", "newsletter", "career", "leadership", "startups", "growth"]
 word_count: 5900
 ---

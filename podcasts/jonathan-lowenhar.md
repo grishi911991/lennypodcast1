@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=s0jn7eE33nk"
 video_id: "s0jn7eE33nk"
 description: "Jonathan Lowenhar is the co-founder of Enjoy The Work, an executive coaching firm that helps founders become great CEOs. Over the past decade, Enjoy The Work has supported over 165 founders on their journey to becoming better leaders. In our conversation, we discuss:"
-summary: "A deep dive into How a great founder becomes a great CEO, covering startup building, product design, and team leadership."
 tags: ["startups", "design", "leadership", "strategy", "engineering", "go-to-market"]
 word_count: 16945
 ---

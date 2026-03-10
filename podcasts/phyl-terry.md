@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=OH3nzRdwYPA"
 video_id: "OH3nzRdwYPA"
 description: "Phyl Terry is the author of Never Search Alone, which I’ve seen so many people reference as the most impactful guide they read for finding a job. Phyl was on the founding team of the first company Amazon acquired back in the ’90s and then was CEO of pioneering product consulting firm Creative Good, with companies like Apple, Facebook, and Microsoft as customers. Today, Phyl is the founder and CEO of Collaborative Gain, which 20 years ago pioneered bringing councils to senior product leaders and"
-summary: "A deep dive into Land your dream job in today’s market: negotiation tactics, job search councils, and more, covering strategic decision-making, career development, and consumer products."
 tags: ["strategy", "career", "b2c", "design", "leadership", "b2b"]
 word_count: 21414
 ---

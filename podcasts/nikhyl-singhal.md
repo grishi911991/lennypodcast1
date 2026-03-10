@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=U_WQuUIYnJg"
 video_id: "U_WQuUIYnJg"
 description: "(04:37) Nikhyl’s mentoring approach during critical periods of change"
-summary: "A deep dive into Building a long and meaningful career, covering career development, product design, and team leadership."
 tags: ["career", "design", "leadership", "growth", "b2c", "product-management"]
 word_count: 14719
 ---

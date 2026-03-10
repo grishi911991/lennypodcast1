@@ -2,7 +2,6 @@
 title: "A Three-Step Framework For Solving Problems 👌"
 date: "2019-06-14"
 type: "newsletter"
-summary: "An overview of we’re tasked with building out a “social travel” experience for Airbnb travelers, covering A little bit of context first, Step 1: Crystallize the problem you are solving, and Description: What is it?."
 tags: ["leadership", "strategy", "design", "organization", "go-to-market", "newsletter"]
 word_count: 2902
 ---

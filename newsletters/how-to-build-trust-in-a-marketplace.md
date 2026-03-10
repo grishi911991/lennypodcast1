@@ -3,7 +3,6 @@ title: "How to build trust in a marketplace"
 subtitle: "Lessons from Lyft, Thumbtack, Rover, Snackpass, Peerspace, Shef, Good Dog, and Udemy"
 date: "2022-06-14"
 type: "newsletter"
-summary: "An overview of i was expecting to hear “reviews” and maybe a couple of other tactics, covering 1. Reviews, 2. Verify your supply, and 3. Lean on social proof."
 tags: ["design", "strategy", "b2c", "startups", "growth", "career"]
 word_count: 3448
 ---

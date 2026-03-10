@@ -3,7 +3,6 @@ title: "The ultimate guide to negotiating your comp"
 subtitle: "The step-by-step guide that’s helped hundreds of leaders secure life-changing compensation"
 date: "2025-05-06"
 type: "newsletter"
-summary: "An overview of i’m excited to share the most practical and specific guide to negotiating comp that I’ve ever seen, covering Your negotiation playbook, G: Gather intelligence that others miss, and 1. Organization dynamics."
 tags: ["leadership", "design", "strategy", "career", "organization", "newsletter"]
 word_count: 6369
 ---

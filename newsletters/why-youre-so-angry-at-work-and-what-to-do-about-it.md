@@ -3,7 +3,6 @@ title: "Why you’re so angry at work (and what to do about it)"
 subtitle: "A practical framework for transforming big feelings into wisdom"
 date: "2025-03-11"
 type: "newsletter"
-summary: "An overview of below, she shares a guide to identifying and then transforming anger into wisdom that she’s been putting into practice with her clients, covering Anger: an inherently useful emotion, Four steps to translate anger to wisdom, and 1. Recognize your alarm."
 tags: ["design", "leadership", "newsletter", "career", "product-management", "go-to-market"]
 word_count: 4181
 ---

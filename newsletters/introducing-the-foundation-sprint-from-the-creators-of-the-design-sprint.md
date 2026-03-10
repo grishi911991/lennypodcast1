@@ -3,7 +3,6 @@ title: "Introducing the Foundation Sprint: From the creators of the Design Sprin
 subtitle: "An exclusive first look at Jake Knapp and John Zeratsky’s new book, Click, and the new 2-day process for jump-starting big projects right"
 date: "2025-01-28"
 type: "newsletter"
-summary: "An overview of jake and John created the Foundation Sprint based on lessons from working with over 300 companies in the past 20 years, covering The Stockholm solution, The quest for the perfect start, and The Founding Hypothesis."
 tags: ["design", "leadership", "startups", "strategy", "career", "newsletter"]
 word_count: 4097
 ---

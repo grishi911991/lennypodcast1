@@ -7,7 +7,6 @@ channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=-PDsvl2WCZU"
 video_id: "-PDsvl2WCZU"
 description: "Adam Grenier is the former Head of Growth Marketing and Innovation at Uber, where he helped build Uber’s growth infrastructure from the ground up. He is also the former VP of Product and Marketing at Lambda School, and former VP of Marketing at MasterClass. These days, Adam is a growth and marketing advisor to many companies, as well as a teacher through Reforge. In today’s episode, Adam shares how to determine whether a new channel is worth exploring, the rise of the growth CMO, and how improv"
-summary: "A guide to deciding when and how to invest in new acquisition channels, covering product design, strategic decision-making, and growth systems."
 tags: ["design", "strategy", "growth", "leadership", "career", "b2b"]
 word_count: 13116
 ---
