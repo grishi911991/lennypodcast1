@@ -34,14 +34,14 @@ jobs:
       - name: Checkout tools repo
         uses: actions/checkout@v4
         with:
-          repository: lennysan/lennys-newsletterpodcastdata-tools
+          repository: LennysNewsletter/lennys-newsletterpodcastdata-tools
           token: ${{ secrets.STARTER_REPO_PUSH_TOKEN }}
           path: tools
 
       - name: Checkout public starter repo
         uses: actions/checkout@v4
         with:
-          repository: lennysan/lennys-newsletterpodcastdata
+          repository: LennysNewsletter/lennys-newsletterpodcastdata
           token: ${{ secrets.STARTER_REPO_PUSH_TOKEN }}
           path: starter
 

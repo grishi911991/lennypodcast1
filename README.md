@@ -20,7 +20,7 @@ This repo is the full private archive for paid annual subscribers.
 
 ## Quick Start
 
-1. Clone `github.com/lennysan/lennys-newsletterpodcastdata-all`.
+1. Clone `github.com/LennysNewsletter/lennys-newsletterpodcastdata-all`.
 2. If you prefer a ZIP instead of cloning, sign in at [https://www.lennysdata.com](https://www.lennysdata.com) and download it there.
 3. In Cursor, open the folder and ask: `Find the best files in this repo to learn about [topic].`
 4. In Claude Code, run `claude` in this directory and ask: `Search this repo and summarize the strongest ideas about [topic].`
