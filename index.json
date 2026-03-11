@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-03-10T22:19:03.781474+00:00",
+  "generated_at": "2026-03-11T23:31:42.284326+00:00",
   "podcasts": [
     {
       "title": "Sequoia CEO coach: Why it’s never been easier to start a company, and never been harder to scale one | Brian Halligan (co-founder, HubSpot)",
@@ -5230,7 +5230,7 @@
     {
       "title": "1,000,000",
       "date": "2025-03-04",
-      "filename": "newsletters/1000000.md",
+      "filename": "newsletters/1000000-taking-a-moment-to-celebrate-and-reflect-and-then-back-to-work.md",
       "tags": [
         "newsletter",
         "growth",
@@ -6409,7 +6409,7 @@
     {
       "title": "500,000",
       "date": "2023-09-11",
-      "filename": "newsletters/500000.md",
+      "filename": "newsletters/500000-ten-lessons-learned-from-building-this-newsletter.md",
       "tags": [
         "newsletter",
         "design",
