@@ -3,8 +3,6 @@ title: "Become a better communicator: Specific frameworks to improve your clarit
 publish_date: "2025-04-06"
 type: "podcast"
 guest: "Wes Kao"
-canonical_filename: "podcasts/wes-kao.md"
-transcript_variant: "canonical"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=BIvVGhy_VxU"
 video_id: "BIvVGhy_VxU"

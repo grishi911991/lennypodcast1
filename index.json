@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-03-12T18:57:10.406551+00:00",
+  "generated_at": "2026-03-12T19:15:31.008579+00:00",
   "podcasts": [
     {
       "title": "Sequoia CEO coach: Why it’s never been easier to start a company, and never been harder to scale one | Brian Halligan (co-founder, HubSpot)",
@@ -184,23 +184,6 @@
     {
       "title": "Why LinkedIn is turning PMs into AI-powered \"full stack builders” | Tomer Cohen (LinkedIn CPO)",
       "date": "2025-12-04",
-      "filename": "podcasts/tomer-cohen-20.md",
-      "tags": [
-        "design",
-        "leadership",
-        "ai",
-        "strategy",
-        "go-to-market",
-        "engineering"
-      ],
-      "word_count": 13082,
-      "guest": "Tomer Cohen 2.0",
-      "canonical_filename": "podcasts/tomer-cohen.md",
-      "transcript_variant": "alternate"
-    },
-    {
-      "title": "Why LinkedIn is turning PMs into AI-powered \"full stack builders” | Tomer Cohen (LinkedIn CPO)",
-      "date": "2025-12-04",
       "filename": "podcasts/tomer-cohen.md",
       "tags": [
         "design",
@@ -211,9 +194,7 @@
         "b2c"
       ],
       "word_count": 13085,
-      "guest": "Tomer Cohen",
-      "canonical_filename": "podcasts/tomer-cohen.md",
-      "transcript_variant": "canonical"
+      "guest": "Tomer Cohen"
     },
     {
       "title": "What world-class GTM looks like in 2026 | Jeanne DeWitt Grosser (Vercel, Stripe, Google)",
@@ -293,23 +274,6 @@
     {
       "title": "\"Sell the alpha, not the feature\": The enterprise sales playbook for $1M to $10M ARR | Jen Abel",
       "date": "2025-11-09",
-      "filename": "podcasts/jen-abel-20.md",
-      "tags": [
-        "b2b",
-        "strategy",
-        "startups",
-        "design",
-        "ai",
-        "engineering"
-      ],
-      "word_count": 15380,
-      "guest": "Jen Abel 2.0",
-      "canonical_filename": "podcasts/jen-abel.md",
-      "transcript_variant": "alternate"
-    },
-    {
-      "title": "\"Sell the alpha, not the feature\": The enterprise sales playbook for $1M to $10M ARR | Jen Abel",
-      "date": "2025-11-09",
       "filename": "podcasts/jen-abel.md",
       "tags": [
         "b2b",
@@ -320,9 +284,7 @@
         "podcast"
       ],
       "word_count": 14531,
-      "guest": "Jen Abel",
-      "canonical_filename": "podcasts/jen-abel.md",
-      "transcript_variant": "canonical"
+      "guest": "Jen Abel"
     },
     {
       "title": "The woman behind Canva shares how she built a $42B company from nothing | Melanie Perkins",
@@ -372,23 +334,6 @@
     {
       "title": "How to measure AI developer productivity in 2025 | Nicole Forsgren",
       "date": "2025-10-19",
-      "filename": "podcasts/nicole-forsgren-20.md",
-      "tags": [
-        "engineering",
-        "ai",
-        "design",
-        "leadership",
-        "analytics",
-        "newsletter"
-      ],
-      "word_count": 12817,
-      "guest": "Nicole Forsgren 2.0",
-      "canonical_filename": "podcasts/nicole-forsgren.md",
-      "transcript_variant": "alternate"
-    },
-    {
-      "title": "How to measure AI developer productivity in 2025 | Nicole Forsgren",
-      "date": "2025-10-19",
       "filename": "podcasts/nicole-forsgren.md",
       "tags": [
         "engineering",
@@ -399,9 +344,7 @@
         "strategy"
       ],
       "word_count": 14088,
-      "guest": "Nicole Forsgren",
-      "canonical_filename": "podcasts/nicole-forsgren.md",
-      "transcript_variant": "canonical"
+      "guest": "Nicole Forsgren"
     },
     {
       "title": "Inside Google's AI turnaround: The rise of AI Mode, strategy behind AI Overviews, and their vision for AI-powered search | Robby Stein (VP of Product, Google Search)",
@@ -631,23 +574,6 @@
     {
       "title": "Brian Chesky's secret mentor who died 9 times, started the Burning Man board, and built the world's first midlife wisdom school | Chip Conley (founder of MEA)",
       "date": "2025-08-03",
-      "filename": "podcasts/brian-chesky.md",
-      "tags": [
-        "design",
-        "strategy",
-        "product-management",
-        "leadership",
-        "startups",
-        "engineering"
-      ],
-      "word_count": 13702,
-      "guest": "Brian Chesky",
-      "canonical_filename": "podcasts/chip-conley.md",
-      "transcript_variant": "alternate"
-    },
-    {
-      "title": "Brian Chesky's secret mentor who died 9 times, started the Burning Man board, and built the world's first midlife wisdom school | Chip Conley (founder of MEA)",
-      "date": "2025-08-03",
       "filename": "podcasts/chip-conley.md",
       "tags": [
         "leadership",
@@ -658,9 +584,7 @@
         "newsletter"
       ],
       "word_count": 13744,
-      "guest": "Chip Conley",
-      "canonical_filename": "podcasts/chip-conley.md",
-      "transcript_variant": "canonical"
+      "guest": "Chip Conley"
     },
     {
       "title": "He saved OpenAI, invented the “Like” button, and built Google Maps: Bret Taylor on the future of careers, coding, agents, and more",
@@ -680,23 +604,6 @@
     {
       "title": "Pricing your AI product: Lessons from 400+ companies and 50 unicorns | Madhavan Ramanujam",
       "date": "2025-07-27",
-      "filename": "podcasts/madhavan-ramanujam-20.md",
-      "tags": [
-        "pricing",
-        "design",
-        "strategy",
-        "startups",
-        "growth",
-        "ai"
-      ],
-      "word_count": 13694,
-      "guest": "Madhavan Ramanujam 2.0",
-      "canonical_filename": "podcasts/madhavan-ramanujam.md",
-      "transcript_variant": "alternate"
-    },
-    {
-      "title": "Pricing your AI product: Lessons from 400+ companies and 50 unicorns | Madhavan Ramanujam",
-      "date": "2025-07-27",
       "filename": "podcasts/madhavan-ramanujam.md",
       "tags": [
         "pricing",
@@ -707,9 +614,7 @@
         "leadership"
       ],
       "word_count": 19317,
-      "guest": "Madhavan Ramanujam",
-      "canonical_filename": "podcasts/madhavan-ramanujam.md",
-      "transcript_variant": "canonical"
+      "guest": "Madhavan Ramanujam"
     },
     {
       "title": "The AI-native startup: 5 products, 7-figure revenue, 100% AI-written code | Dan Shipper (co-founder/CEO of Every)",
@@ -774,23 +679,6 @@
     {
       "title": "AI prompt engineering in 2025: What works and what doesn’t | Sander Schulhoff (Learn Prompting, HackAPrompt)",
       "date": "2025-06-19",
-      "filename": "podcasts/sander-schulhoff-20.md",
-      "tags": [
-        "ai",
-        "design",
-        "engineering",
-        "leadership",
-        "analytics",
-        "organization"
-      ],
-      "word_count": 14141,
-      "guest": "Sander Schulhoff 2.0",
-      "canonical_filename": "podcasts/sander-schulhoff.md",
-      "transcript_variant": "alternate"
-    },
-    {
-      "title": "AI prompt engineering in 2025: What works and what doesn’t | Sander Schulhoff (Learn Prompting, HackAPrompt)",
-      "date": "2025-06-19",
       "filename": "podcasts/sander-schulhoff.md",
       "tags": [
         "ai",
@@ -801,9 +689,7 @@
         "b2c"
       ],
       "word_count": 17352,
-      "guest": "Sander Schulhoff",
-      "canonical_filename": "podcasts/sander-schulhoff.md",
-      "transcript_variant": "canonical"
+      "guest": "Sander Schulhoff"
     },
     {
       "title": "How to build a team that can “take a punch”: A playbook for building resilient, high-performing teams | Hilary Gridley (Head of Core Product, Whoop)",
@@ -1018,23 +904,6 @@
     {
       "title": "Become a better communicator: Specific frameworks to improve your clarity, influence, and impact | Wes Kao (coach, entrepreneur, advisor)",
       "date": "2025-04-06",
-      "filename": "podcasts/wes-kao-20.md",
-      "tags": [
-        "leadership",
-        "b2b",
-        "newsletter",
-        "organization",
-        "podcast",
-        "strategy"
-      ],
-      "word_count": 17584,
-      "guest": "Wes Kao 2.0",
-      "canonical_filename": "podcasts/wes-kao.md",
-      "transcript_variant": "alternate"
-    },
-    {
-      "title": "Become a better communicator: Specific frameworks to improve your clarity, influence, and impact | Wes Kao (coach, entrepreneur, advisor)",
-      "date": "2025-04-06",
       "filename": "podcasts/wes-kao.md",
       "tags": [
         "design",
@@ -1045,9 +914,7 @@
         "leadership"
       ],
       "word_count": 10467,
-      "guest": "Wes Kao",
-      "canonical_filename": "podcasts/wes-kao.md",
-      "transcript_variant": "canonical"
+      "guest": "Wes Kao"
     },
     {
       "title": "A better way to plan, build, and ship products | Ryan Singer (creator of “Shape Up,” early employee at 37signals)",
@@ -1741,23 +1608,6 @@
     {
       "title": "Dylan Field live at Config: Intuition, simplicity, and the future of design",
       "date": "2024-06-30",
-      "filename": "podcasts/dylan-field-20.md",
-      "tags": [
-        "design",
-        "leadership",
-        "startups",
-        "strategy",
-        "career",
-        "engineering"
-      ],
-      "word_count": 15380,
-      "guest": "Dylan Field 2.0",
-      "canonical_filename": "podcasts/dylan-field.md",
-      "transcript_variant": "alternate"
-    },
-    {
-      "title": "Dylan Field live at Config: Intuition, simplicity, and the future of design",
-      "date": "2024-06-30",
       "filename": "podcasts/dylan-field.md",
       "tags": [
         "design",
@@ -1768,9 +1618,7 @@
         "b2c"
       ],
       "word_count": 8507,
-      "guest": "Dylan Field",
-      "canonical_filename": "podcasts/dylan-field.md",
-      "transcript_variant": "canonical"
+      "guest": "Dylan Field"
     },
     {
       "title": "The social radar: Y Combinator’s secret weapon | Jessica Livingston (co-founder of Y Combinator, author, podcast host)",
@@ -1835,23 +1683,6 @@
     {
       "title": "Lessons from a two-time unicorn builder, 50-time startup advisor, and 20-time company board member | Uri Levine (co-founder of Waze)",
       "date": "2024-06-09",
-      "filename": "podcasts/uri-levine-20.md",
-      "tags": [
-        "startups",
-        "strategy",
-        "design",
-        "pricing",
-        "go-to-market",
-        "leadership"
-      ],
-      "word_count": 13787,
-      "guest": "Uri Levine 2.0",
-      "canonical_filename": "podcasts/uri-levine.md",
-      "transcript_variant": "alternate"
-    },
-    {
-      "title": "Lessons from a two-time unicorn builder, 50-time startup advisor, and 20-time company board member | Uri Levine (co-founder of Waze)",
-      "date": "2024-06-09",
       "filename": "podcasts/uri-levine.md",
       "tags": [
         "startups",
@@ -1862,9 +1693,7 @@
         "leadership"
       ],
       "word_count": 14653,
-      "guest": "Uri Levine",
-      "canonical_filename": "podcasts/uri-levine.md",
-      "transcript_variant": "canonical"
+      "guest": "Uri Levine"
     },
     {
       "title": "Inside Canva: Coaches not managers, giving away your Legos, and running profitably | Cameron Adams (co-founder and CPO)",
@@ -2211,23 +2040,6 @@
     {
       "title": "Making time for what matters | Jake Knapp and John Zeratsky (authors of Sprint and Make Time, co-founders of Character Capital)",
       "date": "2024-02-11",
-      "filename": "podcasts/jake-knapp--john-zeratsky-20.md",
-      "tags": [
-        "design",
-        "leadership",
-        "startups",
-        "ai",
-        "strategy",
-        "engineering"
-      ],
-      "word_count": 19770,
-      "guest": "Jake Knapp + John Zeratsky 2.0",
-      "canonical_filename": "podcasts/jake-knapp--john-zeratsky.md",
-      "transcript_variant": "alternate"
-    },
-    {
-      "title": "Making time for what matters | Jake Knapp and John Zeratsky (authors of Sprint and Make Time, co-founders of Character Capital)",
-      "date": "2024-02-11",
       "filename": "podcasts/jake-knapp--john-zeratsky.md",
       "tags": [
         "design",
@@ -2238,9 +2050,7 @@
         "analytics"
       ],
       "word_count": 18414,
-      "guest": "Jake Knapp + John Zeratsky",
-      "canonical_filename": "podcasts/jake-knapp--john-zeratsky.md",
-      "transcript_variant": "canonical"
+      "guest": "Jake Knapp + John Zeratsky"
     },
     {
       "title": "Inside OpenAI | Logan Kilpatrick (head of developer relations)",
@@ -2871,23 +2681,6 @@
     {
       "title": "The ultimate guide to JTBD | Bob Moesta (co-creator of the framework)",
       "date": "2023-08-24",
-      "filename": "podcasts/bob-moesta-20.md",
-      "tags": [
-        "career",
-        "design",
-        "startups",
-        "leadership",
-        "podcast",
-        "b2c"
-      ],
-      "word_count": 19156,
-      "guest": "Bob Moesta 2.0",
-      "canonical_filename": "podcasts/bob-moesta.md",
-      "transcript_variant": "alternate"
-    },
-    {
-      "title": "The ultimate guide to JTBD | Bob Moesta (co-creator of the framework)",
-      "date": "2023-08-24",
       "filename": "podcasts/bob-moesta.md",
       "tags": [
         "design",
@@ -2898,9 +2691,7 @@
         "ai"
       ],
       "word_count": 13955,
-      "guest": "Bob Moesta",
-      "canonical_filename": "podcasts/bob-moesta.md",
-      "transcript_variant": "canonical"
+      "guest": "Bob Moesta"
     },
     {
       "title": "Monetizing passions, scaling marketplaces, and stories from a creator economy vet | Camille Hearst (Spotify, Patreon, Apple, YouTube)",
@@ -4000,23 +3791,6 @@
     {
       "title": "The nature of product | Marty Cagan, Silicon Valley Product Group",
       "date": "2022-08-21",
-      "filename": "podcasts/marty-cagan-20.md",
-      "tags": [
-        "leadership",
-        "product-management",
-        "b2c",
-        "career",
-        "design",
-        "podcast"
-      ],
-      "word_count": 14329,
-      "guest": "Marty Cagan 2.0",
-      "canonical_filename": "podcasts/marty-cagan.md",
-      "transcript_variant": "alternate"
-    },
-    {
-      "title": "The nature of product | Marty Cagan, Silicon Valley Product Group",
-      "date": "2022-08-21",
       "filename": "podcasts/marty-cagan.md",
       "tags": [
         "leadership",
@@ -4027,9 +3801,7 @@
         "organization"
       ],
       "word_count": 10160,
-      "guest": "Marty Cagan",
-      "canonical_filename": "podcasts/marty-cagan.md",
-      "transcript_variant": "canonical"
+      "guest": "Marty Cagan"
     },
     {
       "title": "The art of building legendary brands | Arielle Jackson (Google, Square, Marketer in Residence at First Round Capital)",
@@ -4109,23 +3881,6 @@
     {
       "title": "How to create a winning product strategy | Melissa Perri",
       "date": "2022-07-28",
-      "filename": "podcasts/melissa-perri--denise-tilles.md",
-      "tags": [
-        "product-management",
-        "leadership",
-        "design",
-        "strategy",
-        "growth",
-        "career"
-      ],
-      "word_count": 15884,
-      "guest": "Melissa Perri + Denise Tilles",
-      "canonical_filename": "podcasts/melissa-perri.md",
-      "transcript_variant": "alternate"
-    },
-    {
-      "title": "How to create a winning product strategy | Melissa Perri",
-      "date": "2022-07-28",
       "filename": "podcasts/melissa-perri.md",
       "tags": [
         "design",
@@ -4136,26 +3891,7 @@
         "go-to-market"
       ],
       "word_count": 16582,
-      "guest": "Melissa Perri",
-      "canonical_filename": "podcasts/melissa-perri.md",
-      "transcript_variant": "canonical"
-    },
-    {
-      "title": "How to create a winning product strategy | Melissa Perri",
-      "date": "2022-07-28",
-      "filename": "podcasts/melissa.md",
-      "tags": [
-        "leadership",
-        "strategy",
-        "product-management",
-        "design",
-        "growth",
-        "pricing"
-      ],
-      "word_count": 10900,
-      "guest": "Melissa",
-      "canonical_filename": "podcasts/melissa-perri.md",
-      "transcript_variant": "alternate"
+      "guest": "Melissa Perri"
     },
     {
       "title": "How to unlock your product leadership skills | Ken Norton, Ex-Google",
@@ -4175,23 +3911,6 @@
     {
       "title": "How to sell your ideas and rise within your company | Casey Winters, Eventbrite",
       "date": "2022-07-21",
-      "filename": "podcasts/casey-winters-.md",
-      "tags": [
-        "leadership",
-        "design",
-        "startups",
-        "strategy",
-        "product-management",
-        "career"
-      ],
-      "word_count": 14644,
-      "guest": "Casey Winters_",
-      "canonical_filename": "podcasts/casey-winters-.md",
-      "transcript_variant": "canonical"
-    },
-    {
-      "title": "How to sell your ideas and rise within your company | Casey Winters, Eventbrite",
-      "date": "2022-07-21",
       "filename": "podcasts/casey-winters.md",
       "tags": [
         "leadership",
@@ -4202,9 +3921,7 @@
         "newsletter"
       ],
       "word_count": 10480,
-      "guest": "Casey Winters",
-      "canonical_filename": "podcasts/casey-winters-.md",
-      "transcript_variant": "alternate"
+      "guest": "Casey Winters"
     },
     {
       "title": "Nickey Skarstad (Airbnb, Etsy, Shopify, Duolingo) on translating vision into goals, operationalizing product quality, second-order decisions, brainstorming, influence, and much more",
@@ -4299,23 +4016,6 @@
     {
       "title": "Elena Verna on how B2B growth is changing, product-led growth, product-led sales, why you should go freemium not trial, what features to make free, and much more",
       "date": "2022-06-23",
-      "filename": "podcasts/elena-verna-20.md",
-      "tags": [
-        "b2b",
-        "growth",
-        "design",
-        "leadership",
-        "pricing",
-        "podcast"
-      ],
-      "word_count": 12950,
-      "guest": "Elena Verna 2.0",
-      "canonical_filename": "podcasts/elena-verna-30.md",
-      "transcript_variant": "alternate"
-    },
-    {
-      "title": "Elena Verna on how B2B growth is changing, product-led growth, product-led sales, why you should go freemium not trial, what features to make free, and much more",
-      "date": "2022-06-23",
       "filename": "podcasts/elena-verna-30.md",
       "tags": [
         "growth",
@@ -4326,9 +4026,7 @@
         "career"
       ],
       "word_count": 17127,
-      "guest": "Elena Verna 3.0",
-      "canonical_filename": "podcasts/elena-verna-30.md",
-      "transcript_variant": "canonical"
+      "guest": "Elena Verna 3.0"
     },
     {
       "title": "Gibson Biddle on his DHM product strategy framework, GEM roadmap prioritization framework, 5 Netflix strategy mini case studies, building a personal board of directors, and much more",
@@ -4378,23 +4076,6 @@
     {
       "title": "April Dunford on product positioning, segmentation, and optimizing your sales process",
       "date": "2022-06-09",
-      "filename": "podcasts/april-dunford-20.md",
-      "tags": [
-        "b2b",
-        "go-to-market",
-        "design",
-        "strategy",
-        "growth",
-        "product-management"
-      ],
-      "word_count": 18660,
-      "guest": "April Dunford 2.0",
-      "canonical_filename": "podcasts/april-dunford.md",
-      "transcript_variant": "alternate"
-    },
-    {
-      "title": "April Dunford on product positioning, segmentation, and optimizing your sales process",
-      "date": "2022-06-09",
       "filename": "podcasts/april-dunford.md",
       "tags": [
         "go-to-market",
@@ -4405,26 +4086,7 @@
         "design"
       ],
       "word_count": 12792,
-      "guest": "April Dunford",
-      "canonical_filename": "podcasts/april-dunford.md",
-      "transcript_variant": "canonical"
-    },
-    {
-      "title": "Julie Zhuo on accelerating your career, impostor syndrome, writing, building product sense, using intuition vs. data, hiring designers, and moving into management",
-      "date": "2022-06-07",
-      "filename": "podcasts/julie-zhuo-20.md",
-      "tags": [
-        "leadership",
-        "ai",
-        "design",
-        "podcast",
-        "career",
-        "newsletter"
-      ],
-      "word_count": 19455,
-      "guest": "Julie Zhuo 2.0",
-      "canonical_filename": "podcasts/julie-zhuo.md",
-      "transcript_variant": "alternate"
+      "guest": "April Dunford"
     },
     {
       "title": "Julie Zhuo on accelerating your career, impostor syndrome, writing, building product sense, using intuition vs. data, hiring designers, and moving into management",
@@ -4439,9 +4101,7 @@
         "strategy"
       ],
       "word_count": 14406,
-      "guest": "Julie Zhuo",
-      "canonical_filename": "podcasts/julie-zhuo.md",
-      "transcript_variant": "canonical"
+      "guest": "Julie Zhuo"
     },
     {
       "title": "Yuhki Yamashata",

@@ -3,8 +3,6 @@ title: "AI prompt engineering in 2025: What works and what doesn’t | Sander Sc
 publish_date: "2025-06-19"
 type: "podcast"
 guest: "Sander Schulhoff"
-canonical_filename: "podcasts/sander-schulhoff.md"
-transcript_variant: "canonical"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=eKuFqQKYRrA"
 video_id: "eKuFqQKYRrA"
