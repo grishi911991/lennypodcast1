@@ -6,7 +6,7 @@ guest: "Tim Holley"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=n4hRs2FsRug"
 video_id: "n4hRs2FsRug"
-description: "(04:23) Tim’s time away at SoulCycle and what led him back to Etsy"
+description: "An inside look at etsy’s product, growth, and marketplace evolution, covering product design, B2B products, and team leadership."
 tags: ["design", "b2b", "leadership", "strategy", "go-to-market", "growth"]
 word_count: 13338
 ---

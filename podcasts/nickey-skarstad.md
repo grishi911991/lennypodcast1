@@ -4,7 +4,7 @@ publish_date: "2022-07-18"
 type: "podcast"
 guest: "Nickey Skarstad"
 channel: "Lenny's Podcast"
-description: "Nickey Skarstad is a Director of Product Management at Duolingo, where she is leading a stealth 0 → 1 product. Prior to Duolingo, she was VP of Product at The Wing, Product Lead at Airbnb, where she led much of the Experiences product team, Product Lead at Shopify, and Director of Product Management at Etsy."
+description: "An overview of translating vision into goals, operationalizing product quality, second-order decisions, brainstorming, influence, and much more, covering team leadership, strategic decision-making, and product design."
 tags: ["leadership", "strategy", "design", "growth", "analytics", "product-management"]
 word_count: 13091
 ---

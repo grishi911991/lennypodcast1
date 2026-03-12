@@ -6,7 +6,7 @@ guest: "Christopher Lochhead"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=mS4B541m9xg"
 video_id: "mS4B541m9xg"
-description: "(05:08) Why Chris shares his negative criticism on his website"
+description: "A practical guide to becoming a category pirate, covering strategic decision-making, product design, and consumer products."
 tags: ["strategy", "design", "b2c", "startups", "leadership", "podcast"]
 word_count: 16366
 ---

@@ -6,7 +6,7 @@ guest: "Krithika Shankarraman"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=QaDsk4iH1aw"
 video_id: "QaDsk4iH1aw"
-description: "Airtable ProductCentral —Launch to new heights with a unified system for product development"
+description: "An overview of growth tactics from OpenAI and Stripe’s first marketer, covering strategic decision-making, AI product work, and B2B products."
 tags: ["strategy", "ai", "b2b", "growth", "startups", "go-to-market"]
 word_count: 14206
 ---

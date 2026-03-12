@@ -3,6 +3,7 @@ title: "Jenny Wen"
 type: "podcast"
 guest: "Jenny Wen"
 channel: "Lenny's Podcast"
+description: "A deep dive into it's not just designers who are feeling like, \"Oh yeah, we have to keep up with engineers.\" I think even engineers are like, \"How do we keep up with ourselves?\", covering product design, AI product work, and engineering tradeoffs."
 tags: ["design", "ai", "engineering", "leadership", "strategy", "b2b"]
 word_count: 15002
 ---

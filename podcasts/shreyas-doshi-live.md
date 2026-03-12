@@ -3,6 +3,7 @@ title: "Shreyas Doshi Live"
 type: "podcast"
 guest: "Shreyas Doshi Live"
 channel: "Lenny's Podcast"
+description: "A deep dive into how is it doing?\" And you want to be able to say, you are the PM leader, you want to be able to say something smart, and something that makes you look competent, covering cross-functional alignment, product design, and product strategy and execution."
 tags: ["organization", "design", "product-management", "b2b", "career", "leadership"]
 word_count: 7124
 ---

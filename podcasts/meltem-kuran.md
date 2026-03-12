@@ -6,7 +6,7 @@ guest: "Meltem Kuran"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=C1_sM0_ds2c"
 video_id: "C1_sM0_ds2c"
-description: "(06:32) How Meltem leverages low-cost growth channels"
+description: "An overview of an inside look at Deel’s unprecedented growth, covering growth systems, team leadership, and consumer products."
 tags: ["growth", "leadership", "b2c", "career", "design", "startups"]
 word_count: 14831
 ---

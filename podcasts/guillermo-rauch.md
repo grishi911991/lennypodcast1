@@ -6,7 +6,7 @@ guest: "Guillermo Rauch"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=-QsTmu2CqhA"
 video_id: "-QsTmu2CqhA"
-description: "WorkOS —Modern identity platform for B2B SaaS, free up to 1 million MAUs"
+description: "An inside look at v0’s mission to create a hundred million builders, covering product design, AI product work, and engineering tradeoffs."
 tags: ["design", "ai", "engineering", "b2c", "leadership", "product-management"]
 word_count: 14625
 ---

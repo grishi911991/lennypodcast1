@@ -6,7 +6,7 @@ guest: "Aparna Chennapragada"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=HbbfXAWcuUo"
 video_id: "HbbfXAWcuUo"
-description: "Pragmatic Institute —Industry‑recognized product, marketing, and AI training and certifications"
+description: "An overview of if you aren’t prototyping with AI, you’re doing it wrong, covering AI product work, product design, and B2B products."
 tags: ["ai", "design", "b2b", "leadership", "strategy", "b2c"]
 word_count: 10599
 ---

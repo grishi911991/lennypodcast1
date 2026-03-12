@@ -6,7 +6,7 @@ guest: "Wes Kao"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=BIvVGhy_VxU"
 video_id: "BIvVGhy_VxU"
-description: "WorkOS —Modern identity platform for B2B SaaS, free up to 1 million MAUs"
+description: "An overview of specific frameworks to improve your clarity, influence, and impact, covering product design, startup building, and career development."
 tags: ["design", "startups", "career", "engineering", "analytics", "leadership"]
 word_count: 10467
 ---

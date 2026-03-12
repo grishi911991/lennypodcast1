@@ -4,7 +4,7 @@ publish_date: "2022-08-04"
 type: "podcast"
 guest: "Deb Liu"
 channel: "Lenny's Podcast"
-description: "[04:32] What it was like when eBay acquired PayPal"
+description: "A practical guide to own your career growth and becoming a powerful product leader, covering career development, product design, and team leadership."
 tags: ["career", "design", "leadership", "product-management", "strategy", "startups"]
 word_count: 15185
 ---

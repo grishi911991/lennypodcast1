@@ -6,7 +6,7 @@ guest: "Christine Itwaru"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=tGS-NhxrN_Q"
 video_id: "tGS-NhxrN_Q"
-description: "(02:34) How working with Ben Williams led Christine to Lenny’s Podcast"
+description: "An overview of understanding the role of product ops, covering team leadership, product strategy and execution, and growth systems."
 tags: ["leadership", "product-management", "growth", "strategy", "b2b", "design"]
 word_count: 12960
 ---

@@ -6,7 +6,7 @@ guest: "Nabeel S. Qureshi"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=xQkSenlJvwA"
 video_id: "xQkSenlJvwA"
-description: "WorkOS —Modern identity platform for B2B SaaS, free up to 1 million MAUs"
+description: "An overview of how Palantir built the ultimate founder factory, covering product design, startup building, and team leadership."
 tags: ["design", "startups", "leadership", "product-management", "career", "ai"]
 word_count: 19826
 ---
