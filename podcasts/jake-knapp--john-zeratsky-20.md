@@ -3,6 +3,8 @@ title: "Making time for what matters | Jake Knapp and John Zeratsky (authors of 
 publish_date: "2024-02-11"
 type: "podcast"
 guest: "Jake Knapp + John Zeratsky 2.0"
+canonical_filename: "podcasts/jake-knapp--john-zeratsky.md"
+transcript_variant: "alternate"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=cuce7zvOFHY"
 video_id: "cuce7zvOFHY"

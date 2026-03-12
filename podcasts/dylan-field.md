@@ -3,6 +3,8 @@ title: "Dylan Field live at Config: Intuition, simplicity, and the future of des
 publish_date: "2024-06-30"
 type: "podcast"
 guest: "Dylan Field"
+canonical_filename: "podcasts/dylan-field.md"
+transcript_variant: "canonical"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=yJQYBjto41s"
 video_id: "yJQYBjto41s"

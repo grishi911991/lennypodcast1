@@ -3,6 +3,8 @@ title: "Lessons from a two-time unicorn builder, 50-time startup advisor, and 20
 publish_date: "2024-06-09"
 type: "podcast"
 guest: "Uri Levine"
+canonical_filename: "podcasts/uri-levine.md"
+transcript_variant: "canonical"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Cj4ORGGEJcA"
 video_id: "Cj4ORGGEJcA"

@@ -3,6 +3,8 @@ title: "April Dunford on product positioning, segmentation, and optimizing your 
 publish_date: "2022-06-09"
 type: "podcast"
 guest: "April Dunford"
+canonical_filename: "podcasts/april-dunford.md"
+transcript_variant: "canonical"
 channel: "Lenny's Podcast"
 description: "April Dunford is the author of the best-selling book Obviously Awesome , a definitive guide to product positioning. She spent 25 years leading marketing, product, and sales teams and now runs her own consulting firm, helping companies of all shapes and sizes nail their positioning. April has worked hands-on with over 200 companies on positioning, including Google, IBM, Postman, and Epic Games."
 tags: ["go-to-market", "strategy", "b2b", "startups", "leadership", "design"]

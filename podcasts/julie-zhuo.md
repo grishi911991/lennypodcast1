@@ -3,6 +3,8 @@ title: "Julie Zhuo on accelerating your career, impostor syndrome, writing, buil
 publish_date: "2022-06-07"
 type: "podcast"
 guest: "Julie Zhuo"
+canonical_filename: "podcasts/julie-zhuo.md"
+transcript_variant: "canonical"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=YLsxHa1dhSw"
 video_id: "YLsxHa1dhSw"

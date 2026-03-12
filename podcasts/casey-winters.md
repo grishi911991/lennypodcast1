@@ -3,6 +3,8 @@ title: "How to sell your ideas and rise within your company | Casey Winters, Eve
 publish_date: "2022-07-21"
 type: "podcast"
 guest: "Casey Winters"
+canonical_filename: "podcasts/casey-winters-.md"
+transcript_variant: "alternate"
 channel: "Lenny's Podcast"
 description: "[06:18] A look into the most-fulfilling and challenging roles Casey has energized"
 tags: ["leadership", "growth", "design", "strategy", "startups", "newsletter"]
