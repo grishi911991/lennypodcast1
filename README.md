@@ -26,11 +26,6 @@ This repo is the full private archive for paid annual subscribers.
 4. In Claude Code, run `claude` in this directory and ask: `Search this repo and summarize the strongest ideas about [topic].`
 5. For MCP access and setup, see [https://www.lennysdata.com/docs/mcp](https://www.lennysdata.com/docs/mcp).
 
-## MCP access
-
-- Paid annual subscribers: full-archive MCP access
-- Setup guide: [https://www.lennysdata.com/docs/mcp](https://www.lennysdata.com/docs/mcp)
-
 ## License
 
 See `LICENSE.md` for usage terms.
