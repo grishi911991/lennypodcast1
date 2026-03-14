@@ -4,7 +4,7 @@ subtitle: "Four prompting techniques to prevent AI’s most common mistakes"
 date: "2026-02-17"
 type: "newsletter"
 tags: ["ai", "career", "design", "leadership", "b2b", "engineering"]
-word_count: 5662
+word_count: 5660
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I answer reader questions about building product, driving growth, and accelerating your career. For more: [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) | [Lennybot](https://www.lennybot.com/) | [How I AI](https://www.youtube.com/@howiaipodcast) | My favorite [AI/PM courses](https://maven.com/lenny), [public speaking course](https://ultraspeaking.com/lennyslist?via=lenny), and [interview prep copilot](https://www.benerez.com/copilot/lenny)*

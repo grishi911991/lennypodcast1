@@ -6,7 +6,7 @@ guest: "Nikhyl Singhal"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=U_WQuUIYnJg"
 video_id: "U_WQuUIYnJg"
-description: "An overview of building a long and meaningful career, covering career development, product design, and team leadership."
+description: "Building a long and meaningful career, covering career development, product design, and team leadership."
 tags: ["career", "design", "leadership", "growth", "b2c", "product-management"]
 word_count: 14719
 ---

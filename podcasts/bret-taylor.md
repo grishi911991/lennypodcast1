@@ -6,7 +6,7 @@ guest: "Bret Taylor"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=qImgGtnNbx0"
 video_id: "qImgGtnNbx0"
-description: "An overview of he saved OpenAI, invented the “Like” button, and built Google Maps: Bret Taylor on the future of careers, coding, agents, and more, covering product design, team leadership, and product strategy and execution."
+description: "The future of careers, coding, agents, and more, covering product design, team leadership, and product strategy and execution."
 tags: ["design", "leadership", "product-management", "ai", "b2b", "startups"]
 word_count: 16513
 ---

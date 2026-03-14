@@ -6,7 +6,7 @@ guest: "Sri Batchu"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=RcYCU5UAZOk"
 video_id: "RcYCU5UAZOk"
-description: "An overview of lessons from scaling Ramp, covering team leadership, growth systems, and B2B products."
+description: "Lessons from scaling Ramp, covering team leadership, growth systems, and B2B products."
 tags: ["leadership", "growth", "b2b", "startups", "strategy", "design"]
 word_count: 13918
 ---

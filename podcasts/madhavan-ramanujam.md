@@ -6,7 +6,7 @@ guest: "Madhavan Ramanujam"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=NR85H55eYkM"
 video_id: "NR85H55eYkM"
-description: "An overview of lessons from 400+ companies and 50 unicorns, covering pricing decisions, strategic decision-making, and product design."
+description: "Lessons from 400+ companies and 50 unicorns, covering pricing decisions, strategic decision-making, and product design."
 tags: ["pricing", "strategy", "design", "b2b", "startups", "leadership"]
 word_count: 19317
 ---

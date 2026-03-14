@@ -4,7 +4,7 @@ publish_date: "2022-07-31"
 type: "podcast"
 guest: "Crystal W"
 channel: "Lenny's Podcast"
-description: "A practical guide to scrappily hire for, measure, and unlock growth, covering product design, growth systems, and startup building."
+description: "Scrappily hire for, measure, and unlock growth, covering product design, growth systems, and startup building."
 tags: ["design", "growth", "startups", "b2c", "strategy", "leadership"]
 word_count: 11004
 ---

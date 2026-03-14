@@ -6,7 +6,7 @@ guest: "Mayur Kamat"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=UVyfuSBwbNA"
 video_id: "UVyfuSBwbNA"
-description: "An overview of unconventional product lessons from Binance, N26, Google, more, covering team leadership, product strategy and execution, and AI product work."
+description: "Unconventional product lessons from Binance, N26, Google, more, covering team leadership, product strategy and execution, and AI product work."
 tags: ["leadership", "product-management", "ai", "career", "design", "strategy"]
 word_count: 17547
 ---

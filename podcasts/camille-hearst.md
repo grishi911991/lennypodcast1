@@ -4,7 +4,7 @@ publish_date: "2023-08-20"
 type: "podcast"
 guest: "Camille Hearst"
 channel: "Lenny's Podcast"
-description: "An overview of monetizing passions, scaling marketplaces, and stories from a creator economy vet, covering consumer products, pricing decisions, and product design."
+description: "Monetizing passions, scaling marketplaces, and stories from a creator economy vet, covering consumer products, pricing decisions, and product design."
 tags: ["b2c", "pricing", "design", "strategy", "podcast", "leadership"]
 word_count: 11815
 ---

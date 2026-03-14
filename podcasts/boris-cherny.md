@@ -3,7 +3,7 @@ title: "Boris Cherny"
 type: "podcast"
 guest: "Boris Cherny"
 channel: "Lenny's Podcast"
-description: "A deep dive into this is the world now.\" What's the next big shift to how software is written that either your team is already operating in or you think will head towards, covering engineering tradeoffs, product design, and AI product work."
+description: "This is the world now.\" What's the next big shift to how software is written that either your team is already operating in or you think will head towards, covering engineering tradeoffs, product design, and AI product work."
 tags: ["engineering", "design", "ai", "leadership", "go-to-market", "growth"]
 word_count: 19327
 ---

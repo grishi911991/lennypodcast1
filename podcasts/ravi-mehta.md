@@ -6,7 +6,7 @@ guest: "Ravi Mehta"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=_yQMGHHl49g"
 video_id: "_yQMGHHl49g"
-description: "An examination of Why Tinder’s CPO starts with JSON, not design, covering team leadership, startup building, and product design."
+description: "Why Tinder’s CPO starts with JSON, not design, covering team leadership, startup building, and product design."
 tags: ["leadership", "startups", "design", "career", "analytics", "b2c"]
 word_count: 16657
 ---

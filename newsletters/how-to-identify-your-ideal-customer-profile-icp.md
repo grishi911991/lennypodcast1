@@ -4,7 +4,7 @@ subtitle: "Part three of my seven-part series on kickstarting and scaling a B2B 
 date: "2023-08-29"
 type: "newsletter"
 tags: ["startups", "b2b", "leadership", "design", "engineering", "b2c"]
-word_count: 6570
+word_count: 6552
 ---
 
 ![](https://substack-post-media.s3.amazonaws.com/public/images/c572ff61-0f24-4cf5-b1f1-4e705e9fd94a_2014x1007.png)

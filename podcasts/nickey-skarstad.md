@@ -4,7 +4,7 @@ publish_date: "2022-07-18"
 type: "podcast"
 guest: "Nickey Skarstad"
 channel: "Lenny's Podcast"
-description: "An overview of translating vision into goals, operationalizing product quality, second-order decisions, brainstorming, influence, and much more, covering team leadership, strategic decision-making, and product design."
+description: "Translating vision into goals, operationalizing product quality, second-order decisions, brainstorming, influence, and much more, covering team leadership, strategic decision-making, and product design."
 tags: ["leadership", "strategy", "design", "growth", "analytics", "product-management"]
 word_count: 13091
 ---

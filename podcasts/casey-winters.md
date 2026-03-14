@@ -4,7 +4,7 @@ publish_date: "2022-07-21"
 type: "podcast"
 guest: "Casey Winters"
 channel: "Lenny's Podcast"
-description: "A practical guide to sell your ideas and rise within your company, covering team leadership, growth systems, and product design."
+description: "Sell your ideas and rise within your company, covering team leadership, growth systems, and product design."
 tags: ["leadership", "growth", "design", "strategy", "startups", "newsletter"]
 word_count: 10480
 ---

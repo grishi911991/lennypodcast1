@@ -4,7 +4,7 @@ subtitle: "And that’s OK"
 date: "2023-05-16"
 type: "newsletter"
 tags: ["startups", "design", "strategy", "pricing", "growth", "leadership"]
-word_count: 2592
+word_count: 2593
 ---
 
 > ## Q: I’m told my idea isn’t “venture-scale.” What does that mean?

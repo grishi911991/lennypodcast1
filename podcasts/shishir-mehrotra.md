@@ -6,7 +6,7 @@ guest: "Shishir Mehrotra"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=7uSuMIJhONA"
 video_id: "7uSuMIJhONA"
-description: "An overview of the rituals of great teams, covering product design, team leadership, and growth systems."
+description: "The rituals of great teams, covering product design, team leadership, and growth systems."
 tags: ["design", "leadership", "growth", "startups", "career", "podcast"]
 word_count: 19129
 ---

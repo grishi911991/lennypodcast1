@@ -6,7 +6,7 @@ guest: "Kevin Weil"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=scsW6_2SPC4"
 video_id: "scsW6_2SPC4"
-description: "An overview of how AI changes must-have skills, moats, coding, startup playbooks, more, covering AI product work, product design, and go-to-market execution."
+description: "How AI changes must-have skills, moats, coding, startup playbooks, more, covering AI product work, product design, and go-to-market execution."
 tags: ["ai", "design", "go-to-market", "b2c", "career", "leadership"]
 word_count: 17353
 ---

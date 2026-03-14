@@ -6,7 +6,7 @@ guest: "Ryan Singer"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=GF-yUANql0c"
 video_id: "GF-yUANql0c"
-description: "An overview of a better way to plan, build, and ship products, covering product design, team leadership, and engineering tradeoffs."
+description: "A better way to plan, build, and ship products, covering product design, team leadership, and engineering tradeoffs."
 tags: ["design", "leadership", "engineering", "startups", "podcast", "ai"]
 word_count: 19695
 ---

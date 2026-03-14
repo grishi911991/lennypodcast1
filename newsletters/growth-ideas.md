@@ -4,7 +4,7 @@ subtitle: "A long and growing list of ideas to inspire your team’s thinking on
 date: "2023-03-14"
 type: "newsletter"
 tags: ["newsletter", "design", "growth", "b2b", "go-to-market", "leadership"]
-word_count: 1561
+word_count: 1560
 ---
 
 > ## Q: Love your frameworks, but I could use some concrete growth ideas.

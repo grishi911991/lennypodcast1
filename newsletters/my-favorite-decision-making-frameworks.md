@@ -4,7 +4,7 @@ subtitle: "Templates and guides to help you make better decisions with less dram
 date: "2024-02-06"
 type: "newsletter"
 tags: ["design", "leadership", "newsletter", "career", "b2b", "b2c"]
-word_count: 2059
+word_count: 2050
 ---
 
 > ## Q: What are your favorite decision-making frameworks?

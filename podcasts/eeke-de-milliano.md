@@ -6,7 +6,7 @@ guest: "Eeke de Milliano"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=2ezz4KJe7kA"
 video_id: "2ezz4KJe7kA"
-description: "A practical guide to foster innovation and big thinking, covering product design, team leadership, and product strategy and execution."
+description: "Foster innovation and big thinking, covering product design, team leadership, and product strategy and execution."
 tags: ["design", "leadership", "product-management", "strategy", "b2b", "engineering"]
 word_count: 13205
 ---

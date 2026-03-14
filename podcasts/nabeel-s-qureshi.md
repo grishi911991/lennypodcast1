@@ -6,7 +6,7 @@ guest: "Nabeel S. Qureshi"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=xQkSenlJvwA"
 video_id: "xQkSenlJvwA"
-description: "An overview of how Palantir built the ultimate founder factory, covering product design, startup building, and team leadership."
+description: "How Palantir built the ultimate founder factory, covering product design, startup building, and team leadership."
 tags: ["design", "startups", "leadership", "product-management", "career", "ai"]
 word_count: 19826
 ---

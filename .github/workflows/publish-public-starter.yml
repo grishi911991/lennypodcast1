@@ -9,6 +9,7 @@ on:
       - "README.md"
       - "LICENSE.md"
       - "index.json"
+      - ".tools-version"
       - "newsletters/**"
       - "podcasts/**"
       - ".github/workflows/publish-public-starter.yml"
@@ -31,10 +32,21 @@ jobs:
           path: archive
           fetch-depth: 2
 
+      - name: Read pinned tools ref
+        id: tools_ref
+        run: |
+          ref="$(tr -d '\n' < archive/.tools-version)"
+          if [ -z "$ref" ]; then
+            echo "Pinned tools ref is empty" >&2
+            exit 1
+          fi
+          echo "ref=$ref" >> "$GITHUB_OUTPUT"
+
       - name: Checkout tools repo
         uses: actions/checkout@v4
         with:
           repository: LennysNewsletter/lennys-newsletterpodcastdata-tools
+          ref: ${{ steps.tools_ref.outputs.ref }}
           token: ${{ secrets.STARTER_REPO_PUSH_TOKEN }}
           path: tools
 
@@ -58,6 +70,10 @@ jobs:
       - name: Install ZIP upload helper dependencies
         working-directory: tools
         run: npm ci
+
+      - name: Run tools test suite
+        working-directory: tools
+        run: python3 -m unittest discover -s tests -p 'test_*.py'
 
       - name: Build ZIP bundles
         run: |

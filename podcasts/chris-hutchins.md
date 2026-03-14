@@ -6,7 +6,7 @@ guest: "Chris Hutchins"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=kc1XhB4k0Eg"
 video_id: "kc1XhB4k0Eg"
-description: "An overview of launching and growing a podcast, covering product design, startup building, and strategic decision-making."
+description: "Launching and growing a podcast, covering product design, startup building, and strategic decision-making."
 tags: ["design", "startups", "strategy", "product-management", "b2b", "podcast"]
 word_count: 16642
 ---

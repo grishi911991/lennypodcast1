@@ -3,7 +3,7 @@ title: "Jeetu Patel"
 type: "podcast"
 guest: "Jeetu Patel"
 channel: "Lenny's Podcast"
-description: "A deep dive into and the reason we pulled this thing together, the goal was, what is happening in the industry and how can we help customers make sure that they can make the most of it, covering AI product work, team leadership, and product design."
+description: "And the reason we pulled this thing together, the goal was, what is happening in the industry and how can we help customers make sure that they can make the most of it, covering AI product work, team leadership, and product design."
 tags: ["ai", "leadership", "design", "engineering", "b2b", "analytics"]
 word_count: 16199
 ---

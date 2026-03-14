@@ -6,7 +6,7 @@ guest: "Ben Horowitz"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=KPxTekxQjzc"
 video_id: "KPxTekxQjzc"
-description: "An examination of Why founders fail and why you need to run toward fear (a16z co-founder), covering team leadership, product design, and product strategy and execution."
+description: "Why founders fail and why you need to run toward fear (a16z co-founder), covering team leadership, product design, and product strategy and execution."
 tags: ["leadership", "design", "product-management", "startups", "engineering", "career"]
 word_count: 15972
 ---

@@ -4,7 +4,7 @@ subtitle: "The story behind Duolingo's 350% growth acceleration, leaderboards, s
 date: "2023-02-28"
 type: "newsletter"
 tags: ["growth", "leadership", "design", "newsletter", "strategy", "analytics"]
-word_count: 4718
+word_count: 4714
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*

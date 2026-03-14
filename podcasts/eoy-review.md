@@ -3,7 +3,7 @@ title: "EOY Review"
 type: "podcast"
 guest: "EOY Review"
 channel: "Lenny's Podcast"
-description: "A deep dive into i'd love to hear your broad overview of why do most analytics efforts fail and then how do teams avoid this, maybe what are two to three things they can do, covering product design, go-to-market execution, and strategic decision-making."
+description: "I'd love to hear your broad overview of why do most analytics efforts fail and then how do teams avoid this, maybe what are two to three things they can do, covering product design, go-to-market execution, and strategic decision-making."
 tags: ["design", "go-to-market", "strategy", "analytics", "podcast", "b2b"]
 word_count: 10843
 ---

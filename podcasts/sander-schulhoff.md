@@ -6,7 +6,7 @@ guest: "Sander Schulhoff"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=eKuFqQKYRrA"
 video_id: "eKuFqQKYRrA"
-description: "An overview of What works and what doesn’t, covering AI product work, engineering tradeoffs, and team leadership."
+description: "What works and what doesn’t, covering AI product work, engineering tradeoffs, and team leadership."
 tags: ["ai", "engineering", "leadership", "podcast", "design", "b2c"]
 word_count: 17352
 ---

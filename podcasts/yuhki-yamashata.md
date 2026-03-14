@@ -3,7 +3,7 @@ title: "Yuhki Yamashata"
 type: "podcast"
 guest: "Yuhki Yamashata"
 channel: "Lenny's Podcast"
-description: "A deep dive into and so it's our quick way of being like, we're doing a product review, we on a pulse check, we drop it in and we're like, how are people feeling aligned, not aligned, covering product design, team leadership, and product strategy and execution."
+description: "And so it's our quick way of being like, we're doing a product review, we on a pulse check, we drop it in and we're like, how are people feeling aligned, not aligned, covering product design, team leadership, and product strategy and execution."
 tags: ["design", "leadership", "product-management", "career", "strategy", "growth"]
 word_count: 12925
 ---

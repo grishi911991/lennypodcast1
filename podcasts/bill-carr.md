@@ -6,7 +6,7 @@ guest: "Bill Carr"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=S9WHQa_AJQo"
 video_id: "S9WHQa_AJQo"
-description: "An overview of unpacking Amazon’s unique ways of working, covering team leadership, measurement and analysis, and product design."
+description: "Unpacking Amazon’s unique ways of working, covering team leadership, measurement and analysis, and product design."
 tags: ["leadership", "analytics", "design", "engineering", "growth", "product-management"]
 word_count: 16217
 ---

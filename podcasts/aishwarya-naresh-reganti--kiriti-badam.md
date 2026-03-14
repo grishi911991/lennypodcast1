@@ -3,7 +3,7 @@ title: "Aishwarya Naresh Reganti + Kiriti Badam"
 type: "podcast"
 guest: "Aishwarya Naresh Reganti + Kiriti Badam"
 channel: "Lenny's Podcast"
-description: "A deep dive into but if you make a bunch of practitioners sit together and ask them, \"Is it important to build an actionable feedback loop for AI products?\" I think all of them will agree, covering AI product work, product design, and team leadership."
+description: "But if you make a bunch of practitioners sit together and ask them, \"Is it important to build an actionable feedback loop for AI products?\" I think all of them will agree, covering AI product work, product design, and team leadership."
 tags: ["ai", "design", "leadership", "podcast", "engineering", "go-to-market"]
 word_count: 16386
 ---

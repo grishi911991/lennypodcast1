@@ -4,7 +4,7 @@ subtitle: "With return guest DJ DiDonna"
 date: "2021-04-27"
 type: "newsletter"
 tags: ["leadership", "design", "growth", "startups", "newsletter", "career"]
-word_count: 3536
+word_count: 3534
 ---
 
 > ## Q: I read your post last week about sabbaticals, and as a manager, I’m definitely worried about giving people many months off. How do you structure a sabbatical program to make them work for both the person and the company?
