@@ -9,7 +9,7 @@ word_count: 2592
 
 > ## Q: I’m told my idea isn’t “venture-scale.” What does that mean?
 
-What do [Product Hunt](https://www.producthunt.com/), [Trello](http://Trello), [Balsamiq](https://balsamiq.com/), [Basecamp](https://basecamp.com/), [Things](https://culturedcode.com/things/), [DuckDuckGo](https://duckduckgo.com/), [Brain.fm](https://www.brain.fm/), and many of your favorite products have in common? They’re beloved, have millions of users, and likely generate tens of millions of dollars a year, but, like your idea and 99.9% of new startup ideas, they will never be “venture-scale.” And that’s OK. You can build a killer business without going the VC route. And you probably should.
+What do [Product Hunt](https://www.producthunt.com/), [Trello](https://trello.com/), [Balsamiq](https://balsamiq.com/), [Basecamp](https://basecamp.com/), [Things](https://culturedcode.com/things/), [DuckDuckGo](https://duckduckgo.com/), [Brain.fm](https://www.brain.fm/), and many of your favorite products have in common? They’re beloved, have millions of users, and likely generate tens of millions of dollars a year, but, like your idea and 99.9% of new startup ideas, they will never be “venture-scale.” And that’s OK. You can build a killer business without going the VC route. And you probably should.
 
 A simple rule of thumb for what makes an idea venture-scale is having a path to **$100 million a year** in revenue and hitting **$1 billion+ valuation**, in **10 years**. Essentially, can you get big, fast? This is what VCs need to invest in in order to make their fund economics work. Very few ideas can hit this scale, and it’s important that you recognize this before you take venture capital (more on this below).
 

@@ -107,7 +107,7 @@ As did **Snyk**:
 >
 > This depth-first approach was really important to validate the solution on the path to product-market fit. A JavaScript developer won’t care if you support Golang or Rust. Nailing the narrow and deep use case before expanding wider was critical.
 >
-> The initial problem Snyk set out to solve was specific too: tracking and securing dependencies in the Node ecosystem. The community there would often discuss the inadequacies of the NPM dependency management capabilities. At the time, Node.js was gaining traction with increasing adoption in the enterprise, dedicated conferences, and the like, but it was still small enough that Snyk could meaningfully influence things. [Here’s actually the first public showing of Snyk](http://Yep, developers - but much more specific. The focus at the very beginning was on the community of) at Velocity Amsterdam in late 2015.”
+> The initial problem Snyk set out to solve was specific too: tracking and securing dependencies in the Node ecosystem. The community there would often discuss the inadequacies of the NPM dependency management capabilities. At the time, Node.js was gaining traction with increasing adoption in the enterprise, dedicated conferences, and the like, but it was still small enough that Snyk could meaningfully influence things. Here’s actually the first public showing of Snyk at Velocity Amsterdam in late 2015.”
 >
 > —[Ben Williams](https://www.linkedin.com/in/semanticben/), former VP of Product
 

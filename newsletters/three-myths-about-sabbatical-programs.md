@@ -27,7 +27,7 @@ I hope you find this as fascinating as I did.
 
 ![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6aa9800b-2f88-4032-9365-34b48422d02a_1165x1082.png)
 
-Even before the pandemic turned workup to eleven, you’ve likely been hearing more and more about sabbaticals. Nearly [one in seven companies in the US now provide extended leave to their employees](http://asdf), and the practice has become prevalent in the employee benefits arms race for top talent.
+Even before the pandemic turned workup to eleven, you’ve likely been hearing more and more about sabbaticals. Nearly one in seven companies in the US now provide extended leave to their employees, and the practice has become prevalent in the employee benefits arms race for top talent.
 
 Yet most managers and leaders, like yourself, struggle to imagine how they could possibly give their employees sabbaticals. If you’re a CEO/manager/leader/IC/investor, you’re probably stuck thinking one of three self-defeating myths about sabbaticals:
 

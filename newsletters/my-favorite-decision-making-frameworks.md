@@ -112,7 +112,7 @@ For extra credit, skim this additional reading to level up your decision-making 
 1. **See the problem more clearly**
 
 1. **[Eigenquestions](https://coda.io/@shishir/eigenquestions-the-art-of-framing-problems)** by[Shishir Mehrotra](https://twitter.com/shishirmehrotra)
-   2. **[One-way-door vs. two-way-door decisions](https://fs.blog/reversible-irreversible-decisions/)** [(aka Type 1 vs. Type 2 decisions](https://fs.blog/reversible-irreversible-decisions/)[)](http://1-way-door and 2-way-door decisions) by [Jeff Bezos](https://en.wikipedia.org/wiki/Jeff_Bezos)
+   2. **[One-way-door vs. two-way-door decisions](https://fs.blog/reversible-irreversible-decisions/)** (aka Type 1 vs. Type 2 decisions) by [Jeff Bezos](https://en.wikipedia.org/wiki/Jeff_Bezos)
    3. **[Cynefin Framework](https://www.youtube.com/watch?v=N7oz366X0-8)** (pronounced ku-*nev*-in) by [Dave Snowden](https://en.wikipedia.org/wiki/Dave_Snowden)
    4. **[A Leader’s Guide to Deciding: What, When, and How to Decide](https://medium.learningbyshipping.com/a-leader-s-guide-to-deciding-what-when-and-how-to-decide-f6caf659fa7e)** by [Steven Sinofsky](https://www.linkedin.com/in/sinofsky/)
 2. **See the opportunities more clearly**

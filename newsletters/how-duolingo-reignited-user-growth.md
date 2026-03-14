@@ -218,7 +218,7 @@ If you’re looking for a new gig, join the collective to get personalized oppor
 
 ### ❤️‍🔥 Featured job opportunities
 
-1. **Athena:** [Head of Growth](http://Head of Growth) (Remote)
+1. **Athena:** Head of Growth (Remote)
 2. **MetaMap:** [VP, Product](https://www.lennysjobs.com/jobs/74ca739b-4b51-4d55-8727-6606327fae58) (SF, Miami, Mexico City)
 
 **If you’re finding this newsletter valuable, share it with a friend, and consider subscribing if you haven’t already.**
