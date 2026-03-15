@@ -30,7 +30,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           path: archive
-          fetch-depth: 2
+          fetch-depth: 0
 
       - name: Read pinned tools ref
         id: tools_ref
@@ -47,14 +47,14 @@ jobs:
         with:
           repository: LennysNewsletter/lennys-newsletterpodcastdata-tools
           ref: ${{ steps.tools_ref.outputs.ref }}
-          token: ${{ secrets.STARTER_REPO_PUSH_TOKEN }}
+          token: ${{ secrets.TOOLS_REPO_READ_TOKEN != '' && secrets.TOOLS_REPO_READ_TOKEN || secrets.STARTER_REPO_PUSH_TOKEN }}
           path: tools
 
       - name: Checkout public starter repo
         uses: actions/checkout@v4
         with:
           repository: LennysNewsletter/lennys-newsletterpodcastdata
-          token: ${{ secrets.STARTER_REPO_PUSH_TOKEN }}
+          token: ${{ secrets.PUBLIC_STARTER_REPO_PUSH_TOKEN != '' && secrets.PUBLIC_STARTER_REPO_PUSH_TOKEN || secrets.STARTER_REPO_PUSH_TOKEN }}
           path: starter
 
       - name: Set up Python
@@ -119,10 +119,13 @@ jobs:
           git push
 
       - name: Update release log
+        env:
+          RELEASE_BASE_SHA: ${{ github.event.before }}
         run: |
           python3 - <<'PY'
           import json
           import os
+          import re
           import subprocess
           from datetime import datetime, timezone
           from pathlib import Path
@@ -143,18 +146,56 @@ jobs:
           if f"`{release_id}`" in existing_text:
               raise SystemExit(0)
 
-          diff_output = run_git(
-              "diff",
-              "--name-only",
-              "HEAD^",
-              "HEAD",
-              "--",
-              "newsletters",
-              "podcasts",
-              "index.json",
-              "README.md",
-              "LICENSE.md",
-          )
+          def commit_exists(ref: str) -> bool:
+              if not ref:
+                  return False
+              return subprocess.run(
+                  ["git", "-C", str(archive), "rev-parse", "--verify", f"{ref}^{{commit}}"],
+                  stdout=subprocess.DEVNULL,
+                  stderr=subprocess.DEVNULL,
+              ).returncode == 0
+
+          def choose_diff_base() -> str:
+              release_base = os.environ.get("RELEASE_BASE_SHA", "").strip()
+              if release_base and set(release_base) != {"0"} and commit_exists(release_base):
+                  return run_git("rev-parse", release_base)
+
+              previous_release = re.search(r"Source commit: `([0-9a-f]{7,40})`", existing_text)
+              if previous_release and commit_exists(previous_release.group(1)):
+                  return run_git("rev-parse", previous_release.group(1))
+
+              try:
+                  return run_git("rev-parse", "HEAD^")
+              except subprocess.CalledProcessError:
+                  return ""
+
+          diff_base = choose_diff_base()
+
+          if diff_base:
+              diff_output = run_git(
+                  "diff",
+                  "--name-only",
+                  f"{diff_base}..{current_sha}",
+                  "--",
+                  "newsletters",
+                  "podcasts",
+                  "index.json",
+                  "README.md",
+                  "LICENSE.md",
+              )
+          else:
+              diff_output = run_git(
+                  "show",
+                  "--pretty=",
+                  "--name-only",
+                  current_sha,
+                  "--",
+                  "newsletters",
+                  "podcasts",
+                  "index.json",
+                  "README.md",
+                  "LICENSE.md",
+              )
           changed_paths = [line for line in diff_output.splitlines() if line.strip()]
           newsletter_updates = sum(path.startswith("newsletters/") for path in changed_paths)
           podcast_updates = sum(path.startswith("podcasts/") for path in changed_paths)
