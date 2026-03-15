@@ -1,6 +1,6 @@
 ---
 title: "An inside look at how CNN builds product | Upasna Gautam"
-publish_date: "2023-02-23"
+date: "2023-02-23"
 type: "podcast"
 guest: "Upasna Gautam"
 channel: "Lenny's Podcast"

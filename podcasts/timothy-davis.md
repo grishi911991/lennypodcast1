@@ -1,6 +1,6 @@
 ---
 title: "The ultimate guide to performance marketing | Timothy Davis (Shopify)"
-publish_date: "2024-07-28"
+date: "2024-07-28"
 type: "podcast"
 guest: "Timothy Davis"
 channel: "Lenny's Podcast"

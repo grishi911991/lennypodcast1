@@ -1,6 +1,6 @@
 ---
 title: "The art and wisdom of changing teams | Heidi Helfand (author of Dynamic Reteaming)"
-publish_date: "2024-01-18"
+date: "2024-01-18"
 type: "podcast"
 guest: "Heidi Helfand"
 channel: "Lenny's Podcast"

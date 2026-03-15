@@ -1,6 +1,6 @@
 ---
 title: "The rituals of great teams | Shishir Mehrotra of Coda, YouTube, Microsoft"
-publish_date: "2022-08-14"
+date: "2022-08-14"
 type: "podcast"
 guest: "Shishir Mehrotra"
 channel: "Lenny's Podcast"

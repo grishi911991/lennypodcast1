@@ -1,5 +1,6 @@
 ---
 title: "Alex Hardimen"
+undated: true
 type: "podcast"
 guest: "Alex Hardimen"
 channel: "Lenny's Podcast"

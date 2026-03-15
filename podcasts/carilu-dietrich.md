@@ -1,6 +1,6 @@
 ---
 title: "How to achieve hypergrowth in your business and career | Carilu Dietrich (Atlassian, Miro, Segment, 1Password)"
-publish_date: "2023-04-30"
+date: "2023-04-30"
 type: "podcast"
 guest: "Carilu Dietrich"
 channel: "Lenny's Podcast"

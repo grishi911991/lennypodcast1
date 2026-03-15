@@ -1,6 +1,6 @@
 ---
 title: "Making time for what matters | Jake Knapp and John Zeratsky (authors of Sprint and Make Time, co-founders of Character Capital)"
-publish_date: "2024-02-11"
+date: "2024-02-11"
 type: "podcast"
 guest: "Jake Knapp + John Zeratsky"
 channel: "Lenny's Podcast"

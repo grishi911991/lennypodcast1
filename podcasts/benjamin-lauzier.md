@@ -1,6 +1,6 @@
 ---
 title: "How marketplaces win: Liquidity, growth levers, quality, and more | Benjamin Lauzier (Lyft, Thumbtack, Reforge)"
-publish_date: "2024-09-29"
+date: "2024-09-29"
 type: "podcast"
 guest: "Benjamin Lauzier"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "How to be the best coach to product people | Petra Wille (Strong Product People)"
-publish_date: "2022-11-27"
+date: "2022-11-27"
 type: "podcast"
 guest: "Petra Wille"
 channel: "Lenny's Podcast"

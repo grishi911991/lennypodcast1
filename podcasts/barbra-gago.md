@@ -1,6 +1,6 @@
 ---
 title: "Category creation and brand building | Barbra Gago (Pando, Miro, Greenhouse, Culture Amp)"
-publish_date: "2022-10-27"
+date: "2022-10-27"
 type: "podcast"
 guest: "Barbra Gago"
 channel: "Lenny's Podcast"

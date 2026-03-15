@@ -1,6 +1,6 @@
 ---
 title: "Lessons from scaling Ramp | Sri Batchu (Ramp, Instacart, Opendoor)"
-publish_date: "2023-06-25"
+date: "2023-06-25"
 type: "podcast"
 guest: "Sri Batchu"
 channel: "Lenny's Podcast"

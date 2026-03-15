@@ -1,6 +1,6 @@
 ---
 title: "Gibson Biddle on his DHM product strategy framework, GEM roadmap prioritization framework, 5 Netflix strategy mini case studies, building a personal board of directors, and much more"
-publish_date: "2022-06-20"
+date: "2022-06-20"
 type: "podcast"
 guest: "Gibson Biddle"
 channel: "Lenny's Podcast"

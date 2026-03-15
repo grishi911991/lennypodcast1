@@ -1,6 +1,6 @@
 ---
 title: "Rethinking SEO in the age of AI | Eli Schwartz (SEO advisor, author)"
-publish_date: "2024-09-19"
+date: "2024-09-19"
 type: "podcast"
 guest: "Eli Schwartz"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Inside Linear: Building with taste, craft, and focus | Karri Saarinen (co-founder, designer, CEO)"
-publish_date: "2023-10-08"
+date: "2023-10-08"
 type: "podcast"
 guest: "Karri Saarinen"
 channel: "Lenny's Podcast"

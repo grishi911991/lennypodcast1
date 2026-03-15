@@ -1,6 +1,6 @@
 ---
 title: "How to build a cult-like brand | Laura Modi (Bobbie)"
-publish_date: "2023-04-13"
+date: "2023-04-13"
 type: "podcast"
 guest: "Laura Modi"
 channel: "Lenny's Podcast"

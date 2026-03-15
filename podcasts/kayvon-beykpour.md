@@ -1,6 +1,6 @@
 ---
 title: "Twitter’s former Head of Product opens up: being fired, meeting Elon, changing stagnant culture, building consumer product, more | Kayvon Beykpour"
-publish_date: "2024-04-28"
+date: "2024-04-28"
 type: "podcast"
 guest: "Kayvon Beykpour"
 channel: "Lenny's Podcast"

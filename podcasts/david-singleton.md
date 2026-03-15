@@ -1,6 +1,6 @@
 ---
 title: "Building a culture of excellence | David Singleton (CTO of Stripe)"
-publish_date: "2023-05-04"
+date: "2023-05-04"
 type: "podcast"
 guest: "David Singleton"
 channel: "Lenny's Podcast"

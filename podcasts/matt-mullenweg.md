@@ -1,6 +1,6 @@
 ---
 title: "The creator of WordPress opens up about becoming an internet villain, why he’s taking a stand, and the future of open source | Matt Mullenweg (founder and CEO, Automattic)"
-publish_date: "2025-03-02"
+date: "2025-03-02"
 type: "podcast"
 guest: "Matt Mullenweg"
 channel: "Lenny's Podcast"

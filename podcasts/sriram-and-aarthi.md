@@ -1,6 +1,6 @@
 ---
 title: "Hot takes and techno-optimism from tech’s top power couple | Sriram and Aarthi"
-publish_date: "2023-03-12"
+date: "2023-03-12"
 type: "podcast"
 guest: "Sriram and Aarthi"
 channel: "Lenny's Podcast"

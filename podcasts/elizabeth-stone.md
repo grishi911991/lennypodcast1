@@ -1,6 +1,6 @@
 ---
 title: "How Netflix builds a culture of excellence | Elizabeth Stone (CTO)"
-publish_date: "2024-02-22"
+date: "2024-02-22"
 type: "podcast"
 guest: "Elizabeth Stone"
 channel: "Lenny's Podcast"

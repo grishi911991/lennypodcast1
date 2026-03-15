@@ -1,6 +1,6 @@
 ---
 title: "The ultimate guide to JTBD | Bob Moesta (co-creator of the framework)"
-publish_date: "2023-08-24"
+date: "2023-08-24"
 type: "podcast"
 guest: "Bob Moesta"
 channel: "Lenny's Podcast"

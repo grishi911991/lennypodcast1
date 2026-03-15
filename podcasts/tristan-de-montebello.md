@@ -1,6 +1,6 @@
 ---
 title: "Why most public speaking advice is wrong—and how to finally overcome your speaking anxiety | Tristan de Montebello (CEO & co-founder of Ultraspeaking)"
-publish_date: "2024-10-13"
+date: "2024-10-13"
 type: "podcast"
 guest: "Tristan de Montebello"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "What AI means for your product strategy | Paul Adams (CPO of Intercom)"
-publish_date: "2023-10-26"
+date: "2023-10-26"
 type: "podcast"
 guest: "Paul Adams"
 channel: "Lenny's Podcast"

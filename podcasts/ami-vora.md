@@ -1,6 +1,6 @@
 ---
 title: "Making an impact through authenticity and curiosity | Ami Vora (CPO at Faire, ex-WhatsApp, FB, IG)"
-publish_date: "2024-06-23"
+date: "2024-06-23"
 type: "podcast"
 guest: "Ami Vora"
 channel: "Lenny's Podcast"

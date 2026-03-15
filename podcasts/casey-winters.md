@@ -1,6 +1,6 @@
 ---
 title: "How to sell your ideas and rise within your company | Casey Winters, Eventbrite"
-publish_date: "2022-07-21"
+date: "2022-07-21"
 type: "podcast"
 guest: "Casey Winters"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "The 10 traits of great PMs, how AI will impact your product, and Slack’s product development process | Noah Weiss (Slack, Foursquare, Google)"
-publish_date: "2023-07-23"
+date: "2023-07-23"
 type: "podcast"
 guest: "Noah Weiss"
 channel: "Lenny's Podcast"

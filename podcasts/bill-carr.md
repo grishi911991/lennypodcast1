@@ -1,6 +1,6 @@
 ---
 title: "Unpacking Amazon’s unique ways of working | Bill Carr (author of Working Backwards)"
-publish_date: "2023-11-02"
+date: "2023-11-02"
 type: "podcast"
 guest: "Bill Carr"
 channel: "Lenny's Podcast"

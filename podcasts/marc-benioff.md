@@ -1,6 +1,6 @@
 ---
 title: "Behind the founder: Marc Benioff"
-publish_date: "2024-12-22"
+date: "2024-12-22"
 type: "podcast"
 guest: "Marc Benioff"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "How to price your product | Naomi Ionita (Menlo Ventures)"
-publish_date: "2023-01-12"
+date: "2023-01-12"
 type: "podcast"
 guest: "Naomi Ionita"
 channel: "Lenny's Podcast"

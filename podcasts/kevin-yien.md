@@ -1,6 +1,6 @@
 ---
 title: "Unorthodox PM wisdom: Automating user insights, unselling job candidates, logging every decision, more | Kevin Yien (Stripe, Square, Mutiny)"
-publish_date: "2024-08-18"
+date: "2024-08-18"
 type: "podcast"
 guest: "Kevin Yien"
 channel: "Lenny's Podcast"

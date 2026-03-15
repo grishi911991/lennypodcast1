@@ -1,6 +1,6 @@
 ---
 title: "Reflections on a movement | Eric Ries (creator of the Lean Startup methodology)"
-publish_date: "2023-10-29"
+date: "2023-10-29"
 type: "podcast"
 guest: "Eric Ries"
 channel: "Lenny's Podcast"

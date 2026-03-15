@@ -1,6 +1,6 @@
 ---
 title: "Breaking the rules of growth: Why Shopify bans KPIs, optimizes for churn, prioritizes intuition, and builds toward a 100-year vision | Archie Abrams (VP Product, Head of Growth at Shopify)"
-publish_date: "2024-11-07"
+date: "2024-11-07"
 type: "podcast"
 guest: "Archie Abrams"
 channel: "Lenny's Podcast"

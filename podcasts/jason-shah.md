@@ -1,6 +1,6 @@
 ---
 title: "Building a meaningful career | Jason Shah (Airbnb, Amazon, Microsoft, Alchemy)"
-publish_date: "2022-09-18"
+date: "2022-09-18"
 type: "podcast"
 guest: "Jason Shah"
 channel: "Lenny's Podcast"

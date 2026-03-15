@@ -1,6 +1,6 @@
 ---
 title: "Launching and growing a podcast | Chris Hutchins (All the Hacks, Wealthfront, Google)"
-publish_date: "2022-12-18"
+date: "2022-12-18"
 type: "podcast"
 guest: "Chris Hutchins"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Product lessons from Waymo | Shweta Shrivastava (Waymo, Amazon, Cisco)"
-publish_date: "2023-04-09"
+date: "2023-04-09"
 type: "podcast"
 guest: "Shweta Shriva"
 channel: "Lenny's Podcast"

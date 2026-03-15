@@ -1,6 +1,6 @@
 ---
 title: "Julie Zhuo on accelerating your career, impostor syndrome, writing, building product sense, using intuition vs. data, hiring designers, and moving into management"
-publish_date: "2022-06-07"
+date: "2022-06-07"
 type: "podcast"
 guest: "Julie Zhuo"
 channel: "Lenny's Podcast"

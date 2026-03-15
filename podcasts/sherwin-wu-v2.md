@@ -1,5 +1,6 @@
 ---
 title: "Sherwin Wu_V2"
+undated: true
 type: "podcast"
 guest: "Sherwin Wu_V2"
 channel: "Lenny's Podcast"

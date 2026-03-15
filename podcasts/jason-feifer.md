@@ -1,6 +1,6 @@
 ---
 title: "How to get press for your product | Jason Feifer (editor in chief of Entrepreneur magazine)"
-publish_date: "2023-10-12"
+date: "2023-10-12"
 type: "podcast"
 guest: "Jason Feifer"
 channel: "Lenny's Podcast"

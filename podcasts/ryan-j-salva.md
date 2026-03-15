@@ -1,6 +1,6 @@
 ---
 title: "The role of AI in product development | Ryan J. Salva (VP of Product at GitHub, Copilot)"
-publish_date: "2022-09-04"
+date: "2022-09-04"
 type: "podcast"
 guest: "Ryan J. Salva"
 channel: "Lenny's Podcast"

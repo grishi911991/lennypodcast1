@@ -1,6 +1,6 @@
 ---
 title: "Unorthodox frameworks for growing your product, career, and impact | Bangaly Kaba (YouTube, Instagram, Facebook, Instacart)"
-publish_date: "2024-05-26"
+date: "2024-05-26"
 type: "podcast"
 guest: "Bangaly Kaba"
 channel: "Lenny's Podcast"

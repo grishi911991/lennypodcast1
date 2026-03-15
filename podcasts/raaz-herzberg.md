@@ -1,6 +1,6 @@
 ---
 title: "Building Wiz: the fastest-growing startup in history | Raaz Herzberg (CMO and VP Product Strategy)"
-publish_date: "2024-11-17"
+date: "2024-11-17"
 type: "podcast"
 guest: "Raaz Herzberg"
 channel: "Lenny's Podcast"

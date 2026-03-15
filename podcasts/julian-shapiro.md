@@ -1,6 +1,6 @@
 ---
 title: "Growth tactics, retention strategies, and becoming a better writer | Julian Shapiro (Demand Curve, Hyper, Webflow, TechCrunch)"
-publish_date: "2022-09-25"
+date: "2022-09-25"
 type: "podcast"
 guest: "Julian Shapiro"
 channel: "Lenny's Podcast"

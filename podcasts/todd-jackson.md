@@ -1,6 +1,6 @@
 ---
 title: "A framework for finding product-market fit | Todd Jackson (First Round Capital)"
-publish_date: "2024-04-11"
+date: "2024-04-11"
 type: "podcast"
 guest: "Todd Jackson"
 channel: "Lenny's Podcast"

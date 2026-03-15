@@ -1,6 +1,6 @@
 ---
 title: "How Revolut trains world-class product managers: The “local CEO” model, raw intellect over experience, and a cultural obsession with building wow products | Dmitry Zlokazov (Head of Product)"
-publish_date: "2025-05-15"
+date: "2025-05-15"
 type: "podcast"
 guest: "Dmitry Zlokazov"
 channel: "Lenny's Podcast"

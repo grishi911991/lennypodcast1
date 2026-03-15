@@ -1,6 +1,6 @@
 ---
 title: "How to create a winning product strategy | Melissa Perri"
-publish_date: "2022-07-28"
+date: "2022-07-28"
 type: "podcast"
 guest: "Melissa Perri"
 channel: "Lenny's Podcast"

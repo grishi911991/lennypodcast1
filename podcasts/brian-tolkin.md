@@ -1,6 +1,6 @@
 ---
 title: "Lessons from scaling Uber and Opendoor | Brian Tolkin (Head of Product at Opendoor, ex-Uber)"
-publish_date: "2024-08-04"
+date: "2024-08-04"
 type: "podcast"
 guest: "Brian Tolkin"
 channel: "Lenny's Podcast"

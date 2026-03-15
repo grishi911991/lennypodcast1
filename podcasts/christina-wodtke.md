@@ -1,6 +1,6 @@
 ---
 title: "The ultimate guide to OKRs | Christina Wodtke (Stanford)"
-publish_date: "2023-03-16"
+date: "2023-03-16"
 type: "podcast"
 guest: "Christina Wodtke"
 channel: "Lenny's Podcast"

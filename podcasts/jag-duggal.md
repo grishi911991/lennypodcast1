@@ -1,6 +1,6 @@
 ---
 title: "Be fundamentally different, not incrementally better | Jag Duggal (Nubank, Facebook, Google, Quantcast)"
-publish_date: "2024-05-16"
+date: "2024-05-16"
 type: "podcast"
 guest: "Jag Duggal"
 channel: "Lenny's Podcast"

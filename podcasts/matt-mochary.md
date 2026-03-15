@@ -1,6 +1,6 @@
 ---
 title: "How to fire people with grace, work through fear, and nurture innovation | Matt Mochary (CEO coach)"
-publish_date: "2022-11-10"
+date: "2022-11-10"
 type: "podcast"
 guest: "Matt Mochary"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Brian Balfour: 10 lessons on career, growth, and life"
-publish_date: "2023-10-05"
+date: "2023-10-05"
 type: "podcast"
 guest: "Brian Balfour"
 channel: "Lenny's Podcast"

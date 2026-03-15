@@ -1,6 +1,6 @@
 ---
 title: "Bending the universe in your favor | Claire Vo (LaunchDarkly, Color, Optimizely, ChatPRD)"
-publish_date: "2024-04-07"
+date: "2024-04-07"
 type: "podcast"
 guest: "Claire Vo"
 channel: "Lenny's Podcast"

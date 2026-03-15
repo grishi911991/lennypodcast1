@@ -1,6 +1,6 @@
 ---
 title: "Marketplace lessons from Uber, Airbnb, Bumble, and more | Ramesh Johari (Stanford professor, startup advisor)"
-publish_date: "2023-11-09"
+date: "2023-11-09"
 type: "podcast"
 guest: "Ramesh Johari"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Driving alignment and urgency within teams, work-life balance, and the changing PM landscape | Nikita Miller (The Knot, Trello)"
-publish_date: "2023-04-06"
+date: "2023-04-06"
 type: "podcast"
 guest: "Nikita Miller"
 channel: "Lenny's Podcast"

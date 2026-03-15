@@ -1,6 +1,6 @@
 ---
 title: "How to unlock your product leadership skills | Ken Norton, Ex-Google"
-publish_date: "2022-07-24"
+date: "2022-07-24"
 type: "podcast"
 guest: "Ken Norton"
 channel: "Lenny's Podcast"

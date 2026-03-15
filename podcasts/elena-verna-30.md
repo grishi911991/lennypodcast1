@@ -1,6 +1,6 @@
 ---
 title: "Elena Verna on how B2B growth is changing, product-led growth, product-led sales, why you should go freemium not trial, what features to make free, and much more"
-publish_date: "2022-06-23"
+date: "2022-06-23"
 type: "podcast"
 guest: "Elena Verna 3.0"
 channel: "Lenny's Podcast"

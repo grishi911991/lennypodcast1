@@ -1,6 +1,6 @@
 ---
 title: "How have I been complicit in creating the conditions I say I don’t want? | Jerry Colonna (CEO of Reboot, executive coach, former VC)"
-publish_date: "2025-05-08"
+date: "2025-05-08"
 type: "podcast"
 guest: "Jerry Colonna"
 channel: "Lenny's Podcast"

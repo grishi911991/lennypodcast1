@@ -1,5 +1,6 @@
 ---
 title: "EOY Review"
+undated: true
 type: "podcast"
 guest: "EOY Review"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Velocity over everything: How Ramp became the fastest-growing SaaS startup of all time | Geoff Charles (VP of Product)"
-publish_date: "2023-08-06"
+date: "2023-08-06"
 type: "podcast"
 guest: "Geoff Charles"
 channel: "Lenny's Podcast"

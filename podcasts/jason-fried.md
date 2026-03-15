@@ -1,6 +1,6 @@
 ---
 title: "Jason Fried challenges your thinking on fundraising, goals, growth, and more"
-publish_date: "2023-12-17"
+date: "2023-12-17"
 type: "podcast"
 guest: "Jason Fried"
 channel: "Lenny's Podcast"

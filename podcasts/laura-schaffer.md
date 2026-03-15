@@ -1,6 +1,6 @@
 ---
 title: "Career frameworks, A/B testing mistakes, counterintuitive onboarding tips, selling to developers | Laura Schaffer (VP of Growth at Amplitude)"
-publish_date: "2023-03-09"
+date: "2023-03-09"
 type: "podcast"
 guest: "Laura Schaffer"
 channel: "Lenny's Podcast"

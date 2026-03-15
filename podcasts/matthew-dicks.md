@@ -1,6 +1,6 @@
 ---
 title: "How to tell better stories | Matthew Dicks (Storyworthy)"
-publish_date: "2023-12-15"
+date: "2023-12-15"
 type: "podcast"
 guest: "Matthew Dicks"
 channel: "Lenny's Podcast"

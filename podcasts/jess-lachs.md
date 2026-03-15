@@ -1,6 +1,6 @@
 ---
 title: "Building a world-class data org | Jessica Lachs (VP of Analytics and Data Science at DoorDash)"
-publish_date: "2024-07-14"
+date: "2024-07-14"
 type: "podcast"
 guest: "Jess Lachs"
 channel: "Lenny's Podcast"

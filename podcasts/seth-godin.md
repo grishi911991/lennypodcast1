@@ -1,6 +1,6 @@
 ---
 title: "Seth Godin's best tactics for building remarkable products, strategies, brands and more"
-publish_date: "2024-12-08"
+date: "2024-12-08"
 type: "podcast"
 guest: "Seth Godin"
 channel: "Lenny's Podcast"

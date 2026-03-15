@@ -1,6 +1,6 @@
 ---
 title: "Manik Gupta (ex-CPO Uber, Google Maps) on how to build consumer apps, why it’s useful to be optimistic about technology, creating inflections in your PM career, the changing CPO role, and more"
-publish_date: "2022-07-14"
+date: "2022-07-14"
 type: "podcast"
 guest: "Manik Gupta"
 channel: "Lenny's Podcast"

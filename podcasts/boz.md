@@ -1,6 +1,6 @@
 ---
 title: "Making Meta | Andrew ‘Boz’ Bosworth (CTO)"
-publish_date: "2024-03-03"
+date: "2024-03-03"
 type: "podcast"
 guest: "Boz"
 channel: "Lenny's Podcast"

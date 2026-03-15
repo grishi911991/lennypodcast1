@@ -1,6 +1,6 @@
 ---
 title: "The rise of Cursor: The $300M ARR AI tool that engineers can’t stop using | Michael Truell (co-founder and CEO)"
-publish_date: "2025-05-01"
+date: "2025-05-01"
 type: "podcast"
 guest: "Michael Truell"
 channel: "Lenny's Podcast"

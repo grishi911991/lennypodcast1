@@ -1,6 +1,6 @@
 ---
 title: "How to win in the AI era: Ship a feature every week, embrace technical debt, ruthlessly cut scope, and create magic your competitors can't copy | Gaurav Misra (CEO and co-founder of Captions)"
-publish_date: "2025-03-27"
+date: "2025-03-27"
 type: "podcast"
 guest: "Gaurav Misra"
 channel: "Lenny's Podcast"

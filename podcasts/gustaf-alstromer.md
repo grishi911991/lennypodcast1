@@ -1,5 +1,6 @@
 ---
 title: "Gustaf Alstromer"
+undated: true
 type: "podcast"
 guest: "Gustaf Alstromer"
 channel: "Lenny's Podcast"

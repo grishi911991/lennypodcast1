@@ -1,6 +1,6 @@
 ---
 title: "Microsoft CPO: If you aren’t prototyping with AI, you’re doing it wrong | Aparna Chennapragada"
-publish_date: "2025-05-18"
+date: "2025-05-18"
 type: "podcast"
 guest: "Aparna Chennapragada"
 channel: "Lenny's Podcast"

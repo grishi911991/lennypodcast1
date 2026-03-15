@@ -1,6 +1,6 @@
 ---
 title: "An inside look at X’s Community Notes | Keith Coleman (VP of Product) and Jay Baxter (ML Lead)"
-publish_date: "2025-02-27"
+date: "2025-02-27"
 type: "podcast"
 guest: "Keith Coleman & Jay Baxter"
 channel: "Lenny's Podcast"

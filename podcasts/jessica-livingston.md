@@ -1,6 +1,6 @@
 ---
 title: "The social radar: Y Combinator’s secret weapon | Jessica Livingston (co-founder of Y Combinator, author, podcast host)"
-publish_date: "2024-06-27"
+date: "2024-06-27"
 type: "podcast"
 guest: "Jessica Livingston"
 channel: "Lenny's Podcast"

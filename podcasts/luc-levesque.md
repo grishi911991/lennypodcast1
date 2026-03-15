@@ -1,6 +1,6 @@
 ---
 title: "Leveraging growth advisors, hiring well, mastering SEO, and honing your craft | Luc Levesque (Shopify, Meta, TripAdvisor)"
-publish_date: "2023-06-15"
+date: "2023-06-15"
 type: "podcast"
 guest: "Luc Levesque"
 channel: "Lenny's Podcast"

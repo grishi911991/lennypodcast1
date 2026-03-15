@@ -1,6 +1,6 @@
 ---
 title: "Frameworks for product differentiation, team building, and thinking from first principles | Ayo Omojola (Carbon Health, Cash App)"
-publish_date: "2023-05-14"
+date: "2023-05-14"
 type: "podcast"
 guest: "Ayo Omojola"
 channel: "Lenny's Podcast"

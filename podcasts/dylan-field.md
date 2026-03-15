@@ -1,6 +1,6 @@
 ---
 title: "Dylan Field live at Config: Intuition, simplicity, and the future of design"
-publish_date: "2024-06-30"
+date: "2024-06-30"
 type: "podcast"
 guest: "Dylan Field"
 channel: "Lenny's Podcast"

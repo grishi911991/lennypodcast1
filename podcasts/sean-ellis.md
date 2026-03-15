@@ -1,6 +1,6 @@
 ---
 title: "The original growth hacker reveals his secrets | Sean Ellis (author of “Hacking Growth”)"
-publish_date: "2024-09-05"
+date: "2024-09-05"
 type: "podcast"
 guest: "Sean Ellis"
 channel: "Lenny's Podcast"

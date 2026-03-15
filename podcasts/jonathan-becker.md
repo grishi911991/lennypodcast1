@@ -1,6 +1,6 @@
 ---
 title: "Mastering paid growth | Jonathan Becker (Thrive Digital)"
-publish_date: "2023-05-07"
+date: "2023-05-07"
 type: "podcast"
 guest: "Jonathan Becker"
 channel: "Lenny's Podcast"

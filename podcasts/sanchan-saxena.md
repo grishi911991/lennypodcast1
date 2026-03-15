@@ -1,6 +1,6 @@
 ---
 title: "Sanchan Saxena (VP of Product at Coinbase) on the inside story of how Airbnb made it through Covid; what he’s learned from Brian Chesky, Brian Armstrong, and Kevin Systrom; much more"
-publish_date: "2022-07-05"
+date: "2022-07-05"
 type: "podcast"
 guest: "Sanchan Saxena"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Building high-performing teams | Melissa Tan (Webflow, Dropbox, Canva)"
-publish_date: "2023-06-18"
+date: "2023-06-18"
 type: "podcast"
 guest: "Melissa Tan"
 channel: "Lenny's Podcast"

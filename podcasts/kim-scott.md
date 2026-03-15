@@ -1,6 +1,6 @@
 ---
 title: "Radical Candor: From theory to practice with author Kim Scott"
-publish_date: "2023-12-10"
+date: "2023-12-10"
 type: "podcast"
 guest: "Kim Scott"
 channel: "Lenny's Podcast"

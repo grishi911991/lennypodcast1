@@ -1,6 +1,6 @@
 ---
 title: "Building beautiful products with Stripe’s Head of Design | Katie Dill (Stripe, Airbnb, Lyft)"
-publish_date: "2023-10-15"
+date: "2023-10-15"
 type: "podcast"
 guest: "Katie Dill"
 channel: "Lenny's Podcast"

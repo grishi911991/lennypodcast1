@@ -1,6 +1,6 @@
 ---
 title: "What differentiates the highest-performing product teams | John Cutler (Amplitude, The Beautiful Mess)"
-publish_date: "2023-01-15"
+date: "2023-01-15"
 type: "podcast"
 guest: "John Cutler"
 channel: "Lenny's Podcast"

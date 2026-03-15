@@ -1,6 +1,6 @@
 ---
 title: "Becoming more strategic, navigating difficult colleagues, harnessing founder mode, and more | Anneka Gupta (Chief Product Officer at Rubrik)"
-publish_date: "2024-10-17"
+date: "2024-10-17"
 type: "podcast"
 guest: "Anneka Gupta"
 channel: "Lenny's Podcast"

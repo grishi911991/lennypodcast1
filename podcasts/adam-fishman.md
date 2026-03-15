@@ -1,6 +1,6 @@
 ---
 title: "How to build a high-performing growth team | Adam Fishman (Patreon, Lyft, Imperfect Foods)"
-publish_date: "2022-10-13"
+date: "2022-10-13"
 type: "podcast"
 guest: "Adam Fishman"
 channel: "Lenny's Podcast"

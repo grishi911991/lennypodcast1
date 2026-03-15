@@ -1,6 +1,6 @@
 ---
 title: "Superhuman's secret to success: Ignoring most customer feedback, manually onboarding every new user, obsessing over every detail, and positioning around a single attribute: speed | Rahul Vohra (CEO)"
-publish_date: "2025-03-23"
+date: "2025-03-23"
 type: "podcast"
 guest: "Rahul Vohra"
 channel: "Lenny's Podcast"

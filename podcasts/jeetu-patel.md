@@ -1,5 +1,6 @@
 ---
 title: "Jeetu Patel"
+undated: true
 type: "podcast"
 guest: "Jeetu Patel"
 channel: "Lenny's Podcast"

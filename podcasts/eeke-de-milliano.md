@@ -1,6 +1,6 @@
 ---
 title: "How to foster innovation and big thinking | Eeke de Milliano (Retool, Stripe)"
-publish_date: "2023-02-02"
+date: "2023-02-02"
 type: "podcast"
 guest: "Eeke de Milliano"
 channel: "Lenny's Podcast"

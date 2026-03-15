@@ -1,6 +1,6 @@
 ---
 title: "Building product at Stripe: craft, metrics, and customer obsession | Jeff Weinstein (Product lead)"
-publish_date: "2024-07-11"
+date: "2024-07-11"
 type: "podcast"
 guest: "Jeff Weinstein"
 channel: "Lenny's Podcast"

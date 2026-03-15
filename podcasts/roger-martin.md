@@ -1,6 +1,6 @@
 ---
 title: "5 essential questions to craft a winning strategy | Roger Martin (author, advisor, speaker)"
-publish_date: "2024-07-25"
+date: "2024-07-25"
 type: "podcast"
 guest: "Roger Martin"
 channel: "Lenny's Podcast"

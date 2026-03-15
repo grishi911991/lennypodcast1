@@ -1,6 +1,6 @@
 ---
 title: "How to discover your superpowers, own your story, and unlock personal growth | Donna Lichaw (author of The Leader’s Journey)"
-publish_date: "2024-02-25"
+date: "2024-02-25"
 type: "podcast"
 guest: "Donna Lichaw"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Lessons from Airtable’s unconventional growth strategy | Zoelle Egner"
-publish_date: "2023-01-29"
+date: "2023-01-29"
 type: "podcast"
 guest: "Zoelle Egner"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Monetizing passions, scaling marketplaces, and stories from a creator economy vet | Camille Hearst (Spotify, Patreon, Apple, YouTube)"
-publish_date: "2023-08-20"
+date: "2023-08-20"
 type: "podcast"
 guest: "Camille Hearst"
 channel: "Lenny's Podcast"

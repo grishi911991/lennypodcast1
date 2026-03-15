@@ -1,6 +1,6 @@
 ---
 title: "The nature of product | Marty Cagan, Silicon Valley Product Group"
-publish_date: "2022-08-21"
+date: "2022-08-21"
 type: "podcast"
 guest: "Marty Cagan"
 channel: "Lenny's Podcast"

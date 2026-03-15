@@ -1,6 +1,6 @@
 ---
 title: "What it takes to become a top 1% PM | Ian McAllister (Uber, Amazon, Airbnb)"
-publish_date: "2022-11-20"
+date: "2022-11-20"
 type: "podcast"
 guest: "Ian McAllister"
 channel: "Lenny's Podcast"

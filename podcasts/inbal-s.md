@@ -1,6 +1,6 @@
 ---
 title: "The future of AI in software development | Inbal Shani (CPO of GitHub)"
-publish_date: "2023-12-01"
+date: "2023-12-01"
 type: "podcast"
 guest: "Inbal S"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "OpenAI researcher on why soft skills are the future of work | Karina Nguyen (Research at OpenAI, ex-Anthropic)"
-publish_date: "2025-02-09"
+date: "2025-02-09"
 type: "podcast"
 guest: "Karina Nguyen"
 channel: "Lenny's Podcast"

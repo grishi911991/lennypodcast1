@@ -1,6 +1,6 @@
 ---
 title: "When enough is enough | Andy Johns (ex-FB, Twitter, Quora)"
-publish_date: "2023-09-10"
+date: "2023-09-10"
 type: "podcast"
 guest: "Andy Johns"
 channel: "Lenny's Podcast"

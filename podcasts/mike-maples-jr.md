@@ -1,6 +1,6 @@
 ---
 title: "Pattern Breakers: How to find a breakthrough startup idea | Mike Maples, Jr. (Founding Partner at Floodgate, ex-Product at Silicon Graphics)"
-publish_date: "2024-07-07"
+date: "2024-07-07"
 type: "podcast"
 guest: "Mike Maples Jr"
 channel: "Lenny's Podcast"

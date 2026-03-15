@@ -1,6 +1,6 @@
 ---
 title: "Business strategy with Hamilton Helmer (author of 7 Powers)"
-publish_date: "2024-05-05"
+date: "2024-05-05"
 type: "podcast"
 guest: "Hamilton Helmer"
 channel: "Lenny's Podcast"

@@ -1,5 +1,6 @@
 ---
 title: "Yuhki Yamashata"
+undated: true
 type: "podcast"
 guest: "Yuhki Yamashata"
 channel: "Lenny's Podcast"

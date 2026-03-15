@@ -1,5 +1,6 @@
 ---
 title: "Tobi Lutke"
+undated: true
 type: "podcast"
 guest: "Tobi Lutke"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Competing with giants: An inside look at how The Browser Company builds product | Josh Miller (CEO)"
-publish_date: "2023-03-19"
+date: "2023-03-19"
 type: "podcast"
 guest: "Josh Miller"
 channel: "Lenny's Podcast"

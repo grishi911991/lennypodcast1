@@ -1,6 +1,6 @@
 ---
 title: "An inside look at how Miro builds product: Lessons on outmaneuvering competitors, team structure, product quality, and moving fast | Varun Parmar (CPO of Miro)"
-publish_date: "2023-04-20"
+date: "2023-04-20"
 type: "podcast"
 guest: "Varun Parmar"
 channel: "Lenny's Podcast"

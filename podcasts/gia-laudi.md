@@ -1,6 +1,6 @@
 ---
 title: "Customer-led growth | Georgiana Laudi (Forget The Funnel)"
-publish_date: "2022-09-29"
+date: "2022-09-29"
 type: "podcast"
 guest: "Gia Laudi"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Lessons from one of the world’s top executive recruiters | Lauren Ipsen (Daversa Partners, General Catalyst)"
-publish_date: "2022-11-03"
+date: "2022-11-03"
 type: "podcast"
 guest: "Lauren Ipsen"
 channel: "Lenny's Podcast"

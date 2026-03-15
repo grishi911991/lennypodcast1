@@ -1,6 +1,6 @@
 ---
 title: "Scaling Duolingo, embracing failure, and insight into Latin America’s tech scene | Gina Gotthilf (Latitud, Duolingo)"
-publish_date: "2023-10-19"
+date: "2023-10-19"
 type: "podcast"
 guest: "Gina Gotthilf"
 channel: "Lenny's Podcast"

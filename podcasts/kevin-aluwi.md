@@ -1,6 +1,6 @@
 ---
 title: "Taxi mafias, cash vaults, and 100% MoM growth: The story behind Southeast Asia’s biggest startup | Kevin Aluwi (Gojek)"
-publish_date: "2023-03-26"
+date: "2023-03-26"
 type: "podcast"
 guest: "Kevin Aluwi"
 channel: "Lenny's Podcast"

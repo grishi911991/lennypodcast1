@@ -1,6 +1,6 @@
 ---
 title: "The ultimate guide to A/B testing | Ronny Kohavi (Airbnb, Microsoft, Amazon)"
-publish_date: "2023-07-27"
+date: "2023-07-27"
 type: "podcast"
 guest: "Ronny Kohavi"
 channel: "Lenny's Podcast"

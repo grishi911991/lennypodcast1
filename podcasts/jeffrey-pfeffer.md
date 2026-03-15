@@ -1,6 +1,6 @@
 ---
 title: "The paths to power: How to grow your influence and advance your career | Jeffrey Pfeffer (author of 7 Rules of Power, professor at Stanford GSB)"
-publish_date: "2024-06-13"
+date: "2024-06-13"
 type: "podcast"
 guest: "Jeffrey Pfeffer"
 channel: "Lenny's Podcast"

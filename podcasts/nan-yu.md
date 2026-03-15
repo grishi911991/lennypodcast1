@@ -1,6 +1,6 @@
 ---
 title: "Linear’s secret to building beloved B2B products | Nan Yu (Head of Product)"
-publish_date: "2025-01-30"
+date: "2025-01-30"
 type: "podcast"
 guest: "Nan Yu"
 channel: "Lenny's Podcast"

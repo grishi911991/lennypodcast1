@@ -1,5 +1,6 @@
 ---
 title: "Boris Cherny"
+undated: true
 type: "podcast"
 guest: "Boris Cherny"
 channel: "Lenny's Podcast"

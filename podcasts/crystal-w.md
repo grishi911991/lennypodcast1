@@ -1,6 +1,6 @@
 ---
 title: "How to scrappily hire for, measure, and unlock growth | Crystal Widjaja, Gojek and Kumu"
-publish_date: "2022-07-31"
+date: "2022-07-31"
 type: "podcast"
 guest: "Crystal W"
 channel: "Lenny's Podcast"

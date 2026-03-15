@@ -1,6 +1,6 @@
 ---
 title: "Why not asking for what you want is holding you back | Kenneth Berger (exec coach, first PM at Slack)"
-publish_date: "2024-05-19"
+date: "2024-05-19"
 type: "podcast"
 guest: "Kenneth Berger"
 channel: "Lenny's Podcast"

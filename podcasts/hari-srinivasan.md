@@ -1,6 +1,6 @@
 ---
 title: "LinkedIn’s product evolution and the art of building complex systems | Hari Srinivasan (LinkedIn)"
-publish_date: "2023-07-16"
+date: "2023-07-16"
 type: "podcast"
 guest: "Hari Srinivasan"
 channel: "Lenny's Podcast"

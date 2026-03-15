@@ -1,6 +1,6 @@
 ---
 title: "How to launch and grow your product | Ryan Hoover of Product Hunt and Weekend Fund"
-publish_date: "2022-08-07"
+date: "2022-08-07"
 type: "podcast"
 guest: "Ryan Hoover"
 channel: "Lenny's Podcast"

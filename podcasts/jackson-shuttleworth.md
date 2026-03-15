@@ -1,6 +1,6 @@
 ---
 title: "Behind the product: Duolingo streaks | Jackson Shuttleworth (Group PM, Retention Team)"
-publish_date: "2024-12-15"
+date: "2024-12-15"
 type: "podcast"
 guest: "Jackson Shuttleworth"
 channel: "Lenny's Podcast"

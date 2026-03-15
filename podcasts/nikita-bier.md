@@ -1,6 +1,6 @@
 ---
 title: "How to consistently go viral: Nikita Bier’s playbook for winning at consumer apps (co-founder of TBH, Gas, advisor, investor)"
-publish_date: "2024-08-25"
+date: "2024-08-25"
 type: "podcast"
 guest: "Nikita Bier"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "An inside look at Deel’s unprecedented growth | Meltem Kuran Berkowitz (Head of Growth)"
-publish_date: "2023-08-27"
+date: "2023-08-27"
 type: "podcast"
 guest: "Meltem Kuran"
 channel: "Lenny's Podcast"

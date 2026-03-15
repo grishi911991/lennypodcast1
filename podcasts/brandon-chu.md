@@ -1,6 +1,6 @@
 ---
 title: "Brandon Chu on building product at Shopify, how writing changed the trajectory of his career, the habits that make you a great PM, pros and cons of being a platform PM, how Shopify got through Covid"
-publish_date: "2022-06-27"
+date: "2022-06-27"
 type: "podcast"
 guest: "Brandon Chu"
 channel: "Lenny's Podcast"

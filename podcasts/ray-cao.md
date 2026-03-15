@@ -1,6 +1,6 @@
 ---
 title: "Inside TikTok: Culture, strategy, monetization, and more | Ray Cao (Global Head of Monetization Product Strategy and Operations)"
-publish_date: "2024-03-07"
+date: "2024-03-07"
 type: "podcast"
 guest: "Ray Cao"
 channel: "Lenny's Podcast"

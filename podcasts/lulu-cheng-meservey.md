@@ -1,6 +1,6 @@
 ---
 title: "Navigating comms and PR | Lulu Cheng Meservey (Substack, Activision Blizzard)"
-publish_date: "2023-03-23"
+date: "2023-03-23"
 type: "podcast"
 guest: "Lulu Cheng Meservey"
 channel: "Lenny's Podcast"

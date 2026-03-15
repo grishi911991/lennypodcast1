@@ -1,6 +1,6 @@
 ---
 title: "When and how to invest in new acquisition channels | Adam Grenier (Uber, MasterClass)"
-publish_date: "2022-09-15"
+date: "2022-09-15"
 type: "podcast"
 guest: "Adam Grenier"
 channel: "Lenny's Podcast"

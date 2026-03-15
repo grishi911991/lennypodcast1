@@ -1,6 +1,6 @@
 ---
 title: "Inside Bolt: From near-death to ~$40m ARR in 5 months—one of the fastest-growing products in history | Eric Simons (founder and CEO of StackBlitz)"
-publish_date: "2025-03-13"
+date: "2025-03-13"
 type: "podcast"
 guest: "Eric Simons"
 channel: "Lenny's Podcast"

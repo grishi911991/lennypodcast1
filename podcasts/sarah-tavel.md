@@ -1,6 +1,6 @@
 ---
 title: "The hierarchy of engagement | Sarah Tavel (Benchmark, Greylock, Pinterest)"
-publish_date: "2023-12-27"
+date: "2023-12-27"
 type: "podcast"
 guest: "Sarah Tavel"
 channel: "Lenny's Podcast"

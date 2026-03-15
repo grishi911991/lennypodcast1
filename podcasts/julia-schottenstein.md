@@ -1,6 +1,6 @@
 ---
 title: "M&A, competition, pricing, and investing | Julia Schottenstein (dbt Labs)"
-publish_date: "2023-07-13"
+date: "2023-07-13"
 type: "podcast"
 guest: "Julia Schottenstein"
 channel: "Lenny's Podcast"

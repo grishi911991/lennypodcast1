@@ -1,6 +1,6 @@
 ---
 title: "The power of strategic narrative | Andy Raskin"
-publish_date: "2023-05-28"
+date: "2023-05-28"
 type: "podcast"
 guest: "Andy Raskin_"
 channel: "Lenny's Podcast"

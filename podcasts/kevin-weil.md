@@ -1,6 +1,6 @@
 ---
 title: "OpenAI’s CPO on how AI changes must-have skills, moats, coding, startup playbooks, more | Kevin Weil (CPO at OpenAI, ex-Instagram, Twitter)"
-publish_date: "2025-04-10"
+date: "2025-04-10"
 type: "podcast"
 guest: "Kevin Weil"
 channel: "Lenny's Podcast"

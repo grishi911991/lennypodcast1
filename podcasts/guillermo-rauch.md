@@ -1,6 +1,6 @@
 ---
 title: "Everyone’s an engineer now: Inside v0’s mission to create a hundred million builders | Guillermo Rauch (founder and CEO of Vercel, creators of v0 and Next.js)"
-publish_date: "2025-04-13"
+date: "2025-04-13"
 type: "podcast"
 guest: "Guillermo Rauch"
 channel: "Lenny's Podcast"

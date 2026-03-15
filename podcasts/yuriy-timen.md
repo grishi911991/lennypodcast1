@@ -1,6 +1,6 @@
 ---
 title: "How to grow a subscription business | Yuriy Timen (Grammarly, Canva, Airtable)"
-publish_date: "2022-09-01"
+date: "2022-09-01"
 type: "podcast"
 guest: "Yuriy Timen"
 channel: "Lenny's Podcast"

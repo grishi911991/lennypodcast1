@@ -1,6 +1,6 @@
 ---
 title: "Improve strategy, influence, and decision-making by understanding your brain | Evan LaPointe (founder of CORE Sciences)"
-publish_date: "2024-08-11"
+date: "2024-08-11"
 type: "podcast"
 guest: "Evan LaPointe"
 channel: "Lenny's Podcast"

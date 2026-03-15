@@ -1,6 +1,6 @@
 ---
 title: "How to speak more confidently and persuasively | Matt Abrahams (professor, podcast host, author, speaker)"
-publish_date: "2024-03-31"
+date: "2024-03-31"
 type: "podcast"
 guest: "Matt Abrahams"
 channel: "Lenny's Podcast"

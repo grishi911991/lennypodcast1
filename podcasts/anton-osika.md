@@ -1,6 +1,6 @@
 ---
 title: "Building Lovable: $10M ARR in 60 days with 15 people | Anton Osika (co-founder and CEO)"
-publish_date: "2025-03-09"
+date: "2025-03-09"
 type: "podcast"
 guest: "Anton Osika"
 channel: "Lenny's Podcast"

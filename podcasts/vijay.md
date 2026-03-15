@@ -1,6 +1,6 @@
 ---
 title: "An inside look at Mixpanel’s product journey | Vijay Iyengar (Head of Product)"
-publish_date: "2023-01-26"
+date: "2023-01-26"
 type: "podcast"
 guest: "Vijay"
 channel: "Lenny's Podcast"

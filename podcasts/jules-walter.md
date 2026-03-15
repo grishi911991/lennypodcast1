@@ -1,6 +1,6 @@
 ---
 title: "Leveraging mentors to uplevel your career | Jules Walter (YouTube, Slack)"
-publish_date: "2023-01-05"
+date: "2023-01-05"
 type: "podcast"
 guest: "Jules Walter"
 channel: "Lenny's Podcast"

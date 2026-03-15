@@ -1,6 +1,6 @@
 ---
 title: "How to hit revenue targets in a recession | Sahil Mansuri (Bravado)"
-publish_date: "2022-12-04"
+date: "2022-12-04"
 type: "podcast"
 guest: "Sahil Mansuri"
 channel: "Lenny's Podcast"

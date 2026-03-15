@@ -1,6 +1,6 @@
 ---
 title: "How to become a category pirate | Christopher Lochhead (author of Play Bigger, Niche Down, Category Pirates, more)"
-publish_date: "2023-09-17"
+date: "2023-09-17"
 type: "podcast"
 guest: "Christopher Lochhead"
 channel: "Lenny's Podcast"

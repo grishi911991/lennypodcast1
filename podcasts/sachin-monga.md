@@ -1,6 +1,6 @@
 ---
 title: "Building Substack | Sachin Monga (Substack, Facebook)"
-publish_date: "2022-10-30"
+date: "2022-10-30"
 type: "podcast"
 guest: "Sachin Monga"
 channel: "Lenny's Podcast"

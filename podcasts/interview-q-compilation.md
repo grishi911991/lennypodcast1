@@ -1,5 +1,6 @@
 ---
 title: "Interview Q Compilation"
+undated: true
 type: "podcast"
 guest: "Interview Q Compilation"
 channel: "Lenny's Podcast"

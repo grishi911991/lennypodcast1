@@ -1,6 +1,6 @@
 ---
 title: "Merci Grace (ex-Head of Growth at Slack) on PLG, interviewing, storytelling, building a diverse team, hiring salespeople, building a growth team, and much more"
-publish_date: "2022-07-11"
+date: "2022-07-11"
 type: "podcast"
 guest: "Merci Grace"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Become a better communicator: Specific frameworks to improve your clarity, influence, and impact | Wes Kao (coach, entrepreneur, advisor)"
-publish_date: "2025-04-06"
+date: "2025-04-06"
 type: "podcast"
 guest: "Wes Kao"
 channel: "Lenny's Podcast"

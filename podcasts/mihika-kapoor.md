@@ -1,6 +1,6 @@
 ---
 title: "Vision, conviction, and hype: How to build 0 to 1 inside a company | Mihika Kapoor (Product at Figma)"
-publish_date: "2024-04-21"
+date: "2024-04-21"
 type: "podcast"
 guest: "Mihika Kapoor"
 channel: "Lenny's Podcast"

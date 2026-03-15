@@ -1,6 +1,6 @@
 ---
 title: "Meta’s Head of Product (and 29th employee) on working with Mark Zuckerberg, early growth tactics, why PMs are like conductors, and more | Naomi Gleit"
-publish_date: "2024-10-27"
+date: "2024-10-27"
 type: "podcast"
 guest: "Naomi Gleit"
 channel: "Lenny's Podcast"

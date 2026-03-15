@@ -1,6 +1,6 @@
 ---
 title: "What sets great teams apart | Lane Shackleton (CPO of Coda)"
-publish_date: "2023-10-01"
+date: "2023-10-01"
 type: "podcast"
 guest: "Lane Shackleton"
 channel: "Lenny's Podcast"

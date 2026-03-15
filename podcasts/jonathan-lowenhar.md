@@ -1,6 +1,6 @@
 ---
 title: "How a great founder becomes a great CEO | Jonathan Lowenhar (co-founder of Enjoy The Work)"
-publish_date: "2024-12-05"
+date: "2024-12-05"
 type: "podcast"
 guest: "Jonathan Lowenhar"
 channel: "Lenny's Podcast"

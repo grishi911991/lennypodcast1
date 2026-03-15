@@ -1,6 +1,6 @@
 ---
 title: "Inside Etsy’s product, growth, and marketplace evolution | Tim Holley (VP of Product)"
-publish_date: "2023-09-03"
+date: "2023-09-03"
 type: "podcast"
 guest: "Tim Holley"
 channel: "Lenny's Podcast"

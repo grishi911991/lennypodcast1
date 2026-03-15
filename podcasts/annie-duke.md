@@ -1,6 +1,6 @@
 ---
 title: "This will make you a better decision-maker | Annie Duke (author of “Thinking in Bets” and “Quit,” former pro poker player)"
-publish_date: "2024-05-02"
+date: "2024-05-02"
 type: "podcast"
 guest: "Annie Duke"
 channel: "Lenny's Podcast"

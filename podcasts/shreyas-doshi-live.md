@@ -1,5 +1,6 @@
 ---
 title: "Shreyas Doshi Live"
+undated: true
 type: "podcast"
 guest: "Shreyas Doshi Live"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Mastering onboarding | Lauryn Isford (Head of Growth at Airtable)"
-publish_date: "2023-02-12"
+date: "2023-02-12"
 type: "podcast"
 guest: "Lauryn Isford"
 channel: "Lenny's Podcast"

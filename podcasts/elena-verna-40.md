@@ -1,5 +1,6 @@
 ---
 title: "Elena Verna 4.0"
+undated: true
 type: "podcast"
 guest: "Elena Verna 4.0"
 channel: "Lenny's Podcast"

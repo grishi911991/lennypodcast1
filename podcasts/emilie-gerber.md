@@ -1,6 +1,6 @@
 ---
 title: "The ultimate guide to PR | Emilie Gerber (founder of Six Eastern)"
-publish_date: "2024-03-21"
+date: "2024-03-21"
 type: "podcast"
 guest: "Emilie Gerber"
 channel: "Lenny's Podcast"

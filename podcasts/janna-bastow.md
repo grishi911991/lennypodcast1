@@ -1,6 +1,6 @@
 ---
 title: "Building better product roadmaps | Janna Bastow (Mind the Product, ProdPad)"
-publish_date: "2022-10-16"
+date: "2022-10-16"
 type: "podcast"
 guest: "Janna Bastow"
 channel: "Lenny's Podcast"

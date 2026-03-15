@@ -1,6 +1,6 @@
 ---
 title: "Gokul Rajaram on designing your product development process, when and how to hire your first PM, a playbook for hiring leaders, getting ahead in you career, how to get started angel investing, more"
-publish_date: "2022-06-13"
+date: "2022-06-13"
 type: "podcast"
 guest: "Gokul Rajaram"
 channel: "Lenny's Podcast"

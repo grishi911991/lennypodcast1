@@ -1,6 +1,6 @@
 ---
 title: "Relentless curiosity, radical accountability, and HubSpot’s winning growth formula | Christopher Miller (VP of Product, Growth and AI)"
-publish_date: "2023-08-10"
+date: "2023-08-10"
 type: "podcast"
 guest: "Christopher Miller"
 channel: "Lenny's Podcast"

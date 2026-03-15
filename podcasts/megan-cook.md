@@ -1,6 +1,6 @@
 ---
 title: "Lessons from Atlassian: Launching new products, getting buy-in, and staying ahead of the competition | Megan Cook (head of product, Jira)"
-publish_date: "2024-02-04"
+date: "2024-02-04"
 type: "podcast"
 guest: "Megan Cook"
 channel: "Lenny's Podcast"

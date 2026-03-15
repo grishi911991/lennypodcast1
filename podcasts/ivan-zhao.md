@@ -1,6 +1,6 @@
 ---
 title: "Notion’s lost years, its near collapse during Covid, staying small to move fast, the joy and suffering of building horizontal, more | Ivan Zhao (CEO and co-founder)"
-publish_date: "2025-03-06"
+date: "2025-03-06"
 type: "podcast"
 guest: "Ivan Zhao"
 channel: "Lenny's Podcast"

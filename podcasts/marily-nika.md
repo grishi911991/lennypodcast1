@@ -1,6 +1,6 @@
 ---
 title: "AI and product management | Marily Nika (Meta, Google)"
-publish_date: "2023-02-05"
+date: "2023-02-05"
 type: "podcast"
 guest: "Marily Nika"
 channel: "Lenny's Podcast"

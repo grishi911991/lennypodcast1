@@ -1,6 +1,6 @@
 ---
 title: "The engineering mindset | Will Larson (Carta, Stripe, Uber, Calm, Digg)"
-publish_date: "2024-01-07"
+date: "2024-01-07"
 type: "podcast"
 guest: "Will Larson"
 channel: "Lenny's Podcast"

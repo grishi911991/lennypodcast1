@@ -1,6 +1,6 @@
 ---
 title: "Taking control of your career | Ethan Evans (Amazon)"
-publish_date: "2024-01-14"
+date: "2024-01-14"
 type: "podcast"
 guest: "Ethan Evans 2.0"
 channel: "Lenny's Podcast"

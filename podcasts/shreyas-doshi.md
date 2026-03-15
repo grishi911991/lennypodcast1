@@ -1,6 +1,6 @@
 ---
 title: "4 questions Shreyas Doshi wishes he’d asked himself sooner | Former PM leader at Stripe, Twitter, Google"
-publish_date: "2024-10-31"
+date: "2024-10-31"
 type: "podcast"
 guest: "Shreyas Doshi"
 channel: "Lenny's Podcast"

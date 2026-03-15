@@ -1,6 +1,6 @@
 ---
 title: "Mastering product strategy and growing as a PM | Maggie Crowley (Toast, Drift, Tripadvisor)"
-publish_date: "2023-11-05"
+date: "2023-11-05"
 type: "podcast"
 guest: "Maggie Crowley"
 channel: "Lenny's Podcast"

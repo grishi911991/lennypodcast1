@@ -1,6 +1,6 @@
 ---
 title: "Using behavioral science to improve your product | Kristen Berman (Irrational Labs)"
-publish_date: "2022-10-02"
+date: "2022-10-02"
 type: "podcast"
 guest: "Kristen Berman"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "The happiness and pain of product management | Noam Lovinsky (Grammarly, Facebook, YouTube, Thumbtack)"
-publish_date: "2024-03-17"
+date: "2024-03-17"
 type: "podcast"
 guest: "Noam Lovinsky"
 channel: "Lenny's Podcast"

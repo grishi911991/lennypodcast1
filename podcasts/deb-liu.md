@@ -1,6 +1,6 @@
 ---
 title: "How to own your career growth and become a powerful product leader | Deb Liu, Ancestry (ex-Facebook, PayPal)"
-publish_date: "2022-08-04"
+date: "2022-08-04"
 type: "podcast"
 guest: "Deb Liu"
 channel: "Lenny's Podcast"

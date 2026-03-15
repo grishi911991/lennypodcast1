@@ -1,6 +1,6 @@
 ---
 title: "An inside look at Figma’s unique GTM motion | Claire Butler (first GTM hire)"
-publish_date: "2023-09-07"
+date: "2023-09-07"
 type: "podcast"
 guest: "Claire Butler"
 channel: "Lenny's Podcast"

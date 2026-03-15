@@ -1,6 +1,6 @@
 ---
 title: "How Snyk built a product-led growth juggernaut | Ben Williams (VP of Product at Snyk)"
-publish_date: "2022-11-06"
+date: "2022-11-06"
 type: "podcast"
 guest: "Ben Williams"
 channel: "Lenny's Podcast"

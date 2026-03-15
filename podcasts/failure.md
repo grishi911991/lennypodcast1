@@ -1,6 +1,6 @@
 ---
 title: "Failure"
-publish_date: "2023-12-13"
+date: "2023-12-13"
 type: "podcast"
 guest: "Failure"
 channel: "Lenny's Podcast"

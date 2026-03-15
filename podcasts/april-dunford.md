@@ -1,6 +1,6 @@
 ---
 title: "April Dunford on product positioning, segmentation, and optimizing your sales process"
-publish_date: "2022-06-09"
+date: "2022-06-09"
 type: "podcast"
 guest: "April Dunford"
 channel: "Lenny's Podcast"

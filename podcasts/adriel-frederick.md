@@ -1,6 +1,6 @@
 ---
 title: "Humanizing product development | Adriel Frederick (Reddit, Lyft, Facebook)"
-publish_date: "2022-10-20"
+date: "2022-10-20"
 type: "podcast"
 guest: "Adriel Frederick"
 channel: "Lenny's Podcast"

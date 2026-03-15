@@ -1,6 +1,6 @@
 ---
 title: "The things engineers are desperate for PMs to understand | Camille Fournier (author of “The Manager’s Path,” ex-CTO at Rent the Runway)"
-publish_date: "2024-09-15"
+date: "2024-09-15"
 type: "podcast"
 guest: "Camille Fournier"
 channel: "Lenny's Podcast"

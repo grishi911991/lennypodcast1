@@ -1,6 +1,6 @@
 ---
 title: "Good Strategy, Bad Strategy | Richard Rumelt"
-publish_date: "2024-01-21"
+date: "2024-01-21"
 type: "podcast"
 guest: "Richard Rumelt"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "How embracing emotions will accelerate your career | Joe Hudson (executive coach, Art of Accomplishment)"
-publish_date: "2024-08-08"
+date: "2024-08-08"
 type: "podcast"
 guest: "Joe Hudson"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "A better way to plan, build, and ship products | Ryan Singer (creator of “Shape Up,” early employee at 37signals)"
-publish_date: "2025-03-30"
+date: "2025-03-30"
 type: "podcast"
 guest: "Ryan Singer"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "The full-stack PM | Anuj Rathi (Swiggy, Jupiter Money, Flipkart)"
-publish_date: "2023-12-07"
+date: "2023-12-07"
 type: "podcast"
 guest: "Anuj Rathi"
 channel: "Lenny's Podcast"

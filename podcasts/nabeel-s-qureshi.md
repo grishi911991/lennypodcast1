@@ -1,6 +1,6 @@
 ---
 title: "How Palantir built the ultimate founder factory | Nabeel S. Qureshi (founder, writer, ex-Palantir)"
-publish_date: "2025-05-11"
+date: "2025-05-11"
 type: "podcast"
 guest: "Nabeel S. Qureshi"
 channel: "Lenny's Podcast"

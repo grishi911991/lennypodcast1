@@ -1,6 +1,6 @@
 ---
 title: "Billion dollar failures, and billion dollar success | Tom Conrad (Quibi, Pandora, Pets.com, Snap, Zero)"
-publish_date: "2023-11-26"
+date: "2023-11-26"
 type: "podcast"
 guest: "Tom Conrad"
 channel: "Lenny's Podcast"

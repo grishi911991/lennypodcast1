@@ -1,6 +1,6 @@
 ---
 title: "The UX research reckoning is here | Judd Antin (Airbnb, Meta)"
-publish_date: "2024-01-04"
+date: "2024-01-04"
 type: "podcast"
 guest: "Judd Antin"
 channel: "Lenny's Podcast"

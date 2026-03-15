@@ -1,6 +1,6 @@
 ---
 title: "Lessons on building product sense, navigating AI, optimizing the first mile, and making it through the messy middle | Scott Belsky (Adobe, Behance)"
-publish_date: "2023-05-18"
+date: "2023-05-18"
 type: "podcast"
 guest: "Scott Belsky"
 channel: "Lenny's Podcast"

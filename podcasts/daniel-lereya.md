@@ -1,6 +1,6 @@
 ---
 title: "Inside monday.com’s transformation: radical transparency, impact over output, and their path to $1B ARR | Daniel Lereya (Chief Product and Technology Officer)"
-publish_date: "2025-04-27"
+date: "2025-04-27"
 type: "podcast"
 guest: "Daniel Lereya"
 channel: "Lenny's Podcast"

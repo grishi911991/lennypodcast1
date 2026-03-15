@@ -1,6 +1,6 @@
 ---
 title: "The ultimate guide to Martech | Austin Hay (Reforge, Ramp, Runway)"
-publish_date: "2023-08-13"
+date: "2023-08-13"
 type: "podcast"
 guest: "Austin Hay"
 channel: "Lenny's Podcast"

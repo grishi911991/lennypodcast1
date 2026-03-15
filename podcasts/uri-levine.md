@@ -1,6 +1,6 @@
 ---
 title: "Lessons from a two-time unicorn builder, 50-time startup advisor, and 20-time company board member | Uri Levine (co-founder of Waze)"
-publish_date: "2024-06-09"
+date: "2024-06-09"
 type: "podcast"
 guest: "Uri Levine"
 channel: "Lenny's Podcast"

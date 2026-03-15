@@ -1,6 +1,6 @@
 ---
 title: "A framework for PM skill development | Vikrama Dhiman (Gojek)"
-publish_date: "2024-05-12"
+date: "2024-05-12"
 type: "podcast"
 guest: "Vikrama Dhiman"
 channel: "Lenny's Podcast"

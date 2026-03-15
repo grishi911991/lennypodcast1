@@ -1,6 +1,6 @@
 ---
 title: "Founder-led sales | Pete Kazanjy (Founding Sales, Atrium)"
-publish_date: "2022-12-15"
+date: "2022-12-15"
 type: "podcast"
 guest: "Pete Kazanjy"
 channel: "Lenny's Podcast"

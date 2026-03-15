@@ -1,6 +1,6 @@
 ---
 title: "How Notion leveraged community to build a $10B business | Camille Ricketts (Notion, First Round Capital)"
-publish_date: "2022-12-11"
+date: "2022-12-11"
 type: "podcast"
 guest: "Camille Ricketts"
 channel: "Lenny's Podcast"

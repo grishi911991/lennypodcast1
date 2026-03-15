@@ -1,6 +1,6 @@
 ---
 title: "An operator’s guide to product strategy | Chandra Janakiraman (CPO at VRChat, ex-Meta, Headspace, Zynga)"
-publish_date: "2025-01-26"
+date: "2025-01-26"
 type: "podcast"
 guest: "Chandra Janakiraman"
 channel: "Lenny's Podcast"

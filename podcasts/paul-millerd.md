@@ -1,6 +1,6 @@
 ---
 title: "Redefining success, money, and belonging | Paul Millerd (The Pathless Path)"
-publish_date: "2023-11-19"
+date: "2023-11-19"
 type: "podcast"
 guest: "Paul Millerd"
 channel: "Lenny's Podcast"

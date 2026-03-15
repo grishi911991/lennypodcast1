@@ -1,6 +1,6 @@
 ---
 title: "How to ask the right questions, project confidence, and win over skeptics | Paige Costello (Asana, Intercom, Intuit)"
-publish_date: "2023-07-09"
+date: "2023-07-09"
 type: "podcast"
 guest: "Paige Costello"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Inside OpenAI | Logan Kilpatrick (head of developer relations)"
-publish_date: "2024-02-08"
+date: "2024-02-08"
 type: "podcast"
 guest: "Logan Kilpatrick"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Building Anchor, selling to Spotify, and lessons learned | Maya Prohovnik (Spotify’s Head of Podcast Product)"
-publish_date: "2023-09-28"
+date: "2023-09-28"
 type: "podcast"
 guest: "Maya Prohovnik"
 channel: "Lenny's Podcast"

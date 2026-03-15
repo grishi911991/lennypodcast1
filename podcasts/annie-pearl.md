@@ -1,6 +1,6 @@
 ---
 title: "Behind the scenes of Calendly’s rapid growth | Annie Pearl (CPO)"
-publish_date: "2023-02-26"
+date: "2023-02-26"
 type: "podcast"
 guest: "Annie Pearl"
 channel: "Lenny's Podcast"

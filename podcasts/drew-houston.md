@@ -1,6 +1,6 @@
 ---
 title: "Behind the founder: Drew Houston (Dropbox)"
-publish_date: "2025-01-09"
+date: "2025-01-09"
 type: "podcast"
 guest: "Drew Houston"
 channel: "Lenny's Podcast"

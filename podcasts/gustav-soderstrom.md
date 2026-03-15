@@ -1,5 +1,6 @@
 ---
 title: "Gustav Söderström"
+undated: true
 type: "podcast"
 guest: "Gustav Söderström"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "How to break out of autopilot and create the life you want | Graham Weaver (Stanford GSB professor, founder of Alpine Investors)"
-publish_date: "2025-01-16"
+date: "2025-01-16"
 type: "podcast"
 guest: "Graham Weaver"
 channel: "Lenny's Podcast"

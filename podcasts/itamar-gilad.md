@@ -1,6 +1,6 @@
 ---
 title: "Becoming evidence-guided | Itamar Gilad (Gmail, YouTube, Microsoft)"
-publish_date: "2023-09-21"
+date: "2023-09-21"
 type: "podcast"
 guest: "Itamar Gilad"
 channel: "Lenny's Podcast"

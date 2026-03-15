@@ -1,6 +1,6 @@
 ---
 title: "Lessons in product leadership and AI strategy from Glean, Google, Amazon, and Slack | Tamar Yehoshua (Product at Glean, ex-Google and Slack)"
-publish_date: "2024-09-26"
+date: "2024-09-26"
 type: "podcast"
 guest: "Tamar Yehoshua"
 channel: "Lenny's Podcast"

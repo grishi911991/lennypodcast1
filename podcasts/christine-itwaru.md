@@ -1,6 +1,6 @@
 ---
 title: "Understanding the role of product ops | Christine Itwaru (Pendo)"
-publish_date: "2023-02-16"
+date: "2023-02-16"
 type: "podcast"
 guest: "Christine Itwaru"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Building a magical AI code editor used by over 1 million developers in four months: The untold story of Windsurf | Varun Mohan (co-founder and CEO)"
-publish_date: "2025-04-20"
+date: "2025-04-20"
 type: "podcast"
 guest: "Varun Mohan"
 channel: "Lenny's Podcast"

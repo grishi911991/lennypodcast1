@@ -1,6 +1,6 @@
 ---
 title: "Lessons from 1,000+ YC startups: Resilience, tar pit ideas, pivoting, more | Dalton Caldwell (Y Combinator, Managing Director)"
-publish_date: "2024-04-18"
+date: "2024-04-18"
 type: "podcast"
 guest: "Dalton Caldwell"
 channel: "Lenny's Podcast"

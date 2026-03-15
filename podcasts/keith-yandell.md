@@ -1,6 +1,6 @@
 ---
 title: "Leading with empathy | Keith Yandell (DoorDash, Uber)"
-publish_date: "2023-02-09"
+date: "2023-02-09"
 type: "podcast"
 guest: "Keith Yandell"
 channel: "Lenny's Podcast"

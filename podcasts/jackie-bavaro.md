@@ -1,6 +1,6 @@
 ---
 title: "Jackie Bavaro on getting better at product strategy, what exactly is strategy, PM pitfalls to avoid, advancing your career, getting into management, and much more"
-publish_date: "2022-06-16"
+date: "2022-06-16"
 type: "podcast"
 guest: "Jackie Bavaro"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Building a long and meaningful career | Nikhyl Singhal (Meta, Google)"
-publish_date: "2023-06-11"
+date: "2023-06-11"
 type: "podcast"
 guest: "Nikhyl Singhal"
 channel: "Lenny's Podcast"

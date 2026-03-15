@@ -1,6 +1,6 @@
 ---
 title: "Teresa Torres on how to interview customers, automating continuous discovery, the opportunity solution tree framework, making the case for user research, common interviewing mistakes, and much more"
-publish_date: "2022-06-30"
+date: "2022-06-30"
 type: "podcast"
 guest: "Teresa Torres"
 channel: "Lenny's Podcast"

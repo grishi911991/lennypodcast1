@@ -1,6 +1,6 @@
 ---
 title: "Strategies for becoming less distracted and improving focus | Nir Eyal (author of Indistractable and Hooked)"
-publish_date: "2023-12-29"
+date: "2023-12-29"
 type: "podcast"
 guest: "Nir Eyal"
 channel: "Lenny's Podcast"

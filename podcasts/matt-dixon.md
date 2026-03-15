@@ -1,6 +1,6 @@
 ---
 title: "The surprising truth about what closes deals: Insights from 2.5m sales conversations | Matt Dixon (author of The Challenger Sale and The JOLT Effect)"
-publish_date: "2024-05-30"
+date: "2024-05-30"
 type: "podcast"
 guest: "Matt Dixon"
 channel: "Lenny's Podcast"

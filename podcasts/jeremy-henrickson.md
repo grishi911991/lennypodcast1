@@ -1,6 +1,6 @@
 ---
 title: "Moving fast and navigating uncertainty | Jeremy Henrickson (Rippling, Coinbase)"
-publish_date: "2023-06-04"
+date: "2023-06-04"
 type: "podcast"
 guest: "Jeremy Henrickson"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Behind the product: Replit | Amjad Masad (co-founder and CEO)"
-publish_date: "2024-11-21"
+date: "2024-11-21"
 type: "podcast"
 guest: "Amjad Masad"
 channel: "Lenny's Podcast"

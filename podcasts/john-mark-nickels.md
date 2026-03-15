@@ -1,6 +1,6 @@
 ---
 title: "Becoming a conscious leader: Leading without fear, finding your life’s objective function, and getting better at vision and strategy | John Mark Nickels (Uber, Waymo, DoorDash)"
-publish_date: "2024-10-06"
+date: "2024-10-06"
 type: "podcast"
 guest: "John Mark Nickels"
 channel: "Lenny's Podcast"

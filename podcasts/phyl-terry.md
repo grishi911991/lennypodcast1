@@ -1,6 +1,6 @@
 ---
 title: "Land your dream job in today’s market: negotiation tactics, job search councils, and more | Phyl Terry (Author, “Never Search Alone”)"
-publish_date: "2024-09-12"
+date: "2024-09-12"
 type: "podcast"
 guest: "Phyl Terry"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "10 lessons on bootstrapping a $200m business | Patrick Campbell (ProfitWell)"
-publish_date: "2023-02-19"
+date: "2023-02-19"
 type: "podcast"
 guest: "Patrick Campbell"
 channel: "Lenny's Podcast"

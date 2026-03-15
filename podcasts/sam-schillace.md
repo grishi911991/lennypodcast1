@@ -1,6 +1,6 @@
 ---
 title: "How to be more innovative | Sam Schillace (Microsoft deputy CTO, creator of Google Docs)"
-publish_date: "2024-01-11"
+date: "2024-01-11"
 type: "podcast"
 guest: "Sam Schillace"
 channel: "Lenny's Podcast"

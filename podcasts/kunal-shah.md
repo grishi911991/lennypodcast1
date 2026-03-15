@@ -1,6 +1,6 @@
 ---
 title: "Kunal Shah on winning in India, second-order thinking, the philosophy of startups, and more"
-publish_date: "2024-03-24"
+date: "2024-03-24"
 type: "podcast"
 guest: "Kunal Shah"
 channel: "Lenny's Podcast"

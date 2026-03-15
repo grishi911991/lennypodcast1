@@ -1,6 +1,6 @@
 ---
 title: "Inside Canva: Coaches not managers, giving away your Legos, and running profitably | Cameron Adams (co-founder and CPO)"
-publish_date: "2024-06-02"
+date: "2024-06-02"
 type: "podcast"
 guest: "Cam Adams"
 channel: "Lenny's Podcast"

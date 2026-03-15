@@ -1,6 +1,6 @@
 ---
 title: "Thinking like a gardener not a builder, organizing teams like slime mold, the adjacent possible, and other unconventional product advice | Alex Komoroske (Stripe, Google)"
-publish_date: "2024-10-03"
+date: "2024-10-03"
 type: "podcast"
 guest: "Alex Komoroske"
 channel: "Lenny's Podcast"

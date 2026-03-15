@@ -1,6 +1,6 @@
 ---
 title: "Picking sharp problems, increasing virality, and unique product frameworks | Oji Udezue (Typeform, Twitter, Calendly, Atlassian)"
-publish_date: "2023-09-14"
+date: "2023-09-14"
 type: "podcast"
 guest: "Oji Udezue"
 channel: "Lenny's Podcast"

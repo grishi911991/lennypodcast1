@@ -1,6 +1,6 @@
 ---
 title: "Developing a growth model + marketplace growth strategy | Dan Hockenmaier (Faire, Thumbtack, Reforge)"
-publish_date: "2022-10-09"
+date: "2022-10-09"
 type: "podcast"
 guest: "Dan Hockenmaier"
 channel: "Lenny's Podcast"

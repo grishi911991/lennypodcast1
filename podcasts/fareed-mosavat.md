@@ -1,6 +1,6 @@
 ---
 title: "How to build trust and grow as a product leader | Fareed Mosavat (Reforge, Slack, Instacart, Zynga, Pixar)"
-publish_date: "2022-10-23"
+date: "2022-10-23"
 type: "podcast"
 guest: "Fareed Mosavat"
 channel: "Lenny's Podcast"

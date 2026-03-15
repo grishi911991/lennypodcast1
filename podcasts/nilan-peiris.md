@@ -1,6 +1,6 @@
 ---
 title: "How to drive word of mouth | Nilan Peiris (CPO of Wise)"
-publish_date: "2023-09-24"
+date: "2023-09-24"
 type: "podcast"
 guest: "Nilan Peiris"
 channel: "Lenny's Podcast"

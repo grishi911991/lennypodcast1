@@ -1,6 +1,6 @@
 ---
 title: "Crafting a compelling product vision | Ebi Atawodi (YouTube, Netflix, Uber)"
-publish_date: "2023-12-03"
+date: "2023-12-03"
 type: "podcast"
 guest: "Ebi Atawodi"
 channel: "Lenny's Podcast"

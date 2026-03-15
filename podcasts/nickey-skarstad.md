@@ -1,6 +1,6 @@
 ---
 title: "Nickey Skarstad (Airbnb, Etsy, Shopify, Duolingo) on translating vision into goals, operationalizing product quality, second-order decisions, brainstorming, influence, and much more"
-publish_date: "2022-07-18"
+date: "2022-07-18"
 type: "podcast"
 guest: "Nickey Skarstad"
 channel: "Lenny's Podcast"

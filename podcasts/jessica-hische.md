@@ -1,6 +1,6 @@
 ---
 title: "How to see like a designer: The hidden power of typography and logos | Jessica Hische (Lettering Artist, Author)"
-publish_date: "2024-10-20"
+date: "2024-10-20"
 type: "podcast"
 guest: "Jessica Hische"
 channel: "Lenny's Podcast"

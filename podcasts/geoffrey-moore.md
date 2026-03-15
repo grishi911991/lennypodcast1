@@ -1,6 +1,6 @@
 ---
 title: "Geoffrey Moore on finding your beachhead, crossing the chasm, and dominating a market"
-publish_date: "2024-01-25"
+date: "2024-01-25"
 type: "podcast"
 guest: "Geoffrey Moore"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Scripts for difficult conversations: Giving hard feedback, navigating defensiveness, the three questions you should end every meeting with, more | Alisa Cohn (executive coach)"
-publish_date: "2025-01-05"
+date: "2025-01-05"
 type: "podcast"
 guest: "Alisa Cohn"
 channel: "Lenny's Podcast"

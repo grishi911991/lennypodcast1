@@ -1,6 +1,6 @@
 ---
 title: "How to build deeper, more robust relationships | Carole Robin (Stanford GSB professor, “Touchy Feely”)"
-publish_date: "2024-04-25"
+date: "2024-04-25"
 type: "podcast"
 guest: "Carole Robin"
 channel: "Lenny's Podcast"

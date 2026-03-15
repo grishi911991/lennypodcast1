@@ -1,6 +1,6 @@
 ---
 title: "Managing nerves, anxiety, and burnout | Jonny Miller (Nervous System Mastery)"
-publish_date: "2024-01-28"
+date: "2024-01-28"
 type: "podcast"
 guest: "Jonny Miller"
 channel: "Lenny's Podcast"

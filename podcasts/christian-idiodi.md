@@ -1,6 +1,6 @@
 ---
 title: "The essence of product management | Christian Idiodi (SVPG)"
-publish_date: "2023-12-21"
+date: "2023-12-21"
 type: "podcast"
 guest: "Christian Idiodi"
 channel: "Lenny's Podcast"

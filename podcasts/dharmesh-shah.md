@@ -1,6 +1,6 @@
 ---
 title: "Zigging vs. zagging: How HubSpot built a $30B company | Dharmesh Shah (co-founder/CTO)"
-publish_date: "2024-04-04"
+date: "2024-04-04"
 type: "podcast"
 guest: "Dharmesh Shah"
 channel: "Lenny's Podcast"

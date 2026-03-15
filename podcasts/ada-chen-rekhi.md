@@ -1,6 +1,6 @@
 ---
 title: "How to make better decisions and build a joyful career | Ada Chen Rekhi (Notejoy, LinkedIn, SurveyMonkey)"
-publish_date: "2023-04-16"
+date: "2023-04-16"
 type: "podcast"
 guest: "Ada Chen Rekhi"
 channel: "Lenny's Podcast"

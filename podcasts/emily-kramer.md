@@ -1,6 +1,6 @@
 ---
 title: "How to build a powerful marketing machine | Emily Kramer (Asana, Carta, MKT1)"
-publish_date: "2022-09-11"
+date: "2022-09-11"
 type: "podcast"
 guest: "Emily Kramer"
 channel: "Lenny's Podcast"

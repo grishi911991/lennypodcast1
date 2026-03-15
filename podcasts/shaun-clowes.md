@@ -1,6 +1,6 @@
 ---
 title: "Why great AI products are all about the data | Shaun Clowes (CPO Confluent, ex-Salesforce, Atlassian)"
-publish_date: "2024-12-29"
+date: "2024-12-29"
 type: "podcast"
 guest: "Shaun Clowes"
 channel: "Lenny's Podcast"

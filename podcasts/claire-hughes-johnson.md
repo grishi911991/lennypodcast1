@@ -1,6 +1,6 @@
 ---
 title: "Lessons from scaling Stripe | Claire Hughes Johnson (former COO of Stripe)"
-publish_date: "2023-03-05"
+date: "2023-03-05"
 type: "podcast"
 guest: "Claire Hughes Johnson"
 channel: "Lenny's Podcast"

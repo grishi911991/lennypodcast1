@@ -1,6 +1,6 @@
 ---
 title: "Building minimum lovable products, stories from WeWork and Airbnb, and thriving as a PM | Jiaona Zhang (Webflow, WeWork, Airbnb, Dropbox)"
-publish_date: "2023-07-02"
+date: "2023-07-02"
 type: "podcast"
 guest: "Jiaona Zhang"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "How Shopify builds a high-intensity culture | Farhan Thawar (VP and Head of Eng)"
-publish_date: "2024-12-19"
+date: "2024-12-19"
 type: "podcast"
 guest: "Farhan Thawar"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "The ultimate guide to adding a PLG motion | Hila Qu (Reforge, GitLab)"
-publish_date: "2023-04-02"
+date: "2023-04-02"
 type: "podcast"
 guest: "Hila Qu"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Storytelling with Nancy Duarte: How to craft compelling presentations and tell a story that sticks"
-publish_date: "2023-06-01"
+date: "2023-06-01"
 type: "podcast"
 guest: "Nancy Duarte"
 channel: "Lenny's Podcast"
