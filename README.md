@@ -1,6 +1,6 @@
 # Lenny's Data
 
-A comprehensive archive of [Lenny's Podcast](https://www.lennyspodcast.com) transcripts and [Lenny's Newsletter](https://www.lennysnewsletter.com) posts, organized for easy use with AI coding assistants and language models.
+A comprehensive archive of [Lenny's Podcast](https://www.lennyspodcast.com) transcripts and [Lenny's Newsletter](https://www.lennysnewsletter.com) posts, in AI-friendly markdown, to inspire you to build something with this unique dataset.
 
 This repo is the full private archive for paid annual subscribers.
 
@@ -22,9 +22,7 @@ This repo is the full private archive for paid annual subscribers.
 
 1. Clone `github.com/LennysNewsletter/lennys-newsletterpodcastdata-all`.
 2. If you prefer a ZIP instead of cloning, sign in at [https://www.lennysdata.com](https://www.lennysdata.com) and download it there.
-3. In Cursor, open the folder and ask: `Find the best files in this repo to learn about [topic].`
-4. In Claude Code, run `claude` in this directory and ask: `Search this repo and summarize the strongest ideas about [topic].`
-5. For MCP access and setup, see [https://www.lennysdata.com/docs/mcp](https://www.lennysdata.com/docs/mcp).
+3. For MCP access and setup, see [https://www.lennysdata.com/docs/mcp](https://www.lennysdata.com/docs/mcp).
 
 ## License
 
