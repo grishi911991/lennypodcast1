@@ -46,9 +46,15 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: LennysNewsletter/lennys-newsletterpodcastdata-tools
-          ref: ${{ steps.tools_ref.outputs.ref }}
+          ref: main
           token: ${{ secrets.TOOLS_REPO_READ_TOKEN != '' && secrets.TOOLS_REPO_READ_TOKEN || secrets.STARTER_REPO_PUSH_TOKEN }}
           path: tools
+          fetch-depth: 0
+
+      - name: Checkout pinned tools commit
+        working-directory: tools
+        run: |
+          git checkout --detach "${{ steps.tools_ref.outputs.ref }}"
 
       - name: Checkout public starter repo
         uses: actions/checkout@v4
