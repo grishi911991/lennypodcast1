@@ -6,7 +6,7 @@ guest: "Nikita Bier"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=bhnfZhJWCWY"
 video_id: "bhnfZhJWCWY"
-description: "Nikita Bier is one of the most in-demand consumer, social, and growth experts in the world. He’s the co-founder of TBH (sold to Meta for more than $30 million) and Gas (sold to Discord for millions more) and has helped more consumer apps that have hit #1 in the app stores than any other person I’ve come across. He currently spends his time advising founders on growth, product, and design and is an investor and advisor to some of the best consumer tech companies, including Flo, Locket, Eight Slee"
+description: "Nikita Bier’s playbook for winning at consumer apps (co-founder of TBH, Gas, advisor, investor), covering product design, consumer products, and go-to-market execution."
 tags: ["design", "b2c", "go-to-market", "product-management", "leadership", "startups"]
 word_count: 15718
 ---

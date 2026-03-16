@@ -4,7 +4,7 @@ date: "2022-07-14"
 type: "podcast"
 guest: "Manik Gupta"
 channel: "Lenny's Podcast"
-description: "Manik Gupta has led two of the most successful consumer products in history—Google Maps, where he was Director of product for the Maps team, and Uber, where he was CPO. After leaving Uber, he spent some time working on a product to help people avoid getting COVID called CVKey, and most recently he took on a role at Microsoft as Corporate Vice President leading many of their consumer efforts."
+description: "Manik Gupta has led two of the most successful consumer products in history—Google Maps, where he was Director of product for the Maps team, and Uber, where he was CPO."
 tags: ["career", "design", "leadership", "b2c", "strategy", "podcast"]
 word_count: 12791
 ---

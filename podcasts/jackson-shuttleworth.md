@@ -6,7 +6,7 @@ guest: "Jackson Shuttleworth"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=_CCwoQZH5hI"
 video_id: "_CCwoQZH5hI"
-description: "Jackson Shuttleworth is a Group PM at Duolingo, where he leads the retention team and the powerful streak feature. The streak feature, which gamifies consecutive days of learning, has been Duolingo’s most important and innovative growth lever and a key driver of their growth to a $14 billion business with almost 600 million users. In our conversation, we dive deep into the history and lessons of this feature:"
+description: "Duolingo streaks, covering growth systems, product design, and measurement and analysis."
 tags: ["growth", "design", "analytics", "leadership", "go-to-market", "product-management"]
 word_count: 17702
 ---

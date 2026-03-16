@@ -6,7 +6,7 @@ guest: "Matt Mullenweg"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Fves5chVZRA"
 video_id: "Fves5chVZRA"
-description: "Why products like Meta’s Llama are “fake open source”"
+description: "Why products like Meta’s Llama are “fake open source”."
 tags: ["design", "b2c", "ai", "engineering", "startups", "strategy"]
 word_count: 18104
 ---

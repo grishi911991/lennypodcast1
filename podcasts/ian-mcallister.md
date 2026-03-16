@@ -6,7 +6,7 @@ guest: "Ian McAllister"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=7gaPPrAd7nc"
 video_id: "7gaPPrAd7nc"
-description: "Ian McAllister is the Senior Director of Product for Vehicles at Uber. Before moving to Uber, Ian spent over a decade directing teams at Amazon, where he created and led Amazon Smile. He was also Director of Product Management at Airbnb. In today’s episode, we discuss Ian’s legendary post about what separates a 1% product manager from everyone else. In our conversation, Ian outlines the most essential PM skills for new PMs, and how to broaden your experience and diversify skills as you move up t"
+description: "What it takes to become a top 1% PM, covering team leadership, product strategy and execution, and career development."
 tags: ["leadership", "product-management", "career", "design", "engineering", "startups"]
 word_count: 12690
 ---

@@ -6,7 +6,7 @@ guest: "Tristan de Montebello"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=BQM3Yq93nVc"
 video_id: "BQM3Yq93nVc"
-description: "Tristan de Montebello is the co-creator of Ultraspeaking, the most effective method I’ve come across for rapidly improving communication and presentation skills. In 2017, Tristan became the fastest person ever to reach the finals of the World Championship of Public Speaking, achieving this feat in just seven months with no prior experience. In our conversation, we discuss:"
+description: "Why most public speaking advice is wrong—and how to finally overcome your speaking anxiety, covering product design, operator lessons, and consumer products."
 tags: ["design", "podcast", "b2c", "newsletter", "startups"]
 word_count: 21297
 ---

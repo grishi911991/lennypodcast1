@@ -6,7 +6,7 @@ guest: "Annie Duke"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=svQMODvIGAE"
 video_id: "svQMODvIGAE"
-description: "Annie Duke is a former professional poker player, a decision-making expert, and a special partner at First Round Capital. She is the author of Thinking in Bets (a national bestseller) and Quit: The Power of Knowing When to Walk Away and the co-founder of the Alliance for Decision Education, a nonprofit whose mission is to improve lives by empowering students through decision skills education. In our conversation, we cover:"
+description: "This will make you a better decision-maker, covering product design, practical product lessons, and career development."
 tags: ["design", "newsletter", "career", "podcast"]
 word_count: 14577
 ---

@@ -6,7 +6,7 @@ guest: "Austin Hay"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=B79p85DHLkU"
 video_id: "B79p85DHLkU"
-description: "Austin Hay is currently Head of Marketing Technology at Ramp and was previously the VP of Business Operations at Runway, the VP of Growth at mParticle, and the fourth employee at the unicorn Branch Metrics. In 2022 he sold his online course, the Marketing Technology Academy, to Reforge, where he now teaches Martech and has a program launching in the fall. He’s consulted on Martech and growth for companies including Notion, Airbnb, Robinhood, Postmates, Walmart, JPMorgan Chase, and many others. I"
+description: "Martech, covering growth systems, strategic decision-making, and product design."
 tags: ["growth", "strategy", "design", "leadership", "b2b", "b2c"]
 word_count: 17002
 ---

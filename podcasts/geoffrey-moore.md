@@ -6,7 +6,7 @@ guest: "Geoffrey Moore"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=RBbINB5HSHk"
 video_id: "RBbINB5HSHk"
-description: "The “chasm” is the gap between success with early adopters and success with the mainstream market. Crossing the chasm requires selling to “pragmatist customers” who, unlike early adopters, will not buy on the basis of a vision. Instead, pragmatists need a “compelling reason to buy” and a high degree of trust in the technology."
+description: "The “chasm” is the gap between success with early adopters and success with the mainstream market. Crossing the chasm requires selling to “pragmatist customers” who, unlike early adopters, will not buy on the basis of a vision."
 tags: ["strategy", "design", "go-to-market", "pricing", "b2b", "b2c"]
 word_count: 15322
 ---

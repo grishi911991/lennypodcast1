@@ -6,7 +6,7 @@ guest: "Kayvon Beykpour"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=MKDnDueTvKk"
 video_id: "MKDnDueTvKk"
-description: "Kayvon Beykpour was the longest-serving head of product at Twitter and was GM of Twitter’s consumer division until the platform was acquired by Elon Musk. He originally joined Twitter in 2015 through the acquisition of his company, Periscope, the largest live video streaming platform at the time. Periscope pioneered technology that inspired Instagram Live, TikTok Live, Facebook Live, and other social networks’ expansion into video streaming. In our conversation, we discuss:"
+description: "Being fired, meeting Elon, changing stagnant culture, building consumer product, more, covering team leadership, product design, and consumer products."
 tags: ["leadership", "design", "b2c", "engineering", "product-management", "growth"]
 word_count: 17153
 ---

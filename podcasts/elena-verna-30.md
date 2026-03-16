@@ -4,7 +4,7 @@ date: "2022-06-23"
 type: "podcast"
 guest: "Elena Verna 3.0"
 channel: "Lenny's Podcast"
-description: "Elena Verna has led growth at some of today’s most successful B2B businesses, including Miro as CMO, Surveymonkey as SVP of Growth, and now at Amplitude as interim Head of Growth. She’s also worked closely with over a dozen companies on growth and product strategy, including companies like MongoDB, Clockwise, and Netlify (where she sits on the board of directors). Elena is undoubtedly one of the smartest people on growth strategy in the world."
+description: "Elena Verna has led growth at some of today’s most successful B2B businesses, including Miro as CMO, Surveymonkey as SVP of Growth, and now at Amplitude as interim Head of Growth."
 tags: ["growth", "leadership", "b2b", "strategy", "startups", "career"]
 word_count: 17127
 ---

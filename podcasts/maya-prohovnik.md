@@ -6,7 +6,7 @@ guest: "Maya Prohovnik"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=1gXNOJEWajU"
 video_id: "1gXNOJEWajU"
-description: "Maya Prohovnik is currently Spotify’s Head of Podcast Product. She was employee #1 at Anchor, which was acquired by Spotify in 2019 and now powers more than 80% of all new podcasts created in the world. In 2023, Maya was named one of the Most Important People in Podcasting by The Hollywood Reporter . In today’s episode, we discuss: • How Maya operationalizes “dogfooding” • How to balance data-driven decision-making and intuition • Strategies for preserving startup culture in a large organization"
+description: "Building Anchor, selling to Spotify, and lessons learned, covering team leadership, product design, and consumer products."
 tags: ["leadership", "design", "b2c", "podcast", "strategy", "b2b"]
 word_count: 15123
 ---

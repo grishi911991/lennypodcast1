@@ -6,7 +6,7 @@ guest: "Shweta Shriva"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=VtNmAjNF3Tc"
 video_id: "VtNmAjNF3Tc"
-description: "Shweta Shrivastava is a Senior Product Leader at Waymo, an autonomous driving technology company backed by Alphabet. Prior to joining Waymo, she was the CPO of Nauto, where she also worked on AI-assisted driver tools. Shweta has worked in product for over 15 years in senior roles at several companies, including Amazon and Cisco. In today’s episode, we discuss:"
+description: "Product lessons from Waymo, covering product design, product strategy and execution, and team leadership."
 tags: ["design", "product-management", "leadership", "podcast", "b2b", "b2c"]
 word_count: 7777
 ---

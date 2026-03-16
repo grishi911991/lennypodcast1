@@ -6,7 +6,7 @@ guest: "Evan LaPointe"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=GECtyEj9UPA"
 video_id: "GECtyEj9UPA"
-description: "Evan LaPointe is the founder of CORE Sciences, which teaches companies and individuals how our brains work and how that translates to improved collaboration, better products, faster decision-making, and more growth. Previously, Evan was the co-founder of Satellite, the fourth-largest analytics product on the internet today (it mostly runs behind the scenes, and pretty much everyone listening will have used it today without knowing it), which was acquired by Adobe, where he later ran product stra"
+description: "Improve strategy, influence, and decision-making by understanding your brain, covering product design, team leadership, and measurement and analysis."
 tags: ["design", "leadership", "analytics", "startups", "podcast", "growth"]
 word_count: 23725
 ---

@@ -6,7 +6,7 @@ guest: "Paul Adams"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=R-Geamq9xc0"
 video_id: "R-Geamq9xc0"
-description: "Paul Adams is the longtime chief product officer at Intercom, where he leads the product management, product design, data science, and research teams. Before Intercom, Paul was the global head of brand design at Facebook, a senior user researcher at Google, and a product designer at Dyson. He’s also a best-selling author , a podcast host , and a public speaker. In today’s episode, we discuss: • Practical advice on integrating AI into your organization • Tips and tools for learning AI as a PM • H"
+description: "What AI means for your product strategy, covering product design, AI product work, and consumer products."
 tags: ["design", "ai", "b2c", "leadership", "strategy", "career"]
 word_count: 15214
 ---

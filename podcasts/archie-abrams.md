@@ -6,7 +6,7 @@ guest: "Archie Abrams"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Vlph3dn4jnU"
 video_id: "Vlph3dn4jnU"
-description: "Archie Abrams is the VP of Product and Head of Growth at Shopify, where he leads a 600+ person growth org across product, design, engineering, data, ops, and growth marketing. Shopify powers over 10% of e-commerce in the United States, with $235 billion in GMV in 2023 (roughly the size of Finland’s economy). He previously led Consumer product and growth at Lyft and was at Udemy for 8 years as SVP of Product having joined the company when it was 10 people. In our conversation, we discuss:"
+description: "Why Shopify bans KPIs, optimizes for churn, prioritizes intuition, and builds toward a 100-year vision, covering measurement and analysis, growth systems, and product design."
 tags: ["analytics", "growth", "design", "pricing", "strategy", "b2b"]
 word_count: 13940
 ---

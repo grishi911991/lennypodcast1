@@ -6,7 +6,7 @@ guest: "John Mark Nickels"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=W7o40qcYHlM"
 video_id: "W7o40qcYHlM"
-description: "JM Nickels is a Senior Director of Product Management at Uber. Previously, he was Head of Product for Commercialization at Waymo and led product teams at DoorDash. JM is also a coach and advisor focused on conscious leadership. In our conversation, we discuss:"
+description: "Leading without fear, finding your life’s objective function, and getting better at vision and strategy, covering team leadership, product design, and pricing decisions."
 tags: ["leadership", "design", "pricing", "career", "product-management", "engineering"]
 word_count: 14972
 ---

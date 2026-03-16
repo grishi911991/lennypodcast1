@@ -6,7 +6,7 @@ guest: "Hamilton Helmer"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=hKq1_KPSqy0"
 video_id: "hKq1_KPSqy0"
-description: "Hamilton Helmer is one of the world’s leading experts on business strategy and the author of the seminal book 7 Powers: The Foundations of Business Strategy , which provides a comprehensive framework for understanding what it really takes to achieve and sustain a competitive advantage. With more than three decades of experience in the strategic consulting industry, Hamilton has advised over 200 companies—from burgeoning startups to Fortune 100 giants—on how to identify, build, and leverage their"
+description: "Business strategy with Hamilton Helmer (author of 7 Powers), covering strategic decision-making, startup building, and product design."
 tags: ["strategy", "startups", "design", "go-to-market", "b2b", "leadership"]
 word_count: 9650
 ---

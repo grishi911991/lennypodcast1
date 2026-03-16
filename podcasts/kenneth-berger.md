@@ -6,7 +6,7 @@ guest: "Kenneth Berger"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=KSCjl_VIdak"
 video_id: "KSCjl_VIdak"
-description: "Kenneth Berger coaches startup leaders on how to prevent burnout, advocate for their desired lifestyle, and make a meaningful impact on the world. He’s spent more than 20 years in the tech industry, is a former founder backed by top investors, and was the first product manager at Slack. Kenneth’s core mission is to help startup leaders change the world by learning to ask for what they want, living with integrity, and building genuine relationships even with the people they find most challenging."
+description: "Kenneth Berger coaches startup leaders on how to prevent burnout, advocate for their desired lifestyle, and make a meaningful impact on the world. He’s spent more than 20 years in the tech industry, is a former founder backed by top investors, and was the first product manager at Slack."
 tags: ["leadership", "strategy", "product-management", "startups", "career", "design"]
 word_count: 14534
 ---

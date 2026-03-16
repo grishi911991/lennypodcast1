@@ -6,7 +6,7 @@ guest: "Chandra Janakiraman"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=WFLH8Af2f30"
 video_id: "WFLH8Af2f30"
-description: "The difference between “small s” and “big S” strategy"
+description: "The difference between “small s” and “big S” strategy."
 tags: ["strategy", "design", "leadership", "product-management", "b2c", "organization"]
 word_count: 19014
 ---

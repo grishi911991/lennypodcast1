@@ -6,7 +6,7 @@ guest: "Kunal Shah"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=EgBOVDzUUAA"
 video_id: "EgBOVDzUUAA"
-description: "Kunal Shah is one of the most well-known and admired product leaders in India. He is the CEO and founder of CRED, an Indian-based fintech startup valued at over $6 billion. Prior to CRED, he founded three other startups, including Freecharge, which he sold for over $400 million to Snapdeal. He has also been an advisor to India’s most influential organizations. In our conversation, we discuss:"
+description: "Winning in India, second-order thinking, the philosophy of startups, and more, covering product design, startup building, and pricing decisions."
 tags: ["design", "startups", "pricing", "strategy", "b2b", "go-to-market"]
 word_count: 17534
 ---

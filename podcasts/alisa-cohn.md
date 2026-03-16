@@ -6,7 +6,7 @@ guest: "Alisa Cohn"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=bvF0ZM8DjuI"
 video_id: "bvF0ZM8DjuI"
-description: "Alisa Cohn is an executive coach who has worked with C-suite executives at startups like Venmo, Etsy, Wirecutter, and DraftKings, and Fortune 500 companies like Microsoft, Google, Pfizer, Dell, and IBM. Inc. Magazine named Alisa one of the top 100 leadership speakers, and she was named one of the Top 50 coaches in the world by Thinkers50 and the #1 startup coach for the past four years by Global Gurus. She is also the author of From Start-Up to Grown-Up , which won the 2022 Independent Press Awa"
+description: "Giving hard feedback, navigating defensiveness, the three questions you should end every meeting with, more, covering team leadership, career development, and product design."
 tags: ["leadership", "career", "design", "startups", "podcast", "strategy"]
 word_count: 17181
 ---

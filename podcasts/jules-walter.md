@@ -6,7 +6,7 @@ guest: "Jules Walter"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=zn2JNbZwf00"
 video_id: "zn2JNbZwf00"
-description: "Jules Walter is a product leader at YouTube and co-founder of both the Black Product Managers Network and Codepath.org. Previously, he led monetization and mobile growth teams at Slack. He’s also a very well-known leader in the broader product community. In today’s episode, we discuss the skills that matter most to PMs, and how to build those skills. We also spend quite a bit of time talking about the importance of finding mentors to help you learn new skills, how to nail your next job interview"
+description: "Leveraging mentors to uplevel your career, covering career development, product strategy and execution, and growth systems."
 tags: ["career", "product-management", "growth", "leadership", "design", "startups"]
 word_count: 13229
 ---

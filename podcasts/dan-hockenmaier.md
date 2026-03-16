@@ -6,7 +6,7 @@ guest: "Dan Hockenmaier"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=AlTQ6O2qooI"
 video_id: "AlTQ6O2qooI"
-description: "Dan Hockenmaier is an expert on marketplace strategy and growth. He was previously the Director of Growth at Thumbtack as well as a partner at Reforge, where he co-created the monetization track. Currently, he is the Head of Strategy and Analytics at Faire. In today’s episode, Dan shares the building blocks of a growth model, important considerations when building your growth model, and how to get started. We also chat about retention best practices, the complexity of building a marketplace, the"
+description: "Developing a growth model + marketplace growth strategy, covering growth systems, product design, and strategic decision-making."
 tags: ["growth", "design", "strategy", "b2b", "analytics", "leadership"]
 word_count: 13914
 ---

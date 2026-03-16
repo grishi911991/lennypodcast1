@@ -6,7 +6,7 @@ guest: "Shaun Clowes"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=yVS1gTAQYSU"
 video_id: "yVS1gTAQYSU"
-description: "Shaun Clowes is the chief product officer at Confluent and former CPO at Salesforce’s MuleSoft and at Metromile. He was also the first head of growth at Atlassian, where he led product for Jira Agile and built the first-ever B2B growth team. In our conversation, we discuss:"
+description: "Why great AI products are all about the data, covering product strategy and execution, team leadership, and AI product work."
 tags: ["product-management", "leadership", "ai", "design", "career", "b2b"]
 word_count: 16459
 ---

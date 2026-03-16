@@ -6,7 +6,7 @@ guest: "Eli Schwartz"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Z71yGshPTwk"
 video_id: "Z71yGshPTwk"
-description: "Eli Schwartz is a leading SEO consultant and the author of Product-Led SEO. He has worked with industry giants like Zapier, Tinder, Coinbase, Quora, LinkedIn, and WordPress to build and execute global SEO strategies that significantly enhanced their organic visibility at scale. In our conversation, Eli shares:"
+description: "Rethinking SEO in the age of AI, covering AI product work, go-to-market execution, and growth systems."
 tags: ["ai", "go-to-market", "growth", "newsletter", "design", "podcast"]
 word_count: 23526
 ---

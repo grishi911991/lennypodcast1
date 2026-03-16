@@ -6,7 +6,7 @@ guest: "Logan Kilpatrick"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=XkMbkWG2ca4"
 video_id: "XkMbkWG2ca4"
-description: "Logan Kilpatrick leads developer relations at OpenAI, supporting developers building with the OpenAI API and ChatGPT. He is also on the board of directors at NumFOCUS, the nonprofit organization that supports open source projects like Jupyter, Pandas, NumPy, and more. Before OpenAI, Logan was a machine-learning engineer at Apple and advised NASA on open source policy. In our conversation, we discuss:"
+description: "Inside OpenAI, covering AI product work, product design, and engineering tradeoffs."
 tags: ["ai", "design", "engineering", "leadership", "go-to-market", "b2b"]
 word_count: 13523
 ---

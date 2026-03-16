@@ -6,7 +6,7 @@ guest: "Sean Ellis"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=VjJ6xcv7e8s"
 video_id: "VjJ6xcv7e8s"
-description: "Sean Ellis is one of the earliest and most influential thinkers and operators in growth. He coined the term “growth hacking,” invented the ICE prioritization framework, was one of the earliest people to use freemium as a growth lever, and, most famously, developed the Sean Ellis Test for product-market fit (which a large percentage of founders use today to track if they’ve found PMF). Over the course of his career, Sean was head of growth at Dropbox and Eventbrite; helped companies like Microsof"
+description: "The original growth hacker reveals his secrets, covering growth systems, strategic decision-making, and product design."
 tags: ["growth", "strategy", "design", "startups", "analytics", "leadership"]
 word_count: 18767
 ---

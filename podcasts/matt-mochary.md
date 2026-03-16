@@ -6,7 +6,7 @@ guest: "Matt Mochary"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=bCel0X2Ta7U"
 video_id: "bCel0X2Ta7U"
-description: "Matt Mochary is a full-time executive coach who has worked with some of the biggest names in tech, including investor Naval Ravikant and the CEOs of Notion, OpenAI, Rippling, Coinbase, Reddit, Front, Flexport, Opendoor, and many others. In today’s podcast, we talk about the skill of firing people, why it’s so important to get right, and Matt’s framework for approaching layoffs. We go deep on recognizing emotions like anger and fear, and what to pay attention to when you feel angry or fearful. He"
+description: "Fire people with grace, work through fear, and nurture innovation, covering team leadership, startup building, and consumer products."
 tags: ["leadership", "startups", "b2c", "podcast", "career", "design"]
 word_count: 13325
 ---

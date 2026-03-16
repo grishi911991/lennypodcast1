@@ -6,7 +6,7 @@ guest: "Rahul Vohra"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=0igjSRZyX-w"
 video_id: "0igjSRZyX-w"
-description: "Rahul Vohra is the founder and CEO of Superhuman. Prior to Superhuman, Rahul founded Rapportive, the first Gmail plug-in to scale to millions of users, which he sold to LinkedIn in 2012. He is also a prominent angel investor, and his fund has invested $50 million in over 120 companies, including Placer, Supabase, Mercury, Zip, ClassDojo, and Writer."
+description: "Rahul Vohra is the founder and CEO of Superhuman. Prior to Superhuman, Rahul founded Rapportive, the first Gmail plug-in to scale to millions of users, which he sold to LinkedIn in 2012."
 tags: ["design", "strategy", "growth", "career", "leadership", "startups"]
 word_count: 15232
 ---

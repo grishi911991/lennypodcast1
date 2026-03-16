@@ -6,7 +6,7 @@ guest: "Inbal S"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=f10s3rxKaJw"
 video_id: "f10s3rxKaJw"
-description: "Inbal Shani is the chief product officer at GitHub, where she leads core product management, along with product strategy, marketing, open source, and communities, including the development of GitHub Copilot. Prior to joining GitHub, she led engineering and product teams at Amazon and Microsoft. In today’s conversation, we discuss: • What Inbal believes is overhyped and underhyped in the rapidly changing field of AI • How AI-driven code generation is changing software development • Her take on wh"
+description: "The future of AI in software development, covering engineering tradeoffs, AI product work, and product design."
 tags: ["engineering", "ai", "design", "leadership", "product-management", "growth"]
 word_count: 9787
 ---

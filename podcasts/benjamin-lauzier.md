@@ -6,7 +6,7 @@ guest: "Benjamin Lauzier"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=CYwgStMln6U"
 video_id: "CYwgStMln6U"
-description: "Benjamin Lauzier has been building and scaling marketplaces for almost 15 years. He was the VP of product and growth at Thumbtack, where he rebuilt the product team and Thumbtack’s growth levers, re-architected their revenue model, and helped double the company’s growth within three years. Prior to Thumbtack, Ben was at Lyft for six years, where he led the supply side of the product organization to a point where 1% of U.S. workers were driving for Lyft every month. Currently, he advises marketpl"
+description: "Liquidity, growth levers, quality, and more, covering strategic decision-making, product design, and growth systems."
 tags: ["strategy", "design", "growth", "leadership", "startups", "career"]
 word_count: 15595
 ---

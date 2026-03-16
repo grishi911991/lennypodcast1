@@ -6,7 +6,7 @@ guest: "Anton Osika"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=DZtGxNs9AVg"
 video_id: "DZtGxNs9AVg"
-description: "Anton Osika is the co-founder and CEO of Lovable, which is building what they call “the last piece of software”—an AI-powered tool that turns descriptions into working products without requiring any coding knowledge. Since launching three months ago, Lovable hit $4 million ARR in the first four weeks and $10 million ARR in two months with a team of just 15 people, making it Europe’s fastest-growing startup ever ."
+description: "Anton Osika is the co-founder and CEO of Lovable, which is building what they call “the last piece of software”—an AI-powered tool that turns descriptions into working products without requiring any coding knowledge."
 tags: ["design", "ai", "engineering", "go-to-market", "leadership", "startups"]
 word_count: 11871
 ---

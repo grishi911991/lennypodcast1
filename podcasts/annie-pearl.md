@@ -6,7 +6,7 @@ guest: "Annie Pearl"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=-tUIGpgmsZw"
 video_id: "-tUIGpgmsZw"
-description: "Annie Pearl is the Chief Product Officer at Calendly. Previously, she was Chief Product Officer at Glassdoor, as well as Director of Product Management at Box. She was named one of the most influential women in Bay Area business by the San Francisco Business Times . In today’s episode, Annie shares three paths into product management and advice on how to get your foot in the door. She also gives us an inside look at how Calendly’s product teams are structured, how they transitioned from solely P"
+description: "Behind the scenes of Calendly’s rapid growth, covering product strategy and execution, team leadership, and product design."
 tags: ["product-management", "leadership", "design", "strategy", "growth", "career"]
 word_count: 12846
 ---

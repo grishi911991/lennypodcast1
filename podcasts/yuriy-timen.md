@@ -4,7 +4,7 @@ date: "2022-09-01"
 type: "podcast"
 guest: "Yuriy Timen"
 channel: "Lenny's Podcast"
-description: "Yuriy Timen was Global Head of Marketing and Growth at Grammarly, and is now a full-time growth advisor, having worked with more than a dozen companies, including Canva, Airtable, Whimsical, Otter.ai, Oyster, Flo Health, and Clay. In today’s episode, Yuriy discusses the ever-changing world of growth, emerging growth tactics, and how to find your growth engine. You’ll learn the most effective strategies for driving user acquisition, how to balance and diversify organic and paid channels, when it’"
+description: "Grow a subscription business, covering growth systems, consumer products, and product design."
 tags: ["growth", "b2c", "design", "strategy", "startups", "b2b"]
 word_count: 11154
 ---

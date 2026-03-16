@@ -6,7 +6,7 @@ guest: "Dalton Caldwell"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=m7LvNTbaqSI"
 video_id: "m7LvNTbaqSI"
-description: "Dalton Caldwell is Managing Director and Group Partner at Y Combinator. Prior to YC, he was the co-founder and CEO of imeem (acquired by MySpace in 2009) and the co-founder and CEO of App.net . During his time at YC, he’s advised more than 35 YC unicorns, including DoorDash, Amplitude, Webflow, and Retool, and has worked across 21 different YC batches. He’s also racked up more than 6,500 office hours with founders. In our conversation, we discuss:"
+description: "Resilience, tar pit ideas, pivoting, more, covering startup building, product design, and measurement and analysis."
 tags: ["startups", "design", "analytics", "career", "podcast"]
 word_count: 15463
 ---

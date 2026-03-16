@@ -6,7 +6,7 @@ guest: "Donna Lichaw"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=7fA8DMMUNPI"
 video_id: "7fA8DMMUNPI"
-description: "Donna Lichaw is an internationally sought-after executive coach, keynote speaker, and best-selling author. She helps visionary founders, CEOs, and executive teams level up their leadership and scale their impact while staying true to their mission, purpose, and themselves. Donna works with leaders at companies like Google, Disney, Twitter, Microsoft, Mailchimp, and Adobe, as well as a plethora of mission-driven startups and nonprofits. In our conversation, we discuss:"
+description: "Discover your superpowers, own your story, and unlock personal growth, covering team leadership, product design, and strategic decision-making."
 tags: ["leadership", "design", "strategy", "startups", "career", "podcast"]
 word_count: 14227
 ---

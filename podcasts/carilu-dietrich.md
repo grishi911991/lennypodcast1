@@ -6,7 +6,7 @@ guest: "Carilu Dietrich"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Pm7QSWDIEUc"
 video_id: "Pm7QSWDIEUc"
-description: "Carilu Dietrich is a former CMO, most notably the Head of Marketing who took Atlassian public. These days she’s an advisor to CEOs and CMOs of hypergrowth B2B companies and has worked with companies like Miro, Segment, Bill.com, 1Password, Productboard, Sprout Social, Weights & Biases, and more. In today’s episode, we discuss:"
+description: "Achieve hypergrowth in your business and career, covering career development, growth systems, and team leadership."
 tags: ["career", "growth", "leadership", "design", "strategy", "pricing"]
 word_count: 11797
 ---

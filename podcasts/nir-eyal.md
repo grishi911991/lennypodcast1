@@ -6,7 +6,7 @@ guest: "Nir Eyal"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=WSscIIY609c"
 video_id: "WSscIIY609c"
-description: "Nir Eyal is the author of two best-selling books, Hooked: How to Build Habit-Forming Products and Indistractable: How to Control Your Attention and Choose Your Life . He writes, consults, and teaches at the intersection of psychology, technology, and business. His books have sold over 1 million copies in more than 30 languages; he has taught at Stanford’s Graduate School of Business and its Design School; and he has started and sold two startups since 2003. In our conversation, we discuss: • Str"
+description: "Strategies for becoming less distracted and improving focus, covering strategic decision-making, product design, and consumer products."
 tags: ["strategy", "design", "b2c", "career", "growth", "podcast"]
 word_count: 18240
 ---

@@ -6,7 +6,7 @@ guest: "Jessica Hische"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=tLLqE6Ia8-U"
 video_id: "tLLqE6Ia8-U"
-description: "Jessica Hische is a lettering artist and New York Times bestselling author based in Oakland, California. She specializes in typographical work for logos, film, books, and other commercial applications. Her clients include Wes Anderson, The United States Postal Service, Target, Hallmark, and Penguin Books, and her work has been featured in design and illustration annuals both in the U.S. and internationally. She’s been named a Print Magazine New Visual Artist (20 under 30), one of Forbes 30 under"
+description: "The hidden power of typography and logos, covering product design, team leadership, and go-to-market execution."
 tags: ["design", "leadership", "go-to-market", "newsletter", "strategy", "podcast"]
 word_count: 14730
 ---

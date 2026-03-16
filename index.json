@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-03-15T22:19:27.323128+00:00",
+  "generated_at": "2026-03-16T17:23:53.683071+00:00",
   "podcasts": [
     {
       "title": "Sequoia CEO coach: Why it’s never been easier to start a company, and never been harder to scale one | Brian Halligan (co-founder, HubSpot)",
@@ -31,7 +31,7 @@
       ],
       "word_count": 18219,
       "date": "2026-02-08",
-      "description": "Lazar Jovanovic is a full-time professional vibe coder at Lovable. His job is to build both internal tools and customer-facing products purely using AI, while not having a coding background. In this conversation, he breaks down the tactics, workflows, and framework that let him ship production-quality products using only AI.",
+      "description": "Lazar Jovanovic is a full-time professional vibe coder at Lovable. His job is to build both internal tools and customer-facing products purely using AI, while not having a coding background.",
       "guest": "Lazar Jovanovic"
     },
     {
@@ -46,7 +46,7 @@
       ],
       "word_count": 19452,
       "date": "2026-02-01",
-      "description": "Dr. Becky Kennedy is a clinical psychologist, the bestselling author of Good Inside , and the founder of a parenting platform used by millions. Known for her practical, psychology-based approach to parenting, Dr. Becky shares how the same principles that help parents raise resilient children can make you a much more effective leader. In this conversation, she breaks down why all human systems—whether families or companies—operate on the same fundamental principles, and how understanding these dy",
+      "description": "Working with difficult adults, covering product design, team leadership, and practical product lessons.",
       "guest": "Dr. Becky Kennedy"
     },
     {
@@ -78,7 +78,7 @@
       ],
       "word_count": 21523,
       "date": "2026-01-25",
-      "description": "Jason’s five-step framework: logo retention, pricing, NRR, marketing channels, target market",
+      "description": "Jason’s five-step framework: logo retention, pricing, NRR, marketing channels, target market.",
       "guest": "Jason Cohen"
     },
     {
@@ -94,7 +94,7 @@
       ],
       "word_count": 14839,
       "date": "2026-01-18",
-      "description": "The complete AI workflow that lets non-technical people build real products in Cursor",
+      "description": "The complete AI workflow that lets non-technical people build real products in Cursor.",
       "guest": "Zevi Arnovitz"
     },
     {
@@ -110,7 +110,7 @@
       ],
       "word_count": 19233,
       "date": "2026-01-15",
-      "description": "Sam Lessin is a partner at Slow Ventures, a former VP of Product at Facebook, and a two-time founder who’s now teaching etiquette to Silicon Valley’s founders. In this unconventional episode, Sam explains why proper etiquette has become a vital skill for founders in 2026—especially as technology becomes more central to society and trust becomes harder to build. His etiquette book and courses have become surprisingly popular, teaching founders how to “show up in a room with a low heart rate” and",
+      "description": "Silicon Valley’s missing etiquette playbook, covering startup building, product design, and operator lessons.",
       "guest": "Sam Lessin"
     },
     {
@@ -126,7 +126,7 @@
       ],
       "word_count": 17382,
       "date": "2026-01-12",
-      "description": "How to set up and use Codex in VS Code and terminal environments for both simple and complex coding tasks",
+      "description": "How to set up and use Codex in VS Code and terminal environments for both simple and complex coding tasks.",
       "guest": "Alexander Embiricos"
     },
     {
@@ -142,7 +142,7 @@
       ],
       "word_count": 17885,
       "date": "2026-01-04",
-      "description": "Molly Graham has worked for some of tech’s most effective leaders, including Mark Zuckerberg, Sheryl Sandberg, Chamath Palihapitiya, and Bret Taylor. Today she leads Glue Club, a community for leaders navigating rapid scale, growth, and change. She’s best known for her “Give away your Legos” framework and her collection of practical mental models for leading through hypergrowth.",
+      "description": "Molly Graham has worked for some of tech’s most effective leaders, including Mark Zuckerberg, Sheryl Sandberg, Chamath Palihapitiya, and Bret Taylor. Today she leads Glue Club, a community for leaders navigating rapid scale, growth, and change.",
       "guest": "Molly Graham"
     },
     {
@@ -158,7 +158,7 @@
       ],
       "word_count": 25973,
       "date": "2026-01-01",
-      "description": "Jason Lemkin is the founder of SaaStr, the world’s largest community for software founders, and a veteran SaaS investor who has deployed over $200 million into B2B startups. After his last salesperson quit, Jason made a radical decision: replace his entire go-to-market team with AI agents. What started as an experiment has transformed into a new operating model, where 20 AI agents managed by just 1.2 humans now do the work previously handled by a team of 10 SDRs and AEs. In this conversation, Ja",
+      "description": "We replaced our sales team with 20 AI agents—here’s what happened, covering B2B products, startup building, and team leadership.",
       "guest": "Jason M Lemkin"
     },
     {
@@ -190,7 +190,7 @@
       ],
       "word_count": 14417,
       "date": "2025-12-07",
-      "description": "Edwin Chen is the founder and CEO of Surge AI, the company that teaches AI what’s good and bad, powering frontier labs with elite data, environments, and evaluations. Surge surpassed $1 billion in revenue with under 100 employees last year, completely bootstrapped—the fastest company in history to reach this milestone. Before founding Surge, Edwin was a research scientist at Google, Facebook, and Twitter and studied mathematics, computer science, and linguistics at MIT.",
+      "description": "Edwin Chen is the founder and CEO of Surge AI, the company that teaches AI what’s good and bad, powering frontier labs with elite data, environments, and evaluations. Surge surpassed $1 billion in revenue with under 100 employees last year, completely bootstrapped—the fastest company in history to reach this milestone.",
       "guest": "Edwin Chen"
     },
     {
@@ -206,7 +206,7 @@
       ],
       "word_count": 13085,
       "date": "2025-12-04",
-      "description": "Tomer Cohen is the longtime chief product officer at LinkedIn, where he’s pioneering the Full Stack Builder program, a radical new approach to product development that fully embraces what AI makes possible. Under his leadership, LinkedIn has scrapped its traditional Associate Product Manager program and replaced it with an Associate Product Builder program that teaches coding, design, and PM skills together. He’s also introduced a formal “Full Stack Builder” title and career ladder, enabling any",
+      "description": "Why LinkedIn is turning PMs into AI-powered \"full stack builders”, covering product design, team leadership, and AI product work.",
       "guest": "Tomer Cohen"
     },
     {
@@ -254,7 +254,7 @@
       ],
       "word_count": 16198,
       "date": "2025-11-20",
-      "description": "Stewart Butterfield is the co-founder of Slack and Flickr, two of the most influential products in internet history. After selling Slack to Salesforce in one of tech’s biggest acquisitions, he’s been focused on family, philanthropy, and creative projects. In this rare podcast appearance, Stewart shares the product frameworks and leadership principles that most contributed to his success. From “utility curves” to “the owner’s delusion” to “hyper-realistic work-like activities,” his thoughts on cr",
+      "description": "Mental models for building products people love ft. Stewart Butterfield, covering product design, B2B products, and consumer products.",
       "guest": "Stewart Butterfield"
     },
     {
@@ -270,7 +270,7 @@
       ],
       "word_count": 11555,
       "date": "2025-11-16",
-      "description": "Dr. Fei-Fei Li is known as the “godmother of AI.” She’s been at the center of AI’s biggest breakthroughs for over two decades. She spearheaded ImageNet, the dataset that sparked the deep-learning revolution we’re living right now, served as Google Cloud’s Chief AI Scientist, directed Stanford’s Artificial Intelligence Lab, and co-founded Stanford’s Institute for Human-Centered AI. In this conversation, Fei-Fei shares the rarely told history of how we got here—including the wild fact that just ni",
+      "description": "Jobs, robots & why world models are next, covering AI product work, product design, and consumer products.",
       "guest": "Dr. Fei Fei Li"
     },
     {
@@ -286,7 +286,7 @@
       ],
       "word_count": 24473,
       "date": "2025-11-13",
-      "description": "Grant Lee is the co-founder of Gamma, the AI-powered presentation tool that’s one of the hottest and most interesting AI startups in the world right now. They’re valued at over $2 billion, and they hit $100 million ARR in just over two years, with a lean team of just around 50 people. Unlike many fast-growing AI startups, Gamma has been profitable for most of its history, has not raised significant funding, and they built a massive business in a category most investors dismissed. In fact, one in",
+      "description": "Inside the rise of Gamma, covering strategic decision-making, product design, and growth systems.",
       "guest": "Grant Lee"
     },
     {
@@ -302,7 +302,7 @@
       ],
       "word_count": 14531,
       "date": "2025-11-09",
-      "description": "Jen Abel is GM of Enterprise at State Affairs and co-founded Jellyfish, a consultancy that helps founders learn zero-to-one enterprise sales. She’s one of the smartest people I’ve ever met on learning enterprise sales, and in this follow-up to our first chat two years ago (covering the zero to $1 million ARR founder-led sales phase), we focus on the skills founders need to learn to go from $1M to $10M ARR.",
+      "description": "Jen Abel is GM of Enterprise at State Affairs and co-founded Jellyfish, a consultancy that helps founders learn zero-to-one enterprise sales. She’s one of the smartest people I’ve ever met on learning enterprise sales, and in this follow-up to our first chat two years ago (covering the zero to $1 million ARR.",
       "guest": "Jen Abel"
     },
     {
@@ -318,7 +318,7 @@
       ],
       "word_count": 13679,
       "date": "2025-11-02",
-      "description": "Melanie Perkins is CEO and co-founder of Canva, currently valued at over $42 billion, generating over $3 billion in annual revenue, with more than 240 million monthly active users and, incredibly, eight consecutive years of profitability. But the journey was far from smooth. Melanie was rejected by over 100 investors during her first fundraising round, her team spent two years without being able to ship a new feature during a technical rewrite, and the company pivoted early from a yearbook publi",
+      "description": "The woman behind Canva shares how she built a $42B company from nothing, covering product design, strategic decision-making, and startup building.",
       "guest": "Melanie Perkins"
     },
     {
@@ -334,7 +334,7 @@
       ],
       "word_count": 14839,
       "date": "2025-10-26",
-      "description": "Dhanji R. Prasanna is the chief technology officer at Block (formerly Square), where he’s managed more than 4,000 engineers over the past two years. Under his leadership, Block has become one of the most AI-native large companies in the world. Before becoming CTO, Dhanji wrote an “AI manifesto” to CEO Jack Dorsey that sparked a company-wide transformation (and his promotion to CTO).",
+      "description": "Dhanji R. Prasanna is the chief technology officer at Block (formerly Square), where he’s managed more than 4,000 engineers over the past two years. Under his leadership, Block has become one of the most AI-native large companies in the world.",
       "guest": "Dhanji R. Prasanna"
     },
     {
@@ -350,7 +350,7 @@
       ],
       "word_count": 15296,
       "date": "2025-10-23",
-      "description": "Chip Huyen is a core developer on Nvidia’s Nemo platform, a former AI researcher at Netflix, and taught machine learning at Stanford. She’s a two-time founder and the author of two widely read books on AI, including AI Engineering , which has been the most-read book on the O’Reilly platform since its launch. Unlike many AI commentators, Chip has built multiple successful AI products and platforms and works directly with enterprises on their AI strategies, giving her unique visibility into what’s",
+      "description": "Al Engineering 101 with Chip Huyen (Nvidia, Stanford, Netflix), covering AI product work, product design, and engineering tradeoffs.",
       "guest": "Chip Huyen"
     },
     {
@@ -366,7 +366,7 @@
       ],
       "word_count": 14088,
       "date": "2025-10-19",
-      "description": "Nicole Forsgren created the most widely used frameworks for measuring developer productivity—DORA and SPACE. She wrote the foundational book Accelerate and is about to release her newest book, Frictionless , a practical guide for helping teams move faster in the AI era. She’s currently Senior Director of Developer Intelligence at Google.",
+      "description": "Nicole Forsgren created the most widely used frameworks for measuring developer productivity—DORA and SPACE. She wrote the foundational book Accelerate and is about to release her newest book, Frictionless , a practical guide for helping teams move faster in the AI era.",
       "guest": "Nicole Forsgren"
     },
     {
@@ -382,7 +382,7 @@
       ],
       "word_count": 17522,
       "date": "2025-10-10",
-      "description": "Robby Stein is VP of Product at Google, where he oversees the core products of Google Search—including the new AI Overviews, AI Mode, search ranking, Google Lens, and more. Previously, he led consumer products at Instagram, where he and his teams built Stories, Reels, Close Friends, and other key features now used by billions.",
+      "description": "Robby Stein is VP of Product at Google, where he oversees the core products of Google Search—including the new AI Overviews, AI Mode, search ranking, Google Lens, and more.",
       "guest": "Robby Stein"
     },
     {
@@ -398,7 +398,7 @@
       ],
       "word_count": 16353,
       "date": "2025-10-09",
-      "description": "Jason Droege is the CEO of Scale AI, a company that provides foundational training data to every major AI lab. He previously co-founded Scour with Travis Kalanick and built Uber Eats from idea to $20 billion in revenue. In this conversation, Jason shares lessons from getting sued for $250 billion, discovering restaurant economics by weighing sandwich ingredients, and over 25 years of launching transformative technology businesses.",
+      "description": "Jason Droege is the CEO of Scale AI, a company that provides foundational training data to every major AI lab. He previously co-founded Scour with Travis Kalanick and built Uber Eats from idea to $20 billion in revenue.",
       "guest": "Jason Droege"
     },
     {
@@ -510,7 +510,7 @@
       ],
       "word_count": 19567,
       "date": "2025-09-08",
-      "description": "Scott Wu is the co-founder and CEO of Cognition Labs, the creators of Devin, an AI agent designed to function as a junior engineer on software development teams. In this conversation, Scott demonstrates how his team uses their own product to accelerate development workflows, reduce engineering toil, and handle routine tasks asynchronously. Scott walks us through real examples of how Devin integrates into Cognition’s daily operations—from researching and implementing new features to responding to",
+      "description": "How Devin replaces your junior engineers with infinite AI interns that never sleep, covering AI product work, product design, and engineering tradeoffs.",
       "guest": "Scott Wu"
     },
     {
@@ -766,7 +766,7 @@
       ],
       "word_count": 21888,
       "date": "2025-06-12",
-      "description": "Bob Baxley is a design leader who has shaped products used by billions at Apple, Pinterest, Yahoo, and ThoughtSpot. During his eight years at Apple, he led design for the online store and the App Store, and witnessed the iPhone’s transformative launch while working under Steve Jobs. A student of history turned software craftsman, Bob discovered his calling after exploring photography, filmmaking, and music, ultimately recognizing software as the most powerful creative medium of our time. Bob cha",
+      "description": "35 years of product design wisdom from Apple, Disney, Pinterest, and beyond, covering product design, team leadership, and startup building.",
       "guest": "Bob Baxley"
     },
     {
@@ -846,7 +846,7 @@
       ],
       "word_count": 10749,
       "date": "2025-05-15",
-      "description": "Dmitry Zlokazov is the head of product at Revolut, the $45 billion fintech giant operating in over 50 countries, serving more than 50 million customers, and producing some of the world’s top product leaders. Dmitry shares his hard-won lessons, contrarian org design principles, and day-to-day practices that power Revolut’s relentless shipping velocity, culture of ownership, and unparalleled “wow” product experience.",
+      "description": "Dmitry Zlokazov is the head of product at Revolut, the $45 billion fintech giant operating in over 50 countries, serving more than 50 million customers, and producing some of the world’s top product leaders.",
       "guest": "Dmitry Zlokazov"
     },
     {
@@ -878,7 +878,7 @@
       ],
       "word_count": 11633,
       "date": "2025-05-08",
-      "description": "Jerry Colonna is a world-renowned executive coach, a former venture capitalist, and the co-founder and CEO of Reboot, an executive coaching firm that combines practical leadership development with deeper self-inquiry. With over 27 years of coaching experience, he has guided countless leaders through the challenges of scaling companies, building teams, and navigating the emotional complexities of leadership. Known for his radical-self-inquiry approach, Jerry helps leaders uncover the unconscious",
+      "description": "How have I been complicit in creating the conditions I say I don’t want?, covering product design, team leadership, and consumer products.",
       "guest": "Jerry Colonna"
     },
     {
@@ -894,7 +894,7 @@
       ],
       "word_count": 13291,
       "date": "2025-05-01",
-      "description": "Michael Truell is the co-founder and CEO of Anysphere, the company behind Cursor—the fastest-growing AI code editor in the world, reaching $300 million in annual recurring revenue just two years after its launch. In this conversation, Michael shares his vision for the future, lessons learned, and advice for preparing for the fast-approaching AI future.",
+      "description": "Michael Truell is the co-founder and CEO of Anysphere, the company behind Cursor—the fastest-growing AI code editor in the world, reaching $300 million in annual recurring revenue just two years after its launch.",
       "guest": "Michael Truell"
     },
     {
@@ -926,7 +926,7 @@
       ],
       "word_count": 15852,
       "date": "2025-04-20",
-      "description": "Brex —The banking solution for startups Productboard —Make products that matter Coda —The all-in-one collaborative workspace",
+      "description": "Building a magical AI code editor used by over 1 million developers in four months: The untold story of Windsurf, covering engineering tradeoffs, product design, and AI product work.",
       "guest": "Varun Mohan"
     },
     {
@@ -1006,7 +1006,7 @@
       ],
       "word_count": 16344,
       "date": "2025-03-27",
-      "description": "Gaurav Misra is the co-founder and CEO of Captions, an AI-powered video creation company and one of the most successful consumer AI products in the world today. Previously he was a product leader at Snap, where he created the design engineering function and spent years helping develop features used by hundreds of millions of users worldwide. With a background in both engineering and design, Gaurav brings a unique cross-functional perspective to product development.",
+      "description": "Gaurav Misra is the co-founder and CEO of Captions, an AI-powered video creation company and one of the most successful consumer AI products in the world today. Previously he was a product leader at Snap, where he created the design engineering function and spent years helping develop features used by hundreds of.",
       "guest": "Gaurav Misra"
     },
     {
@@ -1022,7 +1022,7 @@
       ],
       "word_count": 15232,
       "date": "2025-03-23",
-      "description": "Rahul Vohra is the founder and CEO of Superhuman. Prior to Superhuman, Rahul founded Rapportive, the first Gmail plug-in to scale to millions of users, which he sold to LinkedIn in 2012. He is also a prominent angel investor, and his fund has invested $50 million in over 120 companies, including Placer, Supabase, Mercury, Zip, ClassDojo, and Writer.",
+      "description": "Rahul Vohra is the founder and CEO of Superhuman. Prior to Superhuman, Rahul founded Rapportive, the first Gmail plug-in to scale to millions of users, which he sold to LinkedIn in 2012.",
       "guest": "Rahul Vohra"
     },
     {
@@ -1038,7 +1038,7 @@
       ],
       "word_count": 17090,
       "date": "2025-03-13",
-      "description": "Eric Simons is the founder and CEO of StackBlitz, the company behind Bolt—the #1 web-based AI coding agent and one of the fastest-growing products in history. After nearly shutting down, StackBlitz launched Bolt on Twitter and exploded from zero to $40 million ARR and 1 million monthly active users in about five months.",
+      "description": "Eric Simons is the founder and CEO of StackBlitz, the company behind Bolt—the #1 web-based AI coding agent and one of the fastest-growing products in history. After nearly shutting down, StackBlitz launched Bolt on Twitter and exploded from zero to $40 million ARR and 1 million monthly active users in about five.",
       "guest": "Eric Simons"
     },
     {
@@ -1054,7 +1054,7 @@
       ],
       "word_count": 11871,
       "date": "2025-03-09",
-      "description": "Anton Osika is the co-founder and CEO of Lovable, which is building what they call “the last piece of software”—an AI-powered tool that turns descriptions into working products without requiring any coding knowledge. Since launching three months ago, Lovable hit $4 million ARR in the first four weeks and $10 million ARR in two months with a team of just 15 people, making it Europe’s fastest-growing startup ever .",
+      "description": "Anton Osika is the co-founder and CEO of Lovable, which is building what they call “the last piece of software”—an AI-powered tool that turns descriptions into working products without requiring any coding knowledge.",
       "guest": "Anton Osika"
     },
     {
@@ -1086,7 +1086,7 @@
       ],
       "word_count": 18104,
       "date": "2025-03-02",
-      "description": "Why products like Meta’s Llama are “fake open source”",
+      "description": "Why products like Meta’s Llama are “fake open source”.",
       "guest": "Matt Mullenweg"
     },
     {
@@ -1102,7 +1102,7 @@
       ],
       "word_count": 19828,
       "date": "2025-02-27",
-      "description": "Keith Coleman (VP of product) and Jay Baxter (founding ML engineer), the minds behind Community Notes, reveal how a small, scrappy team inside Twitter/X built the most trusted crowdsourced information system on the internet—one that’s changing the way we understand truth online. What you’ll learn:",
+      "description": "An inside look at X’s Community Notes, covering consumer products, product design, and AI product work.",
       "guest": "Keith Coleman & Jay Baxter"
     },
     {
@@ -1118,7 +1118,7 @@
       ],
       "word_count": 12112,
       "date": "2025-02-09",
-      "description": "Karina Nguyen leads research at OpenAI, where she’s been pivotal in developing groundbreaking products like Canvas, Tasks, and the o1 language model. Before OpenAI, Karina was at Anthropic, where she led post-training and evaluation work for Claude 3 models, created a document upload feature with 100,000 context windows, and contributed to numerous other innovations. With experience as an engineer at the New York Times and as a designer at Dropbox and Square, Karina has a rare firsthand perspect",
+      "description": "Why soft skills are the future of work, covering AI product work, product design, and engineering tradeoffs.",
       "guest": "Karina Nguyen"
     },
     {
@@ -1134,7 +1134,7 @@
       ],
       "word_count": 16755,
       "date": "2025-01-30",
-      "description": "Nan Yu is the head of product at Linear, one of the most beloved and fastest-growing B2B SaaS products out there today, and the gold standard for high-performing tech teams. In our conversation, we discuss:",
+      "description": "Linear’s secret to building beloved B2B products, covering product design, B2B products, and team leadership.",
       "guest": "Nan Yu"
     },
     {
@@ -1150,7 +1150,7 @@
       ],
       "word_count": 19014,
       "date": "2025-01-26",
-      "description": "The difference between “small s” and “big S” strategy",
+      "description": "The difference between “small s” and “big S” strategy.",
       "guest": "Chandra Janakiraman"
     },
     {
@@ -1166,7 +1166,7 @@
       ],
       "word_count": 12853,
       "date": "2025-01-16",
-      "description": "Graham Weaver teaches a top-rated course at Stanford’s Graduate School of Business (GSB), where he often unexpectedly ends up helping students figure out what to do with their lives. He is also the founder and CEO of Alpine Investors, a people-driven private equity firm. In our conversation, we discuss:",
+      "description": "Break out of autopilot and creating the life you want, covering product design, career development, and B2B products.",
       "guest": "Graham Weaver"
     },
     {
@@ -1182,7 +1182,7 @@
       ],
       "word_count": 18455,
       "date": "2025-01-09",
-      "description": "Drew Houston is the co-founder and CEO of Dropbox. Under his leadership, Dropbox has grown from a simple idea to a service used by over 700 million registered users globally, with a valuation exceeding $9 billion. Drew has led Dropbox through multiple phases, from explosive viral growth, to battling all the tech giants at once, to reinventing the company for the future of work. In our conversation, he opens up about:",
+      "description": "Drew Houston (Dropbox), covering product design, startup building, and go-to-market execution.",
       "guest": "Drew Houston"
     },
     {
@@ -1198,7 +1198,7 @@
       ],
       "word_count": 17181,
       "date": "2025-01-05",
-      "description": "Alisa Cohn is an executive coach who has worked with C-suite executives at startups like Venmo, Etsy, Wirecutter, and DraftKings, and Fortune 500 companies like Microsoft, Google, Pfizer, Dell, and IBM. Inc. Magazine named Alisa one of the top 100 leadership speakers, and she was named one of the Top 50 coaches in the world by Thinkers50 and the #1 startup coach for the past four years by Global Gurus. She is also the author of From Start-Up to Grown-Up , which won the 2022 Independent Press Awa",
+      "description": "Giving hard feedback, navigating defensiveness, the three questions you should end every meeting with, more, covering team leadership, career development, and product design.",
       "guest": "Alisa Cohn"
     },
     {
@@ -1214,7 +1214,7 @@
       ],
       "word_count": 16459,
       "date": "2024-12-29",
-      "description": "Shaun Clowes is the chief product officer at Confluent and former CPO at Salesforce’s MuleSoft and at Metromile. He was also the first head of growth at Atlassian, where he led product for Jira Agile and built the first-ever B2B growth team. In our conversation, we discuss:",
+      "description": "Why great AI products are all about the data, covering product strategy and execution, team leadership, and AI product work.",
       "guest": "Shaun Clowes"
     },
     {
@@ -1230,7 +1230,7 @@
       ],
       "word_count": 10741,
       "date": "2024-12-22",
-      "description": "Marc Benioff is the co-founder and CEO of Salesforce, the second-largest software company in the world. He started programming at age 15, selling his first program for $75, and went on to build Salesforce into a company worth more than $300 billion that also owns Slack, Tableau, Quip, and MuleSoft. Marc is known as a marketing legend, and is now leading Salesforce into the era of AI agents. In our conversation, we discuss:",
+      "description": "Number two is I need to find more fuel in the company to fuel this idea because this is clearly a breakthrough product, so how do I get everyone focused on it, covering B2B products, product design, and team leadership.",
       "guest": "Marc Benioff"
     },
     {
@@ -1246,7 +1246,7 @@
       ],
       "word_count": 22297,
       "date": "2024-12-19",
-      "description": "Farhan Thawar is the head of engineering at Shopify, where he oversees more than 1,000 engineers and a platform that powers over 10% of all U.S. e-commerce. Before Shopify, he was VP of engineering at Pivotal Labs and Xtreme Labs, and co-founder of Helpful.com. In our conversation, Farhan shares:",
+      "description": "How Shopify builds a high-intensity culture, covering product design, engineering tradeoffs, and career development.",
       "guest": "Farhan Thawar"
     },
     {
@@ -1262,7 +1262,7 @@
       ],
       "word_count": 17702,
       "date": "2024-12-15",
-      "description": "Jackson Shuttleworth is a Group PM at Duolingo, where he leads the retention team and the powerful streak feature. The streak feature, which gamifies consecutive days of learning, has been Duolingo’s most important and innovative growth lever and a key driver of their growth to a $14 billion business with almost 600 million users. In our conversation, we dive deep into the history and lessons of this feature:",
+      "description": "Duolingo streaks, covering growth systems, product design, and measurement and analysis.",
       "guest": "Jackson Shuttleworth"
     },
     {
@@ -1278,7 +1278,7 @@
       ],
       "word_count": 8572,
       "date": "2024-12-08",
-      "description": "Seth Godin is a legend. He’s a marketer, teacher, entrepreneur, and author of more than 20 books, including Purple Cow , Permission Marketing , and Linchpin . He also writes one of the most popular and longest-running blogs in the world (approaching publishing 10,000 in a row !) and continues to shape how we think about marketing, brand, product, and creating lasting change in the world. In our conversation, we discuss:",
+      "description": "Seth Godin's best tactics for building remarkable products, strategies, brands and more, covering product design, team leadership, and strategic decision-making.",
       "guest": "Seth Godin"
     },
     {
@@ -1294,7 +1294,7 @@
       ],
       "word_count": 16945,
       "date": "2024-12-05",
-      "description": "Jonathan Lowenhar is the co-founder of Enjoy The Work, an executive coaching firm that helps founders become great CEOs. Over the past decade, Enjoy The Work has supported over 165 founders on their journey to becoming better leaders. In our conversation, we discuss:",
+      "description": "How a great founder becomes a great CEO, covering startup building, product design, and team leadership.",
       "guest": "Jonathan Lowenhar"
     },
     {
@@ -1310,7 +1310,7 @@
       ],
       "word_count": 10137,
       "date": "2024-11-21",
-      "description": "Amjad Masad is the co-founder and CEO of Replit, a browser-based coding environment that allows anyone to write and deploy code. Replit has 34 million users globally and is one of the fastest-growing developer communities in the world. Prior to Replit, Amjad worked at Facebook, where he led the JavaScript infrastructure team and contributed to popular open-source developer tools. Additionally, he played a key role as a founding engineer at the online coding school Codecademy. In our conversation",
+      "description": "Behind the product: Replit, covering product design, AI product work, and engineering tradeoffs.",
       "guest": "Amjad Masad"
     },
     {
@@ -1326,7 +1326,7 @@
       ],
       "word_count": 12260,
       "date": "2024-11-17",
-      "description": "Raaz Herzberg is the chief marketing officer and VP of product strategy at Wiz. Wiz hit $100 million ARR within 18 months (the fastest growth in startup history) and, five years in, is generating over $500 million ARR. It also serves over 45% of the Fortune 100. Raaz was one of the first five employees at Wiz, joining as the first product manager, and helped the team pivot to what may be the most intense PMF in history. Before Wiz, Raaz led security products at Microsoft, including Azure Sentine",
+      "description": "The fastest-growing startup in history, covering product design, team leadership, and strategic decision-making.",
       "guest": "Raaz Herzberg"
     },
     {
@@ -1342,7 +1342,7 @@
       ],
       "word_count": 13940,
       "date": "2024-11-07",
-      "description": "Archie Abrams is the VP of Product and Head of Growth at Shopify, where he leads a 600+ person growth org across product, design, engineering, data, ops, and growth marketing. Shopify powers over 10% of e-commerce in the United States, with $235 billion in GMV in 2023 (roughly the size of Finland’s economy). He previously led Consumer product and growth at Lyft and was at Udemy for 8 years as SVP of Product having joined the company when it was 10 people. In our conversation, we discuss:",
+      "description": "Why Shopify bans KPIs, optimizes for churn, prioritizes intuition, and builds toward a 100-year vision, covering measurement and analysis, growth systems, and product design.",
       "guest": "Archie Abrams"
     },
     {
@@ -1358,7 +1358,7 @@
       ],
       "word_count": 14194,
       "date": "2024-10-31",
-      "description": "Shreyas Doshi is a former product leader at Stripe, Twitter, Google, and Yahoo. He’s now a full-time advisor and coach to founders and executives. Shreyas is known for his incredibly insightful writing on products, which has garnered him a passionate following in the PM and startup community. Last week, we sat down together at the very first Lenny and Friends Summit in San Francisco for a special live episode. We covered:",
+      "description": "4 questions Shreyas Doshi wishes he’d asked himself sooner, covering team leadership, product design, and engineering tradeoffs.",
       "guest": "Shreyas Doshi"
     },
     {
@@ -1374,7 +1374,7 @@
       ],
       "word_count": 18004,
       "date": "2024-10-27",
-      "description": "Naomi Gleit is head of product at Meta, joined as employee #29, and is the longest-serving executive at Meta other than Mark Zuckerberg. She’s been at the center of some of the company’s most foundational products, including Facebook’s early growth team. In our conversation, we discuss:",
+      "description": "Meta’s Head of Product (and 29th employee) on working with Mark Zuckerberg, early growth tactics, why PMs are like conductors, and more, covering product strategy and execution, team leadership, and strategic decision-making.",
       "guest": "Naomi Gleit"
     },
     {
@@ -1390,7 +1390,7 @@
       ],
       "word_count": 14730,
       "date": "2024-10-20",
-      "description": "Jessica Hische is a lettering artist and New York Times bestselling author based in Oakland, California. She specializes in typographical work for logos, film, books, and other commercial applications. Her clients include Wes Anderson, The United States Postal Service, Target, Hallmark, and Penguin Books, and her work has been featured in design and illustration annuals both in the U.S. and internationally. She’s been named a Print Magazine New Visual Artist (20 under 30), one of Forbes 30 under",
+      "description": "The hidden power of typography and logos, covering product design, team leadership, and go-to-market execution.",
       "guest": "Jessica Hische"
     },
     {
@@ -1406,7 +1406,7 @@
       ],
       "word_count": 12996,
       "date": "2024-10-17",
-      "description": "Anneka Gupta is the Chief Product Officer at Rubrik, a leading B2B cybersecurity company. She previously spent 11 years at LiveRamp, where she was the President and Head of Product and Platforms leading product development and go-to-market operations and strategy. Anneka also sits on the board of directors for Tinuiti and teaches product management at Stanford University. In our conversation, we discuss:",
+      "description": "Becoming more strategic, navigating difficult colleagues, harnessing founder mode, and more, covering startup building, team leadership, and strategic decision-making.",
       "guest": "Anneka Gupta"
     },
     {
@@ -1421,7 +1421,7 @@
       ],
       "word_count": 21297,
       "date": "2024-10-13",
-      "description": "Tristan de Montebello is the co-creator of Ultraspeaking, the most effective method I’ve come across for rapidly improving communication and presentation skills. In 2017, Tristan became the fastest person ever to reach the finals of the World Championship of Public Speaking, achieving this feat in just seven months with no prior experience. In our conversation, we discuss:",
+      "description": "Why most public speaking advice is wrong—and how to finally overcome your speaking anxiety, covering product design, operator lessons, and consumer products.",
       "guest": "Tristan de Montebello"
     },
     {
@@ -1437,7 +1437,7 @@
       ],
       "word_count": 14972,
       "date": "2024-10-06",
-      "description": "JM Nickels is a Senior Director of Product Management at Uber. Previously, he was Head of Product for Commercialization at Waymo and led product teams at DoorDash. JM is also a coach and advisor focused on conscious leadership. In our conversation, we discuss:",
+      "description": "Leading without fear, finding your life’s objective function, and getting better at vision and strategy, covering team leadership, product design, and pricing decisions.",
       "guest": "John Mark Nickels"
     },
     {
@@ -1453,7 +1453,7 @@
       ],
       "word_count": 18708,
       "date": "2024-10-03",
-      "description": "Alex Komoroske is a strategic leader who merges the practice, theory, and mindset necessary to tackle complex problems. He spent 13 years at Google, where he worked on Search and DoubleClick and led Chrome’s Open Web Platform. He also spearheaded Augmented Reality in Google Maps and developed toolkits to align companywide strategy from the ground up. After serving as Head of Corporate Strategy at Stripe, he is now co-founding a startup aimed at reimagining the web for the AI era. Alex created th",
+      "description": "Thinking like a gardener not a builder, organizing teams like slime mold, the adjacent possible, and other unconventional product advice, covering product design, AI product work, and team leadership.",
       "guest": "Alex Komoroske"
     },
     {
@@ -1469,7 +1469,7 @@
       ],
       "word_count": 15595,
       "date": "2024-09-29",
-      "description": "Benjamin Lauzier has been building and scaling marketplaces for almost 15 years. He was the VP of product and growth at Thumbtack, where he rebuilt the product team and Thumbtack’s growth levers, re-architected their revenue model, and helped double the company’s growth within three years. Prior to Thumbtack, Ben was at Lyft for six years, where he led the supply side of the product organization to a point where 1% of U.S. workers were driving for Lyft every month. Currently, he advises marketpl",
+      "description": "Liquidity, growth levers, quality, and more, covering strategic decision-making, product design, and growth systems.",
       "guest": "Benjamin Lauzier"
     },
     {
@@ -1485,7 +1485,7 @@
       ],
       "word_count": 13977,
       "date": "2024-09-26",
-      "description": "Tamar Yehoshua is the president of product and technology at Glean. Prior to joining Glean, Tamar was chief product officer at Slack, where she led product, design, and research as the company scaled, including a 10x increase in revenue, its public listing, and an acquisition by Salesforce. She also led product and engineering teams at Google, working on search, identity, and privacy, and at A9.com, an Amazon company. Tamar has served on the board of directors for RetailMeNot, ServiceNow, Snyk,",
+      "description": "Lessons in product leadership and AI strategy from Glean, Google, Amazon, and Slack, covering team leadership, product design, and career development.",
       "guest": "Tamar Yehoshua"
     },
     {
@@ -1501,7 +1501,7 @@
       ],
       "word_count": 23526,
       "date": "2024-09-19",
-      "description": "Eli Schwartz is a leading SEO consultant and the author of Product-Led SEO. He has worked with industry giants like Zapier, Tinder, Coinbase, Quora, LinkedIn, and WordPress to build and execute global SEO strategies that significantly enhanced their organic visibility at scale. In our conversation, Eli shares:",
+      "description": "Rethinking SEO in the age of AI, covering AI product work, go-to-market execution, and growth systems.",
       "guest": "Eli Schwartz"
     },
     {
@@ -1517,7 +1517,7 @@
       ],
       "word_count": 15102,
       "date": "2024-09-15",
-      "description": "Camille Fournier is the author of The Manager’s Path, which many consider the definitive guide for navigating one’s career path in tech. Camille was previously the CTO of Rent the Runway, VP of Technology at Goldman Sachs, Head of Platform Engineering at Two Sigma, and Global Head of Engineering and Architecture at JPMorgan Chase. She is about to release new newest book, Platform Engineering: A Guide for Technical, Product, and People Leaders . In our conversation, we discuss:",
+      "description": "The things engineers are desperate for PMs to understand, covering team leadership, product design, and engineering tradeoffs.",
       "guest": "Camille Fournier"
     },
     {
@@ -1533,7 +1533,7 @@
       ],
       "word_count": 21414,
       "date": "2024-09-12",
-      "description": "Phyl Terry is the author of Never Search Alone, which I’ve seen so many people reference as the most impactful guide they read for finding a job. Phyl was on the founding team of the first company Amazon acquired back in the ’90s and then was CEO of pioneering product consulting firm Creative Good, with companies like Apple, Facebook, and Microsoft as customers. Today, Phyl is the founder and CEO of Collaborative Gain, which 20 years ago pioneered bringing councils to senior product leaders and",
+      "description": "Negotiation tactics, job search councils, and more, covering strategic decision-making, career development, and consumer products.",
       "guest": "Phyl Terry"
     },
     {
@@ -1549,7 +1549,7 @@
       ],
       "word_count": 18767,
       "date": "2024-09-05",
-      "description": "Sean Ellis is one of the earliest and most influential thinkers and operators in growth. He coined the term “growth hacking,” invented the ICE prioritization framework, was one of the earliest people to use freemium as a growth lever, and, most famously, developed the Sean Ellis Test for product-market fit (which a large percentage of founders use today to track if they’ve found PMF). Over the course of his career, Sean was head of growth at Dropbox and Eventbrite; helped companies like Microsof",
+      "description": "The original growth hacker reveals his secrets, covering growth systems, strategic decision-making, and product design.",
       "guest": "Sean Ellis"
     },
     {
@@ -1565,7 +1565,7 @@
       ],
       "word_count": 15718,
       "date": "2024-08-25",
-      "description": "Nikita Bier is one of the most in-demand consumer, social, and growth experts in the world. He’s the co-founder of TBH (sold to Meta for more than $30 million) and Gas (sold to Discord for millions more) and has helped more consumer apps that have hit #1 in the app stores than any other person I’ve come across. He currently spends his time advising founders on growth, product, and design and is an investor and advisor to some of the best consumer tech companies, including Flo, Locket, Eight Slee",
+      "description": "Nikita Bier’s playbook for winning at consumer apps (co-founder of TBH, Gas, advisor, investor), covering product design, consumer products, and go-to-market execution.",
       "guest": "Nikita Bier"
     },
     {
@@ -1581,7 +1581,7 @@
       ],
       "word_count": 17128,
       "date": "2024-08-18",
-      "description": "Kevin Yien leads product for merchant experiences at Stripe. Before that, he meandered his way from being a technical designer to a product manager, built the restaurants business and ecosystem team at Square, and most recently was head of product and design at Mutiny. He also makes ice cream and teaches for fun. In our conversation, we discuss:",
+      "description": "Automating user insights, unselling job candidates, logging every decision, more, covering product design, product strategy and execution, and team leadership.",
       "guest": "Kevin Yien"
     },
     {
@@ -1597,7 +1597,7 @@
       ],
       "word_count": 23725,
       "date": "2024-08-11",
-      "description": "Evan LaPointe is the founder of CORE Sciences, which teaches companies and individuals how our brains work and how that translates to improved collaboration, better products, faster decision-making, and more growth. Previously, Evan was the co-founder of Satellite, the fourth-largest analytics product on the internet today (it mostly runs behind the scenes, and pretty much everyone listening will have used it today without knowing it), which was acquired by Adobe, where he later ran product stra",
+      "description": "Improve strategy, influence, and decision-making by understanding your brain, covering product design, team leadership, and measurement and analysis.",
       "guest": "Evan LaPointe"
     },
     {
@@ -1613,7 +1613,7 @@
       ],
       "word_count": 13680,
       "date": "2024-08-08",
-      "description": "Joe Hudson is one of the most sought-after executive coaches in Silicon Valley. He is the founder of Art of Accomplishment, a transformational coaching program that has helped tens of thousands of people, including many tech executives and founders from companies like Apple, OpenAI, and Google. His unique method of transformation comes from over 25 years of exploring neurological, psychological, and spiritual traditions, tested against real-world challenges. In our conversation, Joe shares:",
+      "description": "How embracing emotions will accelerate your career, covering measurement and analysis, product design, and team leadership.",
       "guest": "Joe Hudson"
     },
     {
@@ -1629,7 +1629,7 @@
       ],
       "word_count": 13067,
       "date": "2024-08-04",
-      "description": "Brian Tolkin is the Head of Product at Opendoor. Previously, he was one of the early employees at Uber, where he was instrumental in launching and growing UberPool, UberHop, and UberExpress and started one of the first product operations teams in tech. In our conversation, we dive into:",
+      "description": "Lessons from scaling Uber and Opendoor, covering product design, team leadership, and go-to-market execution.",
       "guest": "Brian Tolkin"
     },
     {
@@ -1645,7 +1645,7 @@
       ],
       "word_count": 18453,
       "date": "2024-07-28",
-      "description": "Timothy Davis has led performance marketing for all of Shopify for the past 2.5 years, and as a consultant has helped companies like Pinterest, LinkedIn, Redfin, and Eventbrite kickstart and scale their performance marketing teams. In every one of those cases, he got them so performant at paid growth that they significantly scale spend and investment in these channels. In our conversation, we cover: • When and how to start investing in performance marketing • Common mistakes companies make with",
+      "description": "Performance marketing, covering strategic decision-making, growth systems, and product design.",
       "guest": "Timothy Davis"
     },
     {
@@ -1661,7 +1661,7 @@
       ],
       "word_count": 12638,
       "date": "2024-07-25",
-      "description": "Roger Martin is one of the world’s leading experts on strategy and the author of Playing to Win , one of the most beloved books on strategy. He’s written extensively for the Harvard Business Review ; consulted for dozens of Fortune 500 companies, including P&G, Lego, and Ford; and written 11 other books. In our conversation, we discuss:",
+      "description": "5 essential questions to craft a winning strategy, covering strategic decision-making, product design, and team leadership.",
       "guest": "Roger Martin"
     },
     {
@@ -1677,7 +1677,7 @@
       ],
       "word_count": 13650,
       "date": "2024-07-14",
-      "description": "Jessica Lachs is the global head of analytics and data science at DoorDash, where she’s built one of the largest and most respected data organizations in tech. In her more than 10 years at DoorDash, she has served as the first general manager, responsible for launching new markets; the head of business ops and analytics; and the VP of analytics and data science. Previously, Jessica founded GiftSimple, a social gifting startup, and started her career at Lehman Brothers as an investment banking an",
+      "description": "Building a world-class data org, covering team leadership, measurement and analysis, and product design.",
       "guest": "Jess Lachs"
     },
     {
@@ -1693,7 +1693,7 @@
       ],
       "word_count": 25777,
       "date": "2024-07-11",
-      "description": "Jeff Weinstein is a product lead at Stripe, where he helped grow their payment APIs to hundreds of billions in volume and transformed the way founders start companies into a few simple clicks with Atlas. Prior to Stripe, Jeff led several startups and sold companies to Groupon and Box. He’s known for his customer obsession, craft, quality, and building beloved products businesses rely on. In our conversation, we discuss:",
+      "description": "Craft, metrics, and customer obsession, covering product design, engineering tradeoffs, and strategic decision-making.",
       "guest": "Jeff Weinstein"
     },
     {
@@ -1709,7 +1709,7 @@
       ],
       "word_count": 19571,
       "date": "2024-07-07",
-      "description": "Mike Maples, Jr. is a legendary early-stage startup investor and a co-founder and partner at Floodgate. He’s made early bets on transformative companies like Twitter, Lyft, Twitch, Okta, Rappi, and Applied Intuition and is one of the pioneers of seed-stage investing as a category. He’s been on the Forbes Midas List eight times and enjoys sharing the lessons he’s learned from his years studying iconic companies. In his new book, Pattern Breakers: Why Some Start-Ups Change the Future , co-authored",
+      "description": "Finding a breakthrough startup idea, covering startup building, product design, and career development.",
       "guest": "Mike Maples Jr"
     },
     {
@@ -1725,7 +1725,7 @@
       ],
       "word_count": 8507,
       "date": "2024-06-30",
-      "description": "Dylan Field is the co-founder and CEO of Figma, the collaborative design platform that has revolutionized how product teams work. In my first-ever live podcast, recorded at Figma Config, Dylan and I dig into:",
+      "description": "Intuition, simplicity, and the future of design, covering product design, team leadership, and engineering tradeoffs.",
       "guest": "Dylan Field"
     },
     {
@@ -1741,7 +1741,7 @@
       ],
       "word_count": 14153,
       "date": "2024-06-27",
-      "description": "Jessica Livingston is a co-founder of Y Combinator, the first and most successful startup accelerator. Y Combinator has funded over 5,000 companies, 200 of which are now unicorns, including Airbnb, Dropbox, DoorDash, Stripe, Coinbase, and Reddit. Jessica played a crucial role in YC’s early success, when she was nicknamed the “social radar” because of her uncanny ability to quickly evaluate people—an essential skill when investing in early-stage startups. She’s also the host of the popular podcas",
+      "description": "Y Combinator’s secret weapon, covering startup building, consumer products, and product design.",
       "guest": "Jessica Livingston"
     },
     {
@@ -1757,7 +1757,7 @@
       ],
       "word_count": 16347,
       "date": "2024-06-23",
-      "description": "Ami Vora is the Chief Product Officer of Faire, which connects independent retailers and brands around the world. Before Faire, Ami spent over 15 years at Meta, including as VP of Product and Design for WhatsApp (2B+ users), VP of Product for Facebook’s ads system (now $130B of annual revenue), and director at Instagram. She began her career working on developer tools at Microsoft. In our conversation, we discuss:",
+      "description": "Making an impact through authenticity and curiosity, covering product design, engineering tradeoffs, and go-to-market execution.",
       "guest": "Ami Vora"
     },
     {
@@ -1773,7 +1773,7 @@
       ],
       "word_count": 21329,
       "date": "2024-06-16",
-      "description": "Why large companies with so many advantages still fail at creating new products",
+      "description": "Why large companies with so many advantages still fail at creating new products.",
       "guest": "Tanguy Crusson"
     },
     {
@@ -1789,7 +1789,7 @@
       ],
       "word_count": 14192,
       "date": "2024-06-13",
-      "description": "Jeffrey Pfeffer teaches the single most popular (and somewhat controversial) class at Stanford’s Graduate School of Business: The Paths to Power. He’s also the author of 16 books, including 7 Rules of Power: Surprising—But True—Advice on How to Get Things Done and Advance Your Career . He has taught at Harvard, the London Business School, and IESE and has written for publications like Fortune and the Washington Post . Recognized by the Academy of Management and listed in the Thinkers50 Hall of F",
+      "description": "Grow your influence and advance your career, covering product design, career development, and startup building.",
       "guest": "Jeffrey Pfeffer"
     },
     {
@@ -1805,7 +1805,7 @@
       ],
       "word_count": 14653,
       "date": "2024-06-09",
-      "description": "Uri Levine is the co-founder of Waze, the world’s largest community-based traffic and navigation app, acquired by Google for over $1 billion. He’s also founded nine other companies, been on the board of 20 companies, and advised more than 50 companies. He’s most recently the author of Fall in Love with the Problem, Not the Solution: A Handbook for Entrepreneurs , hailed by Steve Wozniak as the “Bible for entrepreneurs.” Uri is dedicated to creating impactful startups that solve real-world proble",
+      "description": "Lessons from a two-time unicorn builder, 50-time startup advisor, and 20-time company board member, covering startup building, product design, and career development.",
       "guest": "Uri Levine"
     },
     {
@@ -1821,7 +1821,7 @@
       ],
       "word_count": 11010,
       "date": "2024-06-02",
-      "description": "Cameron Adams is the co-founder and chief product officer of Canva. Canva is one of the world’s most valuable private software companies, used by 95% of Fortune 500 companies. Since its launch in 2013, Canva has grown to over 150 million monthly users in more than 190 countries, generating $2.3 billion in annual revenue. Prior to Canva, Cameron ran a design consultancy, worked at Google on Google Wave, and founded the email startup Fluent. He is also an author of five web design books and a regu",
+      "description": "Coaches not managers, giving away your Legos, and running profitably, covering team leadership, product design, and strategic decision-making.",
       "guest": "Cam Adams"
     },
     {
@@ -1837,7 +1837,7 @@
       ],
       "word_count": 12272,
       "date": "2024-05-30",
-      "description": "Matt Dixon is one of the world’s foremost experts in sales and the author of The Challenger Sale , which sold over a million copies worldwide and was a #1 Amazon and Wall Street Journal bestseller. His most recent book, The JOLT Effect , focuses on overcoming customer indecision—one of the biggest challenges to closing deals. Outside of writing, Matt co-founded DCM Insights, a boutique consultancy helping organizations understand customer behavior, and is a frequent contributor to the Harvard Bu",
+      "description": "Insights from 2.5m sales conversations, covering B2B products, product design, and team leadership.",
       "guest": "Matt Dixon"
     },
     {
@@ -1853,7 +1853,7 @@
       ],
       "word_count": 20104,
       "date": "2024-05-26",
-      "description": "Bangaly Kaba was an early growth PM at Facebook, head of growth at Instagram, and VP of Product at Instacart and is currently Director of Product at YouTube overseeing a global team working on creator monetization. Bangaly has also been a growth advisor to dozens of companies, including Twitter, on the board of multiple companies, and is an active angel investor. In our conversation, we discuss:",
+      "description": "Unorthodox frameworks for growing your product, career, and impact, covering team leadership, growth systems, and product strategy and execution.",
       "guest": "Bangaly Kaba"
     },
     {
@@ -1869,7 +1869,7 @@
       ],
       "word_count": 14534,
       "date": "2024-05-19",
-      "description": "Kenneth Berger coaches startup leaders on how to prevent burnout, advocate for their desired lifestyle, and make a meaningful impact on the world. He’s spent more than 20 years in the tech industry, is a former founder backed by top investors, and was the first product manager at Slack. Kenneth’s core mission is to help startup leaders change the world by learning to ask for what they want, living with integrity, and building genuine relationships even with the people they find most challenging.",
+      "description": "Kenneth Berger coaches startup leaders on how to prevent burnout, advocate for their desired lifestyle, and make a meaningful impact on the world. He’s spent more than 20 years in the tech industry, is a former founder backed by top investors, and was the first product manager at Slack.",
       "guest": "Kenneth Berger"
     },
     {
@@ -1885,7 +1885,7 @@
       ],
       "word_count": 15052,
       "date": "2024-05-16",
-      "description": "Jag Duggal is chief product officer at Nubank, a decacorn neobank founded in Brazil. It’s valued at over $30 billion, is bigger than Coinbase, Robinhood, Affirm, and SoFi combined, has 100 million customers (more than Bank of America!) while only operating in three countries in Latin America, and 80% to 90% of its growth comes through word of mouth. Prior to Nubank, Jag was a director of product management at Facebook, a senior vice president at Quantcast, and a product leader at Google. In our",
+      "description": "Be fundamentally different, not incrementally better, covering product design, go-to-market execution, and strategic decision-making.",
       "guest": "Jag Duggal"
     },
     {
@@ -1901,7 +1901,7 @@
       ],
       "word_count": 11662,
       "date": "2024-05-12",
-      "description": "Vikrama Dhiman heads all things product at Gojek, including product management, design, program management, and research, across Indonesia, Singapore and India. He has over 16 years of experience building internet products, consults with Fortune 500 companies, and is among the most well-known and respected product leaders in all of Asia. In our conversation, we discuss:",
+      "description": "A framework for PM skill development, covering team leadership, strategic decision-making, and product strategy and execution.",
       "guest": "Vikrama Dhiman"
     },
     {
@@ -1917,7 +1917,7 @@
       ],
       "word_count": 9650,
       "date": "2024-05-05",
-      "description": "Hamilton Helmer is one of the world’s leading experts on business strategy and the author of the seminal book 7 Powers: The Foundations of Business Strategy , which provides a comprehensive framework for understanding what it really takes to achieve and sustain a competitive advantage. With more than three decades of experience in the strategic consulting industry, Hamilton has advised over 200 companies—from burgeoning startups to Fortune 100 giants—on how to identify, build, and leverage their",
+      "description": "Business strategy with Hamilton Helmer (author of 7 Powers), covering strategic decision-making, startup building, and product design.",
       "guest": "Hamilton Helmer"
     },
     {
@@ -1931,7 +1931,7 @@
       ],
       "word_count": 14577,
       "date": "2024-05-02",
-      "description": "Annie Duke is a former professional poker player, a decision-making expert, and a special partner at First Round Capital. She is the author of Thinking in Bets (a national bestseller) and Quit: The Power of Knowing When to Walk Away and the co-founder of the Alliance for Decision Education, a nonprofit whose mission is to improve lives by empowering students through decision skills education. In our conversation, we cover:",
+      "description": "This will make you a better decision-maker, covering product design, practical product lessons, and career development.",
       "guest": "Annie Duke"
     },
     {
@@ -1947,7 +1947,7 @@
       ],
       "word_count": 17153,
       "date": "2024-04-28",
-      "description": "Kayvon Beykpour was the longest-serving head of product at Twitter and was GM of Twitter’s consumer division until the platform was acquired by Elon Musk. He originally joined Twitter in 2015 through the acquisition of his company, Periscope, the largest live video streaming platform at the time. Periscope pioneered technology that inspired Instagram Live, TikTok Live, Facebook Live, and other social networks’ expansion into video streaming. In our conversation, we discuss:",
+      "description": "Being fired, meeting Elon, changing stagnant culture, building consumer product, more, covering team leadership, product design, and consumer products.",
       "guest": "Kayvon Beykpour"
     },
     {
@@ -1963,7 +1963,7 @@
       ],
       "word_count": 14273,
       "date": "2024-04-25",
-      "description": "Carole Robin spent over 20 years teaching the Stanford Graduate School of Business course Interpersonal Dynamics, affectionately known as “Touchy Feely.” After leaving Stanford, she founded a nonprofit called Leaders in Tech, which applies the Touchy Feely principles to help Silicon Valley executives build their leadership and interpersonal skills. Carole co-authored the popular book Connect: Building Exceptional Relationships with Family, Friends, and Colleagues , which shares key insights from",
+      "description": "Building deeper, more robust relationships, covering product design, team leadership, and engineering tradeoffs.",
       "guest": "Carole Robin"
     },
     {
@@ -1979,7 +1979,7 @@
       ],
       "word_count": 18312,
       "date": "2024-04-21",
-      "description": "Mihika Kapoor is a design-engineer-PM hybrid at Figma, where she was an early PM on FigJam and is now spearheading development on a new product at the company that’s coming out this June. She’s known as the go-to person at Figma for leading new 0-to-1 products, and, as you’ll hear in our conversation, beloved by everyone she works with. Her background includes founding Design Nation, a national nonprofit focused on democratizing design education for undergraduates; spearheading product launches",
+      "description": "Building 0 to 1 inside a company, covering product design, team leadership, and strategic decision-making.",
       "guest": "Mihika Kapoor"
     },
     {
@@ -1994,7 +1994,7 @@
       ],
       "word_count": 15463,
       "date": "2024-04-18",
-      "description": "Dalton Caldwell is Managing Director and Group Partner at Y Combinator. Prior to YC, he was the co-founder and CEO of imeem (acquired by MySpace in 2009) and the co-founder and CEO of App.net . During his time at YC, he’s advised more than 35 YC unicorns, including DoorDash, Amplitude, Webflow, and Retool, and has worked across 21 different YC batches. He’s also racked up more than 6,500 office hours with founders. In our conversation, we discuss:",
+      "description": "Resilience, tar pit ideas, pivoting, more, covering startup building, product design, and measurement and analysis.",
       "guest": "Dalton Caldwell"
     },
     {
@@ -2010,7 +2010,7 @@
       ],
       "word_count": 17233,
       "date": "2024-04-11",
-      "description": "Todd Jackson is a Partner at First Round Capital. Before moving into venture capital, he played a crucial role as VP of Product and Design at Dropbox, guiding the company until its IPO in 2018. Prior to Dropbox, Todd led product management for Twitter’s Content and Discovery teams after selling his startup, Cover, to Twitter in 2014. Before Cover, Todd oversaw product development for Facebook’s Newsfeed, Photos, and Groups. He kickstarted his career at Google as an associate product manager and",
+      "description": "A framework for finding product-market fit, covering startup building, strategic decision-making, and B2B products.",
       "guest": "Todd Jackson"
     },
     {
@@ -2026,7 +2026,7 @@
       ],
       "word_count": 16013,
       "date": "2024-04-07",
-      "description": "Claire Vo is the chief product officer at LaunchDarkly and the founder of ChatPRD, likely the most popular PM-specific AI product out there. Before LaunchDarkly, she was a longtime chief product officer at Color and Optimizely. Claire has founded and managed two other companies, Pretty HQ and Experiment Engine, the latter of which Optimizely acquired in 2017. In our conversation, we discuss:",
+      "description": "Bending the universe in your favor, covering career development, product design, and team leadership.",
       "guest": "Claire Vo"
     },
     {
@@ -2042,7 +2042,7 @@
       ],
       "word_count": 20749,
       "date": "2024-04-04",
-      "description": "Dharmesh Shah is the co-founder and CTO of HubSpot (currently valued at $30 billion) and one of the most fascinating founders I’ve ever met. Dharmesh is the keeper of HubSpot’s Culture Code, built ChatSpot (an AI chatbot built on top of HubSpot CRM) and a game called WordPlay (which grew to 16 million users), and also founded and writes for OnStartups , a top-ranking startup blog and community with more than 1M members. He’s also invested in 100+ startups including OpenAI, AngelList, Coinbase, a",
+      "description": "How HubSpot built a $30B company, covering product design, startup building, and team leadership.",
       "guest": "Dharmesh Shah"
     },
     {
@@ -2058,7 +2058,7 @@
       ],
       "word_count": 14459,
       "date": "2024-03-31",
-      "description": "Matt Abrahams is a renowned communication expert, with decades of teaching, coaching, and consulting experience. At Stanford University, he teaches a business school class on strategic communication. Beyond academia, he’s a sought-after keynote speaker and consultant, guiding presenters from IPO road shows to prestigious platforms like TED, the World Economic Forum, and the United Nations. His acclaimed podcast, Think Fast, Talk Smart, garners millions of listeners, and his book, Think Faster, T",
+      "description": "Speak more confidently and persuasively, covering career development, operator lessons, and product design.",
       "guest": "Matt Abrahams"
     },
     {
@@ -2074,7 +2074,7 @@
       ],
       "word_count": 17534,
       "date": "2024-03-24",
-      "description": "Kunal Shah is one of the most well-known and admired product leaders in India. He is the CEO and founder of CRED, an Indian-based fintech startup valued at over $6 billion. Prior to CRED, he founded three other startups, including Freecharge, which he sold for over $400 million to Snapdeal. He has also been an advisor to India’s most influential organizations. In our conversation, we discuss:",
+      "description": "Winning in India, second-order thinking, the philosophy of startups, and more, covering product design, startup building, and pricing decisions.",
       "guest": "Kunal Shah"
     },
     {
@@ -2090,7 +2090,7 @@
       ],
       "word_count": 18501,
       "date": "2024-03-21",
-      "description": "Emilie Gerber is the founder and CEO of Six Eastern , a top PR agency that’s worked with over 100 tech companies, from stealth startups to publicly traded companies. Before starting her own firm, she worked at Uber, where she led PR for the business development team and B2B programs. Prior to that, she worked at Box on product communications, with a focus on product launches and partnership announcements. In our conversation, we discuss:",
+      "description": "PR, covering B2B products, product design, and growth systems.",
       "guest": "Emilie Gerber"
     },
     {
@@ -2106,7 +2106,7 @@
       ],
       "word_count": 12254,
       "date": "2024-03-17",
-      "description": "Noam Lovinsky has had a distinguished career in product, leaving an indelible mark at Facebook, YouTube, Thumbtack, and currently as the chief product officer at Grammarly. At Facebook, Noam helped establish the New Product Experimentation team; at Thumbtack, he was chief product officer; and at YouTube, he was one of the early product leaders overseeing the consumer experience. In our conversation, we discuss:",
+      "description": "The happiness and pain of product management, covering team leadership, career development, and product design.",
       "guest": "Noam Lovinsky"
     },
     {
@@ -2122,7 +2122,7 @@
       ],
       "word_count": 13026,
       "date": "2024-03-07",
-      "description": "Ray (Jiayi) Cao is the global head of product strategy and operations for monetization product at TikTok. Prior to TikTok, Ray spent six years at Google helping scale Google Shopping globally. In our conversation, we discuss:",
+      "description": "Culture, strategy, monetization, and more, covering strategic decision-making, team leadership, and consumer products.",
       "guest": "Ray Cao"
     },
     {
@@ -2138,7 +2138,7 @@
       ],
       "word_count": 21749,
       "date": "2024-03-03",
-      "description": "Andrew Bosworth —or Boz, as most people know him—is the chief technology officer at Meta and head of Reality Labs, the company’s augmented reality/virtual reality (AR/VR) organization, which he created in 2017. Boz joined Facebook in 2006 as their approximately 10th engineer, and in his 18-year tenure he built the original News Feed, Messenger, and Groups, as well as many early anti-abuse and infrastructure systems. At various times he has been the engineering director overseeing Events, Places,",
+      "description": "Making Meta, covering startup building, product design, and team leadership.",
       "guest": "Boz"
     },
     {
@@ -2154,7 +2154,7 @@
       ],
       "word_count": 14227,
       "date": "2024-02-25",
-      "description": "Donna Lichaw is an internationally sought-after executive coach, keynote speaker, and best-selling author. She helps visionary founders, CEOs, and executive teams level up their leadership and scale their impact while staying true to their mission, purpose, and themselves. Donna works with leaders at companies like Google, Disney, Twitter, Microsoft, Mailchimp, and Adobe, as well as a plethora of mission-driven startups and nonprofits. In our conversation, we discuss:",
+      "description": "Discover your superpowers, own your story, and unlock personal growth, covering team leadership, product design, and strategic decision-making.",
       "guest": "Donna Lichaw"
     },
     {
@@ -2170,7 +2170,7 @@
       ],
       "word_count": 12287,
       "date": "2024-02-22",
-      "description": "Elizabeth Stone is the chief technology officer of Netflix. She previously served as vice president of product data science and engineering, and as vice president of data and insights, at Netflix. Before Netflix, Elizabeth was vice president of science at Lyft, chief operating officer at Nuna, a trader at Merrill Lynch, and an economist at Analysis Group. In our conversation, we discuss:",
+      "description": "How Netflix builds a culture of excellence, covering team leadership, engineering tradeoffs, and product design.",
       "guest": "Elizabeth Stone"
     },
     {
@@ -2186,7 +2186,7 @@
       ],
       "word_count": 18414,
       "date": "2024-02-11",
-      "description": "Jake Knapp and John Zeratsky are the authors of best-selling books Sprint and Make Time . They have helped more than 300 teams design new products and bring them to market, including those at YouTube, Gusto, One Medical Group, and Slack. Jake and John are co-founders of the venture capital firm Character, where they support startups with capital and sprints. Previously, they were operating partners at Google Ventures and, before that, design leaders at Google, where John worked on Google Ads and",
+      "description": "Making time for what matters, covering product design, startup building, and team leadership.",
       "guest": "Jake Knapp + John Zeratsky"
     },
     {
@@ -2202,7 +2202,7 @@
       ],
       "word_count": 13523,
       "date": "2024-02-08",
-      "description": "Logan Kilpatrick leads developer relations at OpenAI, supporting developers building with the OpenAI API and ChatGPT. He is also on the board of directors at NumFOCUS, the nonprofit organization that supports open source projects like Jupyter, Pandas, NumPy, and more. Before OpenAI, Logan was a machine-learning engineer at Apple and advised NASA on open source policy. In our conversation, we discuss:",
+      "description": "Inside OpenAI, covering AI product work, product design, and engineering tradeoffs.",
       "guest": "Logan Kilpatrick"
     },
     {
@@ -2218,7 +2218,7 @@
       ],
       "word_count": 14778,
       "date": "2024-02-04",
-      "description": "Megan Cook is the head of product for Atlassian’s Jira software, which is used by 75% of Fortune 500 companies, has over 125,000 customers globally, over 15 different products, and is by far the most popular project management tool in the world. Megan has been at Atlassian for just under 11 years, and before this role, she was an analyst, a developer, and an Agile coach. In our conversation, we discuss: • How to get buy-in for your ideas • The value of starting small • How, and why, creating spa",
+      "description": "Launching new products, getting buy-in, and staying ahead of the competition, covering team leadership, product strategy and execution, and product design.",
       "guest": "Megan Cook"
     },
     {
@@ -2248,7 +2248,7 @@
       ],
       "word_count": 15322,
       "date": "2024-01-25",
-      "description": "The “chasm” is the gap between success with early adopters and success with the mainstream market. Crossing the chasm requires selling to “pragmatist customers” who, unlike early adopters, will not buy on the basis of a vision. Instead, pragmatists need a “compelling reason to buy” and a high degree of trust in the technology.",
+      "description": "The “chasm” is the gap between success with early adopters and success with the mainstream market. Crossing the chasm requires selling to “pragmatist customers” who, unlike early adopters, will not buy on the basis of a vision.",
       "guest": "Geoffrey Moore"
     },
     {
@@ -2264,7 +2264,7 @@
       ],
       "word_count": 14960,
       "date": "2024-01-21",
-      "description": "Goals, ambitions, visions, missions, values—none of these things are a strategy. Strategies are fundamentally about what you’ll do in response to a challenge. Richard says you should replace the term strategy altogether and just call it an “action agenda.”",
+      "description": "Good Strategy, Bad Strategy, covering strategic decision-making, product design, and growth systems.",
       "guest": "Richard Rumelt"
     },
     {
@@ -2296,7 +2296,7 @@
       ],
       "word_count": 14656,
       "date": "2024-01-14",
-      "description": "The Magic Loop framework: a five-step process to grow your career",
+      "description": "The Magic Loop framework: a five-step process to grow your career.",
       "guest": "Ethan Evans 2.0"
     },
     {
@@ -2312,7 +2312,7 @@
       ],
       "word_count": 18052,
       "date": "2024-01-11",
-      "description": "The importance of taking risks, embracing failure, and finding joy in your work",
+      "description": "The importance of taking risks, embracing failure, and finding joy in your work.",
       "guest": "Sam Schillace"
     },
     {
@@ -2328,7 +2328,7 @@
       ],
       "word_count": 14711,
       "date": "2024-01-07",
-      "description": "Will Larson is Chief Technology Officer at Carta. Prior to joining Carta, he was the CTO at Calm and held engineering leadership roles at Stripe, Uber, and Digg. He is the author of two foundational engineering career books, An Elegant Puzzle and Staff Engineer , and The Engineering Executive’s Primer , which will be released in February. In our conversation, we discuss:",
+      "description": "The engineering mindset, covering team leadership, career development, and engineering tradeoffs.",
       "guest": "Will Larson"
     },
     {
@@ -2344,7 +2344,7 @@
       ],
       "word_count": 13642,
       "date": "2024-01-04",
-      "description": "Judd Antin has spent 15 years leading research and design teams at companies like Yahoo, Meta, and Airbnb. His direct reports have gone on to lead user research at Figma, Notion, Slack, Robinhood, Duolingo, AllTrails, and more. In our conversation, we unpack the transformation that the user-research field is experiencing. Specifically:",
+      "description": "The UX research reckoning is here, covering product design, team leadership, and strategic decision-making.",
       "guest": "Judd Antin"
     },
     {
@@ -2360,7 +2360,7 @@
       ],
       "word_count": 18240,
       "date": "2023-12-29",
-      "description": "Nir Eyal is the author of two best-selling books, Hooked: How to Build Habit-Forming Products and Indistractable: How to Control Your Attention and Choose Your Life . He writes, consults, and teaches at the intersection of psychology, technology, and business. His books have sold over 1 million copies in more than 30 languages; he has taught at Stanford’s Graduate School of Business and its Design School; and he has started and sold two startups since 2003. In our conversation, we discuss: • Str",
+      "description": "Strategies for becoming less distracted and improving focus, covering strategic decision-making, product design, and consumer products.",
       "guest": "Nir Eyal"
     },
     {
@@ -2376,7 +2376,7 @@
       ],
       "word_count": 19069,
       "date": "2023-12-27",
-      "description": "Sarah’s Hierarchy of Engagement framework for growing a consumer startup",
+      "description": "Sarah’s Hierarchy of Engagement framework for growing a consumer startup.",
       "guest": "Sarah Tavel"
     },
     {
@@ -2392,7 +2392,7 @@
       ],
       "word_count": 17954,
       "date": "2023-12-21",
-      "description": "Christian Idiodi is a partner at Silicon Valley Product Group. After a long product career and founding multiple companies, Christian now spends his time working closely with product leaders at companies big and small to implement and improve their discipline of product management. In today’s episode, we discuss: • Why there’s often a negative perception of product managers, and how we can fix this • The four attributes of a product manager’s job: value, usability, viability, and feasibility • T",
+      "description": "The essence of product management, covering team leadership, product strategy and execution, and product design.",
       "guest": "Christian Idiodi"
     },
     {
@@ -2408,7 +2408,7 @@
       ],
       "word_count": 22265,
       "date": "2023-12-17",
-      "description": "Jason Fried is the co-founder and CEO of 37signals, the maker of Basecamp and HEY. 37signals is a very different kind of company. With fewer than 80 employees, they have over 100,000 customers, generate tens of millions of dollars in profit each year, and have no investors, board, or any plans to ever raise money or sell the company. In our conversation, we explore a path many tech founders never consider—bootstrapping. We discuss: • Why he and his team prioritize profit above all else • The une",
+      "description": "Fundraising, goals, growth, and more, covering product design, startup building, and B2B products.",
       "guest": "Jason Fried"
     },
     {
@@ -2422,7 +2422,7 @@
       ],
       "word_count": 21195,
       "date": "2023-12-15",
-      "description": "Matthew Dicks is a best-selling author, columnist, blogger, podcaster, playwright, and teacher. He wrote my all-time favorite book on storytelling, Storyworthy . He is an elementary school teacher by day and by night teaches storytelling and public speaking to individuals, corporations, universities, religious institutions, and school districts around the world. He’s taught storytelling at Yale, MIT, Harvard, and Purdue, along with Amazon, Salesforce, Slack, Lego, and others. In this conversatio",
+      "description": "Tell better stories, covering product design, strategic decision-making, and B2B products.",
       "guest": "Matthew Dicks"
     },
     {
@@ -2438,7 +2438,7 @@
       ],
       "word_count": 11577,
       "date": "2023-12-13",
-      "description": "In this special compilation episode, we delve into failure—an overlooked source of wisdom. From freezing onstage in front of thousands of people, to coworkers staging an intervention, to huge product investments that went to zero, we’ve pulled our favorite stories of failure from 100+ podcast episodes. I hope these stories serve as a gentle nudge to view failure not as a setback but as a crucial detour toward growth.",
+      "description": "In this special compilation episode, we delve into failure—an overlooked source of wisdom. From freezing onstage in front of thousands of people, to coworkers staging an intervention, to huge product investments that went to zero, we’ve pulled our favorite stories of failure from 100+ podcast episodes.",
       "guest": "Failure"
     },
     {
@@ -2454,7 +2454,7 @@
       ],
       "word_count": 16136,
       "date": "2023-12-10",
-      "description": "Kim Scott is the author of Radical Candor , currently the #1 most recommended book on this podcast. The book has sold over 1 million copies and has been translated into 23 languages. Before writing, Kim was a CEO coach at Dropbox, Qualtrics, Twitter, and other tech companies. She was also a member of the faculty at Apple University and before that led AdSense, YouTube, and DoubleClick teams at Google. This spring she’ll be launching Radical Respect , which she considers to be a prequel to Radica",
+      "description": "From theory to practice with author Kim Scott, covering team leadership, product design, and startup building.",
       "guest": "Kim Scott"
     },
     {
@@ -2486,7 +2486,7 @@
       ],
       "word_count": 18667,
       "date": "2023-12-03",
-      "description": "Ebi Atawodi is Director of Product Management for the Creator Experience at YouTube, former Head of Product at Uber, and a former Director of Product (Payments and EMEA) at Netflix. Known for crafting a strong, unified vision, Ebi empowers her teams to achieve outsized outcomes. In today’s episode, we go deep into vision and strategy, including: • The four key elements of a good vision statement • Three ways to determine your mission • The four pillars of great product management • How writing h",
+      "description": "Crafting a compelling product vision, covering strategic decision-making, team leadership, and product design.",
       "guest": "Ebi Atawodi"
     },
     {
@@ -2502,7 +2502,7 @@
       ],
       "word_count": 9787,
       "date": "2023-12-01",
-      "description": "Inbal Shani is the chief product officer at GitHub, where she leads core product management, along with product strategy, marketing, open source, and communities, including the development of GitHub Copilot. Prior to joining GitHub, she led engineering and product teams at Amazon and Microsoft. In today’s conversation, we discuss: • What Inbal believes is overhyped and underhyped in the rapidly changing field of AI • How AI-driven code generation is changing software development • Her take on wh",
+      "description": "The future of AI in software development, covering engineering tradeoffs, AI product work, and product design.",
       "guest": "Inbal S"
     },
     {
@@ -2518,7 +2518,7 @@
       ],
       "word_count": 17117,
       "date": "2023-11-26",
-      "description": "Tom Conrad is the CEO of Zero and on the board of Sonos. He began his career in engineering at Apple, where he helped build key features that remain in iOS today. Tom was previously the VP of Product at Snap and the chief technology officer of Pandora. He also held leadership positions at notable tech flops Pets.com and Quibi, giving him a unique perspective not only on what it takes to build a successful company but also on lessons from failure. In today’s conversation, we discuss: • Lessons le",
+      "description": "Billion dollar failures, and billion dollar success, covering product design, team leadership, and career development.",
       "guest": "Tom Conrad"
     },
     {
@@ -2534,7 +2534,7 @@
       ],
       "word_count": 10937,
       "date": "2023-11-19",
-      "description": "Paul Millerd spent several years working in strategy consulting and on the “default path” before deciding to walk away to work on his own in 2017. His book, The Pathless Path , chronicles his own journey and deep dive into the history of work and has been read by more than 40,000 people. His podcast, The Pathless Path Podcast, highlights conversations with others following unconventional paths. He also runs the online training business StrategyU, helping people learn the skills of consulting wit",
+      "description": "Redefining success, money, and belonging, covering consumer products, product design, and team leadership.",
       "guest": "Paul Millerd"
     },
     {
@@ -2550,7 +2550,7 @@
       ],
       "word_count": 15967,
       "date": "2023-11-09",
-      "description": "Ramesh Johari is a professor at Stanford University focusing on data science methods and practice, as well as the design and operation of online markets and platforms. Beyond academia, Ramesh has advised some incredible startups, including Airbnb, Uber, Bumble, and Stitch Fix. Today we discuss: • What exactly a marketplace is, if you boil it down • What you need to get right to build a successful marketplace • How to optimize any marketplace • An easy litmus test to see if there’s an opportunity",
+      "description": "Marketplace lessons from Uber, Airbnb, Bumble, and more, covering strategic decision-making, product design, and measurement and analysis.",
       "guest": "Ramesh Johari"
     },
     {
@@ -2566,7 +2566,7 @@
       ],
       "word_count": 16867,
       "date": "2023-11-05",
-      "description": "Maggie Crowley is VP of product at Toast and previously vice president and head of product at Charlie Health, senior director of product management at Drift, and a PM at TripAdvisor. She’s also the host of Build , a podcast dedicated to product and product management. In today’s conversation, Maggie shares: • The value of building a broad-based PM skill set • Three qualities of the best product managers • A step-by-step guide for crafting a product strategy • How to break into PM • Why great wri",
+      "description": "Mastering product strategy and growing as a PM, covering strategic decision-making, product strategy and execution, and team leadership.",
       "guest": "Maggie Crowley"
     },
     {
@@ -2598,7 +2598,7 @@
       ],
       "word_count": 28624,
       "date": "2023-10-29",
-      "description": "Eric Ries is the creator of the Lean Startup methodology, author of the New York Times bestseller The Lean Startup , and founder of the Long-Term Stock Exchange (LTSE). He’s also a multi-time founder and currently advises startups, VC firms, and larger companies on business and product strategy. In today’s episode, we discuss: • The current state of the Lean Startup methodology • Common misconceptions about the Lean Startup methodology • Understanding how to actually think about MVPs (minimum vi",
+      "description": "Reflections on a movement, covering startup building, product design, and team leadership.",
       "guest": "Eric Ries"
     },
     {
@@ -2614,7 +2614,7 @@
       ],
       "word_count": 15214,
       "date": "2023-10-26",
-      "description": "Paul Adams is the longtime chief product officer at Intercom, where he leads the product management, product design, data science, and research teams. Before Intercom, Paul was the global head of brand design at Facebook, a senior user researcher at Google, and a product designer at Dyson. He’s also a best-selling author , a podcast host , and a public speaker. In today’s episode, we discuss: • Practical advice on integrating AI into your organization • Tips and tools for learning AI as a PM • H",
+      "description": "What AI means for your product strategy, covering product design, AI product work, and consumer products.",
       "guest": "Paul Adams"
     },
     {
@@ -2630,7 +2630,7 @@
       ],
       "word_count": 19614,
       "date": "2023-10-19",
-      "description": "Gina Gotthilf is a co-founder and the COO of Latitud, a startup platform supporting the next generation of iconic tech startups in Latin America. Previously, Gina led growth and marketing at Duolingo, which she helped grow from 3 million to 200 million users. She was recently named one of the 500 most influential people in all of Latin America by Bloomberg . In today’s episode, we discuss: • Behind the scenes of Duolingo’s early growth • How to balance the “A and B sides” of life • Stories from",
+      "description": "Scaling Duolingo, embracing failure, and insight into Latin America’s tech scene, covering startup building, product design, and growth systems.",
       "guest": "Gina Gotthilf"
     },
     {
@@ -2646,7 +2646,7 @@
       ],
       "word_count": 16774,
       "date": "2023-10-15",
-      "description": "Katie Dill is the Head of Design at Stripe. Previously, she was Head of Experience Design at Airbnb and Head of Design at Lyft. Katie has been named one of Business Insider ’s 10 People Changing the Tech Industry as well as one of Fast Company ’s 100 Most Creative People in Business and received the Girls in Tech “Creator of the Year” award. In today’s episode, she shares:",
+      "description": "Building beautiful products with Stripe’s Head of Design, covering product design, team leadership, and growth systems.",
       "guest": "Katie Dill"
     },
     {
@@ -2662,7 +2662,7 @@
       ],
       "word_count": 19559,
       "date": "2023-10-12",
-      "description": "Jason Feifer is the editor in chief of Entrepreneur magazine and a former editor at Fast Company . He’s also a podcast host, book author, keynote speaker, and startup advisor. Every week, he shares tips in his newsletter, One Thing Better , to help people become happier and more effective at work. In today’s episode, Jason draws upon his wealth of experience in media to share tactical insights on how to get press coverage. We discuss: • High-level steps to securing press coverage for your produc",
+      "description": "Getting press for your product, covering startup building, practical product lessons, and strategic decision-making.",
       "guest": "Jason Feifer"
     },
     {
@@ -2678,7 +2678,7 @@
       ],
       "word_count": 17615,
       "date": "2023-10-08",
-      "description": "Karri Saarinen is the co-founder and CEO of Linear, an issue-tracking tool that has quickly become the fastest-growing and most beloved in the world. Before Linear, Karri was the principal designer and co-creator of design systems at Airbnb and the founding designer at Coinbase. In today’s episode, he shares: • How to prioritize craft in product development • The Linear method for modern software development • How Linear operates with only one PM • Why every product needs good design in 2023 • S",
+      "description": "Building with taste, craft, and focus, covering product design, team leadership, and startup building.",
       "guest": "Karri Saarinen"
     },
     {
@@ -2694,7 +2694,7 @@
       ],
       "word_count": 15499,
       "date": "2023-10-05",
-      "description": "Brian Balfour is the founder and CEO of Reforge. Prior to Reforge, he was the VP of Growth at HubSpot and co-founded three other startups. In today’s episode, Brian shares 10 lessons from his career, growth, and life: • Lesson 1: Inspect the work, not the person. • Lesson 2: Tell me what it takes to win; then tell me the cost. • Lesson 3: Problems never end (and that’s okay). • Lesson 4: The year is made in the first six months. • Lesson 5: Growth is a system between acquisition, retention, and",
+      "description": "Career, growth, and life, covering AI product work, growth systems, and startup building.",
       "guest": "Brian Balfour"
     },
     {
@@ -2710,7 +2710,7 @@
       ],
       "word_count": 15497,
       "date": "2023-10-01",
-      "description": "Lane Shackleton is CPO of Coda, where he’s been leading the product and design team for over eight years. Lane started his career as an Alaskan climbing guide and then as a manual reviewer of AdWords ads before becoming a product specialist at Google and later a Group PM at YouTube. He also writes a weekly newsletter with insights and rituals for PMs, product teams, and startups. In today’s conversation, we discuss: • Principles that set great PMs apart • Rituals of great product teams • The fin",
+      "description": "What sets great teams apart, covering product design, team leadership, and product strategy and execution.",
       "guest": "Lane Shackleton"
     },
     {
@@ -2726,7 +2726,7 @@
       ],
       "word_count": 15123,
       "date": "2023-09-28",
-      "description": "Maya Prohovnik is currently Spotify’s Head of Podcast Product. She was employee #1 at Anchor, which was acquired by Spotify in 2019 and now powers more than 80% of all new podcasts created in the world. In 2023, Maya was named one of the Most Important People in Podcasting by The Hollywood Reporter . In today’s episode, we discuss: • How Maya operationalizes “dogfooding” • How to balance data-driven decision-making and intuition • Strategies for preserving startup culture in a large organization",
+      "description": "Building Anchor, selling to Spotify, and lessons learned, covering team leadership, product design, and consumer products.",
       "guest": "Maya Prohovnik"
     },
     {
@@ -2742,7 +2742,7 @@
       ],
       "word_count": 14177,
       "date": "2023-09-24",
-      "description": "Nilan Peiris is Chief Product Officer at Wise, one of the fastest-growing (and profitable) tech companies in the world. Wise allows anyone to send money in more than 60 currencies to over 160 countries at low cost, and throughout its history has grown primarily through word of mouth. In today’s episode, we discuss:",
+      "description": "Driving word of mouth, covering product design, strategic decision-making, and growth systems.",
       "guest": "Nilan Peiris"
     },
     {
@@ -2758,7 +2758,7 @@
       ],
       "word_count": 13147,
       "date": "2023-09-21",
-      "description": "Itamar Gilad is a product coach, author, and speaker with over two decades of experience in senior product roles at Google, Microsoft, and various startups. He is also the author of Evidence-Guided: Creating High-Impact Products in the Face of Uncertainty and publishes a popular product management newsletter . In today’s episode, we discuss:",
+      "description": "Becoming evidence-guided, covering product design, team leadership, and consumer products.",
       "guest": "Itamar Gilad"
     },
     {
@@ -2902,7 +2902,7 @@
       ],
       "word_count": 17002,
       "date": "2023-08-13",
-      "description": "Austin Hay is currently Head of Marketing Technology at Ramp and was previously the VP of Business Operations at Runway, the VP of Growth at mParticle, and the fourth employee at the unicorn Branch Metrics. In 2022 he sold his online course, the Marketing Technology Academy, to Reforge, where he now teaches Martech and has a program launching in the fall. He’s consulted on Martech and growth for companies including Notion, Airbnb, Robinhood, Postmates, Walmart, JPMorgan Chase, and many others. I",
+      "description": "Martech, covering growth systems, strategic decision-making, and product design.",
       "guest": "Austin Hay"
     },
     {
@@ -2918,7 +2918,7 @@
       ],
       "word_count": 16934,
       "date": "2023-08-10",
-      "description": "Christopher Miller serves as the VP of Product for Growth and AI at HubSpot. Having spent the past seven years at HubSpot, Chris has been at the center of one of the biggest B2B growth stories in history—leading HubSpot’s early growth strategy, their shift to PLG, and now their investment in AI. Beyond his role at HubSpot, he lends his expertise to founders advising them on PLG and their growth strategy broadly. In today’s podcast, we discuss:",
+      "description": "Relentless curiosity, radical accountability, and HubSpot’s winning growth formula, covering growth systems, team leadership, and pricing decisions.",
       "guest": "Christopher Miller"
     },
     {
@@ -2934,7 +2934,7 @@
       ],
       "word_count": 13692,
       "date": "2023-08-06",
-      "description": "Geoff Charles is VP of Product at Ramp—the fastest-growing SaaS startup of all time, Fast Company ’s #1 Most Innovative Company in North America, and a company I believe we should all study for how they operate, execute, and hire. At Ramp, Geoff has led the product team from the early days, including the development and release of 60+ products and features in the past year alone. He has been building financial services for over a decade, and his interview in Lenny’s Newsletter quickly became one",
+      "description": "How Ramp became the fastest-growing SaaS startup of all time, covering team leadership, product design, and strategic decision-making.",
       "guest": "Geoff Charles"
     },
     {
@@ -2950,7 +2950,7 @@
       ],
       "word_count": 14338,
       "date": "2023-07-27",
-      "description": "Ronny Kohavi , PhD, is a consultant, teacher, and leading expert on the art and science of A/B testing. Previously, Ronny was Vice President and Technical Fellow at Airbnb, Technical Fellow and corporate VP at Microsoft (where he led the Experimentation Platform team), and Director of Data Mining and Personalization at Amazon. He was also honored with a lifetime achievement award by the Experimentation Culture Awards in September 2020 and teaches a popular course on experimentation on Maven. In",
+      "description": "A/B testing, covering measurement and analysis, pricing decisions, and product design.",
       "guest": "Ronny Kohavi"
     },
     {
@@ -2966,7 +2966,7 @@
       ],
       "word_count": 17338,
       "date": "2023-07-23",
-      "description": "Noah Weiss is Chief Product Officer at Slack, where he leads all aspects of the product organization, including the self-service SMB business, the team that launched Huddles and Clips, and the search and machine-learning teams. Prior to Slack, Noah served as SVP of Product at Foursquare. He started his career at Google, leading the structured data search team and working on display ads. In today’s episode, we explore:",
+      "description": "The 10 traits of great PMs, how AI will impact your product, and Slack’s product development process, covering product design, startup building, and team leadership.",
       "guest": "Noah Weiss"
     },
     {
@@ -2982,7 +2982,7 @@
       ],
       "word_count": 14042,
       "date": "2023-07-16",
-      "description": "Hari Srinivasan is VP of Product at LinkedIn Talent Solutions, where he oversees LinkedIn Recruiter, LinkedIn Jobs, and LinkedIn Learning. He’s also a frequent guest lecturer at Stanford University. Previously, he served as the CEO and founder of We Created It, which was acquired by LinkedIn in 2014. Hari has a passion for building products, with experience ranging from creating the first U.S. hybrid SUV to developing a No. 1 app and writing a beloved children’s book. In today’s episode, we disc",
+      "description": "LinkedIn’s product evolution and the art of building complex systems, covering product design, strategic decision-making, and career development.",
       "guest": "Hari Srinivasan"
     },
     {
@@ -2998,7 +2998,7 @@
       ],
       "word_count": 10632,
       "date": "2023-07-13",
-      "description": "Julia Schottenstein is a product lead at dbt Labs, a data transformation company, and an active angel investor in data and infrastructure startups. She first got excited about dbt in 2019 when she was a VC at NEA and decided to make the leap from investor to operator by joining dbt Labs. She also co-hosts the dbt Labs Analytics Engineering Podcast, a show about data trends that impact analytics engineers’ work. In today’s episode, we discuss:",
+      "description": "M&A, competition, pricing, and investing, covering product design, strategic decision-making, and startup building.",
       "guest": "Julia Schottenstein"
     },
     {
@@ -3014,7 +3014,7 @@
       ],
       "word_count": 10437,
       "date": "2023-07-09",
-      "description": "Paige Costello is a beloved product leader with a reputation as a remarkable coach and mentor. She is currently the Head of Core Product at Asana, where she leads the group responsible for Asana’s web, desktop, and mobile apps. Prior to that role, she served as the Director of Product at Intercom and, before that, as a Group PM at Intuit, where she kickstarted her product career through their renowned APM program. In today’s episode, we discuss:",
+      "description": "Ask the right questions, project confidence, and win over skeptics, covering team leadership, product design, and measurement and analysis.",
       "guest": "Paige Costello"
     },
     {
@@ -3030,7 +3030,7 @@
       ],
       "word_count": 13989,
       "date": "2023-07-02",
-      "description": "Jiaona Zhang (JZ) is a product leader with a strong background in consumer products and extensive hiring and management experience. She is currently SVP of Product at Webflow as well as a lecturer at Stanford, where she teaches a graduate-level course on product management. Before Webflow, JZ was Head of Product for the Homes Platform at Airbnb and has also led product teams at Airbnb, WeWork, and Dropbox. In today’s episode, we discuss:",
+      "description": "Building minimum lovable products, stories from WeWork and Airbnb, and thriving as a PM, covering team leadership, product design, and product strategy and execution.",
       "guest": "Jiaona Zhang"
     },
     {
@@ -3062,7 +3062,7 @@
       ],
       "word_count": 14541,
       "date": "2023-06-18",
-      "description": "Melissa Tan is an advisor, investor, and growth expert. She’s worked with fast-growing startups like Dropbox, Canva, Grammarly, and Miro, and for the past 2.5 years has been the Head of Growth at Webflow. There, she led the company's self-service business across Product, Marketing, and Growth, in addition to leading the charge on pricing and packaging. Prior to Webflow, she was Head of Growth for Dropbox’s B2B product, where she played a pivotal role in propelling their growth. In today’s episod",
+      "description": "Building high-performing teams, covering growth systems, team leadership, and B2B products.",
       "guest": "Melissa Tan"
     },
     {
@@ -3078,7 +3078,7 @@
       ],
       "word_count": 16079,
       "date": "2023-06-15",
-      "description": "Luc Levesque is Chief Growth Officer at Shopify and has advised companies like Canva, Twitter, Pinterest, and Patreon on growth and product strategy. Previously he served as an executive at TripAdvisor, where he built and led the growth team that helped it become the world’s largest travel site. Luc was then recruited by Mark Zuckerberg to Facebook, where he was an executive and held senior product and engineering leadership roles. In today’s episode, we discuss:",
+      "description": "Leveraging growth advisors, hiring well, mastering SEO, and honing your craft, covering team leadership, product design, and strategic decision-making.",
       "guest": "Luc Levesque"
     },
     {
@@ -3110,7 +3110,7 @@
       ],
       "word_count": 13817,
       "date": "2023-06-04",
-      "description": "Jeremy Henrickson is Rippling’s SVP of Product, responsible for scaling their product and design team across three continents. Previously, as Chief Product Officer at Coinbase, he oversaw 10x growth of the product and engineering organization and transformed a scrappy startup into a global cryptocurrency platform with tens of millions of users. He began his career at Apple in the 1990s and holds a BS and MS in computer science from Stanford. In today’s episode, we discuss:",
+      "description": "Moving fast and navigating uncertainty, covering product design, team leadership, and growth systems.",
       "guest": "Jeremy Henrickson"
     },
     {
@@ -3126,7 +3126,7 @@
       ],
       "word_count": 14824,
       "date": "2023-06-01",
-      "description": "Nancy Duarte is the CEO of Duarte Inc. and has helped create over 250,000 presentations for influential business leaders across the globe, including Apple, TED, the World Bank, and Al Gore’s An Inconvenient Truth . She’s also written six best-selling books, and her TED talk has garnered over 3 million views. She regularly contributes to HBR , MIT-Sloan, and Forbes , and her books are essential reading in leading business schools worldwide. In today’s episode, we discuss:",
+      "description": "Craft compelling presentations and tell a story that sticks, covering product design, team leadership, and B2B products.",
       "guest": "Nancy Duarte"
     },
     {
@@ -3142,7 +3142,7 @@
       ],
       "word_count": 10688,
       "date": "2023-05-28",
-      "description": "Andy Raskin helps CEOs align their leadership teams around a strategic narrative—a single story that powers success in sales, marketing, product, fundraising, and recruiting. His clients include Gong, Dropbox, Uber, Salesforce, Square, and IBM. In today’s episode, we discuss:",
+      "description": "The power of strategic narrative, covering B2B products, strategic decision-making, and product design.",
       "guest": "Andy Raskin_"
     },
     {
@@ -3158,7 +3158,7 @@
       ],
       "word_count": 11345,
       "date": "2023-05-18",
-      "description": "Scott Belsky is an entrepreneur, author, investor, and currently Adobe’s Chief Strategy Officer and EVP of Design and Emerging Products. He founded Behance, an online platform for creative professionals to showcase and discover work, and served as CEO until its acquisition by Adobe. Scott is an early advisor and investor in several businesses at the intersection of technology and design, including Pinterest, Uber, Warby Parker, Airtable, and Flexport. He is also the author of two nationally best",
+      "description": "Building product sense, navigating AI, optimizing the first mile, and making it through the messy middle, covering product design, growth systems, and strategic decision-making.",
       "guest": "Scott Belsky"
     },
     {
@@ -3190,7 +3190,7 @@
       ],
       "word_count": 15931,
       "date": "2023-05-07",
-      "description": "Jonathan Becker is the founder and president of Thrive Digital, where he and his team have deployed more than $3.5 billion in paid acquisition budgets for companies like Uber, Asana, Square, Tempur-Pedic, and MasterClass. He spent the first part of his career mastering SEO and is a world expert in DTC, lead generation, demand generation, and user acquisition. In today’s episode, we discuss:",
+      "description": "Mastering paid growth, covering strategic decision-making, growth systems, and product design.",
       "guest": "Jonathan Becker"
     },
     {
@@ -3206,7 +3206,7 @@
       ],
       "word_count": 18045,
       "date": "2023-05-04",
-      "description": "David Singleton is Chief Technology Officer at Stripe, where he oversees engineering and design teams. Since joining Stripe, David has helped grow the technology org across the U.S. and developed new engineering hubs in Singapore and Dublin as well as Stripe’s fifth hub, remote engineering, across the globe. Before Stripe, he spent 11 years at Google, where he was VP of Engineering, leading product development and coordinating more than 15 different hardware partnerships. In today’s episode, we",
+      "description": "Building a culture of excellence, covering product design, team leadership, and career development.",
       "guest": "David Singleton"
     },
     {
@@ -3222,7 +3222,7 @@
       ],
       "word_count": 11797,
       "date": "2023-04-30",
-      "description": "Carilu Dietrich is a former CMO, most notably the Head of Marketing who took Atlassian public. These days she’s an advisor to CEOs and CMOs of hypergrowth B2B companies and has worked with companies like Miro, Segment, Bill.com, 1Password, Productboard, Sprout Social, Weights & Biases, and more. In today’s episode, we discuss:",
+      "description": "Achieve hypergrowth in your business and career, covering career development, growth systems, and team leadership.",
       "guest": "Carilu Dietrich"
     },
     {
@@ -3238,7 +3238,7 @@
       ],
       "word_count": 15659,
       "date": "2023-04-20",
-      "description": "Varun Parmar is the Chief Product Officer of Miro and has over two decades of experience in the tech industry. Prior to joining Miro, Varun held executive positions as Chief Product Officer at Box and Syncplicity (acquired by Dell EMC) and spent six years in product management at Adobe. He also co-founded Doculus, which was later acquired by Box. In today’s episode, we discuss:",
+      "description": "Outmaneuvering competitors, team structure, product quality, and moving fast, covering product design, team leadership, and strategic decision-making.",
       "guest": "Varun Parmar"
     },
     {
@@ -3254,7 +3254,7 @@
       ],
       "word_count": 15592,
       "date": "2023-04-16",
-      "description": "Ada Chen Rekhi is an executive coach and co-founder of Notejoy. She helps founders scale themselves alongside their teams. She has over a decade of experience leading teams through periods of rapid transition, from the chaos of founding early-stage startups to leadership roles in growing SurveyMonkey and LinkedIn. In today’s podcast, we discuss:",
+      "description": "Making better decisions and building a joyful career, covering product design, strategic decision-making, and career development.",
       "guest": "Ada Chen Rekhi"
     },
     {
@@ -3270,7 +3270,7 @@
       ],
       "word_count": 11056,
       "date": "2023-04-13",
-      "description": "Laura Modi is the CEO and co-founder of Bobbie, the first woman-owned, organic infant formula in the U.S. Previously, Laura spent over five years at Airbnb, where she served as Director of Hospitality. Before that, she spent over four years at Google in finance and operations. In today’s podcast, we discuss:",
+      "description": "Building a cult-like brand, covering product design, team leadership, and strategic decision-making.",
       "guest": "Laura Modi"
     },
     {
@@ -3286,7 +3286,7 @@
       ],
       "word_count": 7777,
       "date": "2023-04-09",
-      "description": "Shweta Shrivastava is a Senior Product Leader at Waymo, an autonomous driving technology company backed by Alphabet. Prior to joining Waymo, she was the CPO of Nauto, where she also worked on AI-assisted driver tools. Shweta has worked in product for over 15 years in senior roles at several companies, including Amazon and Cisco. In today’s episode, we discuss:",
+      "description": "Product lessons from Waymo, covering product design, product strategy and execution, and team leadership.",
       "guest": "Shweta Shriva"
     },
     {
@@ -3302,7 +3302,7 @@
       ],
       "word_count": 11250,
       "date": "2023-04-06",
-      "description": "Nikita Miller is a product leader, angel investor, and advisor. She has built and led product teams at companies ranging from early-stage startups to multinationals, and she is currently SVP of Product Management at The Knot Worldwide. Nikita is passionate about scaling product teams to support high-growth businesses and was a product leader at Trello and Atlassian for five years. In today’s podcast, we cover:",
+      "description": "Driving alignment and urgency within teams, work-life balance, and the changing PM landscape, covering team leadership, product design, and cross-functional alignment.",
       "guest": "Nikita Miller"
     },
     {
@@ -3318,7 +3318,7 @@
       ],
       "word_count": 15746,
       "date": "2023-04-02",
-      "description": "Hila Qu is an Executive in Residence at Reforge as well as a renowned growth advisor, angel investor, and published author (her book about growth was named one of the top 10 business books of 2018 in China). Previously, she served as the Director of Growth at GitLab, where she implemented and scaled their PLG motion, and VP of Growth at Acorns, scaling them from 1 million to 5 million users. In today’s episode, we discuss: • The importance of having both a product-led and a sales-led motion for",
+      "description": "Adding a PLG motion, covering B2B products, growth systems, and team leadership.",
       "guest": "Hila Qu"
     },
     {
@@ -3334,7 +3334,7 @@
       ],
       "word_count": 9648,
       "date": "2023-03-26",
-      "description": "Kevin Aluwi is the co-founder and former CEO of Gojek. With over 2.7 million drivers and over 3 billion orders completed, Gojek is the biggest startup in Indonesia and all of Southeast Asia. In today’s podcast, Kevin shares the story of how Gojek overcame endless obstacles—including being underfunded, being unable to send drivers payment, and the local motorcycle mafia coming after their drivers. We cover the importance of brand, the value of doing the hard things, how to be super-scrappy, and h",
+      "description": "The story behind Southeast Asia’s biggest startup, covering product design, growth systems, and startup building.",
       "guest": "Kevin Aluwi"
     },
     {
@@ -3350,7 +3350,7 @@
       ],
       "word_count": 11383,
       "date": "2023-03-23",
-      "description": "Lulu Cheng Meservey was formerly head of comms at Substack (where I host my newsletter and podcast) and is currently the Executive Vice President of Corporate Affairs and Chief Communications Officer at Activision Blizzard. She also writes one of my favorite newsletters, “ Flack ,” where she shares tactical advice for company comms, PR, and messaging. In today’s episode, we dive deep into the world of PR and comms. We discuss why taking risks is crucial, how to gain attention as an underdog, and",
+      "description": "Navigating comms and PR, covering product design, startup building, and strategic decision-making.",
       "guest": "Lulu Cheng Meservey"
     },
     {
@@ -3366,7 +3366,7 @@
       ],
       "word_count": 15885,
       "date": "2023-03-19",
-      "description": "Josh Miller is the CEO and co-founder of The Browser Company, where he helped build Arc, my go-to web browser. In today’s episode, we get an inside look at the unique structure and values of The Browser Company and how their company culture has helped them land some of the best talent in tech. Josh shares ways that his company embraces experimentation, including their “optimizing for feelings” approach to building, and explains why extreme transparency is at the forefront of everything they do.",
+      "description": "Josh Miller is the CEO and co-founder of The Browser Company, where he helped build Arc, my go-to web browser. In today’s episode, we get an inside look at the unique structure and values of The Browser Company and how their company culture has helped them land some of the best talent in tech.",
       "guest": "Josh Miller"
     },
     {
@@ -3382,7 +3382,7 @@
       ],
       "word_count": 14831,
       "date": "2023-03-16",
-      "description": "Christina Wodtke is an author, Stanford University professor, and speaker who teaches strategies for building high-performing teams. She’s also the author of Radical Focus , which some consider the de facto guide to OKRs. In today’s episode, we dive into OKRs and how they can be used to help your team achieve better results. Christina shares her expertise on crafting OKRs, how she uses them in her personal life, and common mistakes you should avoid when you sit down to write your own. She discus",
+      "description": "OKRs, covering product design, strategic decision-making, and practical product lessons.",
       "guest": "Christina Wodtke"
     },
     {
@@ -3398,7 +3398,7 @@
       ],
       "word_count": 17789,
       "date": "2023-03-12",
-      "description": "Aarthi Ramamurthy and Sriram Krishnan are founders, angel investors, and product leaders who host the podcast Aarthi and Sriram’s Good Time Show . They have both held leadership roles at major technology companies including Meta, Twitter, Snap, Microsoft, and Netflix. In today’s episode, we dive into how and why to build your personal brand, how to deal with impostor syndrome, and stories from Aarthi’s time at Clubhouse and Sriram’s time working with Zuck. Aarthi and Sriram share their lessons f",
+      "description": "Hot takes and techno-optimism from tech’s top power couple, covering growth systems, consumer products, and product design.",
       "guest": "Sriram and Aarthi"
     },
     {
@@ -3414,7 +3414,7 @@
       ],
       "word_count": 15348,
       "date": "2023-03-09",
-      "description": "Laura Schaffer is the brand-new VP of Growth at Amplitude. Prior to this role, she spent over 10 years leading product management and growth teams at Twilio, Bandwidth, and Rapid. In today’s episode, we talk about the role of experimentation and data in growth, and Laura shares stories of big wins from her time leading growth teams. She explains how customer insights helped her uplevel her career and how she (surprisingly) thinks about qualitative versus quantitative data. We wrap up our convers",
+      "description": "Career frameworks, A/B testing mistakes, counterintuitive onboarding tips, selling to developers, covering team leadership, growth systems, and career development.",
       "guest": "Laura Schaffer"
     },
     {
@@ -3430,7 +3430,7 @@
       ],
       "word_count": 15194,
       "date": "2023-03-05",
-      "description": "Claire Hughes Johnson is the former COO at Stripe, which she helped scale from a small startup to the legendary company it is today. She also spent close to 10 years at Google, where she filled several executive roles, including VP of Global Online Sales and Director of Sales and Ops for Gmail, YouTube, Google Apps, and AdWords. Claire shares invaluable insights from her upcoming book, Scaling People , on how to successfully build and scale organizations. We talk about the importance of building",
+      "description": "Lessons from scaling Stripe, covering product design, team leadership, and career development.",
       "guest": "Claire Hughes Johnson"
     },
     {
@@ -3446,7 +3446,7 @@
       ],
       "word_count": 12846,
       "date": "2023-02-26",
-      "description": "Annie Pearl is the Chief Product Officer at Calendly. Previously, she was Chief Product Officer at Glassdoor, as well as Director of Product Management at Box. She was named one of the most influential women in Bay Area business by the San Francisco Business Times . In today’s episode, Annie shares three paths into product management and advice on how to get your foot in the door. She also gives us an inside look at how Calendly’s product teams are structured, how they transitioned from solely P",
+      "description": "Behind the scenes of Calendly’s rapid growth, covering product strategy and execution, team leadership, and product design.",
       "guest": "Annie Pearl"
     },
     {
@@ -3462,7 +3462,7 @@
       ],
       "word_count": 10348,
       "date": "2023-02-23",
-      "description": "Upasna Gautam is a product manager at CNN Digital, where she works closely with editorial staff and journalists to build their internal content management system. She is also a longtime meditation coach and a board member of the News Product Alliance. In today’s episode, we delve into how product teams are structured and operate at CNN, how CNN uses OKRs and roadmaps, and the unique challenges and opportunities in designing a digital product for journalists. Upasna also shares a story about her",
+      "description": "An inside look at how CNN builds product, covering product design, team leadership, and product strategy and execution.",
       "guest": "Upasna Gautam"
     },
     {
@@ -3478,7 +3478,7 @@
       ],
       "word_count": 15216,
       "date": "2023-02-19",
-      "description": "Patrick Campbell is the founder and CEO of ProfitWell, which he bootstrapped and sold for over $200 million. In this special episode, we explore 10 big ideas from Patrick, including counterintuitive advice for hiring, setting company values, creating winning pricing and retention strategies, determining the right time to raise money, and more. Whether you’re just starting out or looking to scale your SaaS business, this must-listen episode offers practical and actionable advice that will help yo",
+      "description": "Bootstrapping a $200m business, covering team leadership, product design, and startup building.",
       "guest": "Patrick Campbell"
     },
     {
@@ -3510,7 +3510,7 @@
       ],
       "word_count": 11414,
       "date": "2023-02-12",
-      "description": "Lauryn Isford is a product growth leader and practitioner, who most recently led Growth at Airtable, and is about to start something new 🤫. In today’s episode, we get into the many tactics Lauryn has learned about optimizing onboarding flows. Lauryn describes how overhauling Airtable’s onboarding led to a 20% increase in activation rate, the company’s unique segmentation process, and why North Star metrics are so vital. Lauryn also shares her framework for a PLG growth funnel, and how to use a r",
+      "description": "Mastering onboarding, covering growth systems, measurement and analysis, and team leadership.",
       "guest": "Lauryn Isford"
     },
     {
@@ -3526,7 +3526,7 @@
       ],
       "word_count": 11554,
       "date": "2023-02-09",
-      "description": "Keith Yandell started at DoorDash as Chief Legal Officer and during his tenure has also led the HR, Customer Support, Marketing, and now Corporate Development teams. In today’s episode, we talk about leadership, and how to lead with empathy. We dig into DoorDash’s unique culture and touch on the WeDash program, which requires every employee to complete four deliveries a year in order to better understand the customer experience. Keith shares his “How to Work with Keith” document and discusses th",
+      "description": "Leading with empathy, covering team leadership, startup building, and career development.",
       "guest": "Keith Yandell"
     },
     {
@@ -3542,7 +3542,7 @@
       ],
       "word_count": 9465,
       "date": "2023-02-05",
-      "description": "Marily is a computer scientist and an AI Product Leader currently working for Meta’s reality labs. Previously, Marily was at Google for 8 years, and in 2014 she completed a PhD in Machine Learning. She is also an Executive Fellow at Harvard Business School and she has taught numerous courses, actively teaching AI Product Management on Maven and at Harvard. Marily joins us in today's episode to shed light on the role of AI in product management. She shares her insights on how AI is empowering her",
+      "description": "AI and product management, covering AI product work, product design, and measurement and analysis.",
       "guest": "Marily Nika"
     },
     {
@@ -3574,7 +3574,7 @@
       ],
       "word_count": 15613,
       "date": "2023-01-29",
-      "description": "Zoelle Egner is best known for her time at Airtable (currently valued at $11 billion), where she was the 11th employee and built and led the initial marketing and customer success teams. Currently she’s the Head of Marketing and Growth at Block Party, a company that designs consumer tools for online safety and anti-harassment. In today’s episode, we explore the marketing strategies that helped Airtable punch above its weight and build an established brand. We also dig into how Airtable was able",
+      "description": "Lessons from Airtable’s unconventional growth strategy, covering product design, strategic decision-making, and startup building.",
       "guest": "Zoelle Egner"
     },
     {
@@ -3590,7 +3590,7 @@
       ],
       "word_count": 10163,
       "date": "2023-01-26",
-      "description": "Vijay Iyengar is Head of Product at Mixpanel, and similar to myself, came from an engineering background before transitioning to product. In today’s episode, he explains how Mixpanel has evolved its growth strategy from a fast-paced, feature-focused approach to a more deliberate approach that prioritizes design and user experience. He also shares how Mixpanel irons out customer problems, including implementing internal tools that allow engineering and product teams to respond to customer feedbac",
+      "description": "An inside look at Mixpanel’s product journey, covering product design, team leadership, and measurement and analysis.",
       "guest": "Vijay"
     },
     {
@@ -3606,7 +3606,7 @@
       ],
       "word_count": 20074,
       "date": "2023-01-15",
-      "description": "John Cutler writes the popular and beloved product newsletter The Beautiful Mess. For many years, he was a Product Evangelist at Amplitude, which led him to meeting and working with a large number of product teams around the world. Through this role, he gained unique insight into how the best product teams operate. In today’s episode, John reflects on leaving his role at Amplitude, and explains the attributes that the top 1% of product teams share. We also go deep into some of his favorite frame",
+      "description": "What differentiates the highest-performing product teams, covering team leadership, strategic decision-making, and growth systems.",
       "guest": "John Cutler"
     },
     {
@@ -3622,7 +3622,7 @@
       ],
       "word_count": 10531,
       "date": "2023-01-12",
-      "description": "Naomi Ionita is a Partner at the venture capital firm, Menlo Ventures. She started her career in engineering in 2002, shifted to product in 2006, and built product growth and monetization teams starting over a decade ago as one of the first PLG leaders in B2B. She was an early mentor at Reforge and her expertise is in building full-stack growth teams and cultures, launching new products, and helping existing products monetize and retain their users. Consider today’s episode a master class on mon",
+      "description": "Price your product, covering product design, pricing decisions, and growth systems.",
       "guest": "Naomi Ionita"
     },
     {
@@ -3638,7 +3638,7 @@
       ],
       "word_count": 13229,
       "date": "2023-01-05",
-      "description": "Jules Walter is a product leader at YouTube and co-founder of both the Black Product Managers Network and Codepath.org. Previously, he led monetization and mobile growth teams at Slack. He’s also a very well-known leader in the broader product community. In today’s episode, we discuss the skills that matter most to PMs, and how to build those skills. We also spend quite a bit of time talking about the importance of finding mentors to help you learn new skills, how to nail your next job interview",
+      "description": "Leveraging mentors to uplevel your career, covering career development, product strategy and execution, and growth systems.",
       "guest": "Jules Walter"
     },
     {
@@ -3670,7 +3670,7 @@
       ],
       "word_count": 11193,
       "date": "2022-12-15",
-      "description": "Pete Kazanjy is the author of Founding Sales: The Early Stage Go-to-Market Handbook and the founder of Modern Sales Pros, an invite-only peer learning community focused on sales operations and sales leadership. He’s also the co-founder of Atrium, a B2B SaaS company that provides data-driven sales solutions. Pete got his start in product at VMware and then dove deep into the art and science of sales . In today’s episode, we talk about the importance of founder-led sales and how to methodically sc",
+      "description": "Founder-led sales, covering B2B products, startup building, and product design.",
       "guest": "Pete Kazanjy"
     },
     {
@@ -3686,7 +3686,7 @@
       ],
       "word_count": 13416,
       "date": "2022-12-11",
-      "description": "Camille Ricketts began her career in journalism, at the Wall Street Journal , in 2006. In 2010 she joined Tesla, where she worked in communications alongside Elon Musk. She transitioned into marketing and became the Head of Content and Marketing at First Round Capital and then went on to become the very first marketing hire at Notion. In today’s episode, we dig into community-led growth—what it is, and when and how to pursue it. We get super-specific on how Notion championed their most loyal use",
+      "description": "How Notion leveraged community to build a $10B business, covering product design, consumer products, and strategic decision-making.",
       "guest": "Camille Ricketts"
     },
     {
@@ -3702,7 +3702,7 @@
       ],
       "word_count": 16270,
       "date": "2022-12-04",
-      "description": "Sahil Mansuri is the CEO of Bravado, the world’s largest online sales community. Sahil is passionate about sales, and his experience dates all the way back to 2008, working for Obama’s presidential campaign. During his time at Glassdoor, Sahil was able to close some incredible accounts, including Facebook, Google, Microsoft, and Amazon. In today’s podcast, we talk about why sales is a crucial part of any business and how to continue selling successfully through a recession. We get super-specific",
+      "description": "Hit revenue targets in a recession, covering B2B products, team leadership, and strategic decision-making.",
       "guest": "Sahil Mansuri"
     },
     {
@@ -3718,7 +3718,7 @@
       ],
       "word_count": 13774,
       "date": "2022-11-27",
-      "description": "Petra Wille is an independent product leadership coach who’s been helping product teams expand their skill sets since 2013. She’s also the author of Strong Product People, which she published in 2021. Alongside her freelance work, Petra curates and co-organizes Mind The Product Engage Hamburg. She started her career as a software developer and in 2008 went to work at Xing, a German social media site, where she learned from two incredible product leaders: Marty Cagan and Jason Goldberg. In today’",
+      "description": "Be the best coach to product people, covering team leadership, product strategy and execution, and career development.",
       "guest": "Petra Wille"
     },
     {
@@ -3734,7 +3734,7 @@
       ],
       "word_count": 12690,
       "date": "2022-11-20",
-      "description": "Ian McAllister is the Senior Director of Product for Vehicles at Uber. Before moving to Uber, Ian spent over a decade directing teams at Amazon, where he created and led Amazon Smile. He was also Director of Product Management at Airbnb. In today’s episode, we discuss Ian’s legendary post about what separates a 1% product manager from everyone else. In our conversation, Ian outlines the most essential PM skills for new PMs, and how to broaden your experience and diversify skills as you move up t",
+      "description": "What it takes to become a top 1% PM, covering team leadership, product strategy and execution, and career development.",
       "guest": "Ian McAllister"
     },
     {
@@ -3766,7 +3766,7 @@
       ],
       "word_count": 13325,
       "date": "2022-11-10",
-      "description": "Matt Mochary is a full-time executive coach who has worked with some of the biggest names in tech, including investor Naval Ravikant and the CEOs of Notion, OpenAI, Rippling, Coinbase, Reddit, Front, Flexport, Opendoor, and many others. In today’s podcast, we talk about the skill of firing people, why it’s so important to get right, and Matt’s framework for approaching layoffs. We go deep on recognizing emotions like anger and fear, and what to pay attention to when you feel angry or fearful. He",
+      "description": "Fire people with grace, work through fear, and nurture innovation, covering team leadership, startup building, and consumer products.",
       "guest": "Matt Mochary"
     },
     {
@@ -3782,7 +3782,7 @@
       ],
       "word_count": 16531,
       "date": "2022-11-06",
-      "description": "Ben Williams is VP of Product at Snyk, an industry-leading security platform for developers, last valued at $8.5b. He’s also a product and growth advisor with over 20 years of experience building and scaling high-performing product and growth teams. Through product-led growth, product-led sales, and community, Snyk rapidly scaled and won over the lucrative developer audience. In today’s episode, Ben shares the successful growth levers that helped Snyk get started, all of the details of how Snyk",
+      "description": "How Snyk built a product-led growth juggernaut, covering engineering tradeoffs, product design, and growth systems.",
       "guest": "Ben Williams"
     },
     {
@@ -3798,7 +3798,7 @@
       ],
       "word_count": 13543,
       "date": "2022-11-03",
-      "description": "Lauren Ipsen is one of the most well-known and respected executive recruiters in the industry, having placed over 90 senior product leaders at companies including Twitter, Reddit, Opendoor, Postmates, Nextdoor, and many others. She is currently the Director of Executive Talent at General Catalyst, and prior to that was a senior leader at Daversa Partners. In today’s podcast, Lauren shares advice for founders on hiring senior product leaders, tips for product leaders on finding better opportuniti",
+      "description": "Lessons from one of the world’s top executive recruiters, covering product design, team leadership, and career development.",
       "guest": "Lauren Ipsen"
     },
     {
@@ -3814,7 +3814,7 @@
       ],
       "word_count": 12639,
       "date": "2022-10-30",
-      "description": "Sachin Monga is the Head of Product at Substack, a platform that I personally use every day, and love. Before Substack, Sachin co-founded an app called Cocoon, which he ended up selling to Substack. Before that, he spent over seven years at Facebook as a PM working on video and camera products, building out the developer platform, and leading the ads growth team. In today’s episode, we dive deep on all things Substack. Sachin shares what it’s like transitioning from a large product team at Faceb",
+      "description": "Building Substack, covering team leadership, product design, and growth systems.",
       "guest": "Sachin Monga"
     },
     {
@@ -3830,7 +3830,7 @@
       ],
       "word_count": 10117,
       "date": "2022-10-27",
-      "description": "Barbra Gago is the founder and CEO of Pando, where she’s democratizing career progression. Previously she worked as the Chief Marketing Officer and Global Head of Marketing at Miro, where she helped create an entirely new software category for Miro, and also served as VP of Marketing at Greenhouse, where she led go-to-market strategy. In today’s episode, we cover three main topics: category creation, branding and rebranding, and building opinionated software. Barbra discusses how she was able to",
+      "description": "Category creation and brand building, covering product design, strategic decision-making, and team leadership.",
       "guest": "Barbra Gago"
     },
     {
@@ -3846,7 +3846,7 @@
       ],
       "word_count": 13018,
       "date": "2022-10-23",
-      "description": "Fareed Mosavat is the Chief Development officer at Reforge where he leads teams that help product managers in all stages in their career access tools to help them get even better. Fareed’s fascinating career began in engineering for Pixar, where he learned the art of storytelling and collaboration. In today’s episode, Fareed shares the most important skills to flex to earn the trust of your manager and co-workers, the four types of product work—and why you need to understand all four. He also pr",
+      "description": "Building trust and grow as a product leader, covering team leadership, product design, and growth systems.",
       "guest": "Fareed Mosavat"
     },
     {
@@ -3862,7 +3862,7 @@
       ],
       "word_count": 13713,
       "date": "2022-10-20",
-      "description": "Adriel Frederick is VP of Product Management at Reddit X, where he helps incubate and scale new products. He is a former Product Lead at Facebook (where he was the first black PM), as well as a former PM and Director of Product at Lyft. In today’s episode we focus on what it takes to become a better product leader. Adriel shares anecdotes from his time at Lyft and Facebook, insights about how to lead through tough times, why there isn’t an algorithmic solution to everything, why R&D teams need t",
+      "description": "Humanizing product development, covering team leadership, product design, and growth systems.",
       "guest": "Adriel Frederick"
     },
     {
@@ -3878,7 +3878,7 @@
       ],
       "word_count": 11596,
       "date": "2022-10-16",
-      "description": "Janna Bastow is a former product manager, and currently the CEO and co-founder of ProdPad. She also co-founded Mind the Product, a community for PMs, which has grown to 300,000 members across the world. In today’s podcast, Janna discusses the limitations of timeline-based Gantt charts and her “Now/Next/Later” framework. She also shares stories about hosting conferences and gives some great tips on how to improve your presentation skills and cope with performance anxiety.",
+      "description": "Janna Bastow is a former product manager, and currently the CEO and co-founder of ProdPad. She also co-founded Mind the Product, a community for PMs, which has grown to 300,000 members across the world.",
       "guest": "Janna Bastow"
     },
     {
@@ -3894,7 +3894,7 @@
       ],
       "word_count": 11930,
       "date": "2022-10-13",
-      "description": "Adam Fishman has decades of experience building and scaling some incredible businesses, like Lyft, Patreon, and Imperfect Foods. He is currently an Executive in Residence at Reforge and an advisor to numerous companies on growth, product, strategy, and company building. In today’s episode, Adam shares his growth PM competency model to help founders identify specific skills when hiring growth leaders, how to structure feedback, and how to identify gaps in your growth team. He also discusses the r",
+      "description": "Building a high-performing growth team, covering growth systems, team leadership, and career development.",
       "guest": "Adam Fishman"
     },
     {
@@ -3910,7 +3910,7 @@
       ],
       "word_count": 13914,
       "date": "2022-10-09",
-      "description": "Dan Hockenmaier is an expert on marketplace strategy and growth. He was previously the Director of Growth at Thumbtack as well as a partner at Reforge, where he co-created the monetization track. Currently, he is the Head of Strategy and Analytics at Faire. In today’s episode, Dan shares the building blocks of a growth model, important considerations when building your growth model, and how to get started. We also chat about retention best practices, the complexity of building a marketplace, the",
+      "description": "Developing a growth model + marketplace growth strategy, covering growth systems, product design, and strategic decision-making.",
       "guest": "Dan Hockenmaier"
     },
     {
@@ -3926,7 +3926,7 @@
       ],
       "word_count": 11159,
       "date": "2022-10-02",
-      "description": "Kristen Berman is the CEO and co-founder of Irrational Labs, where she helps companies like Google, Airbnb, PayPal, Microsoft, and LinkedIn improve their products and services through behavioral design research. She is also the co-founder of Common Cents Lab, a Duke University initiative dedicated to improving the financial well-being of low- to middle-class Americans. In today’s episode, Kristen shares the 3B Framework of Behavioral Design and uses real-life examples to illustrate what influenc",
+      "description": "Using behavioral science to improve your product, covering product design, team leadership, and B2B products.",
       "guest": "Kristen Berman"
     },
     {
@@ -3942,7 +3942,7 @@
       ],
       "word_count": 12140,
       "date": "2022-09-29",
-      "description": "Georgiana Laudi is the co-founder and CEO of a consulting agency called Forget The Funnel, where she helps SaaS companies scale and improve conversion rates through customer-led growth. She’s also a marketing and growth advisor to companies like MarketerHire, SparkToro, and Sprout Social. Previously, she was the VP of Marketing at Unbounce and has worked in growth marketing for over 20 years. In today’s episode, Gia speaks about how to identify your ideal customer, how to map their user flows in",
+      "description": "Customer-led growth, covering growth systems, strategic decision-making, and go-to-market execution.",
       "guest": "Gia Laudi"
     },
     {
@@ -3958,7 +3958,7 @@
       ],
       "word_count": 11679,
       "date": "2022-09-25",
-      "description": "Julian Shapiro is widely known as the founder of Demand Curve, where he’s helped thousands of companies figure out their growth strategy. He also wrote the growth marketing column at TechCrunch, was VP of Marketing at Webflow, and even created an animation engine called Velocity that’s now used in apps like Uber and WhatsApp. In today’s episode, Julian dives deep on product-led acquisition (PLA) and why he believes it’s the best way to grow your company. He shares specific marketing strategies f",
+      "description": "Growth tactics, retention strategies, and becoming a better writer, covering product design, growth systems, and measurement and analysis.",
       "guest": "Julian Shapiro"
     },
     {
@@ -3974,7 +3974,7 @@
       ],
       "word_count": 14628,
       "date": "2022-09-18",
-      "description": "Jason Shah has led product teams at Amazon, Airbnb, Microsoft, and Yammer and currently leads the product team at Alchemy (one of the most important web3 infrastructure companies today). In addition, he’s an advisor, investor, and two-time founder. In today’s episode, Jason discusses what it’s like to be a PM in web3, why his role at Amazon made such a big impact on his life and career, what makes a great leader, and how to hire well. He also shares his unique perspective on building a meaningfu",
+      "description": "Building a meaningful career, covering product design, team leadership, and product strategy and execution.",
       "guest": "Jason Shah"
     },
     {
@@ -3990,7 +3990,7 @@
       ],
       "word_count": 13116,
       "date": "2022-09-15",
-      "description": "Adam Grenier is the former Head of Growth Marketing and Innovation at Uber, where he helped build Uber’s growth infrastructure from the ground up. He is also the former VP of Product and Marketing at Lambda School, and former VP of Marketing at MasterClass. These days, Adam is a growth and marketing advisor to many companies, as well as a teacher through Reforge. In today’s episode, Adam shares how to determine whether a new channel is worth exploring, the rise of the growth CMO, and how improv",
+      "description": "Deciding when and how to invest in new acquisition channels, covering product design, strategic decision-making, and growth systems.",
       "guest": "Adam Grenier"
     },
     {
@@ -4006,7 +4006,7 @@
       ],
       "word_count": 15250,
       "date": "2022-09-11",
-      "description": "Emily Kramer led and built the marketing teams at Asana, Carta, Ticketfly, and Astro (acquired by Slack). These days, she’s the co-founder of MKT1, where she helps founders and marketers build and scale their marketing functions. Emily is also a well-respected angel investor and writes my favorite marketing newsletter ( MKT1 ). In today’s episode, she shares her insights on when to hire marketers, how to determine which type of marketing hire is best for your team, how to best work with marketin",
+      "description": "Building a powerful marketing machine, covering strategic decision-making, team leadership, and product design.",
       "guest": "Emily Kramer"
     },
     {
@@ -4022,7 +4022,7 @@
       ],
       "word_count": 9940,
       "date": "2022-09-04",
-      "description": "Ryan J. Salva is the VP of Product at GitHub, where he led the incubation and launch of Copilot . Copilot uses OpenAI’s ML engine to suggest code and entire functions in real time, right from your editor, and is changing the way we build software. Ryan is an experienced developer and product manager, with over a decade of experience working for Microsoft before moving to lead the GitHub product team. In today’s episode, he shares how Copilot got its start, how it moved from prototype to live pro",
+      "description": "The role of AI in product development, covering engineering tradeoffs, product design, and AI product work.",
       "guest": "Ryan J. Salva"
     },
     {
@@ -4038,7 +4038,7 @@
       ],
       "word_count": 11154,
       "date": "2022-09-01",
-      "description": "Yuriy Timen was Global Head of Marketing and Growth at Grammarly, and is now a full-time growth advisor, having worked with more than a dozen companies, including Canva, Airtable, Whimsical, Otter.ai, Oyster, Flo Health, and Clay. In today’s episode, Yuriy discusses the ever-changing world of growth, emerging growth tactics, and how to find your growth engine. You’ll learn the most effective strategies for driving user acquisition, how to balance and diversify organic and paid channels, when it’",
+      "description": "Grow a subscription business, covering growth systems, consumer products, and product design.",
       "guest": "Yuriy Timen"
     },
     {
@@ -4054,7 +4054,7 @@
       ],
       "word_count": 10160,
       "date": "2022-08-21",
-      "description": "What are common diseases of product teams, and how do you avoid them? Why should you focus less on problem discovery and more on solution discovery? How do you maintain your product mojo? After working as a product leader for over 20 years, Marty Cagan started Silicon Valley Product Group to help product teams operate at a higher level. In this conversation, Marty shares what Steve Jobs can teach you about building product, how to structure your teams for innovation, how to improve your product",
+      "description": "The nature of product, covering team leadership, product design, and product strategy and execution.",
       "guest": "Marty Cagan"
     },
     {
@@ -4070,7 +4070,7 @@
       ],
       "word_count": 15938,
       "date": "2022-08-18",
-      "description": "What makes a great brand? After working at Google and Square, Arielle Jackson has spent the past eight years consulting startups on how to create powerful messaging that works. In this jam-packed episode, she shares how to pick a winning name for your company, create a brand purpose that excites your team and customers, and position your company and its products for success. You don’t want to miss this one!",
+      "description": "What makes a great brand? After working at Google and Square, Arielle Jackson has spent the past eight years consulting startups on how to create powerful messaging that works.",
       "guest": "Arielle Jackson"
     },
     {
@@ -4150,7 +4150,7 @@
       ],
       "word_count": 16582,
       "date": "2022-07-28",
-      "description": "Every company wants to develop a winning strategy—but what are signs your strategy isn’t working, and how do you change course? Melissa Perri has worked trained PMs and product leaders at nearly all the Fortune 100 companies, and in this conversation shares how to reset a struggling strategy, align your team, and build winning strategy. Join us.",
+      "description": "Every company wants to develop a winning strategy—but what are signs your strategy isn’t working, and how do you change course? Melissa Perri has worked trained PMs and product leaders at nearly all the Fortune 100 companies, and in this conversation shares how to reset a struggling strategy, align your team, and build.",
       "guest": "Melissa Perri"
     },
     {
@@ -4166,7 +4166,7 @@
       ],
       "word_count": 13746,
       "date": "2022-07-24",
-      "description": "Advancing as a product leader requires new skills and a new mindset. Ken Norton is an executive coach who works with some of the top people in product to help them get unstuck and find creativity again in their approach to problems and their careers. After 14 years as a Product Manager at Google, Ken brings deep experience in leadership and shares with us the lessons he most often offers his clients to unlock growth. Join us.",
+      "description": "Advancing as a product leader requires new skills and a new mindset. Ken Norton is an executive coach who works with some of the top people in product to help them get unstuck and find creativity again in their approach to problems and their careers.",
       "guest": "Ken Norton"
     },
     {
@@ -4214,7 +4214,7 @@
       ],
       "word_count": 12791,
       "date": "2022-07-14",
-      "description": "Manik Gupta has led two of the most successful consumer products in history—Google Maps, where he was Director of product for the Maps team, and Uber, where he was CPO. After leaving Uber, he spent some time working on a product to help people avoid getting COVID called CVKey, and most recently he took on a role at Microsoft as Corporate Vice President leading many of their consumer efforts.",
+      "description": "Manik Gupta has led two of the most successful consumer products in history—Google Maps, where he was Director of product for the Maps team, and Uber, where he was CPO.",
       "guest": "Manik Gupta"
     },
     {
@@ -4262,7 +4262,7 @@
       ],
       "word_count": 9657,
       "date": "2022-06-30",
-      "description": "Teresa Torres is an internationally acclaimed author, speaker, and coach. She teaches a structured and sustainable system for continuous discovery that helps product teams infuse their daily product decisions with customer input. She’s coached hundreds of teams at companies of all sizes, from early-stage startups to global enterprises, in a variety of industries. She has taught over 11,000 product people discovery skills through the Product Talk Academy and hundreds through her coaching practice",
+      "description": "Interview customers, automating continuous discovery, the opportunity solution tree framework, making the case for user research, common interviewing mistakes, and much more, covering product design, team leadership, and career development.",
       "guest": "Teresa Torres"
     },
     {
@@ -4278,7 +4278,7 @@
       ],
       "word_count": 10075,
       "date": "2022-06-27",
-      "description": "Brandon Chu is VP of Product at Shopify, where he leads the app platform ecosystem, new initiatives group, and M&A investments. Brandon helped scale Shopify’s PM team from five to hundreds, and worked his way up from an IC Senior PM. Prior to Shopify, he was a Director of PM at FreshBooks and, before that, a founder. Brandon might be best known for his writing on the art and science of product management as part of a collection on Medium he calls “The Black Box of Product Management.”",
+      "description": "Building product at Shopify, how writing changed the trajectory of his career, the habits that make you a great PM, pros and cons of being a platform PM, how Shopify got through Covid, covering team leadership, product design, and product strategy and execution.",
       "guest": "Brandon Chu"
     },
     {
@@ -4294,7 +4294,7 @@
       ],
       "word_count": 17127,
       "date": "2022-06-23",
-      "description": "Elena Verna has led growth at some of today’s most successful B2B businesses, including Miro as CMO, Surveymonkey as SVP of Growth, and now at Amplitude as interim Head of Growth. She’s also worked closely with over a dozen companies on growth and product strategy, including companies like MongoDB, Clockwise, and Netlify (where she sits on the board of directors). Elena is undoubtedly one of the smartest people on growth strategy in the world.",
+      "description": "Elena Verna has led growth at some of today’s most successful B2B businesses, including Miro as CMO, Surveymonkey as SVP of Growth, and now at Amplitude as interim Head of Growth.",
       "guest": "Elena Verna 3.0"
     },
     {
@@ -4310,7 +4310,7 @@
       ],
       "word_count": 12900,
       "date": "2022-06-20",
-      "description": "Before getting into teaching full-time, Gibson Biddle was VP of Product at Netflix and CPO at Chegg (a textbook rental and homework help company). He now spends his days speaking, writing, and hosting workshops on product leadership, strategy, and culture. There are very few people in the world who’ve worked with, and had an impact on, more product managers.",
+      "description": "Before getting into teaching full-time, Gibson Biddle was VP of Product at Netflix and CPO at Chegg (a textbook rental and homework help company). He now spends his days speaking, writing, and hosting workshops on product leadership, strategy, and culture.",
       "guest": "Gibson Biddle"
     },
     {
@@ -4326,7 +4326,7 @@
       ],
       "word_count": 11409,
       "date": "2022-06-16",
-      "description": "Jackie Bavaro is the author of the best-selling books Cracking the PM Interview and Cracking the PM Career . She was most recently at Asana, where she joined as its first product manager and later became the head of product. Earlier in her career, Jackie was a PM at Google and Microsoft, where she worked on high-impact products such as Google Search and Microsoft SharePoint.",
+      "description": "Jackie Bavaro is the author of the best-selling books Cracking the PM Interview and Cracking the PM Career . She was most recently at Asana, where she joined as its first product manager and later became the head of product.",
       "guest": "Jackie Bavaro"
     },
     {
@@ -4342,7 +4342,7 @@
       ],
       "word_count": 12889,
       "date": "2022-06-13",
-      "description": "Gokul Rajaram serves on the executive team at DoorDash, where he leads the Caviar product line. Previously he worked at Square, where he was also on the executive team and led a number of key product lines, and as a product director at Facebook, where he helped the company transition its advertising business to become mobile-first. Earlier in his career, Gokul was a product director for Google AdSense, where he helped launch the product and grow it into a substantial portion of Google’s business",
+      "description": "Designing your product development process, when and how to hire your first PM, a playbook for hiring leaders, getting ahead in you career, how to get started angel investing, more, covering product design, startup building, and career development.",
       "guest": "Gokul Rajaram"
     },
     {
@@ -4358,7 +4358,7 @@
       ],
       "word_count": 12792,
       "date": "2022-06-09",
-      "description": "April Dunford is the author of the best-selling book Obviously Awesome , a definitive guide to product positioning. She spent 25 years leading marketing, product, and sales teams and now runs her own consulting firm, helping companies of all shapes and sizes nail their positioning. April has worked hands-on with over 200 companies on positioning, including Google, IBM, Postman, and Epic Games.",
+      "description": "April Dunford is the author of the best-selling book Obviously Awesome , a definitive guide to product positioning. She spent 25 years leading marketing, product, and sales teams and now runs her own consulting firm, helping companies of all shapes and sizes nail their positioning.",
       "guest": "April Dunford"
     },
     {

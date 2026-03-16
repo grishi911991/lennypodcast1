@@ -6,7 +6,7 @@ guest: "Jag Duggal"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=8A7wXK2MncQ"
 video_id: "8A7wXK2MncQ"
-description: "Jag Duggal is chief product officer at Nubank, a decacorn neobank founded in Brazil. It’s valued at over $30 billion, is bigger than Coinbase, Robinhood, Affirm, and SoFi combined, has 100 million customers (more than Bank of America!) while only operating in three countries in Latin America, and 80% to 90% of its growth comes through word of mouth. Prior to Nubank, Jag was a director of product management at Facebook, a senior vice president at Quantcast, and a product leader at Google. In our"
+description: "Be fundamentally different, not incrementally better, covering product design, go-to-market execution, and strategic decision-making."
 tags: ["design", "go-to-market", "strategy", "leadership", "growth", "career"]
 word_count: 15052
 ---

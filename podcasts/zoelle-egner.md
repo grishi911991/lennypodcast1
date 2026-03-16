@@ -6,7 +6,7 @@ guest: "Zoelle Egner"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=0P8LMyeYl1U"
 video_id: "0P8LMyeYl1U"
-description: "Zoelle Egner is best known for her time at Airtable (currently valued at $11 billion), where she was the 11th employee and built and led the initial marketing and customer success teams. Currently she’s the Head of Marketing and Growth at Block Party, a company that designs consumer tools for online safety and anti-harassment. In today’s episode, we explore the marketing strategies that helped Airtable punch above its weight and build an established brand. We also dig into how Airtable was able"
+description: "Lessons from Airtable’s unconventional growth strategy, covering product design, strategic decision-making, and startup building."
 tags: ["design", "strategy", "startups", "b2b", "growth", "leadership"]
 word_count: 15613
 ---

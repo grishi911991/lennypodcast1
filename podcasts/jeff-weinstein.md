@@ -6,7 +6,7 @@ guest: "Jeff Weinstein"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=qbZQjprTnrU"
 video_id: "qbZQjprTnrU"
-description: "Jeff Weinstein is a product lead at Stripe, where he helped grow their payment APIs to hundreds of billions in volume and transformed the way founders start companies into a few simple clicks with Atlas. Prior to Stripe, Jeff led several startups and sold companies to Groupon and Box. He’s known for his customer obsession, craft, quality, and building beloved products businesses rely on. In our conversation, we discuss:"
+description: "Craft, metrics, and customer obsession, covering product design, engineering tradeoffs, and strategic decision-making."
 tags: ["design", "engineering", "strategy", "podcast", "analytics", "leadership"]
 word_count: 25777
 ---

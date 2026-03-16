@@ -6,7 +6,7 @@ guest: "Eric Simons"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=L22DtAHLmzs"
 video_id: "L22DtAHLmzs"
-description: "Eric Simons is the founder and CEO of StackBlitz, the company behind Bolt—the #1 web-based AI coding agent and one of the fastest-growing products in history. After nearly shutting down, StackBlitz launched Bolt on Twitter and exploded from zero to $40 million ARR and 1 million monthly active users in about five months."
+description: "Eric Simons is the founder and CEO of StackBlitz, the company behind Bolt—the #1 web-based AI coding agent and one of the fastest-growing products in history. After nearly shutting down, StackBlitz launched Bolt on Twitter and exploded from zero to $40 million ARR and 1 million monthly active users in about five."
 tags: ["design", "ai", "startups", "go-to-market", "pricing", "leadership"]
 word_count: 17090
 ---

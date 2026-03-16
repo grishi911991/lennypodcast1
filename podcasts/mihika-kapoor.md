@@ -6,7 +6,7 @@ guest: "Mihika Kapoor"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=uDq6_CPaRjM"
 video_id: "uDq6_CPaRjM"
-description: "Mihika Kapoor is a design-engineer-PM hybrid at Figma, where she was an early PM on FigJam and is now spearheading development on a new product at the company that’s coming out this June. She’s known as the go-to person at Figma for leading new 0-to-1 products, and, as you’ll hear in our conversation, beloved by everyone she works with. Her background includes founding Design Nation, a national nonprofit focused on democratizing design education for undergraduates; spearheading product launches"
+description: "Building 0 to 1 inside a company, covering product design, team leadership, and strategic decision-making."
 tags: ["design", "leadership", "strategy", "product-management", "engineering", "go-to-market"]
 word_count: 18312
 ---

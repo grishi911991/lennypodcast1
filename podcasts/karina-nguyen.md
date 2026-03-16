@@ -6,7 +6,7 @@ guest: "Karina Nguyen"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=DeskgjrLxxs"
 video_id: "DeskgjrLxxs"
-description: "Karina Nguyen leads research at OpenAI, where she’s been pivotal in developing groundbreaking products like Canvas, Tasks, and the o1 language model. Before OpenAI, Karina was at Anthropic, where she led post-training and evaluation work for Claude 3 models, created a document upload feature with 100,000 context windows, and contributed to numerous other innovations. With experience as an engineer at the New York Times and as a designer at Dropbox and Square, Karina has a rare firsthand perspect"
+description: "Why soft skills are the future of work, covering AI product work, product design, and engineering tradeoffs."
 tags: ["ai", "design", "engineering", "go-to-market", "leadership", "startups"]
 word_count: 12112
 ---

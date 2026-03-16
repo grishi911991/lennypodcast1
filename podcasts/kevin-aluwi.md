@@ -6,7 +6,7 @@ guest: "Kevin Aluwi"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=HVB-dqjUJks"
 video_id: "HVB-dqjUJks"
-description: "Kevin Aluwi is the co-founder and former CEO of Gojek. With over 2.7 million drivers and over 3 billion orders completed, Gojek is the biggest startup in Indonesia and all of Southeast Asia. In today’s podcast, Kevin shares the story of how Gojek overcame endless obstacles—including being underfunded, being unable to send drivers payment, and the local motorcycle mafia coming after their drivers. We cover the importance of brand, the value of doing the hard things, how to be super-scrappy, and h"
+description: "The story behind Southeast Asia’s biggest startup, covering product design, growth systems, and startup building."
 tags: ["design", "growth", "startups", "b2c", "go-to-market", "leadership"]
 word_count: 9648
 ---

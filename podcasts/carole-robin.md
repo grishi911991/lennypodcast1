@@ -6,7 +6,7 @@ guest: "Carole Robin"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=Cew9-GlC_yk"
 video_id: "Cew9-GlC_yk"
-description: "Carole Robin spent over 20 years teaching the Stanford Graduate School of Business course Interpersonal Dynamics, affectionately known as “Touchy Feely.” After leaving Stanford, she founded a nonprofit called Leaders in Tech, which applies the Touchy Feely principles to help Silicon Valley executives build their leadership and interpersonal skills. Carole co-authored the popular book Connect: Building Exceptional Relationships with Family, Friends, and Colleagues , which shares key insights from"
+description: "Building deeper, more robust relationships, covering product design, team leadership, and engineering tradeoffs."
 tags: ["design", "leadership", "engineering", "podcast", "startups", "growth"]
 word_count: 14273
 ---

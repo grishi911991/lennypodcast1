@@ -6,7 +6,7 @@ guest: "Julian Shapiro"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=9cNRDWEXnrQ"
 video_id: "9cNRDWEXnrQ"
-description: "Julian Shapiro is widely known as the founder of Demand Curve, where he’s helped thousands of companies figure out their growth strategy. He also wrote the growth marketing column at TechCrunch, was VP of Marketing at Webflow, and even created an animation engine called Velocity that’s now used in apps like Uber and WhatsApp. In today’s episode, Julian dives deep on product-led acquisition (PLA) and why he believes it’s the best way to grow your company. He shares specific marketing strategies f"
+description: "Growth tactics, retention strategies, and becoming a better writer, covering product design, growth systems, and measurement and analysis."
 tags: ["design", "growth", "analytics", "newsletter", "startups", "strategy"]
 word_count: 11679
 ---

@@ -6,7 +6,7 @@ guest: "Gia Laudi"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=0FgZ1VVxEBo"
 video_id: "0FgZ1VVxEBo"
-description: "Georgiana Laudi is the co-founder and CEO of a consulting agency called Forget The Funnel, where she helps SaaS companies scale and improve conversion rates through customer-led growth. She’s also a marketing and growth advisor to companies like MarketerHire, SparkToro, and Sprout Social. Previously, she was the VP of Marketing at Unbounce and has worked in growth marketing for over 20 years. In today’s episode, Gia speaks about how to identify your ideal customer, how to map their user flows in"
+description: "Customer-led growth, covering growth systems, strategic decision-making, and go-to-market execution."
 tags: ["growth", "strategy", "go-to-market", "design", "b2b", "analytics"]
 word_count: 12140
 ---

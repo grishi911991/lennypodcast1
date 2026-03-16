@@ -6,7 +6,7 @@ guest: "Julia Schottenstein"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=y9hmrMBRPDI"
 video_id: "y9hmrMBRPDI"
-description: "Julia Schottenstein is a product lead at dbt Labs, a data transformation company, and an active angel investor in data and infrastructure startups. She first got excited about dbt in 2019 when she was a VC at NEA and decided to make the leap from investor to operator by joining dbt Labs. She also co-hosts the dbt Labs Analytics Engineering Podcast, a show about data trends that impact analytics engineers’ work. In today’s episode, we discuss:"
+description: "M&A, competition, pricing, and investing, covering product design, strategic decision-making, and startup building."
 tags: ["design", "strategy", "startups", "analytics", "b2b", "engineering"]
 word_count: 10632
 ---

@@ -6,7 +6,7 @@ guest: "Tanguy Crusson"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=cZqpqb5qR5A"
 video_id: "cZqpqb5qR5A"
-description: "Why large companies with so many advantages still fail at creating new products"
+description: "Why large companies with so many advantages still fail at creating new products."
 tags: ["design", "leadership", "startups", "strategy", "product-management", "b2b"]
 word_count: 21329
 ---

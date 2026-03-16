@@ -6,7 +6,7 @@ guest: "Ethan Evans 2.0"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=GB0P0_nFPTA"
 video_id: "GB0P0_nFPTA"
-description: "The Magic Loop framework: a five-step process to grow your career"
+description: "The Magic Loop framework: a five-step process to grow your career."
 tags: ["leadership", "career", "newsletter", "design", "b2c", "growth"]
 word_count: 14656
 ---

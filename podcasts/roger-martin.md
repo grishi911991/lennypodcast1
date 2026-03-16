@@ -6,7 +6,7 @@ guest: "Roger Martin"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=y7SN4FK8noY"
 video_id: "y7SN4FK8noY"
-description: "Roger Martin is one of the world’s leading experts on strategy and the author of Playing to Win , one of the most beloved books on strategy. He’s written extensively for the Harvard Business Review ; consulted for dozens of Fortune 500 companies, including P&G, Lego, and Ford; and written 11 other books. In our conversation, we discuss:"
+description: "5 essential questions to craft a winning strategy, covering strategic decision-making, product design, and team leadership."
 tags: ["strategy", "design", "leadership", "b2b", "go-to-market", "podcast"]
 word_count: 12638
 ---

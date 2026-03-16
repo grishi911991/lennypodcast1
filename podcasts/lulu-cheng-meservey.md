@@ -6,7 +6,7 @@ guest: "Lulu Cheng Meservey"
 channel: "Lenny's Podcast"
 youtube_url: "https://www.youtube.com/watch?v=LTSEOeKV_Hs"
 video_id: "LTSEOeKV_Hs"
-description: "Lulu Cheng Meservey was formerly head of comms at Substack (where I host my newsletter and podcast) and is currently the Executive Vice President of Corporate Affairs and Chief Communications Officer at Activision Blizzard. She also writes one of my favorite newsletters, “ Flack ,” where she shares tactical advice for company comms, PR, and messaging. In today’s episode, we dive deep into the world of PR and comms. We discuss why taking risks is crucial, how to gain attention as an underdog, and"
+description: "Navigating comms and PR, covering product design, startup building, and strategic decision-making."
 tags: ["design", "startups", "strategy", "go-to-market", "podcast", "career"]
 word_count: 11383
 ---
