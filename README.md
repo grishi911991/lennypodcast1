@@ -2,12 +2,12 @@
 
 A comprehensive archive of [Lenny's Podcast](https://www.lennyspodcast.com) transcripts and [Lenny's Newsletter](https://www.lennysnewsletter.com) posts, in AI-friendly markdown, to inspire you to build something with this unique dataset.
 
-This repo is the full private archive for paid annual subscribers.
+This repo is the full private archive for paid subscribers.
 
 ## What is included
 
 - Full archive: **356 newsletter posts** and **290 podcast transcripts** in this private repo
-- Paid annual subscribers can also download the full archive as a ZIP and connect to the MCP at [lennysdata.com](https://www.lennysdata.com)
+- Paid subscribers can also download the full archive as a ZIP and connect to the MCP at [lennysdata.com](https://www.lennysdata.com)
 - All files are plain markdown and easy to use with Claude Code, Cursor, and other AI tools
 - `index.json` includes titles, dates when available, tags, and word counts, plus newsletter subtitles when available and podcast guests and descriptions. Episodes without a reliable source date are marked as `undated: true`.
 
@@ -20,7 +20,7 @@ This repo is the full private archive for paid annual subscribers.
 
 ## Quick Start
 
-1. Clone `github.com/LennysNewsletter/lennys-newsletterpodcastdata-all`.
+1. Clone with `git clone https://github.com/LennysNewsletter/lennys-newsletterpodcastdata-all.git`.
 2. If you prefer a ZIP instead of cloning, sign in at [https://www.lennysdata.com](https://www.lennysdata.com) and download it there.
 3. If you want MCP access, see [https://www.lennysdata.com/docs/mcp](https://www.lennysdata.com/docs/mcp).
 
