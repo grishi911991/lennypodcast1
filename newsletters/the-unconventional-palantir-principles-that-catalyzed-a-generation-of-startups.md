@@ -4,7 +4,7 @@ subtitle: "How the principles we learned at Palantir spawned nine unicorns and 1
 date: "2023-06-13"
 type: "newsletter"
 tags: ["design", "leadership", "startups", "b2b", "career", "growth"]
-word_count: 4825
+word_count: 4945
 ---
 
 Next in my special paternity-leave guest series, I’m excited to bring you an incredible post by [Adam Judelson](https://www.linkedin.com/in/adam-judelson-25441583/). Adam spent seven years at Palantir, where he led product for their flagship Gotham data platform. Below, Adam shares his most lasting lessons from his time at Palantir.
@@ -13,7 +13,7 @@ After Palantir, Adam went on to lead product at [Slingshot Aerospace](https://s
 
 You can find Adam on [LinkedIn](https://www.linkedin.com/in/adam-Judelson/) and [Twitter](https://twitter.com/Ajuggles), and definitely check out his [Product Principles newsletter](https://judelson.substack.com/), where he shares lessons from the best emerging tech product leaders.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/675a4f4a-add1-49c1-b6ae-b8910654b082_8000x4000.png)
+![Image from The unconventional Palantir principles that catalyzed a generation of startups](https://substack-post-media.s3.amazonaws.com/public/images/675a4f4a-add1-49c1-b6ae-b8910654b082_8000x4000.png)
 
 The CTO of Palantir Technologies, Shyam Sankar, in April 2023 testified before the U.S. Senate that “we must spend at least 5% of our [defense] budget on capabilities that will terrify our adversaries.” Shyam and CEO Alex Karp’s unwavering commitment to strengthening our country motivated me to resign from the civil service and permanently defer attending a top law school so I could join what was then Palantir’s small band of engineering mavericks. Our mission was simple: revolutionize the way the world’s largest and most important organizations answer their hardest questions. Fast-forward a decade, and Palantir is a public company whose alumni have gone on to build nine unicorns, from Anduril to Handshake to Amplitude, and over 100 additional venture-backed companies.[1](#footnote-1)
 
@@ -25,11 +25,11 @@ At Palantir, we didn’t believe in heavy processes, because we felt that formul
 
 Product thought leaders tend to extol the value of talking to users, but most are barely scratching the surface. At Palantir, one of the largest teams was called Forward Deployed Engineering.[3](#footnote-3) This is the team I joined when I first got hired, and we were responsible for making our early product live up to the vision. Our main goal was creating product solutions for issues blocking customer adoption, or that could unlock new growth. The golden nugget in this philosophy is that you don’t worry about how to ask users the right questions or obsess over “interviewing” them. Instead, you are literally there, in the shit with them, getting involved in what is happening. In the early days at Palantir, this meant flying to war zones carrying a bunch of laptops to where U.S. forces actually engaged the enemy. In a commercial context, it didn’t mean jumping on the phone with the fraud specialists at a major bank. It meant going and spending the next three months in customer operations centers, working the same leads as the customer. Anduril, where many Palantir alumni have gone next, continues a similar practice, and I’ve met numerous excellent PMs who work this way even when it’s not a part of the company culture.[4](#footnote-4)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ed6d9a84-d3c3-4583-8543-326c2bd3cce2_1519x1133.png)
+![Image from The unconventional Palantir principles that catalyzed a generation of startups](https://substack-post-media.s3.amazonaws.com/public/images/ed6d9a84-d3c3-4583-8543-326c2bd3cce2_1519x1133.png)
 
 It’s not just getting downrange that matters. You have to *be* the user to unlock this concept. I don’t mean that spiritually as in “think like the user”; I mean literally do their same job with your product as an extended member of their team and see what you learn. You don’t embed for 20 minutes, either. A lot of the real aha moments come after you’ve been in the customer’s shoes for an extended period of time. Work with your product long enough that the customer is impressed that you’ve accomplished something real for their business that they couldn’t. In the early days of one of our most successful engagements that led to an over $100 million deal, the customer had no users of our product for the first 6 to 12 months. We formed a small team that was given direct access, integrated their data into our existing product, built prototype solutions for the unique problems this engagement taught us about, and then performed the analysis and briefed it directly to a top worldwide CEO.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c1262f59-8573-4e5a-b939-edc49aed600a_1200x1600.png)
+![Image from The unconventional Palantir principles that catalyzed a generation of startups](https://substack-post-media.s3.amazonaws.com/public/images/c1262f59-8573-4e5a-b939-edc49aed600a_1200x1600.png)
 
 Some financial market analysts have judged Palantir harshly for this sort of embedded dedication, attempting to cast the company as a services organization or consultancy. They completely miss the point that this process is how to learn which problems matter the most and how to build compelling solutions; it is not a permanent state but rather a tool for the vanguard as it approaches a new use case. Further, when innovating in emerging technology applications, often the customer doesn’t yet have a conceptualization of how they will work in the future, so by being one of them, you can establish the first patterns for doing that work excellently. Instead of spending years iterating based on a loose understanding of the customer, we completely understood what mattered and executed immediately, driving real value an order of magnitude faster with superior results.
 
@@ -39,7 +39,7 @@ Some financial market analysts have judged Palantir harshly for this sort of emb
 2. Don’t just empathize with the user; be the user.
 3. Do real customer work long enough to have full empathy and inspire.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f6745208-c88f-40dd-937c-3333546a5a99_569x328.png)
+![Image from The unconventional Palantir principles that catalyzed a generation of startups](https://substack-post-media.s3.amazonaws.com/public/images/f6745208-c88f-40dd-937c-3333546a5a99_569x328.png)
 
 ### 2. Hire the ~~best~~ absolute greatest people who exist
 
@@ -49,7 +49,7 @@ Early in our days engaging with military customers at Palantir, we hired directl
 
 Hiring this way is crucial for two reasons. First, the best are, well, better, at the specific work they’ve been asked to tackle. But the less-understood reason why this is so high-leverage is because the world opens doors for people at the very top of their respective fields. The best AI engineers in the world, for example, attract media attention, top VC attention, and top founder attention. As a result, they are better connected and have disproportionately more access to the other best people in the world. This accelerates their learning and dramatically improves their ability to make the impossible happen. The difference between the #1 and the #50 in the world in terms of skills is practically indistinguishable, but as a result of being #1, that individual likely has access to an order of magnitude more knowledge, opportunity, and talent. This problem cascades down the organization through hiring generations, which is one of the reasons why the best startups are orders of magnitude better than the next tier down.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a1fe2264-f9bd-403e-ab46-af9fbddaedb3_1600x942.png)
+![Image from The unconventional Palantir principles that catalyzed a generation of startups](https://substack-post-media.s3.amazonaws.com/public/images/a1fe2264-f9bd-403e-ab46-af9fbddaedb3_1600x942.png)
 > Prof. Lambeau: “You’re right, Will. I can’t do this proof. But you can, and when it comes to that, it’s only about. . . **it’s just a handful of people in the world who can tell the difference between you and me**. But I’m one of them.”
 >
 > —*Good Will Hunting*, 1997
@@ -66,7 +66,7 @@ But the top people aren’t always obvious or famous, so that cannot be our only
 
 At Palantir we broke most business rules. Not for the sake of it, but because we valued thinking from first principles, or the art of getting to the core of what is true multiple layers beneath the surface of the problem. For example, one of our most controversial early decisions was to put people like me and engineers in front of customers, instead of a formal sales team.[5](#footnote-5) Why exactly is a salesperson necessary to sell a product? Is that the best way to handle the situation? Sometimes it is, but for a complex mission-driven sale, we realized that we could disrupt the old model in a positive way. Instead of forcing our government customers into opportunistic pitches from professional relationship brokers, we could put former operators and engineers in the room instead. As a result, we could speak intelligently about the mission and our product from firsthand experience. We didn’t try to hide the skeletons or answer questions “the right way.” Rather, we spoke to our clients like normal people would. Without formal sales training, we were forced to find ways to create value in sales settings and not waste time. Put in the extreme, if what you are building is incredibly compelling, and if someone truly wants to buy it, then the customer doesn’t require a person with a sales background to ask closing questions to scope the engagement and deliver the product.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c3aabeea-7e7f-4bfb-add4-70f9150d944f_640x480.png)
+![Image from The unconventional Palantir principles that catalyzed a generation of startups](https://substack-post-media.s3.amazonaws.com/public/images/c3aabeea-7e7f-4bfb-add4-70f9150d944f_640x480.png)
 
 I was shocked when, fresh out of working in government, I was told to take point on all inbound sales inquiries through the Palantir website while simultaneously taking responsibility for some of our earliest customer engagements. The demanding customer implementation schedule meant that time spent “doing sales” was time I couldn’t spend working on the missions that compelled me to join Palantir in the first place. Potential customers and partners didn’t get true attention from me unless I personally believed that we could help them achieve something meaningful for the mission. Instead of golf, steak dinners, and boxes at sporting events (which aren’t allowed in government contracting anyway), I would ask questions to partners like, “How will you make *your* money on this?” and to prospects, “How fast can you get us integrated into your mission so we can have an impact?” It’s exceedingly difficult to get that sort of authentic motivation and customer connection out of traditional sales teams that are incentivized by commissions and who come from backgrounds in sales rather than the work itself.
 
@@ -79,7 +79,7 @@ I was shocked when, fresh out of working in government, I was told to take point
 
 I’m going to make just about every single well-trained product person grumble here. For anyone who learned product formally, you learned to experiment cheaply, meaning not with expensive engineering time and code. We’re supposed to use designs, value tests, landing pages, and all sorts of other lightweight methods to measure the value of a product *before* we build it. Well, at Palantir, we often used working products as the iterative units of value. When we learned about new customer needs, we didn’t spend a lot of time standing back and designing product experiments or running extensive discovery sprints. We designed and built instead. Then we shared with customers. Then we’d subtract and add and build again, and then we’d share again, and so forth. We did full-scale product iteration with real working code. To supercharge velocity, we sent our designers forward too, and generally worked in daily cycles.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/74f512ba-0dc3-4bbe-a748-96a01c4ff8e7_800x600.png)
+![Image from The unconventional Palantir principles that catalyzed a generation of startups](https://substack-post-media.s3.amazonaws.com/public/images/74f512ba-0dc3-4bbe-a748-96a01c4ff8e7_800x600.png)
 
 I won’t belabor the disadvantages of this style, as they are pretty obvious (wasting lots of time and money on code no one uses), but the advantages when it works are so powerful as to be nearly unfair. For starters, to customers it is magical to see their feedback incorporated into the product nearly instantaneously. This creates insanely strong advocates. Perhaps more importantly, though, it takes the guesswork out of trying to understand if users will care. If they don’t care, they won’t use the product, and you’ll know that immediately. That’s a clear signal to go back to the drawing board. If they do care, they will use the new features and create tons of value with them in less time than it takes typical product teams to review feedback, much less build something. There is also nothing lost in translating their desire into a product—you can be entirely clear with them about how you are solving their problem, and they can be entirely clear on what they are getting. This creates a huge amount of trust and avoids the mental gymnastics sometimes required to test difficult assumptions, especially with hard-to-reach users.
 
@@ -100,7 +100,7 @@ We want to solve customer problems, but we also want to solve them in ways where
 
 To build features like these, you don’t need to solve different problems than your product is already solving—you simply need to put more thought into how to solve them in ways that draw in or add value for others. [Repl.it](https://repl.it/) does a great job here too, in that each new public template coding project can act as a starter project for a new or existing user to build upon, drawing in people who might not have gotten started if they had to begin with a blank screen.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7c12336e-e58e-4afc-8ed7-0c9f2993ca9c_1024x768.png)
+![Image from The unconventional Palantir principles that catalyzed a generation of startups](https://substack-post-media.s3.amazonaws.com/public/images/7c12336e-e58e-4afc-8ed7-0c9f2993ca9c_1024x768.png)
 
 **Lessons:**
 
@@ -126,11 +126,11 @@ My practical guidance for startups and innovation teams is to be cautious when a
 
 People are obsessed with low-hanging fruit. Solving for these was not the Palantir way. The Palantir way was to find the biggest, hairiest, and most difficult problems facing a major organization or industry and work hard on those. We literally worked on problems like finding the next terrorist and where to drill for oil. Perhaps the part of being a Palantir alumnus that makes me the most proud is that almost every company emerging from our network is focused on extremely difficult, world-changing problems. A good litmus test is as follows: if the problem you are solving doesn’t show up in the news or annual report, then it’s probably not a big enough challenge. “Impossible” challenges are opportunities in disguise. Each “unsolvable” problem you can solve becomes intellectual property that separates you from your competition and helps you establish a market of your own. When Congress publicly demanded[7](#footnote-7) after 9/11 that the U.S. Intelligence Community find ways to share sensitive data across agencies while protecting civil liberties, Palantir built Nexus Peering.[8](#footnote-8) The capability was a first-of-its-kind product that prioritized multi-directional sharing from one organization to another without divulging sensitive sources or neglecting the audit trail.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e6e9c3b0-a7e0-4364-a681-9b625b5e1f03_1600x1200.png)
+![Image from The unconventional Palantir principles that catalyzed a generation of startups](https://substack-post-media.s3.amazonaws.com/public/images/e6e9c3b0-a7e0-4364-a681-9b625b5e1f03_1600x1200.png)
 
 Palantir CEO Alex Karp has frequently argued that society doesn’t have to make a choice between doing good and doing well. He is an inspiration, and part of what I learned from him is that it is good business to solve missions first. Palantir didn’t employ any sort of SaaS-style upsell mechanisms or psychological tricks to gain customer attention. We didn’t spend months or years obsessing over every piece of our customer funnel. The reason is that we were always laser-focused on mission value and hiring people who cared more about solving for those missions than money. We learned early and often that the most important piece of customer engagement is first the impact it has and then the access it affords product to the real problems, which then drives more impact. Once access is established, the product can create value. Once value for the mission is proven, contracts are easy to close, and you get growth. In every company I have advised or worked for since, it’s painfully obvious when this mission and value chain is reversed. Those companies try to push sales and their way of thinking onto customers, who react like someone who wants to leave a blind date as early as possible.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/125da181-c6b4-481d-beb4-aa59a1ee97b1_1024x768.png)
+![Image from The unconventional Palantir principles that catalyzed a generation of startups](https://substack-post-media.s3.amazonaws.com/public/images/125da181-c6b4-481d-beb4-aa59a1ee97b1_1024x768.png)
 
 **Lessons:**
 

@@ -4,7 +4,7 @@ subtitle: "Results from our first-ever large-scale tech worker sentiment survey"
 date: "2025-05-27"
 type: "newsletter"
 tags: ["leadership", "career", "design", "startups", "growth", "newsletter"]
-word_count: 3727
+word_count: 3848
 ---
 
 Today, with insights from over 8,200 of you (thank you to everyone who participated!), we’re excited to share the results of our first-ever large-scale tech worker sentiment survey.
@@ -30,7 +30,7 @@ What we discovered is that tech professionals are experiencing a fascinating mix
 
 ## How we ran the survey and who responded
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/700cf469-4192-4cfa-aa6b-d86ebf8e175d_1600x1379.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/fbd6be0f-0bba-49fc-8cbe-2d5c7d66ff91_1600x1381.jpeg)
+![Image from How tech workers really feel about work right now](https://substack-post-media.s3.amazonaws.com/public/images/700cf469-4192-4cfa-aa6b-d86ebf8e175d_1600x1379.jpeg)![Image from How tech workers really feel about work right now](https://substack-post-media.s3.amazonaws.com/public/images/fbd6be0f-0bba-49fc-8cbe-2d5c7d66ff91_1600x1381.jpeg)
 
 We started by asking about people’s optimism (or pessimism) regarding the future of their *role* and *career*. We also asked people to reflect on the past year in tech and how their feelings had changed.
 
@@ -40,7 +40,7 @@ Finally, we explored how people feel about their work environments, how engaged 
 
 ## Takeaway 1: Burnout is a critical issue facing the tech workforce
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7693a33e-5d97-42da-96ee-9aa5332b8a08_2912x2261.jpeg)
+![Image from How tech workers really feel about work right now](https://substack-post-media.s3.amazonaws.com/public/images/7693a33e-5d97-42da-96ee-9aa5332b8a08_2912x2261.jpeg)
 
 - 44.67% of all respondents are currently experiencing *significant* burnout (meaning they said they’re “moderately,” “very,” or “completely” burned-out).
 - Burnout doesn’t just affect tech workers’ experience in their current job—it’s also correlated with people’s optimism or pessimism about the future of their career. 60% of extremely *pessimistic* respondents reported high burnout. Only 8% of extremely *optimistic* respondents reported that they’re highly burned-out.
@@ -49,7 +49,7 @@ Finally, we explored how people feel about their work environments, how engaged 
 - Hardware is indeed hard. Tech workers in hardware and infra roles show the highest burnout rates, whereas people are (moderately) less burned-out working on emerging technology (e.g. AI) and specialized sectors (e.g. fintech, healthtech).
 - Burnout varies by role, and there's a clear split - founders and engineers are dealing with way less burnout compared to everyone else.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a1eaf977-b81b-4d2c-aa83-6b9343bb3a45_2912x2288.jpeg)
+![Image from How tech workers really feel about work right now](https://substack-post-media.s3.amazonaws.com/public/images/a1eaf977-b81b-4d2c-aa83-6b9343bb3a45_2912x2288.jpeg)
 
 - Not surprisingly, there’s a clear business impact of burnout:
 
@@ -75,7 +75,7 @@ This means that while many tech workers feel good about their immediate job situ
 
 But optimism seems to be declining. We asked tech workers how their feelings have *changed* over the past year, and there’s been a significant negative shift in sentiment:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e51e74ff-4575-423a-99a3-2f786bf6bcc9_2912x1891.jpeg)
+![Image from How tech workers really feel about work right now](https://substack-post-media.s3.amazonaws.com/public/images/e51e74ff-4575-423a-99a3-2f786bf6bcc9_2912x1891.jpeg)
 
 This could be due to the economic climate, the rise of AI, or other factors we’re still investigating.
 
@@ -95,7 +95,7 @@ One of the most striking patterns is that founders have the most positive sentim
 - Perhaps less surprisingly, founders are the most committed to their roles, with the lowest quitting intentions
 - Finally, founders feel much more engaged and have a significantly stronger sense of belonging than all other roles
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/42b0dedc-bbc0-4515-89fb-51f425df6dd1_2926x1878.jpeg)
+![Image from How tech workers really feel about work right now](https://substack-post-media.s3.amazonaws.com/public/images/42b0dedc-bbc0-4515-89fb-51f425df6dd1_2926x1878.jpeg)
 
 This remarkable pattern suggests that ownership, autonomy, and purpose are potent drivers of work satisfaction and well-being.
 
@@ -105,7 +105,7 @@ Fewer than 1 in 3 tech workers (26.6%) rate their managers as highly effective, 
 
 **But the mind-boggling insights are the correlations (which don’t imply causation!) between direct-manager effectiveness and worker sentiment.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/66336b6d-160e-4921-b2dd-d33940542a45_2912x2113.jpeg)
+![Image from How tech workers really feel about work right now](https://substack-post-media.s3.amazonaws.com/public/images/66336b6d-160e-4921-b2dd-d33940542a45_2912x2113.jpeg)
 
 Leadership impacts *virtually all worker sentiment dimension*s. For most sentiment metrics, there’s a massive gap between those who rated their managers as ineffective and those who rated them as extremely effective.
 
@@ -150,7 +150,7 @@ But when we dove deeper, we revealed some unexpected patterns:
 
 In other words, hybrid workers are feeling *a lot* better about their job, but in-office workers feel better about their *career prospects*.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/61641e55-6fb2-4e94-9a97-6e5a1440a234_2912x2295.jpeg)
+![Image from How tech workers really feel about work right now](https://substack-post-media.s3.amazonaws.com/public/images/61641e55-6fb2-4e94-9a97-6e5a1440a234_2912x2295.jpeg)
 
 **What this all means:**
 
@@ -164,7 +164,7 @@ It’s also important to note that several confounding variables may be in play 
 
 Company size emerges as one of the strongest predictors of positive sentiment, with statistically significant differences across organization sizes for 9 out of 11 sentiment metrics.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/160ab535-5b0f-47b9-9725-e634d3c94002_2912x2287.jpeg)
+![Image from How tech workers really feel about work right now](https://substack-post-media.s3.amazonaws.com/public/images/160ab535-5b0f-47b9-9725-e634d3c94002_2912x2287.jpeg)
 
 **People in smaller companies are:**
 
@@ -188,7 +188,7 @@ Career optimism declines with experience, and the decline is substantial, with e
 
 But across multiple other sentiment variables, we observed a U-shaped pattern with age and experience:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/df096cfc-441d-40c7-8bb9-a0663446c751_2912x2015.jpeg)
+![Image from How tech workers really feel about work right now](https://substack-post-media.s3.amazonaws.com/public/images/df096cfc-441d-40c7-8bb9-a0663446c751_2912x2015.jpeg)
 
 - Early-career professionals (0 to 6 years) generally report high optimism (about 62% optimistic), low burnout (47% not or only slightly burned-out), and high job enjoyment (71% enjoying their work).
 - Mid-career professionals (7 to 14 years) report the most negative sentiment patterns, with higher burnout (41% not or only slightly burned-out), higher quitting intentions (28% committed to their roles), and lower job enjoyment (66% enjoying their work).
@@ -202,7 +202,7 @@ This pattern suggests that organizations should pay special attention to mid-car
 
 We asked tech workers how clear they are about the skills and career development paths they should pursue to reach their professional goals. What we found is widespread uncertainty:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/dc04a3c9-64dd-43dd-9e93-e44a1929e455_2912x1793.jpeg)
+![Image from How tech workers really feel about work right now](https://substack-post-media.s3.amazonaws.com/public/images/dc04a3c9-64dd-43dd-9e93-e44a1929e455_2912x1793.jpeg)
 
 Career clarity was strongly related to our other key sentiment metrics, particularly engagement and leadership perception. It’s hard to be an engaged worker when you’re not sure what to engage *in*. And managers play a critical role in setting expectations and guiding workers along their career path to secure their future.
 

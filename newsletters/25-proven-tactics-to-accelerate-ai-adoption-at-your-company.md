@@ -4,7 +4,7 @@ subtitle: "Practical advice from AI-forward companies like Shopify, Ramp, Zapier
 date: "2025-08-05"
 type: "newsletter"
 tags: ["ai", "leadership", "design", "b2b", "newsletter", "engineering"]
-word_count: 2073
+word_count: 2145
 ---
 
 What does it take to drive employee AI adoption at your company?
@@ -13,13 +13,13 @@ Longtime product operator and creator [Peter Yang](https://www.linkedin.com/in/p
 
 Peter interviewed founders and product leaders at six fast-growing AI-forward companies and collected all of their best tactics for driving employee AI adoption. This post includes their best 25 battle-tested AI tips that you can implement right away at your company.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/390597ea-9c63-44f2-953e-9031e8ed1abd_2912x1047.png)
+![Image from 25 proven tactics to accelerate AI adoption at your company](https://substack-post-media.s3.amazonaws.com/public/images/390597ea-9c63-44f2-953e-9031e8ed1abd_2912x1047.png)
 
 Peter shares more practical AI tips via his [newsletter](https://creatoreconomy.so/) and [YouTube channel](https://www.youtube.com/@peteryangyt).
 
 P.S. You can now also listen to these posts in convenient podcast form: [Spotify](https://open.spotify.com/show/0IIunA06qMtrcQLfypTooj) / [Apple](https://podcasts.apple.com/us/podcast/lennys-reads/id1810314693) / [YouTube](https://www.youtube.com/@lennysreads).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c8508040-e73d-4398-b6c8-1ebf56b2b7b5_2912x2393.png)
+![Image from 25 proven tactics to accelerate AI adoption at your company](https://substack-post-media.s3.amazonaws.com/public/images/c8508040-e73d-4398-b6c8-1ebf56b2b7b5_2912x2393.png)
 
 I never feel alone anymore when I’m stuck on a problem.
 
@@ -41,7 +41,7 @@ After interviewing leaders at the 6 AI-forward companies below, I’ve identifie
 4. Turn enthusiasts into teachers
 5. Prioritize the high-impact tasks
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a57910f7-d2b5-49a4-bea2-cc2f120e4986_2912x2912.png)
+![Image from 25 proven tactics to accelerate AI adoption at your company](https://substack-post-media.s3.amazonaws.com/public/images/a57910f7-d2b5-49a4-bea2-cc2f120e4986_2912x2912.png)
 
 Let’s break down exactly how these companies made it work.
 
@@ -79,7 +79,7 @@ The point is that:
 
 Tracking both the leading indicators (AI usage) and lagging indicators (business results) creates a link between AI adoption and the real impact on teams, businesses, and people’s careers. Connect the dots on impact for your employees and you’ll see adoption skyrocket.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/89cd76c0-6121-4d52-abf3-53a6fc7ce7f9_1600x1062.png)
+![Image from 25 proven tactics to accelerate AI adoption at your company](https://substack-post-media.s3.amazonaws.com/public/images/89cd76c0-6121-4d52-abf3-53a6fc7ce7f9_1600x1062.png)
 
 ## **3. Cut the red tape**
 
@@ -95,7 +95,7 @@ Cut the red tape if you don’t want employees to use AI tools that aren’t app
 
 If you’re wondering which tools to approve, here are my personal favorites:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6799a3f4-629a-44f0-8916-50de2e9fb6f3_2912x2122.png)
+![Image from 25 proven tactics to accelerate AI adoption at your company](https://substack-post-media.s3.amazonaws.com/public/images/6799a3f4-629a-44f0-8916-50de2e9fb6f3_2912x2122.png)
 
 As an employee, don’t be afraid to champion your favorite AI tools even if you’re not responsible for procurement.
 
@@ -125,7 +125,7 @@ Here are the tasks that AI-forward companies are focusing on:
 4. **Build AI personas:** Ramp built AI personas loaded with all their user research context. PMs can now give any product spec to these personas and get instant feedback on what they’re missing or haven’t thought through.
 5. **Empower employees to build internal AI tools:** A PM on Hilary’s team at Whoop built an evaluation tool that tests whether prompts perform better across dozens of persona types—without going through engineering.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0b3cce24-1481-4267-832c-aa5603f00f11_1600x1040.png)
+![Image from 25 proven tactics to accelerate AI adoption at your company](https://substack-post-media.s3.amazonaws.com/public/images/0b3cce24-1481-4267-832c-aa5603f00f11_1600x1040.png)
 
 When it comes to building internal (and external) AI tools, here’s what separates real adoption from theater:
 

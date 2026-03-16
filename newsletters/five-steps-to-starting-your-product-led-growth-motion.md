@@ -4,26 +4,26 @@ subtitle: "An in-depth guide to getting started with PLG"
 date: "2023-01-10"
 type: "newsletter"
 tags: ["growth", "b2b", "design", "leadership", "strategy", "engineering"]
-word_count: 4583
+word_count: 4713
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*
 
 I’ve read hundreds of articles about product-led growth (PLG), and they all kind of blur together. So when founders ask me for advice on building their PLG motion, I still don’t know where to point them.
 
-Thus, when [Hila Qu](https://www.linkedin.com/in/hilaqu/) approached me about collaborating on a definitive deep-dive on building a PLG motion, I was thrilled. Hila helped scale [Acorns](https://www.acorns.com/) from 1 million to 5 million users as their VP of growth, then joined [GitLab](http://gitlab.com/), where she launched their PLG motion (on top of an established sales motion), and built their first-ever growth team. These days, between advising startups (e.g. [Replit](https://replit.com/), [SEON](https://seon.io/)) on their PLG strategy, advising on [Reforge’s upcoming new PLG course](https://www.reforge.com/programs/product-led-growth), and nerding out on product-led growth with top founders and growth leaders, Hila has been setting time aside to crystallize her advice on product-led growth. This post is the culmination of her firsthand experience, along with the many wins and failures she’s witnessed working with dozens of startups.
+Thus, when [Hila Qu](https://www.linkedin.com/in/hilaqu/) approached me about collaborating on a definitive deep-dive on building a PLG motion, I was thrilled. Hila helped scale [Acorns](https://www.acorns.com/) from 1 million to 5 million users as their VP of growth, then joined [GitLab](https://gitlab.com/), where she launched their PLG motion (on top of an established sales motion), and built their first-ever growth team. These days, between advising startups (e.g. [Replit](https://replit.com/), [SEON](https://seon.io/)) on their PLG strategy, advising on [Reforge’s upcoming new PLG course](https://www.reforge.com/programs/product-led-growth), and nerding out on product-led growth with top founders and growth leaders, Hila has been setting time aside to crystallize her advice on product-led growth. This post is the culmination of her firsthand experience, along with the many wins and failures she’s witnessed working with dozens of startups.
 
 Hila went far beyond my (already high) expectations putting this post together—sharing not only a step-by-step guide to building your PLG motion, but also adding a boatload of real-life examples, templates, and tools. So much so that we had to split it into two posts. This is part one (and you can [find part two here](https://www.lennysnewsletter.com/p/five-steps-to-starting-your-product)). I’m really excited to share Hila’s work, and I can’t wait to hear what you think.
 
 *You can find  on [LinkedIn](https://www.linkedin.com/in/hilaqu/), [Twitter](https://twitter.com/HilaQu), and [Substack](https://hilaqu.substack.com/). Make sure to check out the Reforge courses she teaches, [Advanced Growth Strategy](https://www.reforge.com/programs/advanced-growth-strategy) and [Experimentation & Testing](https://www.reforge.com/programs/experimentation-testing), and sign-up [here](https://www.reforge.com/programs/product-led-growth) to get updates on Reforge’s new PLG program which launches in Fall 2023.*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/95f79c3e-1437-4db9-ad28-966f112cca80_4000x2000.png)
+![Image from Five steps to starting your product-led growth motion](https://substack-post-media.s3.amazonaws.com/public/images/95f79c3e-1437-4db9-ad28-966f112cca80_4000x2000.png)
 
 At its core, product-led growth (PLG) is about leveraging your product to acquire, activate, convert, retain, and monetize your user base. In PLG, your product is not only the set of features that solve customer pain points but also your go-to-market (GTM) motion, and your distribution and engagement channel. If done right, PLG is proven to have higher efficiency and broader reach than any other growth motion and can be a great complement to a sales-led motion.
 
 If you are thinking about adding a PLG motion for your B2B SaaS product, here are the five steps to get you there:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8e8ca2af-f664-479c-aba3-fb3ed6cc1671_4000x2000.png)
+![Image from Five steps to starting your product-led growth motion](https://substack-post-media.s3.amazonaws.com/public/images/8e8ca2af-f664-479c-aba3-fb3ed6cc1671_4000x2000.png)
 
 Below, I’ll help you through each of these steps. Let’s get into it.
 
@@ -33,11 +33,11 @@ Sales-led growth and product-led growth approach the customer journeys and funne
 
 The traditional B2B sales-led funnel looks like this:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/988448ab-9e36-433c-a0e4-03a1018ac561_4000x546.png)
+![Image from Five steps to starting your product-led growth motion](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/988448ab-9e36-433c-a0e4-03a1018ac561_4000x546.png)
 
 The product-led funnel looks like this:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7c137a1a-c8a8-438e-966b-2c77d42d62aa_4000x1068.png)
+![Image from Five steps to starting your product-led growth motion](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7c137a1a-c8a8-438e-966b-2c77d42d62aa_4000x1068.png)
 
 As you can see, the starting points and ending points look similar, but the middle part—how to turn signups into revenue—is different:
 
@@ -51,7 +51,7 @@ Once the leads score passes a certain threshold, they are “qualified” into M
 
 **With the product-led funnel**, the marketing team is still driving top-of-funnel, but since potential customers can access the free product right away, product usage becomes the primary lever for product education/evaluation and leads nurturing. Rather than “show” (e.g. sales demo) or “tell” (e.g. marketing campaign), potential users get to “do” (use the product themselves), which is much more powerful and direct. Therefore, quick activation (i.e. getting to the “aha moment”) and meaningful product usage become the key success factors for generating PQLs (product qualified leads), which can be then passed over to the sales team similarly to MQLs. In some cases, the prospect customers like the product so much, and the price fits their budget, that they may even purchase via a self-service checkout flow without talking to sales at all.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f027caf6-d5ef-4df9-88f3-fb578d880e56_2518x2000.png)
+![Image from Five steps to starting your product-led growth motion](https://substack-post-media.s3.amazonaws.com/public/images/f027caf6-d5ef-4df9-88f3-fb578d880e56_2518x2000.png)
 
 Once you understand the differences between PLG and SLG, the next question you naturally ask is: Which motion should I start with?
 
@@ -71,7 +71,7 @@ GitLab actually started as an open source product. Developers used it for both p
 
 To be successful with PLG, you’ll need to invest in multiple areas at once and work through multiple initiatives. It is never as simple as making one change (e.g. opening a free trial or adding an onboarding tutorial). That being said, you can maximize the ROI of your PLG efforts by choosing the right focus area as your starting point.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/739ca6c8-df4c-4722-a3d0-76c0ef75d0cf_3624x1228.png)
+![Image from Five steps to starting your product-led growth motion](https://substack-post-media.s3.amazonaws.com/public/images/739ca6c8-df4c-4722-a3d0-76c0ef75d0cf_3624x1228.png)
 
 **Ask yourself: What is the biggest constraint—and potential unlock—in your growth model?** **Is it (1) acquisition, (2) activation, (3) conversion, or (4) retention/expansion?** The answer to that question should guide the choice of the initial focus area for your PLG efforts.
 
@@ -83,7 +83,7 @@ If you have a small user base, or your B2B SaaS product has an inherent viral or
 
 Below are a few examples of SaaS products’ product-led acquisition strategies (in Reforge’s language, “growth loops”):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e205e45f-5ea6-4abd-909e-d73d9b436f0c_2194x2000.png)
+![Image from Five steps to starting your product-led growth motion](https://substack-post-media.s3.amazonaws.com/public/images/e205e45f-5ea6-4abd-909e-d73d9b436f0c_2194x2000.png)
 
 #### 2. Product-led activation
 
@@ -97,7 +97,7 @@ Taking GitLab as an example, when a developer signs up for the free product, she
 
 For B2B, there are actually multiple aha moments for different personas.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/efc79bec-eec8-45c6-bc51-f2af48b68951_4000x2000.png)
+![Image from Five steps to starting your product-led growth motion](https://substack-post-media.s3.amazonaws.com/public/images/efc79bec-eec8-45c6-bc51-f2af48b68951_4000x2000.png)
 
 1. **The** **user aha moment:** With your free SaaS product, you need to get an individual user to hit the aha moment via product usage quickly. But this is just the first step (even though many companies stop strategizing here).
 2. **The** **team aha moment:** You need to help your initial user build confidence and give them a reason to invite their team members to join. The team needs to use the product collaboratively to experience the team aha moment.
@@ -118,7 +118,7 @@ From an ROI and reach perspective, you should spend a lot of time optimizing you
 
 The ideal PLG product-activation experience is led by product, powered by data, and supported by automated and low-touch channels, with high-touch assistance available to your high-value customers.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a01fb81a-ec23-4086-95cd-dbd1b4cbd5be_4000x2000.png)
+![Image from Five steps to starting your product-led growth motion](https://substack-post-media.s3.amazonaws.com/public/images/a01fb81a-ec23-4086-95cd-dbd1b4cbd5be_4000x2000.png)
 
 #### 3. Product-led conversion
 
@@ -129,7 +129,7 @@ If you recall the PLG funnel, there are primarily two paths for product-led conv
 1. Self-service conversion
 2. Product-qualified leads (PQLs)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7c137a1a-c8a8-438e-966b-2c77d42d62aa_4000x1068.png)
+![Image from Five steps to starting your product-led growth motion](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7c137a1a-c8a8-438e-966b-2c77d42d62aa_4000x1068.png)
 
 If you don’t have a self-service checkout flow, you need to build that first. Once you have this, there’s always tons of room to improve your conversion rate through new experiments. A PQL system requires more investment upfront but also provides a much bigger return. Let’s explore both options.
 
@@ -161,7 +161,7 @@ As one example, the GitLab growth team picked activation and self-service purcha
 
 Before going further, I want to spend some time sharing the most common pitfalls you’re likely to face when adding a PLG motion, to help you avoid them. Here’s an overview of the most common challenges, how to identify them, and how to address them:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b19c92a7-0e44-4314-aa1e-6b2e336689d4_1624x1000.png)
+![Image from Five steps to starting your product-led growth motion](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b19c92a7-0e44-4314-aa1e-6b2e336689d4_1624x1000.png)
 
 #### **Pitfall #1: Lack of commitment and investment**
 
@@ -187,7 +187,7 @@ But there are also companies that enter the PLG era without an existing free ver
 
 If that is the case, the first step is to open a free trial experience to everyone or create a free version. Without that, there is no “product” in your product-led growth.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dbc96ed5-a747-4824-9008-e34fb73cb8c4_4000x1764.png)
+![Image from Five steps to starting your product-led growth motion](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dbc96ed5-a747-4824-9008-e34fb73cb8c4_4000x1764.png)
 
 When you’re building a free product for the first time, you’ll need to overcome design and technical complexities to build that free experience. But more importantly, you’ll need to overcome the fear of “losing control.”
 
@@ -245,7 +245,7 @@ The solution goes back to executive buy-in and commitment, but there also needs 
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from Five steps to starting your product-led growth motion](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join the collective to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

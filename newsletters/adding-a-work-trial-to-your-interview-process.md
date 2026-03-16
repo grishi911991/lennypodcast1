@@ -4,16 +4,16 @@ subtitle: "Lessons from Linear, Automattic, 37signals, Gumroad, Auth0, and PostH
 date: "2024-01-30"
 type: "newsletter"
 tags: ["career", "design", "leadership", "engineering", "startups", "newsletter"]
-word_count: 7231
+word_count: 7321
 ---
 
 *P.S. Don’t miss [Lennybot](https://www.lennybot.com/) ✨ (an AI chatbot trained on my newsletter posts, podcast interviews, and more) and my new [swag store](https://lennyswag.com/)(makes great gifts!).*
 
 > ## Q: I’ve noticed “work trials” have come up a few times on your podcast. I’m sold on the benefits and want to explore this at my company. What advice do you have for setting up a successful work trial process?
 
-Indeed they have. [Karri Saarinen](https://www.linkedin.com/in/karrisaarinen/) (CEO of [Linear](https://linear.app/)) [mentioned](https://www.lennysnewsletter.com/i/137200502/i-assume-much-of-your-success-has-been-thanks-to-hiring-well-in-your-product-hires-what-do-you-most-look-for-that-maybe-others-dont-and-broadly-what-does-your-interview-process-look-like) they run candidates through work trials, as did [Jason Fried](https://www.lennyspodcast.com/jason-fried-challenges-your-thinking-on-fundraising-goals-growth-and-more/) (co-founder and CEO of [37signals](https://37signals.com/)). When I [asked folks on Twitter](https://x.com/lennysan/status/1742326000254632094?s=20) who else they’ve seen do a great job with work trials, I learned that trials have also been a longtime practice at [Automattic](https://automattic.com/), [Gumroad](https://gumroad.com/), [Auth0](https://auth0.com/) (now part of [Okta](http://okta.com)), [PostHog](https://posthog.com/), and a number of other companies. Work trials aren’t a new concept, but they do seem to be trending.
+Indeed they have. [Karri Saarinen](https://www.linkedin.com/in/karrisaarinen/) (CEO of [Linear](https://linear.app/)) [mentioned](https://www.lennysnewsletter.com/i/137200502/i-assume-much-of-your-success-has-been-thanks-to-hiring-well-in-your-product-hires-what-do-you-most-look-for-that-maybe-others-dont-and-broadly-what-does-your-interview-process-look-like) they run candidates through work trials, as did [Jason Fried](https://www.lennyspodcast.com/jason-fried-challenges-your-thinking-on-fundraising-goals-growth-and-more/) (co-founder and CEO of [37signals](https://37signals.com/)). When I [asked folks on Twitter](https://x.com/lennysan/status/1742326000254632094?s=20) who else they’ve seen do a great job with work trials, I learned that trials have also been a longtime practice at [Automattic](https://automattic.com/), [Gumroad](https://gumroad.com/), [Auth0](https://auth0.com/) (now part of [Okta](https://okta.com)), [PostHog](https://posthog.com/), and a number of other companies. Work trials aren’t a new concept, but they do seem to be trending.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6cc3bbd4-3db3-43f2-92c4-c2de500fab67_2134x1934.png)
+![Image from Adding a work trial to your interview process](https://substack-post-media.s3.amazonaws.com/public/images/6cc3bbd4-3db3-43f2-92c4-c2de500fab67_2134x1934.png)
 
 To get you an answer, I interviewed the founders of the six companies most known for work trials, and from their collective wisdom put together a guide for building your own work trial process:
 
@@ -68,7 +68,7 @@ Work trials not only help you better gauge the candidate’s skill set, they als
 
 Throughout the year, the Gumroad team marks certain tasks on their roadmap as “good for trialers” and then they assign these tasks to interview candidates. “Generally,” Sahil said, **“they ship a lot of small bug fixes and stuff. For example, we have a current trialer working on adding wishlists to Gumroad, which is a pretty big feature.** Shan recently passed with flying colors, and here’s an update to give a sense of the work trialers do”:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d3eba309-f1b8-4124-97e3-6c0adea77405_1179x2556.jpeg)
+![Image from Adding a work trial to your interview process](https://substack-post-media.s3.amazonaws.com/public/images/d3eba309-f1b8-4124-97e3-6c0adea77405_1179x2556.jpeg)
 
 As part of this trial, Gumroad gives candidates access to their internal tools, including their local GitHub, Figma, Notion, Slack, etc.
 
@@ -88,7 +88,7 @@ Examples of projects Linear gives candidates:
 - For a **content marketer**, [writing a blog post based on a feature release](https://docs.google.com/document/d/1eTRmCpkpIGHQlDHniC_R5I1rTJigCzMq7b3BjRjS4vE/edit#heading=h.fo83nqhhnonf) *(which they [shipped part 2 of to production](https://linear.app/blog/using-ai-to-detect-similar-issues) recently after the candidate was hired)*
 - For a **designer**, designing a way to resolve comments:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/22430f5c-a9fa-4c27-9c83-abc5d3f9bf18_1556x976.png)
+![Image from Adding a work trial to your interview process](https://substack-post-media.s3.amazonaws.com/public/images/22430f5c-a9fa-4c27-9c83-abc5d3f9bf18_1556x976.png)
 
 **Automattic**, **Auth0**,and **PostHog** used to operate like Linear and Gumroad, bringing the candidate on part-time to work alongside existing employees for some number of days, but as they’ve grown, they’ve tweaked their trial process to be more time-efficient and standardized.
 
@@ -103,7 +103,7 @@ Examples of projects Linear gives candidates:
 
 Here’s an example project **PostHog** assigned a recent PM candidate, which they complete at home and then present to the hiring team:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/262cb28e-6902-42fb-9e83-005bd053963f_1420x1140.png)
+![Image from Adding a work trial to your interview process](https://substack-post-media.s3.amazonaws.com/public/images/262cb28e-6902-42fb-9e83-005bd053963f_1420x1140.png)
 
 At **Automattic**,they also used to give candidates access to the actual codebase, but as [Matt Mullenweg](https://www.linkedin.com/in/mattm/) told me, “it lacked consistency and was hard to scale. These days, for more generic engineering roles, we set up a separate repository with an already forked, smaller project, which is better controlled in terms of candidate experience, code, tasks, and access.
 
@@ -117,7 +117,7 @@ At **Automattic**,they also used to give candidates access to the actual codebas
 
 Here’s a blog post snippet from [an engineering candidate who went through the Automattic work trial](https://jerryjones.dev/2020/04/16/getting-hired-at-automattic/):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2dbe0473-4e8f-4c5a-994a-42a965a802e4_1406x1300.png)
+![Image from Adding a work trial to your interview process](https://substack-post-media.s3.amazonaws.com/public/images/2dbe0473-4e8f-4c5a-994a-42a965a802e4_1406x1300.png)
 
 **Auth0** used to do an in-depth take-home exercise, as [Matias Woloski](https://www.linkedin.com/in/matiaswoloski/?originalSubdomain=ar) (co-founder and CTO) shared:
 
@@ -127,7 +127,7 @@ Here’s a blog post snippet from [an engineering candidate who went through the
 
 Here’s an example project prompt for an engineering role at Auth0 ([high-res copy here](https://docs.google.com/document/d/1w_BQisyyiUyhh7302NzaB9gTB9SqYqEMcUDNZkJfouc/edit)):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/255a3925-3610-4f61-a260-658c32673e70_4125x4205.png)
+![Image from Adding a work trial to your interview process](https://substack-post-media.s3.amazonaws.com/public/images/255a3925-3610-4f61-a260-658c32673e70_4125x4205.png)
 
 However, a couple of years ago, after being acquired by Okta, **Auth0** moved away from these projects in favor of shorter exercises, fully knowing they would get less signal on candidates:
 
@@ -150,7 +150,7 @@ However, a couple of years ago, after being acquired by Okta, **Auth0** moved aw
 
 Here’s a real project 37signals gave design candidates ([high-res copy here](https://docs.google.com/document/d/1WTFOR_xP7xU17qUFKpL7xydAgq7-zz9SPJg1YRPq0vw/edit))**:**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/08e46f0a-9b58-4442-a752-5881beafaace_4106x5574.png)
+![Image from Adding a work trial to your interview process](https://substack-post-media.s3.amazonaws.com/public/images/08e46f0a-9b58-4442-a752-5881beafaace_4106x5574.png)
 
 At 37signals, they expect designers to build the thing, not just design.
 
@@ -182,7 +182,7 @@ At 37signals, they expect designers to build the thing, not just design.
 >
 > Most of the day is spent on a task, but we also include a short ‘coffee chat’ with two or three selected staff. The chats are an additional culture screen and an opportunity for candidates to get to know the team, ask questions about the company, etc.” —[James Hawkins](https://www.linkedin.com/in/j-hawkins/)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/351ee644-a54b-419e-ab79-7a0ca336f32c_1600x1396.png)
+![Image from Adding a work trial to your interview process](https://substack-post-media.s3.amazonaws.com/public/images/351ee644-a54b-419e-ab79-7a0ca336f32c_1600x1396.png)
 
 **Linear**’sinterview process starts with an introductory call with a recruiter, a hiring manager interview, and role-relevant skills assessments with team members. Once a candidate makes it through those, they run them through a 3-to-5-day work trial:
 
@@ -377,7 +377,7 @@ To leave you with even more concrete advice for setting up your work trial, I as
 
 > “The first thing is attracting the right people. The work trial can fizzle out if you don’t have the right five finalists to begin with. We are very careful about how we write job ads, and very specific. We talk about: what would you have done here last week if you had this job? Not like, bullet: how many years’ experience do you have, or what tools do you use? We don’t care about your tools, don’t really care about years of experience. I want to know, here’s what you would’ve done last week. Does this resonate with you? Is this something you feel like you could do? We’re very, very clear about that.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0fcc9958-9b3a-4fb0-a90f-c76e1ad9f9a4_2400x1254.png)
+![Image from Adding a work trial to your interview process](https://substack-post-media.s3.amazonaws.com/public/images/0fcc9958-9b3a-4fb0-a90f-c76e1ad9f9a4_2400x1254.png)
 
 I hope this gives you enough advice to build your own work trial experience. If you end up implementing one, or tweaking your interview process as a result, I’d love to know! Leave a comment below.
 

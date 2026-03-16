@@ -4,7 +4,7 @@ subtitle: "Lane Shackleton, CPO at Coda, shares his team’s templates, day-to-d
 date: "2023-01-31"
 type: "newsletter"
 tags: ["leadership", "design", "organization", "strategy", "analytics", "newsletter"]
-word_count: 4899
+word_count: 4935
 ---
 
 I’m often asked how to best set up a product development process, and since I’ve only had first-hand experience with a few approaches, I’ve embarked on an ongoing series to learn how the best product teams build product. Part one was on [Figma](https://www.lennysnewsletter.com/p/how-figma-builds-product) (which quickly became my fourth-most-read post of all time), and today I’m excited to bring you a deep dive into [Coda](https://coda.io/)’s unique approach to product.
@@ -17,7 +17,7 @@ Enjoy!
 
 # How Coda builds product
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c5669255-2846-40ac-8703-7a61be9e9205_4001x4021.jpeg)
+![Image from How Coda builds product](https://substack-post-media.s3.amazonaws.com/public/images/c5669255-2846-40ac-8703-7a61be9e9205_4001x4021.jpeg)
 
 ### **1. How far out do you plan in detail, and how has that evolved over the years?**
 
@@ -67,7 +67,7 @@ At the end of the planning process, teams present an [OKR writeup](https://coda.
 
 Here’s a sanitized example of what that feels like for one of our teams, the “Ecosystem Team.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8ab9e4c2-3504-4db7-b0da-85c92590273b_3798x2970.png)
+![Image from How Coda builds product](https://substack-post-media.s3.amazonaws.com/public/images/8ab9e4c2-3504-4db7-b0da-85c92590273b_3798x2970.png)
 
 ### **3. How do your product/design review meetings work?**
 
@@ -115,7 +115,7 @@ Most efforts start with a problem brief. Here’s the intro to the Product Brief
 
 Here’s our problem page of the brief as an example of how each page is structured:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/63b8881f-fa68-440e-b7a8-151eb52da051_3573x3521.png)
+![Image from How Coda builds product](https://substack-post-media.s3.amazonaws.com/public/images/63b8881f-fa68-440e-b7a8-151eb52da051_3573x3521.png)
 
 We sometimes also write a [press release](https://coda.io/@lshackleton/gathering-feedback-on-product-directions-using-press-release-opt). I find that teams can quickly explore broad directions simply by writing two or three versions of a press release. It forces us all to do two things. First, we can read the problem statement and the press release and make sure these things align. Second, as a group, we can get clear on the value we think we’re delivering to customers early in the process.
 
@@ -169,7 +169,7 @@ One of my favorite things about using Coda for everything, and a reason I’d ne
 
 So they may start with a brief writeup or some meeting notes. And then an engineer goes in and creates a page with a tasks table. And the group starts working off that. Then the designer may embed a Figma prototype into the original spec. And a researcher might write a research plan in a new page. Then an embed of a dashboard may get added as soon as the project has customers. And finally, the team will continue to do things like write meeting notes, create more specs, and do retrospectives in the same doc.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d294f0db-c627-495b-9348-f7f9b6281d0a_1920x1080.jpeg)
+![Image from How Coda builds product](https://substack-post-media.s3.amazonaws.com/public/images/d294f0db-c627-495b-9348-f7f9b6281d0a_1920x1080.jpeg)
 
 There are two awesome things about this as a PM. First, there is never confusion about where to go if you’re on the team; it’s always in your team’s hub. Second, if you want to get your team’s eyes on something, you can add a page in that team hub. Then the team is naturally going to encounter it while they do their work.
 
@@ -206,7 +206,7 @@ Some rituals specific to our product teams are things like:
 
 And of course, it’s a maker-y bunch, so when we gather in person, we tend to make stuff together. At our last get-together, the team made dozens of their own pizzas at my house. And at work, we have a regular session we call MakerClass where we host internal and external guests who help us improve our craft.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/357d18c7-d820-4aca-b8eb-18fbc5a0deeb_1200x723.gif)
+![Image from How Coda builds product](https://substack-post-media.s3.amazonaws.com/public/images/357d18c7-d820-4aca-b8eb-18fbc5a0deeb_1200x723.gif)
 
 Thank you, Lane!
 
@@ -220,7 +220,7 @@ Have a fulfilling and productive week 🙏
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people who are passively open to new opportunities. I hand-review every application and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e77cdc85-4a67-491a-9ae6-ee0fee2add2b_1498x1234.png)
+![Image from How Coda builds product](https://substack-post-media.s3.amazonaws.com/public/images/e77cdc85-4a67-491a-9ae6-ee0fee2add2b_1498x1234.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

@@ -1,9 +1,10 @@
 ---
 title: "Winning at SEO"
+subtitle: "If you find this newsletter valuable, consider sharing it with friends, or subscribe if you haven’t already 👇"
 date: "2020-07-14"
 type: "newsletter"
 tags: ["design", "strategy", "startups", "newsletter", "b2b", "growth"]
-word_count: 3187
+word_count: 3217
 ---
 
 **If you find this newsletter valuable, consider sharing it with friends, or subscribe if you haven’t already 👇**
@@ -58,7 +59,7 @@ Write down all of the unique pieces of information that your business has access
 
 What you are looking for is unique and valuable data points that your business/product already has that can be turned into useful web pages. For example, Thumbtack has thousands of pages like [the best electricians in Seattle](https://www.thumbtack.com/wa/seattle/electricians/), using data that their pros input.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3498649b-a190-4717-9076-98d1ae45c87c_1944x1314.png)
+![Image from Winning at SEO](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3498649b-a190-4717-9076-98d1ae45c87c_1944x1314.png)
 
 As an example, say we’re a startup that sells flowers (let’s call it “Petal to the Metal”). We should not be trying to rank for keywords such as “flowers” or “red roses”. Not only are those terrible keywords because they have no user intent, they’re also extremely competitive. Instead, you want to create pages that capture a specific and valuable user intent. *SEO isn’t about capturing the top keywords — it’s about capturing the long-tail of keywords*.
 
@@ -72,7 +73,7 @@ When you consider different keyword spaces, it’s important to look at search v
 
 There’s an oft-repeated, and accurate, phrase in SEO circles: Content is king. Simply put, the more high-quality content that you have, the more traffic that you get. There’s a reason why Nerdwallet’s entire SEO strategy is centered around producing extremely high-quality content (written by Pulitzer Prize winners).
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/33c84d3b-ae10-4c74-9fac-abcdd407e996_595x1020.png)](https://substackcdn.com/image/fetch/$s_!-8Ff!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F33c84d3b-ae10-4c74-9fac-abcdd407e996_595x1020.png)
+[![Image from Winning at SEO](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/33c84d3b-ae10-4c74-9fac-abcdd407e996_595x1020.png)](https://substackcdn.com/image/fetch/$s_!-8Ff!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F33c84d3b-ae10-4c74-9fac-abcdd407e996_595x1020.png)
 
 There’s also a reason why every single recipe website you’ve ever visited has that long and obnoxious intro text about the recipe — text is the primary signal that Google uses to rank your pages.
 
@@ -82,17 +83,17 @@ Instead, you’ll want to create the content programmatically, using the data po
 
 Now comes the fun part. Using the data points you noted in the previous step, sketch out your *ideal web page*. Create a page that has all of the information you have at your disposal, for the keyword that you’re trying to target. Here’s a sketch I made for our flower startup:
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd3358ab-bcce-40f9-b221-ad9d35fe7eba_586x949.png)](https://substackcdn.com/image/fetch/$s_!1eHr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd3358ab-bcce-40f9-b221-ad9d35fe7eba_586x949.png)
+[![Image from Winning at SEO](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd3358ab-bcce-40f9-b221-ad9d35fe7eba_586x949.png)](https://substackcdn.com/image/fetch/$s_!1eHr!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd3358ab-bcce-40f9-b221-ad9d35fe7eba_586x949.png)
 
 As a side note, if you have access to user-generated content, this is the best kind of content to use — it provides natural, keyword-rich content that is useful to both your users and Google.
 
 As you create this page, make sure to think about how these pages scale based on the quality of the data that you have. Since we’re creating one template to generate potentially hundreds or thousands of pages, you need to think about what the pages look like in the best AND worst-case scenario. For example, Strava’s San Francisco running routes page is going to look a hell of a lot better than their Fresno one, because of the amount of quality data that they’ll have from their users. You’ll want to make sure that you can maintain a good bar of quality on your lesser popular pages. If the pages don’t meet your minimum bar of quality, cut them out by blocking Google from accessing them (by [adding a noindex tag](https://developers.google.com/search/reference/robots_meta_tag#robotsmeta) or [blocking it on the robots.txt](https://support.google.com/webmasters/answer/6062596?hl=en)).
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/450697ec-a0d8-4bc8-9a36-733241cecdf4_2171x1094.png)](https://substackcdn.com/image/fetch/$s_!ccxR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F450697ec-a0d8-4bc8-9a36-733241cecdf4_2171x1094.png)[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2caa6849-7bfd-424e-b689-fe4e95866031_1569x976.png)](https://substackcdn.com/image/fetch/$s_!rYlv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F2caa6849-7bfd-424e-b689-fe4e95866031_1569x976.png)
+[![Image from Winning at SEO](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/450697ec-a0d8-4bc8-9a36-733241cecdf4_2171x1094.png)](https://substackcdn.com/image/fetch/$s_!ccxR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F450697ec-a0d8-4bc8-9a36-733241cecdf4_2171x1094.png)[![Image from Winning at SEO](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2caa6849-7bfd-424e-b689-fe4e95866031_1569x976.png)](https://substackcdn.com/image/fetch/$s_!rYlv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F2caa6849-7bfd-424e-b689-fe4e95866031_1569x976.png)
 
 Going back to our imaginary Flower startup, we’ve decided that we’re going to create pages that are competing for the keyword “{flower type} + {city name}”. We’re a San Francisco based company so our data is going to be most robust in SF, while the data that we have in Fresno is quite limited. Below is an example of what I’d put together to help me figure out what content I have and don’t have:
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5a83e4b2-a40a-43ad-a18c-c26d4a0ceb11_1196x596.png)](https://substackcdn.com/image/fetch/$s_!zvaT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5a83e4b2-a40a-43ad-a18c-c26d4a0ceb11_1196x596.png)
+[![Image from Winning at SEO](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5a83e4b2-a40a-43ad-a18c-c26d4a0ceb11_1196x596.png)](https://substackcdn.com/image/fetch/$s_!zvaT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5a83e4b2-a40a-43ad-a18c-c26d4a0ceb11_1196x596.png)
 
 Looking at the spreadsheet, the Fresno page we’re creating is quite weak. It’s missing five of the nine data-points, and key information like flower arrangements and local flower shops in the area aren’t available. The next step is to think of ways to increase the quality of the data for our lesser-known locations. We can bootstrap the data that’s needed, such as hooking into the Yelp API to pull the local flower shops in cities that are missing that data, or using some of our existing data to craft a workaround. In this case, we could show popular flower arrangements available in nearby cities or programmatically create flower arrangements based on what individual flowers are available in a city.
 

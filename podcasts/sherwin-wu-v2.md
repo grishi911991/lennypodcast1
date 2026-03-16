@@ -1,8 +1,8 @@
 ---
-title: "Sherwin Wu_V2"
+title: "Sherwin Wu V2"
 undated: true
 type: "podcast"
-guest: "Sherwin Wu_V2"
+guest: "Sherwin Wu V2"
 channel: "Lenny's Podcast"
 description: "If you talk to a lot of engineers, the thing that annoys them the most is after you've written your beautiful code, how do you get it into production, covering engineering tradeoffs, AI product work, and team leadership."
 tags: ["engineering", "ai", "leadership", "design", "startups", "analytics"]

@@ -1,9 +1,10 @@
 ---
 title: "Lenny’s Newsletter Holiday Gift Guide 2022"
+subtitle: "Last year, I experimented with a holiday gift guide, and it proved to be quite popular (and really fun to do)"
 date: "2022-11-29"
 type: "newsletter"
 tags: ["design", "newsletter", "engineering", "analytics", "career", "growth"]
-word_count: 3020
+word_count: 3100
 ---
 
 Last year, I experimented with a [holiday gift guide](https://www.lennysnewsletter.com/p/lennys-holiday-gift-guide), and it proved to be quite popular (and really fun to do). So here we go again 🎁 🎉 🥳
@@ -24,17 +25,17 @@ Enter to win
 
 The grand-prize winner will be notified on December 5th. The contest is open only to U.S. residents (due to international shipping complexity). If you’re already subscribed, you’re also eligible to enter. Good luck!
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/34d18c07-2f47-44d6-9e81-6dff45571f29_2048x1024.png)
+![Image from Lenny’s Newsletter Holiday Gift Guide 2022](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/34d18c07-2f47-44d6-9e81-6dff45571f29_2048x1024.png)
 
 ## Sleep and health
 
 1. **[WAOAW Sleep Mask](https://www.amazon.com/dp/B09712FSLY)**: Originally discovered through [Tim Ferriss](https://tim.blog/), now an every-night staple. My wife and I have tried a dozen sleep masks, and this one has stuck. I suggested it to a friend who was having trouble sleeping, and here’s what he sent me later that week: “That sleep mask is a game changer. Time will tell, but this truly may have a bigger impact in my life than any of your podcast episodes 🤣”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/26c8dddf-625c-45c7-980b-88869fe8fd07_1500x1500.jpeg)
+![Image from Lenny’s Newsletter Holiday Gift Guide 2022](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/26c8dddf-625c-45c7-980b-88869fe8fd07_1500x1500.jpeg)
 
 2. **[Future](https://www.future.co/):** After years of rarely working out at all, I now work out three times a week and am the strongest and fittest I’ve been in a long time. Future matches you with a coach who designs custom workouts for you, keeps you motivated, and adjusts to your goals, equipment, and travel plans. The team at Future gave me a special code that will get you the most generous deal they’ve ever offered: your first month completely free. Just use this link to get the deal: [https://future.co/lenny](https://www.future.co/lenny). *[Disclaimer: I’m a small investor in Future. But I only invested after getting hooked on the product.]*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/58dcdd10-0db8-436a-a0ea-e990c79b5556_1660x1660.jpeg)
+![Image from Lenny’s Newsletter Holiday Gift Guide 2022](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/58dcdd10-0db8-436a-a0ea-e990c79b5556_1660x1660.jpeg)
 
 3. **[Withings Body+ Smart Wi-Fi bathroom scale](https://www.amazon.com/Withings-Smart-Wi-Fi-bathroom-scale/dp/B071XW4C5Q/ref=sr_1_6?keywords=withings+scale&qid=1669400397&sprefix=withing%2Caps%2C195&sr=8-6&ufe=app_do%3Aamzn1.fos.fa474cd8-6dfc-4bad-a280-890f5a4e2f90)**: Pairs well with the above.
 
@@ -80,7 +81,7 @@ The grand-prize winner will be notified on December 5th. The contest is open onl
 
 6. **[GCI Outdoor Roadtrip Rocker Collapsible Rocking Chair](https://www.amazon.com/GCI-Outdoor-Roadtrip-Rocker-Rocking/dp/B07N6ZL6J3/ref=sr_1_2?crid=3B37UDH78LQ7C&keywords=camping+chair+rocker&qid=1669403304&s=books&sprefix=camping+chair+rocker+%2Cstripbooks%2C329&sr=1-2-catcorr)**: A gift from my sister last Christmas. Best camping chair I’ve ever had. It rocks 🥁 They also have a [great smaller chair](https://www.amazon.com/GCI-Outdoor-Everywhere-Portable-Hillside/dp/B07C3WTX3X?th=1).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d7c1dde1-8a6f-4b7c-8a6d-7b7ac3bd3020_1237x1500.jpeg)
+![Image from Lenny’s Newsletter Holiday Gift Guide 2022](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d7c1dde1-8a6f-4b7c-8a6d-7b7ac3bd3020_1237x1500.jpeg)
 
 ## Home
 
@@ -90,7 +91,7 @@ The grand-prize winner will be notified on December 5th. The contest is open onl
 
 2. **[Kyocera 8” Ceramic Chef’s Knife](https://www.amazon.com/Kyocera-FK-200WH-BK-Revolution-Ceramic/dp/B00JBA447A/ref=psdc_284507_t1_B00QYCBYJO):** Ceramic knives are sharper, lighter, dishwasher-safe, and stay sharp for longer than steel knives. How did I just learn about this? My wife got us these after watching a lot of [Emily Mariko](https://www.tiktok.com/@emilymariko?lang=en).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b68282a0-9fbd-493b-b230-41e0dcf2b3a4_1280x1249.jpeg)
+![Image from Lenny’s Newsletter Holiday Gift Guide 2022](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b68282a0-9fbd-493b-b230-41e0dcf2b3a4_1280x1249.jpeg)
 
 3. **[Brightland olive oil](https://brightland.co/products/the-duo)**: Often recommended by my foodie friends.
 
@@ -106,11 +107,11 @@ The grand-prize winner will be notified on December 5th. The contest is open onl
 
 1. **[Cindy Hsu Zell](https://cindyzell.com/)**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/780b3696-fc84-4432-9903-82c96f6f559b_1558x952.png)
+![Image from Lenny’s Newsletter Holiday Gift Guide 2022](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/780b3696-fc84-4432-9903-82c96f6f559b_1558x952.png)
 
 2. **[Hallie Bateman](https://www.halmart.shop/)**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a40f7d0e-1027-432d-b0d8-1df39ddafe99_1994x1546.png)
+![Image from Lenny’s Newsletter Holiday Gift Guide 2022](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a40f7d0e-1027-432d-b0d8-1df39ddafe99_1994x1546.png)
 
 3. **[Bobblegifts](https://www.bobblegifts.com/):** Custom bobbleheads of your friends, partner, or pet. I got one of our dog, and it’s incredible.
 
@@ -120,7 +121,7 @@ The grand-prize winner will be notified on December 5th. The contest is open onl
 
 5. ***[Am I Overthinking This?](https://www.amazon.com/Am-Overthinking-This-Over-answering-questions/dp/1452175861/ref=tmm_hrd_swatch_0?qid=1669402472&sr=8-2)*****:** If you don’t have my wife’s book yet, it’s not too late. It’s now on its 7th printing, and on many coffee tables around the world. There’s also a [new 2023 calendar](https://www.amazon.com/Overthinking-This-2023-Engagement-Calendar/dp/1797216708/ref=sr_1_1?crid=49VAOHIIOTZC&keywords=Am+I+Overthinking+This%3F+Engagement+Calendar+2023&qid=1669402551&s=books&sprefix=am+i+overthinking+this+engagement+calendar+2023%2Cstripbooks%2C227&sr=1-1) that’ll help you avoid overthinking your plans.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f768c6c1-e4dd-41bb-bce5-b3e2f190fd19_1773x1001.jpeg)
+![Image from Lenny’s Newsletter Holiday Gift Guide 2022](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f768c6c1-e4dd-41bb-bce5-b3e2f190fd19_1773x1001.jpeg)
 
 6. ***[Tiny Beautiful Things: Advice from Dear Sugar](https://www.amazon.com/Tiny-Beautiful-Things-10th-Anniversary/dp/0593685210)*** **[(10th Anniversary Edition)](https://www.amazon.com/Tiny-Beautiful-Things-10th-Anniversary/dp/0593685210):** Updated edition of one of the most powerful books I’ve ever read.
 
@@ -152,7 +153,7 @@ Background by artist Showmemars from Society6](https://bucketeer-e05bbc84-baa3-4
 
 4. **[Hitish Corner Floor Lamp](https://www.amazon.com/Hitish-Changing-Lighting-Bluetooth-Dimmable/dp/B09DFQRNL8/)** via [@marilynika](https://twitter.com/marilynika/status/1592312088797777920?s=20&t=nk4IZp6vDtj40yH7Q35AaQ)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3d9dc2c5-5b1b-4527-b7c7-fef7a2b76506_1500x1500.jpeg)
+![Image from Lenny’s Newsletter Holiday Gift Guide 2022](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3d9dc2c5-5b1b-4527-b7c7-fef7a2b76506_1500x1500.jpeg)
 
 5. **[Xiaomi Portable Electric Air Compressor for bikes and balls](https://www.amazon.com/gp/product/B07XZCLGVQ/ref=ox_sc_act_title_1?smid=A4C8ZXE9ZJZEPhttps%3A%2F%2Fwww.amazon.com%2Fgp%2Fproduct%2FB07XZCLGVQ%2Fref%3Dox_sc_act_title_1%3Fsmid%3DA4C8ZXE9ZJZEP)** via [@AndreyShore](https://twitter.com/andreyshore/status/1592463771217276928)
 
@@ -186,7 +187,7 @@ Are there any other products you’ve found game-changing and want to share with
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from Lenny’s Newsletter Holiday Gift Guide 2022](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

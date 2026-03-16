@@ -1,12 +1,13 @@
 ---
 title: "What Buddhism Taught Me About Product Management"
+subtitle: "We think we’ll be happy when we finally get what we want (e.g"
 date: "2019-06-14"
 type: "newsletter"
 tags: ["leadership", "design", "product-management", "career", "ai", "growth"]
-word_count: 2097
+word_count: 2115
 ---
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b237910d-fa7d-453c-b37e-58abd0d8b596_1600x1199.jpeg)](https://substackcdn.com/image/fetch/$s_!3q3A!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb237910d-fa7d-453c-b37e-58abd0d8b596_1600x1199.jpeg)
+[![Image from What Buddhism Taught Me About Product Management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b237910d-fa7d-453c-b37e-58abd0d8b596_1600x1199.jpeg)](https://substackcdn.com/image/fetch/$s_!3q3A!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb237910d-fa7d-453c-b37e-58abd0d8b596_1600x1199.jpeg)
 
 **The Buddha would have made an excellent product manager 🤩**️**.**He was obsessed with [solving people’s problems](https://en.wikipedia.org/wiki/Nirvana_%28Buddhism%29), he summarized his ideas into [handy lists](https://www.insightmeditationcenter.org/books-articles/dhamma-lists/), and he developed simple [frameworks](https://tricycle.org/wp-content/uploads/2016/05/Eightfold-Path-final-web-1024x614.png) for achieving his vision. He was also one of the earliest practitioners of [working from first principles](https://jamesclear.com/first-principles), famously sitting under a Bodhi tree for forty nine days straight in order to “see things as they truly were.” 🧘‍♂️
 
@@ -20,7 +21,7 @@ Though it seems like [everyone](https://www.wired.com/2013/06/meditation-mindfu
 
 The Buddha’s core initial insight into human nature was that we are forever dissatisfied. We do not find lasting happiness or satisfaction in anything we experience, and thus we suffer. We think we’ll be happy when we finally get what we want (e.g. that title, that raise, that house), but we quickly feel unfulfilled and desire the next thing. This is referred to as [Dukkha](https://en.wikipedia.org/wiki/Dukkha).
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/132dea9e-d905-4322-a3d2-8455c9845db4_1600x800.png)](https://substackcdn.com/image/fetch/$s_!uDUq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F132dea9e-d905-4322-a3d2-8455c9845db4_1600x800.png)
+[![Image from What Buddhism Taught Me About Product Management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/132dea9e-d905-4322-a3d2-8455c9845db4_1600x800.png)](https://substackcdn.com/image/fetch/$s_!uDUq!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F132dea9e-d905-4322-a3d2-8455c9845db4_1600x800.png)
 > *Anyone who has had even the briefest introduction to Buddhist teaching is familiar with its starting point: the inescapable truth that existence entails suffering.*
 >
 > — [Jack Kornfield](https://jackkornfield.com/)

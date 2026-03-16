@@ -4,7 +4,7 @@ subtitle: "How to hire and build your growth team—guest post by Elena Verna"
 date: "2021-11-09"
 type: "newsletter"
 tags: ["growth", "leadership", "design", "strategy", "pricing", "b2b"]
-word_count: 3409
+word_count: 3441
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to the monthly ✨ **free edition**✨ of my weekly newsletter. If you’re not a subscriber, here’s what you missed this month:*
@@ -15,11 +15,11 @@ word_count: 3409
 
 > ## Q: When is the right time to hire my first full-time growth person? What should I look for when hiring for growth?
 
-As [Paul Graham teaches us](http://www.paulgraham.com/growth.html), “Startup = growth. The only essential thing is growth. Everything else we associate with startups follows from growth.” Thus, your first growth hire is one of the most important hires you’ll make. To tackle your question, I’ve pulled in [Elena Verna](https://www.linkedin.com/in/elenaverna/), one of the smartest growth people I’ve ever met (and who I’ve been trying to convince to write a guest post for nearly a year). Below, Elena generously shares her six hard-won lessons on growth hiring. Over the past 10+ years, Elena has helped hire and build growth teams at companies like [Netlify](https://www.netlify.com/), [MongoDB](https://www.mongodb.com/), [HP](https://hp.com/), and [Krisp](https://krisp.ai/), and previously led growth at [Miro](https://miro.com/), [SurveyMonkey](https://www.surveymonkey.com/), and [Malwarebytes](https://www.malwarebytes.com/). An early draft of this post has already become my go-to reference for helping founders figure out their growth hiring strategy, and I’m excited to share it with you all.
+As [Paul Graham teaches us](https://www.paulgraham.com/growth.html), “Startup = growth. The only essential thing is growth. Everything else we associate with startups follows from growth.” Thus, your first growth hire is one of the most important hires you’ll make. To tackle your question, I’ve pulled in [Elena Verna](https://www.linkedin.com/in/elenaverna/), one of the smartest growth people I’ve ever met (and who I’ve been trying to convince to write a guest post for nearly a year). Below, Elena generously shares her six hard-won lessons on growth hiring. Over the past 10+ years, Elena has helped hire and build growth teams at companies like [Netlify](https://www.netlify.com/), [MongoDB](https://www.mongodb.com/), [HP](https://hp.com/), and [Krisp](https://krisp.ai/), and previously led growth at [Miro](https://miro.com/), [SurveyMonkey](https://www.surveymonkey.com/), and [Malwarebytes](https://www.malwarebytes.com/). An early draft of this post has already become my go-to reference for helping founders figure out their growth hiring strategy, and I’m excited to share it with you all.
 
 *You can find Elena on [LinkedIn](https://www.linkedin.com/in/elenaverna/) and [Twitter](https://twitter.com/ElenaVerna).*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ff07715a-98ac-4e71-a600-fe493f74b999_2048x634.png)
+![Image from Six rules of hiring for growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ff07715a-98ac-4e71-a600-fe493f74b999_2048x634.png)
 
 Do you have strong product-market fit and feel ready to ramp up your investment in growth by hiring your first full-time growth person? Unfortunately, some of the first set of decisions that founders make when embarking on this journey are flawed. The most common mistakes they make are:
 
@@ -32,7 +32,7 @@ Do you have strong product-market fit and feel ready to ramp up your investment 
 
 Today I want to offer a step-by-step framework for how to go about building a successful growth team.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8e9aca2d-57f8-4049-915b-cdd23bb9b177_2048x1102.png)
+![Image from Six rules of hiring for growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8e9aca2d-57f8-4049-915b-cdd23bb9b177_2048x1102.png)
 
 ### **Rule 1: Growth model before growth**
 
@@ -90,7 +90,7 @@ Whether you are a marketplace, SaaS, direct-to-consumer, social network, or any 
 - Activation, engagement, conversion, etc. are the key “team members” that work tirelessly to deliver on outcomes for the company—these are the metrics your growth team will drive and impact.
 - “Chief of staff” is your North Star metric, which keeps close tabs on the “CEO,” working behind the scenes as a predictor to revenue success.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/67b65506-99a8-416c-9295-a41db5783f5d_8118x6035.jpeg)
+![Image from Six rules of hiring for growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/67b65506-99a8-416c-9295-a41db5783f5d_8118x6035.jpeg)
 
 Building a company’s data organization will allow you to:
 
@@ -119,7 +119,7 @@ It is important to understand that the initial growth model is a hypothesis with
 
 [Here’s a sample template](https://miro.com/app/board/uXjVMAQfsQg=/) for what a growth model could look like:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8b766269-219d-436f-bbb8-d6fed27835e7_10341x4737.jpeg)
+![Image from Six rules of hiring for growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8b766269-219d-436f-bbb8-d6fed27835e7_10341x4737.jpeg)
 
 ### **Rule 4: Hire a builder**
 

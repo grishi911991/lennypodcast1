@@ -4,7 +4,7 @@ subtitle: "A guide to using AI as a long-term thinking partner (including prompt
 date: "2025-07-22"
 type: "newsletter"
 tags: ["ai", "leadership", "design", "strategy", "newsletter", "engineering"]
-word_count: 6082
+word_count: 6180
 ---
 
 *👋 Welcome to a **✨ free edition ✨** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***
@@ -15,7 +15,7 @@ P.S. You can now also listen to these posts in convenient podcast form: [Spotify
 
 *For more from Tal, check out his [63 free video tutorials](https://talraviv.co/) on using AI agents at work, his other guest post, [“PM is an unfair role. So work unfairly”](https://www.lennysnewsletter.com/p/product-manager-is-an-unfair-role), and his [episode on Lenny’s Podcast](https://www.lennysnewsletter.com/p/the-super-ic-pm-tal-raviv). You can also book Tal for an [AI build sprint](https://talraviv.co/build-sprints) with your team.*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/80cae2b6-17fa-4a25-b3c9-f26691a33b56_2913x1876.png)
+![Image from Build your personal AI copilot](https://substack-post-media.s3.amazonaws.com/public/images/80cae2b6-17fa-4a25-b3c9-f26691a33b56_2913x1876.png)
 
 Here’s my embarrassing story: 11 months ago I wasn’t using AI at work—at all.
 
@@ -39,7 +39,7 @@ I had a hunch that mere user stories were just the beginning of how I could use 
 
 I realized that AI tools had felt like blunt, generic instruments becaus*e* I wasn’t providing enough *context*.LLMs can be highly effective for intelligent knowledge work, but only when we provide them with the same background knowledge that any person would need to do the same work.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c10b0bdd-9f55-4579-9395-5f441aa547c0_1388x760.png)
+![Image from Build your personal AI copilot](https://substack-post-media.s3.amazonaws.com/public/images/c10b0bdd-9f55-4579-9395-5f441aa547c0_1388x760.png)
 
 Recent advances in LLMs allow us to maintain (and grow) this context over time and across conversations, the same way we might keep a colleague in the loop. And we can even instruct LLMs to use consistent behaviors, values, and guidelines for interacting with us.
 
@@ -76,7 +76,7 @@ With Projects, building your AI copilot is much like bringing on a new teammate.
 3. **Kick off an initiative:** Begin a **chat thread** for each initiative you’re working on.
 4. **Put your copilot to work:** Create simple, conversational prompts.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/77058e97-c68c-4d2c-8f13-69004a20c5d7_1600x722.png)
+![Image from Build your personal AI copilot](https://substack-post-media.s3.amazonaws.com/public/images/77058e97-c68c-4d2c-8f13-69004a20c5d7_1600x722.png)
 
 With this framework in mind, open your favorite LLM (upgrade to paid if you haven’t already), navigate to Project/Gem, and let’s get hands-on.
 
@@ -84,17 +84,17 @@ With this framework in mind, open your favorite LLM (upgrade to paid if you have
 
 ## Step 1: “Hire” your AI copilot
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/158b9226-4b42-4654-83eb-0b561f4218bc_2912x760.png)
+![Image from Build your personal AI copilot](https://substack-post-media.s3.amazonaws.com/public/images/158b9226-4b42-4654-83eb-0b561f4218bc_2912x760.png)
 
 The first step is to create a new project. I’m naming mine “Tal’s AI Copilot.” Don’t worry about giving it a description.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d018f7de-cfcf-41b2-8a21-daeca21fd114_2913x1081.png)
+![Image from Build your personal AI copilot](https://substack-post-media.s3.amazonaws.com/public/images/d018f7de-cfcf-41b2-8a21-daeca21fd114_2913x1081.png)
 
 Inside our project, we’ll “hire” our thinking partner by deciding what values and behaviors we want it to have. Like when selecting a colleague or a coach, we’ll choose traits that transcend the initiatives we’re working on, company strategy, or what quarter we’re in.
 
 Projects allow us to do this by defining **instructions**. Think of these as the “super-prompt” that the LLM applies throughout the conversation, slightly stickier than any prompts you type into a chat conversation. (If you’ve worked on an AI product, you might recognize this as extending the “system prompt.”)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/43ec5499-416e-4c9c-bd74-8055a809a83b_2913x2141.png)
+![Image from Build your personal AI copilot](https://substack-post-media.s3.amazonaws.com/public/images/43ec5499-416e-4c9c-bd74-8055a809a83b_2913x2141.png)
 
 To get you started, copy and paste the following prompt into your project’s instructions. Make sure to fill in the placeholders with what’s relevant to your role:
 
@@ -114,7 +114,7 @@ There’s nothing sacred about this prompt. It’s a starting point, and you sho
 
 ## Step 2: Onboard your copilot
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f9d45675-24da-424f-b0c8-bee090bd5e83_2912x760.png)
+![Image from Build your personal AI copilot](https://substack-post-media.s3.amazonaws.com/public/images/f9d45675-24da-424f-b0c8-bee090bd5e83_2912x760.png)
 
 Congrats! You’ve hired a copilot with a stellar personality and aligned values, and now it’s their first day on the job. Time to onboard them to the realities of your organization, team, and role.
 
@@ -134,7 +134,7 @@ Here are some examples of valuable context for your AI copilot:
 
 Grab two or three that are readily available; don’t overthink it.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/48e281ce-6a8d-4766-acda-4aa96034cf44_2927x2147.png)
+![Image from Build your personal AI copilot](https://substack-post-media.s3.amazonaws.com/public/images/48e281ce-6a8d-4766-acda-4aa96034cf44_2927x2147.png)
 
 If you don’t have a lot of written documentation available, ask your LLM to interview you to make up for any gaps in its knowledge. Imagine this as having coffee with a sharp colleague a few days after they join the team—they’re probably bursting with questions.
 
@@ -158,7 +158,7 @@ Once the document is ready, download it as a file, and re-upload it to your proj
 
 ## Step 3: Kick off an initiative
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/46468383-2887-4238-a002-158a0fb1cf91_2912x760.png)
+![Image from Build your personal AI copilot](https://substack-post-media.s3.amazonaws.com/public/images/46468383-2887-4238-a002-158a0fb1cf91_2912x760.png)
 
 Now that your new copilot is up to speed on the big picture, it’s time to involve it in a specific initiative.
 
@@ -176,7 +176,7 @@ I recommend using the dictation feature (built into ChatGPT, Gemini, and M365 Co
 
 Don’t worry about structuring your thoughts in a clean, professional way. Just get it out there in a stream of consciousness. I find that when I start to talk, I’m reminded of additional details I may not have included if I’d structured my thoughts prematurely.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f605c83d-3a10-427d-bde0-f4861d955655_2913x1019.png)
+![Image from Build your personal AI copilot](https://substack-post-media.s3.amazonaws.com/public/images/f605c83d-3a10-427d-bde0-f4861d955655_2913x1019.png)
 
 At this point, people usually ask me what model to select. My answer is always: the smartest model available to you at work. We’re not using AI at scale here, so get the best brain you can, even if it’s considered “expensive” or “slow” by engineering terms. (Your only constraints should be where and how your company allows you to upload sensitive information.)
 
@@ -184,7 +184,7 @@ To recap: You “hired” your copilot with instructions, you “onboarded” yo
 
 ## Step 4: Put your copilot to work
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3a0f9f07-29f2-4ff4-97ba-2ff551b4cb48_2912x760.png)
+![Image from Build your personal AI copilot](https://substack-post-media.s3.amazonaws.com/public/images/3a0f9f07-29f2-4ff4-97ba-2ff551b4cb48_2912x760.png)
 
 With your initiative thread kicked off, paste the following into the chat:
 
@@ -194,7 +194,7 @@ Take a look at the results. Can you imagine sending that prompt to a blank LLM c
 
 When we approach AI as a thinking partner full of relevant context, it can serve as endless inspiration. Here’s a list of use cases and example prompts to get your imagination going:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d7d8cdc0-8f0a-4c6d-b910-59b4715885ed_2912x5873.png)
+![Image from Build your personal AI copilot](https://substack-post-media.s3.amazonaws.com/public/images/d7d8cdc0-8f0a-4c6d-b910-59b4715885ed_2912x5873.png)
 
 Notice how there’s nothing fancy about these prompts. Since the LLM has so much context, conversational one-liners are often all you need. Expect surprising and delightful moments. In the words of [Karina Nguyen](https://youtu.be/DeskgjrLxxs?si=4boISMhdv6pSkiOc&t=3071), an AI researcher who’s worked at both Anthropic and OpenAI, “Models are really good at connecting the dots.”
 
@@ -208,7 +208,7 @@ Using [AI to prototype](https://www.lennysnewsletter.com/p/a-guide-to-ai-prototy
 2. Iterate with your team: keep conversations grounded
 3. Iterate with customers: validate usability and viability
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/59df72c6-3ba5-41f2-8767-75fedfe19ea5_2913x1525.png)
+![Image from Build your personal AI copilot](https://substack-post-media.s3.amazonaws.com/public/images/59df72c6-3ba5-41f2-8767-75fedfe19ea5_2913x1525.png)
 
 AI tools for building prototypes (i.e. vibe coding) have gotten so good at this that the hardest part is articulating what you want.
 
@@ -336,7 +336,7 @@ If you’re frequently getting outputs you’re not happy with, ask yourself, �
 
 To tweak your inputs, hover your mouse over your last chat message and click the “edit” button (or ✏️ icon) found in all major LLMs. Provide a tiny bit more guidance or background information, and submit again. If you find the same gap happening over and over again, consider adding that information to the project knowledge.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cf84c2c6-c800-4458-860e-6bc3bd25328d_2913x419.png)
+![Image from Build your personal AI copilot](https://substack-post-media.s3.amazonaws.com/public/images/cf84c2c6-c800-4458-860e-6bc3bd25328d_2913x419.png)
 
 ### Growing your copilot’s knowledge over time
 

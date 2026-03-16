@@ -1,9 +1,10 @@
 ---
 title: "Increasing team velocity"
+subtitle: "> ## Q: I’m constantly feeling like my team is moving too slowly"
 date: "2021-01-12"
 type: "newsletter"
 tags: ["leadership", "design", "engineering", "newsletter", "organization", "growth"]
-word_count: 986
+word_count: 991
 ---
 
 > ## Q: I’m constantly feeling like my team is moving too slowly. How can I help my team move faster?
@@ -14,7 +15,7 @@ Though speed shouldn’t be your number one priority (vs. say impact, or picking
 
 So how do you help your team move faster? I spoke to a number of founders, reflected on my own experience, and [took this question to Twitter](https://twitter.com/lennysan/status/1339738147949662208). Below, you’ll find twelve concrete ways to increase your team’s velocity, including dozens of examples from founders and product leaders. Here’s a handy summary:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8b0bc019-0cc9-4de8-922d-ec269f325afb_2400x1350.png)
+![Image from Increasing team velocity](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8b0bc019-0cc9-4de8-922d-ec269f325afb_2400x1350.png)
 
 My advice is to review this list with your leadership team, pick 1-2 strategies, and spend the next month/quarter putting them into action. See if this makes a dent. If they do, great! If not, try something else next month/quarter. Keep experimenting.
 

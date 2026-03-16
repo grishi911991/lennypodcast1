@@ -4,7 +4,7 @@ subtitle: "An exclusive first look at Jake Knapp and John Zeratsky’s new book,
 date: "2025-01-28"
 type: "newsletter"
 tags: ["design", "leadership", "startups", "strategy", "career", "newsletter"]
-word_count: 4097
+word_count: 4422
 ---
 
 Everyone working in product today knows about the Design Sprint—a five-day method for teams to design, prototype, and test new products. The process goes back to 2010, when [Jake Knapp](https://www.linkedin.com/in/jake-knapp/) came up with the steps while helping build Gmail and Google Meet. His *New York Times* best-selling book, *Sprint,* has sold over 500,000 copies, been translated into more than 20 languages, and is a staple of product team bookshelves worldwide.
@@ -13,11 +13,11 @@ I’m honored to share an exclusive excerpt from his new book, ***Click***, the 
 
 If you [pre-order](https://www.theclickbook.com/) the book before January 31st, you’ll get instant access to a bunch of resources, including detailed guides and tools for running your own Foundation Sprint. Pre-order and claim these bonuses at [TheClickBook.com](https://www.theclickbook.com/).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/fe39ea34-d1a7-4df0-b51a-80a125045630_1600x993.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/fe39ea34-d1a7-4df0-b51a-80a125045630_1600x993.png)
 
 Now, here’s your sneak preview of *Click,* starting with a fun story about one crazy week in Stockholm when Jake and two other Googlers co-founded Google Meet.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cd4d9478-bd18-467c-80fa-6f78ceef9b12_1456x1103.jpeg)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/cd4d9478-bd18-467c-80fa-6f78ceef9b12_1456x1103.jpeg)
 
 ### **The Stockholm solution**
 
@@ -57,7 +57,7 @@ Teams that build winning products share some fundamental traits. They know their
 
 JZ and I call this combination of customer, approach, and differentiation a **Founding Hypothesis**. The Founding Hypothesis is a handy Mad Libs–style sentence that we can fill in to understand and test a team’s strategy.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/56fa747d-40b3-40fd-a03c-afa670e9a03e_1478x866.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/56fa747d-40b3-40fd-a03c-afa670e9a03e_1478x866.png)
 
 Yes, the Founding Hypothesis is simple, but that’s exactly what makes it so powerful. Products click with customers when they make a compelling promise—and that promise must be simple, or customers won’t pay attention.
 
@@ -65,21 +65,21 @@ Every winning team JZ and I worked with made one of these simple, compelling pro
 
 Looking back today, we can easily reverse engineer Gmail’s Founding Hypothesis:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a6e0add6-a418-465c-bd76-e323f9c90b3b_1600x1023.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/a6e0add6-a418-465c-bd76-e323f9c90b3b_1600x1023.png)
 
 In our book *Sprint*,we profiled several startups that built products that clicked. Again, looking back, it’s easy to identify the simple promise each one made to customers*.*
 
 Here’s how the Founding Hypothesis could have looked for Blue Bottle Coffee, a startup we worked with in 2012:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6c81a8b9-7fd3-4697-b306-abd81b44a4aa_1600x991.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/6c81a8b9-7fd3-4697-b306-abd81b44a4aa_1600x991.png)
 
 For Flatiron Health, a startup we worked with in 2014:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b9f455fb-598c-4b5e-8d17-71b4a7f056b5_1386x830.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/b9f455fb-598c-4b5e-8d17-71b4a7f056b5_1386x830.png)
 
 And for Slack, a startup we worked with in 2015:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/53ffa743-2707-48d0-9437-43b840249488_1600x1007.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/53ffa743-2707-48d0-9437-43b840249488_1600x1007.png)
 
 Each of these startups turned into a valuable business, and each was eventually acquired for hundreds of millions, or even billions, of dollars. In each case, they made a simple promise that clicked.
 
@@ -89,21 +89,21 @@ But once I worked up the courage, I learned a surprising thing: If I asked three
 
 And even if a team *does* have a plan, there is no guarantee it will work. For every Gmail, thousands of new products fizzle. Most teams can’t find the right promise. They don’t build what people want. There are just *so many ways* to get it wrong.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/29e7dd40-77d6-4fe8-9de9-d700a2e77c14_1600x771.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/29e7dd40-77d6-4fe8-9de9-d700a2e77c14_1600x771.png)
 
 Every big project is full of predictions, but they normally remain hidden behind the scenes. With the Founding Hypothesis, you grab those predictions, drag them onto center stage, and hit them with a dazzling spotlight. And you might not like what you see. Remember the Google Meet story? Imagine the unspoken Founding Hypothesis behind my original idea for a 3D virtual conference room:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/59f154c9-47cd-475d-a50d-7781e4759d95_1408x822.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/59f154c9-47cd-475d-a50d-7781e4759d95_1408x822.png)
 
 What was I thinking? “3D aficionados”? That’s absurd! But when you shine a spotlight on a hidden hypothesis, you might not like what you see. Compare that with the hypothesis we formed in Stockholm:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ce3518cd-2f6d-4afc-a274-b4503d2e7072_1486x976.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/ce3518cd-2f6d-4afc-a274-b4503d2e7072_1486x976.png)
 
 The pressure in Stockholm pushed us to get real and clarify our strategy. But how can you create the best possible hypothesis if you’re not facing an existential risk, like, *right now*?
 
 This is where the Foundation Sprint comes in.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7455f511-e527-497f-a424-a704317316d7_1600x919.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/7455f511-e527-497f-a424-a704317316d7_1600x919.png)
 
 # The Foundation Sprint
 
@@ -131,7 +131,7 @@ You’ll need a real or virtual whiteboard, sticky notes, blank white paper, and
 
 The Foundation Sprint starts with the Basics. The Basics are the so-obvious-they-get-ignored fundamentals that should inform every big decision about your project. Who, precisely, is your customer? What problem are you solving for them? What’s your advantage? Who or what are you up against? On the morning of day one, you’ll make it all crystal clear.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c53b69b2-d18e-479c-a272-64ecc183ff9e_1116x1446.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/c53b69b2-d18e-479c-a272-64ecc183ff9e_1116x1446.png)
 
 #### 10:00 a.m.
 
@@ -155,7 +155,7 @@ What options do customers have for solving the target problem? These might be ot
 
 Use our “[Note-and-Vote](https://www.character.vc/note-and-vote)” technique for all of the above steps, and throughout the sprint: For each question, give everyone five minutes to think in silence and write answers on separate sticky notes. Then review the answers in silence, using dot stickers to vote for the best. Finally, the Decider calls for a short debate and makes a decision (regardless of the votes).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d56a2687-bc27-4a41-bb38-d0e982008a0d_1280x1600.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/d56a2687-bc27-4a41-bb38-d0e982008a0d_1280x1600.png)
 
 #### 11:30 a.m.-ish
 
@@ -173,13 +173,13 @@ Next is the crux of your hypothesis: differentiation. How can you best use your 
 
 Use dot voting to mark where your solution couldstack up against the competition on these classic differentiators. Be very optimistic and aggressive—but also realistic.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c61fe39f-d82d-47fd-9590-779f16d5e7a1_1600x1069.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/c61fe39f-d82d-47fd-9590-779f16d5e7a1_1600x1069.png)
 
 ❏ **Choose your own differentiators (about 20 minutes)**
 
 Next, write your own differentiators, using criteria at which your solution could excel—and which would make the competition look crummy.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f2dd51f2-4a2f-480d-a57a-71ffec9a5ba1_1600x871.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/f2dd51f2-4a2f-480d-a57a-71ffec9a5ba1_1600x871.png)
 
 ❏ **Score your differentiators, part 2 (about 10 minutes)**
 
@@ -189,7 +189,7 @@ Review the custom differentiators. Once again, mark where your solution could st
 
 Vote in silence, then the Decider chooses two differentiators to try first.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cc4bd064-18c0-48ff-8bf9-b2c5acee29f9_1600x688.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/cc4bd064-18c0-48ff-8bf9-b2c5acee29f9_1600x688.png)
 
 ❏ **Take a break (about 60 minutes)**
 
@@ -201,7 +201,7 @@ Get a snack or lunch. Stand up and stretch or take a walk.
 
 Differentiation charts are typically unhelpful slide deck filler. But a 2x2 chart focused on customer perception can be a powerful expression of your product hypothesis. Keep experimenting until you find differentiators that put you all alone in that top right quadrant and push the competition into the other three quadrants (which form an “L” shape that I like to think of as Loserville). But be honest. Differentiation only works if you can deliver what you promise.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/267b8fb4-07a8-44ef-8533-d25f2dc0cafa_1600x914.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/267b8fb4-07a8-44ef-8533-d25f2dc0cafa_1600x914.png)
 
 ❏ **Write principles (about 45 minutes)**
 
@@ -213,7 +213,7 @@ To end the day, use the Note-and-Vote method to write two or three practical pri
 
 Combine your differentiation and principles on one page. Hang it on the wall—this is the Mini Manifesto for your first prototype.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/67402c3e-320c-49d4-8621-c832c1c29757_1244x1600.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/67402c3e-320c-49d4-8621-c832c1c29757_1244x1600.png)
 
 ## Day 2: Approach
 
@@ -231,7 +231,7 @@ Use a Note-and-Vote to generate multiple alternative approaches to the project. 
 
 The Decider chooses up to seven options. Assign each a letter or a color (or both). This will make it easier to spot patterns later.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f6bcb2fb-e057-4e84-88ae-3c2e8e1a3902_1600x672.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/f6bcb2fb-e057-4e84-88ae-3c2e8e1a3902_1600x672.png)
 
 ❏ **Take a break (about 60 minutes)**
 
@@ -247,13 +247,13 @@ In the afternoon, you’ll choose an approach using our “Magic Lenses” techn
 
 Start with four classic perspectives: customer lens, pragmatic lens, growth lens, and money lens. Make a 2x2 chart for each, like this:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/eea7018a-f5a4-47c1-be56-fcff15cd18a6_1600x1040.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/eea7018a-f5a4-47c1-be56-fcff15cd18a6_1600x1040.png)
 
 ❏ **Place your options on each chart (about 45 minutes)**
 
 JZ and I find it easiest to plot one axis at a time, asking an expert on the team or the Decider to help with relative placement. “Where does this go? Higher or lower than this one? Sounds like more of a six than a five?” Feel free to adjust the criteria on the charts as you go—the default labels above are just a starting point.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/edf7d23e-301e-4c13-af45-36679f92d5b0_1600x1035.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/edf7d23e-301e-4c13-af45-36679f92d5b0_1600x1035.png)
 
 ❏ **Take a break (about 30 minutes)**
 
@@ -269,7 +269,7 @@ What other perspectives could help you decide which approach is best? Consider w
 
 Stand back or zoom out in your whiteboard software. Look for patterns. Does one approach win every time? Does one 2x2 strike you as the most useful lens? Do one or more contradict the others?
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7067f8c0-d55c-45d0-b641-9515f7cd9213_1600x307.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/7067f8c0-d55c-45d0-b641-9515f7cd9213_1600x307.png)
 
 ❏ **The Decider decides (about 5 minutes)**
 
@@ -289,13 +289,13 @@ A good Founding Hypothesis should pass the common-sense test. But that’s not e
 
 To make these questions plain, JZ and I give startup founders a scorecard that adds a question to each prediction: Do you have the right customer? Right problem? Right approach? Will people *really* choose your solution over the competition? Do they care about your chosen differentiators, and will they believe your solution is radically better when judged by those criteria? And of course, above all: Does it click?
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6de8121b-8dbc-40c3-ad8e-d20db67bbd05_1600x796.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/6de8121b-8dbc-40c3-ad8e-d20db67bbd05_1600x796.png)
 
 At the beginning of a big project, every team’s top priority should be identifying their Founding Hypothesis and running experiments to check off those damn boxes. You shouldn’t have to waste two years—like I did—and wait until your project is about to fail to figure this out. You, and your team and your customers, deserve better.
 
 Here’s how JZ and I do it with the startups in our portfolio: After a **Foundation Sprint**,we run **Design Sprints** to answer the questions on the scorecard and prove—or disprove—the Founding Hypothesis. Every week, founders test prototypes (using [techniques](https://www.lennysnewsletter.com/p/finding-your-bullseye-customer-michael-margolis) we learned from Michael Margolis during our time at GV), adjusting and repeating until the product clicks with customers.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b95eea4e-4f64-47cd-a4c2-fc92c8e1a05e_1600x753.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/b95eea4e-4f64-47cd-a4c2-fc92c8e1a05e_1600x753.png)
 
 These sprints allow teams to establish confidence that people want their solution *before* they spend loads of time and money building it. Yes, it’s just a simulation—but for our money, it’s a heck of a lot better than relying on a hunch. And sure, clearing the calendar for several consecutive days can be challenging, but it’s a bargain compared with wasting months building the wrong product.
 
@@ -305,7 +305,7 @@ These sprints allow teams to establish confidence that people want their solutio
 
 Click *comes out in April, but if you [order now](https://theclickbook.com), you’ll get instant access to free guides, templates, and resources that will show you exactly how to run a Foundation Sprint, step-by-step. [Order](https://theclickbook.com)* [Click](https://theclickbook.com) *[and learn more about the free bonuses here.](https://theclickbook.com)*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c8985368-d5d5-4cc3-ae67-200d24b05bf2_1600x993.png)
+![Image from Introducing the Foundation Sprint: From the creators of the Design Sprint](https://substack-post-media.s3.amazonaws.com/public/images/c8985368-d5d5-4cc3-ae67-200d24b05bf2_1600x993.png)
 
 *Have a fulfilling and productive week 🙏*
 

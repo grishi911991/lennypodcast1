@@ -4,7 +4,7 @@ subtitle: "High-signal-to-noise interview questions inspired by my 150+ podcast 
 date: "2024-02-27"
 type: "newsletter"
 tags: ["design", "career", "leadership", "product-management", "growth", "newsletter"]
-word_count: 3353
+word_count: 3458
 ---
 
 *P.S. Don’t miss **[Lennybot](https://www.lennybot.com/)** (an AI chatbot trained on my newsletter posts, podcast interviews, and more), my **[PM recruiting service](https://www.lennysjobs.com/)** (helping you hire Sr. PMs and VPs), my **[swag store](https://lennyswag.com/)****(great gifts for your favorite PM, or yourself!), and* **[The Best of Lenny’s Newsletter](https://lennyswag.com/products/vol-1)** ***[book](https://lennyswag.com/products/vol-1)** (all proceeds going to charity).*
@@ -21,7 +21,7 @@ Below, I’ll share my 25 favorite high-signal-to-noise interview questions, inc
 
 *Thank you to [Jeremy Jerschina](https://www.linkedin.com/in/jeremy-jerschina/) for encouraging me to write this post, [Gün Karagöz](https://medium.com/@GunKaragoz/essential-takeaways-from-lennys-podcast-interview-episode-exploring-effective-interview-questions-edfc0cd8eb56) for consolidating a lot of these questions for me, and all of my podcast guests for sharing such amazing questions!*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2043bdf1-3c2b-43d0-87cc-9a867cc3d071_2048x1024.png)
+![Image from How to learn the most about a candidate from a single interview question](https://substack-post-media.s3.amazonaws.com/public/images/2043bdf1-3c2b-43d0-87cc-9a867cc3d071_2048x1024.png)
 
 As you read through this list, pick a few that resonate with your process and goals, and try them out in your next interview panel.
 
@@ -49,11 +49,11 @@ You can learn the most about how a person operates, thinks, and collaborates by 
 >
 > —[Jiaona Zhang (JZ)](https://www.lennyspodcast.com/building-minimum-lovable-products-stories-from-wework-and-airbnb-and-thriving-as-a-pm-jiaona-zha/), head of product at Linktree, ex-SVP of product at Webflow
 
-[![](https://substack-post-media.s3.amazonaws.com/public/images/adf85076-5061-48b3-b183-9fab02d01823_1080x1920.jpeg)](https://www.tiktok.com/@lennyrachitsky/video/7253276672542199083)
+[![Image from How to learn the most about a candidate from a single interview question](https://substack-post-media.s3.amazonaws.com/public/images/adf85076-5061-48b3-b183-9fab02d01823_1080x1920.jpeg)](https://www.tiktok.com/@lennyrachitsky/video/7253276672542199083)
 
 [@lennyrachitsky](https://www.tiktok.com/@lennyrachitsky)[Pause it and try before she reveals what she’s looking for! #productmanager #productmanagement #jobinterview #interviewquestions #interviewtips best job interview questions, job interview examples, product manager job interview, how to become a product manager, product manager jobs, product manager test](https://www.tiktok.com/@lennyrachitsky/video/7253276672542199083)
 
-![](https://substackcdn.com//img/alert-circle.svg)Tiktok failed to load.
+![Image from How to learn the most about a candidate from a single interview question](https://substackcdn.com//img/alert-circle.svg)Tiktok failed to load.
 
 Enable 3rd party cookies or use another browser
 
@@ -155,7 +155,7 @@ You’re likely asking questions along these lines already, but here are some cl
 
 [lennyspodcast](https://instagram.com/lennyspodcast)
 
-[![](https://substack-post-media.s3.amazonaws.com/public/images/__ss-rehost__IG-meta-CtXwoCLp0-v.jpg)](https://instagram.com/p/CtXwoCLp0-v)
+[![Image from How to learn the most about a candidate from a single interview question](https://substack-post-media.s3.amazonaws.com/public/images/__ss-rehost__IG-meta-CtXwoCLp0-v.jpg)](https://instagram.com/p/CtXwoCLp0-v)
 
 A post shared by [@lennyspodcast](https://instagram.com/lennyspodcast)
 
@@ -209,7 +209,7 @@ You’re hiring a whole human to work with all the other humans at your company.
 
 [lennyspodcast](https://instagram.com/lennyspodcast)
 
-[![](https://substack-post-media.s3.amazonaws.com/public/images/__ss-rehost__IG-meta-CsXcodXgYOL.jpg)](https://instagram.com/p/CsXcodXgYOL)
+[![Image from How to learn the most about a candidate from a single interview question](https://substack-post-media.s3.amazonaws.com/public/images/__ss-rehost__IG-meta-CsXcodXgYOL.jpg)](https://instagram.com/p/CsXcodXgYOL)
 
 A post shared by [@lennyspodcast](https://instagram.com/lennyspodcast)
 
@@ -233,11 +233,11 @@ A post shared by [@lennyspodcast](https://instagram.com/lennyspodcast)
 >
 > **—**[Shishir Mehrotra](https://www.lennyspodcast.com/the-rituals-of-great-teams-shishir-mehrotra-coda-youtube-microsoft/), co-founder and CEO of Coda
 
-[![](https://substack-post-media.s3.amazonaws.com/public/images/66ca026e-4d29-4100-ac7b-36fa5cc8755c_1080x1920.jpeg)](https://www.tiktok.com/@lennyrachitsky/video/7133654527420468526)
+[![Image from How to learn the most about a candidate from a single interview question](https://substack-post-media.s3.amazonaws.com/public/images/66ca026e-4d29-4100-ac7b-36fa5cc8755c_1080x1920.jpeg)](https://www.tiktok.com/@lennyrachitsky/video/7133654527420468526)
 
 [@lennyrachitsky](https://www.tiktok.com/@lennyrachitsky)[Pause and try! Are you getting the job at google? #google #founder #tech #productmanagement #startup #vctok #vc #softwareengineer](https://www.tiktok.com/@lennyrachitsky/video/7133654527420468526)
 
-![](https://substackcdn.com//img/alert-circle.svg)Tiktok failed to load.
+![Image from How to learn the most about a candidate from a single interview question](https://substackcdn.com//img/alert-circle.svg)Tiktok failed to load.
 
 Enable 3rd party cookies or use another browser
 

@@ -1,9 +1,10 @@
 ---
 title: "The most important marketplace metrics to track"
+subtitle: "> ## Q: I’m building a marketplace and am wondering, what KPIs should I focus on and track?"
 date: "2022-03-29"
 type: "newsletter"
 tags: ["strategy", "growth", "design", "analytics", "newsletter", "leadership"]
-word_count: 2426
+word_count: 2480
 ---
 
 > ## Q: I’m building a marketplace and am wondering, what KPIs should I focus on and track?
@@ -23,7 +24,7 @@ Note, these are in addition to the metrics every founder should be watching, no 
 
 Let’s get into it.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/218a00e3-049a-4882-93e9-732f27a83ed5_4096x2048.png)
+![Image from The most important marketplace metrics to track](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/218a00e3-049a-4882-93e9-732f27a83ed5_4096x2048.png)
 
 #### 1. Fill rate: Percentage of intentful sessions that end up converting
 
@@ -128,7 +129,7 @@ As a final note, the word liquidity gets thrown around a lot in marketplace talk
 
 But as Grant points out, defining what liquidity actually means is essential. I find people have such different definitions:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3b0d0615-9d64-4273-a70e-5af69e954ca4_1192x710.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/da46121f-2875-49c9-b78e-d144614fe279_1188x662.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/03f2b851-3a9a-4afe-b653-3b5460969a5b_1188x490.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/95520e5c-c987-40a6-bac0-881f92a3b18e_1188x1188.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c3e5e281-d0f0-4ca9-be63-7fedb122d8c0_1176x454.png)
+![Image from The most important marketplace metrics to track](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3b0d0615-9d64-4273-a70e-5af69e954ca4_1192x710.png)![Image from The most important marketplace metrics to track](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/da46121f-2875-49c9-b78e-d144614fe279_1188x662.png)![Image from The most important marketplace metrics to track](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/03f2b851-3a9a-4afe-b653-3b5460969a5b_1188x490.png)![Image from The most important marketplace metrics to track](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/95520e5c-c987-40a6-bac0-881f92a3b18e_1188x1188.png)![Image from The most important marketplace metrics to track](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c3e5e281-d0f0-4ca9-be63-7fedb122d8c0_1176x454.png)
 
 Funny, right?
 

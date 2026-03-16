@@ -4,7 +4,7 @@ subtitle: "Including a deep dive into multi-player B2B SaaS products featuring F
 date: "2022-11-08"
 type: "newsletter"
 tags: ["growth", "leadership", "b2b", "analytics", "design", "newsletter"]
-word_count: 3805
+word_count: 3813
 ---
 
 > ## Q: Learned a lot from your post on [what is a good activation rate](https://www.lennysnewsletter.com/p/what-is-a-good-activation-rate). But can you dive deeper into how to quantitatively determine your activation milestone? I’m building a multi-player B2B SaaS product.
@@ -200,7 +200,7 @@ To get even more tactical, we roped in a few of the smartest folks we know to ge
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from How to determine your activation metric](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

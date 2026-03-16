@@ -4,14 +4,14 @@ subtitle: "Learnings from Noom, Duolingo, Grammarly, Calm, Spotify, Future, Flo,
 date: "2022-05-17"
 type: "newsletter"
 tags: ["growth", "design", "b2c", "leadership", "strategy", "startups"]
-word_count: 4647
+word_count: 4679
 ---
 
 > ## Q: I’m building an app targeted at consumers, and plan to charge a monthly fee. I’d love your advice around what it takes to build a durable business as a B2C subscription app.
 
 Think about it: When was the last time you (1) installed, (2) paid for, and (3) continued to pay for, a new app? I bet you it’s been a while. For me, it was upgrading to [Twitter Blue](https://help.twitter.com/en/using-twitter/twitter-blue), and I’m probably going to cancel it. I certainly pay for apps (e.g. [AllTrails](https://www.alltrails.com/), [Centered](https://www.centered.app/), [Copilot](https://copilot.money/), [Future](https://www.future.co/), and a few streaming services), but I’ve tried and discarded 10x more over the years. Consumers (e.g. you and me) are busy, distractible, always looking for something new. A couple of years ago, [GP Bullhound](https://docsend.com/view/fn3udv2wxzqrirw4) created this map of B2C subscription apps. How many are still thriving? A very small percentage.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/452ad144-54ec-4979-9fe0-535c1f0cb4d1_2470x1350.png)
+![Image from How to win in consumer subscription](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/452ad144-54ec-4979-9fe0-535c1f0cb4d1_2470x1350.png)
 
 It’s brutal out there. But it’s not hopeless. There are a number of consumer apps that have stood the test of time, including some of my favorites: [Grammarly](https://www.grammarly.com/), [Duolingo](https://www.duolingo.com/), [Noom](https://www.noom.com/), [Calm](https://calm.com/), [Flo](https://flo.health/), [Future](https://www.future.co/), and [Spotify](https://www.spotify.com/). To answer your question, I went deep into these seven companies (along with a few up-and-comers like [Copilot](https://copilot.money/), [Centered](https://centered.app/), [Mighty Health](https://mightyhealth.com/), and [Greg](https://greg.app/)) to understand what it takes to win in the B2C subscription space. Here’s what stood out:
 
@@ -23,7 +23,7 @@ Below I’ll share stories and insights from each of these companies, but rememb
 
 *Thank you, [Alex Ross](https://www.linkedin.com/in/alexross8/) ([Greg](https://greg.app/)), [Andres Ugarte](https://www.linkedin.com/in/andresugarte/) ([Copilot](https://copilot.money/)), [Artem Petakov](https://twitter.com/artemon) ([Noom](https://noom.com/)), [Cem Kansu](https://www.linkedin.com/in/cemkansu/) ([Duolingo](https://www.duolingo.com/)), [James Li](https://www.linkedin.com/in/lijames/) ([Mighty Health](https://mightyhealth.com/)), [Nick Lisher](https://www.linkedin.com/in/lish/) ([Flo](https://flo.health/)), [Nikhil Jhunjhnuwala](https://www.linkedin.com/in/nikhiljhunjhnuwala/) ([Noom](https://noom.com/)), [Rasmus Andersson](https://www.linkedin.com/in/rasmusandersson/) ([Spotify](https://www.spotify.com/)), [Rishi Mandal](https://www.linkedin.com/in/rmandal/) ([Future](https://www.future.co/)), [Ulf Schwekendiek](https://www.linkedin.com/in/sulfme/) ([Centered](https://www.centered.app/)), and [Yuriy Timen](https://www.linkedin.com/in/yuriytimen/) ([Grammarly](https://www.grammarly.com/)), for sharing their insights and advice with me for this post 🙏*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/63b45077-5325-4e87-a600-2d1d50e2bfb6_4096x2048.png)
+![Image from How to win in consumer subscription](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/63b45077-5325-4e87-a600-2d1d50e2bfb6_4096x2048.png)
 
 ### Pattern #1: Obsession with efficiency
 
@@ -253,7 +253,7 @@ I hope this gives you enough to go on. Good luck!
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from How to win in consumer subscription](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 
@@ -278,7 +278,7 @@ If you’re looking for a new gig, join to get personalized opportunities from h
 
 [geometriasagrada](https://instagram.com/geometriasagrada)
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/__ss-rehost__IG-CcdXnTVFnLB.jpg)](https://instagram.com/p/CcdXnTVFnLB)
+[![Image from How to win in consumer subscription](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/__ss-rehost__IG-CcdXnTVFnLB.jpg)](https://instagram.com/p/CcdXnTVFnLB)
 
 A post shared by Geometria Sagrada ([@geometriasagrada](https://instagram.com/geometriasagrada))
 

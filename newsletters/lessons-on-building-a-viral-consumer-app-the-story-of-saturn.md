@@ -4,7 +4,7 @@ subtitle: "How single-player utility, hyper-personalization, doing things unscal
 date: "2023-12-05"
 type: "newsletter"
 tags: ["design", "b2c", "go-to-market", "growth", "startups", "strategy"]
-word_count: 4118
+word_count: 4248
 ---
 
 *P.S. Don’t miss [Lennybot](https://www.lennybot.com/), my AI chatbot that’s trained on every newsletter post and podcast interview.*
@@ -25,15 +25,15 @@ I spend most of my time looking for patterns across many successful companies, b
 
 *For more on Saturn, check out [joinsaturn.com](https://www.joinsaturn.com/).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/adfeaba2-6c27-4959-b7d8-77683a216a95_4000x2000.png)
+![Image from Lessons on building a viral consumer app: The story of Saturn](https://substack-post-media.s3.amazonaws.com/public/images/adfeaba2-6c27-4959-b7d8-77683a216a95_4000x2000.png)
 
 Saturn is a social network built around the calendar. We started in high schools by building the most powerful real-time calendar ever made exclusively for students. Today we support millions of students at nearly 20,000 schools across the country, entirely bottom-up through the students themselves, without a single school partnership.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bd79830c-8ebb-4855-88a1-88f5ce4f507e_1600x898.png)
+![Image from Lessons on building a viral consumer app: The story of Saturn](https://substack-post-media.s3.amazonaws.com/public/images/bd79830c-8ebb-4855-88a1-88f5ce4f507e_1600x898.png)
 
 It took years to build critical mass by launching at enough schools to see a significant inflection in our growth and the development of real network effects. This August, we reached fourth overall in Apple’s App Store and second on the Social Networking charts, while maintaining a tailored and closed network for each school.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c1724424-23dd-4d8f-8bd8-c5a5b989821e_2756x2796.png)
+![Image from Lessons on building a viral consumer app: The story of Saturn](https://substack-post-media.s3.amazonaws.com/public/images/c1724424-23dd-4d8f-8bd8-c5a5b989821e_2756x2796.png)
 
 We have a long way to go and millions more students to support, but here are a few lessons we’ve learned that might be useful in building your own consumer social product.
 
@@ -47,7 +47,7 @@ Chris Dixon wrote about this in a 2015 [piece](https://cdixon.org/2015/01/31/com
 
 From the beginning, Saturn combined a (primary) single-player utility as a user’s daily calendar with a multiplayer or “social” value that came from being able to see what your friends were doing during the high school day. Over time, we’ve introduced new utility and social use cases and continue to invest in those, but our retentive hook has remained a calendar, originally single-player, eventually multiplayer, that perfectly supports each school.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6910c8d4-e804-46d5-a125-45c8668aaadc_1600x896.png)
+![Image from Lessons on building a viral consumer app: The story of Saturn](https://substack-post-media.s3.amazonaws.com/public/images/6910c8d4-e804-46d5-a125-45c8668aaadc_1600x896.png)
 
 Since we started Saturn, many apps have achieved “hypergrowth” in various demographics with novel multiplayer social features and more impressive K-factors than ours, but, without a retentive single-player utility, most of them seem to have experienced a destructive inverse K-factor as well. As your friends start leaving, the product quickly gets significantly worse. That decay in value is *nonlinear*. Early departures disproportionally worsen the overall value of the network.
 
@@ -57,7 +57,7 @@ When the value of an app is almost entirely social, any change in the network wi
 
 These are products with great social loops but lack a legitimate single-player use case that keeps you coming back. This rarely works out. You want to build a product where users can survive in smaller pockets—or, better still, alone. Saturn works well even if you are alone, since our calendar provides single-player value and helps you manage your schedule, regardless of how many others may be on the platform. This shows in our new-user retention across the whole platform:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/49096cd5-c18f-4d6d-aaa6-d584d1e168d3_1600x896.png)
+![Image from Lessons on building a viral consumer app: The story of Saturn](https://substack-post-media.s3.amazonaws.com/public/images/49096cd5-c18f-4d6d-aaa6-d584d1e168d3_1600x896.png)
 
 For context on D30 retention, all of Snap, TikTok, Twitter, and Facebook have D30 new-user retention between 28% and 40% ([source](https://a16z.com/do-you-have-lightning-in-a-bottle-how-to-benchmark-your-social-app/)).Ours is currently in the mid-30s.
 
@@ -77,25 +77,25 @@ The night we launched, more than half of the student body joined in just the fir
 
 For our first 17 schools, we repeated this process of launching white-labeled apps, each with the school’s letter as its icon, making the app more recognizable and reducing friction to download on the App Store. Another benefit: it looked better on users’ home screens.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bd1fe36d-7749-477b-871f-53c24dd1b978_1600x896.png)
+![Image from Lessons on building a viral consumer app: The story of Saturn](https://substack-post-media.s3.amazonaws.com/public/images/bd1fe36d-7749-477b-871f-53c24dd1b978_1600x896.png)
 
 When you logged in to any of these apps, you were greeted with an experience that was colorized for your school and perfectly supported the complexities of your schedule. It felt like the app had been built just for your school, because it was.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4ce2871b-a48b-4995-9262-4c93b3d0efb4_1600x896.png)
+![Image from Lessons on building a viral consumer app: The story of Saturn](https://substack-post-media.s3.amazonaws.com/public/images/4ce2871b-a48b-4995-9262-4c93b3d0efb4_1600x896.png)
 
 These school launches were really exciting. We’d recruit an ambassador and then work with them to understand the mechanics of their school, which took less time as we became more familiar with complex schedules. We’d then work with them to spread the word on “launch night” and in the days that followed. They were consistently excited to launch at their schools, and frequently earned social capital for having been our ambassador. For the first few launches, growing at a school was as simple as orchestrating Facebook posts in school-related groups and texts in group chats to help make sure people knew the app was available. Over time, we honed this process, adding sharing links, developing custom landing pages, and adding dynamic content that could be shared directly to your social stories—all of this with the goal of making it easier to invite your friends to join you.
 
 By virtue of this product and growth strategy, we came to market with an experience that was unusually perfectly fit to the audience of a specific school. This translated into incredibly fast adoption at schools. It was common to win a critical mass at schools in hours:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/37ad99de-b455-4bb3-a5ca-75c907874cd0_1600x891.png)
+![Image from Lessons on building a viral consumer app: The story of Saturn](https://substack-post-media.s3.amazonaws.com/public/images/37ad99de-b455-4bb3-a5ca-75c907874cd0_1600x891.png)
 
 By the time we reached 18 schools, we were balancing the need to ship new features and bug fixes and also launch at new schools. We decided to finally consolidate into a single app: Saturn. By consolidating, we unlocked a significantly faster school launch rate while preserving the personal touches users were loving.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/90763ba8-1150-4342-b49f-d0620458d324_1600x891.png)
+![Image from Lessons on building a viral consumer app: The story of Saturn](https://substack-post-media.s3.amazonaws.com/public/images/90763ba8-1150-4342-b49f-d0620458d324_1600x891.png)
 
 We wanted the experience of joining your school to be magical regardless of our scale. Even today, you arrive, add your classes, and everything is reflected perfectly. It leaves you with a “how did they do that?” feeling. The calendar is what feels the most familiar—it’s your daily schedule, after all. The app is still colorized for your school, and you’re greeted on arrival with your school mascot and friends’ avatars. Delight *always* matters.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4225921c-396c-4bfb-80bf-f6b974f33dfe_1600x898.png)
+![Image from Lessons on building a viral consumer app: The story of Saturn](https://substack-post-media.s3.amazonaws.com/public/images/4225921c-396c-4bfb-80bf-f6b974f33dfe_1600x898.png)
 
 We chose to scale this personalized product approach, instead of changing the product to make it less personal. This now results in bespoke support for our nearly 20,000 schools.
 
@@ -174,7 +174,7 @@ For us, it’s been somewhat easier to be patient, with the knowledge that a new
 
 You’ll invariably wind up forging your own path—and hopefully one of these lessons can help as you do.
 
-*Thank you, [Max](https://www.linkedin.com/in/max-baron-saturn/) and [Dylan](https://www.linkedin.com/in/dylancdiamond/)! For more on Saturn, visit [joinsaturn.com](http://joinsaturn.com/).*
+*Thank you, [Max](https://www.linkedin.com/in/max-baron-saturn/) and [Dylan](https://www.linkedin.com/in/dylancdiamond/)! For more on Saturn, visit [joinsaturn.com](https://joinsaturn.com/).*
 
 *Have a fulfilling and productive week 🙏*
 

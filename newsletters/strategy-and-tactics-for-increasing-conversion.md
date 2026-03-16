@@ -1,9 +1,10 @@
 ---
 title: "Strategy and tactics for increasing conversion"
+subtitle: "Send me your questions and in return, I’ll humbly offer actionable real-talk advice"
 date: "2020-04-14"
 type: "newsletter"
 tags: ["growth", "analytics", "leadership", "newsletter", "strategy", "design"]
-word_count: 1498
+word_count: 1514
 ---
 
 Hello and welcome to another edition of my newsletter. My name is [Lenny](https://twitter.com/lennysan), and each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice**. 🤝**
@@ -12,7 +13,7 @@ Hello and welcome to another edition of my newsletter. My name is [Lenny](https
 
 ## Q: A lot is written about driving traffic to a website, but not so much about how to convert that traffic into customers. Any best practices you can share? What had the most impact on conversion at Airbnb?
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8d39ff9d-86bc-4180-ab66-cf3ce250f2d1_480x270.gif)
+![Image from Strategy and tactics for increasing conversion](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8d39ff9d-86bc-4180-ab66-cf3ce250f2d1_480x270.gif)
 
 **Increasing conversion (a.k.a fix the “leaks” in your funnel, get it?) is one of the highest ROI investments a growth team can make**, particularly once you’ve got your top-of-funnel growth engines (e.g. paid, SEO, referrals) up and running. Not only do conversion improvements make your existing growth channels more efficient, the wins last forever (…or at least until you decide to redesign everything).
 
@@ -104,7 +105,7 @@ At Airbnb, we employed all three, but mostly email and retargeting. Both were ex
 
 Now go fix those leaks.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ba1fd859-81ee-4daf-b544-ab4603a1118b.tiff)](https://substackcdn.com/image/fetch/$s_!Ghqc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fba1fd859-81ee-4daf-b544-ab4603a1118b.tiff)
+[![Image from Strategy and tactics for increasing conversion](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ba1fd859-81ee-4daf-b544-ab4603a1118b.tiff)](https://substackcdn.com/image/fetch/$s_!Ghqc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fba1fd859-81ee-4daf-b544-ab4603a1118b.tiff)
 
 ## **Inspiration for the week ahead 🧠**
 

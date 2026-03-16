@@ -4,7 +4,7 @@ subtitle: "Rare insights from today's biggest marketplaces, including Airbnb, Do
 date: "2019-12-03"
 type: "newsletter"
 tags: ["strategy", "growth", "design", "newsletter", "go-to-market", "startups"]
-word_count: 5109
+word_count: 5123
 ---
 
 > “We worked with restaurants who didn’t have websites, or had really poor websites, and helped them build a site. We ensured that every restaurant website would implement a booking module that used OpenTable. **It introduced the concept of online bookings to consumers, and introduced them specifically to OpenTable.** That’s where they landed when they clicked to reserve a table, and even the confirmation email they got was from us — so why not look at OpenTable in the future? This became the #1 driver of customer acquisition, and is even now.”
@@ -30,11 +30,11 @@ At this point in our story, you’ve constrained your early marketplace (probabl
 
 1. **Supply growth is coming easily** — people are signing up without much convincing.
 2. **Your supply is heavily underutilized** — they have a ton of availability and few bookings.
-3. **You have yet to prove that you are solving a problem for people** — have you seen that potential customers actually find value in your “supply”? This alone is a deep topic that deserves its own post, but a simple heuristic you can use here is to compare your offering to what else is out there (marketplace or not). If you offer a product that is cheaper (i.e. Airbnb), more convenient (i.e. Uber), or just better (i.e. Etsy) — you’re on your way to PMF. If not, consider spending more time validating that you are solving a real problem for people. Read [this](http://abovethecrowd.com/2012/11/13/all-markets-are-not-created-equal-10-factors-to-consider-when-evaluating-digital-marketplaces/) and listen to [this](https://tim.blog/2019/11/25/starting-greatness-mike-maples/) for excellent advice on this topic.
+3. **You have yet to prove that you are solving a problem for people** — have you seen that potential customers actually find value in your “supply”? This alone is a deep topic that deserves its own post, but a simple heuristic you can use here is to compare your offering to what else is out there (marketplace or not). If you offer a product that is cheaper (i.e. Airbnb), more convenient (i.e. Uber), or just better (i.e. Etsy) — you’re on your way to PMF. If not, consider spending more time validating that you are solving a real problem for people. Read [this](https://abovethecrowd.com/2012/11/13/all-markets-are-not-created-equal-10-factors-to-consider-when-evaluating-digital-marketplaces/) and listen to [this](https://tim.blog/2019/11/25/starting-greatness-mike-maples/) for excellent advice on this topic.
 
 **With this in mind, let’s dive into how to drive your early demand.**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3de86889-25dd-4e62-9915-f9a3044f3250_2134x396.png)
+![Image from How to Kickstart and Scale a Marketplace Business – Part 4: Cracking the](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3de86889-25dd-4e62-9915-f9a3044f3250_2134x396.png)
 
 ### **1. Word of mouth**
 

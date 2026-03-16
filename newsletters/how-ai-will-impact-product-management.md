@@ -4,7 +4,7 @@ subtitle: "Which skills will be affected or replaced, and which will become even
 date: "2024-04-09"
 type: "newsletter"
 tags: ["ai", "design", "strategy", "product-management", "leadership", "newsletter"]
-word_count: 3102
+word_count: 3134
 ---
 
 *P.S. Check out my **[PM recruiting service](https://www.lennysjobs.com/)** (helping you hire Sr. PMs and VPs), **[Lennybot](https://www.lennybot.com/)** (an AI chatbot trained on my newsletter posts, podcast interviews, and more), and my **[swag store](https://lennyswag.com/)****(great gifts for your favorite PM, or yourself!).*
@@ -15,7 +15,7 @@ I’ve been thinking about this question a lot. AI is coming for many jobs, but 
 
 As I often do when thinking about a question, I ran a poll on [Twitter](https://twitter.com/lennysan/status/1760091303382266154) and [LinkedIn](https://www.linkedin.com/posts/lennyrachitsky_activity-7166159716623056896-YKyP/) asking which core skills of product management folks think are most likely to be impacted/replaced by AI. Here are the results:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/56bda212-312a-45e4-a9e5-8875fe5a6fb0_1832x984.png)
+![Image from How AI will impact product management](https://substack-post-media.s3.amazonaws.com/public/images/56bda212-312a-45e4-a9e5-8875fe5a6fb0_1832x984.png)
 
 Here’s the thing: I believe the truth is the complete opposite.
 
@@ -63,7 +63,7 @@ To show you what I mean, I’ve created a semi-comprehensive list of the day-to-
 
 As a framework to have this discussion, I think of the PM role as consisting of [three jobs, each of which contains a number of tasks and skills](https://www.lennysnewsletter.com/p/what-is-product-management):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f20f2147-5cc4-453e-ac6a-8c274d5931ff_2400x1350.png)
+![Image from How AI will impact product management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f20f2147-5cc4-453e-ac6a-8c274d5931ff_2400x1350.png)
 
 ## **1. Shape the product 🤖🤖🤖**
 
@@ -178,11 +178,11 @@ To summarize my current thinking on the future of the product management role an
 
 Here’s a handy summary of this post
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4787c26c-955b-4b20-8880-984081b34aa8_2318x4738.png)
+![Image from How AI will impact product management](https://substack-post-media.s3.amazonaws.com/public/images/4787c26c-955b-4b20-8880-984081b34aa8_2318x4738.png)
 
 I’ll leave you with [this](https://twitter.com/tobi/status/1777433576457285881):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0b8920df-67fc-4566-b198-cd9eecad5acf_1832x1498.png)
+![Image from How AI will impact product management](https://substack-post-media.s3.amazonaws.com/public/images/0b8920df-67fc-4566-b198-cd9eecad5acf_1832x1498.png)
 
 This is just my thinking. I’m so curious to hear what you think. Leave a comment and let me know!
 

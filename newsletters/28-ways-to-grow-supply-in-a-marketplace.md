@@ -4,12 +4,12 @@ subtitle: "What I learned about growing supply at Airbnb that you can apply to y
 date: "2019-06-26"
 type: "newsletter"
 tags: ["growth", "strategy", "design", "b2c", "leadership", "b2b"]
-word_count: 6544
+word_count: 6854
 ---
 
 *Yesterday I was fortunate enough to be a guest contributor to [Andrew Chen’s blog](https://andrewchen.co/grow-marketplace-supply/). The response has been amazing. Below I’ve included that entire post, along with a dozen bonus examples and tips that didn’t make it into the original post. My intention is to dive deeper into some of these tactics and strategies in future posts, so if there’s anything specific that you’d like to hear more about, I’d love to know. [Tweet me](https://twitter.com/lennysan) or leave a comment below.*
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/08b2c1a3-c557-418a-9872-b743c1b6e1d7_1920x1280.jpeg)](https://substackcdn.com/image/fetch/$s_!MvA5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F08b2c1a3-c557-418a-9872-b743c1b6e1d7_1920x1280.jpeg)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/08b2c1a3-c557-418a-9872-b743c1b6e1d7_1920x1280.jpeg)](https://substackcdn.com/image/fetch/$s_!MvA5!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F08b2c1a3-c557-418a-9872-b743c1b6e1d7_1920x1280.jpeg)
 > Airbnb now seems like an unstoppable juggernaut, but early on it was so fragile that about 30 days of going out and engaging in person with users made the difference between success and failure.
 >
 > — [Paul Graham](https://twitter.com/paulg), founder of YC
@@ -18,11 +18,11 @@ Deciding to open your home to strangers is a complex decision. Over the course o
 
 **Below is an overview of every tactic and strategy I’ve seen used to bootstrap and accelerate supply growth, both at Airbnb and other successful marketplaces.** Though some of these worked at Airbnb, and some didn’t, every marketplace has different challenges — my advice is to pick a few tactics that resonate, experiment with them, learn, and adjust.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5b55724d-5c23-4ab0-a6a9-d81b367e9747_1600x1293.png)](https://substackcdn.com/image/fetch/$s_!WNrF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5b55724d-5c23-4ab0-a6a9-d81b367e9747_1600x1293.png)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5b55724d-5c23-4ab0-a6a9-d81b367e9747_1600x1293.png)](https://substackcdn.com/image/fetch/$s_!WNrF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5b55724d-5c23-4ab0-a6a9-d81b367e9747_1600x1293.png)
 
 **Examples of marketplaces**: *Airbnb, Uber, Lyft, eBay, Etsy, Hipcamp, DoorDash, Caviar, Uber Eats, GrubHub, Rover, Wag, Postmates, Patreon, Thumbtack, TaskRabbit, Outschool, Fiverr, Kickstarter, Lugg, Peerspace.*
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/28ec52ae-9b29-4a1b-b5fc-fbfffaa065e0_2400x112.png)](https://substackcdn.com/image/fetch/$s_!8hdK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F28ec52ae-9b29-4a1b-b5fc-fbfffaa065e0_2400x112.png)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/28ec52ae-9b29-4a1b-b5fc-fbfffaa065e0_2400x112.png)](https://substackcdn.com/image/fetch/$s_!8hdK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F28ec52ae-9b29-4a1b-b5fc-fbfffaa065e0_2400x112.png)
 
 ### Tactic #1: Nail the value prop on your site/app 👌
 
@@ -42,11 +42,11 @@ Deciding to open your home to strangers is a complex decision. Over the course o
 
 At Airbnb, the earnings estimate was an order of magnitude more effective than any other value prop. Any time we hid or obscured it, growth dipped. However, it’s critical that this estimate is realistic, both for legal reasons and to set the right expectations for your users.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/95ca5323-2aa2-4dca-90e4-fe886efa9c74_1600x787.png)](https://substackcdn.com/image/fetch/$s_!2hwb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F95ca5323-2aa2-4dca-90e4-fe886efa9c74_1600x787.png)[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5bca49a9-37bd-4aa9-8ae3-c343658a5085_1600x874.png)](https://substackcdn.com/image/fetch/$s_!XQlS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5bca49a9-37bd-4aa9-8ae3-c343658a5085_1600x874.png)[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f4915e27-3c59-4a00-9244-160fdf9e5d11_1600x795.png)](https://substackcdn.com/image/fetch/$s_!idnx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4915e27-3c59-4a00-9244-160fdf9e5d11_1600x795.png)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/95ca5323-2aa2-4dca-90e4-fe886efa9c74_1600x787.png)](https://substackcdn.com/image/fetch/$s_!2hwb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F95ca5323-2aa2-4dca-90e4-fe886efa9c74_1600x787.png)[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5bca49a9-37bd-4aa9-8ae3-c343658a5085_1600x874.png)](https://substackcdn.com/image/fetch/$s_!XQlS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5bca49a9-37bd-4aa9-8ae3-c343658a5085_1600x874.png)[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f4915e27-3c59-4a00-9244-160fdf9e5d11_1600x795.png)](https://substackcdn.com/image/fetch/$s_!idnx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4915e27-3c59-4a00-9244-160fdf9e5d11_1600x795.png)
 
 An example where an opportunity is being missed (doesn’t show possible income):
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ab54c0af-4cb1-4094-b1d9-c40ce286ddb8_1600x746.png)](https://substackcdn.com/image/fetch/$s_!sWrI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fab54c0af-4cb1-4094-b1d9-c40ce286ddb8_1600x746.png)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ab54c0af-4cb1-4094-b1d9-c40ce286ddb8_1600x746.png)](https://substackcdn.com/image/fetch/$s_!sWrI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fab54c0af-4cb1-4094-b1d9-c40ce286ddb8_1600x746.png)
 
 **Tips**:
 
@@ -68,11 +68,11 @@ An example where an opportunity is being missed (doesn’t show possible income)
 
 **Examples**:
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ee7eeed9-ce49-4365-b4fb-0ef64a66a16d_1600x657.png)](https://substackcdn.com/image/fetch/$s_!47oU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fee7eeed9-ce49-4365-b4fb-0ef64a66a16d_1600x657.png)[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d9031fb8-f2f2-4c79-a93f-80829bca6f73_1600x795.png)](https://substackcdn.com/image/fetch/$s_!rsee!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9031fb8-f2f2-4c79-a93f-80829bca6f73_1600x795.png)[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c9dc55bf-7617-4c9b-b062-bbf3109ead82_1600x876.png)](https://substackcdn.com/image/fetch/$s_!pjE_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9dc55bf-7617-4c9b-b062-bbf3109ead82_1600x876.png)[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/38109adc-2cc6-4f5d-8070-3de21fbcc1d0_1125x1045.jpeg)](https://substackcdn.com/image/fetch/$s_!RWb3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F38109adc-2cc6-4f5d-8070-3de21fbcc1d0_1125x1045.jpeg)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ee7eeed9-ce49-4365-b4fb-0ef64a66a16d_1600x657.png)](https://substackcdn.com/image/fetch/$s_!47oU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fee7eeed9-ce49-4365-b4fb-0ef64a66a16d_1600x657.png)[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d9031fb8-f2f2-4c79-a93f-80829bca6f73_1600x795.png)](https://substackcdn.com/image/fetch/$s_!rsee!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9031fb8-f2f2-4c79-a93f-80829bca6f73_1600x795.png)[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c9dc55bf-7617-4c9b-b062-bbf3109ead82_1600x876.png)](https://substackcdn.com/image/fetch/$s_!pjE_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9dc55bf-7617-4c9b-b062-bbf3109ead82_1600x876.png)[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/38109adc-2cc6-4f5d-8070-3de21fbcc1d0_1125x1045.jpeg)](https://substackcdn.com/image/fetch/$s_!RWb3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F38109adc-2cc6-4f5d-8070-3de21fbcc1d0_1125x1045.jpeg)
 
 An example where an opportunity is being missed (no entry point into becoming a driver):
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f11e0064-33c7-4af5-a56e-9ec08ba83dcc_1600x747.png)](https://substackcdn.com/image/fetch/$s_!WZCo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff11e0064-33c7-4af5-a56e-9ec08ba83dcc_1600x747.png)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f11e0064-33c7-4af5-a56e-9ec08ba83dcc_1600x747.png)](https://substackcdn.com/image/fetch/$s_!WZCo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff11e0064-33c7-4af5-a56e-9ec08ba83dcc_1600x747.png)
 
 **Tips**:
 
@@ -100,15 +100,15 @@ An example where an opportunity is being missed (no entry point into becoming a 
 
 At Airbnb, the host referral program became the single most efficient and effective growth lever for consumer supply, cost efficiently driving both the largest share of attributable supply AND the highest quality supply,
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/276276cc-073b-4627-80cb-47c826b69bfa_1600x968.png)](https://substackcdn.com/image/fetch/$s_!O9Dp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F276276cc-073b-4627-80cb-47c826b69bfa_1600x968.png)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/276276cc-073b-4627-80cb-47c826b69bfa_1600x968.png)](https://substackcdn.com/image/fetch/$s_!O9Dp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F276276cc-073b-4627-80cb-47c826b69bfa_1600x968.png)
 
 Uber: <https://www.uber.com/drive/partner-app/new-driver-referrals/>
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e9f1ec6e-2cd7-4e42-8997-395d4d23dd00_1172x756.png)](https://substackcdn.com/image/fetch/$s_!xjLv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fe9f1ec6e-2cd7-4e42-8997-395d4d23dd00_1172x756.png)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e9f1ec6e-2cd7-4e42-8997-395d4d23dd00_1172x756.png)](https://substackcdn.com/image/fetch/$s_!xjLv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fe9f1ec6e-2cd7-4e42-8997-395d4d23dd00_1172x756.png)
 
 Airbnb: <https://www.airbnb.com/refer?r=6>
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e22c88d2-7bf7-4ecc-b8a1-35023fb0e6c7_1600x770.png)](https://substackcdn.com/image/fetch/$s_!mxuC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fe22c88d2-7bf7-4ecc-b8a1-35023fb0e6c7_1600x770.png)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e22c88d2-7bf7-4ecc-b8a1-35023fb0e6c7_1600x770.png)](https://substackcdn.com/image/fetch/$s_!mxuC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fe22c88d2-7bf7-4ecc-b8a1-35023fb0e6c7_1600x770.png)
 
 Lyft: <https://www.lyft.com/driver-bonus>
 
@@ -124,7 +124,7 @@ Lyft: <https://www.lyft.com/driver-bonus>
 
 > After calling and activating 100 listings in a market, we then drove demand there to see what converted. We then called these hosts to help them convert their requests into bookings. This was all manual, but super effective, all the while we were getting direct market feedback.
 >
-> — [Georg Bauser](http://www.georgbauser.de/), ex-International Expansion at Airbnb
+> — [Georg Bauser](https://www.georgbauser.de/), ex-International Expansion at Airbnb
 
 **What:** Call, email, or go door-to-door to pitch potential “hosts” on joining your platform. Sometimes this includes convincing them to switch from a different platform, sometimes it includes teaching them how to do it in the first place. This tactic is one of the more complex and operationally heavy, but also often the most effective at bootstrapping a marketplace.
 
@@ -191,7 +191,7 @@ Lyft: <https://www.lyft.com/driver-bonus>
 
 **Examples:**
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3595a534-1e37-47d0-82bc-715fe9bb11b4_1200x799.jpeg)](https://substackcdn.com/image/fetch/$s_!0Gmb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F3595a534-1e37-47d0-82bc-715fe9bb11b4_1200x799.jpeg)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3595a534-1e37-47d0-82bc-715fe9bb11b4_1200x799.jpeg)](https://substackcdn.com/image/fetch/$s_!0Gmb!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F3595a534-1e37-47d0-82bc-715fe9bb11b4_1200x799.jpeg)
 
 Source: <https://twitter.com/bchesky/status/839209664197754880>
 
@@ -222,7 +222,7 @@ Source: <https://twitter.com/bchesky/status/839209664197754880>
 
 **Examples**:
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ec8d225d-dcd5-40ad-81f1-41e6a873eedd_1600x1476.png)](https://substackcdn.com/image/fetch/$s_!zega!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fec8d225d-dcd5-40ad-81f1-41e6a873eedd_1600x1476.png)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ec8d225d-dcd5-40ad-81f1-41e6a873eedd_1600x1476.png)](https://substackcdn.com/image/fetch/$s_!zega!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fec8d225d-dcd5-40ad-81f1-41e6a873eedd_1600x1476.png)
 
 - Airbnb: <https://www.theguardian.com/travel/2015/may/18/airbnb-float-a-house-on-the-thames-in-london>
 - Uber: <https://www.annexcloud.com/blog/ubers-marketing-strategy-in-7-steps-revisited/>
@@ -252,7 +252,7 @@ Source: <https://twitter.com/bchesky/status/839209664197754880>
 
 **Examples**:
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/65f83af9-976e-4097-8862-1fe9160a1aaf_516x556.png)](https://substackcdn.com/image/fetch/$s_!JRgm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F65f83af9-976e-4097-8862-1fe9160a1aaf_516x556.png)[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/48795c51-563d-4f38-885d-61b5c3a6d92e_1060x1004.png)](https://substackcdn.com/image/fetch/$s_!UwD1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F48795c51-563d-4f38-885d-61b5c3a6d92e_1060x1004.png)[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fcb76bf2-193b-4a1a-8758-90b613cd7c70_1568x876.png)](https://substackcdn.com/image/fetch/$s_!uNdy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ffcb76bf2-193b-4a1a-8758-90b613cd7c70_1568x876.png)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/65f83af9-976e-4097-8862-1fe9160a1aaf_516x556.png)](https://substackcdn.com/image/fetch/$s_!JRgm!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F65f83af9-976e-4097-8862-1fe9160a1aaf_516x556.png)[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/48795c51-563d-4f38-885d-61b5c3a6d92e_1060x1004.png)](https://substackcdn.com/image/fetch/$s_!UwD1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F48795c51-563d-4f38-885d-61b5c3a6d92e_1060x1004.png)[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fcb76bf2-193b-4a1a-8758-90b613cd7c70_1568x876.png)](https://substackcdn.com/image/fetch/$s_!uNdy!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ffcb76bf2-193b-4a1a-8758-90b613cd7c70_1568x876.png)
 
 **Tips**:
 
@@ -278,7 +278,7 @@ Source: <https://twitter.com/bchesky/status/839209664197754880>
 
 **Examples:**
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a0bf0bc9-8ec5-4dab-b76b-a53b069b3397_1600x1370.png)](https://substackcdn.com/image/fetch/$s_!mVjY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa0bf0bc9-8ec5-4dab-b76b-a53b069b3397_1600x1370.png)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a0bf0bc9-8ec5-4dab-b76b-a53b069b3397_1600x1370.png)](https://substackcdn.com/image/fetch/$s_!mVjY!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa0bf0bc9-8ec5-4dab-b76b-a53b069b3397_1600x1370.png)
 
 **Tips**:
 
@@ -396,15 +396,15 @@ Source: <https://twitter.com/bchesky/status/839209664197754880>
 
 **Examples:**
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/65d89669-8e34-4077-9a29-9e2512540960_1600x900.jpeg)](https://substackcdn.com/image/fetch/$s_!rgk4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F65d89669-8e34-4077-9a29-9e2512540960_1600x900.jpeg)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/65d89669-8e34-4077-9a29-9e2512540960_1600x900.jpeg)](https://substackcdn.com/image/fetch/$s_!rgk4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F65d89669-8e34-4077-9a29-9e2512540960_1600x900.jpeg)
 
 Airbnb Billboard, [source](https://www.pinterest.com/pin/508273507941191302/?lp=true)
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bb157dd8-31c7-4d8e-b01f-eedef6ea8753_1024x683.jpeg)](https://substackcdn.com/image/fetch/$s_!Ua0S!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fbb157dd8-31c7-4d8e-b01f-eedef6ea8753_1024x683.jpeg)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bb157dd8-31c7-4d8e-b01f-eedef6ea8753_1024x683.jpeg)](https://substackcdn.com/image/fetch/$s_!Ua0S!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fbb157dd8-31c7-4d8e-b01f-eedef6ea8753_1024x683.jpeg)
 
 Lyft bus ad, [source](https://skift.com/2016/04/14/lyft-is-spending-millions-on-an-ambitious-expansion-plan-in-the-u-s/)
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4fbcec11-9604-4b96-8000-bdedbf535936_1280x720.jpeg)](https://substackcdn.com/image/fetch/$s_!yK90!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F4fbcec11-9604-4b96-8000-bdedbf535936_1280x720.jpeg)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4fbcec11-9604-4b96-8000-bdedbf535936_1280x720.jpeg)](https://substackcdn.com/image/fetch/$s_!yK90!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F4fbcec11-9604-4b96-8000-bdedbf535936_1280x720.jpeg)
 
 Uber TV commercial, [source](https://www.youtube.com/watch?v=NiVXmLkcOiA)
 
@@ -428,15 +428,15 @@ Uber TV commercial, [source](https://www.youtube.com/watch?v=NiVXmLkcOiA)
 
 **Examples:**
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f892f506-5bc7-4451-890c-11614a71478e_1600x914.png)](https://substackcdn.com/image/fetch/$s_!VRrf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff892f506-5bc7-4451-890c-11614a71478e_1600x914.png)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f892f506-5bc7-4451-890c-11614a71478e_1600x914.png)](https://substackcdn.com/image/fetch/$s_!VRrf!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff892f506-5bc7-4451-890c-11614a71478e_1600x914.png)
 
 Affiliate marketing for Uber/Lyft
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c9fae9c1-41ad-4dec-bcc5-10d052b6908f_1600x917.png)](https://substackcdn.com/image/fetch/$s_!Cf0J!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9fae9c1-41ad-4dec-bcc5-10d052b6908f_1600x917.png)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c9fae9c1-41ad-4dec-bcc5-10d052b6908f_1600x917.png)](https://substackcdn.com/image/fetch/$s_!Cf0J!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fc9fae9c1-41ad-4dec-bcc5-10d052b6908f_1600x917.png)
 
 Affiliate marketing for Airbnb
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/76db656d-6b2b-4a9f-99ad-91cd29313966_1600x917.png)](https://substackcdn.com/image/fetch/$s_!GfuG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F76db656d-6b2b-4a9f-99ad-91cd29313966_1600x917.png)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/76db656d-6b2b-4a9f-99ad-91cd29313966_1600x917.png)](https://substackcdn.com/image/fetch/$s_!GfuG!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F76db656d-6b2b-4a9f-99ad-91cd29313966_1600x917.png)
 
 Affiliate marketing for Postmates
 
@@ -460,7 +460,7 @@ Affiliate marketing for Postmates
 
 **Examples**:
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a999d296-adbb-49d1-8182-9602000f9904_600x337.jpeg)](https://substackcdn.com/image/fetch/$s_!MzVn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa999d296-adbb-49d1-8182-9602000f9904_600x337.jpeg)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a999d296-adbb-49d1-8182-9602000f9904_600x337.jpeg)](https://substackcdn.com/image/fetch/$s_!MzVn!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa999d296-adbb-49d1-8182-9602000f9904_600x337.jpeg)
 
 - Uber: <https://www.linkedin.com/pulse/ubers-print-marketing-so-crazy-seth-engel/>
 - GrubHub: <https://blog.sendwithscout.com/grubhub-knows-how-to-design-a-postcard/>
@@ -473,7 +473,7 @@ Affiliate marketing for Postmates
 
 **Question**: Is this a channel your competition hasn’t tried yet?
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ad218576-9bc8-468a-bd86-3f434cfb00de_2400x112.png)](https://substackcdn.com/image/fetch/$s_!i_8H!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fad218576-9bc8-468a-bd86-3f434cfb00de_2400x112.png)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ad218576-9bc8-468a-bd86-3f434cfb00de_2400x112.png)](https://substackcdn.com/image/fetch/$s_!i_8H!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fad218576-9bc8-468a-bd86-3f434cfb00de_2400x112.png)
 
 ### Tactic #17: Optimize conversion 📈
 
@@ -533,7 +533,7 @@ Affiliate marketing for Postmates
 
 **Question:** Which bounced users appear to be the most valuable and worth a call?
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/688370c4-3e3d-4cd0-a9a6-e2cfef8795a5_2400x112.png)](https://substackcdn.com/image/fetch/$s_!GAx2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F688370c4-3e3d-4cd0-a9a6-e2cfef8795a5_2400x112.png)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/688370c4-3e3d-4cd0-a9a6-e2cfef8795a5_2400x112.png)](https://substackcdn.com/image/fetch/$s_!GAx2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F688370c4-3e3d-4cd0-a9a6-e2cfef8795a5_2400x112.png)
 
 ### Tactic #20: Optimize activation 🥳
 
@@ -616,7 +616,7 @@ Affiliate marketing for Postmates
 
 **Question**: Have you actually talked to your successful “hosts” about adding additional supply?
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a9122c2d-2ac8-479d-95c4-2733cc82c9b8_2400x112.png)](https://substackcdn.com/image/fetch/$s_!p76g!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa9122c2d-2ac8-479d-95c4-2733cc82c9b8_2400x112.png)
+[![Image from 28 Ways to Grow Supply in a Marketplace 📈](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a9122c2d-2ac8-479d-95c4-2733cc82c9b8_2400x112.png)](https://substackcdn.com/image/fetch/$s_!p76g!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa9122c2d-2ac8-479d-95c4-2733cc82c9b8_2400x112.png)
 
 ### Strategy #1: Increase benefits, reduce costs ⚖️
 
@@ -697,7 +697,7 @@ Affiliate marketing for Postmates
 
 > Internationalization is a challenge and risky. But tech companies need to be global to win. It’s about the right strategy and answering the right questions at the right time. Not going international is a wasted growth opportunity.
 >
-> — [Georg Bauser](http://www.georgbauser.de/), ex-International Expansion at Airbnb
+> — [Georg Bauser](https://www.georgbauser.de/), ex-International Expansion at Airbnb
 
 **What:** Make your site and experience work outside of initial native language/culture. This includes building out translations, local payment types, customer support in those languages, and often people on the ground getting things rolling.
 

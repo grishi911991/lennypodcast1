@@ -4,7 +4,7 @@ subtitle: "Seven ways to break through the noise"
 date: "2021-06-22"
 type: "newsletter"
 tags: ["growth", "design", "strategy", "startups", "leadership", "b2c"]
-word_count: 1973
+word_count: 2003
 ---
 
 > ## Q: This tweet by Justin Kan has stuck with me ever since I saw it:
@@ -15,13 +15,13 @@ The more startups I work with, the more I’m convinced that Justin is right. Wh
 
 This is ever-more true because free channels like SEO are getting increasingly crowded, CPMs are going up, privacy features are making it harder to reach people, and every new interesting market quickly grows to dozens of competitors.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/63a7e0f5-0c61-4879-85aa-11ee46f3394f_2980x2230.png)
+![Image from Finding your distribution advantage](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/63a7e0f5-0c61-4879-85aa-11ee46f3394f_2980x2230.png)
 
 To break through the noise, and often to even raise money, you need a unique distribution advantage. You need to find a way to go directly to your early target audience more cheaply and quickly than your competition.
 
 At scale, there’s essentially only one winning strategy: Become world-class at one growth channel (performance marketing, virality, content, or sales) within your market. For example, in discount online shopping, Wish dominates performance marketing, Pinduoduo dominates virality, and Wayfair dominates SEO. In travel, Booking.com dominates performance marketing, Airbnb dominates virality, and Expedia dominates SEO. A few more examples from a [previous post](https://review.firstround.com/drive-growth-by-picking-the-right-lane-a-customer-acquisition-playbook-for-consumer-startups):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b582bfbc-23af-4ae1-9f39-6c4c7a6cc257_2560x1367.jpeg)
+![Image from Finding your distribution advantage](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b582bfbc-23af-4ae1-9f39-6c4c7a6cc257_2560x1367.jpeg)
 
 **When you’re just starting out, though, you have more options. I’ve found seven unique distribution advantages that new startups can take advantage of, each of which I’ll explore below:**
 
@@ -39,7 +39,7 @@ Having one of these advantages is great. Having two or three is even better.
 
 [Leave a comment](https://www.lennysnewsletter.com/p/distribution-advantages/comments)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e7a965af-7eba-45fe-b0d4-865560e40ba8_2400x2742.png)
+![Image from Finding your distribution advantage](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e7a965af-7eba-45fe-b0d4-865560e40ba8_2400x2742.png)
 
 #### **1.** Starting with a pre-existing audience
 
@@ -71,7 +71,7 @@ I’m sure many companies tried this strategy and failed (e.g. betting on VR, Go
 
 Companies like Airbnb, Etsy, Zillow, TaskRabbit, and Instacart grew primarily through (free) PR and word of mouth. Why? They are each remarkable—worth remarking about. Thus, reporters and people loved talking about them, which earned them each a ton of free awareness.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a5d50beb-4f6a-468c-844a-ec77b985da41_2244x1378.png)
+![Image from Finding your distribution advantage](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a5d50beb-4f6a-468c-844a-ec77b985da41_2244x1378.png)
 
 The more interesting, unique, or surprising your product, team, or events are, the more you’ll be able to take advantage of this distribution advantage. Note that every founder thinks their product and story are remarkable—the bar for this is higher than you think.
 
@@ -103,7 +103,7 @@ Jack Dorsey walked from retailer to retailer pitching the Square dongle to owner
 
 If you have none of the other distribution advantages, focus on this one. Make sh\*t happen.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1d1b28c0-f9e0-4065-b0ea-c9a7e995d3fd_1000x800.png)
+![Image from Finding your distribution advantage](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1d1b28c0-f9e0-4065-b0ea-c9a7e995d3fd_1000x800.png)
 
 **How might you create this advantage?** Fight. Fight. Fight.
 

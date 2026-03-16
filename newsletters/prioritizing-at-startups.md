@@ -4,7 +4,7 @@ subtitle: "A guide for prioritizing at an early-stage B2B startup"
 date: "2022-01-04"
 type: "newsletter"
 tags: ["design", "startups", "newsletter", "b2b", "product-management", "strategy"]
-word_count: 2398
+word_count: 2423
 ---
 
 > ## Q: I find most of the prioritization frameworks are for larger companies with an established set of features. Apart from user feedback, research, and my gut, I’d love to understand if there is a framework you’ve seen work at early-stage companies trying to hit product-market fit. For context, I’m a first-time founder building in the B2B space.
@@ -13,11 +13,11 @@ You’re absolutely right. Most of the prioritizing advice out there is not actu
 
 A startup is like a newly lit fire: exciting but fragile. Make a few wrong moves, and it ceases to be.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e3b0fcca-1f87-4018-b391-1e047e7dd75c_480x254.gif)
+![Image from Prioritizing at startups](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e3b0fcca-1f87-4018-b391-1e047e7dd75c_480x254.gif)
 
 Prioritizing at a large company is different. You’ve got momentum and fuel, and prioritizing is more about accelerating something that’s already working vs. creating something new. As a result, you have a lot more room for error.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dcb6593b-3db0-4e6e-b86c-a1932fa733d7_480x270.gif)
+![Image from Prioritizing at startups](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dcb6593b-3db0-4e6e-b86c-a1932fa733d7_480x270.gif)
 
 While I was at Airbnb, I’m pretty sure the majority of our experiments had zero (or negative) impact. But we continued to grow because we had strong PMF, a word-of-mouth flywheel, and a growing market, and we found enough big wins to make up for many mistakes. You have none of these advantages at an early-stage startup.
 
@@ -51,7 +51,7 @@ Broadly, your single goal as an early-stage pre-PMF startup should be to **make 
 
 **Why** ***very*** **happy?** Because there are endless products fighting for your customers’ attention. The bar for people continuing to come back to (and pay for) your product is much higher than you think. When you’ve solved a real problem, people will beg you to take their money.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/05f35ad0-ed7b-4381-be50-5c4cef14dc8c_356x200.gif)
+![Image from Prioritizing at startups](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/05f35ad0-ed7b-4381-be50-5c4cef14dc8c_356x200.gif)
 
 **What does very happy look like? “**Very happy”is just another way to describe product-market fit. Here’s what PMF [looks like](https://www.lennysnewsletter.com/p/how-to-know-if-youve-got-productmarket) and [feels like](https://www.lennysnewsletter.com/p/what-it-feels-like-when-youve-found). Once you have data, look at your [cohort retention numbers](https://www.lennysnewsletter.com/p/what-is-good-retention-issue-29).
 
@@ -61,7 +61,7 @@ Broadly, your single goal as an early-stage pre-PMF startup should be to **make 
 
 1. **Segment:** Narrowly and concretely define who you’re building for. [Here’s a template](https://docs.google.com/presentation/d/1YoaOOX6a2SR7exE4roSg1AxYOxFykCEUS6roYyUtydU/edit#slide=id.ga11148e336_7_28), and [here’s a guide](https://www.field-guide.unusual.vc/field-guide-enterprise/sales-intro-to-icp). As an example, here’s [Vanta](https://www.vanta.com/)’s actual first segment:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0d827181-082a-470b-adf7-23b8b07b8d03_1134x416.png)
+![Image from Prioritizing at startups](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0d827181-082a-470b-adf7-23b8b07b8d03_1134x416.png)
 
 2. **Understand:** Talk to many (ideally 100+) people from this segment. Identify a major pain point that you can solve. [Here’s some guidance on interviewing](https://www.lennysnewsletter.com/p/interviewing-users-for-product-market). If you go after something that isn’t a major pain point for people, your product will struggle.
 
@@ -120,7 +120,7 @@ Outside of that, the best ideas will come from conversations with your early use
 
 To close: remember, you are building something that has never existed before. It’s hard. There is no magical framework that will tell you what to build. And even if you prioritize perfectly, there’s no guarantee you’ll build something people will want, or a business that will last. But prioritizing smartly, and laser-focusing on making 10 (and later, many more) customers *very* happy, will give you a fighting chance at building a roaring business. Good luck!
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5e9299cb-37ed-46fc-ac89-fbcbdc4eb769_370x200.gif)
+![Image from Prioritizing at startups](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5e9299cb-37ed-46fc-ac89-fbcbdc4eb769_370x200.gif)
 
 ## 📚 Further study
 

@@ -1,14 +1,15 @@
 ---
 title: "Summary: AI and product management | Marily Nika (Meta, Google)"
+subtitle: "She has a PhD in ML from Imperial College London, spoke at TED AI SF and she writes about AI Product Management at:"
 date: "2024-08-13"
 type: "newsletter"
 tags: ["ai", "product-management", "career", "design", "leadership", "engineering"]
-word_count: 1991
+word_count: 2002
 ---
 
 [Marily Nika](https://www.linkedin.com/in/marilynika/) is an AI Product Lead at [Meta](https://www.linkedin.com/company/meta/) and previously worked at Google’s Assistant and AR/VR teams. She teaches among the most popular courses on [AI and Product Management](https://maven.com/marily-nika/technical-product-management) and also runs an [AI Product bootcamp](https://maven.com/marily-nika/ai-pm-bootcamp) as part of the AI Product Academy that she founded. She has a PhD in ML from Imperial College London, spoke at TED AI SF and she writes about AI Product Management at:
 
-[![](https://substack-post-media.s3.amazonaws.com/public/images/1b35defe-de98-4b38-bbfd-e3a36df4f13c_1280x1280.png)Marily Nika’s AI Product Newsletter
+[![Image from Summary: AI and product management | Marily Nika (Meta, Google)](https://substack-post-media.s3.amazonaws.com/public/images/1b35defe-de98-4b38-bbfd-e3a36df4f13c_1280x1280.png)Marily Nika’s AI Product Newsletter
 
 Weekly AI & Product Management content by Marily Nika, one of the world's top AI Product Leaders with 12+ years @ Google & @ Meta. Opportunities, exclusive templates, course discounts and tools that will transform your career.](https://marily.substack.com)
 

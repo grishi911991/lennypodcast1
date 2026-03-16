@@ -4,14 +4,14 @@ subtitle: "Lessons from how 40+ brands measure their marketing impact, including
 date: "2023-07-18"
 type: "newsletter"
 tags: ["strategy", "analytics", "design", "growth", "b2c", "leadership"]
-word_count: 5834
+word_count: 5944
 ---
 
 You won’t succeed at growth long-term without deeply understanding and operationalizing attribution and incrementality. You risk endlessly spending money on seemingly good ideas that have exactly zero impact. [Michael Kaminsky](https://www.linkedin.com/in/michael-the-data-guy-kaminsky/) and [Mike Taylor](https://www.linkedin.com/in/mjt145/) are two of the most experienced people I’ve met on the dark arts of attribution and incrementality, and in today’s special guest post, they share the most in-depth and practical explanation I’ve ever seen on the topic. It’s based on primary research into how 40+ top brands measure their marketing efforts, and I’m very excited to share it with you.
 
 *[Michael Kaminsky](https://www.linkedin.com/in/michael-the-data-guy-kaminsky/) previously built the data team at the men’s shaving brand [Harry’s](https://www.harrys.com/en/us) and is the co-founder of marketing analytics firm [Recast](https://getrecast.com/). [Mike Taylor](https://www.linkedin.com/in/mjt145/) is the founder of the training platform [Vexpower](https://www.vexpower.com/) and previously built a 50-person growth marketing agency called Ladder.*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b7e87614-1187-44b4-b7da-fd986247fc4a_8000x4000.png)
+![Image from How today’s top consumer brands measure marketing’s impact](https://substack-post-media.s3.amazonaws.com/public/images/b7e87614-1187-44b4-b7da-fd986247fc4a_8000x4000.png)
 
 Many people encountering marketing measurement for the first time are surprised that it isn’t a solved problem. “I spend thousands of dollars on ads every day. I should be able to just pull a report to see what I got for it,” they might think. Unfortunately, even brands spending millions of dollars on advertising per month still struggle with measuring the impact of those dollars.
 
@@ -25,7 +25,7 @@ We’ve built a database of 42 top consumer brands, such as Uber, Amazon, and Ai
 
 Building on this research, below, we demystify the complexity of each measurement technique and provide a guide on how they operate and, most importantly, how you can implement each of these methods yourself. We’ll show you exactly what the biggest consumer brands are using and what’s interesting about the way they’re using them.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8209aa5b-b32a-4d26-9f85-293fb462fa54_1499x883.png)
+![Image from How today’s top consumer brands measure marketing’s impact](https://substack-post-media.s3.amazonaws.com/public/images/8209aa5b-b32a-4d26-9f85-293fb462fa54_1499x883.png)
 
 ## How do top consumer brands measure marketing?
 
@@ -39,7 +39,7 @@ One growing trend we’ve seen in the database we created was the theme of “tr
 
 Each of these methods has strengths and weaknesses, but by triangulating the truth through combining multiple methods, you can get a more accurate measurement. The goal of triangulation is to determine how many of your sales are “incremental,” meaning they wouldn’t have happened had you not invested in marketing. Using multiple measurement methods is like getting a second opinion after visiting the doctor: it can help you make better decisions.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6417bfa3-1b37-4e5f-bba4-6c244b57529e_1138x632.png)
+![Image from How today’s top consumer brands measure marketing’s impact](https://substack-post-media.s3.amazonaws.com/public/images/6417bfa3-1b37-4e5f-bba4-6c244b57529e_1138x632.png)
 
 We’ll run through each of the methods, highlight how consumer brands are using them, and then walk you through how to implement them in your own business. Then we’ll cover how to combine them together through triangulation, so you can see how it works in practice for today’s top consumer brands.
 
@@ -47,7 +47,7 @@ We’ll run through each of the methods, highlight how consumer brands are using
 
 Digital tracking is measuring marketing performance through UTM codes or tracking pixels. When tracking is discussed, “last touch” or “last click” attribution is always mentioned as the default form of measurement on the internet. Last touch is easy to implement and understand, but it’s flawed because it gives zero credit to “touches” from other channels. Multi-touch attribution is a step more advanced, where you assign credit to different channels that a user interacted with (touched), based on predefined rules or a statistical model. The most consequential player in this space is Google and their measurement platform [Google Analytics](https://analytics.google.com/analytics/web/), which is installed on [60% of the top 100,000 websites](https://trends.builtwith.com/analytics/Google-Analytics). In addition to providing product analytics, GA is also used to measure the impact of marketing campaigns, which you can see in the source/medium report. We’ll talk through the basics of setting up analytics below, but there are thousands of high-quality walkthroughs on using [GA for attribution](https://support.google.com/analytics/answer/9397590?hl=en#zippy=%2Cin-this-article) across the internet and YouTube.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/856443df-1b84-4016-a8d8-1732d6df7c14_1138x632.png)
+![Image from How today’s top consumer brands measure marketing’s impact](https://substack-post-media.s3.amazonaws.com/public/images/856443df-1b84-4016-a8d8-1732d6df7c14_1138x632.png)
 
 How this works technically is that the analytics tool or advertising platform drops a cookie (a unique identifier) in your browser so it can track your behavior across the website, and even across multiple websites or devices. Marketers add [UTM codes](https://app.vexpower.com/sim/lets-keep-our-utm-tracking-consistent/) to the end of the URLs (?utm\_source=facebook&utm\_medium=cpc&utm\_campaign=abc) that they use in their campaigns, which record where users came from, and an “event” is logged whenever they do something valuable, like buy the product or sign up as a user.
 
@@ -59,7 +59,7 @@ Outside of Google Analytics, there are a variety of vendors in this space, inclu
 
 This is by far the most ubiquitous method, and because most new startups are online, it’s usually the predominant method they use to measure marketing in the early growth stages. Paradoxically, because it’s so common, there are comparatively fewer case studies available compared with the other methods. You can safely assume that everyone that sells products online is using this method in some form, because everyone has Google Analytics installed. The cases we’ve included in the [database](https://airtable.com/shrzPkZvLTZtcsnbI) are where they’re doing something interesting over and above the standard implementation of Google Analytics, like a custom model or unique approach.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/04397207-888b-4dbf-95a9-712e0be11dcb_1357x897.png)
+![Image from How today’s top consumer brands measure marketing’s impact](https://substack-post-media.s3.amazonaws.com/public/images/04397207-888b-4dbf-95a9-712e0be11dcb_1357x897.png)
 
 We found 17 instances of top brands talking about MTA in case studies, which is 40% of the brands featured, although it can be assumed that 100% of the brands use analytics and tracking pixels.
 
@@ -91,7 +91,7 @@ Whatever stack you use, you’ll find more advanced use cases necessitate settin
 
 Before we had the internet, how did marketers measure ads? You can’t click on a TV ad or tap on a newspaper to get to a website. [In the 1960s](https://getrecast.com/econometrics-history/) a technique called marketing mix modeling (MMM), a subset of econometrics, was developed to measure the contribution of each channel to sales. More recently this technique has grown in popularity because it only needs aggregate data and therefore doesn’t have any privacy concerns. Meta’s open source [Robyn](https://facebookexperimental.github.io/Robyn/) library has made MMM more accessible, and a number of vendors (including [Recast](https://getrecast.com/)) have worked toward modernizing the technique.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/34bd5789-d733-481a-abc5-44ca6ec677df_1138x632.png)
+![Image from How today’s top consumer brands measure marketing’s impact](https://substack-post-media.s3.amazonaws.com/public/images/34bd5789-d733-481a-abc5-44ca6ec677df_1138x632.png)
 
 The method involves building an advanced statistical model, which correlates spikes and dips in sales with events and actions in marketing. So for example, if every time you increase paid advertising your organic sales rise, MMM can pick that up. This works independently of what your platform or analytics tool is telling you, so it’s used to fill the gaps in tracking and get a truer sense of what channels are really contributing to the bottom line. However, it can struggle with granularity at the campaign or [creative level](https://marketingmemetics.com/essays/message-mix-modeling). Additionally, the results are very sensitive to the sophistication of the model, and it’s easy to get incorrect results if the model isn’t set up correctly.
 
@@ -101,7 +101,7 @@ The big divide in methods is whether you use a traditional vendor like [Nielsen]
 
 We have the most case studies on this method because we built the [database](https://airtable.com/shrzPkZvLTZtcsnbI) for a blog post on [who’s talking about MMM](https://getrecast.com/mmm-examples/) in case studies. If we tried to collect case studies even five years ago, we would have been left with boring corporate drivel, but what’s normally a dry space has exploded since the advent of iOS 14, when Apple introduced the ability for users to say no to tracking. There has been a lot of innovation in the space, and, refreshingly, people seem eager to share what they’re doing, which has helped progress happen faster than it otherwise would.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8a535d52-50aa-4121-890b-678336e0d013_1355x1561.png)
+![Image from How today’s top consumer brands measure marketing’s impact](https://substack-post-media.s3.amazonaws.com/public/images/8a535d52-50aa-4121-890b-678336e0d013_1355x1561.png)
 
 We found 35 instances of top brands talking about MMM in case studies, which is 82% of the brands featured. Here are a few select quotes we found interesting, to highlight how top consumer brands are thinking about MMM:
 
@@ -133,7 +133,7 @@ Most people don’t know that marketers were using [randomized controlled trials
 
 Nowadays the power of split testing, or A/B testing, is commonly known among marketers and product managers for landing page and [creative testing](https://marketingmemetics.com/performance-branding), but it can also be used for marketing measurement. It works by dividing the audience into randomly assigned groups and then turning off advertising to one of those groups to calculate the difference. There are more advanced statistical calculations that can be run to determine group selection and estimate what would have happened had you not turned off ads. “Geo lift” isn’t [immune from problems](https://getrecast.com/geo-testing/), and it can be complicated and expensive to set up and run these experiments, but it’s a solid technique.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f90ab8a3-8e29-45f6-8f4e-143806490f6b_1137x632.png)
+![Image from How today’s top consumer brands measure marketing’s impact](https://substack-post-media.s3.amazonaws.com/public/images/f90ab8a3-8e29-45f6-8f4e-143806490f6b_1137x632.png)
 
 There are two forms of testing that are most useful in determining the overall effectiveness of marketing. Many ad platforms, like Meta and Google, allow you to run CLS on the platform, where they define the parameters of the test and are responsible for dividing the audience. Even without a platform, you can run a geo-level experiment where you might turn off ads in five U.S. states and calculate the difference, using statistics to establish causal effects.
 
@@ -141,7 +141,7 @@ There are two forms of testing that are most useful in determining the overall e
 
 There were relatively fewer case studies in this domain, perhaps because there aren’t as many vendors that offer it. Usually, in our experience, lift studies are done in-house using an open source library like [Meta’s GeoLift model](https://app.vexpower.com/sim/can-we-prove-the-roi-of-ads/) or with some custom code written by the data-science team. There are also platform lift tests, which are much more commonly run by large advertisers, but, again, this is a standard feature (only in some cases do you need to go through your platform representative), so not many people write publicly about it.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/13ee9d5b-7b1f-457f-93e3-9dbd33b2ca5c_1355x855.png)
+![Image from How today’s top consumer brands measure marketing’s impact](https://substack-post-media.s3.amazonaws.com/public/images/13ee9d5b-7b1f-457f-93e3-9dbd33b2ca5c_1355x855.png)
 
 In the [database](https://airtable.com/shrzPkZvLTZtcsnbI) we found 16 instances of top brands talking about experiments/CLS in case studies, which is 38% of the brands featured. Here are a few select quotes we found interesting, to highlight how top consumer brands are thinking about this method:
 
@@ -149,7 +149,7 @@ In the [database](https://airtable.com/shrzPkZvLTZtcsnbI) we found 16 instances 
 
 Netflix makes the case for geo-testing, where you divide up your audience into geographical regions like cities, counties, or states, and turn off ads in some of those regions, to determine how many incremental sales the ads drove. This is often the only feasible way to run an experiment for many channels, because randomly assigning some part of the audience to not see ads is impossible or impractical. The benefit of this approach is that it works independently of what the platform offers, which means you don’t have to trust their in-platform lift testing methodology and can confirm the value of their channel for yourself.
 
-> **[Uber](http://papers.adkdd.org/2020/papers/adkdd20-barajas-advertising.pdf): “We measure a 6.57% decrease of conversions (statistically significant) when UAC spend is suspended. To our knowledge, our work is one of the earliest studies that successfully measures the incremental value of UAC with controlled experiments.”**
+> **[Uber](https://papers.adkdd.org/2020/papers/adkdd20-barajas-advertising.pdf): “We measure a 6.57% decrease of conversions (statistically significant) when UAC spend is suspended. To our knowledge, our work is one of the earliest studies that successfully measures the incremental value of UAC with controlled experiments.”**
 
 This case study from Uber is the bread and butter of experimentation: determining the incremental value of a channel. Knowing that 6.57% of their conversions were attributable to UAC (Google’s Universal App Campaigns) helps them clearly calculate the return on investment for that channel and decide if they want to invest more or cut spend and re-attribute elsewhere. Experiments like this are important to Uber because they were the victim of a [$100 million fraud](https://veracitytrustnetwork.com/blog/digital-marketing/uber-ad-fraud/) in ad spend, ultimately suing their programmatic display vendor. The reports all looked great, but when they ran the incrementality numbers, they noticed that the conversions would have happened anyway, which tipped them off to the fact they were spending millions of dollars advertising to bots instead of real people.
 
@@ -179,7 +179,7 @@ Triangulation is where you use all three methods together, to triangulate the tr
 2. Use your model (MMM) to forecast different budget allocations between channels, determining how much you can spend in a channel before it becomes inefficient.
 3. Run lift tests (CLS) every few months, and use the results to calibrate the accuracy of your MMM: if these two methods agree, you can be more confident making predictions.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4903d09f-d04e-4666-8afe-90f3e14b732c_1137x632.png)
+![Image from How today’s top consumer brands measure marketing’s impact](https://substack-post-media.s3.amazonaws.com/public/images/4903d09f-d04e-4666-8afe-90f3e14b732c_1137x632.png)
 
 Triangulation helps us build on the strengths of each method and mitigate their weaknesses by not relying on a single source of truth.
 
@@ -193,7 +193,7 @@ Triangulation helps us build on the strengths of each method and mitigate their 
 - Your last lift test told you Google Ads had an incremental cost per signup of $20, so you keep working on your MMM until it says the same for that time period.
 - Your model estimates that TikTok is only counting 80% of the conversions it actually generates, so when it reports $27 CPA it’s really achieving a $22 CPA.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/247729dd-018f-4a7b-9b6c-a4e9075b1c74_1137x632.png)
+![Image from How today’s top consumer brands measure marketing’s impact](https://substack-post-media.s3.amazonaws.com/public/images/247729dd-018f-4a7b-9b6c-a4e9075b1c74_1137x632.png)
 
 ## To close
 

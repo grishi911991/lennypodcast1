@@ -4,7 +4,7 @@ subtitle: "How marketplaces like Instacart, OpenTable, Caviar, Grubhub, and othe
 date: "2021-09-07"
 type: "newsletter"
 tags: ["strategy", "go-to-market", "leadership", "b2b", "design", "growth"]
-word_count: 3594
+word_count: 3624
 ---
 
 ### 🌅 My new PTO policy
@@ -35,7 +35,7 @@ Below are their stories.
 
 Most of the marketplaces I looked at took **8 to 12 months** post-launch to expand into their next market. A few marketplaces, like Caviar and OpenTable, launched their second and third markets at essentially the same time (to get ahead of competition), and interestingly, all of these marketplaces expanded to a small set of early markets: SF, NYC, LA, Chicago, Seattle, and Boston.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/782479f3-9dd6-4759-bcd8-3a189970d59d_3038x4358.png)
+![Image from Marketplace city expansion strategy](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/782479f3-9dd6-4759-bcd8-3a189970d59d_3038x4358.png)
 
 As you’d expect, the time prior to expansion was spent finding product-market fit and figuring out how to make the marketplace work within a single, constrained market. e.g. OpenTable:
 
@@ -103,14 +103,14 @@ And even more-so with newer marketplaces like [Jokr](https://www.jokr.com/), whi
 
 Create a spreadsheet with 3 to 5 attributes that tell you whether a city will be a good fit, and then stack-rank them. For example, here’s Grubhub’s early spreadsheet (courtesy of Casey Winters):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/870220bb-0c75-4182-92e9-4a2a77048ce2_2608x986.png)
+![Image from Marketplace city expansion strategy](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/870220bb-0c75-4182-92e9-4a2a77048ce2_2608x986.png)
 > #### “I built a spreadsheet that mapped population, population density (less likely to have cars and drive to get food), delivery restaurants (restaurants had to do their own delivery), search volume for delivery keywords on Google, and a demographic score we used from census data mapped into a piece of software called Maptitude (trying to find young professionals).”
 >
 > #### —Casey Winters
 
 Here’s a rough breakdown of what each of these marketplaces put in their spreadsheet:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b384f1ec-a6f6-4cc2-988b-ca8fd86ab126_3038x2730.png)
+![Image from Marketplace city expansion strategy](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b384f1ec-a6f6-4cc2-988b-ca8fd86ab126_3038x2730.png)
 
 In addition to city size and demographics, Instacart also looked at waitlists in unlaunched cities (“emails we’d collected from people who tried to sign up from those cities”), whether there was a startup community (“a sign that there were early adopters who would help us with word of mouth”), and the physical layout of the city:
 
@@ -144,7 +144,7 @@ And Snackpass segmented its markets into archetypes:
 
 Here’s a breakdown of what launch teams look like, initially and down the road:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9f59fe10-32ed-431b-8d22-e0f45d662965_3038x2754.png)
+![Image from Marketplace city expansion strategy](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9f59fe10-32ed-431b-8d22-e0f45d662965_3038x2754.png)
 
 In general, launch teams across the board were very small, primarily salespeople. For example, OpenTable:
 
@@ -284,7 +284,7 @@ If you’ve got a story to share about your marketplace expansion lessons, I’d
 
 1. **Read:** [The Return to Workplace Index](https://envoy.com/content/return-to-workplace-index/) by Envoy
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/29536ad0-26a3-4304-9dbf-0346c918691d_2102x1120.png)
+![Image from Marketplace city expansion strategy](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/29536ad0-26a3-4304-9dbf-0346c918691d_2102x1120.png)
 
 2. **Read:** [The Growing Specialization of Product Management](https://www.reforge.com/blog/product-specializations) by Adam Fishman
 3. **Read:** [How to Achieve Sustainable Remote Work](https://www.newyorker.com/culture/cultural-comment/how-to-achieve-sustainable-remote-work) by Cal Newport

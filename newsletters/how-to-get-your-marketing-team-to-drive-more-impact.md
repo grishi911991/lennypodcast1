@@ -4,7 +4,7 @@ subtitle: "GACCS: A framework for aligning your marketing, product, and sales te
 date: "2022-09-27"
 type: "newsletter"
 tags: ["strategy", "leadership", "organization", "design", "newsletter", "growth"]
-word_count: 3037
+word_count: 3121
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*
@@ -21,13 +21,13 @@ Working with marketing can be a struggle. Especially as a PM. So many big ideas,
 
 While building and leading marketing teams at [Asana](https://asana.com/), [Carta](https://carta.com/), [Ticketfly](https://www.eventbrite.com/blog/ticketfly-moving-eventbrite/), and [Astro](https://slack.com/blog/news/slack-acquires-astro-to-help-email-and-channels-work-together) (acquired by Slack), [Emily Kramer](https://www.linkedin.com/in/emilykramer/) created and refined a framework called GACCS to help product, marketing, and sales teams collaborate. When I saw [Katie Mitchell](https://www.linkedin.com/in/katherinesmitchell/) (marketing leader at [Sprig](https://sprig.com/)) post this message on LinkedIn, I knew I needed to get Emily here to help spread the gospel.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dd02b8ab-6177-435d-a054-ab07297fe999_1070x1040.png)
+![Image from How to get your marketing team to drive more impact](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dd02b8ab-6177-435d-a054-ab07297fe999_1070x1040.png)
 
 I’m excited to share this framework, and all of the insights Emily has about building an effective marketing organization, to save everyone countless hours of running in circles. Enjoy!
 
 *You can follow Emily on [Twitter](https://twitter.com/EmilyKramer) and [LinkedIn](https://www.linkedin.com/in/emilykramer/), and definitely [subscribe to her newsletter](https://mkt1.substack.com/) (my #1 favorite marketing newsletter). Also, [don’t miss my recent podcast episode with Emily](https://www.lennyspodcast.com/how-to-build-a-powerful-marketing-machine-emily-kramer-asana-carta-mkt1/).*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3a2130ff-d956-495f-a21d-09089544a20e_4096x1368.png)
+![Image from How to get your marketing team to drive more impact](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3a2130ff-d956-495f-a21d-09089544a20e_4096x1368.png)
 
 My biggest secret to running an effective marketing team isn’t my depth of marketing expertise and skills. [It’s this simple 5-part marketing brief](https://docs.google.com/document/d/1n8juNQVrs0tfM5dTpmsfp6SoQ2KCmf8xHnarTBDkJ_4/edit#). The GACCS framework (Goals, Audience, Creative, Channels, Stakeholders) keeps teams from doing busywork, drives cross-team alignment, and helps marketers produce more work that your prospects and customers—and coworkers—love. In short, it helps stop marketing work from being a waste of time. I created and evolved this framework while leading marketing at Asana and Carta, and I constantly use it with startups I invest in and advise.
 
@@ -56,7 +56,7 @@ When you are brainstorming a campaign, writing a blog post, planning an event, o
 
 You might think you are too busy to do the pre-work of writing a GACCS, and at first it does take a bit of time to get into the habit. But pretty soon, it becomes the most valuable 10+ minutes you spend on a project or task—it can save you hours of time on back-and-forth later.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6409bef2-c40e-433c-a7b4-2d7aa1bead87_1447x1323.png)
+![Image from How to get your marketing team to drive more impact](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6409bef2-c40e-433c-a7b4-2d7aa1bead87_1447x1323.png)
 
 ### Goals: Why should I do this *now*?
 
@@ -100,7 +100,7 @@ It’s a waste of time to get feedback from reviewers if it’s too late in the 
 
 **Example:** DRI: Emily; reviewers: Lenny, Kathleen; contributors: Nico (design), Keenan (web)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b9275a88-a8ef-4405-94a3-3eb5019098d3_1600x1109.png)
+![Image from How to get your marketing team to drive more impact](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b9275a88-a8ef-4405-94a3-3eb5019098d3_1600x1109.png)
 
 ### To write a GACCS, go back to basics first
 
@@ -118,7 +118,7 @@ Marketing foundation work that’s helpful for driving alignment and moving a wh
 
 GACCS is super-flexible and scalable for any size of team, and it’s helpful for almost any type of marketing work—from a one-off deliverable to a complex campaign. If founders or product, sales, and CS teams want to have a better and more productive working relationship with marketing, suggest that your marketing team share a GACCS with you before they do the work. If you’re a marketer or growth person (or anyone working on user-facing content), use the GACCS on all of your projects to create more impactful work that everyone in the company is proud of.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/336d5cea-aa07-4e07-9c98-b67830c2755a_1109x417.png)
+![Image from How to get your marketing team to drive more impact](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/336d5cea-aa07-4e07-9c98-b67830c2755a_1109x417.png)
 
 ### Tactically, here’s how to use the GACCS:
 
@@ -151,7 +151,7 @@ The best solution I’ve found is a shared list of responsibilities across the c
 
 Here’s [a spreadsheet template](https://docs.google.com/spreadsheets/d/1TYB3N8Q8IzMfi7lJc04VLX2i6KIQ1flxPv6fUzhXMbY/edit#gid=0) for making an AORs list with many early- and growth-stage marketing responsibilities listed out, although it works great in an Asana project or Notion doc as well.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/239ecbc4-6317-46f8-bf79-2a7590c3bec2_1600x1047.png)
+![Image from How to get your marketing team to drive more impact](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/239ecbc4-6317-46f8-bf79-2a7590c3bec2_1600x1047.png)
 
 **Here’s how it works:**
 
@@ -166,7 +166,7 @@ Here’s [a spreadsheet template](https://docs.google.com/spreadsheets/d/1TYB3N8
 
 —
 
-For more on building effective B2B marketing functions, check out the [MKT1 Newsletter](http://mkt1.substack.com) or register for an upcoming [MKT1 101 course](https://maven.com/mkt1/building-marketing). We also run a [job board](https://mkt1-jobs.pallet.com/jobs) and [early-stage fund](http://mkt1.co/capital) and [advise heads of marketing](http://mkt1.co/marketers).
+For more on building effective B2B marketing functions, check out the [MKT1 Newsletter](https://mkt1.substack.com) or register for an upcoming [MKT1 101 course](https://maven.com/mkt1/building-marketing). We also run a [job board](https://mkt1-jobs.pallet.com/jobs) and [early-stage fund](https://mkt1.co/capital) and [advise heads of marketing](https://mkt1.co/marketers).
 
 ### 📚 Further study
 
@@ -183,7 +183,7 @@ For more on building effective B2B marketing functions, check out the [MKT1 News
 
 [Join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to get bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from How to get your marketing team to drive more impact](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join the collective to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

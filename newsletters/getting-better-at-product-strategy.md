@@ -1,16 +1,17 @@
 ---
 title: "Getting better at product strategy"
+subtitle: "Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office"
 date: "2020-09-08"
 type: "newsletter"
 tags: ["strategy", "leadership", "design", "organization", "product-management", "newsletter"]
-word_count: 2936
+word_count: 2950
 ---
 
 *Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a**🔒 subscriber-only edition 🔒**of my newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll humbly offer actionable real-talk advice*🤜🤛
 
 # Q: How do I get better at product strategy?
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ee01028f-17de-40e3-8171-32dfb21a3c3f_490x367.gif)
+![Image from Getting better at product strategy](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ee01028f-17de-40e3-8171-32dfb21a3c3f_490x367.gif)
 
 A few years into my time at Airbnb, the founders were becoming increasingly alarmed that a large percentage of booking requests were being rejected (or worse ignored) by hosts. Guests across all demographics, geographies, and languages were putting in their credit card information, ready to book, but instead of a happy confirmation message — were rejected. The reasons for the rejections were generally reasonable (hosts forgot to update their calendar, they didn’t want pets in the home, they needed more lead time, etc.) but for a guest trying out Airbnb for the first time — not a great experience. My team was tasked with addressing this.
 
@@ -88,7 +89,7 @@ Here’s how we thought about it on the Instant Book team:
 >
 > Instead, a talented leader identifies the one or two critical issues in the situation—the pivot points that can multiply the effectiveness of effort—and then focuses and concentrates action and resources on them.”
 >
-> — [Richard Rumelt](http://goodbadstrategy.com/), *Good Strategy Bad Strategy*
+> — [Richard Rumelt](https://goodbadstrategy.com/), *Good Strategy Bad Strategy*
 
 #### **Qualities of great strategy**
 
@@ -194,7 +195,7 @@ Let’s look at this through the lens of the Instant Book example:
 
 This becomes the root of the strategy document. I then try to develop an underlying framework or metaphor that makes the concept easy to understand. In our work on Instant Book, I initially used the metaphor of a *minefield* to convey the challenges that hosts had with guests instantly booking (“that day is already booked!” or “not another guest with a dog!”).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/19abad22-0a0a-4ead-b74f-8e2c4b348f91_800x395.jpeg)
+![Image from Getting better at product strategy](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/19abad22-0a0a-4ead-b74f-8e2c4b348f91_800x395.jpeg)
 
 Later, we shifted to a framework we called the CAN and WANT framework, which created two distinct tracks of work:
 
@@ -235,7 +236,7 @@ Hopefully, this post gave you enough to chew on to level up your strategic think
 
 1. [WTF is Strategy?](https://hackernoon.com/wtf-is-a-strategy-bcaa3fda9a31) by Vince Law
 2. [Applying Leverage as a Product Manager](https://blackboxofpm.com/applying-leverage-as-a-product-manager-ffad4a99db24) by Brandon Chu
-3. [Mission, Strategy, and Tactics](http://boz.com/articles/strategy-tactics.html) by Boz
+3. [Mission, Strategy, and Tactics](https://boz.com/articles/strategy-tactics.html) by Boz
 4. [Eigenquestions: The Art of Framing Problems](https://coda.io/@shishir/eigenquestions-the-art-of-framing-problems) by Shishir Mehrotra
 5. [Product Strategy](https://www.reforge.com/product-strategy) by Reforge
 
@@ -253,7 +254,7 @@ See you next week!
 
 - **Sponsored post of the week**: ✨[Senior Frontend Engineer at BodyBlock AI](https://www.notion.so/Senior-Frontend-Engineer-5e6b0934d24f449c96151cef7c5f468f) ✨
 - **Product**: [KUDO](https://angel.co/company/kudo-meeting/jobs/913705-product-manager)
-- **Growth**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076601003), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Levels](http://levels.link/growth), [Shef](https://angel.co/company/shef-1/jobs/883288-head-of-marketplace-expansion)
+- **Growth**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076601003), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Levels](https://levels.link/growth), [Shef](https://angel.co/company/shef-1/jobs/883288-head-of-marketplace-expansion)
 - **Design**: [Huddle](https://dribbble.com/jobs/49411-Sr-Product-Designer), [Pachama](https://jobs.lever.co/pachama/f4f49853-9d59-4dcc-9d0b-143ca63a53d2), [Office Hours](https://docs.google.com/document/d/1_aHEl08ahc6NjOhwmi9GQlNv8CvlOwf8hL-FyCrmAes/edit), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444), [Watershed](https://www.notion.so/Designer-Watershed-7cb7bf8bd750432399d36e83e4e32391)
 - **Engineering lead**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003), [Snackpass](https://jobs.lever.co/snackpass/00505223-bc85-4c28-8e4b-31217d05c2de)
 - **Frontend engineer**: [BodyBlock AI](https://www.notion.so/Senior-Frontend-Engineer-5e6b0934d24f449c96151cef7c5f468f), [Cascade](https://www.cascade.io/jobs/front-end-product-engineer), [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Runway](https://www.notion.so/A-Product-first-Frontend-Engineer-beae09e5ae034664a38cb26573e8d403), [Transform](https://transformdata.io/careers/)

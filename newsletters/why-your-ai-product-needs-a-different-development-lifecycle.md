@@ -4,7 +4,7 @@ subtitle: "Introducing the Continuous Calibration/Continuous Development (CC/CD)
 date: "2025-08-19"
 type: "newsletter"
 tags: ["ai", "design", "leadership", "newsletter", "engineering", "b2b"]
-word_count: 4517
+word_count: 4693
 ---
 
 *👋 Welcome to a **✨ free edition ✨** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny)***
@@ -19,7 +19,7 @@ For more from Aish and Kiriti, check out [their popular Maven course](https://bi
 
 *You can also listen to this post in convenient podcast form: [Spotify](https://open.spotify.com/show/0IIunA06qMtrcQLfypTooj) / [Apple](https://podcasts.apple.com/us/podcast/lennys-reads/id1810314693) / [YouTube](https://www.youtube.com/@lennysreads)*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0581856c-0cd1-438d-98f6-c31c86857b9f_1456x1190.png)
+![Image from Why your AI product needs a different development lifecycle](https://substack-post-media.s3.amazonaws.com/public/images/0581856c-0cd1-438d-98f6-c31c86857b9f_1456x1190.png)
 
 If you’re a product manager or builder shipping AI features or products, you’ve probably felt this:
 
@@ -80,7 +80,7 @@ The name is a reference to Continuous Integration/Continuous Deployment (CI/CD),
 
 # **The Continuous Calibration/Continuous Development framework**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5eaeeebe-b854-46ca-baa9-0bdc364f19cd_1456x997.png)
+![Image from Why your AI product needs a different development lifecycle](https://substack-post-media.s3.amazonaws.com/public/images/5eaeeebe-b854-46ca-baa9-0bdc364f19cd_1456x997.png)
 
 Just like in traditional software, AI products move through phases toward an end goal. But building AI requires you to account for two things we mentioned earlier: **non-determinism** and the **agency-control tradeoff**.
 
@@ -95,17 +95,17 @@ Then you deploy, not as a finish line but as a transition into the next phase. O
 
 With every cycle, the system earns a bit more agency. Over time, this loop turns into a flywheel, tightening feedback, building trust, and making the product stronger with each version.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6d1bb912-1bb5-4e9c-9787-68f3b47af2a8_1456x1566.png)
+![Image from Why your AI product needs a different development lifecycle](https://substack-post-media.s3.amazonaws.com/public/images/6d1bb912-1bb5-4e9c-9787-68f3b47af2a8_1456x1566.png)
 
 Let’s go deeper into each step of the CC/CD loop, what it looks like, why it matters, and how to do it well. The first three steps make up the **Continuous Development** side of the loop: scoping the capability, setting up the application, and designing evals.
 
 ### CD 1. Scope capability and curate data
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5af72369-b94f-468d-a743-6864afd82833_1456x547.png)
+![Image from Why your AI product needs a different development lifecycle](https://substack-post-media.s3.amazonaws.com/public/images/5af72369-b94f-468d-a743-6864afd82833_1456x547.png)
 
 Let’s say you have a big product idea and you’ve already done your research. It’s clear that AI is the right approach. In traditional software development, you’d typically plan for v1, v2, v3 of the new product based on feature depth or user needs. With AI systems, the versioning still applies, but the lens shifts.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/780d0364-a534-417a-bb8f-a3f811745809_1456x1085.png)
+![Image from Why your AI product needs a different development lifecycle](https://substack-post-media.s3.amazonaws.com/public/images/780d0364-a534-417a-bb8f-a3f811745809_1456x1085.png)
 
 Here, each version is defined by how much agency the system has and how much control you’re willing to give up. So instead of thinking in terms of feature sets, you scope capabilities. Start by identifying a set of features that are **high control** and **low agency** (version 1 in the image above). These should be small, testable, and easy to observe. From there, think about how those capabilities can evolve over time by gradually increasing agency, one version at a time. The goal is to break down a lofty end state into early behaviors that you can evaluate, iterate on, and build upward from.
 
@@ -143,11 +143,11 @@ You can pull this from past logs if available, or generate examples based on how
 
 We’ll continue using the customer support example to walk through the next steps in the CC/CD loop. Imagine you’re building toward a fully autonomous support system for a company. Below are the versions we’ll reference, along with their corresponding agency and control levels. We’ll refer to v1, v2, and v3 throughout the rest of the post.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0ed2ba7f-15a2-42f6-ab1c-4547a3417c8d_1456x842.png)
+![Image from Why your AI product needs a different development lifecycle](https://substack-post-media.s3.amazonaws.com/public/images/0ed2ba7f-15a2-42f6-ab1c-4547a3417c8d_1456x842.png)
 
 ### CD 2. Set up application
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e1327ae9-7773-42dc-a084-9f926587afb2_1456x457.png)
+![Image from Why your AI product needs a different development lifecycle](https://substack-post-media.s3.amazonaws.com/public/images/e1327ae9-7773-42dc-a084-9f926587afb2_1456x457.png)
 
 Most people skip step 1 and jump into the setup phase too early, getting lost in implementation choices and overthinking which components are needed. But if you’ve scoped your capability properly in step 1, looked at enough examples, and curated a solid **reference dataset**, setting up the application should be fairly straightforward. You already know what the system needs to do, have a sense of what users are likely to throw at it, and understand what a good response looks like. Now it’s just about wiring together the simplest version that gives you a useful signal.
 
@@ -157,7 +157,7 @@ One more important point: When setting up the application, make sure control can
 
 ### CD 3. Design evals
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/68fa43fa-7ace-4e53-812f-8dad7ce52008_1456x550.png)
+![Image from Why your AI product needs a different development lifecycle](https://substack-post-media.s3.amazonaws.com/public/images/68fa43fa-7ace-4e53-812f-8dad7ce52008_1456x550.png)
 
 This is the part that usually takes a bit of thought. Before shipping anything, you need to define how you’ll measure whether the system is doing what you expect and whether it’s ready for the next step. You do this using **evaluation metrics** (**evals**, for short).
 
@@ -169,7 +169,7 @@ They’re entirely application-specific and tied to the task you scoped in step 
 
 For example, in the routing v1 of the customer support system, a simple but strong eval would be **routing accuracy**—how often the system routes to the correct department. That alone can tell you if the model is learning the right distinctions and whether or not your setup is solid.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2ee0a765-98b6-4309-b992-0b8fb760e3e1_1456x938.png)
+![Image from Why your AI product needs a different development lifecycle](https://substack-post-media.s3.amazonaws.com/public/images/2ee0a765-98b6-4309-b992-0b8fb760e3e1_1456x938.png)
 
 In v2 of the customer support system, where you’re retrieving internal standard operating procedures (SOPs) or past resolutions to assist an agent, your evals shift to **retrieval quality**. Are the suggestions actually relevant to the ticket? Are they what a human agent would have looked at?
 
@@ -185,7 +185,7 @@ Once you’ve implemented your system and verified that it’s properly scoped a
 
 ### Transition: Deploy
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8bec194d-3eab-4395-bc5c-9ad489963738_1456x459.png)
+![Image from Why your AI product needs a different development lifecycle](https://substack-post-media.s3.amazonaws.com/public/images/8bec194d-3eab-4395-bc5c-9ad489963738_1456x459.png)
 
 Deployment is the fun part. But you’re not just vibe deploying (for lack of a better term 🙂) and hoping for the best. You’ve set up a pipeline that lets you learn and improve. You’re logging interactions, you’ve built in a way for humans to take back control, and you’ve put evaluation metrics in place to flag when something is off. Now’s your chance to see the system in the wild.
 
@@ -195,7 +195,7 @@ From here, you move into the **Continuous Calibration** phase. This is where rea
 
 ### CC 4. Run evals
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ca583531-567d-4f75-8c9d-af3bcb8832f7_1456x544.png)
+![Image from Why your AI product needs a different development lifecycle](https://substack-post-media.s3.amazonaws.com/public/images/ca583531-567d-4f75-8c9d-af3bcb8832f7_1456x544.png)
 
 You designed eval metrics in the CD loop. Now that you’ve deployed and have user behavior logs, it’s time to assess how well the system actually performed. Once you’ve collected a meaningful amount of **live interaction data**, you can start running your evaluation. You can run them on a subset of the data or across the full dataset, depending on cost and compute constraints.
 
@@ -205,13 +205,13 @@ If you need to evaluate on a subset, use the unique properties of your system to
 
 **Example evaluation for customer support system v1**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6d40db6a-4367-40d8-8537-6656e123891c_1456x972.png)
+![Image from Why your AI product needs a different development lifecycle](https://substack-post-media.s3.amazonaws.com/public/images/6d40db6a-4367-40d8-8537-6656e123891c_1456x972.png)
 
 Depending on your use case, choose the most representative sample of **live user interactions** to run your eval metrics on. And if your interaction data is small enough (2,000 to 3,000 logs), go ahead and run them on the full dataset.
 
 ### CC 5. Analyze behavior and spot error patterns
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/93a4f781-cda3-4f0a-b744-3ae7d2f49d79_1456x459.png)
+![Image from Why your AI product needs a different development lifecycle](https://substack-post-media.s3.amazonaws.com/public/images/93a4f781-cda3-4f0a-b744-3ae7d2f49d79_1456x459.png)
 
 When you look at your evals, maybe they look solid. Maybe they don’t. If you’ve done steps 1 through 3 of the Continuous Development phase well, your metrics are probably somewhere in the middle, which means there’s something to optimize.
 
@@ -226,13 +226,13 @@ Look at what the user said, what the system did, and what the outcome was. Depen
 
 Once you’ve manually reviewed enough examples, you’ll start to notice repeat error patterns. This is where you begin documenting them. A simple table format works well at this stage:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/32bbe46b-44f1-46fe-a452-a08a83e0663b_1456x914.png)
+![Image from Why your AI product needs a different development lifecycle](https://substack-post-media.s3.amazonaws.com/public/images/32bbe46b-44f1-46fe-a452-a08a83e0663b_1456x914.png)
 
 These patterns show you what needs to change in your system’s logic, prompts, or inputs. They also help you scope the next version more intentionally.
 
 ### CC 6. Apply fixes
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/fd16aa7b-05f6-4def-9ba6-d8d606c40f23_1456x550.png)
+![Image from Why your AI product needs a different development lifecycle](https://substack-post-media.s3.amazonaws.com/public/images/fd16aa7b-05f6-4def-9ba6-d8d606c40f23_1456x550.png)
 
 Once you have actionable error patterns, you can start outlining ways to fix them. This could be anything from a simple prompt tweak to switching to a better model, improving retrieval quality, or adding new components to break down the task. What you change depends entirely on what broke.
 
@@ -256,7 +256,7 @@ Here’s a potential table that breaks down the problem into multiple versions, 
 
 Use this as inspiration to think about how you could break down your own product to build and scale intentionally.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0c9d1a03-5988-4ec0-afd7-3bb181d29bcf_1457x1300.png)
+![Image from Why your AI product needs a different development lifecycle](https://substack-post-media.s3.amazonaws.com/public/images/0c9d1a03-5988-4ec0-afd7-3bb181d29bcf_1457x1300.png)
 
 If you shipped a fully autonomous support system (v3) right away, a lot could go wrong fast. Take one simple example: A refund request gets incorrectly tagged as a billing issue, the system pulls the wrong SOP and generates a plausible but incorrect resolution, and the user ends up confused and loses trust in the product.
 

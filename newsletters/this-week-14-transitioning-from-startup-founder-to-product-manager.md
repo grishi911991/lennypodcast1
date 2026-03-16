@@ -1,5 +1,6 @@
 ---
 title: "This Week #14: Transitioning from startup founder to product manager"
+subtitle: "Hello and welcome to another edition of my weekly newsletter 👋"
 date: "2020-02-18"
 type: "newsletter"
 tags: ["startups", "product-management", "leadership", "design", "newsletter", "career"]

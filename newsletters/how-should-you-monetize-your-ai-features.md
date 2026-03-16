@@ -4,7 +4,7 @@ subtitle: "What we can learn from the monetization strategies of leading tech co
 date: "2024-07-30"
 type: "newsletter"
 tags: ["ai", "pricing", "strategy", "design", "newsletter", "b2b"]
-word_count: 3430
+word_count: 3547
 ---
 
 > ## Q: What trends are you seeing in how incumbents are pricing AI features and products? Have you seen any innovation in how companies charge?
@@ -17,7 +17,7 @@ Palle Broe was part of the early team building Uber in San Francisco and the U.K
 
 *For more from Palle, make sure to subscribe to his newsletter, [Rule of Thumb](https://palle.substack.com/), where he provides tangible pricing advice to operators, and follow him on [LinkedIn](https://www.linkedin.com/in/pallebroe/).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cf23a101-2296-41c9-ac12-566a9cd564c7_8000x4000.png)
+![Image from How should you monetize your AI features?](https://substack-post-media.s3.amazonaws.com/public/images/cf23a101-2296-41c9-ac12-566a9cd564c7_8000x4000.png)
 
 AI features and products present brand-new pricing challenges for companies. I’ve spent the past decade working on monetization strategies for places like Uber and Templafy, as well as advising more than 20 tech companies on their approaches, and what I’m seeing around AI products is very different from older technologies. Unlike with traditional SaaS products, companies looking to integrate AI products and features need to consider the real, underlying costs of generative AI compute and the intense competitive pressure in the AI market now, while also focusing on adoption and new business models. To ensure long-term ROI, companies have always needed to think carefully about how and when to monetize, but AI requires even deeper analysis.
 
@@ -27,7 +27,7 @@ This left me wondering: ***How do tech companies monetize their new AI features 
 
 To answer, I investigated the pricing and bundling strategies of 44 leading tech incumbents. I focused on the “application layer”—companies that are building end-user products (e.g. Figma)—rather than base models (OpenAI’s LLM) or infrastructure (e.g. Azure). We reviewed public data forpricing models, value metrics, bundling, and free versions to identify current trends. Based on that data and my own experience in pricing, I’ve put together a framework for you to help make strategic decisions for your own AI products and features.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e7453e5f-4e24-4073-bbee-ea4a6e581992_647x432.png)![](https://substack-post-media.s3.amazonaws.com/public/images/974e9bab-f915-41be-8f3d-4654858733e4_976x625.png)
+![Image from How should you monetize your AI features?](https://substack-post-media.s3.amazonaws.com/public/images/e7453e5f-4e24-4073-bbee-ea4a6e581992_647x432.png)![Image from How should you monetize your AI features?](https://substack-post-media.s3.amazonaws.com/public/images/974e9bab-f915-41be-8f3d-4654858733e4_976x625.png)
 
 ## 1. Direct and indirect monetization strategies
 
@@ -35,7 +35,7 @@ Broadly speaking, there are two methods that companies can use to monetize AI fe
 
 Below is an overview of the five high-level monetization strategies we are seeing right now for tech companies launching AI features and products.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0529a242-9c1d-4214-8014-9d3ab5c28a54_1335x1221.png)
+![Image from How should you monetize your AI features?](https://substack-post-media.s3.amazonaws.com/public/images/0529a242-9c1d-4214-8014-9d3ab5c28a54_1335x1221.png)
 
 #### **What companies are doing now**
 
@@ -45,7 +45,7 @@ The second most common approach is a direct strategy: offering AI features as an
 
 Additionally, some companies (18% of those reviewed), particularly those with large language models (LLMs), have developed standalone AI products available for separate purchase, independent of any existing subscriptions.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2fd9ceeb-9d5c-45ea-9da3-6fd1ae8fbaf5_1333x853.png)
+![Image from How should you monetize your AI features?](https://substack-post-media.s3.amazonaws.com/public/images/2fd9ceeb-9d5c-45ea-9da3-6fd1ae8fbaf5_1333x853.png)
 
 #### **How you can choose between direct and indirect monetization**
 
@@ -64,7 +64,7 @@ In reality, very few companies get to choose their monetization strategy in isol
 
 Next, let’s dig deeper into the three core strategies for direct monetization (add-on, standalone, and included in plan with a price increase) and break down which path might be the best for your company. Typically, the factors to consider are the value your AI feature delivers for the user and your business, the best bundling approach, and the optimal distribution of the AI features across different package tiers.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f27b68ea-5634-4f52-b1ba-3474f4ff0d24_1334x809.png)
+![Image from How should you monetize your AI features?](https://substack-post-media.s3.amazonaws.com/public/images/f27b68ea-5634-4f52-b1ba-3474f4ff0d24_1334x809.png)
 
 ### Step 1: Defining the role AI will play in your product portfolio
 
@@ -75,11 +75,11 @@ Consider the following questions:
 
 Once you’ve gotten answers to the above, you can place the feature on the map below to identify the best path for bundling your AI feature. As an example, if your AI feature is one that is widely used by users (more than 70%) and adds a lot of value to their work, it’s a “leader” feature in your bundle and could likely result in a price increase. On the other hand, if your AI feature is used by relatively few users in a company (say, 20%) but those users love the feature, it should be an “add-on” to your bundle:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b454c085-bcee-4291-bb16-3fac5898d3ab_1600x869.jpeg)
+![Image from How should you monetize your AI features?](https://substack-post-media.s3.amazonaws.com/public/images/b454c085-bcee-4291-bb16-3fac5898d3ab_1600x869.jpeg)
 
 ### Step 2: Evaluate the three direct strategy options
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e531cf4e-3835-4803-8789-0b008fb9a2e7_622x399.png)
+![Image from How should you monetize your AI features?](https://substack-post-media.s3.amazonaws.com/public/images/e531cf4e-3835-4803-8789-0b008fb9a2e7_622x399.png)
 
 #### Option 1: Standalone product
 
@@ -89,7 +89,7 @@ The great advantage of a standalone AI product is the flexibility to set the opt
 
 So far, the only standalone offerings on the market have been products like ChatGPT and Gemini, which are built on top of proprietary LLMs. GitHub Copilot is one of the only examples of a tech incumbent not in the LLM space that is offering AI features as a standalone product.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/832f8b97-c0e2-4882-972e-bbf8a250bbd6_1017x571.png)
+![Image from How should you monetize your AI features?](https://substack-post-media.s3.amazonaws.com/public/images/832f8b97-c0e2-4882-972e-bbf8a250bbd6_1017x571.png)
 
 **Offering a standalone product is best when:** The AI product is solving a different problem than what your existing product is solving. There is little to no overlap between your new product and your existing solutions. In those cases you want to be able to segment the product toward a new buyer, industry, and ideal customer profile.
 
@@ -99,7 +99,7 @@ The add-on strategy is similar to the standalone strategy in that it also necess
 
 Companies such as Notion, Microsoft, and Airtable have implemented this approach by creating AI products as add-ons. Notion, for example, charges $10 to enable their Notion AI feature.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e8057c12-5847-4474-9acb-291defafa326_1418x421.png)
+![Image from How should you monetize your AI features?](https://substack-post-media.s3.amazonaws.com/public/images/e8057c12-5847-4474-9acb-291defafa326_1418x421.png)
 
 **The add-on approach is best when:**
 
@@ -112,7 +112,7 @@ Of the companies I looked at, 59% opted to incorporate new AI features into thei
 
 Examples of companies that have integrated AI features into existing packages with a price increase in the shape of usage-based pricing include Canva, Box, and Grammarly.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f7f0e371-ffe4-41bd-8705-0a1ac3871662_842x598.png)
+![Image from How should you monetize your AI features?](https://substack-post-media.s3.amazonaws.com/public/images/f7f0e371-ffe4-41bd-8705-0a1ac3871662_842x598.png)
 
 **This approach is best when:**
 
@@ -126,7 +126,7 @@ If you choose to incorporate AI features into existing packages, it is crucial t
 
 Canva is a great example of this:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/55607512-6486-4031-9624-77d198616af8_710x626.png)
+![Image from How should you monetize your AI features?](https://substack-post-media.s3.amazonaws.com/public/images/55607512-6486-4031-9624-77d198616af8_710x626.png)
 
 This approach helps create an upsell path and saves costs on entry-level subscriptions.
 
@@ -140,7 +140,7 @@ The pricing for AI add-ons varies significantly, ranging from 25% of the base pa
 
 The price point for AI seems to be somewhat correlated with the value the feature or product provides to the user. A key takeaway from our analysis is that features should be priced accordingly to capture their worth. For example, Microsoft Copilot for Microsoft 365 charges the highest per-user price, at $30, exceeding the subscription cost for Microsoft 365. Similarly, GitHub Copilot charges $19 per user, which is more than 4.75 times the cost of their standard SaaS subscription. Those prices are high, but reports indicate that Microsoft Copilot increases productivity by up to 70% and coders reported that they complete tasks 55% faster with GitHub Copilot. These examples illustrate the importance of aligning your pricing strategy with the perceived value of your AI features.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c1e2103a-69ac-47a8-b1e1-44c35867f56f_1000x1450.jpeg)
+![Image from How should you monetize your AI features?](https://substack-post-media.s3.amazonaws.com/public/images/c1e2103a-69ac-47a8-b1e1-44c35867f56f_1000x1450.jpeg)
 
 #### **How to pick the right price point and structure**
 

@@ -1,20 +1,21 @@
 ---
 title: "Startup PM vs. big company PM"
+subtitle: "> ## Q: I’m transitioning from being the first (and only) Product Manager at a small company to being a PM at a big company"
 date: "2020-11-10"
 type: "newsletter"
 tags: ["leadership", "product-management", "design", "growth", "engineering", "strategy"]
-word_count: 1508
+word_count: 1516
 ---
 
 > ## **Q: I’m transitioning from being the first (and only) Product Manager at a small company to being a PM at a big company. How different will the job be?**
 
 I joined Airbnb as one of the first few product managers, and by the time I left there were nearly 200 PMs. Life during those two periods was very different, and it’s even more different if you go from being the *only* PM at a small company to being one of a thousand PMs at a large company. Here’s what to expect:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/25671706-2e0a-4396-a776-a8df43ef7a3c_2360x1668.png)
+![Image from Startup PM vs. big company PM](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/25671706-2e0a-4396-a776-a8df43ef7a3c_2360x1668.png)
 
 #### To help you in this transition, I’d suggest doubling-down on these three PM skills:
 
-1. **Communication**: Everything you do as a product manager is done through writing, speaking, and meetings. As [Boz](https://twitter.com/boztank) puts it, “[communication](http://boz.com/articles/communication-is-the-job.html)*[is](http://boz.com/articles/communication-is-the-job.html)*[the job](http://boz.com/articles/communication-is-the-job.html).” It’s very difficult to over-communicate, and you can never be too good at it. Particularly at a big company where you’ll be working with many more (and different types of) people. Recommendations for developing your communication skill, particularly writing:
+1. **Communication**: Everything you do as a product manager is done through writing, speaking, and meetings. As [Boz](https://twitter.com/boztank) puts it, “[communication](https://boz.com/articles/communication-is-the-job.html)*[is](https://boz.com/articles/communication-is-the-job.html)*[the job](https://boz.com/articles/communication-is-the-job.html).” It’s very difficult to over-communicate, and you can never be too good at it. Particularly at a big company where you’ll be working with many more (and different types of) people. Recommendations for developing your communication skill, particularly writing:
 
 1. **Emails**: Force yourself to look at every email at least once before you send it. There’s always something you can cut or clarify. [Here’s an email strategy](https://hbr.org/2016/11/how-to-write-email-with-military-precision) I love courtesy of the military.
    2. **Docs**: Always ask for feedback from at least one person before sharing a doc widely. Focus on clean and consistent formatting. Close out comments before sharing with execs. Make it easy to scan. Keep pushing yourself to learn to write better.
@@ -28,7 +29,7 @@ I joined Airbnb as one of the first few product managers, and by the time I left
    3. Read [10 Traits of Great PMs](https://medium.com/@noah_weiss/10-traits-of-great-pms-a7776cd3d9cd) by [Noah Weiss](https://medium.com/@noah_weiss)
    4. Read [What distinguishes the Top 1% of product managers from the Top 10%?](https://www.quora.com/What-distinguishes-the-Top-1-of-product-managers-from-the-Top-10/answer/Ian-McAllister?srid=3wR&st=ns) by [Ian McAllister](https://medium.com/@ianmcall)
    5. Read [The Job of Leadership](https://medium.com/@ev/the-job-of-leadership-757e4bc3e539) by [Ev Williams](https://medium.com/@ev)
-   6. Read [The Most Underrated Product Management Skill: Influence Without Authority](http://www.sachinrekhi.com/the-most-underrated-product-management-skill-influence-without-authority) by [Sachin Rekhi](https://medium.com/@sachinrekhi)
+   6. Read [The Most Underrated Product Management Skill: Influence Without Authority](https://www.sachinrekhi.com/the-most-underrated-product-management-skill-influence-without-authority) by [Sachin Rekhi](https://medium.com/@sachinrekhi)
    7. Read [What Makes a Great Product Manager](https://hackernoon.com/what-makes-a-great-product-manager-3c1d03b90356) by [Lawrence Ripsher](https://medium.com/@ripsher)
    8. Read [Product Management skills NO ONE talks about](https://hackernoon.com/product-management-skills-no-one-talks-about-5d50debfb815) by [Taruna Manchanda](https://medium.com/@Taruna2309)
 3. **Data**: Teams generally look to the PM to help them reach decisions. You’ll be making dozens of decisions daily on behalf of the team. Your best friend in making decisions at large companies is a clear set of [principles](https://medium.com/the-mission/this-principle-from-amazon-s-team-will-change-your-life-e8e02220007b) and hard data. The fewer opinions you have to rely on, and the more facts you can lean on, the easier your life will be. Recommendations for developing your data skill:
@@ -39,7 +40,7 @@ I joined Airbnb as one of the first few product managers, and by the time I left
    4. Read about [Type-1 and Type-2 decisions](https://www.inc.com/jeff-haden/amazon-founder-jeff-bezos-this-is-how-successful-people-make-such-smart-decisions.html)
    5. Read [The Agony and Ecstasy of Building with Data](https://medium.com/the-year-of-the-looking-glass/the-agony-and-ecstasy-of-building-with-data-56215764d67c) by [Julie Zhuo](https://medium.com/@joulee)
    6. Read [Making Good Decisions as a Product Manager](https://blackboxofpm.com/making-good-decisions-as-a-product-manager-c66ddacc9e2b) by [Brandon Chu](https://medium.com/@brandonmchu)
-   7. Read [The Art of Decision Making as a Product Manager](http://www.sachinrekhi.com/the-art-of-decision-making-as-a-product-manager) by [Sachin Rekhi](https://medium.com/@sachinrekhi)
+   7. Read [The Art of Decision Making as a Product Manager](https://www.sachinrekhi.com/the-art-of-decision-making-as-a-product-manager) by [Sachin Rekhi](https://medium.com/@sachinrekhi)
    8. Read [Your Job is Not to Make Every Possible Customer Happy](https://thinkgrowth.org/your-job-is-not-to-make-every-possible-customer-happy-f59a59595af) by [Steve Blank](https://medium.com/@sgblank)
    9. Read [Product strategy means saying no](https://www.intercom.com/blog/product-strategy-means-saying-no/) by [Des Traynor](https://medium.com/@destraynor)
 
@@ -60,7 +61,7 @@ Good luck with this new role, and see you next week!
 ## **🔥 Job opportunities**
 
 1. **Product**: [Aavia](https://aavia.io/pages/aavia-head-of-product-career), [ClassDojo](https://boards.greenhouse.io/classdojo/jobs/2075731), [Descript](https://jobs.lever.co/descript-2/08f9b563-c3e6-49a4-be07-82fafc1868af), [KUDO](https://angel.co/company/kudo-meeting/jobs/913705-product-manager), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Roofr](https://jobs.lever.co/Roofr/43f39100-5686-45ff-9cef-b04849e24f13)
-2. **Growth**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4188468003), [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](http://levels.link/growth), [Reclaim](https://reclaim.ai/job-growth/)
+2. **Growth**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4188468003), [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](https://levels.link/growth), [Reclaim](https://reclaim.ai/job-growth/)
 3. **Design**: [Ashby](https://jobs.ashbyhq.com/ashby/145ff46b-1441-4773-bcd3-c8c90baa598a), [Cascade](https://www.cascade.io/jobs/analytical-product-designer), [Office Hours](https://docs.google.com/document/d/1_aHEl08ahc6NjOhwmi9GQlNv8CvlOwf8hL-FyCrmAes/edit), [Reclaim](https://reclaim.ai/job-designer/), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444), [Watershed](https://www.notion.so/Designer-Watershed-7cb7bf8bd750432399d36e83e4e32391)
 4. **Engineering manager**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003)
 5. **Frontend engineer**: [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Practice](https://www.notion.so/Front-end-Developer-929e1933b9b4432a851043adbb7bff04)
@@ -70,7 +71,7 @@ Good luck with this new role, and see you next week!
 
 ## **🧠 Inspiration for the week ahead**
 
-1. **Watch**: Maverick — A look into how this book took [Noah Kagan](http://okdork.com/youtube)’s (from our very own community!) business from $4m to $30m in revenue
+1. **Watch**: Maverick — A look into how this book took [Noah Kagan](https://okdork.com/youtube)’s (from our very own community!) business from $4m to $30m in revenue
 
 [Watch on YouTube](https://www.youtube.com/watch?v=FyduMeorcKI)
 

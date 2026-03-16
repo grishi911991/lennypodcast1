@@ -1,9 +1,10 @@
 ---
 title: "Using your working time well - Issue 22"
+subtitle: "🔐 This is a free preview of a subscriber-only post 🔐"
 date: "2020-04-21"
 type: "newsletter"
 tags: ["newsletter"]
-word_count: 637
+word_count: 646
 ---
 
 🔐 *This is a free preview of a subscriber-only post* 🔐
@@ -16,7 +17,7 @@ This is a peek at what paid subscribers got this week. You are currently on the 
 >
 > ー Seneca
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1e2f8228-7f99-479b-bd34-63a8975444b5_500x281.gif)](https://substackcdn.com/image/fetch/$s_!-rRJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F1e2f8228-7f99-479b-bd34-63a8975444b5_500x281.gif)
+[![Image from Using your working time well - Issue 22](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1e2f8228-7f99-479b-bd34-63a8975444b5_500x281.gif)](https://substackcdn.com/image/fetch/$s_!-rRJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F1e2f8228-7f99-479b-bd34-63a8975444b5_500x281.gif)
 
 Using your work time most productively is a never-ending struggle. PMs are particularly prone because they rarely have clear deadlines or well thought out Gantt charts, but this hits all professionals.
 

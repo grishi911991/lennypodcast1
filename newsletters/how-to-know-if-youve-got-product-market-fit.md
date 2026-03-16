@@ -4,7 +4,7 @@ subtitle: "Insights from Marc Andreessen, Elad Gil, Steve Blank, Andy Rachleff, 
 date: "2020-01-28"
 type: "newsletter"
 tags: ["strategy", "startups", "growth", "design", "b2b", "leadership"]
-word_count: 1813
+word_count: 1833
 ---
 
 > #### **“The only thing that matters is getting to product-market fit.”** —Marc Andreessen
@@ -39,7 +39,7 @@ Lenny's Newsletter is a reader-supported publication. To receive new posts and s
 >
 > — [Brian Balfour](https://brianbalfour.com/essays/product-market-fit)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bcbaf204-650d-484c-9abd-3c61f457c58e_500x333.png)
+![Image from How to know if you've got product-market fit](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bcbaf204-650d-484c-9abd-3c61f457c58e_500x333.png)
 > “Do a cohort analysis. Look at a group of people that tried your product in a period of time (e.g. during one month). Then look at how many of those people continue to use your product later (e.g. 12 months later). You will have a fairly deep drop-off on the first month, that’s OK. What you want to know is, does it flatten somewhere? If it flattens, that means **there is a group of customers that are finding value in your product, which means you have PMF**, at least for those customers. The ability to acquire users at less than the amount of money you make from that curve represents your true product/market fit.
 >
 > — [Casey Winters](https://www.youtube.com/watch?v=bpnYFG1-rdk)
@@ -50,7 +50,7 @@ Lenny's Newsletter is a reader-supported publication. To receive new posts and s
 >
 > — [Jeff Chang](https://www.growthengblog.com/blog/the-best-metric-for-determining-quantitative-product-market-fit)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/00a24db0-49dd-4944-8dcf-0aa4493f8428_1000x565.png)
+![Image from How to know if you've got product-market fit](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/00a24db0-49dd-4944-8dcf-0aa4493f8428_1000x565.png)
 
 ### **2. Surveys: Users say they’d be very disappointed if your product went away**
 

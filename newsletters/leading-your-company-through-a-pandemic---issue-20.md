@@ -1,9 +1,10 @@
 ---
 title: "Leading your company through a pandemic - Issue 20"
+subtitle: "Send me your questions (just reply to this email or DM me) and in return, I’ll humbly offer some real-talk advice"
 date: "2020-03-31"
 type: "newsletter"
 tags: ["design", "growth", "strategy", "go-to-market", "b2c", "leadership"]
-word_count: 3285
+word_count: 3335
 ---
 
 Hello and welcome to another edition of my weekly newsletter! My name is [Lenny](https://twitter.com/lennysan), and each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions (just reply to this email or [DM me](https://twitter.com/lennysan)) and in return, I’ll humbly offer some real-talk advice**. 🤝**
@@ -40,7 +41,7 @@ So step one is to figure out where you stand.
 
 This will mostly depend on which sector your business is in. It should be pretty easy to tell.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/30a96491-4daa-4c62-b08e-9ca3c911ebb1_2768x1526.png)](https://www.slideshare.net/McK_CMSOForum/mckinsey-survey-us-consumer-sentiment-during-the-coronavirus-crisis-230935775)
+[![Image from Leading your company through a pandemic - Issue 20](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/30a96491-4daa-4c62-b08e-9ca3c911ebb1_2768x1526.png)](https://www.slideshare.net/McK_CMSOForum/mckinsey-survey-us-consumer-sentiment-during-the-coronavirus-crisis-230935775)
 
 [Kevin Barry](https://www.linkedin.com/in/kevin-lord-barry-91a85b18/) (founder of [Right Percent](https://www.rightpercent.com/)) [shares](https://twitter.com/kevinwlordbarry/status/1243323711761059840) some stats about how many of his (B2B SaaS) clients fall into each bucket, and what he’s recommending for each (more on this later):
 
@@ -66,7 +67,7 @@ Similarly, [David Rhodes and Daniel Stelter at HBR](https://hbr.org/2009/02/seiz
 
 And finally, [Sequoia offers a handy matrix to think through your scenarios](https://medium.com/sequoia-capital/the-matrix-for-covid-19-c25bd5195f46):
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/45161af5-8e0a-4256-b366-c01c70037ba9_960x540.png)](https://substackcdn.com/image/fetch/$s_!W7ug!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F45161af5-8e0a-4256-b366-c01c70037ba9_960x540.png)
+[![Image from Leading your company through a pandemic - Issue 20](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/45161af5-8e0a-4256-b366-c01c70037ba9_960x540.png)](https://substackcdn.com/image/fetch/$s_!W7ug!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F45161af5-8e0a-4256-b366-c01c70037ba9_960x540.png)
 
 ### **3. Create an incident response team**
 
@@ -144,7 +145,7 @@ The folks at [Social Fulcrum put together amazing data](https://socialfulcrum.co
 >   - **Messaging** — Focus on safety and convenience, “rapid delivery”, “ships from US”
 >   - **Promos** - Keep it simple, like “20% off sitewide”
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1a5dfdee-9284-4749-bf8d-e2fdb204ef0b_756x468.png)](https://substackcdn.com/image/fetch/$s_!9yrc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F1a5dfdee-9284-4749-bf8d-e2fdb204ef0b_756x468.png)
+[![Image from Leading your company through a pandemic - Issue 20](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1a5dfdee-9284-4749-bf8d-e2fdb204ef0b_756x468.png)](https://substackcdn.com/image/fetch/$s_!9yrc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F1a5dfdee-9284-4749-bf8d-e2fdb204ef0b_756x468.png)
 
 Similarly, the folks at [Primer are seeing](https://medium.com/@goprimer/how-to-strengthen-facebook-advertising-amid-the-coronavirus-4d454e40ce77) CPM costs go down as well:
 
@@ -195,7 +196,7 @@ To close, one additional snippet from [Dan’s invaluable post](https://danhock.
 
 > **The recovery will not be evenly distributed**
 >
-> [![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2f8fab84-7d92-43af-9064-8c2bd39138e3_1600x912.png)](https://substackcdn.com/image/fetch/$s_!twFc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F2f8fab84-7d92-43af-9064-8c2bd39138e3_1600x912.png)
+> [![Image from Leading your company through a pandemic - Issue 20](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2f8fab84-7d92-43af-9064-8c2bd39138e3_1600x912.png)](https://substackcdn.com/image/fetch/$s_!twFc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F2f8fab84-7d92-43af-9064-8c2bd39138e3_1600x912.png)
 >
 > The reality is that different industries and companies are going to see different shapes of recovery. There are two questions to ask yourself to help understand which case you will see.
 >
@@ -230,7 +231,7 @@ If you have any other advice to share or learnings you’ve found useful, please
 
 [michellerial](https://instagram.com/michellerial)
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/__ss-rehost__IG-B-Nc_4BH_IF.jpg)](https://instagram.com/p/B-Nc_4BH_IF)
+[![Image from Leading your company through a pandemic - Issue 20](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/__ss-rehost__IG-B-Nc_4BH_IF.jpg)](https://instagram.com/p/B-Nc_4BH_IF)
 
 Thank you for ⓢⓣⓐⓨⓘⓝⓖ ⓗⓞⓜⓔ💌
 

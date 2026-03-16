@@ -1,9 +1,10 @@
 ---
 title: "This Week #15: When should a SaaS startup raise money 💰"
+subtitle: "Hello and welcome to another edition of my weekly newsletter 👋"
 date: "2020-02-25"
 type: "newsletter"
 tags: ["strategy", "growth", "design", "startups", "leadership", "newsletter"]
-word_count: 883
+word_count: 895
 ---
 
 Hello and welcome to another edition of my weekly newsletter 👋
@@ -26,7 +27,7 @@ Every successful business goes through roughly three stages:
 2. Growth <— Best to raise money here
 3. Maturity
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/95c88ce9-6bea-46fe-a102-790030f43cad_625x460.png)](https://substackcdn.com/image/fetch/$s_!FR8i!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F95c88ce9-6bea-46fe-a102-790030f43cad_625x460.png)
+[![Image from This Week #15: When should a SaaS startup raise money 💰](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/95c88ce9-6bea-46fe-a102-790030f43cad_625x460.png)](https://substackcdn.com/image/fetch/$s_!FR8i!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F95c88ce9-6bea-46fe-a102-790030f43cad_625x460.png)
 
 ###### ***[Source: Morgan Brown](https://growthmarketingconf.com/tag/growth/)***
 

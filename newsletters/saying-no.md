@@ -4,7 +4,7 @@ subtitle: "A three-step framework for saying no effectively"
 date: "2021-09-28"
 type: "newsletter"
 tags: ["leadership", "design", "strategy", "newsletter", "organization", "go-to-market"]
-word_count: 2965
+word_count: 2993
 ---
 
 > ## Q: I find myself often having to say no to my manager. What’s an effective technique for saying no while maintaining their trust and not making them see you as the “no” person?
@@ -49,7 +49,7 @@ Below, I’ll unpack each of these steps, but to give you a glimpse of where we�
 
 Let’s dive in.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/020d3622-4a7f-4516-b547-721395df6380_2048x1024.png)
+![Image from Saying no](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/020d3622-4a7f-4516-b547-721395df6380_2048x1024.png)
 
 ### Step 1: Listen, ask questions
 
@@ -116,7 +116,7 @@ The final step is to get back to your manager with your answer. Depending on how
 
 #### Path 1: “Yes, but here’s what’ll need to change. Should we move forward?”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/56bd5168-a29b-4d3b-8404-5782a306de62_2048x770.png)
+![Image from Saying no](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/56bd5168-a29b-4d3b-8404-5782a306de62_2048x770.png)
 
 Go this route if (1) you actually believe this idea should happen immediately or (2) more to our point, you don’t actually love the idea and instead want to communicate how painful it’ll be to make it happen:
 
@@ -130,7 +130,7 @@ Lay out the rough plan for how you’d go about changing course and jumping on t
 
 #### Path 2: “Yes, but not right now because we should stay focused on X because of XYZ. Do you agree?”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/db44c7af-edce-433e-996f-e69ba4ad7359_2048x770.png)
+![Image from Saying no](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/db44c7af-edce-433e-996f-e69ba4ad7359_2048x770.png)
 
 Go this route if you like the idea but don’t believe it’s worth disrupting the work that’s in-flight. In my experience, a majority of ideas will fall into this bucket.
 
@@ -150,7 +150,7 @@ Again, the goal is to avoid disrupting existing impactful work, even if the idea
 
 #### Path 3: “No, but how about we do XYZ instead, which achieves a similar outcome?”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/63249c07-1497-4e85-9bfe-300f84d7d5e9_2048x770.png)
+![Image from Saying no](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/63249c07-1497-4e85-9bfe-300f84d7d5e9_2048x770.png)
 
 You know how, as PMs, we learn to listen to customers to understand their problems but not necessarily rely on their proposed solutions? It works the same way with colleagues. Your manager may have identified a big opportunity but may not have nailed the optimal way to tackle it.
 
@@ -160,7 +160,7 @@ While marinating on the idea in step 2 of our process, look for a simpler, or ev
 
 #### Path 4: “No, but there’s something there. Let’s explore it further. Here’s what I suggest as a next step…”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a8c8d3cb-4509-4f33-ac9b-ac48624bf95f_2048x770.png)
+![Image from Saying no](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a8c8d3cb-4509-4f33-ac9b-ac48624bf95f_2048x770.png)
 
 Use this path sparingly, because it’s the easy way out. Many ideas will be interesting and worth exploring, but you have limited time to explore every interesting idea.
 
@@ -182,7 +182,7 @@ At the end of your exploration, you’ll end up down one of the other four paths
 
 #### Path 5: “No, because it’s a bad idea for reasons XYZ. Do you agree?”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a065c439-cd81-48fc-96cd-0cde3fd42573_2048x770.png)
+![Image from Saying no](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a065c439-cd81-48fc-96cd-0cde3fd42573_2048x770.png)
 
 Finally, there are ideas that are just plain bad. They should never be done, and it’s your job to cut them off quickly. Some of the reasons an idea could be bad:
 
@@ -210,7 +210,7 @@ In this process, you may even convince yourself it’s a great idea. Or you may 
 
 Managers come in all shapes and sizes, some more rational and open to feedback than others. Sometimes you’ll succeed, sometimes you won’t. That’s normal. The more you do this, the better you’ll get. And eventually you’ll be the person on the other side, sharing your many brilliant ideas with your direct reports, hoping you don’t hear this:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4d855f11-95f5-49f1-a899-73f52ef4f21d_480x400.gif)
+![Image from Saying no](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4d855f11-95f5-49f1-a899-73f52ef4f21d_480x400.gif)
 
 Good luck! If you come across any other great advice, I’d love to hear it in the comments 👇
 

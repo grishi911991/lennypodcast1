@@ -4,7 +4,7 @@ subtitle: "Issue 68"
 date: "2021-03-09"
 type: "newsletter"
 tags: ["design", "engineering", "analytics", "career", "leadership", "newsletter"]
-word_count: 1159
+word_count: 1250
 ---
 
 > ## Q: What software do startups find most essential? What should I check out as I’m building my company?
@@ -34,7 +34,7 @@ As you read through the results below, focus on two things: what’s today’s g
 - **A typical stack**: Segment + GA/Amplitude/Mixpanel + BigQuery/Snowflake + dbt + Fivetran
 - **Surprises**: Google having four products on this list
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5a7078f7-f22a-45ed-bd0c-bc431be3f2ea_2088x1514.png)
+![Image from What's in your software stack — Product, Design, Analytics, DS, Research, and](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5a7078f7-f22a-45ed-bd0c-bc431be3f2ea_2088x1514.png)
 
 ## [What’s in your product management stack?](https://twitter.com/lennysan/status/1334535368457166853)
 
@@ -43,7 +43,7 @@ As you read through the results below, focus on two things: what’s today’s g
 - **A typical stack**: Slack/Teams + Jira/Trello/Productboard/Asana + Notion/GDocs + Google Sheets + Figma
 - **Surprises**: Slack being the most mentioned, Miro/Notion/Confluence placing so high, Google having seven products in the list, and Microsoft five
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/019aca5c-990c-4add-8054-f8db33119dcb_1200x2234.png)
+![Image from What's in your software stack — Product, Design, Analytics, DS, Research, and](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/019aca5c-990c-4add-8054-f8db33119dcb_1200x2234.png)
 
 ## [What’s in your design stack?](https://twitter.com/lennysan/status/1333573527497297920)
 
@@ -52,7 +52,7 @@ As you read through the results below, focus on two things: what’s today’s g
 - **Typical stack:** Figma/Sketch/Adobe XD + Notion + Whimsical/Miro
 - **Surprises:** How far ahead Figma is at this point, that Whimsical got more mentions than Miro, that Webflow had so many mentions, and that Notion continues to come up in these stacks
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2cf3c385-8401-4343-9ad8-89e3e73ee4eb_2246x1320.png)
+![Image from What's in your software stack — Product, Design, Analytics, DS, Research, and](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2cf3c385-8401-4343-9ad8-89e3e73ee4eb_2246x1320.png)
 
 ## [What’s in your user research stack?](https://twitter.com/lennysan/status/1368599844466552837)
 
@@ -61,7 +61,7 @@ As you read through the results below, focus on two things: what’s today’s g
 - **Typical stack:** Zoom + Calendly + Airtable + Typeform/SurveyMonkey/Qualtrics + Notion + Dovetail/EnjoyHQ + GA/Fullstory/Hotjar + Lookback/UserTesting
 - **Surprises:** How often Miro/Airtable/Notion were mentioned, that Zoom and Calendly were the top two (but it makes sense when you consider the logistical element of doing user research), and the sheer number of tools available
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d393a88c-fed4-4bc4-853b-ebf8fbd9ab44_1288x1484.png)
+![Image from What's in your software stack — Product, Design, Analytics, DS, Research, and](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d393a88c-fed4-4bc4-853b-ebf8fbd9ab44_1288x1484.png)
 
 ## [What’s in your data science stack?](https://twitter.com/lennysan/status/1337444672600297472)
 
@@ -69,21 +69,21 @@ As you read through the results below, focus on two things: what’s today’s g
 - **Up-and-comers**: *None as far as I can tell*
 - **Typical stack and Surprises:** *I’m not familiar enough with this stack, judge for yourself!*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b8b2f832-c504-4cf3-a3df-65c9b2bf678e_1730x1466.png)
+![Image from What's in your software stack — Product, Design, Analytics, DS, Research, and](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b8b2f832-c504-4cf3-a3df-65c9b2bf678e_1730x1466.png)
 
 ## [What software did you buy or set-up in your first couple of months of starting a company?](https://twitter.com/lennysan/status/1334163067622416384)
 
 - **Most common**: Slack, G-Suite, GitHub, Notion, Figma, Zapier, Quickbooks
 - **Surprises**: Slack being so far ahead as number one, Zapier coming up so often, and how often Webflow, Calendly, Airtable, Heroku, and Canva came up
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b42f6c95-408c-47b7-b4aa-48452db8d388_1136x1420.png)
+![Image from What's in your software stack — Product, Design, Analytics, DS, Research, and](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b42f6c95-408c-47b7-b4aa-48452db8d388_1136x1420.png)
 
 ## [What software do you spend the most money on each month?](https://twitter.com/lennysan/status/1334951860193648648?s=21)
 
 - **Most common**: Intercom, AWS, G-Suite, Slack, Zapier
 - **Surprises**: Intercom being so far ahead, and Zapier and Heroku seeing so many mentions
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7f016a5a-32f6-4623-80ea-a8d006dea24b_1200x1792.png)
+![Image from What's in your software stack — Product, Design, Analytics, DS, Research, and](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7f016a5a-32f6-4623-80ea-a8d006dea24b_1200x1792.png)
 
 Any other takeaways, thoughts, or questions? Leave a comment!
 

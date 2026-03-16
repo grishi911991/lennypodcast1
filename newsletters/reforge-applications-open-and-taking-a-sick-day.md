@@ -1,9 +1,10 @@
 ---
 title: "Reforge applications open (and taking a sick day)"
+subtitle: "So I’m going to take a sick day (my first) and instead focus on resting and making next week’s post that much better"
 date: "2022-02-22"
 type: "newsletter"
 tags: ["leadership", "product-management", "strategy", "growth", "design", "engineering"]
-word_count: 995
+word_count: 1005
 ---
 
 Hey there,
@@ -41,7 +42,7 @@ For one flat yearly fee, you get to participate in any three courses each year, 
 
 1. **Laugh:** [What are we searching for?](https://searchingthe.world/) by Michelle Rial and Raph Lee in collaboration with Google Trends
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/10f8a557-9c33-4676-9f98-72b8f91923dc_1080x576.png)
+![Image from Reforge applications open (and taking a sick day)](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/10f8a557-9c33-4676-9f98-72b8f91923dc_1080x576.png)
 
 2. **Watch:** [Derek DelGaudio’s](https://www.hulu.com/movie/derek-delgaudios-in-of-itself-19b9d405-40b2-483e-8e1f-e25fe10c7299) *[In & Of Itself](https://www.hulu.com/movie/derek-delgaudios-in-of-itself-19b9d405-40b2-483e-8e1f-e25fe10c7299)* on Hulu
 3. **Watch:** [Be so good they can’t ignore you](https://youtu.be/teAvv6jnuXY) by Steve Martin

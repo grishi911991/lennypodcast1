@@ -1,5 +1,6 @@
 ---
 title: "Breaking into growth"
+subtitle: "## ✨ Announcement: Applications for my PM course now open ✨"
 date: "2021-11-02"
 type: "newsletter"
 tags: ["growth", "design", "newsletter", "leadership", "analytics", "product-management"]

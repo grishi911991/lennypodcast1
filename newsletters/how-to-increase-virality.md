@@ -1,9 +1,10 @@
 ---
 title: "How to increase virality"
+subtitle: "> # Q: Is it possible to increase the virality of my product?"
 date: "2021-02-02"
 type: "newsletter"
 tags: ["growth", "design", "strategy", "b2c", "b2b", "startups"]
-word_count: 3005
+word_count: 3011
 ---
 
 > # **Q: Is it possible to increase the virality of my product? If so, how?**
@@ -79,7 +80,7 @@ When you think virality, you probably think about getting asked to invite your f
 6. **Passively**: Seeing the product as you go about your day (e.g. Citizen)
 7. **Actively**: Being sent a piece of content from the product, which leads you to the product (e.g. TikTok)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c1b44cff-f5ad-4c50-9fba-e9e72b3a5834_2048x1250.png)
+![Image from How to increase virality](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c1b44cff-f5ad-4c50-9fba-e9e72b3a5834_2048x1250.png)
 
 ## How do you increase your product’s virality?
 
@@ -129,7 +130,7 @@ Word-of-mouth is primarily driven by remarkable experiences (an experience worth
 **Examples of incentivized word-of-mouth and/or invites:**
 
 1. [Pinduoduo](https://en.pinduoduo.com/): The more friends you invite, the higher the discount
-2. [Uber](http://uber.com/), [Lyft](https://www.lyft.com/), [Airbnb](https://www.airbnb.com/): Free credits for referring new users
+2. [Uber](https://uber.com/), [Lyft](https://www.lyft.com/), [Airbnb](https://www.airbnb.com/): Free credits for referring new users
 3. [Robinhood](https://robinhood.com/us/en/): Move up the waitlist by inviting friends
 4. [Dropbox](https://www.dropbox.com/h): Free storage space for you and your friend
 5. [PayPal](https://www.paypal.com/): Free money for inviting new users
@@ -151,7 +152,7 @@ People respond to incentives — what’s it in for them to spread the good word
 
 1. [Slack](https://slack.com/), [Figma](https://www.figma.com/files/recent), [Datadog](https://www.datadoghq.com/): Colleagues invite colleagues to get work done
 2. [Snapchat](https://www.snapchat.com/), [WhatsApp](https://www.whatsapp.com/), [Signal](https://signal.org/en/): Friends invite friends to communicate in this new way
-3. [Facebook](https://www.facebook.com/), [LinkedIn](https://www.linkedin.com/), [Instagram](http://instagram.com/): Friends invite friends to share content
+3. [Facebook](https://www.facebook.com/), [LinkedIn](https://www.linkedin.com/), [Instagram](https://instagram.com/): Friends invite friends to share content
 4. [Venmo](https://venmo.com/), [Paypal](https://paypal.com/), [Cash app](https://cash.app/): Friends invite friends to be able to send/get money
 5. [Reclaim](https://reclaim.ai/), [Clockwise](https://www.getclockwise.com/): Colleagues invite colleagues to optimize their calendars.
 6. [Airbnb](https://www.airbnb.com/): Allowing you to add guests to an itinerary so that they can all see the details.
@@ -191,7 +192,7 @@ This includes products that are utilitarian, and is even harder to engineer afte
 1. [TikTok](https://www.tiktok.com/) videos (with a watermark or link to TikTok)
 2. [Instagram](https://www.instagram.com/?hl=en) photos, hosted on Instagram
 3. [YouTube](https://www.youtube.com/) videos, hosted on YouTube
-4. [Pinterest](http://pinterest.com/) boards, hosted on Pinterest
+4. [Pinterest](https://pinterest.com/) boards, hosted on Pinterest
 5. [Spotify Wrapped,](https://open.spotify.com/genre/2020-page?locale=en) pointing to Spotify
 6. [Reface](https://apps.apple.com/us/app/reface-face-swap-videos/id1488782587), with a watermark
 7. [Airbnb](https://www.airbnb.com/) listing, pointing to Airbnb
@@ -210,11 +211,11 @@ This form of virality comes from content generated through the product, which yo
 
 **Examples of products that grow through experiential serendipity:**
 
-1. [Citizen](http://citizen.com/): A notification comes up about something happening nearby, which you show your friends.
+1. [Citizen](https://citizen.com/): A notification comes up about something happening nearby, which you show your friends.
 2. [Hotmail](https://outlook.live.com/owa/), [iPhone](https://apps.apple.com/us/app/mail/id1108187098), [Superhuman](https://superhuman.com/): A signature in the emails, e.g. “sent by iPhone“
 3. [Tinder](https://tinder.com/): A match appears while you’re hanging out, and you ask your friends for their opinion.
 4. [Netflix](https://www.netflix.com/): You and your friends watch a show together at someone’s house.
-5. [Uber](http://uber.com/), [Lyft](https://www.lyft.com/): Sending your friends your ETA in-app, and Lyft pink mustaches.
+5. [Uber](https://uber.com/), [Lyft](https://www.lyft.com/): Sending your friends your ETA in-app, and Lyft pink mustaches.
 6. [Spotify](https://www.spotify.com/us/): Sharing “What I'm listening to” to your Facebook feed
 7. [Dropbox](https://www.dropbox.com/h): Making it easy to share a URL to a local file
 

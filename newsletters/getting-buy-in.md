@@ -4,7 +4,7 @@ subtitle: "By special guest contributor Shivani Berry, CEO & Founder of Arise Le
 date: "2021-06-10"
 type: "newsletter"
 tags: ["leadership", "design", "product-management", "organization", "growth", "newsletter"]
-word_count: 1952
+word_count: 1968
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a*🔓 ***bonus free edition*** 🔓*of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*
@@ -21,7 +21,7 @@ To help you build your getting-buy-in muscles, I pulled in Shivani Berry, the CE
 
 *By Shivani Berry*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/93f614f7-0f11-4381-aece-363ec56e1c5a_500x636.jpeg)
+![Image from Getting buy-in](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/93f614f7-0f11-4381-aece-363ec56e1c5a_500x636.jpeg)
 
 Buy-in is the lifeblood of Product Management. I learned this the hard way. As a new PM, I walked into my first roadmap planning meeting confident and excited. I was about to recommend that we build a new search feature, and I knew it was a slam-dunk idea.
 
@@ -64,11 +64,11 @@ You can co-create in practically any scenario: aligning with your team on quarte
 
 1. **Start early.** It’s so common to start working on a project and do everything yourself before talking to others. This is shortsighted! Again, your goal isn’t to come up with a great idea; it is to execute on a great idea. So once you have a straw-man proposal to tackle a problem, bring together the group that’s affected. Run a brainstorming session to jointly iterate on the draft proposal and align on what success looks like. That will get everyone’s brain churning and help you co-create. Stakeholders will feel valued. You’ll stop hearing “I wish you’d looped us in earlier.”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e2a26a80-474d-4f6d-9708-83ad580b985e_1200x1600.jpeg)
+![Image from Getting buy-in](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e2a26a80-474d-4f6d-9708-83ad580b985e_1200x1600.jpeg)
 
 2. **Show your work while you work.** Remember math class where your teacher would require you to show the process of solving the problem, instead of just writing down the solution? Take “show your work” one step further. As you are coming up with ideas and thinking through the problem, get used to sharing updates along the way. You can do this by dropping a summary of user interview results in Slack or sharing learnings and challenges in casual conversations in between meetings or formal weekly check-ins.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e2551a4c-2972-44a6-95d7-a0c117e7a2e5_1112x502.png)
+![Image from Getting buy-in](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e2551a4c-2972-44a6-95d7-a0c117e7a2e5_1112x502.png)
 
 I used to share a slide like this to highlight key learnings and the associated conclusions with the working group and executives.
 
@@ -124,7 +124,7 @@ Good storytelling means you present a narrative that resonates with your audienc
 
 Reflect on these questions to help you craft a streamlined meeting agenda:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/84dff4d2-5132-45eb-b2d4-d758d876ab18_1204x670.png)
+![Image from Getting buy-in](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/84dff4d2-5132-45eb-b2d4-d758d876ab18_1204x670.png)
 
 To drive alignment, always focus on co-creating, showcasing presence, and storytelling. It’s an ongoing process. The more you practice, the more natural it will get. Influencing is the best way to drive a larger impact at your company and move up faster in your career. Good luck and happy influencing!
 

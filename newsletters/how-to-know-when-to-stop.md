@@ -4,7 +4,7 @@ subtitle: "A guide to avoiding burnout and establishing balance in your life—b
 date: "2022-04-12"
 type: "newsletter"
 tags: ["design", "newsletter", "career", "leadership", "startups", "growth"]
-word_count: 5900
+word_count: 6076
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a ✨ **monthly free edition**✨ of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, working with humans, and anything else that’s stressing you out about work.*
@@ -17,13 +17,13 @@ word_count: 5900
 
 When [Andy Johns](https://twitter.com/ibringtraffic) (growth legend via Facebook, Twitter, Wealthfront, and Quora) [began opening up](https://twitter.com/ibringtraffic/status/1499898173875048448) about his mental health journey, it caught my attention. All you ever hear about on social media are people’s wins. Everyone’s killing it! Rarely do you see someone of Andy’s stature share what’s really going on.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/06c9c1e8-70d3-4b5c-a42a-f6ad15d7a95d_1190x536.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/06c9c1e8-70d3-4b5c-a42a-f6ad15d7a95d_1190x536.png)
 
 I knew more people needed to hear Andy’s story, so I immediately DM’d him to see if he’d be up for writing a guest post. I’m so happy he agreed.
 
 Below, you’ll find what I genuinely believe to be one of the most important posts this newsletter has ever seen. The stories, the transparency, and the incredibly actionable advice (including templates and worksheets!) is like nothing you’ll find elsewhere. I encourage you to read it, and re-read it. Thank you for sharing this with us, Andy 🙏 And for more, make sure to subscribe to [Andy’s Newsletter](https://andyjohns.substack.com/) and [follow him on Twitter](https://twitter.com/ibringtraffic/).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8083ecc6-3980-4c29-8e1e-6b06e9b27880_4096x1368.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8083ecc6-3980-4c29-8e1e-6b06e9b27880_4096x1368.png)
 > #### “Who exactly are these people that you want to be admired by? Aren’t they the same people you are in the habit of calling crazy? And is this your life ambition, then—to win the approval of lunatics?”
 >
 > #### —Epictetus
@@ -44,7 +44,7 @@ In retrospect, the signs were there that I was pushing too hard. I suspect the s
 
 To help prove that, I decided to run a few surveys on LinkedIn.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e43f8328-96eb-4796-a144-fcf2263b3305_1042x622.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fcdf13fd-7012-4dad-afca-a86df0b1ee82_1040x620.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e43f8328-96eb-4796-a144-fcf2263b3305_1042x622.png)![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fcdf13fd-7012-4dad-afca-a86df0b1ee82_1040x620.png)
 
 Nearly 50% of responders had thought about changing their careers at least three times due to it “not being worth it.” And another 50% had cried because of work at least twice. It seems commonplace within our work culture to push ourselves to a breaking point, whether it’s physical or psychological. Often it’s both, as our body and mind are intertwined.
 
@@ -72,7 +72,7 @@ Life is found everywhere on the planet, but it is not evenly distributed. That�
 
 For example, Atlantic salmon spend most of their adult life at sea, but they make an annual trek into freshwater to breed. Most other saltwater fish die quickly when placed in freshwater, but it’s a variable that the salmon are uniquely accustomed to.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6209f268-7fb3-4107-a72d-d87815d567ec_1600x743.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6209f268-7fb3-4107-a72d-d87815d567ec_1600x743.png)
 
 Staying within a range of acceptable tolerance in your life should be the goal, so that you flourish in all dimensions, not just the professional. Taking on too much pushes us into zones of intolerance, where very little life can be sustained.
 
@@ -82,7 +82,7 @@ When pushed outside our tolerance range, we will experience a wide range of indi
 
 One category of indicators is hormonal dysregulation, which reveals itself in the form of negative emotional states. We can feel irritable, anxious, sad, angry, withdrawn, or shut down.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3c84abfb-59f3-4fbf-b727-085f3f376a09_1420x1064.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3c84abfb-59f3-4fbf-b727-085f3f376a09_1420x1064.png)
 
 The second category of indicators of unmanageable stress is [physiological](https://www.apa.org/topics/stress/body). Our natural bodily functions are interrupted, including the musculoskeletal, respiratory, cardiovascular, endocrinal, gastrointestinal, nervous, and reproductive systems.
 
@@ -100,7 +100,7 @@ As the months and years went on, I became much more attuned to myself, which gav
 
 Based on what I learned through therapy, and in conjunction with comprehensive research on the subject of [chronic stress](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5579396/), I created [a simple questionnaire](https://docs.google.com/spreadsheets/d/1d7uxama7vhNwWLVrpgGvxNObU0cCuRE9bXxgbwNCkn0/edit?usp=sharing) that you can copy and use yourself:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f8910d04-6a0a-4f41-bebb-a4777074e3a5_966x1016.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f8910d04-6a0a-4f41-bebb-a4777074e3a5_966x1016.png)
 
 Note that assessments like this can be subjective, so there isn’t a clear line in the sand that perfectly describes the state of your mental health. But they can be reliable indicators that someone may need to seek help.
 
@@ -112,7 +112,7 @@ If you want to know more about the mind-body connection, Gabor Maté has an incr
 
 Here’s what my stress response inventory looked like in 2017 when I was on the verge of peak burnout:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a7b9ad0d-952f-4f9b-ab6c-9d893d09927b_966x1016.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a7b9ad0d-952f-4f9b-ab6c-9d893d09927b_966x1016.png)
 
 I had checked 17 of 29 boxes, and I was still burning the candle at both ends. Eventually, I ended up in the hospital, which I could have avoided if I’d truly listened to what my body, mind, and behaviors were telling me.
 
@@ -162,7 +162,7 @@ It begins with creating a few lists:
 
 Here’s a [table for creating your list](https://docs.google.com/spreadsheets/d/166FaMHwGrXKa39K_MS_kmeY5addiKXO1VFKFIshOTS0/edit#gid=304341923). It is broken down into each major category of life to ensure that it is thorough and inclusive of a full life experience, not just our professional lives:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b11c6850-f236-45f2-9ac2-3b03bf2d23a6_1600x581.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b11c6850-f236-45f2-9ac2-3b03bf2d23a6_1600x581.png)
 
 As an example, [here’s the current list that I use](https://docs.google.com/spreadsheets/d/166FaMHwGrXKa39K_MS_kmeY5addiKXO1VFKFIshOTS0/edit?usp=sharing) to organize my life. I tend to update it every 6-12 months, but this is the list that I’m using at this stage in my healing and this stage in my life and career.
 
@@ -170,13 +170,13 @@ As an example, [here’s the current list that I use](https://docs.google.com/sp
 
 Once you have the list complete, [transpose it into the tolerance target](https://docs.google.com/presentation/d/1UdWE9T-b4jOWYrxwAEMSge83vutQG9LvscF7iO8pnic/edit?usp=sharing), which is a visual representation of the list you created:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/eddd3121-1cb4-45b7-a83a-801bcc19cd3f_1034x892.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/eddd3121-1cb4-45b7-a83a-801bcc19cd3f_1034x892.png)
 
 Items in the center red circle, you want to avoid at all costs. Items in the middle yellow circle are those that may be a slippery slope toward intolerable experiences and should be navigated mindfully. The outer green circle is where you want to dedicate your time, since that’s what encourages resiliency and allows you to flourish in all of life’s dimensions.
 
 This is what my current tolerance target looks like. I’ve hand-picked the items that resonate with me as “most true” when it comes to my own range of tolerance. I’d encourage you to do the same by trimming your list down to the items of greatest importance to you.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/611886f9-c577-4b0a-89cd-70d15719db3f_1012x916.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/611886f9-c577-4b0a-89cd-70d15719db3f_1012x916.png)
 
 For example, I once had a boss publicly mock me in front of my peers for not knowing how to write a very complex SQL query. It wasn’t playful banter. It was public ridicule. I asked him to speak with me privately. I pressed him on how unacceptable it was for him to publicly mock me. He shrugged and said, “Well, that’s just the way I am. I don’t know what to tell you.”
 
@@ -192,13 +192,13 @@ Now that you have an understanding of your range of tolerance, and a list of thi
 
 It begins with a concept I’ll refer to as the “career S-curve.” It’s a measure of how much “stuff” we take on during different stages of our careers.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e8824344-b0ff-4f9b-94fe-e6c50fb938f8_1538x856.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e8824344-b0ff-4f9b-94fe-e6c50fb938f8_1538x856.png)
 
 On the y-axis is “labor” from low to high. The x-axis is years (into life or career).
 
 Generally speaking, we can break our career down into three stages along the career S-curve.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/96506bbb-37a6-4180-afbc-9ab23222874a_1520x886.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/96506bbb-37a6-4180-afbc-9ab23222874a_1520x886.png)
 
 The first stage is setting a foundation in terms of getting your career started.
 
@@ -214,7 +214,7 @@ At the peak phase, it presumes that you’ve climbed high enough to where there 
 
 The amount of labor and hours tend to increase as well. There are two types of hours that increase.Let’s call them *office hours* and *mind hours*.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4dfe99af-30c5-4671-bd03-b941db031452_1568x888.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4dfe99af-30c5-4671-bd03-b941db031452_1568x888.png)
 
 **Office hours** are the standard measure of the number of hours you’ll work where there’s a “butt in a seat,” i.e. actual work being done. We tend to work more office hours as our career progresses toward the peak.
 
@@ -234,7 +234,7 @@ Determining if you *should* keep climbing the ladder is partly answered by under
 
 Let’s turn to the S-curve of life, which is a similar model but applied to non-work-related aspects of living. It is also broken into three basic buckets.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d0a49eda-0776-4ddc-b89f-8ae7a2c55603_1470x886.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d0a49eda-0776-4ddc-b89f-8ae7a2c55603_1470x886.png)
 
 In childhood, life is full of mystery and exploration, and everything is exciting because it’s new. On a relative stress scale, young life tends to be easier than adulthood. Not always, but often.
 
@@ -246,7 +246,7 @@ Lastly comes the peak stage of life. We and others begin to decline physically a
 
 It’s roughly between our late 20s through our 50s when these two S-curves collide. We take on more not only at work but also outside of work. We walk ourselves year by year into overload, especially as overachievers within a culture that encourages achievement as a defining element of a life well-lived.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b22f7d1e-0384-4246-9d09-a909a2259634_1288x876.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b22f7d1e-0384-4246-9d09-a909a2259634_1288x876.png)
 
 Our ability to take on a lot is thoroughly tested. As high achievers, we’re conditioned to not question if we should take on more. We just put our heads down and run face-first into exhaustion without pausing long enough to ask ourselves, “What am I doing? And why am I still doing it?”
 
@@ -266,7 +266,7 @@ Early in my career, I made a decision that I was going to establish financial fr
 
 Here’s a plot of my actual earnings vs. cost of living per year since the beginning of my career:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/149cb899-2a8b-40c9-bf01-c64f240373a1_686x762.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/149cb899-2a8b-40c9-bf01-c64f240373a1_686x762.png)
 
 The first and second green rows are when I took 6+ months off during those years to recharge. I left Quora during year 8 of my career because I was having lots of panic attacks and bouts of depression and struggling with my OCD. And I stepped back from Wealthfront at year 14 of my career due to the heart issues I wrote about above, which were driven by long periods of excess stress.
 
@@ -274,15 +274,15 @@ As a result, my earnings were lower those years. The last green row, in year 17,
 
 I also kept my annual cost of living low relative to my earnings, especially by the time I was about 10 years into my tech work. I made the decision to not own a home in the Bay Area, keeping me from having to pay for a $1M+ jumbo loan, which would have required more years of work that would regularly push me outside a tolerable range of stress.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f0a71bc6-3d16-410c-8c72-8895443fcf68_1426x836.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f0a71bc6-3d16-410c-8c72-8895443fcf68_1426x836.png)
 
 You’ll also notice that there were three different acceleration phases in my career. Those are the periods when I made a push into new jobs, higher levels, and higher pay. Those periods also coincided with higher stress, leading to major burnout and the need to step back for rest and recovery. My nervous system was totally shot by the end of each period.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9f2c5ce7-4d4a-483c-a211-7645bdfee1e4_1356x802.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9f2c5ce7-4d4a-483c-a211-7645bdfee1e4_1356x802.png)
 
 Going back to the S-curve metaphor I shared earlier, it would be more accurate to say that a career is a series of S-curves stacked on top of each other.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5d45e3d0-9e24-46bd-940d-d07a80b468f8_1516x874.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5d45e3d0-9e24-46bd-940d-d07a80b468f8_1516x874.png)
 
 As you can see from my personal example, I had three major S-curves. However, I decided to call it quits shortly into my third major S-curve, since the benefits no longer outweighed the costs.
 
@@ -310,7 +310,7 @@ Had I decided to continue working at the level I was, I was guaranteed to earn a
 
 In the below example, I would have earned about $10M in cumulative salary during my entire career, with 70% of my career earnings being in the last eight years.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/162da2cc-4db7-43b2-840d-c10e40f4d1c8_1514x910.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/162da2cc-4db7-43b2-840d-c10e40f4d1c8_1514x910.png)
 
 However, since I decided to take a major step back to focus on my health and not continue with the same stressful lifestyle, I am no longer earning nearly that much per year.
 
@@ -363,7 +363,7 @@ It can be done as long as you understand your own limitations and make conscious
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of hand-curated product and growth people open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/08085e94-3a8c-418e-a973-e9a484f0f100_1486x886.png)
+![Image from How to know when to stop](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/08085e94-3a8c-418e-a973-e9a484f0f100_1486x886.png)
 
 If you’re looking for a new gig, join to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

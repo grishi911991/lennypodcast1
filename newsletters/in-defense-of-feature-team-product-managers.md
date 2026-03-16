@@ -4,16 +4,16 @@ subtitle: "Why feature team PMs are real PMs"
 date: "2024-06-04"
 type: "newsletter"
 tags: ["leadership", "product-management", "design", "startups", "strategy", "newsletter"]
-word_count: 3057
+word_count: 3066
 ---
 
 After my [conversation with SVPG founder Marty Cagan](https://www.youtube.com/watch?v=9N4ZgNaWvI0) (currently the fifth most popular episode of the podcast and still growing), I saw many reactions to Marty’s difficult-to-hear advice. The strongest response came in [a thread by Ben Erez](https://www.linkedin.com/posts/benerez_i-used-to-think-the-feature-factory-was-activity-7168978777966891008-jh75/). Ben made the case that feature teams are not innately wrong, and that “feature factory” PMs are real PMs doing important work. More than 200 comments later, with lots of full-throated agreement from readers and listeners, I thought it was worth spending more time on this perspective.
 
 With the newsletter and podcast, I like to give a platform to different ways to think about and build product, especially when a perspective seems to resonate with a lot of people. So I asked Ben to expand on his experience and insights in a guest post, which you’ll find below.
 
-[Ben Erez](https://www.linkedin.com/in/benerez/) is a longtime product builder who has worked at almost every stage of a company. He’s been a founder, a first PM at three different startups, and held senior PM roles at Facebook and Attentive. After leading product and design at [Continuum](https://www.joincontinuum.com/) (a marketplace for fractional executives), he now partners with early-stage teams as an advisor and interim first PM, helping founders define the PM role before making a full-time hire. For more from Ben, follow him on [LinkedIn](https://www.linkedin.com/in/benerez/) and check out his [podcast](http://suprainsider.substack.com/), [newsletter](https://benerez.substack.com/), and upcoming [Maven course](https://maven.com/ben-erez/pm-interview).
+[Ben Erez](https://www.linkedin.com/in/benerez/) is a longtime product builder who has worked at almost every stage of a company. He’s been a founder, a first PM at three different startups, and held senior PM roles at Facebook and Attentive. After leading product and design at [Continuum](https://www.joincontinuum.com/) (a marketplace for fractional executives), he now partners with early-stage teams as an advisor and interim first PM, helping founders define the PM role before making a full-time hire. For more from Ben, follow him on [LinkedIn](https://www.linkedin.com/in/benerez/) and check out his [podcast](https://suprainsider.substack.com/), [newsletter](https://benerez.substack.com/), and upcoming [Maven course](https://maven.com/ben-erez/pm-interview).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1902893a-35c8-449c-86cd-ff9f8c56fd3b_4000x2000.png)
+![Image from In defense of feature team product managers](https://substack-post-media.s3.amazonaws.com/public/images/1902893a-35c8-449c-86cd-ff9f8c56fd3b_4000x2000.png)
 
 This past March, Marty Cagan joined Lenny on the [podcast](https://www.youtube.com/watch?v=h-KVGHoQ_98) to talk about his new book, *Transformed*. I’ve been a longtime fan of Marty’s and enjoyed his previous books, *Empowered* and *Inspired* (and have recommended both to others many times)*.* I was looking forward to hearing all about *Transformed*.
 
@@ -169,7 +169,7 @@ Let me know what you think in the comments!
 
 A big thank-you to [John Cutler](https://www.linkedin.com/in/johnpcutler/), [Melissa Perri](https://www.linkedin.com/in/melissajeanperri/), and [Joshua Herzig-Marx](https://www.linkedin.com/in/joshuaherzigmarx/) for reviewing early drafts of this post. Your feedback and suggestions were incredibly helpful in getting it over the finish line.
 
-*Thanks, Ben! For more from Ben, follow him on [LinkedIn](https://www.linkedin.com/in/benerez/) and check out his [podcast](http://suprainsider.substack.com), [newsletter](https://benerez.substack.com/), and upcoming [Maven course](https://maven.com/ben-erez/pm-interview).*
+*Thanks, Ben! For more from Ben, follow him on [LinkedIn](https://www.linkedin.com/in/benerez/) and check out his [podcast](https://suprainsider.substack.com), [newsletter](https://benerez.substack.com/), and upcoming [Maven course](https://maven.com/ben-erez/pm-interview).*
 
 *Have a fulfilling and productive week 🙏*
 

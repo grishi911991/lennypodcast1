@@ -4,7 +4,7 @@ subtitle: "For something a little different"
 date: "2025-10-28"
 type: "newsletter"
 tags: ["design", "newsletter", "career", "analytics", "strategy", "ai"]
-word_count: 5817
+word_count: 5853
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[My favorite AI and PM courses](https://maven.com/lenny) | [My favorite public speaking course](https://ultraspeaking.com/lennyslist?via=lenny)***
@@ -15,7 +15,7 @@ Since turning 40, I’ve felt a lot less invincible. For the first time in my li
 
 Then I took a toxins screen and learned I’m half-man, half-plastic:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/681aff87-f5a9-4981-9a96-d69c0624d98e_2044x484.png)
+![Image from A builder’s guide to living a long and healthy life](https://substack-post-media.s3.amazonaws.com/public/images/681aff87-f5a9-4981-9a96-d69c0624d98e_2044x484.png)
 
 So over the past year I’ve started getting serious about my health: tracking my nutrition, exercising, experimenting with supplements, focusing on my sleep, etc. Along that journey, I came across [Justin Mares](https://justinmares.substack.com/).
 
@@ -31,7 +31,7 @@ A huge thank-you to Justin for spending endless hours compiling this list. I wil
 
 *You can also listen to this post in convenient podcast form: [Spotify](https://open.spotify.com/show/0IIunA06qMtrcQLfypTooj) / [Apple](https://podcasts.apple.com/us/podcast/lennys-reads/id1810314693) / [YouTube](https://www.youtube.com/@lennysreads).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a5218dbd-ce54-4b6f-8c73-3340a862544c_1456x970.png)
+![Image from A builder’s guide to living a long and healthy life](https://substack-post-media.s3.amazonaws.com/public/images/a5218dbd-ce54-4b6f-8c73-3340a862544c_1456x970.png)
 
 In 2011, I was working for my first company while also taking a full college course load. As a committed Tim Ferriss acolyte, I read a blog post about polyphasic sleep. For a whole month, I slept 3.5 hours a night and took a 20-minute nap every four hours, even if that meant leaving class or coming late to a fraternity party.
 
@@ -91,7 +91,7 @@ This is the area I feel most passionate about. The Standard American Diet (SAD) 
 
 In large part, this is because we have a food system that is uniquely permissive in what it allows in our foods. Worse, international companies (like Mondelez) actually have *American versions of the same product*, where the American version is simply more processed!
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/870283f5-4fde-45f4-981e-5f11a90fce77_768x679.png)
+![Image from A builder’s guide to living a long and healthy life](https://substack-post-media.s3.amazonaws.com/public/images/870283f5-4fde-45f4-981e-5f11a90fce77_768x679.png)
 
 When it comes to sourcing foods, the biggest things to optimize for are (1) nutrient density and (2) toxin avoidance. The most nutrient-dense foods are sourced more locally, which inherently means eating seasonally. The farther your food travels, the less nutrient-dense it is. One study found that after nine days of travel, spinach was [90% less nutrient-dense](https://www.chicagotribune.com/dining/ct-xpm-2013-07-10-chi-most-produce-loses-30-percent-of-nutrients-three-days-after-harvest-20130710-story.html) than it was at harvest. Here in Austin, I am fortunate to live near an amazing grocery store ([Radius](https://www.eatradius.com/)), but many major cities have excellent farmers markets or grocery stores to buy local.
 
@@ -101,7 +101,7 @@ Beyond those principles, there are a few foods from companies I feel comfortable
 
 1. **Protein bars/snacks:** I absolutely love these [Maui Nui meat sticks](https://mauinuivenison.com/products/snack-membership?Title=Default+Title). Maui Nui has the best-sourced meat I am aware of, anywhere in the world. (We partnered with them at Kettle & Fire.) They actually hunt and harvest the animals they make the jerky from, and it shows in the taste and nutrient density of their meat sticks. It should be no surprise, but when animals live a longer time, forage, exercise, and are outside for their natural lifetimes, well, they tend to be more nutrient-dense and protein-rich: exactly what Maui Nui products are.
    I prefer these sticks to a protein bar most of the time. But if I’m running low, I absolutely love the [Jacob bar](https://eatjacob.com/) in a pinch. Just be sure to [avoid David bar](https://x.com/jwmares/status/1904218913413672988). 😉
-2. **Bone broth:** You probably knew I would say this, but I drink at least a carton of [Kettle & Fire](http://kettleandfire.com) bone broth each day. We made the first [wild-harvested bone broth](https://www.kettleandfire.com/pages/mauinui) (with Maui Nui), which is my go-to. But all our flavors are good!
+2. **Bone broth:** You probably knew I would say this, but I drink at least a carton of [Kettle & Fire](https://kettleandfire.com) bone broth each day. We made the first [wild-harvested bone broth](https://www.kettleandfire.com/pages/mauinui) (with Maui Nui), which is my go-to. But all our flavors are good!
 3. **Beef:** People should be eating far more organ meats, because they’re such a great source of key amino acids and other nutrients. I love Force of Nature and their [ancestral blend](https://forceofnature.com/products/regenerative-beef-ancestral-blend), which makes it easy to get organ meats in your diet while also buying some of the highest-quality regenerative beef out there. [White Oak Pastures](https://whiteoakpastures.com/) also does an incredible job from a sourcing standpoint.
 4. **Coffee:** This is a tough one to source locally. I buy a lot of coffee from the [Groundwork](https://www.groundworkcoffee.com/collections/regenerative-organic-certified) team, who have worked hard to build one of the only regenerative coffee supply chains in the world. Bonus points if you want to stir in some [$400 manuka honey](https://manukahoneyofnz.com/products/mgo-1500-manuka-honey-umf-28?currency=usd) (which is apparently lightly psychoactive, though I haven’t personally tried it).
 
@@ -192,7 +192,7 @@ Sadly, staying healthy in our current environment is hard. I am hopeful this cha
 
 1. [Maui Nui meat sticks](https://mauinuivenison.com/products/snack-membership?Title=Default+Title)
 2. [Jacob protein bar](https://eatjacob.com/)
-3. [Kettle & Fire bone broth](http://kettleandfire.com)
+3. [Kettle & Fire bone broth](https://kettleandfire.com)
 4. [Force of Nature beef](https://forceofnature.com/products/regenerative-beef-ancestral-blend)
 5. [White Oak Pastures meats](https://whiteoakpastures.com/)
 6. [Groundwork coffee](https://www.groundworkcoffee.com/collections/regenerative-organic-certified)

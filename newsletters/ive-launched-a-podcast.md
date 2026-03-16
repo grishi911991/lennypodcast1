@@ -4,12 +4,12 @@ subtitle: "And the first two episodes with Julie Zhuo and Shreyas Doshi are now 
 date: "2022-06-07"
 type: "newsletter"
 tags: ["design", "leadership", "career", "growth", "newsletter", "podcast"]
-word_count: 799
+word_count: 853
 ---
 
 ## I’m so damn excited to introduce…
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3b37edcc-a067-422e-8567-603209266a64_4000x4000.png)
+![Image from I’ve launched a podcast!](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3b37edcc-a067-422e-8567-603209266a64_4000x4000.png)
 
 If you like the newsletter, you’ll love this podcast.
 
@@ -17,25 +17,25 @@ FWIW, I tried to call it something more creative, but [y’all convinced me](htt
 
 Each week, I’ll be interviewing world-class product leaders and growth experts to uncover concrete, actionable, and tactical advice to help you build, launch, and grow your own product. Here’s a peek at who I’ve got lined up over the first couple of months:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/747d4163-5c07-42d8-8213-f5ec3bb21ab9_4048x2646.png)
+![Image from I’ve launched a podcast!](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/747d4163-5c07-42d8-8213-f5ec3bb21ab9_4048x2646.png)
 
 This won’t be about theory or pontification—like the newsletter, it’ll always be focused on real, practical stuff. And unlike the newsletter, I’ll be able to get really deep with the world’s most experienced builders, operators, and teachers to help you learn from their experiences and insights to inform your own thinking. Over time, the lineup will be a mixture of people you already know and love along with people who are under-the-radar but amazing.
 
 **Catch every episode by subscribing today using your favorite podcasting app:**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/79535206-d335-4099-a007-af5f1fd2613a_1888x499.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2d5314a1-43f1-40dd-bf69-55cb693282d5_1015x260.png)
+![Image from I’ve launched a podcast!](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/79535206-d335-4099-a007-af5f1fd2613a_1888x499.png)![Image from I’ve launched a podcast!](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2d5314a1-43f1-40dd-bf69-55cb693282d5_1015x260.png)
 
 Also find it on [Pocket Casts](https://pca.st/fbemlhd4), [Google Podcasts](https://podcasts.google.com/feed/aHR0cHM6Ly9hcGkuc3Vic3RhY2suY29tL2ZlZWQvcG9kY2FzdC8xMDg0NS5yc3M), [Amazon](https://music.amazon.com/podcasts/83671d19-a1c5-4351-9cde-eba687a34675/lennys-podcast-product-growth-career), and [the raw RSS feed](https://api.substack.com/feed/podcast/10845.rss).
 
 ### **Best of all, you can listen to the first two episodes right now!**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3c769975-69a4-4718-ad40-d7629e3313b0_4096x4096.png)
+![Image from I’ve launched a podcast!](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3c769975-69a4-4718-ad40-d7629e3313b0_4096x4096.png)
 
 Julie is a former VP of Design at Facebook and author of *The* *Making of a Manager*, and in our chat we talk about career growth, imposter syndrome, writing, building product sense, using intuition vs. data, hiring designers, moving into management, and more.
 
 [Listen to Julie Zhuo](https://podcasts.apple.com/us/podcast/episode-2-julie-zhuo/id1627920305?i=1000565522448)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/64ca803d-df58-475d-a1ac-132c6d38781c_4096x4096.png)
+![Image from I’ve launched a podcast!](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/64ca803d-df58-475d-a1ac-132c6d38781c_4096x4096.png)
 
 Shreyas PM’d at Twitter, Google, Yahoo, and Stripe, both as an IC and a manager, and since leaving has amassed a huge Twitter following thanks to the mind-expanding insights he frequently shares on the art of product management. In our chat, we go deep into five of the most insightful topics that he’s shared on Twitter.
 
@@ -43,7 +43,7 @@ Shreyas PM’d at Twitter, Google, Yahoo, and Stripe, both as an IC and a manage
 
 **Catch every episode by subscribing today:**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/79535206-d335-4099-a007-af5f1fd2613a_1888x499.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2d5314a1-43f1-40dd-bf69-55cb693282d5_1015x260.png)
+![Image from I’ve launched a podcast!](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/79535206-d335-4099-a007-af5f1fd2613a_1888x499.png)![Image from I’ve launched a podcast!](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2d5314a1-43f1-40dd-bf69-55cb693282d5_1015x260.png)
 
 Also: [Pocket Casts](https://pca.st/fbemlhd4), [Google Podcasts](https://podcasts.google.com/feed/aHR0cHM6Ly9hcGkuc3Vic3RhY2suY29tL2ZlZWQvcG9kY2FzdC8xMDg0NS5yc3M), [Amazon](https://music.amazon.com/podcasts/83671d19-a1c5-4351-9cde-eba687a34675/lennys-podcast-product-growth-career), and [the raw RSS feed](https://api.substack.com/feed/podcast/10845.rss).
 
@@ -61,7 +61,7 @@ That’s it! Now go listen to the podcast!
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from I’ve launched a podcast!](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

@@ -4,7 +4,7 @@ subtitle: "You owe your reports a better performance review"
 date: "2019-07-18"
 type: "newsletter"
 tags: ["leadership", "career", "engineering", "newsletter"]
-word_count: 1282
+word_count: 1297
 ---
 
 Ever since my [first piece of writing](https://lenny.substack.com/p/what-seven-years-at-airbnb-taught) after leaving Airbnb, I’ve been wanting to do a deep dive into performance reviews. IMHO, they are the secret weapon of the best managers. **Done well, they improve performance, align expectations and accelerate your report's career. Done poorly, they accelerate their departure.** I’ve been fortunate to have amazing managers, like [Vlad](https://www.linkedin.com/in/vladimirloktev/), who showed me how powerful performance reviews can be, and so when the First Round Review reached out about doing a guest post, this felt like the perfect opportunity to share these learnings. Below is an excerpt from [the full article](https://firstround.com/review/the-power-of-performance-reviews-use-this-system-to-become-a-better-manager/) — enjoy!
@@ -19,7 +19,7 @@ The system I’ve come to rely on is made up of three equally important parts:
 
 This template forms the foundation of the system, and we’ll walk through each section in detail below. **[Here’s the Google Doc version of the template for your own easy use.](https://docs.google.com/document/d/1SXO4eH8ZvpuONpdlxpu6y1ufDS0n6vbciV4IJzpm-sc/edit?usp=sharing)**
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f4bcf3d5-b8b0-4913-8c01-0b0012a9076e_640x1027.jpeg)](https://substackcdn.com/image/fetch/$s_!bJVo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4bcf3d5-b8b0-4913-8c01-0b0012a9076e_640x1027.jpeg)
+[![Image from The Power of Performance Reviews: Use This System to Become a Better Manager 🤝](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f4bcf3d5-b8b0-4913-8c01-0b0012a9076e_640x1027.jpeg)](https://substackcdn.com/image/fetch/$s_!bJVo!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4bcf3d5-b8b0-4913-8c01-0b0012a9076e_640x1027.jpeg)
 
 ## **STEP 1: PREPARE, PREPARE, PREPARE**
 

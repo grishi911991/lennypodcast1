@@ -1,9 +1,10 @@
 ---
 title: "Flywheels, flywheels, flywheels"
+subtitle: "Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office"
 date: "2020-08-18"
 type: "newsletter"
 tags: ["design", "leadership", "engineering", "growth", "b2b", "career"]
-word_count: 2035
+word_count: 2070
 ---
 
 *Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a**🔒 subscriber-only edition 🔒**of my newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice* 🤜🤛
@@ -12,7 +13,7 @@ word_count: 2035
 
 Check this beauty out:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/30234eb3-c61e-4dbe-8201-969235764182_1024x768.jpeg)
+![Image from Flywheels, flywheels, flywheels](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/30234eb3-c61e-4dbe-8201-969235764182_1024x768.jpeg)
 
 Kidding, but, in fact this image does help convey the concept of a flywheel. You can tell just by looking at it that when this big ole’ wheel starts spinning, with a little help from the steam, it’ll spin faster and faster until this chap makes it around his parents’ backyard model train track.
 
@@ -22,7 +23,7 @@ As one example, here’s how Amazon came to see their business — and then how 
 
 > “Lower prices led to more customer visits. More customers increased the volume of sales and attracted more commission-paying third-party sellers to the site. That allowed Amazon to get more out of fixed costs like the fulfillment centers and the servers needed to run the website. This greater efficiency then enabled it to lower prices further. **Feed any part of this flywheel, they reasoned, and it should accelerate the loop.**”
 >
-> ー Brad Stone, *[The Everything Store](http://www.amazon.com/Everything-Store-Jeff-Bezos-Amazon/dp/0316219282/ref=sr_1_1?ie=UTF8&qid=1462241069&sr=8-1&keywords=the+everything+store)*
+> ー Brad Stone, *[The Everything Store](https://www.amazon.com/Everything-Store-Jeff-Bezos-Amazon/dp/0316219282/ref=sr_1_1?ie=UTF8&qid=1462241069&sr=8-1&keywords=the+everything+store)*
 
 ![image.png](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/54ba6da9-7c79-4290-b0de-65c34df8c128_562x400.png)
 
@@ -38,7 +39,7 @@ For example, in the case of Amazon, their flywheel makes it clear that growth al
 
 Similarly, for Uber, they can look at their flywheel and recognize how important supply will be to their marketplace:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b410eab2-e4cc-4a3f-a243-cfcfef3dc94e_600x382.jpeg)
+![Image from Flywheels, flywheels, flywheels](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b410eab2-e4cc-4a3f-a243-cfcfef3dc94e_600x382.jpeg)
 
 #### **2. Start with a list**
 
@@ -110,15 +111,15 @@ A few more examples of simple but effective flywheel diagrams:
 
 **[Opendoor](https://notboring.substack.com/p/knock-knock-whos-there-opendoor):**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6712e56b-725f-4266-b537-e9aff3940e89_788x400.png)
+![Image from Flywheels, flywheels, flywheels](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6712e56b-725f-4266-b537-e9aff3940e89_788x400.png)
 
 **[DoorDash](https://www.doordash.com/)**:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/82f2b398-596d-4db5-b66b-33843a1ed365_783x484.png)
+![Image from Flywheels, flywheels, flywheels](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/82f2b398-596d-4db5-b66b-33843a1ed365_783x484.png)
 
 **[Booking.com](https://www.hbs.edu/faculty/Pages/item.aspx?num=55158):**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ffa33a62-d5d7-4f77-a8e7-d3ddd0eaff25_1462x1256.png)
+![Image from Flywheels, flywheels, flywheels](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ffa33a62-d5d7-4f77-a8e7-d3ddd0eaff25_1462x1256.png)
 
 And finally, I couldn’t NOT include [Disney’s wild-but-incredible flywheel](https://kottke.org/15/06/walt-disneys-corporate-strategy-chart):
 
@@ -151,11 +152,11 @@ And finally, if you’ve come across any other great flywheels, or have created 
 
 [Glassdoor’s content flywheel (created by Kevin Kwok):](https://kwokchain.com/2019/04/09/making-uncommon-knowledge-common/)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ad214653-f7d1-4421-86eb-6aa9c2ac46a3_1600x1600.png)
+![Image from Flywheels, flywheels, flywheels](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ad214653-f7d1-4421-86eb-6aa9c2ac46a3_1600x1600.png)
 
 [Epic's flywheel (created by Matthew Ball & Jacob Navok)](https://www.matthewball.vc/all/epicprimer1)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ed45c6b6-0103-4f49-9aff-49ed1070d307_1353x1418.png)
+![Image from Flywheels, flywheels, flywheels](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ed45c6b6-0103-4f49-9aff-49ed1070d307_1353x1418.png)
 
 ### Additional reading
 
@@ -166,17 +167,17 @@ And finally, if you’ve come across any other great flywheels, or have created 
 
 Till next week!
 
-*Special thanks to the [Compound Writing](http://compoundwriting.com/) members who reviewed this post: [Stew Fortier](https://stewfortier.com), [Tom White](https://Tomwhitenoise.com), [Tyler Wince](https://productsolving.substack.com), and [Nick deWild](https://junglegym.substack.com/). And the flywheel image at the top is from [Birmingham Museums Trust - Birmingham Museums Trust, CC BY-SA 4.0](https://commons.wikimedia.org/w/index.php?curid=39738474)*
+*Special thanks to the [Compound Writing](https://compoundwriting.com/) members who reviewed this post: [Stew Fortier](https://stewfortier.com), [Tom White](https://Tomwhitenoise.com), [Tyler Wince](https://productsolving.substack.com), and [Nick deWild](https://junglegym.substack.com/). And the flywheel image at the top is from [Birmingham Museums Trust - Birmingham Museums Trust, CC BY-SA 4.0](https://commons.wikimedia.org/w/index.php?curid=39738474)*
 
 ## **🔥 Job opportunities**
 
 - **Product**: [KUDO](https://angel.co/company/kudo-meeting/jobs/913705-product-manager), [Uptime2020](https://jobs.all-hands.us/companies/uptime2020/jobs/product-manager-2-5943a3d1-9819-417b-aee9-fc6a563b276e)
-- **Growth**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076601003), [Levels](http://levels.link/growth), [Outschool](https://jobs.lever.co/outschool/4f18d9fe-516b-4285-a5df-357f6cff5b92)
-- **Design**: [Cascade](https://www.cascade.io/jobs/analytical-product-designer), [Invest Like The Best](http://investorfieldguide.com/hiring_design/), [Pachama](https://jobs.lever.co/pachama/f4f49853-9d59-4dcc-9d0b-143ca63a53d2), [ResQ](https://hire.withgoogle.com/public/jobs/getresqcom/view/P_AAAAAAJAAAZNCnYKqm8MiR), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Sourcetable](https://sourcetable.com/jobs#contract-designer), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444)
+- **Growth**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076601003), [Levels](https://levels.link/growth), [Outschool](https://jobs.lever.co/outschool/4f18d9fe-516b-4285-a5df-357f6cff5b92)
+- **Design**: [Cascade](https://www.cascade.io/jobs/analytical-product-designer), [Invest Like The Best](https://investorfieldguide.com/hiring_design/), [Pachama](https://jobs.lever.co/pachama/f4f49853-9d59-4dcc-9d0b-143ca63a53d2), [ResQ](https://hire.withgoogle.com/public/jobs/getresqcom/view/P_AAAAAAJAAAZNCnYKqm8MiR), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Sourcetable](https://sourcetable.com/jobs#contract-designer), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444)
 - **Engineering leader**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003), [Snackpass](https://jobs.lever.co/snackpass/00505223-bc85-4c28-8e4b-31217d05c2de)
 - **Frontend engineer**: [Cascade](https://www.cascade.io/jobs/front-end-product-engineer), [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Runway](https://www.notion.so/A-Product-first-Frontend-Engineer-beae09e5ae034664a38cb26573e8d403), [Transform](https://transformdata.io/careers/)
 - **Backend engineer**: [Sourcetable](https://sourcetable.com/jobs#backend-engineer), [Transform](https://transformdata.io/careers/)
-- **Fullstack engineer**: [Centered](https://www.notion.so/Software-Developer-e7cad269968e4d5aaeb1f6da9e282626), [Icebreaker](https://icebreaker.video/product-engineer), [Invest Like The Best](http://investorfieldguide.com/hiring_engineer/), [Runway](https://www.notion.so/A-Product-first-Full-stack-Engineer-5e056689b68048aeb1ccfea6ac73eb9e), [Snackpass](https://jobs.lever.co/snackpass/7c3bb72b-70d3-45ca-9dea-eea57ed5333d), [Wren](https://projectwren.com/careers/software-engineer)
+- **Fullstack engineer**: [Centered](https://www.notion.so/Software-Developer-e7cad269968e4d5aaeb1f6da9e282626), [Icebreaker](https://icebreaker.video/product-engineer), [Invest Like The Best](https://investorfieldguide.com/hiring_engineer/), [Runway](https://www.notion.so/A-Product-first-Full-stack-Engineer-5e056689b68048aeb1ccfea6ac73eb9e), [Snackpass](https://jobs.lever.co/snackpass/7c3bb72b-70d3-45ca-9dea-eea57ed5333d), [Wren](https://projectwren.com/careers/software-engineer)
 - **iOS engineer**: [Pairplay](https://www.notion.so/Lead-iOS-Developer-ba18577b6ba44ad68e45b8e7a957353c)
 - **Sales/BD**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4105169003), [KUDO](https://angel.co/company/kudo-meeting/jobs/649855-vice-president-of-sales), [Swayable](https://angel.co/company/swayable/jobs/808347-director-of-sales)
 - **Ops**: [Levels](https://levels.link/ops)

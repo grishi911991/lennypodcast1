@@ -4,7 +4,7 @@ subtitle: "As taught to us by Oceans Eleven"
 date: "2022-10-18"
 type: "newsletter"
 tags: ["strategy", "newsletter", "product-management", "design", "leadership", "go-to-market"]
-word_count: 1424
+word_count: 1528
 ---
 
 > ## Q: How do strategy, vision, mission, goals, and roadmap all work together? Where should I start?
@@ -18,7 +18,7 @@ First, some definitions:
 - **Roadmap:** What do we need to build in order to get there?
 - **Task:** What’s one unit of work we can tackle next?
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/da08427f-3cd6-4a15-bb11-11d93c68ac0b_2400x1186.png)
+![Image from Mission → Vision → Strategy → Goals → Roadmap → Task](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/da08427f-3cd6-4a15-bb11-11d93c68ac0b_2400x1186.png)
 
 #### Where should you start?
 
@@ -91,7 +91,7 @@ Some examples of visions and their associated goals:
 
 And finally, once you have your goals, you can align around and prioritize a **roadmap**. [Here’s a template](https://docs.google.com/spreadsheets/d/1zlx3RuidNOW40Zf7gh07p2SqoR53Ungv9JFT-PhHwxI/edit#gid=184965050) you can use.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/91b7d355-a384-43ec-92ae-8ff781deaed2_1600x588.png)
+![Image from Mission → Vision → Strategy → Goals → Roadmap → Task](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/91b7d355-a384-43ec-92ae-8ff781deaed2_1600x588.png)
 
 Within the roadmap, you break out individual **tasks**,the atomic unit of work for your teammates.
 
@@ -99,17 +99,17 @@ Why do you need goals before you align around a roadmap and prioritize tasks? Be
 
 That’s basically your plan as a product team, from the 10,000-foot mission to the day-to-day work of your team.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d3dfa1b5-19a1-4a43-8d95-d89fad9f0980_2400x1186.png)
+![Image from Mission → Vision → Strategy → Goals → Roadmap → Task](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d3dfa1b5-19a1-4a43-8d95-d89fad9f0980_2400x1186.png)
 
 As an example, here’s how it all fits together in the case of Tesla:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2acf78ea-a0c1-4a10-a280-26fc3b055557_2400x1186.png)
+![Image from Mission → Vision → Strategy → Goals → Roadmap → Task](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2acf78ea-a0c1-4a10-a280-26fc3b055557_2400x1186.png)
 
 And finally, let’s look at another “real-life” example:
 
 ## Mission → Vision → Strategy → Goals → Roadmap → Task, as taught to us by *Oceans Eleven*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ce345218-885e-4162-9e50-df262590e3cf_482x200.gif)
+![Image from Mission → Vision → Strategy → Goals → Roadmap → Task](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ce345218-885e-4162-9e50-df262590e3cf_482x200.gif)
 
 ### Mission: Rob the Bellagio, Mirage, and MGM Grand casinos, and get back at rival Terry Benedict
 
@@ -117,27 +117,27 @@ And finally, let’s look at another “real-life” example:
 
 ### Vision: Great wealth (and get back with Tess)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/09fca5c0-225a-48a3-8af7-a86730126e9e_356x200.gif)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/984e66dc-e41d-4044-bef5-12031a46bc71_482x200.gif)
+![Image from Mission → Vision → Strategy → Goals → Roadmap → Task](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/09fca5c0-225a-48a3-8af7-a86730126e9e_356x200.gif)![Image from Mission → Vision → Strategy → Goals → Roadmap → Task](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/984e66dc-e41d-4044-bef5-12031a46bc71_482x200.gif)
 
 ### Strategy: Get into casino cage → get through doors with code that changes every 12 hours → Get into an elevator that requires fingerprints and vocal verification → Get past two guards with Uzis → Get into the vault that all three casinos share → Steal money → Get away
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5ab8ccba-151e-40e4-bdf3-64c113d83155_482x200.gif)
+![Image from Mission → Vision → Strategy → Goals → Roadmap → Task](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5ab8ccba-151e-40e4-bdf3-64c113d83155_482x200.gif)
 
 ### Goal: Walk out with $150,000,000
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3b1c8ff3-733c-4b2e-a8a1-de34de7dc3c8_480x199.gif)
+![Image from Mission → Vision → Strategy → Goals → Roadmap → Task](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3b1c8ff3-733c-4b2e-a8a1-de34de7dc3c8_480x199.gif)
 
 ### Roadmap: Build a team of ~~10~~11, do reconnaissance at the Bellagio, find all of the routes in and out, tap into the power system, hack the security systems, create a precise replica of the vault, get security codes, find transportation, practice maneuvering through security systems, execute the plan, escape
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/48200814-d7a0-4c9b-910d-1dec863e583e_500x208.gif)
+![Image from Mission → Vision → Strategy → Goals → Roadmap → Task](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/48200814-d7a0-4c9b-910d-1dec863e583e_500x208.gif)
 
 ### Task: Arrive at the casino
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a658534a-4190-42e2-a4ef-26bf5d1663dc_350x200.gif)
+![Image from Mission → Vision → Strategy → Goals → Roadmap → Task](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a658534a-4190-42e2-a4ef-26bf5d1663dc_350x200.gif)
 
 ### It’s a wrap 💰
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b40775ca-81c1-45b5-af3a-d1027afd7e7e_480x199.gif)
+![Image from Mission → Vision → Strategy → Goals → Roadmap → Task](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b40775ca-81c1-45b5-af3a-d1027afd7e7e_480x199.gif)
 
 P.S. If you haven’t seen the movie, [it’s on Netflix](https://www.netflix.com/title/60021783).
 
@@ -154,7 +154,7 @@ P.S. If you haven’t seen the movie, [it’s on Netflix](https://www.netflix.co
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from Mission → Vision → Strategy → Goals → Roadmap → Task](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

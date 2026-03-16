@@ -4,10 +4,10 @@ subtitle: "Part three of my seven-part series on kickstarting and scaling a B2B 
 date: "2023-08-29"
 type: "newsletter"
 tags: ["startups", "b2b", "leadership", "design", "engineering", "b2c"]
-word_count: 6552
+word_count: 6612
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c572ff61-0f24-4cf5-b1f1-4e705e9fd94a_2014x1007.png)
+![Image from How to identify your ideal customer profile (ICP)](https://substack-post-media.s3.amazonaws.com/public/images/c572ff61-0f24-4cf5-b1f1-4e705e9fd94a_2014x1007.png)
 
 Welcome to part three of our series on how to kickstart and scale a B2B business:
 
@@ -23,7 +23,7 @@ Let’s jump right in.
 
 *A huge thank-you to **[Akshay Kothari](https://www.linkedin.com/in/akothari/)** (COO of Notion), **[Ali Ghodsi](https://www.linkedin.com/in/alighodsi/)** (CEO of Databricks), **[Barry McCardel](https://www.linkedin.com/in/barrymccardel/)** (CEO of Hex), **[Boris Jabes](https://www.linkedin.com/in/borisjabes/)** (CEO of Census), **[Calvin French-Owen](https://www.linkedin.com/in/calvinfo/)** (co-founder of Segment), **[Cameron Adams](https://www.linkedin.com/in/themaninblue/)** (co-founder and CPO of Canva), **[Christina Cacioppo](https://www.linkedin.com/in/ccacioppo/)** (CEO of Vanta), **[David Hsu](https://www.linkedin.com/in/dvdhsu/)** (CEO of Retool), **[Eilon Reshef](https://www.linkedin.com/in/eilonreshef/)** (CPO of Gong), **[Eric Glyman](https://www.linkedin.com/in/eglyman/)** (CEO of Ramp), **[Guy Podjarny](https://www.linkedin.com/in/guypo/)** (CEO of Snyk), **[Jori Lallo](https://www.linkedin.com/in/jorilallo/)** (co-founder of Linear), **[Julianna Lamb](https://www.linkedin.com/in/juliannaelamb/)** and **[Reed McGinley-Stempel](https://www.linkedin.com/in/reed-mcginley-stempel-17362245/)** (co-founders of Stytch), **[Keenan Rice](https://www.linkedin.com/in/keenanrice/)** (founding team), **[Mathilde Collin](https://www.linkedin.com/in/mathilde-collin-bb59492a/en/)** (CEO of Front), **[Rick Song](https://www.linkedin.com/in/rick-song-25198b24/)** (CEO of Persona), **[Rujul Zaparde](https://www.linkedin.com/in/rujulz/)** and **[Lu Cheng](https://www.linkedin.com/in/lu-cheng-973b7830/)** (co-founders of Zip), **[Ryan Glasgow](https://www.linkedin.com/in/ryanglasgow/)** (CEO of Sprig), **[Shahed Khan](https://www.linkedin.com/in/shahedkhan/)** (co-founder of Loom), **[Shishir Mehrotra](https://www.linkedin.com/in/shishirmehrotra/)** (CEO of Coda), **[Sho Kuwamoto](https://www.linkedin.com/in/shokuwamoto/)** (VP of Product of Figma), **[Spenser Skates](https://www.linkedin.com/in/spenserskates/)** (co-founder and CEO of Amplitude), and **[Tomer London](https://www.linkedin.com/in/tomerlondon/)** (co-founder and CPO of Gusto) for contributing to this series. Art by [Natalie Harney](https://www.natalieharney.com).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b7f6244b-8cdb-4c50-946a-726255a31b5e_2010x1005.png)
+![Image from How to identify your ideal customer profile (ICP)](https://substack-post-media.s3.amazonaws.com/public/images/b7f6244b-8cdb-4c50-946a-726255a31b5e_2010x1005.png)
 
 We’ve so far spent all of our time finding and validating a problem, but surprisingly, many (perhaps most?) of the B2B companies I researched spent just as much time on picking the problem as they did on figuring out *who* to solve the problem for. When they didn’t do this, they often regretted it.
 
@@ -50,7 +50,7 @@ Below, I’ll share a guide for nailing your ideal customer profile (ICP), dozen
 
 Through my interviews, I’ve gathered the initial ICPs of over a dozen startups. In the chart, and in the stories below, notice how most companies landed on exactly three attributes. Some had more, but no one had fewer. Also notice how specific these attributes get.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c2b296c3-8bd6-4088-8219-c0086e8ea22b_2276x4584.png)
+![Image from How to identify your ideal customer profile (ICP)](https://substack-post-media.s3.amazonaws.com/public/images/c2b296c3-8bd6-4088-8219-c0086e8ea22b_2276x4584.png)
 
 ## How to identify your ICP
 
@@ -227,7 +227,7 @@ And **Ramp** found Series A to late-stage was the right spot, versus early-stage
 >
 > Over time, we started seeing this mix shift: once you started getting into the Series A, B, and later-stage startups, the needs were different. They’d say, ‘Points aren’t going to change my business. I am spending too much. I want to be more profitable. I want to close my books on time.’
 >
-> ![](https://substack-post-media.s3.amazonaws.com/public/images/65082ddf-cb29-4ea3-a29c-1e77190288ba_1820x932.png)
+> ![Image from How to identify your ideal customer profile (ICP)](https://substack-post-media.s3.amazonaws.com/public/images/65082ddf-cb29-4ea3-a29c-1e77190288ba_1820x932.png)
 >
 > The revenue in this group was also an order to two orders of magnitude more. So we made a very explicit decision early on to focus on this group.
 >
@@ -375,7 +375,7 @@ To support each point, I’ve included select segments of the quotes above here 
 
 As a bonus, for inspiration, [here’s an ever-evolving doc](https://docs.google.com/spreadsheets/d/1DAajOv4KKm_cVMFgA694sP7mfFvieAPasWZVK_9TOcg/edit#gid=691141091) showing the initial ICPs of every B2B startup I can get my hands on:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/89227feb-20db-4e56-ae46-fa196364a116_2280x914.png)
+![Image from How to identify your ideal customer profile (ICP)](https://substack-post-media.s3.amazonaws.com/public/images/89227feb-20db-4e56-ae46-fa196364a116_2280x914.png)
 
 ## 📚 Further study
 
@@ -392,7 +392,7 @@ As a bonus, for inspiration, [here’s an ever-evolving doc](https://docs.google
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people who are passively open to new opportunities. I hand-review every application, and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
+![Image from How to identify your ideal customer profile (ICP)](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

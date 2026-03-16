@@ -1,5 +1,6 @@
 ---
 title: "This Week #0: Advice on growth, product, and leadership"
+subtitle: "As you may have noticed it’s been relatively dormant for the past few months 😬"
 date: "2019-09-12"
 type: "newsletter"
 tags: ["leadership", "strategy", "design", "growth", "newsletter", "analytics"]

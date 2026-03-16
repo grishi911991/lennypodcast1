@@ -4,7 +4,7 @@ subtitle: "Ten great interview questions for product managers, plus my favorite 
 date: "2021-06-15"
 type: "newsletter"
 tags: ["leadership", "career", "product-management", "design", "newsletter", "strategy"]
-word_count: 1820
+word_count: 1827
 ---
 
 [Share Lenny's Newsletter](https://www.lennysnewsletter.com/?action=share)
@@ -13,7 +13,7 @@ word_count: 1820
 
 Interviewing product managers is tough, mostly because the job of a PM is so broad and ill-defined. How does one interview one person for *ten* different jobs?
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7abc6cd1-f2a2-48de-ad7d-3bea8f1d0a6c_2048x1654.png)
+![Image from My favorite PM interview questions](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7abc6cd1-f2a2-48de-ad7d-3bea8f1d0a6c_2048x1654.png)
 
 The answer is you just do it. Building on [last month’s post](https://www.lennysnewsletter.com/p/jobs-of-product-manager) where I dissected the ten jobs of a product manager—based on reviewing 20+ PM career ladders at some of today’s biggest tech companies—in this post I’m going to share my favorite interview questions for PMs, one question per PM “job”. You don’t need to cover all ten questions in one session (i.e. you can split them across interviewers), and you may need to screen for fewer (or more!) areas based on the expectations of PMs at your company. My advice to you is to use this collection as inspiration and tailor your questions to your own needs.
 

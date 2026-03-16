@@ -4,10 +4,10 @@ subtitle: "Lessons from Substack, Netflix, Yelp, Discord, TikTok, Instagram, Cam
 date: "2022-07-12"
 type: "newsletter"
 tags: ["design", "startups", "b2c", "newsletter", "growth", "strategy"]
-word_count: 3499
+word_count: 3583
 ---
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/53899ed0-931b-4572-9e69-9c2fdbfe51e5_4096x2048.png)
+![Image from How to kickstart and scale a consumer business—Step 2: Identify your](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/53899ed0-931b-4572-9e69-9c2fdbfe51e5_4096x2048.png)
 
 Welcome to part two of our six-part series on kickstarting and scaling a consumer business. If you’re just joining us, here are links to previous posts, and a sense of what’s ahead:
 
@@ -22,7 +22,7 @@ Welcome to part two of our six-part series on kickstarting and scaling a consume
 
 Let’s get right into it.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/618b5342-04d5-402f-8106-81bc9c8ca596_4096x2048.png)
+![Image from How to kickstart and scale a consumer business—Step 2: Identify your](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/618b5342-04d5-402f-8106-81bc9c8ca596_4096x2048.png)
 
 In January 2010, when Ben Silbermann launched Pinterest, his initial growth strategy was to target his techie friends. He first emailed friends to let them know about his new site that lets you organize and share the things you love. “What’s the point?” they all asked. He then emailed all of his co-founders’ friends on the East Coast. No one cared. He emailed everybody he knew from his last job at Google, and all of his wife’s friends at Facebook.
 
@@ -54,7 +54,7 @@ As did [Andy Rachleff](https://mixergy.com/interviews/wealthfront-with-andy-rach
 
 > #### “If you want to build a big business, you don’t go after the big market first, because those people only buy based on references, and you don’t have the references. You need to create a beachhead, a niche you can dominate. Through references, you grow from that niche of early adopters.”
 
-As did [Paul Graham](http://www.paulgraham.com/):
+As did [Paul Graham](https://www.paulgraham.com/):
 
 > #### “Usually your initial group of users is small, for the simple reason that if there were something that large numbers of people urgently needed and that could be built with the amount of effort a startup usually puts into a version one, it would probably already exist.”
 
@@ -70,7 +70,7 @@ And [Julie Supan](https://review.firstround.com/what-i-learned-from-developing-b
 
 Nearly every successful consumer company nailed their super-specific who (though not always right away). Here are a bunch of examples:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/804f31f0-eb40-4f4a-aac6-36b109d4b06d_2374x5634.png)
+![Image from How to kickstart and scale a consumer business—Step 2: Identify your](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/804f31f0-eb40-4f4a-aac6-36b109d4b06d_2374x5634.png)
 
 ### How they found their super-specific who
 
@@ -114,7 +114,7 @@ Discord’s super-specific who was comically narrow:
 
 Substack went after successful online writers it suspected wanted to spend more time writing and less time dealing with email tools:
 
-> #### “It all started with Bill Bishop, author of [Sinocism](http://sinocism.com/), who I knew from my days as a reporter in Hong Kong (and later, a visiting reporter in China). He had been publishing Sinocism as a free newsletter for five years, and I was a reader. In 2017 he started telling his readers he was going to put up a paywall. This was around the time that Chris [Best] and I were talking about starting Substack. I asked Bill if he’d be interested in being Substack’s first publisher, and he said ‘Sure!’ So we built the first version of the product to suit his needs and iterated from there.”
+> #### “It all started with Bill Bishop, author of [Sinocism](https://sinocism.com/), who I knew from my days as a reporter in Hong Kong (and later, a visiting reporter in China). He had been publishing Sinocism as a free newsletter for five years, and I was a reader. In 2017 he started telling his readers he was going to put up a paywall. This was around the time that Chris [Best] and I were talking about starting Substack. I asked Bill if he’d be interested in being Substack’s first publisher, and he said ‘Sure!’ So we built the first version of the product to suit his needs and iterated from there.”
 >
 > #### —[Hamish McKenzie](https://www.linkedin.com/in/hamishmckenzie/), co-founder and COO
 
@@ -152,7 +152,7 @@ To help you identify your own super-specific who, start by taking your best gues
 
 A few examples of *good* and *bad* super-specific whos:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5562967f-e7de-498b-918a-04d353f88d7f_3572x2262.png)
+![Image from How to kickstart and scale a consumer business—Step 2: Identify your](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5562967f-e7de-498b-918a-04d353f88d7f_3572x2262.png)
 > #### “Who are the most desperate customers?” —[Michael Seibel](https://www.michaelseibel.com), head of Y Combinator
 
 Let’s get even more concrete. Take out a piece of paper (or [make a copy of this template](https://docs.google.com/document/d/19k7oXAYb9qkra6FTUMPljW75YZfUfWEr0eTITZvDe6s/edit)) and write your best guesses of these six attributes of your super-specific who, based on the exercise above:
@@ -178,7 +178,7 @@ Start simple. You can get more specific as you uncover which types of people get
 
 [Again, here’s the simple template](https://docs.google.com/document/d/19k7oXAYb9qkra6FTUMPljW75YZfUfWEr0eTITZvDe6s/edit?mode=html) (which includes pieces from future posts) to help you consolidate your thoughts:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ca02f656-317d-44c4-801a-d30ba5c911b7_1318x1372.png)
+![Image from How to kickstart and scale a consumer business—Step 2: Identify your](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ca02f656-317d-44c4-801a-d30ba5c911b7_1318x1372.png)
 
 If you’d like to go deeper, here are some of my favorite guides for coming up with your super-specific who:
 
@@ -241,7 +241,7 @@ Subscribe to make sure you don’t miss it.
 
 [Join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from How to kickstart and scale a consumer business—Step 2: Identify your](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join the collective to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

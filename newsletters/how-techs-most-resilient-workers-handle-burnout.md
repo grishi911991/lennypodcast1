@@ -4,7 +4,7 @@ subtitle: "Introducing ARMOR: a new framework building on our tech worker sentim
 date: "2025-06-17"
 type: "newsletter"
 tags: ["newsletter", "design", "ai", "career", "engineering", "b2c"]
-word_count: 3131
+word_count: 3176
 ---
 
 Three weeks ago, we shared the results of our first-ever large-scale [tech worker sentiment survey](https://www.lennysnewsletter.com/p/how-tech-workers-really-feel-about). The post generated [tons of conversations](https://www.linkedin.com/search/results/content/?keywords=lenny+tech+worker+sentiment+burnout&origin=SWITCH_SEARCH_VERTICAL&sid=AF5), in particular about burnout. Readers asked, “Who *are* these people who *aren’t* burned-out?”
@@ -15,7 +15,7 @@ Three weeks ago, we shared the results of our first-ever large-scale [tech worke
 2. *Have* felt burned-out but were able to deal with it *extremely effectively*
 3. Feel like they’ve cracked the “secret code” for dealing with burnout
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/11ddfea8-947c-46b6-8f21-6146f5137c70_1600x1242.png)
+![Image from How tech’s most resilient workers handle burnout](https://substack-post-media.s3.amazonaws.com/public/images/11ddfea8-947c-46b6-8f21-6146f5137c70_1600x1242.png)
 
 We ran open-ended, video-based surveys with about 175 respondents and interviewed about 15 people who reported low to no burnout in the original survey.
 
@@ -27,7 +27,7 @@ We call tech workers who manage to do this “burnout conquerors.”
 
 # Introducing ARMOR: five shields against burnout
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d965e5d4-23ba-47f0-af77-1a826b9b4212_2913x1991.png)
+![Image from How tech’s most resilient workers handle burnout](https://substack-post-media.s3.amazonaws.com/public/images/d965e5d4-23ba-47f0-af77-1a826b9b4212_2913x1991.png)
 
 My investigation revealed five core strategies for dealing with burnout. These strategies are the armor that tech workers are donning to protect themselves from burnout.
 
@@ -35,7 +35,7 @@ My investigation revealed five core strategies for dealing with burnout. These s
 
 Many people we heard from immediately identified that autonomy is a critical ingredient to being happy at work.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f9fe8588-bea0-4f43-bb41-dab4a6eeb394_1200x1374.png)
+![Image from How tech’s most resilient workers handle burnout](https://substack-post-media.s3.amazonaws.com/public/images/f9fe8588-bea0-4f43-bb41-dab4a6eeb394_1200x1374.png)
 
 We also saw this again and again in our research.
 
@@ -99,7 +99,7 @@ Breaks are necessary and reasonable for the roles and responsibilities we all ha
 
 We heard a lot about the types of breaks that are successful in helping people prevent burnout. We categorized them into three types.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e7cb9bf1-68a9-44bd-a273-8d436a19b90e_2631x3934.png)
+![Image from How tech’s most resilient workers handle burnout](https://substack-post-media.s3.amazonaws.com/public/images/e7cb9bf1-68a9-44bd-a273-8d436a19b90e_2631x3934.png)
 
 ## **M: Maintenance rituals**
 
@@ -225,7 +225,7 @@ There was also a consensus among our burnout conquerors that, at work, who you s
 
 To find out how protected you are from the burnout that’s affecting the majority of tech workers, answer these questions for yourself now and any time you feel those feelings creeping in:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2d14d6c3-5da3-46b4-b428-65fd5ee70765_2631x5907.png)
+![Image from How tech’s most resilient workers handle burnout](https://substack-post-media.s3.amazonaws.com/public/images/2d14d6c3-5da3-46b4-b428-65fd5ee70765_2631x5907.png)
 
 If you’d like to assess your burnout, take our burnout check [here](https://theburnoutcheck.com/).
 

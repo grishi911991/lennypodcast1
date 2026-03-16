@@ -4,7 +4,7 @@ subtitle: "Insights from today's biggest marketplaces, including Airbnb, DoorDas
 date: "2019-12-10"
 type: "newsletter"
 tags: ["strategy", "newsletter", "growth", "design", "startups", "go-to-market"]
-word_count: 2077
+word_count: 2105
 ---
 
 > **“Lyft was always supply constrained. It was obvious to everyone.** You open up the app on a Friday night and there were no cars available. Instead, you got a Lyft message saying sorry, try again later. We eventually ended up having to build a waitlist for supply to catch up to demand.
@@ -37,11 +37,11 @@ At some point, if enough pieces fall in place and the flywheel starts to whirl, 
 
 Around this time, you will also begin to find that your early tactics and assumptions become increasingly less effective. Is your marketplace still supply-constrained — maybe it’s demand constrained now? Should you keep building out a sales force, or focus on productizing everything? How do you maintain the high-quality experience your customers have come to rely on as you scale? These are some of the questions I’m most frequently asked by teams at marketplaces that are starting to scale up. **And, as it happens, these are the same questions we’ll explore over the next few posts — starting with how to determine if you are supply or demand constrained** 🤹‍♂️
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2be334c8-f415-4c04-bddb-c16eca2c9874_2134x1532.png)
+![Image from How To Know If You're Supply or Demand Constrained 🤹‍♂️ - Phase 2 of](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2be334c8-f415-4c04-bddb-c16eca2c9874_2134x1532.png)
 
 Before we dive in — how do you know when it’s time to “scale”? It’s rarely a binary decision, but few signals to look for:
 
-1. You believe that you have PMF. Again, read [this](http://abovethecrowd.com/2012/11/13/all-markets-are-not-created-equal-10-factors-to-consider-when-evaluating-digital-marketplaces/) and listen to [this](https://tim.blog/2019/11/25/starting-greatness-mike-maples/) for excellent advice on this topic. A simple heuristic is that retention and growth are healthy in your early geo/category.
+1. You believe that you have PMF. Again, read [this](https://abovethecrowd.com/2012/11/13/all-markets-are-not-created-equal-10-factors-to-consider-when-evaluating-digital-marketplaces/) and listen to [this](https://tim.blog/2019/11/25/starting-greatness-mike-maples/) for excellent advice on this topic. A simple heuristic is that retention and growth are healthy in your early geo/category.
 2. You have a strong hypothesis for how to launch a new market or category.
 3. There is a strong competitive threat and you need to respond.
 
@@ -51,7 +51,7 @@ Unlike Phase 1, where 80% of the companies I looked at focused on supply growth 
 
 **Side-note: What does being supply-constrained or demand-constrained even mean?** It simply means that your *biggest* constraint to driving additional transactions is a lack of supply (e.g. Airbnb Homes, Uber drivers) or a lack of demand (e.g. Rover dog owners, TaskRabbit customers). In theory, you always want more of both, but in many cases adding more of one side doesn’t actually lead to growth. Your resources are better spent elsewhere.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6fd095b7-c30f-4b4d-9cfd-57b0002ff4b2_2134x297.png)
+![Image from How To Know If You're Supply or Demand Constrained 🤹‍♂️ - Phase 2 of](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6fd095b7-c30f-4b4d-9cfd-57b0002ff4b2_2134x297.png)
 
 #### A very large share of marketplaces are always supply constrained
 

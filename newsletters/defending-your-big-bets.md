@@ -4,18 +4,18 @@ subtitle: "Issue 69"
 date: "2021-03-16"
 type: "newsletter"
 tags: ["leadership", "design", "product-management", "career", "newsletter", "engineering"]
-word_count: 1358
+word_count: 1382
 ---
 
 > ## Q: I work at a big company and my team and I keep trying to launch a “big bet” project (one with a lot of upside but that’ll take a while to build), and our resources keep getting pulled away. Any advice for maintaining support for a big bet?
 
 I like to think of a “big bet” project like a highly-experimental new weapon that you’re trying to smuggle to the front. There are forces at play that want this project squashed, and if you charge ahead without the proper support or make any missteps, you’ll get discovered and taken out.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ee784fc8-ff01-4122-ad7d-0b2726269dee_425x228.gif)
+![Image from Defending your big bets](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ee784fc8-ff01-4122-ad7d-0b2726269dee_425x228.gif)
 
 The solution is to create “cover fire.”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/068bcb72-6b9d-4e17-9a89-f3e82539555c_478x200.gif)
+![Image from Defending your big bets](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/068bcb72-6b9d-4e17-9a89-f3e82539555c_478x200.gif)
 
 You do this by consistently shipping small but consistent wins: moving your KPIs, hitting goals, and showing progress. With this cover in place, you’ll be able to smuggle the big bet through and emerge on the other side with a game-changing new product.
 
@@ -23,7 +23,7 @@ I’ve done this time and again, and I’ve found this strategy to be the only w
 
 Tactically, my rule of thumb is to spend 80% of my team’s time on short-term low-risk incremental wins, and 20% on high-risk, long-term bets. This way, we can continue to move our KPIs while bringing our big bet alongside. Here’s how that might look on a roadmap:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/68ce757d-e4fe-4d01-b247-8087645e0e68_953x315.png)
+![Image from Defending your big bets](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/68ce757d-e4fe-4d01-b247-8087645e0e68_953x315.png)
 
 This doesn’t need to be nefarious or secretive — in fact, I recommend you share this strategy with your manager. The whole idea is that your team doesn’t go for long periods of time without showing any impact on the business (which your manager will also appreciate).
 
@@ -35,7 +35,7 @@ Why does this work? If you *only* work on long-term big bets, without showing an
 
 Even you do have the trust and cover of the current leaders, people and priorities change. When there are new fires, people will come looking for non-essential projects in progress to pull resources from. If your project hasn’t shown any concrete benefits for a while, and the upside is uncertain, it’ll be easy picking.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/13ad2133-fc79-411f-949b-f8588235bdcd_200x227.gif)
+![Image from Defending your big bets](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/13ad2133-fc79-411f-949b-f8588235bdcd_200x227.gif)
 
 *Note: This advice applies mostly to larger companies, and to the average team. Some teams are top-down designated to work on long-term high-risk projects, in which case this is less likely to be an issue. Similarly, at early-stage startups, most everything you work on is a high-risk long-term big bet. If this isn’t an issue for you, don’t sweat it.*
 

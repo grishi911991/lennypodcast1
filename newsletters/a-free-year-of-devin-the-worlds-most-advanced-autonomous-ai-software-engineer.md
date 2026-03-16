@@ -4,12 +4,12 @@ subtitle: "Insider subscribers now get $1,350/year of Devin, on top of 15 additi
 date: "2025-10-07"
 type: "newsletter"
 tags: ["newsletter", "design", "ai", "engineering", "leadership", "b2b"]
-word_count: 1079
+word_count: 1139
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Favorite AI and PM courses](https://maven.com/lenny) | [Favorite public speaking course](https://ultraspeaking.com/lennyslist?via=lenny)***
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/caad4bfb-89ca-401e-a0cf-bc40d09870a5_2912x2267.png)
+![Image from A free year of Devin: the world’s most advanced autonomous AI software engineer](https://substack-post-media.s3.amazonaws.com/public/images/caad4bfb-89ca-401e-a0cf-bc40d09870a5_2912x2267.png)
 
 The vision for the Lenny’s Newsletter [Product Pass](https://www.lennysnewsletter.com/p/productpass) is to give you access to the most cutting-edge and important tools and technologies, so that you can experience them—not just read about them. Beginning this week, I’ll be adding a new premium product to the collection each month. Some will be available to all annual subscribers, while others will be exclusive to [Insiders](https://www.lennysnewsletter.com/subscribe?plan=founding) (our premium annual tier).
 
@@ -37,7 +37,7 @@ It’s the most widely deployed enterprise-ready AI engineer on the market, and 
 
 1. [Claire Vo](https://www.linkedin.com/in/clairevo/) told me that Devin is the #2 contributor to her six-figure [ChatPRD](https://www.chatprd.ai/) business (behind only her, for now) and touches 100% of their PRs, by reviewing code, updating documentation, or writing all of the code. [Here’s Claire’s interview with Devin co-creator Scott Wu](https://www.youtube.com/watch?v=7m_xKFqSxTo).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/75d136d7-3d1c-4525-a55c-1e4ac5a09f40_1836x482.png)
+![Image from A free year of Devin: the world’s most advanced autonomous AI software engineer](https://substack-post-media.s3.amazonaws.com/public/images/75d136d7-3d1c-4525-a55c-1e4ac5a09f40_1836x482.png)
 2. [Sahil Lavingia](https://x.com/shl) has been proudly sharing that Devin is [Gumroad](https://gumroad.com/)’s #1 contributor of code, with over 1,500 merged PRs (averaging 10 per day).
 3. [Dan Shipper](https://x.com/danshipper) said, “Working with Devin is familiar because it feels like adding a few junior engineers to your team. You toss them tasks, and they’ll get started with enthusiasm . . . It’s programming leverage—it’s productivity power.” [Here’s Dan’s chat with Scott Wu](https://youtu.be/ectyyex0IBo?si=CPiMhXm-uKbScnlC&t=1773) comparing Devin to Claude Code.
 
@@ -45,7 +45,7 @@ It’s the most widely deployed enterprise-ready AI engineer on the market, and 
 
 4. Devin ranks #1 in the [Builder Arena](https://www.designarena.ai/builder), ahead of Cursor, Lovable, Replit, and Figma Make—a benchmark based on thousands of people blindly comparing the output of each AI’s product being given the same prompt.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b27c1b94-27b7-442c-9df0-cc1d49ae3981_2578x1312.png)
+![Image from A free year of Devin: the world’s most advanced autonomous AI software engineer](https://substack-post-media.s3.amazonaws.com/public/images/b27c1b94-27b7-442c-9df0-cc1d49ae3981_2578x1312.png)
 
 5. Also, [Scott Wu](https://www.linkedin.com/in/scott-wu-8b94ab96/) (CEO of [Cognition](https://cognition.ai)) is something else:
 
@@ -70,7 +70,7 @@ The goal is to take on all of the lower-level work so that you have more time to
 
 Check out their [website](https://devin.ai) for more.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f16380f5-6744-4264-bcd9-c36e743cd057_2752x1084.png)
+![Image from A free year of Devin: the world’s most advanced autonomous AI software engineer](https://substack-post-media.s3.amazonaws.com/public/images/f16380f5-6744-4264-bcd9-c36e743cd057_2752x1084.png)
 
 ### **How to redeem the deal**
 

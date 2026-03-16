@@ -4,7 +4,7 @@ subtitle: "Introducing the ARIA framework"
 date: "2024-04-16"
 type: "newsletter"
 tags: ["growth", "design", "analytics", "leadership", "b2b", "newsletter"]
-word_count: 3978
+word_count: 4370
 ---
 
 *P.S. Check out my **[PM recruiting service](https://www.lennysjobs.com/)** (helping you hire Sr. PMs and VPs), **[Lennybot](https://www.lennybot.com/)** (an AI chatbot trained on my newsletter posts, podcast interviews, and more), and my **[swag store](https://lennyswag.com/)****(great gifts for your favorite PM, or yourself!).*
@@ -15,7 +15,7 @@ Every major tech company, including [Facebook](https://www.youtube.com/watch?v=U
 
 Below, guest author [Ken Rudin](https://www.linkedin.com/in/kenrudin/) shares his home-grown **ARIA framework**. Ken’s background is bonkers: He was the first SVP of Products and Engineering at **Salesforce**, led the Growth and Analytics team at **Zynga**, was one of the earliest senior execs on the legendary growth team at **Facebook**, and went on to lead growth at **Google** (including leading growth for Google search, ads, cloud, and even their behavioral science work). Most recently, at **ThoughtSpot** (an AI-enabled analytics vendor) he helped transition their growth motion from a traditional sales-led B2B SaaS model to product-led growth. For more from Ken, make sure to follow him on [LinkedIn](https://www.linkedin.com/in/kenrudin/).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/369636fb-7e54-4f19-bb93-82edd11170b6_4000x2000.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/369636fb-7e54-4f19-bb93-82edd11170b6_4000x2000.png)
 
 Ask most product teams how they plan to drive more growth, and you’ll frequently hear the same answer: we need more features. More features will make the product more useful, which will lead to more engagement and retention, which will lead to more revenue. Or so the thinking goes.
 
@@ -43,7 +43,7 @@ When I’ve looked for a framework for increasing engagement with existing featu
 
 ARIA has four key principles: **Analyze**, **Reduce**, **Introduce**, and **Assist**:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c9e605e5-738d-477c-abba-e19c16af824f_2274x1196.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/c9e605e5-738d-477c-abba-e19c16af824f_2274x1196.png)
 
 This isn’t a one-and-done process, however. The intent is not to choose a feature, go through the four principles once, and then move on to the next feature. Instead, it’s meant to be an ongoing process—sort of like having an implicit Repeat principle as the last step of the framework (though changing the name to ARIAR just doesn’t sound as good. 😁)
 
@@ -61,7 +61,7 @@ A *correlation analysis* will tell you how strongly the use of a feature is rela
 
 *Examples of key features:*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3d416cd8-6704-4ce7-bca1-5e4e021cc78d_1744x482.png)![](https://substack-post-media.s3.amazonaws.com/public/images/0022a9f8-118f-43c0-9f27-dbe8175dc822_1744x1446.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/3d416cd8-6704-4ce7-bca1-5e4e021cc78d_1744x482.png)![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/0022a9f8-118f-43c0-9f27-dbe8175dc822_1744x1446.png)
 
 #### 1.2 Calculate usage metrics for key features
 
@@ -69,17 +69,17 @@ Once you’ve identified your set of key features, the next step is to gather da
 
 When analyzing usage, it’s helpful to look at the different stages of feature adoption:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d3b3a628-b52b-448b-8283-bcf7927e449c_1570x578.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/d3b3a628-b52b-448b-8283-bcf7927e449c_1570x578.png)
 
 If using the feature requires multiple steps (which is true for most features), then you also want to measure completion rates. For example, of the Gmail users who start the process of adding another email account (like a Microsoft Outlook account) to their current Gmail account, what percentage complete that process?
 
 One final important metric to measure is success rate. This doesn’t apply to every feature, but many features have a concept of a successful outcome for the user. For instance, what percentage of resumes submitted for a job opening on Indeed receive a call back from the employer? Or what percentage of apartment searches on Apartments.com return at least one result that meets the user’s search criteria?
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/473cabdb-e45c-4b90-aea5-841f09890062_1576x382.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/473cabdb-e45c-4b90-aea5-841f09890062_1576x382.png)
 
 When I was an advisor to Roblox in their early days, many of our growth wins came from focusing on success rates. For example, our analysis showed that making frequent changes to your avatar was strongly correlated with user retention, particularly for new users. But we saw that about 20% of visits to the Avatar Shop were “unsuccessful”—users would leave the shop without changing their avatar. By adding the ability to sort clothing and accessories to show newest or best-selling items first, and adding simple search capabilities, we were able to increase the success rate of these Avatar Shop visits significantly, increasing the frequency of avatar changes, and ultimately increasing new-user retention by a couple percent. 🎯
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a71ed6e4-7ffc-407e-b21a-6e7170fae01e_3048x1406.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/a71ed6e4-7ffc-407e-b21a-6e7170fae01e_3048x1406.png)
 
 Final tip: When analyzing these metrics, segment your users by how long they’ve been using your product (such as 0-30 days, 31-90 days, and 91+ days). This helps you see which features are adopted early in a user’s journey and which take more time.
 
@@ -97,7 +97,7 @@ Most features have multiple steps. Every time you ask a user to click, tap, or t
 
 *Examples of reducing steps in the process:*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d788fb59-f865-4e67-a0ce-c64c63ded165_1742x1600.png)![](https://substack-post-media.s3.amazonaws.com/public/images/577f902c-263d-4c25-8068-f017d3667e7b_1744x1602.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/d788fb59-f865-4e67-a0ce-c64c63ded165_1742x1600.png)![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/577f902c-263d-4c25-8068-f017d3667e7b_1744x1602.png)
 
 #### 2.2 Reduce effort per step
 
@@ -109,7 +109,7 @@ You know how it’s usually easier to start with content that’s close to what 
 
 *Examples of editing vs. creating from scratch:*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/08f6a83a-fda3-48e8-bc41-9f24f589ed9b_1742x1100.png)![](https://substack-post-media.s3.amazonaws.com/public/images/83d99db4-2157-42f8-9643-80fdf024ac54_1742x1156.png)![](https://substack-post-media.s3.amazonaws.com/public/images/e9eb399d-3759-4dcb-853b-e98b6c3c73b8_1744x384.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/08f6a83a-fda3-48e8-bc41-9f24f589ed9b_1742x1100.png)![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/83d99db4-2157-42f8-9643-80fdf024ac54_1742x1156.png)![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/e9eb399d-3759-4dcb-853b-e98b6c3c73b8_1744x384.png)
 
 ##### b. Use smart defaults
 
@@ -117,7 +117,7 @@ Another way to reduce effort is to intelligently prefill default values.
 
 *Examples of using smart defaults:*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c0471355-b25f-4af3-b495-e64cc4aa0e80_1742x912.png)![](https://substack-post-media.s3.amazonaws.com/public/images/4578aaf7-f9c2-47d3-b391-0de5b212d712_1742x1050.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/c0471355-b25f-4af3-b495-e64cc4aa0e80_1742x912.png)![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/4578aaf7-f9c2-47d3-b391-0de5b212d712_1742x1050.png)
 
 ##### c. Enable users to click or tap rather than type
 
@@ -125,7 +125,7 @@ Asking the user to enter information by typing is an overlooked but very real so
 
 *Examples of clicking or tapping vs. typing:*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1daf12f3-339e-4d4b-8c73-ec30c6561444_1742x712.png)![](https://substack-post-media.s3.amazonaws.com/public/images/8b1bb4a3-be9d-4d5c-886d-7a2a11d40599_1744x1320.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/1daf12f3-339e-4d4b-8c73-ec30c6561444_1742x712.png)![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/8b1bb4a3-be9d-4d5c-886d-7a2a11d40599_1744x1320.png)
 
 #### 2.3 Reduce cognitive load
 
@@ -133,7 +133,7 @@ We can’t have a discussion about removing friction in your product without at 
 
 You’ll uncover which concepts in your product are unfamiliar to your users. For example, I love Notion as an all-purpose note-taking and productivity tool, but I know several people who tried to switch from Evernote to Notion and had trouble getting their head around Notion’s central concepts of “blocks” and “databases.” A big part of Notion’s success (and that of other companies like Figma and Airtable) is due to their heavy investment in building templates that introduce users to core concepts by showing them in action, making them less conceptual and more tangible. (I discuss templates more in the Assist section below.) Notion created over 150 templates for different use cases, and users can also create and publicly share their own—see screenshot below. If it’s absolutely necessary to introduce your users to unfamiliar concepts, be prepared to spend a fair bit of time and resources finding ways to help people easily understand them.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/37bf9900-2129-4097-a6a0-6680a4912c83_1600x1009.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/37bf9900-2129-4097-a6a0-6680a4912c83_1600x1009.png)
 
 ### Principle #3: Introduce
 
@@ -147,13 +147,13 @@ The first step to introducing a feature is to simply increase users’ awareness
 
 Product teams often rely on the new-user onboarding flow to introduce key features, but there’s a limit to how much functionality you can show a new user before you overwhelm them. Or they rely on What’s New pop-ups, but their effectiveness is questionable. (I’m sure I’m not the only one who reflexively closes these pop-ups without reading them. Particularly when they take over my entire screen, blocking me from my games! 🎮 )
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/73f7fd3a-a488-4203-a305-a94aaf01de1f_462x968.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/73f7fd3a-a488-4203-a305-a94aaf01de1f_462x968.png)
 
 Fortunately, there’s a better way. The right time to introduce a feature is to introduce it *in context*, which means at a point when the user is most likely to want to use it. Compared with a user who is simply told about a feature, a user who is told about a feature *when they need it* is much more likely to use that feature and remember it.
 
 *Examples of increasing feature awareness in context:*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/543e21e6-4346-4988-8a14-ee993bf8f5e8_1398x1680.png)![](https://substack-post-media.s3.amazonaws.com/public/images/719cab8f-87bf-4efb-9c0e-684912a933ac_1744x468.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/543e21e6-4346-4988-8a14-ee993bf8f5e8_1398x1680.png)![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/719cab8f-87bf-4efb-9c0e-684912a933ac_1744x468.png)
 
 #### 3.2 Motivate the user to use the feature
 
@@ -165,7 +165,7 @@ Don’t assume users understand the value of a feature. Instead, spell out what 
 
 *Example of describing benefits:*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/eb7c09e2-c682-4c7a-8713-cc8a3696fc20_1746x1094.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/eb7c09e2-c682-4c7a-8713-cc8a3696fc20_1746x1094.png)
 
 ##### b. Highlight different use cases
 
@@ -173,7 +173,7 @@ Another way to motivate users to engage more with a feature is to introduce them
 
 *Examples of highlighting different use cases:*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4ce05acf-67e3-4be8-9e75-3c246fe2c21c_1746x1346.png)![](https://substack-post-media.s3.amazonaws.com/public/images/17c2a335-1f59-4a28-849c-72b308d4057a_1748x1062.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/4ce05acf-67e3-4be8-9e75-3c246fe2c21c_1746x1346.png)![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/17c2a335-1f59-4a28-849c-72b308d4057a_1748x1062.png)
 
 ### Principle #4: Assist
 
@@ -185,7 +185,7 @@ We’ve all had the experience of navigating to a tab for the first time, only t
 
 *Example of empty-state guidance:*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e0f70198-092c-4535-930e-7500bbf765fa_1748x1244.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/e0f70198-092c-4535-930e-7500bbf765fa_1748x1244.png)
 
 #### 4.2 Offer templates
 
@@ -193,7 +193,7 @@ Templates assist users in successfully accomplishing their goals by incorporatin
 
 *Examples of using templates:*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/446e7dc9-371c-46d1-8947-48a32d3ee4f5_1746x1032.png)![](https://substack-post-media.s3.amazonaws.com/public/images/006f6744-8630-40c0-87d5-2ee7ec4436f8_1742x1086.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/446e7dc9-371c-46d1-8947-48a32d3ee4f5_1746x1032.png)![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/006f6744-8630-40c0-87d5-2ee7ec4436f8_1742x1086.png)
 
 #### 4.3 Create error messages that are actually helpful
 
@@ -201,7 +201,7 @@ When a user makes a mistake and sees an error message, use that as an opportunit
 
 *Example of a helpful error message:*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6613b43a-b605-4846-a3f5-a9ce0bc44c1b_1744x1092.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/6613b43a-b605-4846-a3f5-a9ce0bc44c1b_1744x1092.png)
 
 ### Conclusion
 
@@ -209,7 +209,7 @@ Frequently, the best way to accelerate product growth is to increase engagement 
 
 By **analyzing** data to identify the key features to focus on, **reducing** the friction of using those features, **introducing** those features to users at the right time, and **assisting** users in using those features successfully, you’ll be covering the main ways that I’ve seen product teams successfully increase overall product engagement and retention. Good luck!
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2f20c60d-7c0e-435b-acee-5172c363cb2c_647x628.png)
+![Image from How to accelerate growth by focusing on the features you already have](https://substack-post-media.s3.amazonaws.com/public/images/2f20c60d-7c0e-435b-acee-5172c363cb2c_647x628.png)
 
 P.S. I love hearing about and sharing examples of the ARIA principles in action in successful products. If you have examples that you’d like to share, I’d be grateful if you’d give a quick summary in the comments below (and doubly grateful if you include a link to screenshots). It’s a great way to help others by sharing ideas of approaches they might be able to use in their own products.
 

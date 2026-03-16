@@ -4,7 +4,7 @@ subtitle: "A three-week part-time live course with in-depth lectures, real-world
 date: "2021-11-05"
 type: "newsletter"
 tags: ["product-management", "analytics", "career", "design", "leadership", "strategy"]
-word_count: 494
+word_count: 530
 ---
 
 Hey there,
@@ -13,7 +13,7 @@ This is just a quick note to let you know that I’ve opened up applications for
 
 It’s targeted at new PMs (<2 years of experience), and will run 11/29-12/17. The course is part-time (evenings PST), and fits into a busy PM schedule. This is the course I wish I had when I was starting out.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/81559f36-a746-4fef-8254-57aef893bff9_2022x938.png)
+![Image from 🚨 Applications now open for my live course—Product Management Fundamentals](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/81559f36-a746-4fef-8254-57aef893bff9_2022x938.png)
 
 In addition to live lectures, real-world assignments, group breakouts, and meeting 100+ other early-career PMs, you’ll also learn from amazing guest speakers, including:
 
@@ -45,7 +45,7 @@ Many students from the first cohort credit the course with helping them get a pr
 
 What a few other folks have had to say:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/43f0bf83-4ec3-444c-b0fb-d6a6641e426c_1170x272.png)![Image](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1c2c4b30-631c-4514-bf63-58374903d0ad_846x216.png)![Image](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/037c0abc-a096-4653-85e4-dc7da3a42f26_1172x432.jpeg)![Image](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/299dacdb-c346-4c89-9d1d-12081536dd62_1168x268.jpeg)![Image](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/be34ec1f-ec50-4df1-8a2a-e309aa062298_1170x494.jpeg)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8edaf25b-ce8c-4615-aabf-0905eabc9089_1180x220.png)
+![Image from 🚨 Applications now open for my live course—Product Management Fundamentals](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/43f0bf83-4ec3-444c-b0fb-d6a6641e426c_1170x272.png)![Image](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1c2c4b30-631c-4514-bf63-58374903d0ad_846x216.png)![Image](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/037c0abc-a096-4653-85e4-dc7da3a42f26_1172x432.jpeg)![Image](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/299dacdb-c346-4c89-9d1d-12081536dd62_1168x268.jpeg)![Image](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/be34ec1f-ec50-4df1-8a2a-e309aa062298_1170x494.jpeg)![Image from 🚨 Applications now open for my live course—Product Management Fundamentals](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8edaf25b-ce8c-4615-aabf-0905eabc9089_1180x220.png)
 
 Spots are limited, so apply now 👇
 

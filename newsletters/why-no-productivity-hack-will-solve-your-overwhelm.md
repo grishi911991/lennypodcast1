@@ -4,7 +4,7 @@ subtitle: "How the Internal Family Systems model can help you listen to your inn
 date: "2024-10-15"
 type: "newsletter"
 tags: ["design", "leadership", "newsletter", "startups", "career", "product-management"]
-word_count: 5101
+word_count: 5161
 ---
 
 When I was working on a post about [productivity tactics](https://www.lennysnewsletter.com/p/time-management-techniques-that-actually) (which went on to become one of my all-time most popular), I shared a draft with my Newsletter Fellow [Natalie Rothfels](https://www.linkedin.com/in/nrothfels). She is a former product leader and now a full-time exec coach, and I had a feeling she’d have thoughts. Boy did she:
@@ -13,9 +13,9 @@ When I was working on a post about [productivity tactics](https://www.lennysnews
 
 I knew I needed to hear more. This post is Natalie’s answer to anyone who’s struggling to keep their head above water at work. It’s one of the most powerful posts I’ve published, and I truly encourage you to create space to read it.
 
-*[Natalie](https://www.linkedin.com/in/nrothfels) is an executive coach who works with co-founders and executive teams, helping them build interpersonal skills to become more effective leaders. She spent a decade as a product manager building educational tools at [Quizlet](https://quizlet.com/gb) and [Khan Academy](https://www.khanacademy.org/) and now helps leaders build their emotional intelligence, influence, relationships, and ability to navigate conflict. She is a certified Internal Family Systems practitioner and a facilitator for Stanford Graduate School of Business’s Interpersonal Dynamics course, aka “Touchy Feely.” She also recently launched [The Ripple Deck](http://rippledeck.com/), a facilitation tool for building connection. You can follow her on [LinkedIn](https://www.linkedin.com/in/nrothfels) and [X](https://x.com/natatouille).*
+*[Natalie](https://www.linkedin.com/in/nrothfels) is an executive coach who works with co-founders and executive teams, helping them build interpersonal skills to become more effective leaders. She spent a decade as a product manager building educational tools at [Quizlet](https://quizlet.com/gb) and [Khan Academy](https://www.khanacademy.org/) and now helps leaders build their emotional intelligence, influence, relationships, and ability to navigate conflict. She is a certified Internal Family Systems practitioner and a facilitator for Stanford Graduate School of Business’s Interpersonal Dynamics course, aka “Touchy Feely.” She also recently launched [The Ripple Deck](https://rippledeck.com/), a facilitation tool for building connection. You can follow her on [LinkedIn](https://www.linkedin.com/in/nrothfels) and [X](https://x.com/natatouille).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/74fa8d2e-ac36-4227-9461-0f0585d3aaf3_4000x2000.png)
+![Image from Why no productivity hack will solve your overwhelm](https://substack-post-media.s3.amazonaws.com/public/images/74fa8d2e-ac36-4227-9461-0f0585d3aaf3_4000x2000.png)
 
 My coaching clients usually come to me feeling stuck, burnt-out, and looking for productivity tricks. They are trying to strong-arm their way through overwhelm and exhaustion using coping mechanisms and tactics that were once effective but no longer are. So they bring their desperation to me, hoping for another framework for time management.
 
@@ -25,7 +25,7 @@ To get to the next level externally, they have to start by looking inside.
 
 As you turn your attention inward, you won’t find a singular *you* but instead many different parts that make up who you are. Some parts help you manage your time, and other parts help you lose track of time entirely; some think analytically, and others work intuitively and non-linearly; some strive for individual excellence, and others prioritize collaboration with your colleagues; some feel competent and confident, and others criticize you and tell you you’re not enough.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2bcc3617-c10d-45d7-83fd-1b440888fa98_2034x918.png)
+![Image from Why no productivity hack will solve your overwhelm](https://substack-post-media.s3.amazonaws.com/public/images/2bcc3617-c10d-45d7-83fd-1b440888fa98_2034x918.png)
 
 When these parts are especially loud or in conflict with each other, this is a predominant reason you find yourself stuck, procrastinating, overwhelmed, or burnt-out.
 
@@ -51,7 +51,7 @@ In this piece, I’ll guide you through the same process I used with Gustavo to 
 
 Imagine you’re driving a bus. But it’s not just you in the vehicle—the bus is filled with different parts of yourself, each with its own perspective, needs, and fears. Some are shouting directions, others are arguing about the route, one is perfectly relaxed and chilled out, and a few are observing from the back, scared the chaos is never going to end. Frequently, one part runs up to grab the wheel and steer you in an unexpected direction. Soon, another part follows and shifts your course again.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/051996d1-7035-4f80-9d0b-8b03db6d0de9_2048x788.png)
+![Image from Why no productivity hack will solve your overwhelm](https://substack-post-media.s3.amazonaws.com/public/images/051996d1-7035-4f80-9d0b-8b03db6d0de9_2048x788.png)
 
 This is the first key principle I want to highlight from the IFS model: **we all have many parts**.We are not just one monolithic self that’s the same in every context or has a fixed personality.
 
@@ -59,7 +59,7 @@ If you listen to all the parts on the bus at once, it can sound like total mayhe
 
 Let’s bring this to life with a personal example. As I sit down to draft this article, I’m aware of a variety of different parts on my bus.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d9106bb7-f35d-40f8-ac5c-330a5dbf83f3_2048x1258.png)
+![Image from Why no productivity hack will solve your overwhelm](https://substack-post-media.s3.amazonaws.com/public/images/d9106bb7-f35d-40f8-ac5c-330a5dbf83f3_2048x1258.png)
 
 **One part is hopeful and excited.** She takes the form of an inner cheerleader. I sense her in my torso nudging me forward with momentum. This part knows firsthand about the power of IFS and has seen hundreds of examples of it meaningfully impacting people’s sense of agency and fulfillment at work. This part hopes I can convey information well so that others may benefit from this powerful tool. Her motto is “LFG!”
 
@@ -93,13 +93,13 @@ Your parts are at play *all day*, so it doesn’t have to be a radical, huge con
 
 Here’s an example that will resonate with any startup operator:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9adc8145-9f8f-4db0-bc71-2073d80bf724_1634x2048.png)
+![Image from Why no productivity hack will solve your overwhelm](https://substack-post-media.s3.amazonaws.com/public/images/9adc8145-9f8f-4db0-bc71-2073d80bf724_1634x2048.png)
 
 One part tries to help you focus on the big picture, and another part reminds you of all the small things you need to get to and the meeting you have in five minutes that you still haven’t prepared for. Observing this tension, a third part comes in and reminds you that you’re bad at getting stuff done and questions why it’s always so hard to be productive.
 
 The dialogue continues, and pretty soon the tension grows such that each part takes on an even more extreme version of their role.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7dbdb694-af4d-4bc3-8add-d7845e074960_1634x2048.png)
+![Image from Why no productivity hack will solve your overwhelm](https://substack-post-media.s3.amazonaws.com/public/images/7dbdb694-af4d-4bc3-8add-d7845e074960_1634x2048.png)
 
 Sound familiar? It’s common, it’s normal, and it’s exhausting. Every one of us has these internal dialogues, and they can get especially loud when we’re stressed, overwhelmed, or feeling any personal threat (aka: startups).
 
@@ -248,7 +248,7 @@ Remember, inner conflict is not a flaw or a weakness. It’s a natural part of o
 1. Jay Earley’s description of the [seven types of inner critics](https://static1.squarespace.com/static/5c03ced75ffd204418037b7a/t/5c3fe62b7ba7fc1e43005c7f/1547691563363/Seven+Types+of+Inner+Critics.pdf)
 2. *[No Bad Parts](https://www.amazon.com/No-Bad-Parts-Restoring-Wholeness/dp/1683646681)* by Richard Schwartz
 
-*Thanks, Natalie! For more from Natalie, check out [The Ripple Deck](http://rippledeck.com/) and follow her on [LinkedIn](https://www.linkedin.com/in/nrothfels) and [X](https://x.com/natatouille).*
+*Thanks, Natalie! For more from Natalie, check out [The Ripple Deck](https://rippledeck.com/) and follow her on [LinkedIn](https://www.linkedin.com/in/nrothfels) and [X](https://x.com/natatouille).*
 
 *Have a fulfilling and productive week 🙏*
 

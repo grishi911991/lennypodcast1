@@ -4,7 +4,7 @@ subtitle: "Powerful life mottos shared by my podcast guests"
 date: "2024-01-02"
 type: "newsletter"
 tags: ["design", "strategy", "product-management", "startups", "growth", "leadership"]
-word_count: 4746
+word_count: 4753
 ---
 
 *P.S. Don’t miss **[Lennybot](https://www.lennybot.com/)** ✨ (an AI chatbot trained on my newsletter posts, podcast interviews, and more) and my new **[swag store](https://lennyswag.com/)** (great gifts for your favorite PMs, or yourself!).*
@@ -13,7 +13,7 @@ word_count: 4746
 
 At the end of each podcast conversation, I ask my guests a series of “lightning round” questions. A few months ago I added the question you see above. This has unexpectedly led to some of the most profound insights of the podcast. To kick off 2024 with a dose of inspiration, I’ve pulled together my favorite and most meaningful life mottos—the ones that have stuck with me most. As you read through this collection, pick one that strikes a chord and put it on a post-it on your monitor. The next time you find yourself in a place of stress or indecision—come back to it. If you do this one thing today, your 2024 will already be brighter.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a2600a9e-c0d9-43fc-bc20-d7c46d8069a6_4032x3024.jpeg)
+![Image from Inspiration for the year ahead](https://substack-post-media.s3.amazonaws.com/public/images/a2600a9e-c0d9-43fc-bc20-d7c46d8069a6_4032x3024.jpeg)
 
 ## 1. “A positive mental attitude will be your key to success.”
 

@@ -4,7 +4,7 @@ subtitle: "Comprehensive salary, equity, and total comp benchmarks for product m
 date: "2025-02-18"
 type: "newsletter"
 tags: ["leadership", "design", "product-management", "newsletter", "growth", "career"]
-word_count: 1642
+word_count: 1712
 ---
 
 I love sharing data you won’t find elsewhere, so I’m excited to publish exclusive, in-depth salary benchmarks for product managers in the U.S., Europe, and Canada.
@@ -52,7 +52,7 @@ And here’s how these levels map to titles at a typical company, including wher
 
 Here are the 25th, 50th, 75th, and 90th percentiles for total comp for product managers in the U.S.:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/50f31a56-750f-4ce9-aa9b-f200bad7bab1_2913x2107.png)
+![Image from How much product managers make in the U.S., Europe, and Canada](https://substack-post-media.s3.amazonaws.com/public/images/50f31a56-750f-4ce9-aa9b-f200bad7bab1_2913x2107.png)
 
 #### Top takeaways
 
@@ -68,7 +68,7 @@ Here are the 25th, 50th, 75th, and 90th percentiles for total comp for product m
 
 Here’s the same data as above but splitting base salary and equity and comparing public and private company comp:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/89ccc297-8db0-4d02-ab57-c62e3f759121_1457x1849.png)
+![Image from How much product managers make in the U.S., Europe, and Canada](https://substack-post-media.s3.amazonaws.com/public/images/89ccc297-8db0-4d02-ab57-c62e3f759121_1457x1849.png)
 
 #### **Top takeaways**
 
@@ -85,7 +85,7 @@ Now let’s look at how other parts of the world compare to the U.S.’s average
 
 ### **Base salary differentials relative to U.S. average**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/80058808-ef2b-4691-b5ac-2ceed42a5c66_2912x2008.png)
+![Image from How much product managers make in the U.S., Europe, and Canada](https://substack-post-media.s3.amazonaws.com/public/images/80058808-ef2b-4691-b5ac-2ceed42a5c66_2912x2008.png)
 
 #### **Top takeaways**
 
@@ -96,7 +96,7 @@ Now let’s look at how other parts of the world compare to the U.S.’s average
 
 ### Deeper look at Europe and U.K. cash compensation vs. U.S.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/50c040a9-6465-486c-bdfb-df3bdfb560fc_2912x2064.png)
+![Image from How much product managers make in the U.S., Europe, and Canada](https://substack-post-media.s3.amazonaws.com/public/images/50c040a9-6465-486c-bdfb-df3bdfb560fc_2912x2064.png)
 
 #### **Top takeaways**
 
@@ -105,7 +105,7 @@ Now let’s look at how other parts of the world compare to the U.S.’s average
 
 ### **Equity differentials relative to the U.S. average**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/250b9b03-1665-4fc2-a5f7-ce7745e09255_2912x1986.png)
+![Image from How much product managers make in the U.S., Europe, and Canada](https://substack-post-media.s3.amazonaws.com/public/images/250b9b03-1665-4fc2-a5f7-ce7745e09255_2912x1986.png)
 
 #### **Top takeaways**
 

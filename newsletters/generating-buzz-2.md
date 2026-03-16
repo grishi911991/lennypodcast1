@@ -4,7 +4,7 @@ subtitle: "This is a peek at this week’s 🔒 subscriber-only 🔒 post."
 date: "2020-12-08"
 type: "newsletter"
 tags: ["go-to-market", "b2b", "design", "leadership", "startups", "b2c"]
-word_count: 902
+word_count: 914
 ---
 
 *Below is a peek at this week’s 🔒 **subscriber-only** 🔒 post. [Subscribe](https://www.lennyrachitsky.com/subscribe?coupon=dac5b98c) to read the full post.*
@@ -25,7 +25,7 @@ Your goal is to create *something worth remarking about*. Something people will
 
 Great, be remarkable. Thanks, Lenny! How the hell do you do that? Well, I’ve got some answers. I spent the past few weeks collecting and categorizing the buzziest launches I could find. **Below, you’ll find the ten most common strategies for launching*****something worth remarking about*** (including 49 real-life examples).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ff8bd15f-c93c-409b-9119-ab0e5c6c13f8_2400x1350.png)
+![Image from Generating buzz](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ff8bd15f-c93c-409b-9119-ab0e5c6c13f8_2400x1350.png)
 
 I hope the examples below inspire you and your team to create something remarkable ✨
 
@@ -66,9 +66,9 @@ Let’s dive in.
 9. **[Gmail](https://googlepress.blogspot.com/2004/04/google-gets-message-launches-gmail.html)**: “Free email with 1GB of storage”
 10. **[Netflix](https://medium.com/better-marketing/how-netflix-destroyed-blockbuster-in-just-6-years-4c5c3006fe3e)**: “No Due Dates, No Late Fees”
 11. **[Warby Parker](https://www.inc.com/magazine/201505/graham-winfrey/neil-blumenthal-icons-of-entrepreneurship.html)**: “Try on five pairs of frames at home for free before buying any”
-12. **[Spotify](https://web.archive.org/web/20110614213044/http://www.spotify.com/int/)**: “All of the world’s music – for free”
+12. **[Spotify](https://web.archive.org/web/20110614213044/https://www.spotify.com/int/)**: “All of the world’s music – for free”
 13. **[Coin](https://gigaom.com/2013/11/14/meet-coin-a-startup-creating-a-universal-credit-card/)**: “Replace eight of your credit cards with just one”
-14. **[Eero](https://web.archive.org/web/20150228021831/http://www.eero.com/#)**: "Finally, WiFi that works”
+14. **[Eero](https://web.archive.org/web/20150228021831/https://www.eero.com/)**: "Finally, WiFi that works”
 
 ## **4. Execute a remarkable offline stunt**
 
@@ -82,7 +82,7 @@ Let’s dive in.
 
 17. **[WePay](https://techcrunch.com/2010/10/26/wepay-ice-paypal/amp/)** dropped 600 pounds of ice in front of PayPal’s conference
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/739f2353-ac89-429a-9617-d3f3ee15929e_629x841.png)
+![Image from Generating buzz](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/739f2353-ac89-429a-9617-d3f3ee15929e_629x841.png)
 
 18. **[Snapchat](https://www.theverge.com/2016/11/10/13584488/snapchat-snap-inc-spectacles-vending-machine-snapbot-available)** dropped off strange vending machines at random locations in LA with a limited number of Spectacles
 
@@ -90,7 +90,7 @@ Let’s dive in.
 
 19. **[Tommee Tippee](https://www.adweek.com/creativity/baby-brand-tommee-tippee-made-baby-wipes-reams-actual-parenting-advice-166428/)** turned parenting help books into limited-edition baby wipes.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/99772841-abd9-4ab0-9319-0133a9218755_1273x714.png)
+![Image from Generating buzz](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/99772841-abd9-4ab0-9319-0133a9218755_1273x714.png)
 
 ## **5. Start a remarkable controversy**
 

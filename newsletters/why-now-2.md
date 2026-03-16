@@ -4,7 +4,7 @@ subtitle: "Why it matters for startups to have a strong 'why now'—and also why
 date: "2021-07-21"
 type: "newsletter"
 tags: ["design", "startups", "strategy", "newsletter", "leadership", "b2b"]
-word_count: 896
+word_count: 904
 ---
 
 *This is a*🔓 ***free preview of this week’s paid post*** 🔓 *If you’d like to read the full post, [subscribe here](https://www.lennysnewsletter.com/subscribe).*
@@ -23,7 +23,7 @@ word_count: 896
 
 *Huge thank-you to Sarah Tavel, Ann Miura-Ko, Bill Trenchard, Josh Elman, Alexander Taussig, Garry Tan, Eric Vishria, and everyone who shared their insights [in this thread](https://twitter.com/lennysan/status/1415439833846083586) for contributing their wisdom to this post*🙏
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/854d849d-6b5f-4108-b7d5-71e9219dcfd7_2362x6260.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/82cfc1ab-f339-49a3-a398-8486d40a1ed0_2352x3938.png)
+![Image from Why now?](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/854d849d-6b5f-4108-b7d5-71e9219dcfd7_2362x6260.png)![Image from Why now?](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/82cfc1ab-f339-49a3-a398-8486d40a1ed0_2352x3938.png)
 
 ### 1. A strong *why now* creates two distinct advantages
 

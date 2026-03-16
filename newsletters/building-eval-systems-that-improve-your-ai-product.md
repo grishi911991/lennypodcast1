@@ -4,14 +4,14 @@ subtitle: "A practical guide to moving beyond generic scores and measuring what 
 date: "2025-09-09"
 type: "newsletter"
 tags: ["design", "ai", "analytics", "leadership", "newsletter", "engineering"]
-word_count: 4582
+word_count: 4662
 ---
 
 *👋 Each week, I tackle reader questions about building product, driving growth, and accelerating your career. Annual subscribers get a free year of 15+ premium products: **[Lovable, Replit, Bolt, n8n, Wispr Flow, Descript, Linear, Gamma, Superhuman, Granola, Warp, Perplexity, Raycast, Magic Patterns, Mobbin, and ChatPRD](https://www.lennysnewsletter.com/p/productpass)** (while supplies last).*
 
 *For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny)***
 
-[Hamel Husain](https://www.linkedin.com/in/hamelhusain/) and [Shreya Shankar](https://www.linkedin.com/in/shrshnk/)’s online course, [AI Evals for Engineers & PMs](http://bit.ly/4myp27m), is the #1 highest-grossing course on Maven, and consistently brings in sizable student groups from all of the major AI labs. This is because they teach something crucial: how to build evaluations that actually *improve* your product, not just generate vanity dashboards.
+[Hamel Husain](https://www.linkedin.com/in/hamelhusain/) and [Shreya Shankar](https://www.linkedin.com/in/shrshnk/)’s online course, [AI Evals for Engineers & PMs](https://bit.ly/4myp27m), is the #1 highest-grossing course on Maven, and consistently brings in sizable student groups from all of the major AI labs. This is because they teach something crucial: how to build evaluations that actually *improve* your product, not just generate vanity dashboards.
 
 Over the past two years, Hamel and Shreya have played a major role in shifting evals from being an obscure, confusing subject to one of the most necessary skills for AI product builders.
 
@@ -23,7 +23,7 @@ Thank you for sharing this gold with us, Hamel and Shreya 🙏
 
 *P.S. You can listen to this post in convenient podcast form: [Spotify](https://open.spotify.com/show/0IIunA06qMtrcQLfypTooj) / [Apple](https://podcasts.apple.com/us/podcast/lennys-reads/id1810314693) / [YouTube](https://www.youtube.com/@lennysreads).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9aada4fd-935d-4a7b-a704-241eaa5d3618_1457x1130.png)
+![Image from Building eval systems that improve your AI product](https://substack-post-media.s3.amazonaws.com/public/images/9aada4fd-935d-4a7b-a704-241eaa5d3618_1457x1130.png)
 
 Aman Khan’s [post](https://www.lennysnewsletter.com/p/beyond-vibe-checks-a-pms-complete) on evals perfectly captured why evaluation is becoming a core, make-or-break skill for product managers. This article provides the next step: a playbook for building an evaluation system to drive real product improvements. Many teams build eval dashboards that look useful but are ultimately ignored and don’t lead to better products, because the metrics these evals report are disconnected from real user problems.
 
@@ -45,11 +45,11 @@ With a dataset ready, the analysis begins with **open coding**. This is essentia
 
 Here is a screenshot of open coding in action in response to an apartment leasing assistant. In the interface, we can see that the AI has hallucinated a virtual tour when that isn’t something that is offered:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/eff70365-e3fb-43be-9889-f51973469875_1600x1402.png)
+![Image from Building eval systems that improve your AI product](https://substack-post-media.s3.amazonaws.com/public/images/eff70365-e3fb-43be-9889-f51973469875_1600x1402.png)
 
 **As a heuristic, the critique should be detailed enough** for a brand-new employee at your company to understand it. Or, if this is more helpful, **so that you can use it in a few-shot prompt for an LLM judge**.Being too terse is a common mistake. Here are some good examples of open coding in action:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/58c0d68c-8896-40fa-b8d9-0888f9209c50_1456x1610.png)
+![Image from Building eval systems that improve your AI product](https://substack-post-media.s3.amazonaws.com/public/images/58c0d68c-8896-40fa-b8d9-0888f9209c50_1456x1610.png)
 
 Note that the example user interactions with the AI are simplified for brevity—but you might need to give the domain expert more context to make a judgment. More on that later.
 
@@ -57,7 +57,7 @@ This lightly constrained process is crucial for discovering problems you didn’
 
 After collecting notes on dozens of traces, the next step is **axial coding**, or pattern-finding. The expert reads through all the open-ended critiques and starts grouping them (examples below). This process transforms a chaotic list of observations into a clean, prioritized taxonomy of concrete failure modes. It is part art and part science: group errors in a way that is manageable and sensible for your domain. Here is how you might apply axial coding to the failures above:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c9ec8f51-5d10-42be-9de3-8dfb117bd43e_1456x954.png)
+![Image from Building eval systems that improve your AI product](https://substack-post-media.s3.amazonaws.com/public/images/c9ec8f51-5d10-42be-9de3-8dfb117bd43e_1456x954.png)
 
 This grouping process often happens in a spreadsheet or a dedicated annotation tool where you can tag or label each critique. When I was working on this apartment leasing assistant in a [real-life scenario](https://hamel.dev/blog/posts/field-guide/), here are the categories that emerged:
 
@@ -69,7 +69,7 @@ You can accelerate this process with an LLM. You can use an LLM to perform a fir
 
 The final product of this phase is to simply count the categories so you can get a sense of how to invest your time. Here is how this count looks for the apartment leasing assistant, which I calculated with a pivot table in a spreadsheet:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d7a37d90-bcf5-406e-a484-86d4ad48d1c9_658x354.png)
+![Image from Building eval systems that improve your AI product](https://substack-post-media.s3.amazonaws.com/public/images/d7a37d90-bcf5-406e-a484-86d4ad48d1c9_658x354.png)
 
 As you can see, the most frequently occurring errors were conversation flow, handoff (to a human), and rescheduling appointments. This data gives us concrete problems specific to our product to focus on as we build evals.
 
@@ -97,7 +97,7 @@ Your evaluation system is only as good as its source of truth. For most teams, t
 
 The expert’s task is to provide two things for every user interaction with your AI, grouped by session: a binary **pass/fail** judgment and a detailed **critique**. Many teams are tempted to use a 1-to-5 Likert scale, believing it captures more nuance. This is a trap. The distinction between a “3” and a “4” is subjective and inconsistent. Binary decisions force clarity. An output either meets the quality bar or it does not. The nuance is not lost; it is captured in the critique, which explains *why* a judgment was made. These critiques are the secret ingredient for building a high-fidelity judge. For example, consider this example from earlier:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b8baec27-cfcb-4d1b-9358-b7c98c0cadf1_1456x556.png)
+![Image from Building eval systems that improve your AI product](https://substack-post-media.s3.amazonaws.com/public/images/b8baec27-cfcb-4d1b-9358-b7c98c0cadf1_1456x556.png)
 
 Reasonable people may disagree on whether or not this is “good enough.” However, it is important that you strive toward making a judgment call on what is good and bad for your product. In this case, we decided that this interaction was a failure.
 
@@ -115,7 +115,7 @@ This process of refining your judge’s prompt on the dev set is a meta-evaluati
 
 Below is a visualization of this LLM-as-a-judge alignment process at a high level.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0aae88ca-fa18-437b-aaec-a4ea61f2ff28_1456x943.png)
+![Image from Building eval systems that improve your AI product](https://substack-post-media.s3.amazonaws.com/public/images/0aae88ca-fa18-437b-aaec-a4ea61f2ff28_1456x943.png)
 
 #### 3. Measure what matters: TPR/TNR over accuracy
 
@@ -160,7 +160,7 @@ Agents—which can execute a sequence of actions, like tool calls, to accomplish
 
 For this, a **transition failure matrix** is an invaluable tool. Think of an agent’s workflow as a series of states or steps, like an assembly line. The agent moves from one state (e.g. *generating\_sql*) to the next (e.g. *executing\_sql*). A transition failure matrix is a chart that shows you exactly where the assembly line breaks down most often.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ce7b525b-3a4b-456d-b8ee-673e3995398e_1457x1003.png)
+![Image from Building eval systems that improve your AI product](https://substack-post-media.s3.amazonaws.com/public/images/ce7b525b-3a4b-456d-b8ee-673e3995398e_1457x1003.png)
 
 The rows of the matrix represent the last successful step, and the columns represent the step where the failure occurred. By analyzing traces of failed agent interactions and mapping them onto this matrix, you can quickly spot hotspots. Instead of guessing, you can see with data that, for example, your agent fails most often when trying to execute the SQL it just generated, or when it misinterprets the output from a tool call. This transforms the overwhelming task of debugging a complex agent into a focused, data-driven investigation.
 
@@ -206,7 +206,7 @@ Prompting is just one small part of building a great AI product. The real compet
 
 It is impossible to explain everything about evals in a single post. Hamel and Shreya have documented the most frequent questions that people have about evals [here](https://hamel.dev/blog/posts/evals-faq/) ([PDF version here](https://hamel.dev/blog/posts/evals-faq/evals-faq.pdf)).
 
-*Thanks,* *[Hamel](https://www.linkedin.com/in/hamelhusain/) and [Shreya](https://www.linkedin.com/in/shrshnk/)! For more, check out [their course](http://bit.ly/4myp27m)—and get 35% off using code LENNYSLIST (the largest discount they’ve ever offered).*
+*Thanks,* *[Hamel](https://www.linkedin.com/in/hamelhusain/) and [Shreya](https://www.linkedin.com/in/shrshnk/)! For more, check out [their course](https://bit.ly/4myp27m)—and get 35% off using code LENNYSLIST (the largest discount they’ve ever offered).*
 
 *Have a fulfilling and productive week 🙏*
 

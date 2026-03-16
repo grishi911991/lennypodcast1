@@ -4,7 +4,7 @@ subtitle: "A motherload of growth inspiration by guest author Ali Abouelatta, cr
 date: "2021-10-12"
 type: "newsletter"
 tags: ["growth", "engineering", "go-to-market", "newsletter", "design", "b2c"]
-word_count: 3325
+word_count: 3477
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s*✨ ***free edition***✨ of my weekly newsletter*. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*
@@ -15,7 +15,7 @@ word_count: 3325
 2. *[Saying no](https://www.lennysnewsletter.com/p/saying-no)*
 3. *[My all-time favorite reads on product, growth, leadership, writing, investing, and much more](https://www.lennysnewsletter.com/p/my-all-time-favorite-reads-on-product)*
 
-*(Also, [my genius wife’s second book](http://www.maybethiswillhelpbook.com/) came out today! As one reviewer put it, “it feels like a hug from a friend, with charts!!” You can order it from [Amazon](https://www.amazon.com/Maybe-This-Will-Help-Feeling/dp/1797211250/?tag=smarturl-20), [Bookshop](https://bookshop.org/books/maybe-this-will-help-how-to-feel-better-when-things-stay-the-same/9781797211251), or your local bookstore.)*
+*(Also, [my genius wife’s second book](https://www.maybethiswillhelpbook.com/) came out today! As one reviewer put it, “it feels like a hug from a friend, with charts!!” You can order it from [Amazon](https://www.amazon.com/Maybe-This-Will-Help-Feeling/dp/1797211250/?tag=smarturl-20), [Bookshop](https://bookshop.org/books/maybe-this-will-help-how-to-feel-better-when-things-stay-the-same/9781797211251), or your local bookstore.)*
 
 > ## Q: I’m looking for creative ways to get the word out about my product. Do you have examples of clever growth tactics I can use for inspiration?
 
@@ -42,7 +42,7 @@ To get people’s attention, you need to do something special. Something remarka
 
 Broadly speaking, there are seven common types of Turbo Boosts—seven strategies to get a burst of attention for your product:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bfe06853-957c-46f4-b29f-d4b79a91ede0_2318x2328.png)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bfe06853-957c-46f4-b29f-d4b79a91ede0_2318x2328.png)
 
 Below, I’ll explore each of these strategies and share examples of how companies have leveraged each one.
 
@@ -64,7 +64,7 @@ GoldieBlox’s launch video highlights its mission of making STEM toys more incl
 
 Monet, a dating app where people match based on their drawings, got over a million views on its launch video.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/89309ddb-2862-4d88-b375-c76140d1a3bb_569x791.png)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/89309ddb-2862-4d88-b375-c76140d1a3bb_569x791.png)
 
 **Distribution:** TikTok
 
@@ -74,7 +74,7 @@ Monet, a dating app where people match based on their drawings, got over a milli
 
 Drew Houston released this demo video as part of his YC application for Dropbox. The video received over 500,000 views.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5f8bfa41-2ce1-4e02-b104-dd6d5a0aa1e5_760x472.png)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5f8bfa41-2ce1-4e02-b104-dd6d5a0aa1e5_760x472.png)
 
 **Distribution:** Hacker News and Reddit
 
@@ -99,11 +99,11 @@ This was the first Twitter product demo, back when it was called twttr. The vide
 
 Launch a non-core product offering that gets attention, which reflects attention toward your brand and/or core product.
 
-#### **[Calm: Do Nothing for 2 Minutes](http://www.donothingfor2minutes.com/)**
+#### **[Calm: Do Nothing for 2 Minutes](https://www.donothingfor2minutes.com/)**
 
 Donothingfor2minutes.com was the precursor to Calm. Visitors were asked not to move their cursor for two full minutes or the counter started over. The website received over 2 million unique visits and facilitated 100,000+ email captures in 10 days.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e2b1fdeb-5d35-47c5-9c21-bce2812aecf4_2431x1304.png)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e2b1fdeb-5d35-47c5-9c21-bce2812aecf4_2431x1304.png)
 
 **Distribution:** Hacker News, PR coverage, and social shares (from people who completed the challenge)
 
@@ -125,7 +125,7 @@ Tommee Tippee created Advice Wipes, limited-edition baby wipes made from recycle
 
 [Toucan](https://jointoucan.com/) teaches people a new language while they’re surfing the internet. The company launched [Own The Word](https://jointoucan.com/own-the-word/claim), which gave people (or brands) “ownership” of any word for 99 cents a month.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d1918507-5cf0-451e-b9b2-485d4666049b_1184x1316.png)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d1918507-5cf0-451e-b9b2-485d4666049b_1184x1316.png)
 
 **Distribution:** Customers and investors tweeting their claimed words
 
@@ -135,7 +135,7 @@ Tommee Tippee created Advice Wipes, limited-edition baby wipes made from recycle
 
 Satan Shoes are a series of custom Nike Air Max 97 sneakers created as a collaboration between Lil Nas X and MSCHF, an art collective.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/aef37fd6-8169-4424-90bf-06eb60b250ca_292x292.png)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/aef37fd6-8169-4424-90bf-06eb60b250ca_292x292.png)
 
 **Distribution:** PR (*New York Times*, NBC, The Verge, CNN, BBC), and Lil Nas X promoting it
 
@@ -145,7 +145,7 @@ Satan Shoes are a series of custom Nike Air Max 97 sneakers created as a collabo
 
 Party Round created a pixelated NFT collection for some of the most popular VCs.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/09947403-f3bc-4a05-9266-c47688ac835c_1180x1036.png)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/09947403-f3bc-4a05-9266-c47688ac835c_1180x1036.png)
 
 **Distribution:** Twitter
 
@@ -167,7 +167,7 @@ MindF\*\*\* is a satirical take on meditation apps.
 
 A tool that allowed streamers to easily export their follower list from Mixer, after Microsoft announced it was shutting the service down.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cc1d2cfb-0ce8-4cef-92c3-7e17081f0218_1021x619.jpeg)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cc1d2cfb-0ce8-4cef-92c3-7e17081f0218_1021x619.jpeg)
 
 **Distribution:** Twitter
 
@@ -177,7 +177,7 @@ A tool that allowed streamers to easily export their follower list from Mixer, a
 
 Prior to launching its product, Codecademy released a new year’s challenge called Code Year. The challenge received over 400,000 sign-ups in three months.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b9105cf2-1ecd-4147-b6f8-47e83a3a2813_1166x591.png)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b9105cf2-1ecd-4147-b6f8-47e83a3a2813_1166x591.png)
 
 **Distribution:** Influencers, including Mike Bloomberg, Farhad Manjoo, Boris Johnson, and Fred Wilson
 
@@ -215,7 +215,7 @@ Every year on July 1 (until 2035), retired baseball player Bobby Bonilla receive
 
 For Black Friday, Cards Against Humanity asked users to pay $5 in exchange for nothing.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4b0b9ed2-5044-4c3b-85ba-655da57cdbc1_641x700.png)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4b0b9ed2-5044-4c3b-85ba-655da57cdbc1_641x700.png)
 
 **Distribution:** Existing customers
 
@@ -249,19 +249,19 @@ Honk’s coordinated Twitter launch captured a lot of attention in the tech sphe
 
 Charli D’Amelio, the #1 followed TikToker, invested and partnered with teen banking app Step.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a5efbd81-b9af-41ab-ac68-a1c7613508ca_1390x938.webp)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a5efbd81-b9af-41ab-ac68-a1c7613508ca_1390x938.webp)
 
 **Distribution:** PR (*Forbes*, *Business Insider*, NBC, TechCrunch) and TikTok
 
 **Why it worked:** A lot of media attention because it was Charli’s first startup investment.
 
-#### **[Reddit: Paul Graham’s Essay](http://www.paulgraham.com/sfp.html)**
+#### **[Reddit: Paul Graham’s Essay](https://www.paulgraham.com/sfp.html)**
 
 Reddit got its first 1,000 users when Paul Graham mentioned the platform on his blog.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7679d0f0-15d3-401d-bc71-879d20848453_926x622.jpeg)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7679d0f0-15d3-401d-bc71-879d20848453_926x622.jpeg)
 
-**Distribution:** [paulgraham.com](http://www.paulgraham.com/sfp.html)
+**Distribution:** [paulgraham.com](https://www.paulgraham.com/sfp.html)
 
 **Why it worked:** People in tech trust Paul Graham.
 
@@ -269,7 +269,7 @@ Reddit got its first 1,000 users when Paul Graham mentioned the platform on his 
 
 Oprah chose Spanx as her favorite product of the year (2000).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c2135d95-b031-42f6-8091-54d5f449dc5d_949x534.jpeg)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c2135d95-b031-42f6-8091-54d5f449dc5d_949x534.jpeg)
 
 **Distribution:** Sending gift baskets to Andre Walker*,* Oprah’s hairstylist
 
@@ -290,7 +290,7 @@ Collaborate with another company to promote your products.
 
 Toucan partnered with [Bark](https://www.barkbox.com/) on April Fools’ Day to create a (fake) “woof” translator.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/93bf0e71-b440-403e-8c45-eb3c08b7fd81_1288x599.png)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/93bf0e71-b440-403e-8c45-eb3c08b7fd81_1288x599.png)
 
 **Distribution:** Collaboration with Bark, which co-marketed the promotion
 
@@ -345,7 +345,7 @@ Over 2,500 people attended Hinge’s (re)launch party. The following day, the co
 
 Simulate, the company behind the plant-based “chicken” nuggets Nuggs*,* hid boxes of limited-edition dinosaur-shaped nuggets all over L.A. and New York and winners received a year’s supply of the product.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fedcad7c-a2c3-41de-96ed-8eaf575f8488_768x1024.jpeg)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fedcad7c-a2c3-41de-96ed-8eaf575f8488_768x1024.jpeg)
 
 **Distribution:** Billboards and social media
 
@@ -355,7 +355,7 @@ Simulate, the company behind the plant-based “chicken” nuggets Nuggs*,* hid 
 
 Snackpass hired 60 brand ambassadors and sponsored university-centric events for every new campus launch.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6356cdef-06e2-4a4d-afca-f8a68842681b_448x442.png)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6356cdef-06e2-4a4d-afca-f8a68842681b_448x442.png)
 
 **Distribution:** Partnering with fraternities, athletic teams, and campus groups
 
@@ -365,7 +365,7 @@ Snackpass hired 60 brand ambassadors and sponsored university-centric events for
 
 Snapchat dropped off strange vending machines at random locations around the U.S. with a limited number of Spectacles.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a507e021-f369-4319-b2e7-9ab7c2f286fd_700x381.png)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a507e021-f369-4319-b2e7-9ab7c2f286fd_700x381.png)
 
 **Distribution:** PR (*New York Time*s, Mashable, *Business Insider*, BuzzFeed)
 
@@ -391,7 +391,7 @@ Take a stand against a big company or competitor, which creates controversy and 
 
 Marc Benioff created a fake protest in front of the Siebel Systems conference (a competitor at the time).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1b9118ba-bde5-4e79-89ab-115b5f5016c5_806x600.png)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1b9118ba-bde5-4e79-89ab-115b5f5016c5_806x600.png)
 
 **Distribution:** Local media
 
@@ -407,7 +407,7 @@ Marc Benioff created a fake protest in front of the Siebel Systems conference (a
 
 WePay’s sign-ups increased by 300% when it dropped a block of ice with the message “PayPal freezes your accounts” during the PayPal annual developer conference.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b57869aa-42a5-448a-b25f-0f36d791eebb_629x841.png)
+![Image from 60 ideas to boost your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b57869aa-42a5-448a-b25f-0f36d791eebb_629x841.png)
 
 **Distribution:** PR (TechCrunch)
 

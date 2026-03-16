@@ -4,7 +4,7 @@ subtitle: "Stories from Cameo, DoorDash, Uber, Faire, Hipcamp, and more"
 date: "2021-06-01"
 type: "newsletter"
 tags: ["startups", "strategy", "growth", "leadership", "design", "go-to-market"]
-word_count: 2262
+word_count: 2272
 ---
 
 > ## Q: I’m working on a marketplace startup and I’m wondering, how long does it usually take to find Product-Market Fit?
@@ -29,7 +29,7 @@ On to the stories.
 
 *Huge thank you to Alyssa Ravasio, Amir Nathoo, David Rosenthal, Devon Townsend, Evan Goldin, Gagan Biyani, Gokul Rajaram, Joe Gebbia, Max Rhodes, Mike Xenakis, Ryan Graves, Sander Daniels, and Tony Xu for sharing their stories with us.*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0105c78f-8ab0-482d-8a0d-b8b066c1b44c_2400x4674.png)
+![Image from How long it takes to find Product-Market Fit](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0105c78f-8ab0-482d-8a0d-b8b066c1b44c_2400x4674.png)
 
 *Answers to the question “How long did it take you to find PMF—the point at which you felt like it was going to work?”*
 

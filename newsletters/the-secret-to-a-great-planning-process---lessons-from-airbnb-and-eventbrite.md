@@ -4,7 +4,7 @@ subtitle: "An excerpt from a new essay about yearly and quarterly planning just 
 date: "2019-09-26"
 type: "newsletter"
 tags: ["organization", "leadership", "design", "strategy", "pricing", "b2b"]
-word_count: 644
+word_count: 658
 ---
 
 Hi friends!
@@ -36,7 +36,7 @@ The framework is made up of four steps:
 3. **Integration**: Leadership integrates into a single plan, and shares with Teams
 4. **Buy-in**: Teams make final tweaks, confirm buy-in, and get rolling
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/68431cce-3598-4a7e-a172-7021f24087ef_1000x694.png)](https://substackcdn.com/image/fetch/$s_!zFMs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F68431cce-3598-4a7e-a172-7021f24087ef_1000x694.png)
+[![Image from The Secret to a Great Planning Process — Lessons from Airbnb and Eventbrite](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/68431cce-3598-4a7e-a172-7021f24087ef_1000x694.png)](https://substackcdn.com/image/fetch/$s_!zFMs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F68431cce-3598-4a7e-a172-7021f24087ef_1000x694.png)
 
 [Read the full article](https://firstround.com/review/the-secret-to-a-great-planning-process-lessons-from-airbnb-and-eventbrite/)
 

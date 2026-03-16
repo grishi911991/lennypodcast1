@@ -4,7 +4,7 @@ subtitle: "Tips for prioritizing your roadmap"
 date: "2021-07-27"
 type: "newsletter"
 tags: ["product-management", "strategy", "leadership", "design", "newsletter", "analytics"]
-word_count: 1932
+word_count: 1947
 ---
 
 > ## Q: How do you prioritize your roadmap? Which prioritization framework do you recommend for a team within a mid-sized company?
@@ -17,7 +17,7 @@ Judging by [the sea of SEO thirst-trap blog posts about prioritization](https://
 
 For example:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c71d95ef-26bd-4bd3-8345-d481f021a012_880x376.png)
+![Image from Prioritizing](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c71d95ef-26bd-4bd3-8345-d481f021a012_880x376.png)
 
 With this very basic framework, you’ll immediately identify 80-90% of your best opportunities and, more important, have a starting point for conversations with your team and team leads. Expect to adjust this list by 10-20% based on dependencies, hard-to-quantify opinions, and other strategic priorities.
 
@@ -86,7 +86,7 @@ I highly suggest you stay away from anything that looks like this:
 
 Developing a roadmap without a strategy is like heading into battle without a plan.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/09e22b76-32e0-42aa-8344-c152437b014d_356x200.gif)
+![Image from Prioritizing](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/09e22b76-32e0-42aa-8344-c152437b014d_356x200.gif)
 
 It won’t end well (usually).
 
@@ -121,13 +121,13 @@ Great! Everyone now knows how much focus each of these bets will receive.
 
 Now, within each of these strategic bets, you can start to mix small and big bets. I like to follow the 80/20 rule: Roughly 80% of resources go to incremental low-risk projects, and 20% go to longer-term higher-risk bets. Kind of like this:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/68ce757d-e4fe-4d01-b247-8087645e0e68_953x315.png)
+![Image from Prioritizing](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/68ce757d-e4fe-4d01-b247-8087645e0e68_953x315.png)
 
 Take on too many long-term big bets, and leaders will wonder why you aren’t moving your metrics (and will often pull your resources). Take on too much incremental work, and you’ll never break out of a local maximum.
 
 I like to think of low-risk incremental bets as creating cover-fire for your big long-term bets, by moving your KPIs and showing success while you continue to make forward progress on your big ambitious bets behind the scenes🛡
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/068bcb72-6b9d-4e17-9a89-f3e82539555c_478x200.gif)
+![Image from Prioritizing](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/068bcb72-6b9d-4e17-9a89-f3e82539555c_478x200.gif)
 
 #### How do I come up with potential roadmap ideas in the first place?
 
@@ -161,7 +161,7 @@ Watch this:
 
 Good luck!
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6f010fd2-c47c-4a19-b0d5-d42f4dcc8d23_245x245.gif)
+![Image from Prioritizing](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6f010fd2-c47c-4a19-b0d5-d42f4dcc8d23_245x245.gif)
 
 ## 📚 Further study
 

@@ -4,7 +4,7 @@ subtitle: "The top five marketplaces failure modes — lessons from 30+ marketpl
 date: "2021-04-13"
 type: "newsletter"
 tags: ["strategy", "design", "startups", "leadership", "pricing", "newsletter"]
-word_count: 3659
+word_count: 3679
 ---
 
 > ## Q: I’m building a marketplace and wondering what is most likely to kill my business. What should I be watching out for?
@@ -17,11 +17,11 @@ In a [past post](https://www.lennysnewsletter.com/p/evaluating-a-marketplace-bus
 
 Though marketplaces, like any startup, fail for a combination of reasons, there does generally seem to be *one fatal issue* that kills a marketplace. Below, I’ll share the five most common reasons marketplaces fail, along with tons of examples of marketplaces that experienced that issue most acutely.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0205a3ca-8644-49ff-9de3-302b0feea6c4_2048x1024.png)
+![Image from Why marketplaces fail](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0205a3ca-8644-49ff-9de3-302b0feea6c4_2048x1024.png)
 
 Note: While this post shares the downfall of many marketplaces, I want to express my utmost respect for anyone who ever attempts to build a marketplace startup—or any startup. The startup journey is unbelievably hard, and my goal with this post is to help you avoid unnecessary pain. Marketplace founders: I salute you.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/65fb83b1-0312-4497-af0b-37da224a232b_356x200.gif)
+![Image from Why marketplaces fail](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/65fb83b1-0312-4497-af0b-37da224a232b_356x200.gif)
 
 # Why marketplaces fail
 
@@ -39,7 +39,7 @@ Let’s look at a few examples of marketplaces that couldn’t get there.
 
 #### Sharingear: Rent musical instrument from other people
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a3ed8bc8-1700-4471-ae91-dd65bc8ec332_1436x738.png)
+![Image from Why marketplaces fail](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a3ed8bc8-1700-4471-ae91-dd65bc8ec332_1436x738.png)
 > Every musician I was in dialogue with, all said “what a great idea” or “this is exactly what we need” but at the end of the day, **no one really did need such a service**, because every musician is struggling for survival and no one has ever any money, as even the established artists are saving every hard earned penny. ([source](https://medium.com/@mirceagabrieleftemie/the-highs-and-lows-of-entrepreneurship-5e786cac9d59))
 
 #### Neighborrow: Rent tools and appliances from your neighbors
@@ -91,7 +91,7 @@ The most fundamental job of a marketplace is to efficiently match supply with de
 
 #### Prefer: Book services via referrals from friends
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3d30a6d7-47ca-4b31-8ef5-55318e82d0d8_1600x999.png)
+![Image from Why marketplaces fail](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3d30a6d7-47ca-4b31-8ef5-55318e82d0d8_1600x999.png)
 > Traditional marketplace building starts with liquidity. Can you gather enough “supply” and “demand” to ensure that buyers and sellers are able to find each other and be satisfied with little effort? For this reason, most marketplaces start with a narrow (vertical) focus on specific services, whether it be massage therapists, drivers, or babysitters. If you can build enough supply while also pacing the demand — all while keeping the cost of acquiring both sides in check with some form of viral loop — you can achieve the elusive “flywheel” that has unleashed some of the greatest marketplaces of our time. But for a referral marketplace like Prefer that would require Soloists to bring their own clients onto the platform (and for clients to keep coming back for new services), the team knew that we needed to take a horizontal approach instead. After all, why would massage therapists introduce a network of other massage therapists to their own clients? So we needed to accommodate many forms of Soloists from day one. As the saying goes, “when you try to do something for everyone, you don’t get it right for any one. ([source](https://medium.com/positiveslope/prefer-postmortem-6-lessons-learned-from-building-an-independent-pro-network-17f398da002))
 
 #### Zaarly: Reverse Craiglist

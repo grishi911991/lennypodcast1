@@ -4,7 +4,7 @@ subtitle: "Why VC funding is a drug, when building in stealth is a mistake, what
 date: "2022-11-22"
 type: "newsletter"
 tags: ["startups", "design", "strategy", "leadership", "newsletter", "growth"]
-word_count: 5855
+word_count: 5985
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*
@@ -21,7 +21,7 @@ I first met  in 2020 when I was starting my life as a solo paid-newsletter perso
 
 Suril was previously the youngest-ever hire on [TPG](https://www.tpg.com/)’s investment team, which led early rounds in Uber, Airbnb, Spotify, Box, and GreenSky. He’s currently advising startups on go-to-market while exploring new ideas in climate and fintech. You can connect with him on [LinkedIn](https://www.linkedin.com/in/suril-kantaria-59522922/) or [Twitter](https://twitter.com/surilkantaria).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/881aee89-b7a8-4ff0-a4af-5c2f7bb6e141_4096x1368.png)
+![Image from Startup to exit: Lessons from a first-time founder](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/881aee89-b7a8-4ff0-a4af-5c2f7bb6e141_4096x1368.png)
 
 Savvy was the first fintech platform of its kind, offering employees payment cards to buy their own health insurance. We took Savvy from 0 to 1, growing to tens of millions in payment volume across thousands of users, but sold before scaling from 1 to 100. Backed by VCs like Y Combinator and Marc Andreessen, we grew the company to a 15-person team and built the market’s first payment card technology. After three years of building, the company was [acquired in June](https://www.prnewswire.com/news-releases/dallas-based-tech-startup-take-command-acquires-technology-from-silicon-valley-based-startup-savvy-to-expand-benefits-platform-301558414.html) by Take Command, the leading incumbent in the health insurance HRA (“health reimbursement arrangement,” employer-funded health benefit plan) space. While our exit was not a Figma-level home run, it felt like a single to right field and the best path forward for the company.
 
@@ -29,17 +29,17 @@ Over the years that we built Savvy, many founders, including from the YC communi
 
 ## 1. Don’t found a startup. Find a problem.
 
-There’s a plethora of writing on [how to identify](http://www.paulgraham.com/startupideas.html#:~:text=The%20very%20best%20startup%20ideas,Facebook%20all%20began%20this%20way.&text=Why%20is%20it%20so%20important%20to%20work%20on%20a%20problem%20you%20have%3F) and [evaluate good startup ideas](https://www.lennysnewsletter.com/p/validating-your-startup-idea?triedSigningIn=true)—we followed none of these.
+There’s a plethora of writing on [how to identify](https://www.paulgraham.com/startupideas.html#:~:text=The%20very%20best%20startup%20ideas,Facebook%20all%20began%20this%20way.&text=Why%20is%20it%20so%20important%20to%20work%20on%20a%20problem%20you%20have%3F) and [evaluate good startup ideas](https://www.lennysnewsletter.com/p/validating-your-startup-idea?triedSigningIn=true)—we followed none of these.
 
 In San Francisco in my 20s, I was in the echo chamber of Silicon Valley looking in. I had been an investor and board observer of unicorn founders and an early employee at a hypergrowth startup. This, I thought at the time, suggested that my pattern recognition was strong and, not one to sit on the bench, I was ready to build a startup.
 
 The inspiration for Savvy came after months of research with my friend Kevin Cox on how to fix U.S. health care’s antiquated payments system. These early weeks were a slog. Fresh off quitting our jobs, we toiled from an uncomfortable dining room table, hungry to find a problem to pursue. One day while driving across SoMa, we noticed a billboard stating that the biggest industry conference in health insurance would be taking place in SF the following week.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/525b11fa-f907-41a0-b148-0aa48faa7a4f_1778x417.jpeg)
+![Image from Startup to exit: Lessons from a first-time founder](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/525b11fa-f907-41a0-b148-0aa48faa7a4f_1778x417.jpeg)
 
 We were giddy—we immediately scoured LinkedIn to find a way in. After many dead ends, we found our mule in a health insurance sales rep named Ari. He was energized by our hustle and invited us to shadow every meeting he had lined up at the conference. His ask in return? A couch to crash on; hotels were priced through the roof. We had ourselves a deal.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/714d9002-a5e9-4b8a-8aee-5511bbeb66ac_1600x1127.png)
+![Image from Startup to exit: Lessons from a first-time founder](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/714d9002-a5e9-4b8a-8aee-5511bbeb66ac_1600x1127.png)
 
 Ari shepherded us like Moses across the conference floor, stopping seemingly every 10 meters to greet an acquaintance. For us, seeing the underbelly of the industry was eye-opening and largely monochromatic—the majority of folks were 55-year-old white men in wool blazers. The “technologists” in booths were demoing what looked like my middle-school online learning software. But just a handful of chats gave us more perspective than months of online research. What’s more, we left feeling energized to grab this aging industry by its horns.
 
@@ -47,7 +47,7 @@ After the conference, we spent countless more caffeine-fueled hours researching 
 
 We ultimately landed on the debit cards that accompany employer health plans for out-of-pocket spending. When personally using these FSA and HSA debit cards in the past, we had experienced a high-friction process that required uploading receipts on 1990s interfaces. Paired with the fact that employers are the primary payers in U.S. health care, we had conviction that we’d found the right “wedge” into modernizing health-care payments.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2cc9d04d-65a1-40e5-8d68-dfb51615869d_2516x1518.png)
+![Image from Startup to exit: Lessons from a first-time founder](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2cc9d04d-65a1-40e5-8d68-dfb51615869d_2516x1518.png)
 
 Without speaking to a single user, we developed a vision (and written memo) for an alternative future in health-care payments. Visions without defining a problem are dangerous. They are often solutions to made-up problems or, even worse, alternative realities to things that are working just fine.
 
@@ -57,13 +57,13 @@ In the weeks that followed, we brought our vision to prospective customers to va
 
 ## 2. VC funding is my drug
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd4cfb6b-f17d-4455-a5e1-23e56788cb49_512x512.png)
+![Image from Startup to exit: Lessons from a first-time founder](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd4cfb6b-f17d-4455-a5e1-23e56788cb49_512x512.png)
 
 VC funding is a powerful drug. You sell your vision to people with money, people who shower you with praise, people with huge Twitter followings, people who write blog posts about your greatness and once-in-a-generation ability. You feel amazing.
 
 However, the high fades and is accompanied by amplified lows. Most people don’t talk about the pressure, the late-night investor calls, the rising expectations, the compressed timelines, the recurring fundraising circuit, and the constant external signaling.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a68ffbda-a158-42a1-aafb-65fab1f00b7c_4032x3024.jpeg)
+![Image from Startup to exit: Lessons from a first-time founder](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a68ffbda-a158-42a1-aafb-65fab1f00b7c_4032x3024.jpeg)
 
 **If there were a Surgeon General warning on this drug, it might read, “Beware. VC funding may lead to dependence and complication. Some users have reported extreme anxiety, loss of control, and nightmares of being on a never-ending treadmill.”**
 
@@ -87,7 +87,7 @@ One final cautionary tale. In the early days, our friends and investors would of
 
 ## 3. In public we trust
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/364c72fc-b0cc-4938-b924-7f247e4be9fa_1522x1144.png)
+![Image from Startup to exit: Lessons from a first-time founder](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/364c72fc-b0cc-4938-b924-7f247e4be9fa_1522x1144.png)
 
 There’s something sexy about the title “founder of stealth startup” on LinkedIn. It’s mysterious and entices visitors to go deeper into your profile. You’re part of a secret club of 9,000 other stealthy builders.
 
@@ -101,7 +101,7 @@ For us, stealth mode delayed key learnings about our product’s fit with potent
 
 ## 4. Are you riding a wave or a riptide?
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/19b733ee-1fd0-4fd2-ae58-075bcb61067d_1024x1024.png)
+![Image from Startup to exit: Lessons from a first-time founder](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/19b733ee-1fd0-4fd2-ae58-075bcb61067d_1024x1024.png)
 
 As first-time founders, we had heard of startup accelerator Y Combinator’s legendary history incubating young founders and their early startups (e.g. Stripe, Airbnb, Instacart, DoorDash, Coinbase). When starting Savvy in the fall of 2019, we applied with our idea to build modern employee health debit cards (e.g. FSA, HSA, etc.). Good news: YC selected us for an in-person interview! Not-so-great news: a week before the interview, we concluded from customer research that our idea didn’t have legs.
 
@@ -115,11 +115,11 @@ Once YC kicked off, our focus quickly became growth. Each week, YC partners pull
 
 When I say whomever, I mean literally anyone who would entertain a conversation. At YC’s first batch dinner, we recognized that drinks were missing from the menu. Founder thirst became our opportunity. We showed up with a cooler full of sparkling waters and a makeshift sign that read “Benefits & Bubbles.” In exchange for signing up with Savvy, we handed out drinks. To this day, that lemon-sparkling-water stand remains our highest-ROI marketing tactic.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e7cdd1ad-dacf-4674-9e88-b5b3e2a8d621_4032x3024.jpeg)
+![Image from Startup to exit: Lessons from a first-time founder](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e7cdd1ad-dacf-4674-9e88-b5b3e2a8d621_4032x3024.jpeg)
 
 Even without a clear grasp of what problem we were solving and for whom, we began selling. But therein lay our mistake. We were amateur artists painting frescoes, blindfolded. Our thinking at the time seemed intuitive. The market’s willingness to buy would show us whether there was a big problem to solve. If there was no demand for our product, the signal would be clear. If we saw strong pull with rapid word-of-mouth growth, the market fit would also be obvious. However, there is a dangerous in-between outcome, which is precisely where we landed: steady sales with no acceleration.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d1ca2084-50ff-4850-9a2e-2c3abb028aac_1922x1540.png)
+![Image from Startup to exit: Lessons from a first-time founder](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d1ca2084-50ff-4850-9a2e-2c3abb028aac_1922x1540.png)
 
 As customers ramped, it felt like we were winning. We even signed up several large companies, which 10x’d our user base overnight. In order to give these clients an incredible experience, we prioritized their feedback. With a two-person engineering team, we couldn’t always build their feature requests into the product, so we designed manual hacks. One large customer wanted Savvy to front all insurance payments on behalf of users. We began fronting funds (effectively a six-figure loan), remitting payment for users, reconciling everything in a spreadsheet, and billing the customer at month-end. We told ourselves that one day we would build technology to automate this, but for now, we’d take on the operations burden to keep the customer happy.
 
@@ -134,7 +134,7 @@ Now, doing manual things that don’t scale isn’t bad strategy. Oftentimes, it
 
 Years after founding Savvy and emerging from Covid spring with $2.5 million in funding, we found ourselves once again searching for signal. After several months of tepid growth, we became pessimistic that our product was solving a big enough pain point for users. We ran experiments to see if we could sell to a different segment of the market who we thought more urgently experienced the problem our product solved. Again, we ran into issues selling. The buyer was apathetic and ill-incentivized to change. They often punted the buying decision to an outside advisor or broker. These advisors had their own set of misaligned incentives (welcome to U.S. health care), and the select few who were interested weren’t looking for the point solution we built.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/717ec84a-ec9d-42aa-9eea-5cb95fc056d4_4032x3024.png)
+![Image from Startup to exit: Lessons from a first-time founder](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/717ec84a-ec9d-42aa-9eea-5cb95fc056d4_4032x3024.png)
 
 When you bring a new product to market, you may make discoveries about your market or customer that reduce your belief in your product. These insights will not be immediate—it may take years of selling before arriving at a conclusion. You’ll likely try to pivot. Much has been written about the art of the pivot: altering your business while keeping one foot on the ground. Change the buyer, change your pricing model, change the product to serve a different user or use case, but stay focused on the same problem and market. However, pivoting may not work. What if you lose conviction in the market altogether?
 
@@ -182,7 +182,7 @@ At Savvy, we were hopeful that the market would value the technology we had buil
 
 [Savvy was acquired](https://www.prnewswire.com/news-releases/dallas-based-tech-startup-take-command-acquires-technology-from-silicon-valley-based-startup-savvy-to-expand-benefits-platform-301558414.html) by Take Command Health in June 2022, and much of our team joined Clipboard Health around that same time.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b421483d-73c7-46f7-a773-ac8396dd2e59_1193x1159.jpeg)
+![Image from Startup to exit: Lessons from a first-time founder](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b421483d-73c7-46f7-a773-ac8396dd2e59_1193x1159.jpeg)
 
 *Thank you for sharing your story, Suril 🙏*
 
@@ -192,7 +192,7 @@ At Savvy, we were hopeful that the market would value the technology we had buil
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from Startup to exit: Lessons from a first-time founder](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join the collective to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

@@ -4,7 +4,7 @@ subtitle: "Issue 77"
 date: "2021-05-11"
 type: "newsletter"
 tags: ["design", "leadership", "product-management", "strategy", "growth", "engineering"]
-word_count: 1990
+word_count: 1996
 ---
 
 > ## Q: I’m working on a startup idea and it got me thinking—what are the types of business models out there? Are there any creative ways to design our business model?
@@ -17,7 +17,7 @@ When I saw your question, I went looking for a quick answer. I was sure there wo
 
 Let’s get in there.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0d658aa6-a5b7-45cd-a53e-cb893bef9927_2400x3064.png)
+![Image from Types of business models](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0d658aa6-a5b7-45cd-a53e-cb893bef9927_2400x3064.png)
 
 ### The 8 business models
 
@@ -148,7 +148,7 @@ The list above describes the eight ways for *businesses* to make money, but just
 5. **Selling goods** (e.g. NFTs, merch)
 6. **Selling access** (e.g. VIP meetup, private DMs)
 7. **Selling access to events or courses** (e.g. [Maven](https://maven.com/))
-8. **Job board** (e.g. [my job board](http://lennysnewsletter.com/jobs))
+8. **Job board** (e.g. [my job board](https://lennysnewsletter.com/jobs))
 
 If you’ve come across other examples of business model innovations, I’d love to hear them! Please leave a comment 👇
 

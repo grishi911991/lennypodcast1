@@ -4,12 +4,12 @@ subtitle: "Seven steps you can take today to try to turn things around"
 date: "2024-01-09"
 type: "newsletter"
 tags: ["newsletter", "design", "startups", "b2c", "go-to-market", "growth"]
-word_count: 4468
+word_count: 4611
 ---
 
 *P.S. [New swag drop](https://lennyswag.com/)*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2ccd76ff-41d8-4a0c-adca-ee405dcf8d93_3600x1200.png)
+![Image from What to do if your product isn’t taking off](https://substack-post-media.s3.amazonaws.com/public/images/2ccd76ff-41d8-4a0c-adca-ee405dcf8d93_3600x1200.png)
 > ## Q: I’ve been working on my startup for a couple of years now. What are my options if my product isn’t taking off?
 
 First of all, I’m sorry. Spending years of your life on an idea that isn’t clicking—the long hours, the stress, your reputation on the line, and not seeing the fruit of all that labor—it sucks. Especially while everyone around you is seemingly killing it.
@@ -18,7 +18,7 @@ Most startups, and new product ideas, fail—we all know this—but it’s diffe
 
 If it’s any consolation, this is going to be happening to a lot of startups in the coming months:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/059f5017-b2ce-46b4-b757-f925dbcfe531_2160x2160.png)
+![Image from What to do if your product isn’t taking off](https://substack-post-media.s3.amazonaws.com/public/images/059f5017-b2ce-46b4-b757-f925dbcfe531_2160x2160.png)
 
 To help you make it through the darkness, here’s a series of concrete actions you can take today to try to turn things around:
 
@@ -36,7 +36,7 @@ Remember, many product builders have gone through what you’re going through no
 
 This [tweet](https://twitter.com/tomerlondon/status/1740958900982259842) from [Tomer London](https://www.linkedin.com/in/tomerlondon/) (CPO of Gusto) sums it up:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4cfb31af-23b9-446c-a931-93223971ec03_2160x2776.png)
+![Image from What to do if your product isn’t taking off](https://substack-post-media.s3.amazonaws.com/public/images/4cfb31af-23b9-446c-a931-93223971ec03_2160x2776.png)
 
 [Gustaf Alströmer](https://twitter.com/gustaf?lang=en), a Group Partner at Y Combinator, shared this same advice during our chat after I asked him why most startups fail:
 
@@ -45,7 +45,7 @@ This [tweet](https://twitter.com/tomerlondon/status/1740958900982259842) from [T
 
 Also:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/17c4a37b-057f-41a7-b587-a1096c9aba1f_2160x1336.png)
+![Image from What to do if your product isn’t taking off](https://substack-post-media.s3.amazonaws.com/public/images/17c4a37b-057f-41a7-b587-a1096c9aba1f_2160x1336.png)
 
 I know you’ve heard this advice before, and you’re probably doing it, but if you’re not, make it a point to talk to 5 to 10 potential customers this week. If you already are, that’s great.
 
@@ -81,7 +81,7 @@ The founders of Pinterest started off by pitching tech people, but almost by acc
 
 Your target audience should also be very narrow. Almost comically narrow. Shoot for at least three narrowing characteristics. For inspiration, here are the original ideal customer profiles (ICPs) for top B2B products and, below that, the original target audience for top B2C products (what I call the “super-specific who”).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c2b296c3-8bd6-4088-8219-c0086e8ea22b_2276x4584.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/804f31f0-eb40-4f4a-aac6-36b109d4b06d_2374x5634.png)
+![Image from What to do if your product isn’t taking off](https://substack-post-media.s3.amazonaws.com/public/images/c2b296c3-8bd6-4088-8219-c0086e8ea22b_2276x4584.png)![Image from What to do if your product isn’t taking off](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/804f31f0-eb40-4f4a-aac6-36b109d4b06d_2374x5634.png)
 
 Why should your target market be so narrow? Several reasons:
 
@@ -91,11 +91,11 @@ Why should your target market be so narrow? Several reasons:
 
 2. **Distribution:** It’s easier to get people excited about your product if it feels like it’s made for them. It’s also easier to get in front of people with the same interests or problems. Tinder started with party-going college students at USC (one location). WhatsApp started with Russian emigrants in San Jose (one neighborhood). Discord started with PC gamers playing Final Fantasy XIV (one niche community). Instagram started with designers interested in photography who spent time on Twitter (i.e. easy to get to them), and from that beachhead expanded. **Watch this short clip to get a sense of why starting highly niche counterintuitively helps you grow more quickly:**
 
-[![](https://substack-post-media.s3.amazonaws.com/public/images/bada8101-e696-4b0d-9bed-cfcb8577daef_1080x1920.jpeg)](https://www.tiktok.com/@redpoint/video/7226402166490041646)
+[![Image from What to do if your product isn’t taking off](https://substack-post-media.s3.amazonaws.com/public/images/bada8101-e696-4b0d-9bed-cfcb8577daef_1080x1920.jpeg)](https://www.tiktok.com/@redpoint/video/7226402166490041646)
 
 [@redpoint](https://www.tiktok.com/@redpoint)[Niche content ftw ▶️ #socialmediamarketing #socialmediamanager #contentcreators](https://www.tiktok.com/@redpoint/video/7226402166490041646)
 
-![](https://substackcdn.com//img/alert-circle.svg)Tiktok failed to load.
+![Image from What to do if your product isn’t taking off](https://substackcdn.com//img/alert-circle.svg)Tiktok failed to load.
 
 Enable 3rd party cookies or use another browser
 
@@ -107,7 +107,7 @@ Until I get the fire started somewhere, I shouldn’t try to spread my heat.”
 
 —[Geoffrey Moore](https://www.youtube.com/watch?v=4RFBdcJRdbA)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/821c6166-2a3a-4dae-abb2-633ef08bf4c4_640x431.png)
+![Image from What to do if your product isn’t taking off](https://substack-post-media.s3.amazonaws.com/public/images/821c6166-2a3a-4dae-abb2-633ef08bf4c4_640x431.png)
 
 “It’s a lot easier to boil a thimble than the ocean.” —Sarah Tavel, GP at Benchmark
 
@@ -130,7 +130,7 @@ In the case of Ramp, all they had initially was the messaging:
 
 Here are examples of how some of the most popular B2C apps successfully pitched their products early on:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c9c489a5-3e04-4983-940a-eee9e9b346f1_2374x5634.png)
+![Image from What to do if your product isn’t taking off](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c9c489a5-3e04-4983-940a-eee9e9b346f1_2374x5634.png)
 
 **Homework:**
 
@@ -144,7 +144,7 @@ Maybe you do indeed have the right solution, for the right people, with the righ
 
 In this case, building on my [Racecar Growth Framework](https://www.lennysnewsletter.com/p/the-racecar-growth-frameworkexpanded), try a few kickstarts to get the word out:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/926e599f-b02f-460c-93ad-35be770e6941_5056x2672.png)
+![Image from What to do if your product isn’t taking off](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/926e599f-b02f-460c-93ad-35be770e6941_5056x2672.png)
 
 “[Kickstarts](https://www.lennysnewsletter.com/i/75292796/kickstarts)” are unscalable tactics for acquiring your first 1,000 users. Once you get going, your strategy will shift to building a [scalable growth engine](https://www.lennysnewsletter.com/i/75292796/the-growth-engine), but for now, don’t worry too much about that.
 
@@ -218,7 +218,7 @@ If your core product isn’t working, find a feature or piece of functionality t
 
 Finding product-market fit takes longer than most people think, especially in B2B. Here are the timelines for top B2B and B2C companies.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6ae1275f-1b3e-49d3-afcb-f4ca9045279e_5438x6448.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b5a35a80-d754-4264-a944-4273a785f9e8_3654x3286.png)
+![Image from What to do if your product isn’t taking off](https://substack-post-media.s3.amazonaws.com/public/images/6ae1275f-1b3e-49d3-afcb-f4ca9045279e_5438x6448.png)![Image from What to do if your product isn’t taking off](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b5a35a80-d754-4264-a944-4273a785f9e8_3654x3286.png)
 
 In consumer, if PMF isn’t immediate, it usually takes 6 to 18 months. In B2B, the median time is two years. These timelines are extended if you’re building something that requires network effects (e.g. a marketplace, a social network).
 

@@ -1,9 +1,10 @@
 ---
 title: "Prioritizing conversion opportunities"
+subtitle: "Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office"
 date: "2020-05-26"
 type: "newsletter"
 tags: ["growth", "design", "strategy", "go-to-market", "leadership", "b2c"]
-word_count: 1379
+word_count: 1389
 ---
 
 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only weekly edition 🔒**of my newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice**.**
@@ -14,7 +15,7 @@ Join the online community
 
 ## **Q: I loved your [post about optimizing conversion](https://www.lennyrachitsky.com/p/this-week-21-strategy-and-tactics), but how do you decide what percentage of resources to allocate to each conversion lever (focus, motivation, friction)? And which lever tends to be most impactful?**
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/02b8548b-fd22-4962-87b1-176b3a934688_500x359.gif)](https://substackcdn.com/image/fetch/$s_!bKi7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F02b8548b-fd22-4962-87b1-176b3a934688_500x359.gif)
+[![Image from Prioritizing conversion opportunities](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/02b8548b-fd22-4962-87b1-176b3a934688_500x359.gif)](https://substackcdn.com/image/fetch/$s_!bKi7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F02b8548b-fd22-4962-87b1-176b3a934688_500x359.gif)
 
 Oh, the joys and sorrows of prioritization.
 
@@ -89,7 +90,7 @@ Thanks, friends!
 1. **Read**: [In a First, Renewable Energy Is Poised to Eclipse Coal in U.S.](https://www.nytimes.com/2020/05/13/climate/coronavirus-coal-electricity-renewables.html)
 2. **Build**: [IKEA Released Instructions on How to Build the 6 Best Blanket Forts For Your Home Quarantine](https://www.goodnewsnetwork.org/ikea-releases-6-blanket-fort-instructions/)
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f71af0e7-b76b-483b-b87f-2c6fbc49aaf0_800x800.jpeg)](https://substackcdn.com/image/fetch/$s_!ePqk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff71af0e7-b76b-483b-b87f-2c6fbc49aaf0_800x800.jpeg)
+[![Image from Prioritizing conversion opportunities](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f71af0e7-b76b-483b-b87f-2c6fbc49aaf0_800x800.jpeg)](https://substackcdn.com/image/fetch/$s_!ePqk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff71af0e7-b76b-483b-b87f-2c6fbc49aaf0_800x800.jpeg)
 3. **Watch:** [The Miracle Sudoku](https://www.youtube.com/watch?v=yKf9aUIxdb4&feature=youtu.be) — If you never thought a game of Sudoku could make you tear up, you’re wrong
 
 [Watch on YouTube](https://www.youtube.com/watch?v=yKf9aUIxdb4)

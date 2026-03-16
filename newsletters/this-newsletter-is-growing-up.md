@@ -1,9 +1,10 @@
 ---
 title: "This newsletter is growing up 🌱"
+subtitle: "tl;dr: I’m adding a paid subscription plan!"
 date: "2020-04-07"
 type: "newsletter"
 tags: ["newsletter", "leadership", "strategy", "career", "growth", "product-management"]
-word_count: 787
+word_count: 794
 ---
 
 **tl;dr: I’m adding a paid subscription plan!**
@@ -18,7 +19,7 @@ Whether you’re a founder, a PM, a growth lead, a manager, or just someone who 
 
 [Get 33% off for 1 year](https://www.lennyrachitsky.com/subscribe?coupon=83a45af2)
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/838e31ff-4934-49e8-863d-f891f2c551ab_480x320.gif)](https://substackcdn.com/image/fetch/$s_!7FYx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F838e31ff-4934-49e8-863d-f891f2c551ab_480x320.gif)
+[![Image from This newsletter is growing up 🌱](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/838e31ff-4934-49e8-863d-f891f2c551ab_480x320.gif)](https://substackcdn.com/image/fetch/$s_!7FYx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F838e31ff-4934-49e8-863d-f891f2c551ab_480x320.gif)
 
 When I launched this newsletter six months ago, I had no real plan. I knew that after leaving Airbnb I ultimately wanted to start a company. Or maybe full-time advising. Or maybe just get another PM job. In any case, this newsletter was always meant to be a fun little side-project.
 

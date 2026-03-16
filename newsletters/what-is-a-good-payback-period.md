@@ -4,7 +4,7 @@ subtitle: "Benchmarks for good, great, and exceptional payback periods based on 
 date: "2021-12-14"
 type: "newsletter"
 tags: ["growth", "design", "b2b", "pricing", "strategy", "b2c"]
-word_count: 2825
+word_count: 2841
 ---
 
 > ## **Q: What is a good payback period?**
@@ -21,7 +21,7 @@ Broadly, the consensus is:
 
 Here’s a handy chart summarizing the findings:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dfc1164f-1ea6-41e1-963a-4b00d5b7f879_3836x2568.png)
+![Image from What is a good payback period?](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dfc1164f-1ea6-41e1-963a-4b00d5b7f879_3836x2568.png)
 
 ### What exactly is payback period?
 
@@ -31,7 +31,7 @@ The payback period is the amount of time that it takes to earn back the cost of 
 
 To calculate your payback period, simply divide your CAC by your gross profit:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ef1ce21a-eee7-45d5-a95f-47e29d926265_2968x680.png)
+![Image from What is a good payback period?](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ef1ce21a-eee7-45d5-a95f-47e29d926265_2968x680.png)
 
 The biggest mistake founders make when calculating their payback period is looking at revenue, without subtracting the cost of good sold (i.e. margin):
 

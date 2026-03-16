@@ -4,12 +4,12 @@ subtitle: "If you read one post this year, read this one—my most popular posts
 date: "2022-12-27"
 type: "newsletter"
 tags: ["newsletter", "growth", "strategy", "leadership", "design", "product-management"]
-word_count: 1571
+word_count: 1587
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0cc98a55-f0dc-4adb-9b1d-a50340365e7f_2400x1186.png)
+![Image from The Best of Lenny’s Newsletter 2022](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0cc98a55-f0dc-4adb-9b1d-a50340365e7f_2400x1186.png)
 
 What a year. The [newsletter crossed 300,000 subscribers](https://twitter.com/lennysan/status/1605246024909742080?s=20&t=S99u9q3f7F2Rd21EdIjeBg) (from 90K one year ago), the podcast became a [top 10 technology podcast](https://twitter.com/lennysan/status/1602380899802238977?s=20&t=S99u9q3f7F2Rd21EdIjeBg), and the subscriber Slack community continues to [thrive](https://twitter.com/lennysan/status/1603885463302832128?s=20&t=R7X-H8D-6LM5A-FDfBnmDg). I never imagined reaching this scale, and none of this would be possible without you. From the bottom of my heart, thank you. Thank you for reading, for listening, and for subscribing. There’s so much more to come.
 
@@ -146,7 +146,7 @@ To make sure you don’t miss any future posts, and to instantly get access to e
 
 If you’re hiring, start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities. [Apply now](https://www.lennysjobs.com/talent/welcome).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from The Best of Lenny’s Newsletter 2022](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 **If you’re finding this newsletter valuable, share it with a friend, and consider subscribing if you haven’t already.**
 

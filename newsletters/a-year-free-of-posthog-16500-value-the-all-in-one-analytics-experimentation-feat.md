@@ -4,7 +4,7 @@ subtitle: "A deal you won’t find anywhere else—bringing the total value of t
 date: "2025-12-02"
 type: "newsletter"
 tags: ["newsletter", "design", "analytics", "startups", "b2b", "career"]
-word_count: 845
+word_count: 871
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Fav AI/PM courses](https://maven.com/lenny) | [Fav public speaking course](https://ultraspeaking.com/lennyslist?via=lenny)***
@@ -13,7 +13,7 @@ word_count: 845
 
 [Give now and get matched](https://givedirectly.org/lenny)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/09ab6ac0-f9ab-4d44-8d79-9b2c3f2a6b0d_1457x971.png)
+![Image from A year free of PostHog ($16,500 value): The all-in-one analytics](https://substack-post-media.s3.amazonaws.com/public/images/09ab6ac0-f9ab-4d44-8d79-9b2c3f2a6b0d_1457x971.png)
 
 I’m excited to welcome [PostHog](https://posthog.com/) to the [Lenny’s Newsletter Product Pass](https://lennysproductpass.com/) 🎉
 
@@ -50,7 +50,7 @@ Twice the free credits gives you tons of room to scale (90% of their users never
 
 Increasingly, your Lenny’s Newsletter subscription is becoming your product builder’s starter pack: **all the tools, guidance, and community you need to build, launch, and grow a world-class product (and career). For just $200-$350/year.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/418562e3-0649-407d-898f-d3774d9134a7_2912x1880.png)
+![Image from A year free of PostHog ($16,500 value): The all-in-one analytics](https://substack-post-media.s3.amazonaws.com/public/images/418562e3-0649-407d-898f-d3774d9134a7_2912x1880.png)
 
 *Have a fulfilling and productive week 🙏*
 

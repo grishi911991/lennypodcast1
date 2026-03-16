@@ -4,7 +4,7 @@ subtitle: "Geoff Charles, VP of Product, on Ramp's unique culture of velocity, e
 date: "2023-05-23"
 type: "newsletter"
 tags: ["design", "leadership", "strategy", "organization", "b2b", "engineering"]
-word_count: 5327
+word_count: 5393
 ---
 
 I was talking to a prominent VC the other day about what startups he’s watching, and he told me that he’s seeing one company quickly becoming a gravity for the best talent: Ramp. If you’re not familiar with Ramp, they provide corporate cards and a spend management platform, helping startups save money and control spending. They were last valued at over $8 billion, are backed by Founders Fund, Redpoint, Stripe, and others, and in the past year grew 4x, to over $10 billion in annualized spending. **I believe they are also the fastest-growing SaaS company of all time, hitting a $100 million run rate in two years.** I’m not an investor, but I wish I were.
@@ -27,7 +27,7 @@ In part five of an ongoing series on how the best product teams build product (d
 
 # How Ramp builds product
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8d2b8f3d-53e1-4f80-9c15-f340d3548403_492x512.png)
+![Image from How Ramp builds product](https://substack-post-media.s3.amazonaws.com/public/images/8d2b8f3d-53e1-4f80-9c15-f340d3548403_492x512.png)
 
 ### 1. How far out do you plan in detail, and how has that evolved over the years?
 
@@ -39,7 +39,7 @@ Our entire planning process is optimized toward product velocity. In essence, we
 - **Product-market fit with the core card product, 100+ people:** We started planning in months for one to two quarters at a time. We needed deeper coordination with sales, marketing, and customer operations teams—teams that operate on cadences longer than two weeks (you can’t change sales quotas in two-week cycles). We also shifted our technology teams toward thinking about the reusability and durability of systems—and this requires you to know what capabilities you would want to build in the future.
 - **Multiple products in a portfolio, 500+ people:** At this current stage, we know we have a sustainable core business that we’re taking upmarket, multiple emerging products, and rapidly growing go-to-market teams to help us tackle expansion in both our customer mix and product/market targets. The upmarket has longer sales cycles, and launching ambitious, coherent GTM campaigns needs much more lead time. Now we plan on a quarterly basis, and reserve the right to toss out the plan the moment it is written.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7c1c8fcb-bf1a-4f99-88d9-57dffedc7e41_1600x840.png)
+![Image from How Ramp builds product](https://substack-post-media.s3.amazonaws.com/public/images/7c1c8fcb-bf1a-4f99-88d9-57dffedc7e41_1600x840.png)
 
 ### 2. Do you use OKRs in some form?
 
@@ -49,7 +49,7 @@ To win in the market, you need to be product-strategy-driven, not sales- or mark
 
 Here’s the way we plan:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3b353f07-4067-46af-808f-07700f7efa2d_1200x630.png)
+![Image from How Ramp builds product](https://substack-post-media.s3.amazonaws.com/public/images/3b353f07-4067-46af-808f-07700f7efa2d_1200x630.png)
 
 1. **Start with product strategy, bottom-up.** Define clearly what you want to achieve and why achieving this will lead to outsize outcomes for the customer and the company. The process of developing pod-level product roadmaps is almost entirely bottom-up. Once we align on our product vision and the top two or three goals we have as a company, we empower the folks closest to the problem to develop their own product roadmaps. Then we co-develop the top-level product strategy. The way we write out a product strategy is as follows:
 
@@ -63,16 +63,16 @@ Here’s the way we plan:
 
 [Here’s a template](https://docs.google.com/document/d/1vQiTmIghKhCjlFU0HtdTmRNsyKmwv9gs/edit#heading=h.gjdgxs) of our planning doc.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b7645597-8418-4a73-b32a-6ef52d7ef575_1308x1472.png)
+![Image from How Ramp builds product](https://substack-post-media.s3.amazonaws.com/public/images/b7645597-8418-4a73-b32a-6ef52d7ef575_1308x1472.png)
 
 2. **Anchor the product strategy with the financial model.** A product strategy that is not anchored on the reality of how the company needs to make money will not survive. We need to constantly understand how we will monetize, and the tradeoffs between innovation, monetization, and growth. For example, for one quarter we might be focused on increasing our operating margins, or decreasing our credit losses, or launching a new revenue stream—we align on this with finance.
 3. **Publish the product roadmap and align it with the marketing calendar.** We share a high-level roadmap, get feedback from leaders across the company, and ensure that it is in lockstep with large marketing moments we co-develop. This helps us amplify our product releases and get loud in the market. Planning is not just specifying goals but also trade-offs. Everyone wants everything to be done—but that simply can’t happen. By making explicit what trade-offs you are making, we were able to engage in much more nuanced discussions around whether we should do X vs. Y instead of the absolute. For example:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3665b0ac-5a1a-4708-9624-29686b63c3a8_1200x630.png)
+![Image from How Ramp builds product](https://substack-post-media.s3.amazonaws.com/public/images/3665b0ac-5a1a-4708-9624-29686b63c3a8_1200x630.png)
 
 4. **Define company-level OKRs to mobilize cross-functional teams.** Timebox company OKR planning, and stay high-level. We realized that we were planning one month every quarter—that’s 33% of the time. We ended up switching to bi-annually (planning twice a year) and scoped it to be the top priorities for the entire company rather than a laundry list of what every team was doing. The point of the exercise is to make trade-offs—it should be painful. Not everything on the roadmap needs to be in the company-level OKRs. We limit them to a few large cross-functional projects or launches. Here’s a planning template filled out:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e01af030-c97c-4ba3-8e33-86b862b84eda_1200x630.png)
+![Image from How Ramp builds product](https://substack-post-media.s3.amazonaws.com/public/images/e01af030-c97c-4ba3-8e33-86b862b84eda_1200x630.png)
 
 5. **OKRs should not be used for** ***performance management*****.** Each team is assessed differently. For example, sales are based on quota attainment and “closed won” conversion. Support is based on “solves per hour” and “customer satisfaction.” None of these should be in OKRs. While everything is measured at Ramp through scorecards, we focus OKRs on things we want to *improve* vs. just *maintain*. To reach these goals requires deep collaboration between, say, engineering, product, marketing, and sales. If we don’t hit the goal, that does not necessarily mean everyone tied to the goal underperformed. You need to go to a level much deeper than that to assess performance.
 
@@ -118,14 +118,14 @@ One of the biggest impacts to velocity is how you organize product teams. Here i
    6. Underlying systems: the tech
    7. Stakeholders: who they work with
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b9ed3066-b6db-4835-9105-4d29aacd84fb_1200x630.png)
+![Image from How Ramp builds product](https://substack-post-media.s3.amazonaws.com/public/images/b9ed3066-b6db-4835-9105-4d29aacd84fb_1200x630.png)
 
 3. **Make staffing flexible, regardless of reporting lines.** To maintain velocity, we have a very flexible model, where folks can jump to different teams based on the business needs and work with engineers who might report to different people. Management is about hiring, staffing, coaching, and development. We leverage Tech Leads in scrum teams who don’t manage but drive strategy and execution. By keeping reporting structures the same and re-organizing pods, we can respond quickly to new opportunities without needing to constantly destroy relationships between managers and their teams.
 4. **Embed platform teams as long as possible.** Pure platform teams are often too far removed from the business context to make the right prioritization decisions and move with velocity. So we try to keep platform teams embedded in core product teams for as long as we can. Our payments platform was embedded within our Bill Pay product because most of the new use cases were B2B payments. Our data-science platform was embedded within our risk team since most of our data-science needs were on underwriting. We spin teams out after they’ve had a few wins to force them to work across teams.
 5. **Keep teams small** so they move fast. We don’t like having more than 5 to 10 engineers on a given team. For example, we spun up a new team to build our Bill Pay product. That pod became four subpods as we grew, and we spun out one of those subpods fully to own workflows across Ramp.
 6. **Map the rest of the org to your tech teams.** What’s important in org design is having single-threaded teams that have the resources they need to execute on big opportunities. We ensured early on that the entire company, not just the tech organization, was mapped to product goals, which were ultimately mapped to business goals. For example, each product “pod” has a dedicated Product Marketer, Product Operator, Product Partnerships Lead, and Product Counsel. They are responsible for quarterbacking the product strategy within their respective organizations.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/696a12c5-4d54-4982-9177-2a94c30465f6_1200x630.png)
+![Image from How Ramp builds product](https://substack-post-media.s3.amazonaws.com/public/images/696a12c5-4d54-4982-9177-2a94c30465f6_1200x630.png)
 
 ### 6. How many PMs are there at this point?
 
@@ -194,7 +194,7 @@ In order to maintain a culture of high velocity, you need to define and encourag
 
 To amplify these values, we have a Slack channel, #gratitude, where anyone can tag someone else at the company and give them “couscous.” Why couscous? Because in the early days we had a team in Morocco help bootstrap some of our platform, and they picked it. It’s easily the most popular Slack channel at Ramp. Every day, tons of people express gratitude for the help of others. And we make a point to express gratitude at the beginning of every sprint. We move with velocity especially to tell others how much we appreciate them.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/71445074-f39c-4a5e-a1a5-5a3d910d3246_1600x482.png)![](https://substack-post-media.s3.amazonaws.com/public/images/41004546-0fc7-4744-a88d-a0c27675491b_1600x788.png)
+![Image from How Ramp builds product](https://substack-post-media.s3.amazonaws.com/public/images/71445074-f39c-4a5e-a1a5-5a3d910d3246_1600x482.png)![Image from How Ramp builds product](https://substack-post-media.s3.amazonaws.com/public/images/41004546-0fc7-4744-a88d-a0c27675491b_1600x788.png)
 
 *Thanks, Geoff!*
 
@@ -206,7 +206,7 @@ To amplify these values, we have a Slack channel, #gratitude, where anyone can t
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people who are passively open to new opportunities. I hand-review every application, and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
+![Image from How Ramp builds product](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

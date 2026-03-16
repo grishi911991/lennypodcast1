@@ -4,7 +4,7 @@ subtitle: "Exclusive excerpt from Andrew Chen’s new book, The Cold Start Probl
 date: "2021-12-09"
 type: "newsletter"
 tags: ["design", "leadership", "strategy", "product-management", "go-to-market", "growth"]
-word_count: 2254
+word_count: 2264
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a ✨ **special edition**✨ of my weekly newsletter. Normally, each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. If you’re not a subscriber, here’s what you missed this month:*
@@ -17,7 +17,7 @@ Earlier this week, [Andrew Chen](https://twitter.com/andrewchen) (GP at a16z, ex
 
 Here’s what Twitter looked like for many of us this week:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0d550f6d-b4fb-46d9-9297-4d392d778c48_2048x1024.png)
+![Image from The Atomic Network](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0d550f6d-b4fb-46d9-9297-4d392d778c48_2048x1024.png)
 
 So much so that it became a meme:
 
@@ -27,7 +27,7 @@ Below, I’m honored to share an exclusive excerpt of my favorite chapter in And
 
 *If you want to read more of [Andrew's book](https://www.coldstart.com/), stop by your local bookstore or a major book retailer near you.*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6e7ebb25-f057-4f4a-976f-d9a6ef13ce53_1584x396.jpeg)
+![Image from The Atomic Network](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6e7ebb25-f057-4f4a-976f-d9a6ef13ce53_1584x396.jpeg)
 
 ## **The Atomic Network**
 

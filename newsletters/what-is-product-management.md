@@ -4,7 +4,7 @@ subtitle: "My take on the PM role"
 date: "2021-11-16"
 type: "newsletter"
 tags: ["product-management", "leadership", "newsletter", "career", "strategy", "startups"]
-word_count: 1395
+word_count: 1431
 ---
 
 > ## Q: What exactly is the job of a product manager?
@@ -41,7 +41,7 @@ PMs are the ultimate business lever.
 
 Another way to define the role of a PM is to break out the day-to-day jobs of a product manager:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f20f2147-5cc4-453e-ac6a-8c274d5931ff_2400x1350.png)
+![Image from What is product management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f20f2147-5cc4-453e-ac6a-8c274d5931ff_2400x1350.png)
 
 1. **Shape the product:** Harness insights from customers, stakeholders, and data to prioritize and build a product that will have the most impact on the business.
 2. **Ship the product:** Ship high-quality product on time and free of surprises.
@@ -53,7 +53,7 @@ All of that is a means to delivering impact.
 
 A different approach to understanding the PM job is to look at how PMs are evaluated. Earlier this year, I [collected and analyzed dozens of career ladders](https://www.lennysnewsletter.com/p/jobs-of-product-manager) from companies big and small, and out of this emerged 10 common attributes of successful product managers:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/91aa44f2-b262-4611-bc95-6a757799fbf2_2048x1654.png)
+![Image from What is product management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/91aa44f2-b262-4611-bc95-6a757799fbf2_2048x1654.png)
 
 [You can learn more about each of these attributes here](https://www.lennysnewsletter.com/p/jobs-of-product-manager), including which attributes most separate junior and senior PMs. You’ll need to develop each of these to thrive as a PM long-term, but if you’re just starting out, I’d suggest focusing on these five:
 
@@ -69,7 +69,7 @@ At the end of the post, I link to further reading on each of these areas.
 
 In a different research project, [I surveyed about 1,000 PMs](https://www.lennysnewsletter.com/p/product-management-survey) across hundreds of companies and asked them what skills matter most when *hiring* PMs. The results provide insight into not only what PMs need to demonstrate when they do the job (i.e. the list above) but also what skills companies look for when hiring. In addition to communication, execution, strategic thinking, and collaboration—which we covered above—companies also look for “product sense.” To learn more about this skill, I suggest [this post](https://future.a16z.com/product-thinking/) by Julie Zhuo.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f060ad54-6d6a-4ff3-9df3-bd971d68da98_925x566.png)
+![Image from What is product management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f060ad54-6d6a-4ff3-9df3-bd971d68da98_925x566.png)
 
 ### How the PM role varies by company
 
@@ -82,19 +82,19 @@ Everything we’ve talked about above is based on the typical PM role. But the P
 
 Though companies look for the same broad set of skills in their PMs, the skills they care about the *most* vary widely. Here’s a look at which skills a bunch of well-known companies emphasize (the darker the color, the more important it is to them):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/edf6145e-a8ec-46a9-bf3d-bd035b82d56e_2912x2974.png)
+![Image from What is product management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/edf6145e-a8ec-46a9-bf3d-bd035b82d56e_2912x2974.png)
 
 #### How influence varies
 
 The amount of influence a PM has within an organization also varies widely. On one end of the spectrum, we have the mini-CEO, who is very much in charge. On the other end, we essentially have a project manager—responsible for execution but with no real say over what gets built. Here’s what this spectrum looks like at these same companies—Zynga on one side and Apple on the other:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/141dff48-e2d7-42a6-b689-1c892edba92f_2912x1506.png)
+![Image from What is product management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/141dff48-e2d7-42a6-b689-1c892edba92f_2912x1506.png)
 
 ### Startup PM vs. big-company PM
 
 Finally, when looking at the PM role, it’s important to differentiate between a startup and a big-company PM. The difference is even more significant than the two spectrums we looked at above. Every single part of the job is different:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b78eea23-5eab-4c1b-be8f-b02028bf3b7a_2934x1834.png)
+![Image from What is product management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b78eea23-5eab-4c1b-be8f-b02028bf3b7a_2934x1834.png)
 
 In the end, no matter how many definitions and details you read about the PM role, it’ll never be exactly the same at any company. Every founder and product leader will have their own unique take on what they expect from their PMs. So what to do?
 

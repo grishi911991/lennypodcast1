@@ -4,7 +4,7 @@ subtitle: "Seven strategies (and some stories) to help you harness the power of 
 date: "2024-11-05"
 type: "newsletter"
 tags: ["design", "strategy", "newsletter", "career", "go-to-market", "b2b"]
-word_count: 5410
+word_count: 5438
 ---
 
 *Reminder: If you live in the U.S., [don’t forget to vote](https://vote.gov/guide-to-voting) today!*
@@ -13,7 +13,7 @@ Matthew Dicks is the author of the single most actionable and practical book I�
 
 *[Matthew Dicks](https://matthewdicks.com/) is an internationally bestselling author and award-winning slam storyteller with a record-breaking sixty-one victories at the Moth StorySLAM competition and ten victories at the GrandSLAM. Matt [teaches storytelling](https://www.storyworthymd.com/) and public speaking to individuals, corporations, nonprofits, universities, and schools around the world. His clients have included Amazon, Google, Microsoft, Salesforce, The World Bank, Harvard University, and the FBI.*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/73437c28-bcdc-42a2-abf6-9a2b68d5d776_4000x2000.png)
+![Image from On being funny at work](https://substack-post-media.s3.amazonaws.com/public/images/73437c28-bcdc-42a2-abf6-9a2b68d5d776_4000x2000.png)
 
 I have good news.
 
@@ -158,7 +158,7 @@ I also used the word “kabillion,” which was also surprising.
 
 Steve Jobs used a visual exaggeration in his 2007 iPhone launch when he showed an image of the new iPhone on the screen: a janky-looking iPod with a kitchen timer. Everyone knew that it wasn’t real but a silly exaggeration of what they all wanted to see.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/fe77356b-7902-48ca-8640-55502336f0c5_660x396.png)
+![Image from On being funny at work](https://substack-post-media.s3.amazonaws.com/public/images/fe77356b-7902-48ca-8640-55502336f0c5_660x396.png)
 
 The result: a big laugh. Dopamine. Oxytocin. Endorphins. Brains primed for his message.
 
@@ -206,7 +206,7 @@ When it comes to using this strategy, you need to imagine taking an object or an
 
 Steve Jobs did this when he described the iPod as “1,000 songs in your pocket.” It wasn’t funny, but it was a simple definition, and it was incredibly effective.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a7df719a-ad53-4576-afbc-43713a17f3ea_316x160.png)
+![Image from On being funny at work](https://substack-post-media.s3.amazonaws.com/public/images/a7df719a-ad53-4576-afbc-43713a17f3ea_316x160.png)
 
 Much better than *A portable digital media player that stores large amounts of music, videos, and photos, all controlled via click wheel.*
 
@@ -216,7 +216,7 @@ But when we call him a moron, we reduce him to a single attribute. It’s not fu
 
 Allstate has turned disaster into a hilarious character entitled Mayhem who embodies every possible accident facing customers.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f77020ad-0d3e-4bcb-9d26-412b5b7894d6_1200x630.png)
+![Image from On being funny at work](https://substack-post-media.s3.amazonaws.com/public/images/f77020ad-0d3e-4bcb-9d26-412b5b7894d6_1200x630.png)
 
 We can do this with almost anything.
 

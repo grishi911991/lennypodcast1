@@ -1,9 +1,10 @@
 ---
 title: "Differentiating your product"
+subtitle: "> ## Q: I know differentiation is important, but why is that, and what are ways we can differentiate our product?"
 date: "2022-01-11"
 type: "newsletter"
 tags: ["strategy", "design", "go-to-market", "newsletter", "leadership", "product-management"]
-word_count: 2015
+word_count: 2035
 ---
 
 > ## Q: **I know differentiation is important, but why is that, and what are ways we can differentiate our product?**
@@ -39,7 +40,7 @@ Seeing how important differentiation is, I was surprised to find very little adv
 
 If you’re having a hard time getting attention for your product, especially in a crowded market, consider picking one of these differentiators and going all-in.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/48d11ccf-9699-44ce-b565-e0b7acdbdfba_4636x4600.png)
+![Image from Differentiating your product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/48d11ccf-9699-44ce-b565-e0b7acdbdfba_4636x4600.png)
 
 ### 1. Be the cheapest
 
@@ -64,7 +65,7 @@ At the other end of the spectrum, you can also differentiate (and thus stand out
 
 Instead of being the cheapest, or offering the highest-quality product, you can also differentiate by offering the most convenient option. Products like Coinbase, TurboTax, Eaze, and Gopuff win by offering customers by far the most convenient option. Gopuff in particular is an interesting case study because it entered the crowded grocery space by pushing the convenience lever as far as it can realistically go. You thought getting your groceries in an hour was good? Try 10 minutes.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/06676685-a865-408e-be20-057c464a7667_1600x784.png)
+![Image from Differentiating your product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/06676685-a865-408e-be20-057c464a7667_1600x784.png)
 > #### “We’re all about convenience. How can we deliver the goPuff customer the variety of products they want, when they want, where they want it—and for an affordable price? Furthermore, how do we create an experience so unique and so unforgettable that when the customer thinks ‘I need’ or ‘I want,’ he or she immediately turns to goPuff?”
 >
 > #### —Rafael Ilishayev and Yakir Gola, co-founders of Gopuff
@@ -88,7 +89,7 @@ A fifth way way to differentiate from your rivals is to offer something no one e
 
 A rarely used but powerful differentiator is to be the product that people feel best about buying. Customers often choose Patagonia because of the company’s mission to help the environment, Toms because it donated a pair of shoes for every pair purchased, and Nike because it makes them feel like an athlete. This differentiator is tough to win with on its own, but combines well with other differentiators, like high quality (Patagonia) and low cost (Toms and Imperfect Foods).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b89e31eb-4d1d-4a3e-8d23-4c0c79c85334_2518x1322.png)
+![Image from Differentiating your product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b89e31eb-4d1d-4a3e-8d23-4c0c79c85334_2518x1322.png)
 > #### “Giving is not only the great authenticator, but the great differentiator from other brands. This is in our DNA, and it’s what sets us apart from the competition.”
 >
 > #### —Magnus Wedhammar, CEO of Toms
@@ -99,7 +100,7 @@ Finally, an underappreciated differentiator, which is especially powerful in the
 
 Here’s a fascinating look ([courtesy of a16z](https://a16z.com/2021/11/19/the-rise-of-many-in-consumer-fintech/)) at how the fintech space is playing out, with different startups going after different niches:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/46efed43-9476-480c-93c6-9590a6877816_1024x752.jpeg)
+![Image from Differentiating your product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/46efed43-9476-480c-93c6-9590a6877816_1024x752.jpeg)
 > #### “As consumer fintech continues to grow, we expect to see the rise of many winners, and while products may find an initial wedge innovating on one primitive (savings, spending, lending, investing), what will differentiate these products in the long run will be the features that are purpose-built for a specific community or audience.”
 >
 > #### —Anish Acharya, Sumeet Singh, and Alex Immerman of a16z

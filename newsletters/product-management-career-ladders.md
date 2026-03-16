@@ -4,7 +4,7 @@ subtitle: "Examples, templates, titles, and attributes from 20+ companies, inclu
 date: "2022-05-24"
 type: "newsletter"
 tags: ["leadership", "product-management", "career", "newsletter", "strategy", "design"]
-word_count: 848
+word_count: 860
 ---
 
 > ## Q: I’m working on our product management career ladder, and I’m looking for examples of how other companies do it.
@@ -23,7 +23,7 @@ I’ve collected dozens of career ladders from all of the big companies, and tho
 
 [Check it out](https://docs.google.com/spreadsheets/d/1F1Y3YtjsvAJUZMqS-rK0LGQGg7eHYubq9KqedPwLCDE/edit)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/647c0676-ca07-4b58-b4a2-6804b26ec1e0_2422x1194.png)
+![Image from Product management career ladders](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/647c0676-ca07-4b58-b4a2-6804b26ec1e0_2422x1194.png)
 
 **If you’d like to contribute to this effort by adding your company, or fix a mistake (I’m sure I got something wrong), please [DM me](https://twitter.com/lennysan) or [leave a comment](https://www.lennysnewsletter.com/p/product-management-career-ladders/comments).**
 
@@ -71,7 +71,7 @@ I’ve collected dozens of career ladders from all of the big companies, and tho
 
 **If you’re hiring:** [Join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of hand-curated world-class product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from Product management career ladders](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 **If you’re looking for a new gig:** Join to get personalized opportunities from hand-selected companies. I only accept companies I’m confident you’ll be excited to hear from. You can join publicly or anonymously, and leave anytime.
 

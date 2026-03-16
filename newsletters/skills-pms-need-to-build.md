@@ -4,14 +4,14 @@ subtitle: "What I learned from studying twenty PM career ladders"
 date: "2021-05-25"
 type: "newsletter"
 tags: ["leadership", "strategy", "product-management", "design", "organization", "career"]
-word_count: 3506
+word_count: 3527
 ---
 
 > ## Q: I’ve been a PM at a mid-sized company for a couple of years now, and I’m still not sure what skills I should be building to be super-successful long term. What are the most important set of skills a PM needs to develop?
 
 Instead of pontificating, let’s get real. There’s no better way to know what skills matter most in your role than by looking at how your company evaluates your performance. If you’re lucky, your manager has shared what’s called a career ladder (also known as a *leveling framework*, *career map*, *role guideline*, *competencies*, or *attributes list)*, which lays out the concrete expectations for your role at your level. Here’s an example from [Intercom’s PM career ladder](https://blog.intercomassets.com/blog/wp-content/uploads/2019/05/Intercom-PM-job-ladder-Logo.pdf) for a Senior PM:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4aecdf7e-8236-4d94-b407-b708d14a8237_2246x1240.png)
+![Image from Skills PMs need to build](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4aecdf7e-8236-4d94-b407-b708d14a8237_2246x1240.png)
 
 If your company doesn’t have such a thing, or you’re pining for something more, this post is for you.
 
@@ -31,7 +31,7 @@ Let’s dive in.
 
 After spending *countless* hours reading through every career ladder I could get my hands on, I present the top ten most important jobs of a product manager:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7abc6cd1-f2a2-48de-ad7d-3bea8f1d0a6c_2048x1654.png)
+![Image from Skills PMs need to build](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7abc6cd1-f2a2-48de-ad7d-3bea8f1d0a6c_2048x1654.png)
 
 #### 1. Leadership
 
@@ -212,7 +212,7 @@ There are additional shifts that happen as you level up, such as getting more co
 
 I ran all of the documents through a word cloud generator. This definitely looks like the life of a PM to me:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/649f7154-03bd-4883-b827-51ca19defe31_2048x1024.png)
+![Image from Skills PMs need to build](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/649f7154-03bd-4883-b827-51ca19defe31_2048x1024.png)
 
 #### What the documents are called
 

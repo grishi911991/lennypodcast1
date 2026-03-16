@@ -4,7 +4,7 @@ subtitle: "A step-by-step playbook to help you ace your PM interview"
 date: "2025-04-01"
 type: "newsletter"
 tags: ["career", "design", "product-management", "leadership", "ai", "newsletter"]
-word_count: 8992
+word_count: 9102
 ---
 
 *👋 Welcome to a **✨ free edition ✨** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***
@@ -27,7 +27,7 @@ Ben has been a founder, a PM at Meta, and the first PM at three different startu
 
 Now, on to today’s post. . .
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/549dbd65-871f-4438-91be-e73e8d21ec09_2912x2124.jpeg)
+![Image from The definitive guide to mastering product sense interviews](https://substack-post-media.s3.amazonaws.com/public/images/549dbd65-871f-4438-91be-e73e8d21ec09_2912x2124.jpeg)
 
 In 2020, I interviewed for a product manager role at Facebook after spending nearly a decade in early-stage startups.
 
@@ -67,7 +67,7 @@ I’ve included in this post concrete ways a candidate might discuss each of the
 
 I generally coach candidates to structure their game plan for the interview in a way that enables them to provide strong signals on the interview dimensions in a linear flow:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c8182661-5596-44d2-b56c-14c4f4423d21_1456x2317.jpeg)
+![Image from The definitive guide to mastering product sense interviews](https://substack-post-media.s3.amazonaws.com/public/images/c8182661-5596-44d2-b56c-14c4f4423d21_1456x2317.jpeg)
 
 #### **A quick note about interviewer empathy**
 
@@ -398,7 +398,7 @@ Here are examples of how we can define and prioritize distinct segments, includi
 
 #### **Question 1: Tell me about a product you love and how you would improve it.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3d3e9b51-d98c-47a0-8d46-e58695215862_2913x2381.jpeg)
+![Image from The definitive guide to mastering product sense interviews](https://substack-post-media.s3.amazonaws.com/public/images/3d3e9b51-d98c-47a0-8d46-e58695215862_2913x2381.jpeg)
 > *I’d like to focus on the **knowledge specialists** segment for several reasons:*
 >
 > - *They have the highest underserved degree, representing a unique opportunity.*
@@ -410,14 +410,14 @@ Here are examples of how we can define and prioritize distinct segments, includi
 
 #### **Question 2: You’re a PM at Meta. Design a product for gardening.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/790edb7f-9805-43a6-bba9-b8b744e4ef16_2913x2205.jpeg)
+![Image from The definitive guide to mastering product sense interviews](https://substack-post-media.s3.amazonaws.com/public/images/790edb7f-9805-43a6-bba9-b8b744e4ef16_2913x2205.jpeg)
 > *I’d like to focus on **novice urban gardeners**. They have high reach and are highly underserved, making them a strategic opportunity. This segment also aligns well with Meta’s strengths in connecting digitally savvy users and providing easy-to-use tools for sharing and learning.*
 >
 > *For our persona, let’s consider Casey, a 29-year-old marketing professional living in a city apartment with a small balcony. She’s excited about growing some plants but isn’t sure where to start and has limited space.*
 
 #### **Question 3: Build a podcast product for Netflix.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/918f9546-6db2-475f-9ad7-7b6cb1ff4d6d_2913x2242.jpeg)
+![Image from The definitive guide to mastering product sense interviews](https://substack-post-media.s3.amazonaws.com/public/images/918f9546-6db2-475f-9ad7-7b6cb1ff4d6d_2913x2242.jpeg)
 > *I’d like to focus on **educational-content extenders** because:*
 >
 > - *This segment leverages Netflix’s growing investment in documentary and educational content.*
@@ -486,7 +486,7 @@ For each of our example personas, here’s how we might map their user journeys 
 > - *Regular usage: Asks specialized queries, explores connections across documents, uses assistants for research synthesis*
 > - *Maintenance and updates: Adds new research as it becomes available, updates project parameters as needs evolve, manages multiple projects over time*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3b785da7-ec59-4424-a8d0-b94e01c3a088_2913x2205.jpeg)
+![Image from The definitive guide to mastering product sense interviews](https://substack-post-media.s3.amazonaws.com/public/images/3b785da7-ec59-4424-a8d0-b94e01c3a088_2913x2205.jpeg)
 > *Based on frequency and severity, I’d like to prioritize solving the **context fragmentation** problem, as it has high scores on both dimensions and directly impacts the core value proposition of Claude Projects for knowledge specialists.*
 
 #### **Question 2: You’re a PM at Meta. Design a product for gardening.**
@@ -502,7 +502,7 @@ For each of our example personas, here’s how we might map their user journeys 
 > - *Troubleshooting: Addressing issues like pests or plant health problems*
 > - *Harvest/enjoyment: Enjoying the results of her efforts*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/63dff8dd-03ba-49d5-a507-c0e9073b8a5e_2913x2326.jpeg)
+![Image from The definitive guide to mastering product sense interviews](https://substack-post-media.s3.amazonaws.com/public/images/63dff8dd-03ba-49d5-a507-c0e9073b8a5e_2913x2326.jpeg)
 > *Based on both high frequency and high severity, I’d like to prioritize solving the **knowledge matching gap** problem. It occurs at a critical early stage that determines whether Casey will even get started successfully with gardening.*
 
 #### **Question 3: Build a podcast product for Netflix.**
@@ -516,7 +516,7 @@ For each of our example personas, here’s how we might map their user journeys 
 > - *Application: Using or sharing what they’ve learned*
 > - *Connection: Finding related content to continue their learning journey*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1f500089-1ac1-409f-96de-6ca0588c0520_2913x2202.jpeg)
+![Image from The definitive guide to mastering product sense interviews](https://substack-post-media.s3.amazonaws.com/public/images/1f500089-1ac1-409f-96de-6ca0588c0520_2913x2202.jpeg)
 > *Based on both high frequency and high severity, I’d like to prioritize solving the **learning continuity gap** problem. It directly addresses the core need of our educational-content extenders and represents a clear opportunity for Netflix to create value by bridging video and audio experiences.*
 
 ### Top pitfalls for problem identification
@@ -569,7 +569,7 @@ Based on the problems we prioritized for each of our examples, here are solution
 
 #### **Question 1: Tell me about a product you love and how you would improve it.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b7448939-ecf1-42d6-9067-d3163efc291d_2913x2261.jpeg)
+![Image from The definitive guide to mastering product sense interviews](https://substack-post-media.s3.amazonaws.com/public/images/b7448939-ecf1-42d6-9067-d3163efc291d_2913x2261.jpeg)
 > *I’d prioritize **smart document synthesis** for the following reasons:*
 >
 > - *Has high impact with moderate effort*
@@ -580,7 +580,7 @@ Based on the problems we prioritized for each of our examples, here are solution
 
 #### **Question 2: You’re a PM at Meta. Design a product for gardening.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1d1b6986-16a3-440c-998c-e51a4ea3b187_2913x2332.jpeg)
+![Image from The definitive guide to mastering product sense interviews](https://substack-post-media.s3.amazonaws.com/public/images/1d1b6986-16a3-440c-998c-e51a4ea3b187_2913x2332.jpeg)
 > *I’d prioritize the **plant match AI assistant** for the following reasons:*
 >
 > - *Has high impact with moderate effort*
@@ -589,7 +589,7 @@ Based on the problems we prioritized for each of our examples, here are solution
 
 #### **Question 3: Build a podcast product for Netflix.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e0cf5826-f0f8-4bc3-9c71-d325ec72a545_2913x2332.jpeg)
+![Image from The definitive guide to mastering product sense interviews](https://substack-post-media.s3.amazonaws.com/public/images/e0cf5826-f0f8-4bc3-9c71-d325ec72a545_2913x2332.jpeg)
 > *I’d prioritize **documentary audio extensions** for the following reasons:*
 >
 > - *Has high impact with moderate effort*

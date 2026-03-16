@@ -4,7 +4,7 @@ subtitle: "7 concrete actions you can take to increase your odds"
 date: "2022-02-01"
 type: "newsletter"
 tags: ["leadership", "career", "product-management", "design", "newsletter", "strategy"]
-word_count: 2088
+word_count: 2100
 ---
 
 > ## Q: I’ve been stuck at the same level for a few years now. What advice do you have for getting promoted?
@@ -78,7 +78,7 @@ Here’s my advice:
 2. Put together 3-10 concrete actions you (and your manager) can take over the next six months to improve at these skills/behaviors/attributes.
 3. Align on this list with your manager and put them into an [action plan spreadsheet](https://docs.google.com/spreadsheets/d/12Z8euSULYHGSKgJMR47QuK2cEyHm0B-6hAmanqtVqQ0/edit#gid=0), like so:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3591173f-c598-44ce-aac2-6807c6ef4e35_950x306.png)
+![Image from How to get promoted](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3591173f-c598-44ce-aac2-6807c6ef4e35_950x306.png)
 
 4. Schedule a monthly “career coaching” session where you and your manager review each of these action items and review how they’re going—giving them each a status color.
 5. Keep doing this every month, between performance review cycles, and continue to focus on concrete actions you can take to address your gaps.
@@ -105,7 +105,7 @@ Do a great job, help them articulate how great a job you’re doing, and good th
 
 There’s a reason no two [company career ladders](https://www.lennysnewsletter.com/p/jobs-of-product-manager#:~:text=Public%20examples%20of%20career%20ladders) are alike. Explicitly or implicitly, every company prioritizes different skills and behaviors. If you pay attention to who gets promoted, you can start to see what actually matters at your company. For example, [here’s how different PM skills are emphasized](https://www.lennysnewsletter.com/p/product-management-survey) across a few dozen companies:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ec74669b-0f27-44de-a2ef-f2cc0c611833_1100x1474.png)
+![Image from How to get promoted](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ec74669b-0f27-44de-a2ef-f2cc0c611833_1100x1474.png)
 
 My advice is to have a conversation with your manager about what you should be paying attention to beyond the career ladder. What should you be reading between the lines?
 

@@ -1,9 +1,10 @@
 ---
 title: "Magical growth loops"
+subtitle: "> ## Q: Can you share examples of companies that found innovative growth loops, like marketplaces convincing their supply to drive their"
 date: "2020-11-17"
 type: "newsletter"
 tags: ["design", "growth", "strategy", "newsletter", "b2c", "startups"]
-word_count: 2180
+word_count: 2245
 ---
 
 > ## Q: Can you share examples of companies that found innovative growth loops, like marketplaces convincing their supply to drive their demand, or platforms where demand drove more demand?
@@ -21,7 +22,7 @@ Below, I’ve compiled what I believe is the most comprehensive set of examples 
 
 Normally, to grow your business, YOU need to go find every new users or customer. For example, if you’re building Google, you need to go tell people about Google and convince them to use Google. Each additional Google user doesn’t directly drive more Google users.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/917ac5f3-f3fd-4947-ba1f-2f42ab80ed93_2400x1350.png)
+![Image from Magical growth loops](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/917ac5f3-f3fd-4947-ba1f-2f42ab80ed93_2400x1350.png)
 
 However, if you’re building a product like DoorDash, Faire, Substack, Dropbox, Eventbrite, and many of the companies you’ll find below, a very cool thing can happen: your users grow your business for you. THEY recruit your new users. Magical!
 
@@ -29,11 +30,11 @@ Here’s an example from [Cameo](https://www.cameo.com/), a marketplace where fa
 
 Without a magical growth loop, Cameo would have to go recruit both celebrities AND fans:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d2e1887d-98e8-4ac5-8403-9b9738fc23f7_2400x1350.png)
+![Image from Magical growth loops](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d2e1887d-98e8-4ac5-8403-9b9738fc23f7_2400x1350.png)
 
 Instead, Cameo found that if they recruit celebrities, the celebrities *themselves* bring the fans to the marketplace:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3b9f3847-6fe3-4bef-9048-160756d8609b_2400x1350.png)
+![Image from Magical growth loops](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3b9f3847-6fe3-4bef-9048-160756d8609b_2400x1350.png)
 
 Amazing! With this loop, Cameo can focus most of its efforts into recruiting celebrities, knowing that much of the other side of the marketplace will come along for free.
 
@@ -55,7 +56,7 @@ The list below is sorted roughly in order of how impactful these loops were to t
 
 *(Also applies to Uber Eats, Caviar, GrubHub, Postmates)*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c24de615-f021-4c53-a9c3-f2792c424750_2400x1350.png)
+![Image from Magical growth loops](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c24de615-f021-4c53-a9c3-f2792c424750_2400x1350.png)
 
 #### **[Faire](https://www.faire.com/)**
 
@@ -63,7 +64,7 @@ The list below is sorted roughly in order of how impactful these loops were to t
 > 2. Vendor encourages retailers to place orders through Faire, for convenience
 > 3. Retailers signs up for Faire and find other great vendors
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5e68f9f1-b740-4cf2-a578-433c2ba3ec95_2400x1350.png)
+![Image from Magical growth loops](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5e68f9f1-b740-4cf2-a578-433c2ba3ec95_2400x1350.png)
 
 #### **[Etsy](https://www.etsy.com/)**
 
@@ -71,7 +72,7 @@ The list below is sorted roughly in order of how impactful these loops were to t
 > 2. Seller explores Etsy to see what else is being sold
 > 3. Seller buys from other sellers
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/30896b6e-a5bf-4da6-a3e4-09e2ca8910d1_2400x1350.png)
+![Image from Magical growth loops](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/30896b6e-a5bf-4da6-a3e4-09e2ca8910d1_2400x1350.png)
 
 #### **[Cameo](https://www.cameo.com/)**
 
@@ -95,7 +96,7 @@ The list below is sorted roughly in order of how impactful these loops were to t
 
 *(Also applies to Twitch, Patreon, OnlyFans)*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/34a49322-af2e-4e9c-bfee-e6081722e564_2400x1350.png)
+![Image from Magical growth loops](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/34a49322-af2e-4e9c-bfee-e6081722e564_2400x1350.png)
 
 #### **[Kickstarter](https://www.kickstarter.com/)**
 
@@ -111,7 +112,7 @@ The list below is sorted roughly in order of how impactful these loops were to t
 > 2. Host creates an event and sends out invites to potential attendee
 > 3. Attendees receives invite and discover Eventbrite
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/80d69f65-c514-4712-8419-10964272f387_2400x1350.png)
+![Image from Magical growth loops](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/80d69f65-c514-4712-8419-10964272f387_2400x1350.png)
 
 #### **[Ritual](https://ritual.co/)**
 
@@ -143,7 +144,7 @@ This loop only works for marketplaces. And again, the key is that your demand ha
 > 2. Retailer encourages their other vendors to list on Faire
 > 3. Vendors join and begin selling through Faire
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/69a3c563-ae8f-4968-acce-ae7eda5e21c3_2400x1350.png)
+![Image from Magical growth loops](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/69a3c563-ae8f-4968-acce-ae7eda5e21c3_2400x1350.png)
 
 #### **[AngelList syndicates](https://angel.co/)**
 
@@ -171,7 +172,7 @@ This loop is often called “virality*”*, but as you’ll see below this there
 
 ***(1) Actively: Demand invites more demand for free (aka virality):***
 
-#### **[Figma](http://figma.com/)**
+#### **[Figma](https://figma.com/)**
 
 > 1. Figma recruits employee at a company
 > 2. Employee sends invites to co-workers, to share designs
@@ -179,14 +180,14 @@ This loop is often called “virality*”*, but as you’ll see below this there
 
 *(Also applies to Slack, Asana, and other bottom-up SaaS products)*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/467a4949-81a9-4bb9-b931-d38ed73fadb9_2400x1350.png)
+![Image from Magical growth loops](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/467a4949-81a9-4bb9-b931-d38ed73fadb9_2400x1350.png)
 > 1. Snapchat gets user to join
 > 2. User invites their friends, to send pics
 > 3. Friends join
 
 *(Also applies to Facebook and other social networks)*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0ee349c5-a4d0-4f7b-9aac-1d4bd1deeb36_2400x1350.png)
+![Image from Magical growth loops](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0ee349c5-a4d0-4f7b-9aac-1d4bd1deeb36_2400x1350.png)
 
 #### **[Dropbox](https://www.dropbox.com/h)**
 
@@ -194,7 +195,7 @@ This loop is often called “virality*”*, but as you’ll see below this there
 > 2. User creates and shares a folder with friend
 > 3. Friend signs up for Dropbox to see shared folder
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6dbd4aab-331c-4771-9fec-4efc6da650f5_2400x1350.png)
+![Image from Magical growth loops](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6dbd4aab-331c-4771-9fec-4efc6da650f5_2400x1350.png)
 
 #### **[Whatsapp](https://www.whatsapp.com/)**
 
@@ -214,7 +215,7 @@ This loop is often called “virality*”*, but as you’ll see below this there
 
 *(Also applies to Airbnb, Uber, Lyft, and any referral program)*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/605854e4-7e38-45eb-8f64-cf1f9dc73549_2400x1350.png)
+![Image from Magical growth loops](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/605854e4-7e38-45eb-8f64-cf1f9dc73549_2400x1350.png)
 
 ***(3) Passively: New demand discovers the product as a by-product of using it:***
 
@@ -250,7 +251,7 @@ This loop is often called “virality*”*, but as you’ll see below this there
 
 *(Also applies to Notion, Coda, Miro, and other document collaboration tools)*
 
-#### **[Instagram](http://instagram.com/)**
+#### **[Instagram](https://instagram.com/)**
 
 > 1. Instagram recruits user
 > 2. User posts picture on other social networks
@@ -309,7 +310,7 @@ If you know of any other examples of these loops in action, please let me know!
 ## **🔥 Job opportunities**
 
 1. **Product**: [Aavia](https://aavia.io/pages/aavia-head-of-product-career), [ClassDojo](https://boards.greenhouse.io/classdojo/jobs/2075731), [Descript](https://jobs.lever.co/descript-2/08f9b563-c3e6-49a4-be07-82fafc1868af), [KUDO](https://angel.co/company/kudo-meeting/jobs/913705-product-manager), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Papa](https://www.linkedin.com/jobs/view/2220709965/), [Roofr](https://jobs.lever.co/Roofr/43f39100-5686-45ff-9cef-b04849e24f13), [Prenda](https://apply.workable.com/prenda/j/63270A44BB/)
-2. **Growth**: [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](http://levels.link/growth), [Prenda](https://apply.workable.com/prenda/j/AC98C5FDFB/)
+2. **Growth**: [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](https://levels.link/growth), [Prenda](https://apply.workable.com/prenda/j/AC98C5FDFB/)
 3. **Design**: [Ashby](https://jobs.ashbyhq.com/ashby/145ff46b-1441-4773-bcd3-c8c90baa598a), [Cascade](https://www.cascade.io/jobs/analytical-product-designer), [Office Hours](https://docs.google.com/document/d/1_aHEl08ahc6NjOhwmi9GQlNv8CvlOwf8hL-FyCrmAes/edit), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444), [Watershed](https://www.notion.so/Designer-Watershed-7cb7bf8bd750432399d36e83e4e32391)
 4. **Engineering manager**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003)
 5. **Frontend engineer**: [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Practice](https://www.notion.so/Front-end-Developer-929e1933b9b4432a851043adbb7bff04)

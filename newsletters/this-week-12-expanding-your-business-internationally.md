@@ -1,9 +1,10 @@
 ---
 title: "This Week #12: Expanding your business internationally 🌏"
+subtitle: "Send me your questions and in return I’ll give you actionable real-talk advice 🤝"
 date: "2020-02-04"
 type: "newsletter"
 tags: ["strategy", "design", "newsletter", "leadership", "career", "growth"]
-word_count: 1454
+word_count: 1472
 ---
 
 Hello and welcome to another edition of my weekly newsletter, where I humbly tackle your questions about building product, driving growth, and anything else that’s stressing you out at the office. Send me your questions and in return I’ll give you actionable real-talk advice 🤝
@@ -12,7 +13,7 @@ If you’re returning from last week, thank you! If you’re new to this newslet
 
 ### Q: I'm thinking about expanding my marketplace business internationally. What should I be thinking about when making (and executing) this decision?
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/533d8d94-07d6-4389-9bb0-1dd823ac830d_5184x2576.jpeg)](https://substackcdn.com/image/fetch/$s_!RatL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F533d8d94-07d6-4389-9bb0-1dd823ac830d_5184x2576.jpeg)
+[![Image from This Week #12: Expanding your business internationally 🌏](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/533d8d94-07d6-4389-9bb0-1dd823ac830d_5184x2576.jpeg)](https://substackcdn.com/image/fetch/$s_!RatL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F533d8d94-07d6-4389-9bb0-1dd823ac830d_5184x2576.jpeg)
 
 *I joined Airbnb when their international expansion (and [battle with Wimdu](https://twitter.com/andrewchen/status/1219046687517204480)) was already in full swing, so I asked two former colleagues who were on the ground building the European Airbnb business from scratch, [Christopher Cederskog](https://www.linkedin.com/in/cederskog/) and [Georg Bauser](https://www.linkedin.com/in/georgdanielbauser/), to tackle this question and share their learnings. If you’re seriously considering expanding your business internationally, you can reach out to [Chris and Georg](mailto:chris@expansion-partner.com) directly who now run a [business](https://expansion-partner.com/) that helps companies through this process.*
 
@@ -22,7 +23,7 @@ First, congratulations! International expansion will make your business more def
 
 Prior to expanding internationally, you will need to answer a number of questions. Before we get into the *where* and *how*, you should form a strong view on the *why*.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/375b0fb1-8d1a-42f6-b62e-2c79791993cd_2096x958.png)](https://substackcdn.com/image/fetch/$s_!JkWB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F375b0fb1-8d1a-42f6-b62e-2c79791993cd_2096x958.png)
+[![Image from This Week #12: Expanding your business internationally 🌏](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/375b0fb1-8d1a-42f6-b62e-2c79791993cd_2096x958.png)](https://substackcdn.com/image/fetch/$s_!JkWB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F375b0fb1-8d1a-42f6-b62e-2c79791993cd_2096x958.png)
 
 **WHY expand internationally?**
 
@@ -73,13 +74,13 @@ Finally, enjoy the ride and don’t hesitate to [get in touch](mailto:chris@expa
 
 **[Sponsored]** This week’s featured open role comes from [Shift](https://www.shift.org/), a fast-growing marketplace business that connects veterans leaving the force with great jobs. The company taps into a highly underutilized talent pool (vets), provides them with support and training (including a partnership with Lambda School), and helps them land jobs at some of the best companies in the world.
 
-**👉 [Shift is hiring a Head of Product in San Francisco](http://bit.ly/shift-head-of-product) 👈**
+**👉 [Shift is hiring a Head of Product in San Francisco](https://bit.ly/shift-head-of-product) 👈**
 
 I asked Mike, their CEO, to offer a nugget of wisdom from Shift’s learnings. Here’s what he shared:
 
 > Our company’s bet is that we can offer (and scale) career services to the 250,000 military veterans that leave the service each year. We believe we've found the area of career services with the single biggest impact: industry-specific context. Simply giving veterans the ability to have a conversation with their peers to learn "what right looks like" significantly reduces the challenges these folks face when looking for a modern job.
 
-If you’d like to learn more about their open role, [click here](http://bit.ly/shift-head-of-product).
+If you’d like to learn more about their open role, [click here](https://bit.ly/shift-head-of-product).
 
 ### Inspirations for the week ahead 🧠
 

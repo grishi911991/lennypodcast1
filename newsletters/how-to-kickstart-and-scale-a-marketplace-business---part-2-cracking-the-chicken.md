@@ -4,7 +4,7 @@ subtitle: "Rare insights from 17 of today's biggest marketplaces, including Airb
 date: "2019-11-22"
 type: "newsletter"
 tags: ["strategy", "design", "newsletter", "growth", "b2c", "career"]
-word_count: 1234
+word_count: 1248
 ---
 
 > “When we were starting out, we looked at the biggest marketplace companies – eBay, Craigslist, Amazon. There were two things in common: (1) They had all the supply, and (2) they had ugly products and brand. **The lesson we took away from this was that all that matters is supply**. So we decided to focus on that above all else. We postponed building brand and delightful product until we had liquidity. Dozens of other startups took another direction. Case after case, it proved a mistake. Creating scaled supply early on matters more than anything.”
@@ -19,7 +19,7 @@ The response to the first edition of this series has significantly more enthusia
 
 Once you’ve decided how to constrain your marketplace (geo or category), you then need to decide which side of the marketplace to put most of your resources behind — growing supply (e.g. dog walkers) or growing demand (e.g. dog owners). **My second major learning from this research is that the vast majority of successful marketplaces focused almost all of their resources on growing supply early-on** (80% of the companies I interviewed, 14 out of 17). In all of these cases, the companies found that their supply was either driving its own demand, or word-of-mouth was strong enough to take care of demand. In the three remaining cases (Rover, TaskRabbit, Zillow), there were clear signs that supply wasn’t an issue and thus resources quickly shifted to demand. And, in one illuminating case, one company realized they weren’t a marketplace at all 🤯.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/37785dd7-4990-401e-ab49-de771179a6fd_1898x990.png)
+![Image from How to Kickstart and Scale a Marketplace Business – Part 2: Cracking the](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/37785dd7-4990-401e-ab49-de771179a6fd_1898x990.png)
 
 #### The vast majority of **successful marketplaces concentrated most of their efforts** in the early years **on creating supply**
 

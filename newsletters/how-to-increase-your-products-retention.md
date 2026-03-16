@@ -1,9 +1,10 @@
 ---
 title: "How to increase your product's retention"
+subtitle: "Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office"
 date: "2020-08-25"
 type: "newsletter"
 tags: ["growth", "analytics", "design", "newsletter", "strategy", "b2b"]
-word_count: 3044
+word_count: 3116
 ---
 
 *Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a**🔒 subscriber-only edition 🔒**of my newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice* 🤜🤛
@@ -14,11 +15,11 @@ If you read [my previous post about what good retention looks like](https://www.
 
 Below I’ll share an exhaustive set of strategies to increasing your product’s retention, including dozens of examples from companies big and small. Here’s a preview:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c41dd98d-2ab1-4e94-bff6-ee3d889228d3_2400x1350.png)
+![Image from How to increase your product's retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c41dd98d-2ab1-4e94-bff6-ee3d889228d3_2400x1350.png)
 
 Be warned though — significantly increasing retention is hard.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/92756a72-4a0a-4293-8aa6-dc29c2167ba9_1082x614.png)
+![Image from How to increase your product's retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/92756a72-4a0a-4293-8aa6-dc29c2167ba9_1082x614.png)
 
 Why is that? Well, because people are busy and don’t want to spend more money. As Marc Andreesen once said, “people’s time is already fully allocated.” This is why most startups fail – they simply don’t end up creating something enough people want badly enough. And if they do happen to find something people sort-of-want, it’s difficult to make them want it significantly more. Nevertheless, this doesn’t mean you shouldn’t try. As [Brian Balfour](https://brianbalfour.com/) pointed out, “if you have poor retention, nothing else matters.” As you’ll see in the examples below, it is certainly possible to increase retention, and when you can pull it off it’s often the biggest lever you have to grow your business. For early-stage companies, *it’s the single most important growth metric to get right.*
 
@@ -32,7 +33,7 @@ Instead, I suggest looking at what’s called **cohort retention**: **What perce
 
 The best way to understand cohort retention is to make a chart like the one below (in this case weekly cohort retention). In this case, only 14% of users who joined the week of May 5th are still active ten weeks later. Not good.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3050de6e-5634-47e2-accc-9ccfe0c63cb8_1456x1018.png)
+![Image from How to increase your product's retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3050de6e-5634-47e2-accc-9ccfe0c63cb8_1456x1018.png)
 
 With his one chart, you can quickly tell three important things about your business:
 
@@ -96,7 +97,7 @@ In businesses with network effects, like marketplaces (e.g. Airbnb) and social n
 
 Sometimes it’s better to be lucky than good.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9cb8c486-e710-4de3-8ecf-31cfe921cf10_1028x1092.png)
+![Image from How to increase your product's retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9cb8c486-e710-4de3-8ecf-31cfe921cf10_1028x1092.png)
 
 #### **7. Pivot to solving a different problem**
 
@@ -178,19 +179,19 @@ Though often done badly…
 
 One of the more successful experiments we ran at Airbnb to reduce host churn was to give hosts a way to “pause” their listing, instead of removing it. This gave them time to deal with whatever they needed to deal with and then easily come back when they were ready. Here’s another example of this with Hulu:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/482a0cb8-e729-466c-b9e8-d9c5364493fe_1544x837.png)
+![Image from How to increase your product's retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/482a0cb8-e729-466c-b9e8-d9c5364493fe_1544x837.png)
 
 #### 2. Give users an incentive to stay
 
 Sometimes a short-term cash crunch is forcing a customer to leave, and a bit of leeway there keeps them as a customer.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/adb33ae6-3369-4cb8-adac-eb31ecbba62d_1525x869.png)
+![Image from How to increase your product's retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/adb33ae6-3369-4cb8-adac-eb31ecbba62d_1525x869.png)
 
 #### 3. Ask users why they’re leaving, and offer a solution
 
 See if you can address the issue in-line.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/252e394e-1df2-4d1f-ab45-e6431f2da052_1610x1248.png)
+![Image from How to increase your product's retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/252e394e-1df2-4d1f-ab45-e6431f2da052_1610x1248.png)
 
 #### 4. Remind users of the value they’ll lose
 
@@ -202,7 +203,7 @@ There’s a reason your users decided to join — this is a good time to remind 
 
 And finally, the holy grail of retention – predicing and avoiding churn. I haven’t personally seen anyone successfully do this in practice, but it’s worth exploring if you can find some strong indicators of dissatisfaction.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a50926cd-7ab2-4182-bcf1-35cc34f43a7a_1024x493.png)](https://blog.chartmogul.com/churn-prediction-machine-part-1/)
+[![Image from How to increase your product's retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a50926cd-7ab2-4182-bcf1-35cc34f43a7a_1024x493.png)](https://blog.chartmogul.com/churn-prediction-machine-part-1/)
 
 ## 5. ☝️ **Remind users of your value**
 
@@ -226,7 +227,7 @@ Along the same lines, you may also find that your early target users/customers j
 
 I hope the list of seven strategies above gave you some new ideas to improve your own retention rate. Though this is not an easy road, it’s a trek worth taking. For reference, here’s a summary again of the tactics to explore:
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c6b8786d-c402-43a0-a8b2-003ab14d8185_2400x1350.png)](https://substackcdn.com/image/fetch/$s_!zyiU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fc6b8786d-c402-43a0-a8b2-003ab14d8185_2400x1350.png)
+[![Image from How to increase your product's retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c6b8786d-c402-43a0-a8b2-003ab14d8185_2400x1350.png)](https://substackcdn.com/image/fetch/$s_!zyiU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fc6b8786d-c402-43a0-a8b2-003ab14d8185_2400x1350.png)
 
 ### Recommended reading
 
@@ -247,12 +248,12 @@ See you next week!
 ## **🔥 Job opportunities**
 
 - **Product**: [KUDO](https://angel.co/company/kudo-meeting/jobs/913705-product-manager), [Uptime2020](https://jobs.all-hands.us/companies/uptime2020/jobs/product-manager-2-5943a3d1-9819-417b-aee9-fc6a563b276e)
-- **Growth**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076601003), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Levels](http://levels.link/growth)
-- **Design**: [Cascade](https://www.cascade.io/jobs/analytical-product-designer), [Invest Like The Best](http://investorfieldguide.com/hiring_design/), [Pachama](https://jobs.lever.co/pachama/f4f49853-9d59-4dcc-9d0b-143ca63a53d2), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Sourcetable](https://sourcetable.com/jobs#contract-designer), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444)
+- **Growth**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076601003), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Levels](https://levels.link/growth)
+- **Design**: [Cascade](https://www.cascade.io/jobs/analytical-product-designer), [Invest Like The Best](https://investorfieldguide.com/hiring_design/), [Pachama](https://jobs.lever.co/pachama/f4f49853-9d59-4dcc-9d0b-143ca63a53d2), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Sourcetable](https://sourcetable.com/jobs#contract-designer), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444)
 - **Engineering leader**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003), [Snackpass](https://jobs.lever.co/snackpass/00505223-bc85-4c28-8e4b-31217d05c2de)
 - **Frontend engineer**: [Cascade](https://www.cascade.io/jobs/front-end-product-engineer), [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Runway](https://www.notion.so/A-Product-first-Frontend-Engineer-beae09e5ae034664a38cb26573e8d403), [Transform](https://transformdata.io/careers/)
 - **Backend engineer**: [Sourcetable](https://sourcetable.com/jobs#backend-engineer)
-- **Fullstack engineer**: [Centered](https://www.notion.so/Software-Developer-e7cad269968e4d5aaeb1f6da9e282626), [Icebreaker](https://icebreaker.video/product-engineer), [Invest Like The Best](http://investorfieldguide.com/hiring_engineer/), [Runway](https://www.notion.so/A-Product-first-Full-stack-Engineer-5e056689b68048aeb1ccfea6ac73eb9e), [Snackpass](https://jobs.lever.co/snackpass/7c3bb72b-70d3-45ca-9dea-eea57ed5333d), [Wren](https://projectwren.com/careers/software-engineer)
+- **Fullstack engineer**: [Centered](https://www.notion.so/Software-Developer-e7cad269968e4d5aaeb1f6da9e282626), [Icebreaker](https://icebreaker.video/product-engineer), [Invest Like The Best](https://investorfieldguide.com/hiring_engineer/), [Runway](https://www.notion.so/A-Product-first-Full-stack-Engineer-5e056689b68048aeb1ccfea6ac73eb9e), [Snackpass](https://jobs.lever.co/snackpass/7c3bb72b-70d3-45ca-9dea-eea57ed5333d), [Wren](https://projectwren.com/careers/software-engineer)
 - **iOS engineer**: [Pairplay](https://www.notion.so/Lead-iOS-Developer-ba18577b6ba44ad68e45b8e7a957353c), [Vori](https://www.notion.so/Mobile-Engineer-Vori-c5ceccd966a04c8aa9e970f0355ca13c)
 - **Sales/BD**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4105169003), [KUDO](https://angel.co/company/kudo-meeting/jobs/649855-vice-president-of-sales), [Swayable](https://angel.co/company/swayable/jobs/808347-director-of-sales)
 - **Ops**: [Levels](https://levels.link/ops)

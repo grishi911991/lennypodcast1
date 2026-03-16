@@ -4,7 +4,7 @@ subtitle: "Yuhki Yamashita, Chief Product Officer at Figma, shares lessons learn
 date: "2022-11-15"
 type: "newsletter"
 tags: ["design", "leadership", "product-management", "organization", "b2c", "career"]
-word_count: 2285
+word_count: 2333
 ---
 
 I’m kicking off a new series where I share how the most effective product teams build product. I’m often asked how to structure one’s product development process. What better way to learn than by studying best-in-class companies?
@@ -15,7 +15,7 @@ Thank you for sharing, Yuhki 🙏
 
 # How Figma builds product
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9dbd5513-892a-4a64-9a26-f25ab638bde9_3000x3000.jpeg)
+![Image from How Figma builds product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9dbd5513-892a-4a64-9a26-f25ab638bde9_3000x3000.jpeg)
 
 ### **1. How far out do you plan in detail, and how has that evolved over the years?**
 
@@ -27,11 +27,11 @@ Planning cycles haven’t changed *too* much over the years. They’ve been roug
 
 Here’s a link to our [Roadmap Review Template](https://www.figma.com/file/PQkFgQA77plJMrxMs8PXWt/Roadmap-review-template/duplicate) on FigJam, which is essentially how we do planning:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9fb1562e-75d9-489f-a911-fbd9d6e30ecd_2688x1568.png)
+![Image from How Figma builds product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9fb1562e-75d9-489f-a911-fbd9d6e30ecd_2688x1568.png)
 
 I partner with Lawrence Luk (our Technical Program Manager) on leading the planning process. Lawrence comes up with the process, and together we handle the comms and implementation.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5232e363-ae03-4193-b6ac-16f6caae3c36_2000x1180.png)
+![Image from How Figma builds product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5232e363-ae03-4193-b6ac-16f6caae3c36_2000x1180.png)
 
 ### **2. Do you use OKRs (e.g. objectives, key results, 70% goals, etc.) in some form?**
 
@@ -47,7 +47,7 @@ Once we hired a data-science leader, we brought OKRs back and have iterated on t
 
 Our OKR process is actually run on FigJam. We have teams write “commitments” (our rebranded OKRs) in these widgets that Lawrence made:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7e5b522d-cbb8-4b36-80d9-96cdc6abb8d6_600x324.gif)
+![Image from How Figma builds product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7e5b522d-cbb8-4b36-80d9-96cdc6abb8d6_600x324.gif)
 
 ### **3. How do your product/design review meetings work?**
 
@@ -59,7 +59,7 @@ Product reviews are more about making decisions and debating directions. [Here�
 
 It’s been interesting to see the evolution of the format. When I arrived, people were projecting docs and there was more of a memo culture. I switched this format to decks, mostly because I wanted to push for more of a storytelling culture (and also so my PMs can use Figma more!). And recently we’ve been using FigJam more, because it allows for more of a two-way conversation and it’s easier to gauge people’s reactions. My favorite is adding the [alignment widget](https://www.figma.com/community/widget/1030848035996871692), which lets people share/vote on their sentiments toward specific decisions; I find this so much more powerful than allowing the loudest people in the room to dictate the outcome!
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/488637f5-299f-461a-b3be-f1add4a600b4_2000x1554.png)
+![Image from How Figma builds product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/488637f5-299f-461a-b3be-f1add4a600b4_2000x1554.png)
 
 ### 4. **For design crits, who comes to these meetings, who runs the meeting, and how often do you meet?**
 
@@ -109,7 +109,7 @@ When PM was a new function (prior to my joining), they reported up to our head o
 
 We tend to think of Asana as our primary tool for project management and bug tracking. But we’ve leaned on different tools for different parts of the product execution process. For example, using FigJam for planning and visualizing Gantt charts. Or flowing Asana data into Coda, where we can build different views for different types of stakeholders. We love trying new things, especially as makers of tools ourselves!
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/944d0001-1680-48b4-adad-17af2e9f349a_2000x1008.png)
+![Image from How Figma builds product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/944d0001-1680-48b4-adad-17af2e9f349a_2000x1008.png)
 
 ### **10. Is there something unique or philosophically core to how the product teams and leaders think about product development?**
 
@@ -117,7 +117,7 @@ It’s my belief that PMs are responsible for the “why.” Ideas of what we bu
 
 Aside from this, what I think is unique about our product team is our proximity to customers. We spend a lot of time with them, and crucially, we do our best to maintain a close relationship with the community. Some of our leaders regularly reach out to the community (e.g. on Twitter) to ask what they want to see us do better, and we spend time sifting through all of the amazing discussions that follow on these platforms. Some of our PMs are close enough to customers where we can just text them to ask for feedback on an idea. Dylan spends a lot of time looking at customer feedback because he wants to have a pulse on how our users feel and build intuitions around what’s important to them. So this is part of our DNA, and we’re of course lucky to have a community that is so vocal about what they want to see and willing to engage so deeply with us!
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3a772d2a-bb05-43a5-8cec-d778e6f3aa73_4032x3024.png)
+![Image from How Figma builds product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3a772d2a-bb05-43a5-8cec-d778e6f3aa73_4032x3024.png)
 
 Thank you, Yuhki!
 
@@ -133,7 +133,7 @@ Have a fulfilling and productive week 🙏
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from How Figma builds product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

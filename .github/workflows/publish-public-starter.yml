@@ -42,19 +42,45 @@ jobs:
           fi
           echo "ref=$ref" >> "$GITHUB_OUTPUT"
 
-      - name: Checkout tools repo
-        uses: actions/checkout@v4
-        with:
-          repository: LennysNewsletter/lennys-newsletterpodcastdata-tools
-          ref: main
-          token: ${{ secrets.TOOLS_REPO_READ_TOKEN != '' && secrets.TOOLS_REPO_READ_TOKEN || secrets.STARTER_REPO_PUSH_TOKEN }}
-          path: tools
-          fetch-depth: 0
-
-      - name: Checkout pinned tools commit
-        working-directory: tools
+      - name: Download pinned tools snapshot
+        env:
+          TOOLS_REF: ${{ steps.tools_ref.outputs.ref }}
+          TOOLS_REPO_TOKEN: ${{ secrets.TOOLS_REPO_READ_TOKEN != '' && secrets.TOOLS_REPO_READ_TOKEN || secrets.STARTER_REPO_PUSH_TOKEN }}
         run: |
-          git checkout --detach "${{ steps.tools_ref.outputs.ref }}"
+          set -euo pipefail
+          rm -rf tools tools.tar.gz
+          mkdir -p tools
+
+          api_url="https://api.github.com/repos/LennysNewsletter/lennys-newsletterpodcastdata-tools/tarball/${TOOLS_REF}"
+          auth_args=()
+          if [ -n "${TOOLS_REPO_TOKEN}" ]; then
+            auth_args=(-H "Authorization: Bearer ${TOOLS_REPO_TOKEN}")
+          fi
+
+          success=0
+          for attempt in $(seq 1 12); do
+            status=$(curl -sS -L -o tools.tar.gz -w "%{http_code}" \
+              -H "Accept: application/vnd.github+json" \
+              "${auth_args[@]}" \
+              "$api_url" || true)
+
+            if [ "$status" = "200" ]; then
+              success=1
+              break
+            fi
+
+            rm -f tools.tar.gz
+            echo "Pinned tools snapshot ${TOOLS_REF} is not ready yet (attempt ${attempt}, status ${status})." >&2
+            sleep 10
+          done
+
+          if [ "$success" != "1" ]; then
+            echo "Failed to download pinned tools snapshot ${TOOLS_REF}" >&2
+            exit 1
+          fi
+
+          tar -xzf tools.tar.gz --strip-components=1 -C tools
+          rm -f tools.tar.gz
 
       - name: Checkout public starter repo
         uses: actions/checkout@v4

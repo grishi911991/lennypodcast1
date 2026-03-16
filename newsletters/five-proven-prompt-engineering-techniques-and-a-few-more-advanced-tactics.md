@@ -4,7 +4,7 @@ subtitle: "How to get exactly what you want when working with AI"
 date: "2024-10-29"
 type: "newsletter"
 tags: ["ai", "engineering", "design", "leadership", "product-management", "career"]
-word_count: 3260
+word_count: 3428
 ---
 
 ### ❤️‍🔥 A quick note on the Lenny and Friends Summit
@@ -13,7 +13,7 @@ word_count: 3260
 2. If you couldn’t make it, videos of the talks from the Summit will be going up on [my YouTube channel](https://www.youtube.com/user/lennyrach?sub_confirmation=1) over the next couple of weeks. Subscribe to catch them as they come out.
 3. My live podcast recording with [Shreyas Doshi](https://shreyasdoshi.com/) will be coming out this Thursday as an episode in your regular podcast feed.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/89e0f5c4-017a-41f3-abe5-09c81420ddb8_4032x3024.jpeg)
+![Image from Five proven prompt engineering techniques (and a few more-advanced tactics)](https://substack-post-media.s3.amazonaws.com/public/images/89e0f5c4-017a-41f3-abe5-09c81420ddb8_4032x3024.jpeg)
 
 I’m constantly hearing about people doing mind-blowing things with AI, like building entire products, offloading big parts of their job, and saving hundreds of hours doing research. But most of the time when I try using ChatGPT/Claude/Gemini, I get very meh results. Maybe you’re having the same luck.
 
@@ -21,25 +21,25 @@ The difference, I’m learning, is in crafting your prompts. The nuance and skil
 
 Mike is a full-time professional prompt engineer. He [wrote a book for O’Reilly](https://www.amazon.com/Prompt-Engineering-Generative-AI-Future-Proof/dp/109815343X) on prompt engineering and created a [course on AI](https://www.udemy.com/course/prompt-engineering-for-ai/) taken by 100,000 people, and over the past few years he’s built up a collection of techniques that have proven useful again and again. Below, Mike shares the five prompting techniques he’s found to have the most impact when prompting LLMs, plus three advanced bonus techniques if you want to go further down the rabbit hole.
 
-*For more from Mike, check out his book,* [Prompt Engineering for Generative AI](https://www.amazon.com/Prompt-Engineering-Generative-AI-Future-Proof/dp/109815343X)*, and his AI engineering studio, [Brightpool](http://brightpool.dev/). Follow him on [LinkedIn](https://www.linkedin.com/in/mjt145/) and [X](https://x.com/hammer_mt).*
+*For more from Mike, check out his book,* [Prompt Engineering for Generative AI](https://www.amazon.com/Prompt-Engineering-Generative-AI-Future-Proof/dp/109815343X)*, and his AI engineering studio, [Brightpool](https://brightpool.dev/). Follow him on [LinkedIn](https://www.linkedin.com/in/mjt145/) and [X](https://x.com/hammer_mt).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b22fec3b-2cd7-4a43-a20f-1ec1b9a681e8_8000x4000.png)
+![Image from Five proven prompt engineering techniques (and a few more-advanced tactics)](https://substack-post-media.s3.amazonaws.com/public/images/b22fec3b-2cd7-4a43-a20f-1ec1b9a681e8_8000x4000.png)
 
 Much like how becoming a better communicator leads to better results from the people you work with, writing better prompts improves the responses you can get from AI. We already know that people can’t read our minds. But neither can AI, so you have to tell it what you want, as specifically as possible.
 
 Say you’re asking ChatGPT to write an announcement for a new feature. You want to make sure the phrasing is attention-grabbing and factual but that the message is also authentic to your product and customer base. Naively asking ChatGPT to do the task without giving it any real direction will likely result in a generic response that leans too heavily on emojis and over-enthusiastic corporate speak.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5f7a958e-f1a3-4bf1-b5c2-17df7efd2c0a_1484x742.png)
+![Image from Five proven prompt engineering techniques (and a few more-advanced tactics)](https://substack-post-media.s3.amazonaws.com/public/images/5f7a958e-f1a3-4bf1-b5c2-17df7efd2c0a_1484x742.png)
 
 With no stylistic direction, you’ll get one of these fake, corporate-sounding responses, because that’s the average of what’s out there. The same thing might happen if you delegated this task to a member of your team without being clear about what you actually want. One quick trick: ChatGPT is capable of emulating any famous style or format—you just need to specify that in your prompt so it knows what you’re looking for. Something as simple as appending the words “in the style of [insert famous person]” can make a huge difference to the results you get.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4dd75738-ecd8-4189-a3e9-39cbb787200e_2364x1454.png)
+![Image from Five proven prompt engineering techniques (and a few more-advanced tactics)](https://substack-post-media.s3.amazonaws.com/public/images/4dd75738-ecd8-4189-a3e9-39cbb787200e_2364x1454.png)
 
 Specifying a style is just one tactic, though, and there are hundreds of [prompt engineering techniques](https://arxiv.org/pdf/2406.06608), many of them proven effective in scientific studies. The good news is that you don’t have to read through all those papers on ArXiv. Every week, I spend a full day researching and experimenting with the latest techniques, and in this post, I’ll walk you through the five easy-to-use prompt engineering tactics that I actually use day-to-day, plus three more that are a bit more advanced and tailored to certain circumstances. What’s more, I’ll give you plug-and-play templates you can start using today to improve your own prompts.
 
 ### My five favorite prompt engineering tactics
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/85b96d8b-3b29-4906-a7fb-d257134cd6c4_2364x1582.png)
+![Image from Five proven prompt engineering techniques (and a few more-advanced tactics)](https://substack-post-media.s3.amazonaws.com/public/images/85b96d8b-3b29-4906-a7fb-d257134cd6c4_2364x1582.png)
 
 These techniques work across any large language model, so whether you use ChatGPT, Claude, Gemini, or Perplexity, you can get better results. I’ve included examples of how these techniques work, what problems they solve for, and when to use them. Most are backed by scientific evidence, so I’ve also linked to those papers for further reading.
 
@@ -49,7 +49,7 @@ With today’s latest models, there’s a lot less need for prompting tricks tha
 
 Role-playing is the technique we already demonstrated, where you instruct the AI to assume the persona of an expert, celebrity, or character. This approach leverages the AI’s broad knowledge base to mimic the style, expertise, and perspective of the chosen role. By doing so, you can obtain responses that are more tailored to the specific domain or viewpoint you’re interested in. For example, asking the AI to respond as a renowned scientist might yield more technical and research-oriented answers, while role-playing as a creative writer could result in more imaginative and narrative-driven responses.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c784a7de-3455-44b8-887d-9a01812cffa0_2364x1616.png)
+![Image from Five proven prompt engineering techniques (and a few more-advanced tactics)](https://substack-post-media.s3.amazonaws.com/public/images/c784a7de-3455-44b8-887d-9a01812cffa0_2364x1616.png)
 
 - **Prompt template:** “You are an expert in [field] known for [key adjective]. Help me [task].”
 - **Example:**
@@ -64,7 +64,7 @@ Role-playing is the technique we already demonstrated, where you instruct the AI
 
 Style unbundling involves breaking down the key elements of a particular expert’s style or skill set into discrete components. Instead of simply asking the AI to imitate someone, you prompt it to analyze and list the specific characteristics that make up that person’s unique approach. Then you can use those characteristics to prompt the AI to create new content. This technique allows for a more nuanced understanding and application of the desired style. It’s particularly useful when you want to incorporate certain aspects of an expert’s method without fully adopting their persona, giving you more control over which elements to emphasize in the AI’s output.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9e564b44-53c4-4b53-8352-79b23a32d9f2_2364x1690.png)
+![Image from Five proven prompt engineering techniques (and a few more-advanced tactics)](https://substack-post-media.s3.amazonaws.com/public/images/9e564b44-53c4-4b53-8352-79b23a32d9f2_2364x1690.png)
 
 - **Prompt templates:**
 
@@ -95,7 +95,7 @@ Style unbundling involves breaking down the key elements of a particular expert�
 
 Emotion prompting is a technique that involves adding emotional context or stakes to your request. By framing the task as personally important or impactful, you can potentially elicit more careful and thoughtful responses from the AI. This method taps into the AI’s programming to be helpful and considerate, potentially leading to more thorough or empathetic outputs. However, it’s important to use this technique judiciously, as it can sometimes have the opposite intention and lead to worse results.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3224788f-296b-4a1f-a0ed-85aba177a016_2364x1702.png)
+![Image from Five proven prompt engineering techniques (and a few more-advanced tactics)](https://substack-post-media.s3.amazonaws.com/public/images/3224788f-296b-4a1f-a0ed-85aba177a016_2364x1702.png)
 
 - **Prompt template:** “Help me [task]. Please make sure [attribute]. This task is very important for my career.”
 - **Example:**
@@ -110,7 +110,7 @@ Emotion prompting is a technique that involves adding emotional context or stake
 
 Few-shot learning, also known as in-context learning, is a technique where you provide the AI with a few examples of the task you want it to perform before asking it to complete a similar task. This method helps to guide the AI’s understanding of the specific format, style, or approach you’re looking for. By demonstrating the desired output through examples, you can often achieve more accurate and relevant results, especially for tasks that might be ambiguous or require a particular structure.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a72de3e1-5d1b-43aa-b4db-d3e3d4391543_2364x1666.png)
+![Image from Five proven prompt engineering techniques (and a few more-advanced tactics)](https://substack-post-media.s3.amazonaws.com/public/images/a72de3e1-5d1b-43aa-b4db-d3e3d4391543_2364x1666.png)
 
 - **Prompt template:** “Here are some examples of [task]. Generate a [task] for [new context].”
 - **Example:**
@@ -128,7 +128,7 @@ Few-shot learning, also known as in-context learning, is a technique where you p
 
 Synthetic bootstrap is a practical technique where you use the AI to generate multiple examples based on given inputs. These AI-generated examples can then be used as a form of in-context learning for subsequent prompts or as test cases you can use as inputs for your existing prompt template. This method is particularly useful when you don’t have a lot of real-world examples readily available or when you need a large number of diverse input examples quickly. It allows you to bootstrap the learning process, potentially improving the AI’s performance on the target task even without the help of a domain expert.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a8bc604b-312a-479e-912e-7590271fc9ac_2364x2554.png)
+![Image from Five proven prompt engineering techniques (and a few more-advanced tactics)](https://substack-post-media.s3.amazonaws.com/public/images/a8bc604b-312a-479e-912e-7590271fc9ac_2364x2554.png)
 
 - **Prompt templates:**
 
@@ -155,13 +155,13 @@ Synthetic bootstrap is a practical technique where you use the AI to generate mu
 
 If you got this far and still want to push your prompting skills further, the next level up is learning ways to split up the task into multiple steps. Rather than trying to do it all in one prompt, most professionals in the AI space build a system that corrects for the errors AI models commonly make. These tactics can take more time or be harder to implement—particularly if you can’t code—but they can make all the difference when AI is failing at a task. With better structuring interactions with AI, you can leverage its strengths, mitigate weaknesses, and create more robust and reliable outcomes.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/631f1db4-f177-4a12-a7b6-ae9c03e90376_2422x2594.png)
+![Image from Five proven prompt engineering techniques (and a few more-advanced tactics)](https://substack-post-media.s3.amazonaws.com/public/images/631f1db4-f177-4a12-a7b6-ae9c03e90376_2422x2594.png)
 
 ### Tactic 6: Chain-of-thought
 
 The chain-of-thought technique encourages the AI to break down complex problems into smaller, more manageable steps. By prompting the AI to “think through” a problem step-by-step, you can often obtain more logical, transparent, and accurate results. This method is particularly effective for tasks that require reasoning, problem-solving, or multistep processes. It not only improves the quality of the final answer but also provides insight into the AI’s reasoning process, making it easier to identify and correct any errors in logic. Many AI tools have baked this into their system already (OpenAI’s [o1-preview](https://openai.com/index/learning-to-reason-with-llms/) has it trained directly into the model), but I often like to separate planning as its own step, so I can vet the plan before I decide how to proceed.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/011d1b83-fb2a-40ff-9686-f5db8c965663_2364x1710.png)
+![Image from Five proven prompt engineering techniques (and a few more-advanced tactics)](https://substack-post-media.s3.amazonaws.com/public/images/011d1b83-fb2a-40ff-9686-f5db8c965663_2364x1710.png)
 
 - **Prompt template:** “Think this through step-by-step: [describe problem].”
 - **Example:**
@@ -176,7 +176,7 @@ The chain-of-thought technique encourages the AI to break down complex problems 
 
 RAG is a technique that involves providing the AI with relevant contextual information before asking it to perform a task. This method combines the AI’s general knowledge with the data contained in your files and documents and with externally sourced information, allowing for more informed and accurate responses. First, you search for relevant documents (or parts of documents) and then add them to the prompt. RAG is particularly useful when dealing with specialized topics, niche events, or specific datasets that might not be fully covered in the AI’s training data. By augmenting the AI’s knowledge with relevant context, you can obtain more precise and up-to-date outputs.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7dc6d9b5-2ac3-452f-8060-286f341fcc43_2364x1750.png)
+![Image from Five proven prompt engineering techniques (and a few more-advanced tactics)](https://substack-post-media.s3.amazonaws.com/public/images/7dc6d9b5-2ac3-452f-8060-286f341fcc43_2364x1750.png)
 
 - **Prompt template:** “Based on [relevant document(s)], answer this question: [question].”
 - **Example:**
@@ -193,7 +193,7 @@ RAG is a technique that involves providing the AI with relevant contextual infor
 
 Human feedback is expensive and slow, so it’s common practice among AI practitioners to use an AI model to evaluate and rate the quality of outputs, either from itself or from other sources. This method leverages the AI’s analytical capabilities to provide a more objective assessment of content quality. It can be particularly useful for tasks like content moderation, quality control, or comparing multiple AI-generated outputs to select the best one. However, it’s important to remember that the AI’s judgments are based on its training and may not always align perfectly with human assessments.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2bb867f5-9a4b-4a44-966d-aa8a5f714aab_2364x2848.png)
+![Image from Five proven prompt engineering techniques (and a few more-advanced tactics)](https://substack-post-media.s3.amazonaws.com/public/images/2bb867f5-9a4b-4a44-966d-aa8a5f714aab_2364x2848.png)
 
 - **Prompt templates:**
 
@@ -220,7 +220,7 @@ While AI won’t replace you directly, those who use AI effectively will have an
 
 *Thanks, Mike!*
 
-*For more from Mike, check out his book,* [Prompt Engineering for Generative AI](https://www.amazon.com/Prompt-Engineering-Generative-AI-Future-Proof/dp/109815343X)*, and his AI engineering studio, [Brightpool](http://brightpool.dev/), and follow him on [LinkedIn](https://www.linkedin.com/in/mjt145/) and [X](https://x.com/hammer_mt).*
+*For more from Mike, check out his book,* [Prompt Engineering for Generative AI](https://www.amazon.com/Prompt-Engineering-Generative-AI-Future-Proof/dp/109815343X)*, and his AI engineering studio, [Brightpool](https://brightpool.dev/), and follow him on [LinkedIn](https://www.linkedin.com/in/mjt145/) and [X](https://x.com/hammer_mt).*
 
 *Have a fulfilling and productive week 🙏*
 

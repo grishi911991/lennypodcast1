@@ -21,7 +21,7 @@ I reached out to 30 companies to find this out, and here you go:
 4. **No founder told me they regretted bringing on a PM**, but some companies, including [Notion](https://notion.com/), shared that they [regretted waiting so long](https://www.lennysnewsletter.com/i/106839388/how-many-pms-do-you-have). Though others, like Stripe, were happy they wanted so long.
 5. **Most first PMs were previously individual-contributor product managers, or senior PMs.** Very few were previously former directors, VPs, or heads of product. Surprisingly, almost a fourth were engineers.
 6. **Interestingly, many companies with a strong product founder hired a PM very early**. [Coda](https://coda.io/) and Snyk (who both had PM founders) hired their PM essentially as their first employee, and Slack (with [Stewart Butterfield](https://en.wikipedia.org/wiki/Stewart_Butterfield)) just over a year in.
-7. **In terms of timing, there’s no one way to do it.** Companies that hired a PM early did great (e.g. [Snyk](https://snyk.io/), [Ramp](https://ramp.com/), [Slack](http://slack.com/)), and companies that waited a long time (e.g. [Stripe](https://stripe.com/), [Figma](https://figma.com/), Notion) did great.
+7. **In terms of timing, there’s no one way to do it.** Companies that hired a PM early did great (e.g. [Snyk](https://snyk.io/), [Ramp](https://ramp.com/), [Slack](https://slack.com/)), and companies that waited a long time (e.g. [Stripe](https://stripe.com/), [Figma](https://figma.com/), Notion) did great.
 8. Companies that waited a long time to hire their PM had different reasons to wait:
 
 1. Notion spent much of that time (about three years) looking for product-market fit.

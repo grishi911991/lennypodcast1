@@ -4,7 +4,7 @@ subtitle: "A step-by-step playbook to help you ace your PM interviews"
 date: "2025-07-01"
 type: "newsletter"
 tags: ["career", "strategy", "design", "analytics", "b2c", "newsletter"]
-word_count: 4937
+word_count: 5017
 ---
 
 In my ongoing efforts to help you land your dream job, I’m excited to bring you this truly epic guide by [Ben Erez](https://www.linkedin.com/in/benerez). Below you’ll find everything you need to know to nail your analytical thinking interview—a staple of most product interview loops. I’ve never seen a guide this in-depth, specific, and full of so many real-life examples. I hope this helps them see exactly why you’re the perfect fit for the role.
@@ -13,7 +13,7 @@ In my ongoing efforts to help you land your dream job, I’m excited to bring yo
 
 *Bonus: You can now listen to this post in convenient podcast form: [Spotify](https://open.spotify.com/show/0IIunA06qMtrcQLfypTooj) / [Apple](https://podcasts.apple.com/us/podcast/lennys-reads/id1810314693) / [YouTube](https://www.youtube.com/@lennysreads).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7b4623f5-4826-495f-b145-08183f374d19_2912x2394.jpeg)
+![Image from The definitive guide to mastering analytical thinking interviews](https://substack-post-media.s3.amazonaws.com/public/images/7b4623f5-4826-495f-b145-08183f374d19_2912x2394.jpeg)
 
 In part one of this comprehensive guide—**[The definitive guide to mastering product sense interviews](https://www.lennysnewsletter.com/p/the-definitive-guide-to-mastering)***—*I explained why product sense and analytical thinking interviews matter and I walked through my framework for acing the former. Now I’ll walk through my framework for acing analytical thinking interviews.
 
@@ -39,7 +39,7 @@ Although an AT interview normally lasts 45 minutes, you’ll have only about 35 
 
 Since the interviewer won’t be looking for a “correct” answer—rather, they’re evaluating your thought process—I recommend approaching the interview with this linear flow to maximize your chances of providing strong signals for the following dimensions in a structured way:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/fcb9ef32-98bd-4c94-a409-978b52a87d15_2912x2494.png)
+![Image from The definitive guide to mastering analytical thinking interviews](https://substack-post-media.s3.amazonaws.com/public/images/fcb9ef32-98bd-4c94-a409-978b52a87d15_2912x2494.png)
 
 *Note: Analytical thinking interviews can sometimes include other question types, such as debugging/root cause analysis questions and estimation questions, but these are becoming less common. I included some thoughts about tackling debugging and estimation questions at the bottom of this post.*
 
@@ -53,7 +53,7 @@ When transitioning between key sections of the interview structure (e.g. from pr
 
 To set yourself up for success, state a few potential assumptions to align on the scope of the exercise. Here are some flavors of assumptions that can be helpful:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/74fa4fb6-f59c-4667-889a-20222b403b37_2912x2330.png)
+![Image from The definitive guide to mastering analytical thinking interviews](https://substack-post-media.s3.amazonaws.com/public/images/74fa4fb6-f59c-4667-889a-20222b403b37_2912x2330.png)
 
 Let’s now apply our assumptions framework to the first typical AT question I gave above, which we’ll be using as an example throughout this post: *How would you measure success for Spotify?* (Other potential questions and answers will be available in links at the bottom of each section.)
 
@@ -96,7 +96,7 @@ While most good candidates describe what a product does, you’ll set yourself a
 2. **Market positioning:** Review the competitive landscape and highlight the company’s unique advantages relative to its peers. Let your awareness of relevant trends in the market shine.
 3. **Company and product alignment:** Create a concise, powerful mission statement that captures the product’s core purpose. For products within a larger company, establish a clear throughline from company mission to product mission. Connect the product’s purpose to the parent company’s broader vision and strategic objectives.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/11beb202-1942-48b3-b159-94ccd7018321_2912x1864.png)
+![Image from The definitive guide to mastering analytical thinking interviews](https://substack-post-media.s3.amazonaws.com/public/images/11beb202-1942-48b3-b159-94ccd7018321_2912x1864.png)
 
 Top candidates don’t just describe a product’s features but establish a compelling case for why it matters to users, the business, and the market. This foundation makes all subsequent metrics and recommendations feel naturally aligned with the product’s core purpose.
 
@@ -159,7 +159,7 @@ Let’s now apply our metric framework principles to our question: ***How would 
 
 The framework below organizes metrics by players (listeners, creators, advertisers, Spotify), tracking value creation across the ecosystem. I like tracking daily, weekly, and monthly (“DWM” in short) in the ecosystem metrics section before narrowing in on one time frame for the NSM. The NSM, “total streaming hours per week,” measures the total volume of our unifying action that benefits all ecosystem players in a way that matches real engagement patterns. The guardrail metric prevents becoming a passive platform.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f4140c1e-4dd7-4148-b71d-e0e3a4103f36_2912x4784.png)
+![Image from The definitive guide to mastering analytical thinking interviews](https://substack-post-media.s3.amazonaws.com/public/images/f4140c1e-4dd7-4148-b71d-e0e3a4103f36_2912x4784.png)
 
 **Additional examples:**
 
@@ -204,7 +204,7 @@ With our metrics framework established, let’s make that critical altitude shif
 
 The framework below focuses on listeners as the ecosystem player with the highest leverage for driving the NSM of total listening time. The response systematically maps the user journey, evaluates potential goals on impact and ability to influence, and makes a clear recommendation: increasing session continuation rate. What makes this analysis particularly strong is the explicit evaluation of multiple options against consistent criteria before selecting the highest-impact, highest-ability-to-influence goal.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/20c39f36-1465-4222-9ab3-7a8c77a376aa_2912x3680.png)
+![Image from The definitive guide to mastering analytical thinking interviews](https://substack-post-media.s3.amazonaws.com/public/images/20c39f36-1465-4222-9ab3-7a8c77a376aa_2912x3680.png)
 
 Additional examples:
 
@@ -236,7 +236,7 @@ With team goals established, the final step is to demonstrate how you navigate r
 
 There are several common tradeoff question types you might encounter:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/fbce3d17-a769-49c6-b9ba-2e128fc3fef0_2912x2479.png)
+![Image from The definitive guide to mastering analytical thinking interviews](https://substack-post-media.s3.amazonaws.com/public/images/fbce3d17-a769-49c6-b9ba-2e128fc3fef0_2912x2479.png)
 
 When evaluating tradeoffs, you can set yourself apart by identifying the common benefit of both options and outlining the pros and cons of each option, pinpointing the crux of the decision.
 
@@ -250,7 +250,7 @@ Let’s examine a tradeoff scenario for the question ***How would you measure su
 
 The analysis below frames the core tension between user breadth and engagement depth and then directly connects the decision to Spotify’s mission. By choosing broader reach with moderate engagement, it prioritizes growth potential while reducing concentration risk. What elevates the analysis is its clear conditions for changing course—stating exactly when deeper engagement might become preferable.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1d0da2c0-9069-4909-aa60-bb5b7cf44326_2912x4053.png)
+![Image from The definitive guide to mastering analytical thinking interviews](https://substack-post-media.s3.amazonaws.com/public/images/1d0da2c0-9069-4909-aa60-bb5b7cf44326_2912x4053.png)
 
 **Additional examples:**
 

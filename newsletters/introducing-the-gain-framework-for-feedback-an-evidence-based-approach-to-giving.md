@@ -4,7 +4,7 @@ subtitle: "A step-by-step guide to crafting feedback you’ll want to give and p
 date: "2025-09-30"
 type: "newsletter"
 tags: ["leadership", "startups", "design", "newsletter", "ai", "growth"]
-word_count: 6992
+word_count: 7328
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny)***
@@ -21,11 +21,11 @@ Growth hinges on getting honest and ongoing feedback. Through thousands of feedb
 
 This guide is essentially a how-to for Radical Candor, and the most specific (and easy-to-remember) framework for giving great feedback that you’ll find anywhere. It’s going to blow your mind. Enjoy.
 
-*For more, Jack teaches a highly rated course, [ManagerGPT: The AI Tools and Human Systems to Scale Yourself and Your Team Fast](http://bit.ly/3VK5fGt), focused on helping high-growth leaders build their individual operating systems and interpersonal skills to stop fighting fires (or each other) and start creating what matters most: great products and great teams. For a taste of the course and a demo of both GAIN feedback and the AI tool Jack built to support it, check out his free 30-minute lightning lesson, “[FeedbackGPT: Give Feedback People Thank You For](http://bit.ly/3VIywRW).”*
+*For more, Jack teaches a highly rated course, [ManagerGPT: The AI Tools and Human Systems to Scale Yourself and Your Team Fast](https://bit.ly/3VK5fGt), focused on helping high-growth leaders build their individual operating systems and interpersonal skills to stop fighting fires (or each other) and start creating what matters most: great products and great teams. For a taste of the course and a demo of both GAIN feedback and the AI tool Jack built to support it, check out his free 30-minute lightning lesson, “[FeedbackGPT: Give Feedback People Thank You For](https://bit.ly/3VIywRW).”*
 
 *You can also listen to this post in convenient podcast form: [Spotify](https://open.spotify.com/show/0IIunA06qMtrcQLfypTooj) / [Apple](https://podcasts.apple.com/us/podcast/lennys-reads/id1810314693) / [YouTube](https://www.youtube.com/@lennysreads).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7b25c4ee-fe49-4add-99c2-a5ed8d37079f_1456x970.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/7b25c4ee-fe49-4add-99c2-a5ed8d37079f_1456x970.png)
 
 Over my past 11 years coaching several hundred people from dozens of organizations and teaching thousands more, there’s one challenge I’ve seen people struggle with across every level, industry, company stage, personality type, and culture: giving feedback.
 
@@ -49,7 +49,7 @@ At my company, we also practice this in almost every meeting, and the growth it 
 
 So what is the difference between the feedback masters and disasters? How can you shift your framing and approach to ensure that the feedback you offer inspires people to take action and keep growing? My experience, informed by a wealth of research from multiple fields, shows that effective feedback shares several key qualities:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/45cece91-fb95-4310-bf40-8d03869336f4_1476x971.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/45cece91-fb95-4310-bf40-8d03869336f4_1476x971.png)
 
 I call this feedback approach the **GAIN framework**. GAIN is both a useful acronym for remembering these essential ingredients in effective feedback and the core of the philosophy.
 
@@ -57,7 +57,7 @@ I call this feedback approach the **GAIN framework**. GAIN is both a useful acro
 
 We can often do this in just a few short sentences. Say an engineering lead is frustrated with a PM’s sloppy handoffs and the resulting delays. The engineering lead’s feedback to the PM might sound like: “I want us to reduce handoff friction so we can ship faster. The last handoff meeting we had, you didn’t share any background customer research, which I failed to flag at the time. Lacking that context led to multiple rounds of engineers pinging you with questions instead of making empowered decisions on their own. Can you include that next time?”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/79b9d2c5-5959-433d-914a-8827e9c1ace6_1456x1072.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/79b9d2c5-5959-433d-914a-8827e9c1ace6_1456x1072.png)
 
 The challenge is that feedback doesn’t typically show up in our brains in such a crisply articulated, ready-for-prime-time state. It might start as “Product just threw this over the wall; they don’t care about our time.” Or “They’re lazy; they always do this!” It takes some translating to get our raw reactions into a form that’s more likely to have the desired impact (the “gain”). That form must include:
 
@@ -92,7 +92,7 @@ They all orient to the same thesis: Communicating what we all want more of (the 
 
 First, let’s look at communication in the most sensitive domain: marriage. Watching just three minutes of a conversation, marriage researcher [John Gottman](https://psycnet.apa.org/record/1999-01159-003) was able to predict with 93% accuracy which couples would be happy, distressed, or divorced six years down the road; most people, even couples therapists, averaged [50% accuracy](https://onlinelibrary.wiley.com/doi/10.1111/j.1741-3737.2003.00130.x). How does Gottman distinguish the relationship masters from the disasters? His meticulous research, filming couples’ conflicts and tracking the couples over years, shows that couples with long-term happy, stable relationships open conflict conversations with more positive and less negative emotions than doomed ones, especially **focusing on sharing the “dream within the conflict.” Instead of just complaining, they articulate what it is they want more of and why (the** ***Goal*** **in GAIN)**. Hearing what you both want more of makes it easier to feel motivated and excited about the future rather than frustrated about what’s not working in the present. When [65% of startup failures](https://www.amazon.com/Founders-Dilemmas-Anticipating-Foundation-Entrepreneurship/dp/0691158304) are attributed to problems *within* management team dynamics, Gottman’s relationship research is also worth paying attention to at work.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/80a5a5aa-56aa-42d5-9a06-988560ea3636_1457x1283.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/80a5a5aa-56aa-42d5-9a06-988560ea3636_1457x1283.png)
 
 The GAIN framing not only leads to behavior change, it can also elicit better decisions. [One study](https://pubmed.ncbi.nlm.nih.gov/7070445/) by Amos Tversky and colleagues showed that doctors given data with an *avoid* framing (“The mortality rate is 10%”) made the most effective treatment decision only 50% of the time, whereas those with the same inputs but using an *approach* framing (“The survival rate is 90%”) made the most effective decision 84% of the time. The meaning of the framing is identical (10% rate of mortality is the same as 90% rate of survival), but the *avoid* framing and its threat mindset distort our ability to think and process information clearly. This is precisely the ability we want people to be engaging when receiving feedback and considering a change in behavior.
 
@@ -154,11 +154,11 @@ This example models both the practical steps of the GAIN framework and the spiri
 
 Here’s a simple breakdown of Laura’s conversation through the lens of GAIN, though her goal comes in the third sentence, not the first:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/25f99121-c4fb-4045-a637-d7a1d9c6c88c_1456x1567.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/25f99121-c4fb-4045-a637-d7a1d9c6c88c_1456x1567.png)
 
 You can download the GAIN template [here](https://maven.com/p/ad08cc/the-gain-feedback-template), with prompts to guide you.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1204b96c-a179-4f1e-9711-e935c8c28fe6_1456x1583.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/1204b96c-a179-4f1e-9711-e935c8c28fe6_1456x1583.png)
 
 Let’s dive into the nuances and some helpful phrases and principles you can consider, drawing on Laura’s example and others.
 
@@ -174,11 +174,11 @@ What struck me most in the way Laura shared her feedback is that it didn’t sou
 
 Here are a few ways to approach this.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c8a0f66f-a2b2-436e-be95-2f2099bde854_1457x1173.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/c8a0f66f-a2b2-436e-be95-2f2099bde854_1457x1173.png)
 
 If you can find even one instance of someone already using the desired behavior, it will help them recognize what that looks and feels like. Further, they will feel more confident in their ability to act in that way. The impact of that behavior serves as the Goal for the feedback.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/257ec72b-4f53-4d1d-8044-31a37eedc02e_1456x1177.png)![](https://substack-post-media.s3.amazonaws.com/public/images/ddb2ce8d-b4be-4d9d-8723-a361dd5439a2_1456x795.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/257ec72b-4f53-4d1d-8044-31a37eedc02e_1456x1177.png)![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/ddb2ce8d-b4be-4d9d-8723-a361dd5439a2_1456x795.png)
 
 “Even more” conveys that they both have some foundations to build on and that they’re not there yet.
 
@@ -186,7 +186,7 @@ Sometimes it’s important to emphasize the “not yet,” the gap between where
 
 One randomized, double-blind controlled [study](https://psycnet.apa.org/record/2013-28213-001) from Stanford tested the impact of integrating these two qualities using the sentence “I’m giving you these comments because I have very high expectations [challenge] and I know that you can reach them [support].” Compared with a placebo—“I’m giving you these comments so that you’ll have feedback on your paper”—the first sentence more than *quadrupled* the number of revisions to the original work that one group of students did, and the revisions themselves were on average 26% better.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d5e14e86-d0df-459a-a3aa-ac29efbdf401_1457x1164.png)![](https://substack-post-media.s3.amazonaws.com/public/images/8ae28986-c36d-4a44-831f-76a08ed5887e_1456x1495.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/d5e14e86-d0df-459a-a3aa-ac29efbdf401_1457x1164.png)![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/8ae28986-c36d-4a44-831f-76a08ed5887e_1456x1495.png)
 
 Each of the phrases above can engage people’s interest in the conversation, but the key is that it be an actual conversation—a dialogue, not a monologue. One of the most common mistakes I see people make is *delivering* feedback instead of exploring it together.
 
@@ -194,7 +194,7 @@ The point is not you giving the feedback; it’s them getting it—and ideally, 
 
 You can initiate this rhythm by pausing routinely and asking a question that elicits their reflections, reactions, and their own feedback for you. This creates two benefits: (1) it can reveal what message they are actually getting, giving you the opportunity to clarify immediately if needed, and (2), equally important, it can expand your understanding of root causes, revealing blind spots you may have (and keeping you from putting your foot in your mouth).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a3e32712-7780-4381-a2a8-9045cee75633_1456x1588.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/a3e32712-7780-4381-a2a8-9045cee75633_1456x1588.png)
 
 Especially if you’re not clear yet on why they would care or what *their* goal is, listen before you talk.
 
@@ -214,13 +214,13 @@ Fortunately, recognizing and translating our judgments is a skill easily develop
 
 There’s a strong correlation here: the more clearly we see what is impacting progress, the more quickly we can identify new strategies to move toward our Goal.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8eafbb85-16e4-4557-ae79-b69c19ee2dcf_1456x1404.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/8eafbb85-16e4-4557-ae79-b69c19ee2dcf_1456x1404.png)
 
 Laura never called it “micromanagement” to the founder. She didn’t even use the word “feedback”; she just described the actions and their effects as she observed them.
 
 **This gets to the essence of feedback as I define it: creating visibility into people’s actions and their impacts**. Simple cause and effect is a line of sight that the actor often lacks. Often, not only do we lack visibility into how we are impacting others; we lack the ability to step back from and see our own behavior.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9c4ca3c3-0d48-410c-b614-7ed6b3400736_1456x1303.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/9c4ca3c3-0d48-410c-b614-7ed6b3400736_1456x1303.png)
 
 **Avoid flattering judgments too**
 
@@ -232,7 +232,7 @@ That rockstar PM’s focus reorients from iteration and impact to seeking approv
 
 She could spend a lot of energy trying to get an “Exceeds Expectations” on her next report card—I mean performance review—instead of focusing on influencing user behavior or being more effective in her work relationships.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8c344f4a-e721-4f7a-8b1d-9e9654526d48_1517x1330.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/8c344f4a-e721-4f7a-8b1d-9e9654526d48_1517x1330.png)
 
 By contrast, observations of people’s actions and impacts point them to what is within their control—the actions they can change or keep doing and the potential impacts of those actions. They see how to increase their own ability to create their desired outcomes. This means that giving this kind of actionable feedback can actually *evoke* feedback recipients’ growth mindsets, or [as Satya Nadella frames it](https://nextbigideaclub.com/magazine/conversation-microsofts-ceo-on-the-power-of-being-a-learn-it-all/17851/), help them shift from know-it-alls to learn-it-alls. If you want greater openness and motivation, share impacts, not judgments! [Here’s how](https://actionablewisdom.beehiiv.com/p/how-to-motivate-your-team-for-free).
 
@@ -240,7 +240,7 @@ By contrast, observations of people’s actions and impacts point them to what i
 
 Judgments aren’t the only trigger for defensiveness. When you as the feedback giver have contributed to a situation but you aren’t noting that, the recipient’s attention can latch onto this gap. “Yeah, but what about *your* actions?” they wonder. You can preempt this reaction by simply and directly acknowledging your contribution.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1b54dee2-c911-4433-b843-104d56822bd1_1457x1484.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/1b54dee2-c911-4433-b843-104d56822bd1_1457x1484.png)
 
 As a social species, humans unconsciously mirror the behavior we see in others around us. The crowd waits at a light, and so do we; we start jaywalking, and others are more likely to as well. This plays out interpersonally too. Far too often, we approach feedback conversations with the implicit attitude of “You are the one who needs to change.” From this angle, it’s no surprise that what we get back is the other person looking at us thinking, “No, *you* are the one who needs to change.” We tend to get what we give.
 
@@ -268,7 +268,7 @@ In an often-maddening phenomenon, people will resist change that they themselves
 
 One simple way of supporting someone’s sense of autonomy is to ask for their ideas of what to change before offering our own. When the other person is really on board with the Goal and open to hearing what we’ve shared, given even a few moments of brainstorming, I have found that they regularly come up with useful options I had not considered. They also tend to be more motivated to pursue ideas they have generated themselves.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a7c9b9af-7867-4feb-86cb-e783612f1820_1457x907.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/a7c9b9af-7867-4feb-86cb-e783612f1820_1457x907.png)
 
 For feedback that is difficult to hear regardless of how it’s shared, a feedback conversation might actually be a series of conversations, so it’s often best to sleep on it and schedule a future time to return and commit to next actions (not just “later”).
 
@@ -276,7 +276,7 @@ For feedback that is difficult to hear regardless of how it’s shared, a feedba
 
 If you are itching to share your own idea but also want to involve them, this option opens up the opportunity for both. It also lets you build on each other’s ideas.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a779ab49-f7e7-47c0-b212-19e9f51a3422_1457x690.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/a779ab49-f7e7-47c0-b212-19e9f51a3422_1457x690.png)
 
 **Make specific requests—and make it easy to say no**
 
@@ -286,19 +286,19 @@ To support this feeling, make it easy for them to say no to or edit the request.
 
 It’s also important to ensure that your specific request includes what you want more of, not just less of. As psychologist Marshall Rosenberg, the author of *Nonviolent Communication*, said, “You can’t do a don’t.” Otherwise, when they find themselves in the same situation again, they’ll be unclear about what alternative behavior to engage in.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f57e47a0-0e33-4194-89ba-ffb48e805918_1457x1102.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/f57e47a0-0e33-4194-89ba-ffb48e805918_1457x1102.png)
 
 **Frame it as an experiment**
 
 When someone is considering a new behavior, that means there’s an element of uncertainty. Understandably, there can be some hesitance about committing to do something they’ve never done before, no matter how much they follow the logic. Instead of committing to something new “forever,” explicitly acknowledge it as an experiment for a set time period.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d2ef4a74-80f7-41a6-bf29-9311f2acd5b2_1457x850.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/d2ef4a74-80f7-41a6-bf29-9311f2acd5b2_1457x850.png)
 
 **WWW:** ***Who*** **will do** ***What*** **by** ***When*****?**
 
 This question moves growth, progress, and whole companies forward faster than any other one I know.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/954bd6ef-863a-4891-b32c-1c66b7e33e6f_1457x693.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/954bd6ef-863a-4891-b32c-1c66b7e33e6f_1457x693.png)
 
 “Let’s” and “should” are insidious impostors when it comes to action items. *Let’s*: Is that you or me? *Should*: Is that an idea we’re considering or a commitment? When you hear these words, use them as an automatic signal to pause and clarify who will do what by when.
 
@@ -310,7 +310,7 @@ If you don’t set a clear check-in, you run the risk of not seeing the change y
 - The behavior may have changed, and you have a built-in moment to appreciate the impacts you’re seeing and the progress toward the Goal, encouraging even more development. This reinforces a growth mindset.
 - If the behavior hasn’t changed or hasn’t had the desired impact, you will recognize this sooner and be able to troubleshoot and course-correct faster.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/80049542-eea3-427c-8b89-3fefbaca8f78_1457x805.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/80049542-eea3-427c-8b89-3fefbaca8f78_1457x805.png)
 
 # AI in feedback
 
@@ -330,7 +330,7 @@ You can build custom GPTs that [give feedback for you](https://www.lennysnewslet
 
 You can overcome this by asking for it specifically in your prompt. You can also use [FeedbackGPT](https://actionablewisdom.beehiiv.com/p/feedbackgpt-b453), a custom GPT I created using the GAIN principles, which takes you step by step through the reflection process and then crafts GAIN-framed feedback for you.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c28cc3e3-0b7b-4860-9e28-91503bca8881_512x375.gif)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/c28cc3e3-0b7b-4860-9e28-91503bca8881_512x375.gif)
 
 ### 2. Voice Mode: Help you practice
 
@@ -346,7 +346,7 @@ With a simple prompt, you can practice in chat form or engage Voice Mode. You co
 
 #### **Here’s a sample prompt template:**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e95bb328-38bf-4f43-8a4e-66cf759b5d99_1457x2157.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/e95bb328-38bf-4f43-8a4e-66cf759b5d99_1457x2157.png)
 
 Alternatively, you can flip roles and ask AI to take on your role while you play the feedback recipient. This will model some possibilities for you with the side benefit of helping you access the feedback recipient’s perspective.
 
@@ -370,13 +370,13 @@ Our work is to make it easier to give and get that feedback so we can grow ourse
 
 What’s more, the level of depth and connection that comes from sharing feedback skillfully can be electric. Here’s what two co-founders said after their whole executive team gave them feedback in a [Live 360](https://actionablewisdom.beehiiv.com/p/live-360s).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a79a7df3-e66c-4f1a-9987-b6e329b527a6_498x568.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/a79a7df3-e66c-4f1a-9987-b6e329b527a6_498x568.png)
 
 GAIN offers a simple, straightforward, science-based framework for communicating that immediately establishes a sense of shared purpose and—even if someone isn’t making progress toward that purpose right now—conveys that “I’m here, on your team, to help you get there.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bdea2422-920d-4adb-941a-bff9c8cf95ed_1456x1886.png)![](https://substack-post-media.s3.amazonaws.com/public/images/45054717-5b85-4b7d-bd7d-643b2c86307a_1457x1286.png)![](https://substack-post-media.s3.amazonaws.com/public/images/505d9026-3631-414d-a527-475802d5e973_1457x1568.png)
+![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/bdea2422-920d-4adb-941a-bff9c8cf95ed_1456x1886.png)![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/45054717-5b85-4b7d-bd7d-643b2c86307a_1457x1286.png)![Image from Introducing the GAIN framework for feedback: an evidence-based approach to](https://substack-post-media.s3.amazonaws.com/public/images/505d9026-3631-414d-a527-475802d5e973_1457x1568.png)
 
-*Thanks, Jack! For more, check out his course [ManagerGPT: The AI Tools and Human Systems to Scale Yourself and Your Team Fast](http://bit.ly/3VK5fGt), and for a demo of both GAIN feedback and the AI tool Jack built to support it, check out his free 30-minute lightning lesson, “[FeedbackGPT: Give Feedback People Thank You For](https://maven.com/p/6f79f8/feedback-gpt-give-feedback-people-thank-you-for).”*
+*Thanks, Jack! For more, check out his course [ManagerGPT: The AI Tools and Human Systems to Scale Yourself and Your Team Fast](https://bit.ly/3VK5fGt), and for a demo of both GAIN feedback and the AI tool Jack built to support it, check out his free 30-minute lightning lesson, “[FeedbackGPT: Give Feedback People Thank You For](https://maven.com/p/6f79f8/feedback-gpt-give-feedback-people-thank-you-for).”*
 
 *Have a fulfilling and productive week 🙏*
 

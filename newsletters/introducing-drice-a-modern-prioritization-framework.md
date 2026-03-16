@@ -13,9 +13,9 @@ In other words, prioritizing.
 
 If you can get better at prioritizing,you can grow your leverage as a product leader, and increase the impact you and your team drive. And while you can’t double the speed that engineers build at or designers design at, by picking better projects even a little bit better, you can double your team’s impact.
 
-Below, [Darius Contractor](http://www.darius.com) and [Alexey Komissarouk](http://alexeymk.com) share a brand-new framework that will make you significantly better at prioritizing. They also include plug-and-play templates, real-life case studies, and great memes. I wish I had this years ago.
+Below, [Darius Contractor](https://www.darius.com) and [Alexey Komissarouk](https://alexeymk.com) share a brand-new framework that will make you significantly better at prioritizing. They also include plug-and-play templates, real-life case studies, and great memes. I wish I had this years ago.
 
-*[Darius Contractor](https://www.darius.com) is the former head of growth at Dropbox, Facebook, Airtable, and Vendr and is currently Chief Growth Officer at [Otter.ai](http://otter.ai/). You can find him on [X](https://twitter.com/dariusmc), [LinkedIn](https://www.linkedin.com/in/dariusmc/), and [Darius.com](https://Darius.com/). [Alexey Komissarouk](https://www.linkedin.com/in/alexeymk/), a former growth engineering lead at MasterClass and Opendoor, is currently writing a book and [advising teams on growth engineering](http://alexeymk.com/growth-eng). You can find him on [X](https://twitter.com/alexeymk), [LinkedIn](https://www.linkedin.com/in/alexeymk/), and [alexeymk.com](http://alexeymk.com/). Alexey will be [speaking about growth engineering at Reforge this Thursday](https://www.linkedin.com/events/7122963652738985985/comments/).*
+*[Darius Contractor](https://www.darius.com) is the former head of growth at Dropbox, Facebook, Airtable, and Vendr and is currently Chief Growth Officer at [Otter.ai](https://otter.ai/). You can find him on [X](https://twitter.com/dariusmc), [LinkedIn](https://www.linkedin.com/in/dariusmc/), and [Darius.com](https://Darius.com/). [Alexey Komissarouk](https://www.linkedin.com/in/alexeymk/), a former growth engineering lead at MasterClass and Opendoor, is currently writing a book and [advising teams on growth engineering](https://alexeymk.com/growth-eng). You can find him on [X](https://twitter.com/alexeymk), [LinkedIn](https://www.linkedin.com/in/alexeymk/), and [alexeymk.com](https://alexeymk.com/). Alexey will be [speaking about growth engineering at Reforge this Thursday](https://www.linkedin.com/events/7122963652738985985/comments/).*
 
 With limited time and resources, what is the highest-value thing a product manager can do for their team?
 
@@ -262,7 +262,7 @@ Going through the motions of growth prioritization can feel like busywork. It’
 
 This is the HIPPO mindset; don’t fall for it. Implement proper prioritization and see how a fair, rigorous playing field results in a higher win rate, a happier team, and a more successful business.
 
-*Thank you, Darius and Alexey! For more, find Darius on [X](https://twitter.com/dariusmc) and [Darius.com](https://Darius.com/), and Alexey is a [growth engineering advisor](http://alexeymk.com/growth-eng) in the process of writing [a book about growth engineering](http://alexeymk.com/), and you can find him on [X](https://twitter.com/alexeymk) and [LinkedIn](https://www.linkedin.com/in/alexeymk/).*
+*Thank you, Darius and Alexey! For more, find Darius on [X](https://twitter.com/dariusmc) and [Darius.com](https://Darius.com/), and Alexey is a [growth engineering advisor](https://alexeymk.com/growth-eng) in the process of writing [a book about growth engineering](https://alexeymk.com/), and you can find him on [X](https://twitter.com/alexeymk) and [LinkedIn](https://www.linkedin.com/in/alexeymk/).*
 
 *Have a fulfilling and productive week 🙏*
 

@@ -1,9 +1,10 @@
 ---
 title: "This Week #7: Effectively communicating about a failure to execs, managing founder expectations, and hiring a Director of PM"
+subtitle: "### Q: What are your thoughts on communicating failure, like missing our team’s set goals?"
 date: "2019-10-29"
 type: "newsletter"
 tags: ["leadership", "career", "startups", "strategy", "design", "newsletter"]
-word_count: 2347
+word_count: 2360
 ---
 
 Hello and welcome to my humble newsletter, where I attempt to answer your questions and offer candid advice about building product, driving growth, working with other humans, and anything else that’s stressing you out at the office. 🤝
@@ -14,7 +15,7 @@ If you’re returning from last week, thank you! If you’re new, nice to have y
 
 On to this week’s questions…
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6253a3db-f579-46f5-8820-2f6430f63697_220x118.gif)](https://substackcdn.com/image/fetch/$s_!EgGv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F6253a3db-f579-46f5-8820-2f6430f63697_220x118.gif)
+[![Image from This Week #7: Effectively communicating about a failure to execs, managing](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6253a3db-f579-46f5-8820-2f6430f63697_220x118.gif)](https://substackcdn.com/image/fetch/$s_!EgGv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F6253a3db-f579-46f5-8820-2f6430f63697_220x118.gif)
 
 ### Q: What are your thoughts on communicating failure, like missing our team’s set goals? I’m new to my job and the first idea I pitched got buy-in very quickly. However, even through the initial user tests went great — the actual MVP we launched is doing horribly. I am struggling on how to communicate this, and which actions to take. Unfortunately I am in a quite “old-fashioned” environment where sharing failure is not common.
 
@@ -30,7 +31,7 @@ Now, a few suggestions for how to frame bad news to leadership:
 2. **Stay positive:** Avoid coming into the discussion looking down and depressed. Your energy and body language will influence how folks feel. Smile, be friendly, and convey optimism for the future.
 3. **Separate the idea from the execution:** When a project fails, sometimes it’s because the idea was bad, but sometimes it’s because it was executed badly. It’s easy to assume that it was a bad idea, especially if you were the one executing it, but I’d encourage you to take a hard look at the project and decide if it’s worth taking another shot at it with a different approach.
 4. **Describe the journey the project has been on:** Before diving into the results, paint a (succinct) picture of the sequence of events the led you to launch this MVP. It sounds like there was a lot of excitement for this idea — remind people why they were so bullish on it. Include early successes, user quotes, and learnings along the way. A visual timeline is often a good way to present this.
-5. **Share what worked:** What did you learn through this experience? What theories did you disprove? What surprised you and your team most? As [Eric Ries](http://theleanstartup.com/) taught us, the best way to measure the progress of new endeavors by how much you’ve learned.
+5. **Share what worked:** What did you learn through this experience? What theories did you disprove? What surprised you and your team most? As [Eric Ries](https://theleanstartup.com/) taught us, the best way to measure the progress of new endeavors by how much you’ve learned.
 6. **Have a clear plan for next steps:** Building on the previous point, it’s *extremely* important that you have a clear recommendation for what to do next. This is how you turn a failure into an opportunity. Looking at the learnings from this experience, what should the company do next? Folks will be looking to you to guide them. This could be simply killing the project quickly and moving on. Or pivoting to something that showed signs of success. Or taking a whole new approach to the same problem. I’d spend most of your time thinking through this part.
 7. **Show you care:** Your company leaders will want to feel that you are committed and excited about the work, and to moving forward on whatever path ends up being chosen. If you do still care — make that clear.
 

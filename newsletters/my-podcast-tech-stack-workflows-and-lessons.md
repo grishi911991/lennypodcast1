@@ -4,7 +4,7 @@ subtitle: "Celebrating 10 million downloads 🎉"
 date: "2024-03-12"
 type: "newsletter"
 tags: ["career", "design", "newsletter", "podcast", "product-management", "go-to-market"]
-word_count: 4643
+word_count: 4679
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
@@ -17,11 +17,11 @@ I’m approaching two years of podcasting (and just crossed 10M downloads and 3M
 
 I was incredibly hesitant to start a podcast. There are a trillion podcasts, they’re a lot of work, and it’s so dorky to tell people you have a podcast 🤦. But thanks to a nudge from [Harry Stebbings](https://twitter.com/HarryStebbings), and having a newsletter platform to help kickstart it, I took the leap. Two years in, I’ve learned a *ton*, and the podcast is consistently a [top 10 technology podcast globally](https://chartable.com/charts/spotify/united-states-of-america-technology), with a 5.0 average star rating across nearly 4,000 reviews. Even better, the messages I get daily from listeners melt my heart.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/04ea17ca-4381-49eb-8942-591c7f1c6657_2819x1368.png)
+![Image from My podcast tech stack, workflows, and lessons](https://substack-post-media.s3.amazonaws.com/public/images/04ea17ca-4381-49eb-8942-591c7f1c6657_2819x1368.png)
 
 In today’s post, I share my podcasting lessons (so far), along with my tech stack, workflows, things I wish I’d known when I started, and advice to anyone thinking about starting a podcast. My approach isn’t necessarily the best or smartest, but it’s what I do.
 
-*A big thank-you to [Jordan Bornstein](https://www.jordanbornstein.com/) and [Kiki Garthwaite](https://www.linkedin.com/in/kikigarthwaite/) of [Pen Name](https://penname.co/), [Zac Goodsir](https://www.linkedin.com/in/zac-goodsir/) and [Xavier English](https://www.linkedin.com/in/xavier-e-15193a10b/) of [Supermix](http://supermix.io/), [James Beshara](https://www.linkedin.com/in/jjbeshara), [Harry Stebbings](https://twitter.com/HarryStebbings), [Tommy Harron](https://www.armaziproductions.com/), and [Hanne Winarsky](https://www.linkedin.com/in/hanne-winarsky-2960921/) for helping me make this podcast what it is today.*
+*A big thank-you to [Jordan Bornstein](https://www.jordanbornstein.com/) and [Kiki Garthwaite](https://www.linkedin.com/in/kikigarthwaite/) of [Pen Name](https://penname.co/), [Zac Goodsir](https://www.linkedin.com/in/zac-goodsir/) and [Xavier English](https://www.linkedin.com/in/xavier-e-15193a10b/) of [Supermix](https://supermix.io/), [James Beshara](https://www.linkedin.com/in/jjbeshara), [Harry Stebbings](https://twitter.com/HarryStebbings), [Tommy Harron](https://www.armaziproductions.com/), and [Hanne Winarsky](https://www.linkedin.com/in/hanne-winarsky-2960921/) for helping me make this podcast what it is today.*
 
 ## My podcasting lessons so far
 
@@ -45,7 +45,7 @@ I’ll share my lessons for creating great content and audio quality below, but 
 
 My advice is to aim for B+ to start, then work up from there.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/71744b3c-2f81-4145-9f62-711a5f53bfc9_4596x1245.png)
+![Image from My podcast tech stack, workflows, and lessons](https://substack-post-media.s3.amazonaws.com/public/images/71744b3c-2f81-4145-9f62-711a5f53bfc9_4596x1245.png)
 
 To reinforce this lesson, here are the first episodes from some of your favorite tech podcasts. Clearly not A+ on day one.
 
@@ -145,7 +145,7 @@ Here’s the equipment I started with, much of which I continue to use today:
 
 About six months into the podcast, it was going great, so I decided to invest my time and money into taking the production up a notch. I took [the Dream Studio course](https://dreamstudiocourse.com/?affcode=277113_nfnrwrb5), which I highly recommend (use code LENNY50 to get $50 off). My favorite lesson from the course was: the more work your studio seems like it took to make, the more professional it’ll look.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/182afc58-4051-42ff-91ad-8d8916051e31_5712x4284.jpeg)
+![Image from My podcast tech stack, workflows, and lessons](https://substack-post-media.s3.amazonaws.com/public/images/182afc58-4051-42ff-91ad-8d8916051e31_5712x4284.jpeg)
 
 Everything below is advice from the course, though there are many variations and alternatives, depending on your budget and goals.
 
@@ -165,7 +165,7 @@ In terms of room layout, [some advice](https://www.descript.com/blog/article/how
 
 ### 6. Find help
 
-The final piece of the puzzle for great audio is finding fantastic help—especially an experienced editor and/or producer. I work with [Pen Name](https://penname.co/) on the core podcast production, with [Supermix](http://supermix.io/) for IG/TikTok/Shorts clips and [podcast trailers](https://www.linkedin.com/posts/lennyrachitsky_elizabeth-stone-is-the-chief-technology-officer-activity-7166468408094416897-OGkJ/), an EA from [Double](https://withdouble.com/) to coordinate guest schedules, and a (new) researcher to help me dig into guests.
+The final piece of the puzzle for great audio is finding fantastic help—especially an experienced editor and/or producer. I work with [Pen Name](https://penname.co/) on the core podcast production, with [Supermix](https://supermix.io/) for IG/TikTok/Shorts clips and [podcast trailers](https://www.linkedin.com/posts/lennyrachitsky_elizabeth-stone-is-the-chief-technology-officer-activity-7166468408094416897-OGkJ/), an EA from [Double](https://withdouble.com/) to coordinate guest schedules, and a (new) researcher to help me dig into guests.
 
 Initially, I only worked with an audio engineer ([Tommy Harron](https://www.tommyharron.com/)), who made the audio sound great (that’s when I wasn’t doing video). I eventually brought on Pen Name and Supermix, who help me with so much:
 
@@ -194,7 +194,7 @@ With this help, each episode takes me about 4 to 5 hours of total work. Here’s
 
 Eventually, YouTube is a must. There’s no better way for new people to discover your podcast than through YouTube’s algorithms. Over half of my views are from YouTube sending new people my way. You won’t find a new-listener growth channel like this anywhere else.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/af3712c4-b08b-43df-b032-78ac399a08c0_1016x864.png)
+![Image from My podcast tech stack, workflows, and lessons](https://substack-post-media.s3.amazonaws.com/public/images/af3712c4-b08b-43df-b032-78ac399a08c0_1016x864.png)
 
 The sooner you get there, the better. I only started using YouTube (at the behest of my producer) about six months in, and I wish I’d started earlier. That being said, don’t let this keep you from just starting. You can always add video/YouTube later.
 

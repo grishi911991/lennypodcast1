@@ -4,7 +4,7 @@ subtitle: "Five steps to map out and build alignment around the future of your c
 date: "2025-02-25"
 type: "newsletter"
 tags: ["strategy", "leadership", "design", "career", "newsletter", "product-management"]
-word_count: 4759
+word_count: 4859
 ---
 
 Below, you’ll find what I believe is the most actionable, specific, and straightforward framework for crafting a strategy, for both your product and your company. [Chandra Janakiraman](https://www.linkedin.com/in/chandramohanj/) came on [my podcast](https://www.youtube.com/watch?v=WFLH8Af2f30) to share it, and afterward, we realized that it would be 10x more helpful as a newsletter post. So we teamed up to make that happen.
@@ -13,7 +13,7 @@ As Chandra shares below, his framework sits on top of the best strategy wisdom o
 
 For more from Chandra, [follow him on LinkedIn](https://www.linkedin.com/in/chandramohanj/), and [VRChat is hiring](https://jobs.lever.co/vrchat)!
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/25acdc8f-9f25-4884-9946-213d4acea5cc_2912x2029.jpeg)
+![Image from Strategy Blocks: An operator’s guide to product strategy](https://substack-post-media.s3.amazonaws.com/public/images/25acdc8f-9f25-4884-9946-213d4acea5cc_2912x2029.jpeg)
 
 At Headspace back in 2016, we had established our product roadmap and success metrics and our mission and vision, but teams were still confused about *why* we were working on the projects we chose. Without that clarity, teams weren’t able to get several projects off the ground and had unproductive debates on what to build. I worked closely with a seasoned board member to trace this back to a lack of product strategy—both articulated and aligned. With her help, I wrote the first strategy document for Headspace, which eventually led to the complete [reimagination of Headspace](https://youtu.be/llhF8ecRsSk?si=XVdwKDfm00bl7GAR), maximizing growth for our guided mindfulness product and adjacent spaces. I translated our journey from confusion to clarity into bite-size steps to create a product strategy, called Strategy Blocks.
 
@@ -49,13 +49,13 @@ Crafting the small “s” strategy requires about 8 to 12 weeks to produce a **
 
 This process is typically led by a senior product leader.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2314d431-64dd-41af-9c52-905c4d5722a0_1457x1461.jpeg)
+![Image from Strategy Blocks: An operator’s guide to product strategy](https://substack-post-media.s3.amazonaws.com/public/images/2314d431-64dd-41af-9c52-905c4d5722a0_1457x1461.jpeg)
 
 Let’s dive into detailed guidance for each step.
 
 ### Step 1: Preparation (3-5 weeks)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8fc5d7c3-4dda-4f7d-8669-bc9eb35c5a24_1344x896.png)
+![Image from Strategy Blocks: An operator’s guide to product strategy](https://substack-post-media.s3.amazonaws.com/public/images/8fc5d7c3-4dda-4f7d-8669-bc9eb35c5a24_1344x896.png)
 
 The preparation step is a foundational effort where a lot of the groundwork and due diligence is done to inform the strategy selection process. The work here is not full-time and can run alongside other projects for the people involved. Let’s go through the steps and action items.
 
@@ -84,7 +84,7 @@ All the above material is consolidated into a comprehensive share-out deck. Peop
 
 ### Step 2: Strategy sprint (1 week)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9187a478-d334-44be-b60d-2f0286fff24a_1456x970.png)
+![Image from Strategy Blocks: An operator’s guide to product strategy](https://substack-post-media.s3.amazonaws.com/public/images/9187a478-d334-44be-b60d-2f0286fff24a_1456x970.png)
 
 The strategy sprint is the heart of the strategy process. This is where strategy selection happens. The product lead facilitates and the full strategy working group participates. Let’s walk through a day-by-day account of how to run the sprint.
 
@@ -92,7 +92,7 @@ The strategy sprint is the heart of the strategy process. This is where strategy
 
 2. **Core process:** Day 2 of the strategy sprint is the single most important day of the whole 8-to-12-week strategy process. This is where the actual strategic pillars are selected. Let’s walk through the steps to get there:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b6b6c198-1fa2-4d36-993c-1d1140fcb178_1456x1378.jpeg)
+![Image from Strategy Blocks: An operator’s guide to product strategy](https://substack-post-media.s3.amazonaws.com/public/images/b6b6c198-1fa2-4d36-993c-1d1140fcb178_1456x1378.jpeg)
    1. **The first step is for the team to generate a list of problems based on the notes from day 1.** Each member of the strategy working group adds their problem statements to a shared repository (e.g. Google Sheets). Typically anywhere between 50 and 150 problem statements should be collected this way. The importance and quality of each problem is not important in this first step. Focus on generating a high volume of problem statements.
 
 1. **Next, cluster related problems into broader themes, and give each theme a relatively short and pithy name.** Typically, 10 to 15 problem clusters emerge from 50 to 150 problem statements.
@@ -104,7 +104,7 @@ The strategy sprint is the heart of the strategy process. This is where strategy
          3. **Clarity of levers:** Understand if the team has a rough sense of the levers that could be deployed to improve the situation.
          4. **Uniqueness of levers:** Assess if the levers can have a unique and differentiated experience as a result of being built by the team/company. This usually relates to unique competencies or pre-existing advantages the team/company might have (e.g. brand advantage, network advantage, skill advantage, technical advantage, process advantage—some secret sauce that has helped the company differentiate in the past that can also be applicable to these levers).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7e40c9be-77d0-4a54-842c-f70ea8cca3d8_1236x824.png)
+![Image from Strategy Blocks: An operator’s guide to product strategy](https://substack-post-media.s3.amazonaws.com/public/images/7e40c9be-77d0-4a54-842c-f70ea8cca3d8_1236x824.png)
       4. In situations where hard data isn’t available, qualitative scores based on team debate are a reasonable fallback. Evidence will eventually come with execution.
       5. Once these scores are generated across the 10 to 15 opportunity areas, a simple sum of scores and a sort based on totals helps automatically bubble up the top three opportunity areas. These become the **strategic pillars**.
       6. For each strategic pillar, generate about three “how might we’s” as a way to spark ideation. This is a preparatory step for the next step, the design sprint.
@@ -144,7 +144,7 @@ This kind of problem-focused 2-year strategy is absolutely necessary to drive ac
 
 There needs to be an aspirational and exciting component to a company’s strategy, which is not just focused on solving problems with the current product but maps more closely to the eventual mission and vision of the company. The approach to craft this kind of strategy is called the big “S” strategy. It also takes about five steps, but the process is intentionally a bit more open-ended and greenfield and can take up to six months. Typically a senior design leader at the company heads up this process.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2790e523-3aac-4e4e-b635-52883eb10cb3_1457x1455.jpeg)
+![Image from Strategy Blocks: An operator’s guide to product strategy](https://substack-post-media.s3.amazonaws.com/public/images/2790e523-3aac-4e4e-b635-52883eb10cb3_1457x1455.jpeg)
 
 Let’s dive into detailed guidance for each step.
 
@@ -173,7 +173,7 @@ Let’s dive into detailed guidance for each step.
 
 Once these distinct futures and the associated key learning goals are verbally articulated, the team should generate prototypes to help with discovery and deeper understanding. Think of these prototypes as concept cars. Concept cars are never commercialized, but they spark inspiration, and there are certain components or technologies that make it into mainstream production down the road.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/36339312-2672-4cb7-94fa-2c234813274e_1456x839.jpeg)
+![Image from Strategy Blocks: An operator’s guide to product strategy](https://substack-post-media.s3.amazonaws.com/public/images/36339312-2672-4cb7-94fa-2c234813274e_1456x839.jpeg)
 
 ### Step 4: Convergence
 
@@ -187,7 +187,7 @@ The winning components are then pushed into the active roadmap so that they can 
 
 The product roadmap and plan is built through a combination of small “s” (present-forward) and big “S” (future-backward) work, which can run in parallel. This is akin to building a bridge from both sides of a river.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/262d7eb5-58b3-4612-9959-3ddb3d71ebc6_1457x795.jpeg)
+![Image from Strategy Blocks: An operator’s guide to product strategy](https://substack-post-media.s3.amazonaws.com/public/images/262d7eb5-58b3-4612-9959-3ddb3d71ebc6_1457x795.jpeg)
 
 Now that we’ve established both parts of Strategy Blocks—small “s” and big “S”—let’s wrap with some practical tips for success.
 
@@ -229,7 +229,7 @@ Ultimately, strategy in itself has no intrinsic business value and is only as go
 
 ## Recap
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4cfde755-47be-4e3b-8cfa-3916887fdf3f_1486x1621.jpeg)
+![Image from Strategy Blocks: An operator’s guide to product strategy](https://substack-post-media.s3.amazonaws.com/public/images/4cfde755-47be-4e3b-8cfa-3916887fdf3f_1486x1621.jpeg)
 
 Also refer to the [podcast episode](https://youtu.be/WFLH8Af2f30?si=aJ60o7DGhQOa7J1Y) for additional commentary and support. All the best with your strategy work, and please share what worked and didn’t work through the comments below!
 

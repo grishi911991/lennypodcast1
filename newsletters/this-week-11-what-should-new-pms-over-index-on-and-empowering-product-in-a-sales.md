@@ -4,7 +4,7 @@ subtitle: "With guest contributor Jackie Bavaro - author of Cracking the PM Inte
 date: "2020-01-21"
 type: "newsletter"
 tags: ["career", "leadership", "design", "newsletter", "product-management", "b2b"]
-word_count: 1857
+word_count: 1889
 ---
 
 Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to another edition of my newsletter. Every week I will humbly answer your questions about building product, driving growth, working with other humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll give you practical real-talk advice 🤝
@@ -21,7 +21,7 @@ If you’re finding this valuable, tell your friends!
 
 On to this week’s questions…
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4543d6ab-4579-4d18-ab04-940444a3ad33_6000x4000.jpeg)](https://substackcdn.com/image/fetch/$s_!nZSV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F4543d6ab-4579-4d18-ab04-940444a3ad33_6000x4000.jpeg)
+[![Image from This Week #11: What should new PMs over-index on, and empowering product in a](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4543d6ab-4579-4d18-ab04-940444a3ad33_6000x4000.jpeg)](https://substackcdn.com/image/fetch/$s_!nZSV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F4543d6ab-4579-4d18-ab04-940444a3ad33_6000x4000.jpeg)
 
 ### Q: Early on in my PM career, what should I be over-indexing on? Working with smart people? Tackling a lot of problems? Taking on new responsibilities in other functions (design, marketing, etc.)? Obviously these all matter (or maybe they don't), but which ones matter more?
 
@@ -73,17 +73,17 @@ For more general-purpose networking, I love the article Jules Walter wrote, [Net
 
 I've seen many PMs be successful by focusing on these four areas. Good luck!
 
-**[🎁Sponsored 🎁]** This week’s featured [open role](http://bit.ly/outschool-pm-role) comes from [Outschool](https://outschool.com/). Outschool is a very special company, whose mission is to inspire kids to love learning. They do that by linking learning to kids’ interests (make it fun!) and giving kids the autonomy to pick their own path from thousands of small group classes. Kids aged 3-18 years old can learn anything from game design to photography. I’ve worked with the founders a bit and I can tell you that they are amazing.
+**[🎁Sponsored 🎁]** This week’s featured [open role](https://bit.ly/outschool-pm-role) comes from [Outschool](https://outschool.com/). Outschool is a very special company, whose mission is to inspire kids to love learning. They do that by linking learning to kids’ interests (make it fun!) and giving kids the autonomy to pick their own path from thousands of small group classes. Kids aged 3-18 years old can learn anything from game design to photography. I’ve worked with the founders a bit and I can tell you that they are amazing.
 
-**👉 [Outschool is hiring their first product manager 👈](http://bit.ly/outschool-pm-role)**
+**👉 [Outschool is hiring their first product manager 👈](https://bit.ly/outschool-pm-role)**
 
 I asked Amir, their CEO, to offer a nugget of wisdom from Outschool’s product development process. Here’s what he shared:
 
 > You can use product values to guide product work like cultural values can guide a company. Product values provide high level guidance on how to approach problems and can be a subjective, qualitative measure of success to complement metrics goals. Some of Outschool's product values are: stand for learners, embrace variety, promote relationships and personalize.
 
-If you’d like to learn more about their open role, [click here](http://bit.ly/outschool-pm-role).
+If you’d like to learn more about their open role, [click here](https://bit.ly/outschool-pm-role).
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/98879f46-5f42-44ce-b96d-e7cb9018925f_7360x4912.jpeg)](https://substackcdn.com/image/fetch/$s_!2tEB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F98879f46-5f42-44ce-b96d-e7cb9018925f_7360x4912.jpeg)
+[![Image from This Week #11: What should new PMs over-index on, and empowering product in a](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/98879f46-5f42-44ce-b96d-e7cb9018925f_7360x4912.jpeg)](https://substackcdn.com/image/fetch/$s_!2tEB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F98879f46-5f42-44ce-b96d-e7cb9018925f_7360x4912.jpeg)
 
 ### Q: I'm really interested in getting your thoughts on how to get buy-in from leadership to empower product teams. We have every little engagement between product and sales, there’s an expectation that projects should be fully scoped before starting, and then fully executed as scoped. We also have no design resourcing, with the expectation that PMs do design, or we just copy what our competitors are doing. It feels like working in an old school project management org. Am I comparing my product team to the airbrushed Instagram photos of other product teams?
 

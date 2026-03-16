@@ -1,9 +1,10 @@
 ---
 title: "This Week #4: Motivating engineers to hit deadlines, PM career ladders, and aligning with execs"
+subtitle: "I’ll tackle three reader questions each week (keeping your name and company anonymous) until you quit sending me questions"
 date: "2019-10-08"
 type: "newsletter"
 tags: ["leadership", "design", "newsletter", "career", "analytics", "engineering"]
-word_count: 2445
+word_count: 2459
 ---
 
 Hello and welcome to my humble newsletter, where I answer your questions and offer candid advice about building product, driving growth, working with other humans, and anything else that’s stressing you out at the office. I’ll tackle three reader questions each week (keeping your name and company anonymous) until you quit sending me questions. I definitely won’t have all of the answers, and it’s just my one perspective, but hey, it’s free! 🤝
@@ -14,7 +15,7 @@ If you’re returning from last week, thank you! If you’re new, nice to have y
 
 On to this week’s questions…
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b77fdc5c-b4db-43fb-ba63-dc5d80fe50c1_220x145.gif)](https://substackcdn.com/image/fetch/$s_!scV8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb77fdc5c-b4db-43fb-ba63-dc5d80fe50c1_220x145.gif)
+[![Image from This Week #4: Motivating engineers to hit deadlines, PM career ladders, and](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b77fdc5c-b4db-43fb-ba63-dc5d80fe50c1_220x145.gif)](https://substackcdn.com/image/fetch/$s_!scV8!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb77fdc5c-b4db-43fb-ba63-dc5d80fe50c1_220x145.gif)
 
 ### Q: The biggest question I'm dealing with is how to motivate my eng team to hit deadlines that aren't necessarily connected to anything specific. It feels like they've been dragging their feet and nothing I’ve done has helped.
 

@@ -1,16 +1,17 @@
 ---
 title: "How to run SEO experiments"
+subtitle: "And it makes sense — SEO is one of the few remaining “free” growth channels, and still somewhat mysterious"
 date: "2020-12-15"
 type: "newsletter"
 tags: ["analytics", "design", "b2c", "growth", "go-to-market", "newsletter"]
-word_count: 3676
+word_count: 3711
 ---
 
 > ## **Q: How do I run experiments with SEO?**
 
 Experimentation and SEO have been a hot topic with readers lately, so let’s spend one more week on it. If you look [into how companies grow](https://firstround.com/review/drive-growth-by-picking-the-right-lane-a-customer-acquisition-playbook-for-consumer-startups/), SEO is the primary growth engine for a large percentage of today’s biggest and fastest-growing companies (e.g. Pinterest, Thumbtack, Expedia, Wayfair, Canva, Glassdoor, etc):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/47014f97-f468-4f85-907a-03c0160a3a78_1003x572.png)
+![Image from How to run SEO experiments](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/47014f97-f468-4f85-907a-03c0160a3a78_1003x572.png)
 
 And it makes sense — SEO is one of the few remaining “free” growth channels, and still somewhat mysterious. If you can make it work, it’s a superpower.
 
@@ -34,7 +35,7 @@ Let’s dive in!
 
 *by Brian Ta*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b0f2d437-89d3-44c7-bd04-e6e7d2ea224b_2400x1350.png)
+![Image from How to run SEO experiments](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b0f2d437-89d3-44c7-bd04-e6e7d2ea224b_2400x1350.png)
 
 I get asked about SEO experimentation **a lot.** It’s probably the second-most asked question I get right after “how do I rank number 1 for my company name?” Surprisingly, there aren’t many resources that actually explain how to run experiments with SEO. In this post, I’m going to share how I’ve run SEO experiments at Airbnb, AngelList, and Strava.
 
@@ -80,7 +81,7 @@ You’ll likely want to measure other things experimentally, but unfortunately, 
 - **Search Engine Result Page Clicks**: I assume that you’re also getting this data from Google Search Console. This data is *heavily* sampled, and while it’s useful for directionality, it is not data that you can base the success of an experiment on.
 - **Conversions**: Why? You’re testing SEO changes, not user experience changes. You shouldset this up as a counter metric to make sure you’re not tanking your conversion rate, but this is not a success criteria.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d4472d90-d162-4758-a8a9-8c64f3ec8d8a_930x634.png)
+![Image from How to run SEO experiments](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d4472d90-d162-4758-a8a9-8c64f3ec8d8a_930x634.png)
 
 Your single source of truth is incoming organic traffic. Anything else is unreliable. **If more people are coming into your site through organic traffic, then your experiment was a success.** All of the other metrics mentioned above (except for conversions) lead to increased organic traffic anyway, so why wouldn’t you just focus on organic traffic?
 
@@ -112,13 +113,13 @@ Disclaimer: This is a way to get you pointed in generally the right direction an
 
 #### 5. You can conclude the experiment after it has run for more than two weeks and the results are statistically significant.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/16435111-5378-4c97-9501-fd66d0bf5ff0_1358x758.png)
+![Image from How to run SEO experiments](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/16435111-5378-4c97-9501-fd66d0bf5ff0_1358x758.png)
 
 ### **6. Let’s design and run an SEO experiment!**
 
 For this exercise, let’s pretend that we’re a Growth Product Manager at Figma on the Community team, and we want to grow the organic traffic coming into the [Community pages](https://www.figma.com/community).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d1144248-21ca-4a18-981d-ac8f34cc59eb_1017x727.png)
+![Image from How to run SEO experiments](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d1144248-21ca-4a18-981d-ac8f34cc59eb_1017x727.png)
 
 From looking at their [Community File page](https://www.figma.com/community/file/858143367356468985), I can see that they constructed their title tags with the following structure:
 
@@ -221,7 +222,7 @@ That’s it for this week! Have anything to add? Leave a comment 👇
 **✨ Group Product Managers at Quora**: [Subscriptions](https://grnh.se/7c4200392us) and [Moderation](https://grnh.se/35dbcae12us) **(**sponsored**) ✨**
 
 1. **Product**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4124465003), [Descript](https://jobs.lever.co/descript-2/08f9b563-c3e6-49a4-be07-82fafc1868af), [KUDO](https://angel.co/company/kudo-meeting/jobs/913705-product-manager), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Prenda](https://apply.workable.com/prenda/j/63270A44BB/)
-2. **Growth**: [BasisOne](https://www.basisone.com/careers/growth-strategy-lead), [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Levels](http://levels.link/growth), [Prenda](https://apply.workable.com/prenda/j/AC98C5FDFB/)
+2. **Growth**: [BasisOne](https://www.basisone.com/careers/growth-strategy-lead), [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Levels](https://levels.link/growth), [Prenda](https://apply.workable.com/prenda/j/AC98C5FDFB/)
 3. **Design**: [Ashby](https://jobs.ashbyhq.com/ashby/145ff46b-1441-4773-bcd3-c8c90baa598a), [Cascade](https://www.cascade.io/jobs/analytical-product-designer), [Office Hours](https://docs.google.com/document/d/1_aHEl08ahc6NjOhwmi9GQlNv8CvlOwf8hL-FyCrmAes/edit), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444), [Watershed](https://www.notion.so/Designer-Watershed-7cb7bf8bd750432399d36e83e4e32391)
 4. **Engineering manager**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003)
 5. **Frontend engineer**: [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Practice](https://www.notion.so/Front-end-Developer-929e1933b9b4432a851043adbb7bff04)

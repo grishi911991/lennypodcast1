@@ -4,7 +4,7 @@ subtitle: "Five courses for senior PMs, and five for up-and-coming PMs"
 date: "2022-12-20"
 type: "newsletter"
 tags: ["product-management", "design", "growth", "career", "leadership", "analytics"]
-word_count: 1141
+word_count: 1147
 ---
 
 > ## Q: What are the best PM courses out there?
@@ -63,7 +63,7 @@ Has any other course transformed how you build product? Are you working on a cou
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from My favorite PM courses](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

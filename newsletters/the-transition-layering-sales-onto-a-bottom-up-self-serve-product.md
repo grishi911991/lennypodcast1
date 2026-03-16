@@ -4,7 +4,7 @@ subtitle: "By Pete Kazanjy"
 date: "2020-11-24"
 type: "newsletter"
 tags: ["b2b", "growth", "strategy", "design", "leadership", "startups"]
-word_count: 6607
+word_count: 6717
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a ✨ **once-a-month-free-edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing them out at the office.*
@@ -21,7 +21,7 @@ One of the most surprising takeaways from [my research into early B2B growth](ht
 
 Since I don’t have a lot of depth in sales myself, I went straight to my go-to person for all things sales: [Pete Kazanjy](https://twitter.com/Kazanjy). If you don’t know of Pete, he wrote [THE book on startup sales](https://www.foundingsales.com/), which he recently released as a physical book. This tweet was not an exaggeration:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7c5ce225-1f4f-47eb-afe6-1da59ed276f5_1190x756.png)
+![Image from The Transition: Layering sales onto a bottom-up self-serve product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7c5ce225-1f4f-47eb-afe6-1da59ed276f5_1190x756.png)
 
 Pete generously agreed to write a guest post, and unsurprisingly, **below you’ll find the most in-depth and tactical guide for adding sales into your org.** Including**:**
 
@@ -39,7 +39,7 @@ Let’s dive in!
 
 *By Pete Kazanjy*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/91b85976-c55f-4f8a-9d16-2b3807f40e6a_2150x1171.png)
+![Image from The Transition: Layering sales onto a bottom-up self-serve product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/91b85976-c55f-4f8a-9d16-2b3807f40e6a_2150x1171.png)
 
 “Bottom-up” (or “product-led”) B2B growth is a hot topic in early-stage circles these days, and it makes sense why. A self-serve (“easy-in”) entry motion, that’s later combined with a strong direct sales motion, can make for explosive revenue growth as shown by IPO’d exemplars Zoom, Slack, Datadog, and private market dynamos like Airtable, Figma, and others. The combination of bottom-up self-serve plus direct sales can simultaneously lower CACs and power larger contract values (with expansion into enterprise contracts). This would never be possible in a pure self-serve model.
 
@@ -61,13 +61,13 @@ Note, “complexity” is audience contingent. Tableau is not an easy product to
 
 If your offering is truly new and differentiated, self-serve can be fantastic. When [Yesware](https://www.yesware.com/) and [Mixmax](https://www.mixmax.com/) first launched, most organizations didn’t have any sort of sales engagement email offerings for their salespeople. The notion of sending someone a link to a public calendar with which to book time was crazy talk when [Calendly](https://calendly.com/) first launched. Software that proactively monitors your revenue stack’s automations and linkages for errors has never existed, which is why [Sonar](https://seesonar.com/) can be self-serviced by sales and marketing operations staff. Personal business cloud app search has never existed before, and thus there’s no reason for a given user in an organization to not download and give [Command E](https://getcommande.com/) a try.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8bdaeb77-d849-4833-aeb9-3add8098b57c_1017x574.png)
+![Image from The Transition: Layering sales onto a bottom-up self-serve product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8bdaeb77-d849-4833-aeb9-3add8098b57c_1017x574.png)
 
 #### **3. Can this co-exist with a (less good) incumbent in a given company’s stack?**
 
 Conversely, if your offering can coexist alongside inferior incumbents, self-serve can also work. Most organizations where Slack was adopted early-on already had Gmail and thus GChat. Organizations that start using [Guru](https://www.getguru.com/) may have antiquated knowledge bases in Sharepoint or in Confluence wikis. This is where my company, [Atrium](https://www.atriumhq.com/) lives. Customers will frequently have legacy analytics infrastructure, like Tableau or Looker, in place, but its complexity underserves the needs of the sales organization, leaving open an opportunity for Atrium to enable data-driven management for sales managers and sales operations staff in a way they’re currently not doing. Tableau and Looker still end up existing in the organization, but for more advanced analytics run by a data or analytics team.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a4948801-3ec0-4078-9e3e-ef583adfe8d8_1017x575.png)
+![Image from The Transition: Layering sales onto a bottom-up self-serve product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a4948801-3ec0-4078-9e3e-ef583adfe8d8_1017x575.png)
 
 By contrast, an “end to end” offering like a Human Resource Information System (e.g. Workday) or email sending platforms (e.g. Iterable) are not something you have “two of” in an organization. As such, even though [Sapling](https://www.saplinghr.com/) makes delightful modern HRIS software, they don’t have a self-serve offering. [Iterable](https://iterable.com/) makes great, modern customer engagement software, but it’s highly unlikely an organization would run a legacy system like [Responsys](https://www.oracle.com/cx/marketing/campaign-management/) and Iterable side by side. Self-serve would likely not work for them.
 
@@ -75,7 +75,7 @@ By contrast, an “end to end” offering like a Human Resource Information Syst
 
 If none of the above apply, you can still target smaller orgs that have not yet adopted a legacy provider with a self-service offering. [Stripe](https://stripe.com/) is a great example here. Payments providers already existed when Stripe first came on the scene, so it was less likely for a mature e-commerce provider with an existing payments provider to switch to a new upstart. But because legacy providers were clunky with poorly documented APIs, Stripe was the obvious choice for new internet businesses who didn’t yet have a payments provider.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/57067d98-1583-4066-9827-5d27fffba73e_1012x569.png)
+![Image from The Transition: Layering sales onto a bottom-up self-serve product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/57067d98-1583-4066-9827-5d27fffba73e_1012x569.png)
 
 [RevOps](https://www.revops.io/) makes fantastic quoting software for sales organizations that can be self-setup, but there’s no way anyone who already has Salesforce CPQ or Apttus is going to switch over to them. But for a 10 person sales organization that wants to systemize the creation of quotes and sending proposals, the idea of solving that problem in less than 5 minutes (rather than 3 months, like a standard Salesforce CPQ deployment) is really attractive. Which is why self-serve works for RevOps, specifically targeting this down-market segment.
 
@@ -112,7 +112,7 @@ All that said, you have to make sure the economics pencil out. Humans are not ch
 
 For example, let’s say it takes on average two 30-minute meetings per opportunity (both wins and losses), a rep can have 20 of these meetings a week, thus 80 per month, giving you a 40 opportunity “budget” per rep per month. Let’s say this capacity costs us, say, $10k in salary expense and commission for a junior AE - meaning a cost of $250 per opportunity managed. If we get $5k out of each successfully won opportunity, and win 25% of those engaged - well, that’s 10 wins out of 40 monthly attempts, for $50k of revenue, on a sales rep cost of $10k. Not bad! We should test this out! You can use [this rudimentary SaaS Sales Staffing Model](https://docs.google.com/spreadsheets/d/16NBOjE9Hpm4uexjslpYVDmidp3fIpDwmR3zRKieFgKM/edit#gid=0) to play around with what this could look like for your offering.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/36b41e6c-cc5f-4579-bf8f-6c38c68edb4f_1600x982.png)
+![Image from The Transition: Layering sales onto a bottom-up self-serve product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/36b41e6c-cc5f-4579-bf8f-6c38c68edb4f_1600x982.png)
 
 You have to at least have a credible hypothesis that this could commercially work for your offering before engaging wholeheartedly in the effort (or, testing it, meaningfully.). By contrast, if you do the above math and it feels more like you’d be getting $20k of bookings out of a $10k of rep costs...sales assistance may not be in the cards for you. Unless you can raise your prices, lower the costs of your reps, raise your win rates, or substantially increase the number of opportunities a given rep can handle in a time period.
 
@@ -124,7 +124,7 @@ Assuming that you’ve decided you meet the criteria above, and believe you will
 
 The good news is there are pretty helpful signals to indicate that now is a good time to start. **First, make sure that you have a “Contact Us” or “Contact Sales” call to action on your home page** in a place that wouldn't distract the user from self-sign up, but at least discoverable enough such that if someone was looking for it, they could easily find it.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1bac4f87-cf88-4a47-818d-c3e44e39a5a0_1600x772.png)
+![Image from The Transition: Layering sales onto a bottom-up self-serve product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1bac4f87-cf88-4a47-818d-c3e44e39a5a0_1600x772.png)
 
 This is how you’ll start to see if you get inbound requests asking for help with “commercial conversion.” Like “Hey, finance would like us to put this on an invoicing relationship” or “What’s your SOC 2 situation?” or “We have a couple of different teams that we need to consolidate into one billing relationship.” As you start seeing more of these come in, maybe one or two a week, now’s probably the time to dedicate someone to handling those – a salesperson!
 
@@ -136,7 +136,7 @@ The second case for involving sales – raising conversion rates for accounts th
 
 The good news is that you may already be getting low-tech indications that there could be a place for sales via the “Contact Us” information above. If Lockheed, Boeing, and General Motors all have registered a Contact Us request...well, that’s probably a good bet that Airbus, Ford, and Tesla have started a signup flow and abandoned. If this is the case, it’s probably time for us to get more proactive about knowing when a highly qualified lead comes through signup. I talk about this in the [Early Inbound Marketing](https://www.foundingsales.com/6-inbound-marketing) chapter of Founding Sales. There are a few ways to approach this. One way is to **add some fields to your initial signup form that helps characterize the potential value of an account**. For example, Snowflake asks for a user’s Title and Company name on signup, which can be used to make a judgment about the potential value of the user signing up (“Software Engineer” vs. “Director of Data Infrastructure'').
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a178d558-a5ff-4535-b18a-a64453252531_1068x790.png)
+![Image from The Transition: Layering sales onto a bottom-up self-serve product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a178d558-a5ff-4535-b18a-a64453252531_1068x790.png)
 
 Datadog, on the other hand, doesn’t ask for the user’s title, but does ask for a Company name, and also ask for a Phone number - even though it’s not required (some people want you to call them! I promise!).
 
@@ -169,7 +169,7 @@ The key insights needed for the “conversion assist” sales motion are a bit m
 
 As an example when I was researching this piece, I was rather surprised that New Relic’s signup page doesn’t provide them with additional information as to “how valuable” the person signing up might be. Whereas Snowflake’s (as shown above) certainly does in the form of the “title” field.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ef9fca4c-a053-4aef-a836-5bf9c4b8ef70_1030x660.png)
+![Image from The Transition: Layering sales onto a bottom-up self-serve product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ef9fca4c-a053-4aef-a836-5bf9c4b8ef70_1030x660.png)
 
 Enrichment providers can help here too, by passing back a current title for a given email address if you get a hit. Usually, it’s better to just ask for it, even if you’re afraid it’ll reduce signup conversion.
 
@@ -181,7 +181,7 @@ At Atrium we use software called [Census](https://getcensus.com/) to help us pip
 
 **As an example of where you can eventually end up, this is what a Salesforce contact object page looks like at Atrium**, as a result of about a year of tuning and additions as we got more sophisticated on user activation instrumentation. But even just starting with the last login and total pageviews or actions on a given time interval can be a great start.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7514265c-44aa-48bc-abe8-a7cfd1f646de_835x1047.png)
+![Image from The Transition: Layering sales onto a bottom-up self-serve product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7514265c-44aa-48bc-abe8-a7cfd1f646de_835x1047.png)
 
 The same approach applies to alerting. You can push alerts into an email listserve or Slack channel based on certain desirability criteria (“Badass account signed up and didn’t activate!” vs. “Badass account reached awesome activation threshold!” vs. “Account reached critical mass of multiple activated users!”). At Atrium we have email alerting on initial user signup that fires an email to a list-serve and a lead to Salesforce, both of which feature user name, email address, company name, title, size of account (after user sign in with Salesforce we can interrogate the size of their Salesforce user table, which correlates to magnitude of the account), and how far through initial activation they got.
 
@@ -226,7 +226,7 @@ Once you have started and are on your way, you’ll eventually want to hand sale
 ## **🔥 Job opportunities**
 
 1. **Product**: [Aavia](https://aavia.io/pages/aavia-head-of-product-career), [ClassDojo](https://boards.greenhouse.io/classdojo/jobs/2075731), [Descript](https://jobs.lever.co/descript-2/08f9b563-c3e6-49a4-be07-82fafc1868af), [KUDO](https://angel.co/company/kudo-meeting/jobs/913705-product-manager), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Papa](https://www.linkedin.com/jobs/view/2220709965/), [Roofr](https://jobs.lever.co/Roofr/43f39100-5686-45ff-9cef-b04849e24f13), [Prenda](https://apply.workable.com/prenda/j/63270A44BB/)
-2. **Growth**: [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](http://levels.link/growth), [Prenda](https://apply.workable.com/prenda/j/AC98C5FDFB/)
+2. **Growth**: [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](https://levels.link/growth), [Prenda](https://apply.workable.com/prenda/j/AC98C5FDFB/)
 3. **Design**: [Ashby](https://jobs.ashbyhq.com/ashby/145ff46b-1441-4773-bcd3-c8c90baa598a), [Cascade](https://www.cascade.io/jobs/analytical-product-designer), [Office Hours](https://docs.google.com/document/d/1_aHEl08ahc6NjOhwmi9GQlNv8CvlOwf8hL-FyCrmAes/edit), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444), [Watershed](https://www.notion.so/Designer-Watershed-7cb7bf8bd750432399d36e83e4e32391)
 4. **Engineering manager**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003)
 5. **Frontend engineer**: [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Practice](https://www.notion.so/Front-end-Developer-929e1933b9b4432a851043adbb7bff04)

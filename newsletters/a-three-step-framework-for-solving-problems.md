@@ -1,24 +1,25 @@
 ---
 title: "A Three-Step Framework For Solving Problems 👌"
+subtitle: "We work long and hard to design an amazing experience for travelers to discover fun local things to do with other travelers"
 date: "2019-06-14"
 type: "newsletter"
 tags: ["leadership", "strategy", "design", "organization", "go-to-market", "newsletter"]
-word_count: 2902
+word_count: 2974
 ---
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ec85cabc-5222-4a71-9e48-159f1981c07e_1600x800.png)](https://substackcdn.com/image/fetch/$s_!z_HZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fec85cabc-5222-4a71-9e48-159f1981c07e_1600x800.png)
+[![Image from A Three-Step Framework For Solving Problems 👌](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ec85cabc-5222-4a71-9e48-159f1981c07e_1600x800.png)](https://substackcdn.com/image/fetch/$s_!z_HZ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fec85cabc-5222-4a71-9e48-159f1981c07e_1600x800.png)
 
 It’s 2012 and our team has just joined Airbnb. We’re tasked with building out a “social travel” experience for Airbnb travelers. The thinking is that travelers on Airbnb are siloed across the city, and if we make it easier for guests to meet up and do things together, Airbnb trips would be significantly more meaningful. We work long and hard to design an amazing experience for travelers to discover fun local things to do with other travelers.
 
 Fast forward to 6 months later when we launch the V1 in San Francisco. The product is beautiful and the experiences smooth. Adoption however…not so much 📉. A small percentage of travelers give it a shot, and it generally goes OK, however it’s far from the reaction we were looking for. We iterate a bit, make some incremental improvements, but a few months later we end it and move on.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/999571b9-9839-4cd5-9c65-892caa844a3e_1280x853.png)](https://substackcdn.com/image/fetch/$s_!XzE0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F999571b9-9839-4cd5-9c65-892caa844a3e_1280x853.png)
+[![Image from A Three-Step Framework For Solving Problems 👌](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/999571b9-9839-4cd5-9c65-892caa844a3e_1280x853.png)](https://substackcdn.com/image/fetch/$s_!XzE0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F999571b9-9839-4cd5-9c65-892caa844a3e_1280x853.png)
 
-An early design of the product we launched, giving Airbnb travelers an easy way to find fun things to do with other travelers — designs courtesy of [Shaun Modi](http://shaunmodi.com/meetups)
+An early design of the product we launched, giving Airbnb travelers an easy way to find fun things to do with other travelers — designs courtesy of [Shaun Modi](https://shaunmodi.com/meetups)
 
 I personally took many learnings away from that experience, but most of all it instilled in me the importance of getting the problem statement right. Though many factors contribute to a project’s failure, **nothing is more certain to cause a project to fail than a misunderstanding of the problem you are solving**.In the example above, we recognized too late that the real problem we should have been solving was not “travelers want to hang out with other travelers”, but instead, “travelers want to find high quality non-touristy things to do.” Hanging out with other travelers is one solution to this, not the actual problem. Luckily another team recognized this and ended up launching a much better solution, [Airbnb Experiences](https://www.airbnb.com/s/experiences), a few years later.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5684d902-5fc3-4540-9df8-a46fff2d3277_179x166.png)](https://substackcdn.com/image/fetch/$s_!ijA4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5684d902-5fc3-4540-9df8-a46fff2d3277_179x166.png)
+[![Image from A Three-Step Framework For Solving Problems 👌](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5684d902-5fc3-4540-9df8-a46fff2d3277_179x166.png)](https://substackcdn.com/image/fetch/$s_!ijA4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5684d902-5fc3-4540-9df8-a46fff2d3277_179x166.png)
 
 As I noted in [my last post](https://medium.com/@lennysan/what-seven-years-at-airbnb-taught-me-about-building-a-company-e1d035d49c56), I firmly believe that nailing the problem statement is the single most important step in solving any problem. It’s deceptively easy to get wrong, and when done well it’s a superpower of the best leaders.Luckily all it takes is three simple steps:
 
@@ -32,9 +33,9 @@ As I noted in [my last post](https://medium.com/@lennysan/what-seven-years-at-a
 
 This framework is most effective when you have a project in mind, either a new product or a new feature. Before you dive into design or engineering, go through the following steps to set your project up for success.
 
-If your team doesn’t have a clear vision (i.e. where you’re going) or overall strategy (i.e. how you’ll get there), pause here and figure these things out first; [this](http://boz.com/articles/strategy-tactics.html), [this](https://www.salesforce.com/blog/2013/04/how-to-create-alignment-within-your-company.html), and [this](https://www.amazon.com/Good-Strategy-Bad-Difference-Matters-ebook/dp/B004J4WKEC/ref=sr_1_1?crid=3SUB4MWG7602M&keywords=good+strategy+bad+strategy&qid=1554495219&s=gateway&sprefix=good+strategy+bad%2Caps%2C204&sr=8-1) will help.
+If your team doesn’t have a clear vision (i.e. where you’re going) or overall strategy (i.e. how you’ll get there), pause here and figure these things out first; [this](https://boz.com/articles/strategy-tactics.html), [this](https://www.salesforce.com/blog/2013/04/how-to-create-alignment-within-your-company.html), and [this](https://www.amazon.com/Good-Strategy-Bad-Difference-Matters-ebook/dp/B004J4WKEC/ref=sr_1_1?crid=3SUB4MWG7602M&keywords=good+strategy+bad+strategy&qid=1554495219&s=gateway&sprefix=good+strategy+bad%2Caps%2C204&sr=8-1) will help.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/142f4c29-c178-438e-b699-f8102c43f3bf_358x300.png)](https://substackcdn.com/image/fetch/$s_!a8Xu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F142f4c29-c178-438e-b699-f8102c43f3bf_358x300.png)
+[![Image from A Three-Step Framework For Solving Problems 👌](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/142f4c29-c178-438e-b699-f8102c43f3bf_358x300.png)](https://substackcdn.com/image/fetch/$s_!a8Xu!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F142f4c29-c178-438e-b699-f8102c43f3bf_358x300.png)
 
 # Step 1: Crystallize the problem you are solving
 
@@ -49,7 +50,7 @@ Start by answering these questions about your project:
 
 You can also use this handy [1-Pager template](https://docs.google.com/document/d/1541V32QgSwyCFWxtiMIThn-6n-2s7fVWztEWVa970uo/edit) ([copy it here](https://docs.google.com/document/d/1541V32QgSwyCFWxtiMIThn-6n-2s7fVWztEWVa970uo/copy)). I find it most effective if a single person takes the first pass (usually the PM, but doesn’t have to be). Below is a bit more detail on question.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f40339af-0497-4c78-8355-90215b6bbfd8_182x200.png)](https://substackcdn.com/image/fetch/$s_!FvYp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff40339af-0497-4c78-8355-90215b6bbfd8_182x200.png)
+[![Image from A Three-Step Framework For Solving Problems 👌](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f40339af-0497-4c78-8355-90215b6bbfd8_182x200.png)](https://substackcdn.com/image/fetch/$s_!FvYp!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ff40339af-0497-4c78-8355-90215b6bbfd8_182x200.png)
 
 #### **Description: What is it?**
 
@@ -73,7 +74,7 @@ Examples of good problem statements:
 
 Examples of bad problem statements:
 
-- User growth is slowing. [Issue: Too broad for this process, see advice on approaching big picture strategy [here](http://boz.com/articles/strategy-tactics.html) and [here](https://www.amazon.com/Good-Strategy-Bad-Difference-Matters-ebook/dp/B004J4WKEC/ref=sr_1_1?crid=3SUB4MWG7602M&keywords=good+strategy+bad+strategy&qid=1554495219&s=gateway&sprefix=good+strategy+bad%2Caps%2C204&sr=8-1). Also not user-centric.]
+- User growth is slowing. [Issue: Too broad for this process, see advice on approaching big picture strategy [here](https://boz.com/articles/strategy-tactics.html) and [here](https://www.amazon.com/Good-Strategy-Bad-Difference-Matters-ebook/dp/B004J4WKEC/ref=sr_1_1?crid=3SUB4MWG7602M&keywords=good+strategy+bad+strategy&qid=1554495219&s=gateway&sprefix=good+strategy+bad%2Caps%2C204&sr=8-1). Also not user-centric.]
 - Build a loyalty program. [Issue: Assumes a solution. What’s the problem this is solving?]
 - Users are bouncing from the signup flow. [Issue: Not focused enough, and missing a hypothesis of the why. Go one level deeper.]
 
@@ -117,11 +118,11 @@ This is where you take a shot at describing the solution to the problem.Dependin
 
 Have you ever seen those Chipotle billboards along the highway (pictured below)? Years ago my co-worker [Peter](https://twitter.com/PeterKirwan) pointed out the trick behind these ads — each of us is picturing our most ideal and delicious ideal burrito inside of that silver burrito. We all see what we want to see.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fa02a4b4-62fd-4230-969a-df4d59fe785a_1280x960.jpeg)](https://substackcdn.com/image/fetch/$s_!M3TL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa02a4b4-62fd-4230-969a-df4d59fe785a_1280x960.jpeg)
+[![Image from A Three-Step Framework For Solving Problems 👌](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fa02a4b4-62fd-4230-969a-df4d59fe785a_1280x960.jpeg)](https://substackcdn.com/image/fetch/$s_!M3TL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Ffa02a4b4-62fd-4230-969a-df4d59fe785a_1280x960.jpeg)
 
 **Problem statements are like silver burritos.**Everyone on your team has a unique version of the problem in their heads. Sometimes they are nearly identical. Sometimes they are very different. The larger and more complex the project, them more likely they are different. Your job is to eradicate this misalignment early and often. Open up the wrapper and make sure everyone agrees on the burrito inside. Luckily we have a great document from Step 1 that will make your job 10x easier.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/20564a84-e510-47d9-8db1-6ee7b5b2a810_274x200.png)](https://substackcdn.com/image/fetch/$s_!jxPB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F20564a84-e510-47d9-8db1-6ee7b5b2a810_274x200.png)
+[![Image from A Three-Step Framework For Solving Problems 👌](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/20564a84-e510-47d9-8db1-6ee7b5b2a810_274x200.png)](https://substackcdn.com/image/fetch/$s_!jxPB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F20564a84-e510-47d9-8db1-6ee7b5b2a810_274x200.png)
 
 I usually approach this step like so:
 
@@ -135,11 +136,11 @@ I usually approach this step like so:
 
 The classic Seinfeld clip below, where Jerry and Elaine attempt to get a car they previously reserved, is a great metaphor for a classic trap in product development.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e69548b1-b8b0-4678-bcd4-2847c2b3ea7a_478x350.gif)](https://substackcdn.com/image/fetch/$s_!B-YK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fe69548b1-b8b0-4678-bcd4-2847c2b3ea7a_478x350.gif)
+[![Image from A Three-Step Framework For Solving Problems 👌](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e69548b1-b8b0-4678-bcd4-2847c2b3ea7a_478x350.gif)](https://substackcdn.com/image/fetch/$s_!B-YK!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fe69548b1-b8b0-4678-bcd4-2847c2b3ea7a_478x350.gif)
 
 **We often start with great intentions and alignment, but when it counts most — when the work is actually being done — we often don’t hold on to the problem we set out to solve.** And that’s the most important part of the problem.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afb3ac94-1466-4d09-9d49-f1a37f0c8d07_320x200.png)](https://substackcdn.com/image/fetch/$s_!IVt7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fafb3ac94-1466-4d09-9d49-f1a37f0c8d07_320x200.png)
+[![Image from A Three-Step Framework For Solving Problems 👌](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/afb3ac94-1466-4d09-9d49-f1a37f0c8d07_320x200.png)](https://substackcdn.com/image/fetch/$s_!IVt7!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fafb3ac94-1466-4d09-9d49-f1a37f0c8d07_320x200.png)
 
 A number of years ago I remember working on a project where we were building a dashboard for Airbnb hosts. The initial problem we defined and aligned around was reducing host response time —shrinking the average time it took a host to respond to a guest’s message. Our hypothesis was that hosts would respond more quickly if their unread messages were more prominent, and were also reminded that reply time impacts their search ranking. In the end we were right, but throughout the project, as the scope and complexity grew (pro tip: dashboards are a classic “silver burrito” problem), I found myself having to repeatedly remind the team what problem we set out to solve.Nothing helps reduce scope creep more than coming back to the problem statement and the success metrics.**You can solve many problems in many ways, but you can also build a beautiful product that solves no problems.**
 

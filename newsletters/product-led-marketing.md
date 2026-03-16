@@ -4,7 +4,7 @@ subtitle: "How to get traffic and users for your product at a near-$0 CAC"
 date: "2023-03-28"
 type: "newsletter"
 tags: ["design", "growth", "strategy", "b2b", "newsletter", "engineering"]
-word_count: 3434
+word_count: 3482
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
@@ -21,7 +21,7 @@ word_count: 3434
 
 *For much more from Kyle, make sure to subscribe to his newsletter, [Growth Unhinged](https://kylepoyar.substack.com/), and follow him on [LinkedIn](https://www.linkedin.com/in/kyle-poyar/).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d89355d6-b033-4fa0-bb08-d8816fd1593d_8000x4000.png)
+![Image from Product-led marketing](https://substack-post-media.s3.amazonaws.com/public/images/d89355d6-b033-4fa0-bb08-d8816fd1593d_8000x4000.png)
 
 I won’t sugarcoat it: making the math work with product-led growth is hard. It requires attracting a vast pool of potential users who are interested in your product, all while spending very little to attract that audience (i.e. near $0 customer acquisition cost, or CAC). As a rule of thumb, you’re looking at spending less than $1 per unique visitor, compared against benchmark costs of [$1 to $5 per](https://www.businessofapps.com/ads/cpc/research/cpc-rates/) for traditional B2B products.
 
@@ -43,7 +43,7 @@ Attracting users for PLG products calls for a new playbook, which I refer to as 
 
 Each PLG product has its own growth engine and its own spin on product-led marketing. But there are striking similarities in how this looks across the top PLG products. Standout PLG products like Airtable, Miro, Snyk, Webflow, and Zapier disproportionately attract users through two channels: **organic search and SEO** (40% of new users), and **product virality** (16% of new users). Start here before spreading your resources across channels like paid advertising, channel partnerships, cloud marketplaces (e.g. listing on the Shopify App Store or AWS Marketplace), and outbound business development.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f5b102b8-9df7-483c-870e-cc30ee07ad7b_1600x682.png)
+![Image from Product-led marketing](https://substack-post-media.s3.amazonaws.com/public/images/f5b102b8-9df7-483c-870e-cc30ee07ad7b_1600x682.png)
 
 ## **Examples of product-led marketing**
 
@@ -59,7 +59,7 @@ Usually we build a product and then market it. What if you flipped the script an
 
 Snyk’s [Open Source Vulnerability Database](https://security.snyk.io/) makes for a great example.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c001d024-ad23-464c-b53f-1ebdc4eb7b72_1600x754.png)
+![Image from Product-led marketing](https://substack-post-media.s3.amazonaws.com/public/images/c001d024-ad23-464c-b53f-1ebdc4eb7b72_1600x754.png)
 
 It’s a comprehensive database of open source vulnerabilities across apps and operating systems. Underlying this product is a rich set of content that gets exposed to organic search and can be easily discovered in the developer’s workflow. Snyk’s tool gets regularly updated as new vulnerabilities are found, giving users a reason to come back, and incorporates user-generated content by asking visitors to disclose a new vulnerability.
 
@@ -75,11 +75,11 @@ Many PLG products can be used in a variety of ways to accomplish different jobs-
 
 Consider the case of Airtable, which lets teams create low-code and no-code apps. As a marketing leader, I might not realize I need a low-code app builder. But I do know that I need a better content calendar or perhaps a better way to track my marketing campaigns. Airtable has compiled more than 200 [pre-built templates](https://www.airtable.com/templates) around these popular jobs-to-be-done, each of which has its own SEO-optimized landing page for maximum discoverability as well as a no-brainer call to action (it’s simply “use template”).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9f22715c-48fc-4ce0-b4be-c62150a8f670_1600x864.png)
+![Image from Product-led marketing](https://substack-post-media.s3.amazonaws.com/public/images/9f22715c-48fc-4ce0-b4be-c62150a8f670_1600x864.png)
 
 What’s better is that templates don’t just attract new users; they help users get activated quickly and make them feel like your product was purposely built for them. Templates can also be a way to kickstart a community strategy where you source templates from your power users (for example, Miro’s [Miroverse](https://miro.com/miroverse/)) or even let users monetize the templates they’ve created, as [Notion does](https://www.notion.so/templates).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f462673d-93ee-4f61-8687-2a1fc0969ec7_1254x1079.png)
+![Image from Product-led marketing](https://substack-post-media.s3.amazonaws.com/public/images/f462673d-93ee-4f61-8687-2a1fc0969ec7_1254x1079.png)
 
 *Related examples: Notion’s [Template Gallery](https://www.notion.so/templates/), Miro’s [Templates Library](https://miro.com/templates/), SafetyCulture’s [Safety Checklist Templates](https://safetyculture.com/checklists/), SurveyMonkey’s [Survey Templates](https://www.surveymonkey.com/mp/survey-templates/)*
 
@@ -89,7 +89,7 @@ You can take this concept of templates even further with *programmatic* landing 
 
 Another example I’m digging is Similarweb, the website traffic software provider. Similarweb attracts nearly [10 million website visitors](https://kylepoyar.substack.com/p/your-guide-to-plg-enterprise) each month, according to the company’s own traffic analysis tool, and programmatic landing pages are an important part of their strategy.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/70dc0162-0de9-49a2-a847-8415989fb5cc_1600x727.png)
+![Image from Product-led marketing](https://substack-post-media.s3.amazonaws.com/public/images/70dc0162-0de9-49a2-a847-8415989fb5cc_1600x727.png)
 
 They have free, ungated, and SEO-friendly landing pages built out for nearly every website, which include background on the company, the traffic ranking relative to other websites, and useful insights into what that traffic looks like. That allows Similarweb to get found for hyper-specific searches like “Google traffic ranking” or, in my case, “[openviewpartners.com website traffic](https://www.similarweb.com/website/openviewpartners.com/#overview).”
 
@@ -103,11 +103,11 @@ Most tech companies have put significant energy into documentation to let users 
 
 My first advice is to put what you already have to work. Cypress, an open source web testing company in OpenView’s portfolio, [makes for a great example here](https://docs.cypress.io/guides/overview/why-cypress/), with well-organized help material that is regularly updated, includes compelling interactive content, and nudges visitors to start using Cypress for themselves.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5d4c0e6f-1588-45bb-bafa-aba08b2b8717_1600x785.png)
+![Image from Product-led marketing](https://substack-post-media.s3.amazonaws.com/public/images/5d4c0e6f-1588-45bb-bafa-aba08b2b8717_1600x785.png)
 
 From there, go on offense with curated hubs around key product pillars, particularly ones with substantial search volume. Hotjar, the website analytics company, does this to great effect with hubs around features like [heatmaps](https://www.hotjar.com/heatmaps/) and session recordings. In fact, the company has the number one result on organic search for “heatmaps,” “heatmap tool,” and “heatmaps guide.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/632b5694-96f3-4811-bcd7-c9e50ab026a1_1600x825.png)
+![Image from Product-led marketing](https://substack-post-media.s3.amazonaws.com/public/images/632b5694-96f3-4811-bcd7-c9e50ab026a1_1600x825.png)
 
 They’ve done that by addressing the high-level intent of the visitor (“What is a heatmap?”), challenging the visitor’s question and raising the stakes, and then addressing a broad range of related questions. Hotjar’s product hubs break down detailed and complex topics into bite-size, digestible chunks.
 
@@ -129,13 +129,13 @@ Calendly, the appointment scheduling software (disclosure: an OpenView portfolio
 
 One clear example is around creating a new event type. Calendly asks users which type of meeting they’re organizing: a one-on-one (the classic Calendly use case), group meeting, collective meeting, or round-robin? If the user is a sales rep looking to bring a CSM or BDR into a customer call, for example, it’s a no-brainer to create a group meeting and then plug your colleagues’ availability directly into your Calendly account. (You should listen to [Lenny’s conversation with CPO Annie Pearl](https://www.lennyspodcast.com/behind-the-scenes-of-calendlys-rapid-growth-annie-pearl-cpo/) to learn more about Calendly’s growth strategy.)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/456cafad-4faf-44c6-b8a8-7b029321356c_527x313.png)
+![Image from Product-led marketing](https://substack-post-media.s3.amazonaws.com/public/images/456cafad-4faf-44c6-b8a8-7b029321356c_527x313.png)
 
 #### **ii. Remove friction from being social**
 
 You’re likely putting up barriers that get in the way of users adopting these social features. Loom, the async video software, may be an inherently viral product, but even Loom had friction that slowed its virality. In the early days, Loom had only two types of users: paid creators (who could record Looms) and free viewers (who could not). This model worked well at the time, but it didn’t easily enable new folks to give Loom a try and become creators themselves.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f0b5b6bf-10b8-45f2-85ed-7cadfe18f683_1000x528.png)
+![Image from Product-led marketing](https://substack-post-media.s3.amazonaws.com/public/images/f0b5b6bf-10b8-45f2-85ed-7cadfe18f683_1000x528.png)
 
 To solve for that friction, the company launched its [Creator Lite tier](https://www.loom.com/blog/more-for-teams) in June 2021. Creator Lite users can record up to 25 videos with a five-minute limit before they’re asked to pay, which offers a bridge from viewing to creating to paying. A bonus of the Creator Lite tier: it allowed Loom to introduce a successful user referral program via gamified storage incentives.
 
@@ -151,7 +151,7 @@ B2B companies can also look at adding a watermark to their product, especially f
 
 You could even extend this thinking to [building community](https://kylepoyar.substack.com/p/your-guide-to-plg-and-community), which is essentially virality that happens outside of your product. Community isn’t just another Slack group or forum that nobody asked for; it needs to be designed for and with your users.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cc4dafcc-9577-416b-b3a3-04825026baf3_1600x1033.png)
+![Image from Product-led marketing](https://substack-post-media.s3.amazonaws.com/public/images/cc4dafcc-9577-416b-b3a3-04825026baf3_1600x1033.png)
 
 Webflow, the no-code website builder, is a great case study. While community was a critical pillar in the company’s early growth efforts, it was actually a last-minute addition, [according to co-founder Bryant Chou](https://kylepoyar.substack.com/p/your-guide-to-webflows-4b-plg-engine). The Webflow team spun up a Discourse account only hours before opening up its beta; now that community counts more than 75,000 members. Their insight was that Webflow’s audience would be freelancers who work by themselves and would be hungry for a place to hang out, provide support for each other, and show off how to do cool stuff in Webflow.
 
@@ -188,7 +188,7 @@ Have a fulfilling and productive week 🙏
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f8eb7d1d-965c-4b8a-813d-b233fc74197b_1526x1240.png)
+![Image from Product-led marketing](https://substack-post-media.s3.amazonaws.com/public/images/f8eb7d1d-965c-4b8a-813d-b233fc74197b_1526x1240.png)
 
 If you’re looking for a new gig, join the collective to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

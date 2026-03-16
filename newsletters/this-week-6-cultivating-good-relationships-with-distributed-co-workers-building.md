@@ -4,7 +4,7 @@ subtitle: "With special guest contributor Hiten Shah!"
 date: "2019-10-22"
 type: "newsletter"
 tags: ["design", "growth", "leadership", "newsletter", "product-management", "strategy"]
-word_count: 2333
+word_count: 2344
 ---
 
 Hello and welcome to my humble newsletter, where I attempt to answer your questions and offer candid advice about building product, driving growth, working with other humans, and anything else that’s stressing you out at the office. 🤝
@@ -15,7 +15,7 @@ If you’re returning from last week, thank you! If you’re new, nice to have y
 
 On to this week’s questions…
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/84d8b63e-afb9-4c7e-baae-14c69b8e4227_480x206.gif)](https://substackcdn.com/image/fetch/$s_!B2he!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F84d8b63e-afb9-4c7e-baae-14c69b8e4227_480x206.gif)
+[![Image from This Week #6: Cultivating good relationships with distributed co-workers](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/84d8b63e-afb9-4c7e-baae-14c69b8e4227_480x206.gif)](https://substackcdn.com/image/fetch/$s_!B2he!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F84d8b63e-afb9-4c7e-baae-14c69b8e4227_480x206.gif)
 
 ### Q: In the next year, more and more of the engineers and designers I’ll be interacting with will be remote. What advice do you have for cultivating a good relationship with remote engineers and designers?
 

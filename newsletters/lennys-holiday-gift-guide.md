@@ -4,12 +4,12 @@ subtitle: "50+ gift ideas for your friends, family, and coworkers"
 date: "2021-11-25"
 type: "newsletter"
 tags: ["design", "engineering", "newsletter", "leadership", "b2c", "growth"]
-word_count: 1979
+word_count: 2057
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a ✨ **special edition**✨ of my weekly newsletter. Normally I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. But this issue is a little different…*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/626a513e-ea93-473c-b8ef-1645fc476803_2048x1024.png)
+![Image from Lenny’s holiday gift guide](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/626a513e-ea93-473c-b8ef-1645fc476803_2048x1024.png)
 
 Happy holidays, everyone! For something a little different, I thought it would be fun to put together a gift guide to help you win the holiday season. Below I’ve curated 50+ products that I absolutely love, which would also make great gifts. Enjoy!
 
@@ -17,13 +17,13 @@ Happy holidays, everyone! For something a little different, I thought it would b
 
 **1. [Centered](https://centered.app/):** My main to-do app, and probably my most-used app period. It combines a simple task list with flow-inducing music, distraction reminders, and a community of fellow-concentrators. Use code FLOWWITHLENNY to get 50% off your first year.\*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/95e111a5-f60e-4fae-8955-eaaf5a972dba_2780x1560.png)
+![Image from Lenny’s holiday gift guide](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/95e111a5-f60e-4fae-8955-eaaf5a972dba_2780x1560.png)
 
 **2. [Taika Matcha Latte](https://taika.co/products/matcha-latte/):** My go-to drink when I want to focus. Delicious, effective, and goes great with Centered. It’s made from organic ceremonial-grade matcha, a blend of adaptogens and functional mushrooms, and is designed to keep you feeling awake, aware, and inspired. Use code LENNY to get 20% off (or [use this link](https://taika.co/?discount=LENNY)).
 
 ![taika (@taikacoffee) / Twitter](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d4f120fb-6e37-4e32-86e3-2e4ccd72315e_1376x1154.jpeg)
 
-**3. [Magic Mind](https://magicmind.co/):** My other favorite focus-inducing drink, made by my buddy [James Beshara](http://jamesbeshara.com/). Pairs well with green tea. Use code LENNY23 for 23% off.
+**3. [Magic Mind](https://magicmind.co/):** My other favorite focus-inducing drink, made by my buddy [James Beshara](https://jamesbeshara.com/). Pairs well with green tea. Use code LENNY23 for 23% off.
 
 ![Magic Mind](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c443b9b3-984a-4dcc-a0b2-a9ffd396af52_2400x1257.jpeg)
 
@@ -43,33 +43,33 @@ Happy holidays, everyone! For something a little different, I thought it would b
 
 **2. [Alaska Bear Pro Contoured Sleep Mask](https://www.amazon.com/gp/product/B074MQ2CG9/ref=ppx_yo_dt_b_asin_title_o02_s00?ie=UTF8&th=1):** For anyone who has trouble falling (or staying) asleep when there’s light outside. I’ve tried a lot of sleep masks, and this is my favorite because it leaves lots of room around the eyes.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5b8de0ce-81bb-407a-8b98-79a7946a24ec_1452x1153.jpeg)
+![Image from Lenny’s holiday gift guide](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5b8de0ce-81bb-407a-8b98-79a7946a24ec_1452x1153.jpeg)
 
 **3. [Combo Lightning and Micro USB charging cable](https://www.amazon.com/gp/product/B015STFVU6/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1):** Never make the mistake of bringing the wrong charging cables again.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/268e8d91-d90e-4819-ab03-427aad98833f_1500x1302.jpeg)
+![Image from Lenny’s holiday gift guide](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/268e8d91-d90e-4819-ab03-427aad98833f_1500x1302.jpeg)
 
 **4. [Vacu Vin Wine Saver Pump](https://www.amazon.com/gp/product/B07ZTXD1R6/ref=ppx_yo_dt_b_asin_title_o07_s00?ie=UTF8&psc=1):** Removes air from your wine bottle to keep wine tasting new for a few extra days.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c6b1eb4c-6dea-41b3-980a-229df7ff6200_1170x1500.jpeg)
+![Image from Lenny’s holiday gift guide](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c6b1eb4c-6dea-41b3-980a-229df7ff6200_1170x1500.jpeg)
 
 **5**. **[Atlys:](https://www.atlys.com/)** Get a visa for 195+ countries in minutes (not days).\*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9e997470-cc6c-4bdd-a26c-a563aa6a824d_8748x5844.png)
+![Image from Lenny’s holiday gift guide](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9e997470-cc6c-4bdd-a26c-a563aa6a824d_8748x5844.png)
 
 **6. [K9 dog backpack](https://www.amazon.com/K9-Sport-Sack-Adjustable-Veterinarian/dp/B075ZG46SY?th=1):** For any dog owner in your life. Here’s our little guy in action:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0ea9bf89-c4ff-466d-b01c-029227440bc9_4032x3024.jpeg)
+![Image from Lenny’s holiday gift guide](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0ea9bf89-c4ff-466d-b01c-029227440bc9_4032x3024.jpeg)
 
 ## Books
 
 **1.** ***[Am I Overthinking This?](https://www.michellerial.com/)*** **[and](https://www.michellerial.com/)** ***[Maybe This Will Help](https://www.michellerial.com/)*** **by Michelle Rial:** An unofficial box set—my wife’s bestselling first book, *[Am I Overthinking This?](https://www.amazon.com/Am-Overthinking-This-Over-answering-questions/dp/1452175861/ref=tmm_hrd_swatch_0?_encoding=UTF8&qid=&sr=)*, and the prequel, *[Maybe This Will Help](https://www.amazon.com/Maybe-This-Will-Help-Feeling/dp/1797211250/?tag=smarturl-20)*, which just came out this week. They’re great gifts for the chart-lover in your life, and you can get both for under $30.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fdde2141-d5c9-4599-a0ab-0c967bdadd65_1920x1080.jpeg)
+![Image from Lenny’s holiday gift guide](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fdde2141-d5c9-4599-a0ab-0c967bdadd65_1920x1080.jpeg)
 
 **2.** ***[The Cold Start Problem: How to Start and Scale Network Effects](https://www.amazon.com/Cold-Start-Problem-Andrew-Chen/dp/0062969749/ref=tmm_hrd_swatch_0)*** **by Andrew Chen:** After three years of work, Andrew’s book is coming out in two weeks. It’ll be an instant classic, and a great gift for founders and growth teams.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f953973b-493f-4813-8918-d9b862798b1b_1152x1596.jpeg)
+![Image from Lenny’s holiday gift guide](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f953973b-493f-4813-8918-d9b862798b1b_1152x1596.jpeg)
 
 **3.** ***[A Short History of Nearly Everything](https://www.amazon.com/Short-History-Nearly-Everything/dp/076790818X)*** **by Bill Bryson:** My current obsession. I’ve learned more about the world per-page than from any other book. A great fit for anyone who’s curious.
 
@@ -99,7 +99,7 @@ Happy holidays, everyone! For something a little different, I thought it would b
 
 **2. [COCOFLOSS Coconut-Oil Infused Woven Dental Floss](https://www.amazon.com/COCOFLOSS-Coconut-oil-infused-Designed-Cruelty-Free/dp/B0108T9C2E/ref=sr_1_6?keywords=coco+floss&qid=1637777056&sr=8-6):** Seriously, try this floss.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9926a742-f1ce-4332-94e2-1df5946063e7_1500x1189.jpeg)
+![Image from Lenny’s holiday gift guide](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9926a742-f1ce-4332-94e2-1df5946063e7_1500x1189.jpeg)
 
 **3. [Magnetic Measuring Spoons](https://www.amazon.com/gp/product/B001GAQKKW/ref=ppx_yo_dt_b_search_asin_title?ie=UTF8&psc=1):** Love these friggin’ spoons. Easy to keep together, easy to use, easy to wash.
 
@@ -125,7 +125,7 @@ Happy holidays, everyone! For something a little different, I thought it would b
 
 **2. [PictureThis](https://apps.apple.com/us/app/picturethis-plant-identifier/id1252497129):** Magically identify plants just by taking a picture of them.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c285c605-f2eb-40d6-a9d6-6868442f03c3_1982x1024.png)
+![Image from Lenny’s holiday gift guide](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c285c605-f2eb-40d6-a9d6-6868442f03c3_1982x1024.png)
 
 **3. [Mem](https://mem.ai/):** My go-to note-taking app—and so much more. “As simple as Apple Notes. As powerful as Google Search for your mind.”\*
 
@@ -149,11 +149,11 @@ Happy holidays, everyone! For something a little different, I thought it would b
 
 **4. [Molly Kars](https://mollykars.com/)**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/81001a48-333a-429a-867b-37a7254eaac4_800x1000.jpeg)
+![Image from Lenny’s holiday gift guide](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/81001a48-333a-429a-867b-37a7254eaac4_800x1000.jpeg)
 
 **5. [Nicole Lavelle](https://buyolympia.com/Item/nicole-lavelle-doing-it-anyway)**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/420640ca-d337-4b9a-b5f2-5682953ef1b6_1500x1285.jpeg)
+![Image from Lenny’s holiday gift guide](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/420640ca-d337-4b9a-b5f2-5682953ef1b6_1500x1285.jpeg)
 
 **6. [Donate on someone’s behalf to DrawTogether](https://www.gofundme.com/f/draw-together-classrooms):** Art kits to boost kids’ creativity.
 
@@ -171,7 +171,7 @@ Each month I’ve been [donating a portion](https://twitter.com/lennysan/status/
 
 **4. [Techtonica](https://techtonica.org/):** Partnering with tech companies to provide free tech training, laptops, living stipends, and job placement to women and nonbinary adults in need in the Bay Area.
 
-**5. [Code2040](http://www.code2040.org/):** Increasing the participation and leadership of Black and Latinx people in the innovation economy.
+**5. [Code2040](https://www.code2040.org/):** Increasing the participation and leadership of Black and Latinx people in the innovation economy.
 
 *\*If you see an asterisk, I’m an investor or advisor to the company. Mostly because I find a way to invest in the products I love most.*
 

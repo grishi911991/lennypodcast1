@@ -4,7 +4,7 @@ subtitle: "Happy holidays, happy new year, and back next year (a.k.a. next week)
 date: "2023-12-26"
 type: "newsletter"
 tags: ["newsletter", "engineering", "podcast"]
-word_count: 284
+word_count: 302
 ---
 
 In the spirit of the holiday season, I want to say *thank you*.
@@ -21,13 +21,13 @@ To leave you with at least something during this week off, here are a few fun th
 
 [michellerial](https://instagram.com/michellerial)
 
-[![](https://substack-post-media.s3.amazonaws.com/public/images/__ss-rehost__IG-meta-C00dWz8Oa0b.jpg)](https://instagram.com/p/C00dWz8Oa0b)
+[![Image from Taking the week off (and thank you!)](https://substack-post-media.s3.amazonaws.com/public/images/__ss-rehost__IG-meta-C00dWz8Oa0b.jpg)](https://instagram.com/p/C00dWz8Oa0b)
 
 A post shared by [@michellerial](https://instagram.com/michellerial)
 
 2. **In case you missed it, you can pre-order the first-ever print version of this newsletter:** ***[The Best of Lenny’s Newsletter: Volume 1](https://lennyswag.com/products/vol-1)*****. It contains nearly two dozen of the most beloved and popular pieces, and all proceeds will go to charity ([GiveInternet](https://giveinternet.org/) and [Black Girls Code](https://www.wearebgc.org/)). We’ve already sold over $40,000 in books 🤯 [Learn more here](https://lennyswag.com/products/vol-1).**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/62917694-bdcf-4723-a729-eaef58133164_2912x1456.png)
+![Image from Taking the week off (and thank you!)](https://substack-post-media.s3.amazonaws.com/public/images/62917694-bdcf-4723-a729-eaef58133164_2912x1456.png)
 
 3. **Here are, in my opinion, the most underrated podcast episodes this year:**
 

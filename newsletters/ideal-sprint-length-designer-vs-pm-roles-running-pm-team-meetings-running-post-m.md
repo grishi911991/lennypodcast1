@@ -4,7 +4,7 @@ subtitle: "🤩 Community Wisdom - Issue 13"
 date: "2020-12-11"
 type: "newsletter"
 tags: ["leadership", "design", "product-management", "engineering", "organization", "go-to-market"]
-word_count: 4523
+word_count: 4537
 ---
 
 *👋 Hello and welcome to this week’s edition of ✨**Community Wisdom** ✨ — a weekly email highlighting the most helpful advice from our subscriber Slack community. As always, a b​i​g thank you to [Kiyani](https://www.linkedin.com/in/kiyanibamba?originalSubdomain=ca) for pulling this email together.*
@@ -54,9 +54,9 @@ I would go further and suggest that at this scale, perhaps you shouldn't worry a
 
 At Google, I saw teams ship/sprints daily, 2wks, 6wk, quarter. Android is sometimes multiple quarters to a year.
 
-**Soumya Santhanakrishnan**: That's super helpful, thank you! I'm leaning towards not even thinking in terms of sprints. At [www.souffle.club](http://www.souffle.club) we’re building a fun Q&A space for the most insightful takes on tech topics. So we end up launching questions every 3 days. Given that timeline, my co-founder and I have been talking about how we should just have a priority for a day and ship ASAP. and if it takes >=3 days then flag and talk about it.
+**Soumya Santhanakrishnan**: That's super helpful, thank you! I'm leaning towards not even thinking in terms of sprints. At [www.souffle.club](https://www.souffle.club) we’re building a fun Q&A space for the most insightful takes on tech topics. So we end up launching questions every 3 days. Given that timeline, my co-founder and I have been talking about how we should just have a priority for a day and ship ASAP. and if it takes >=3 days then flag and talk about it.
 
-**[Tyler Wince](http://productsolving.com)**: FWIW, we ditched Scrum in our 20 person engineering team (3-4 engineers per product team) and just do Kanban now. Everyone is more aligned, attends fewer meetings, and we have more flexibility than we ever did doing Scrum.
+**[Tyler Wince](https://productsolving.com)**: FWIW, we ditched Scrum in our 20 person engineering team (3-4 engineers per product team) and just do Kanban now. Everyone is more aligned, attends fewer meetings, and we have more flexibility than we ever did doing Scrum.
 
 **[Josh](https://twitter.com/herzigma)**: We're also in the process of ditching formal 2-week sprints and moving to Kanban. Also about 20 engineers so keeping up regular rituals of prioritizing, grooming, standups and retros. Also very interested in trying 6-week sprints, mainly as a tool for more clearly involving engineering in discovery and design.
 
@@ -80,7 +80,7 @@ The On Deck column was populated with cards from the four columns directly to th
 
 We bent Jira to get it usable for remote but in reality, it was always meant to be on a wall with post-it notes and painter’s tape.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8c0153d7-1f06-4c64-9fe1-c63621636619_716x94.png)
+![Image from Ideal sprint length, designer vs. PM roles, running PM team meetings, running](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8c0153d7-1f06-4c64-9fe1-c63621636619_716x94.png)
 
 **[Wayne Vernon](https://twitter.com/wplusv)**: Amazing conversation! I’m really happy to see more people moving away from what’s “normal” and to what works best for *their* situation.
 
@@ -158,7 +158,7 @@ I think the correct cadence is ~1/week, and even though these might come up in 1
 
 We had separate product review meetings (each PM had one weekly) with product leadership that was approval focused (and any PM could attend most usually did to listen in).
 
-**[Michael Kellar](http://linkedin.com/in/michael-kellar)**: I think these are awesome opportunities both for cross-functional sharing, as you referenced, but also team building/trust. As @Josh said, one of the best things he accomplished for us, was building a team that really trusted one another, we had that mystical psychological safety and it was huge.
+**[Michael Kellar](https://linkedin.com/in/michael-kellar)**: I think these are awesome opportunities both for cross-functional sharing, as you referenced, but also team building/trust. As @Josh said, one of the best things he accomplished for us, was building a team that really trusted one another, we had that mystical psychological safety and it was huge.
 
 The biggest thing I took away was that making sure you take the time to encourage everyone in the room to participate (or sometimes just wait/let them come to the team), meant we all had a voice, and knew we had each other’s best interests in mind.
 
@@ -184,7 +184,7 @@ And @Josh, I love that. I think this is one of those tricky things where it has 
 
 Do you remember the first time Josh brought this practice to the table? Do you remember your reaction?
 
-**[Michael Kellar](http://linkedin.com/in/michael-kellar)**: I do not recall the first time, but I’d also say it was a practice that changed as the team grew. In the beginning we were very small, just a few people, so I think it was almost an entirely informal meeting, and then as we got bigger, it became a more intentional practice that we appreciated and made sure to maintain.
+**[Michael Kellar](https://linkedin.com/in/michael-kellar)**: I do not recall the first time, but I’d also say it was a practice that changed as the team grew. In the beginning we were very small, just a few people, so I think it was almost an entirely informal meeting, and then as we got bigger, it became a more intentional practice that we appreciated and made sure to maintain.
 
 ### 4. Running a leadership team meeting
 
@@ -210,7 +210,7 @@ Once this was established, some of the questions you ask above - e.g. communicat
 
 **Soumya Santhanakrishnan**: We did a thing where we took all the progress report stuff out. It's sent on slack every week in a document format and people can ask questions/comment in the doc. The time with leaders in a room is precious, so there'd be one person who's running the meeting who'd decide on 1-2 topics for us to discuss and unblock. Found it to be much more powerful.
 
-**Rohit Gupta**: [Flows.co](http://flows.co/) helps you run well-managed meetings and stick to agendas and is currently on LTD -[Flows - Reinvent Your Meetings details](https://pitchground.com/products/flows)
+**Rohit Gupta**: [Flows.co](https://flows.co/) helps you run well-managed meetings and stick to agendas and is currently on LTD -[Flows - Reinvent Your Meetings details](https://pitchground.com/products/flows)
 
 **[Zainab Ghadiyali](https://zainabghadiyali.substack.com/)**: The number one goal for a leadership meeting is alignment. Everyone in that group needs to be in lockstep - it is very easy to get misaligned very quickly.
 
@@ -252,7 +252,7 @@ Much more detail in that book, which is my number one recommended read for anyon
 
 **Rachel Horowitz**: Agree on all of the above! The other thing that I've found helpful is to circulate a doc with the key dates and events and milestones beforehand so everyone is on the same page about the who and what and can focus on the how and why without getting derailed where different people had different recollections of the facts
 
-**[Nishi Patel](https://www.linkedin.com/in/nishipatel/)**: Agree as well on all of the above. We’ve created retro playbooks in the past to help drive the concept of it being blameless and to help foster a psychologically safe environment. I don’t have the playbook on hand, but here’s one that we based it off of: [How to Run an Agile Retrospective Meeting with Examples](https://www.atlassian.com/team-playbook/plays/retrospective). We also used [stickies.io](http://stickies.io/) for remote retros and it worked great.
+**[Nishi Patel](https://www.linkedin.com/in/nishipatel/)**: Agree as well on all of the above. We’ve created retro playbooks in the past to help drive the concept of it being blameless and to help foster a psychologically safe environment. I don’t have the playbook on hand, but here’s one that we based it off of: [How to Run an Agile Retrospective Meeting with Examples](https://www.atlassian.com/team-playbook/plays/retrospective). We also used [stickies.io](https://stickies.io/) for remote retros and it worked great.
 
 **[Adam](https://www.linkedin.com/in/aorshan/)**: Thanks so much, everyone! A few of you mentioned circulating materials beforehand. Are there any particular questions or jump-off points you’ve found to be particularly effective when included in the pre-meeting email?
 

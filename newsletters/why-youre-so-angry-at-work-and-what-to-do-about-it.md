@@ -4,14 +4,14 @@ subtitle: "A practical framework for transforming big feelings into wisdom"
 date: "2025-03-11"
 type: "newsletter"
 tags: ["design", "leadership", "newsletter", "career", "product-management", "go-to-market"]
-word_count: 4181
+word_count: 4307
 ---
 
 Recently, executive coach [Natalie Rothfels](https://www.linkedin.com/in/nrothfels) has noticed a concerning pattern across all of her co-founder and executive clients: everyone’s angry. Very angry. Below, she shares a guide to identifying and then transforming anger into wisdom that she’s been putting into practice with her clients. It honestly made me well up the first time I read it. This post may completely change your relationship with work.
 
 Before becoming a coach, Natalie spent a decade as a product manager at [Quizlet](https://quizlet.com/gb) and [Khan Academy](https://www.khanacademy.org/). She is a certified Internal Family Systems practitioner, a facilitator for Stanford Graduate School of Business’s Interpersonal Dynamics course, aka “Touchy Feely,” and the author of two popular guest posts: [Why no productivity hack will solve your overwhelm](https://www.lennysnewsletter.com/p/why-no-productivity-hack-will-solve) and [On asking for help (even when you really don’t want to](https://www.lennysnewsletter.com/p/on-asking-for-help-even-when-you). For more from Natalie, follow her on [LinkedIn](https://www.linkedin.com/in/nrothfels) and [X](https://x.com/natatouille).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e9655a16-b9ee-4394-8ea4-7fb7fd056831_2912x2322.jpeg)
+![Image from Why you’re so angry at work (and what to do about it)](https://substack-post-media.s3.amazonaws.com/public/images/e9655a16-b9ee-4394-8ea4-7fb7fd056831_2912x2322.jpeg)
 
 In the past six months, every one of my coaching clients has been vibrating with anger. Not mild frustration—deep, persistent anger that was depleting their motivation and sense of ownership and making them emotionally exhausted at work. Yet few clients could name or work with that anger effectively.
 
@@ -35,7 +35,7 @@ Think of anger as a smoke alarm in your home. When the alarm goes off, the *alar
 
 Anger indicates that something we need or care about is under threat—and most often the “fire” is **an unmet emotional need**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a4b11080-a5a0-4541-a0ee-443c494199ee_2048x1634.png)
+![Image from Why you’re so angry at work (and what to do about it)](https://substack-post-media.s3.amazonaws.com/public/images/a4b11080-a5a0-4541-a0ee-443c494199ee_2048x1634.png)
 
 When the anger “alarm” goes off, it triggers different unconscious reactions:
 
@@ -48,7 +48,7 @@ When the anger “alarm” goes off, it triggers different unconscious reactions
 - Getting smaller: shutdown, under-functioning
   - Turning inward: self-criticism, perfectionism
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/62b829e0-e6e3-4f43-b529-6e3f7f080b81_1996x830.png)
+![Image from Why you’re so angry at work (and what to do about it)](https://substack-post-media.s3.amazonaws.com/public/images/62b829e0-e6e3-4f43-b529-6e3f7f080b81_1996x830.png)
 
 If we let unconscious reactions take over again and again at work, there can be real costs.
 
@@ -94,7 +94,7 @@ We may think of our time at work as a place of pure logic and practicality, but 
 - **Fairness:** Believing decisions, promotions, and resource allocations are equitable
 - **Collaboration:** Exchanging support and guidance with those around you
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a822f82d-84a9-47e5-b863-f0475080d7c9_2048x1634.png)
+![Image from Why you’re so angry at work (and what to do about it)](https://substack-post-media.s3.amazonaws.com/public/images/a822f82d-84a9-47e5-b863-f0475080d7c9_2048x1634.png)
 
 When a fundamental emotional need goes unmet, anger often pops up—and sometimes so powerfully that it overwhelms any other feeling or logical analysis. That’s what happened for me in my earlier example, when I exploded with anger instead of articulating the group’s (and my own) unmet needs for fairness, security, and respect.
 
@@ -109,7 +109,7 @@ Below are the four steps I use with my coaching clients (and myself) to transfor
 3. Identify the unmet need
 4. Choose a conscious response
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ad88fa84-e5de-4863-8dc0-0a7e99839e7d_2048x1634.png)
+![Image from Why you’re so angry at work (and what to do about it)](https://substack-post-media.s3.amazonaws.com/public/images/ad88fa84-e5de-4863-8dc0-0a7e99839e7d_2048x1634.png)
 
 To illustrate how this process unfolds in real time, let’s look at Etienne, one of my clients who found himself battling anger when a new coworker seemed to threaten his sense of being valued on the team.
 
@@ -137,7 +137,7 @@ If you run cold, you might need to make yourself bigger in order to hear yoursel
 
 Imagine your anger alarm as the main character in a play. Bring it to life by first creating a shape with your body that represents this character’s personality. Then have the character verbally or physically express all the things it may never get to express in “real life.” I’ve had clients spontaneously start beating their chests, throwing their arms around emulating a tantrum, or fully fold in on themselves like a crumpled piece of paper.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/aa9c18fd-994a-441e-9286-f6a499402c27_1812x1083.png)
+![Image from Why you’re so angry at work (and what to do about it)](https://substack-post-media.s3.amazonaws.com/public/images/aa9c18fd-994a-441e-9286-f6a499402c27_1812x1083.png)
 
 A skilled product leader known for his behind-the-scenes effectiveness, Etienne came to me struggling to navigate the working style of his new peer Corey.
 
@@ -163,7 +163,7 @@ When I asked Etienne to check in with his body, he noticed constriction, physica
   - How does your body signal anger in these situations? Pay attention to your physiology (e.g. clenched fists, tight chest, internal screaming voice).
   - What’s your default response pattern in different contexts (e.g. outward expression, inward expression, gossiping, crying, biting your tongue)? Patterns will emerge.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2f4fee3c-71c8-4fec-bfbf-b3c2d104fbb8_2048x1634.png)
+![Image from Why you’re so angry at work (and what to do about it)](https://substack-post-media.s3.amazonaws.com/public/images/2f4fee3c-71c8-4fec-bfbf-b3c2d104fbb8_2048x1634.png)
 
 This self-awareness work is difficult and an ongoing practice. I’ve spent decades dissociating from my internal experience and mostly operating from the neck up at work because most workplaces reward that! Maybe you have too. Given that, don’t underestimate the power of this step: recognizing and naming your own anger alarm may be a huge first step toward building a different response. It will get easier over time.
 
@@ -191,7 +191,7 @@ Doing a U-turn is vulnerable and counterintuitive, especially if you believe you
 
 **👉 TRY THIS FOR DEEPER REFLECTION:** When you have time to process:
 
-- Pick three emotions using the [Feelings Wheel](http://feelingswheel.com).
+- Pick three emotions using the [Feelings Wheel](https://feelingswheel.com).
 - Journal for three minutes each, writing freely without editing
 
 - “I’m [emotion 1] because…”
@@ -211,11 +211,11 @@ Staying with your internal experience, ask yourself: **What do I need that is ge
 
 Revisit the needs list below or check out the resource section at the end for a deeper [list of needs](https://www.sociocracyforall.org/nvc-feelings-and-needs-list/).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/44af1328-cdcc-4b41-a0f0-822f66d11f02_2048x1634.png)
+![Image from Why you’re so angry at work (and what to do about it)](https://substack-post-media.s3.amazonaws.com/public/images/44af1328-cdcc-4b41-a0f0-822f66d11f02_2048x1634.png)
 
 For Etienne, having a sense of autonomy on the project pointed to a deeper need. When I asked him, “What does having autonomy give you?,” we found layers: a need for dignity and respect, and a deep need for being seen and valued for his contributions. Working alone had been his way of ensuring that his contributions were clear, visible, and easily attributable to his own unique efforts. The thought of Corey joining threatened this strategy he’d developed for feeling valued at work.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0f2aa9fd-54e0-43c6-9213-6158ca3985a7_2048x1634.png)
+![Image from Why you’re so angry at work (and what to do about it)](https://substack-post-media.s3.amazonaws.com/public/images/0f2aa9fd-54e0-43c6-9213-6158ca3985a7_2048x1634.png)
 
 **👉 TRY THIS IN THE MOMENT:** When you feel anger rising, ask yourself:
 

@@ -4,7 +4,7 @@ subtitle: "Strategies, templates, and advice on how to stay focused while still 
 date: "2024-05-21"
 type: "newsletter"
 tags: ["design", "newsletter", "startups", "career", "podcast", "ai"]
-word_count: 2984
+word_count: 3009
 ---
 
 > ## Q: This may seem weird, but the skill I’m working on most right now is simply saying no. I don’t say yes to many things, but even that small number takes too much time away from existing projects and obligations. It’s theoretically easy but difficult in practice, when many requests come from people you like, admire, and respect. How have you gotten better at saying no?
@@ -34,7 +34,7 @@ As you’ve heard many times, saying yes to something means you’re saying no t
 5. **Make it a two-factor decision:** A trick that my wife suggested, which has worked well, is to run big asks of my time by her. For example, speaking gigs. Every time I’m about to say yes to a talk, I have to tell her I’m about to say yes to a talk. And most of the time, she reminds me how much I dislike them, and that helps me get over the hump of the fear around letting someone down. It works wonders, and I’ve never regretted saying no to these things.
 6. **Reflect on what you’ve said yes to in the past:** In spite of everything above, I still say yes to many things. Often things I regret—events, coffee chats, talks, calls, etc. But what I’ve learned to do is reflect on the event afterwards. About half the time, I realize I should have said no. And so I use that to remind myself that next time, even though it sounds like a neat event with interesting people, you’re probably going to be A-OK not going.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/06b0cefd-f6fb-49f5-82e7-65161fb08cb8_1388x664.png)
+![Image from On saying no](https://substack-post-media.s3.amazonaws.com/public/images/06b0cefd-f6fb-49f5-82e7-65161fb08cb8_1388x664.png)
 
 ### General strategies for saying no
 
@@ -42,11 +42,11 @@ As you’ve heard many times, saying yes to something means you’re saying no t
 2. **Pivot to email:** When someone asks to meet or hop on a call, ask to keep the conversation to email (see template below). Not only does this save you time and a call, but it also helps you get to the root of the ask, removing all the fluff and letting you help faster.
 3. **Create a policy for yourself (and then tell them the policy):** This trick has helped me a ton. I created policies for myself like “I don’t do talks/podcasts/events/etc.” and “No CEOs, founders, or VCs on the podcast.” When I tell people that’s my policy, they totally understand and move on. Your policy could be things like “I’m not taking on any new projects until [Date]” or “I’m not adding anything to my todo list right now” or “I don’t say yes to anything on the spot”:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/44fcfea0-9eea-4b6c-8f38-5afbd7466b52_2160x2818.png)
+![Image from On saying no](https://substack-post-media.s3.amazonaws.com/public/images/44fcfea0-9eea-4b6c-8f38-5afbd7466b52_2160x2818.png)
 
 3. **Block out deep work time (and don’t ever schedule over it):** Speaking of policies, I have a policy of no meetings before 3 p.m. I reserve this time for “[deep work](https://www.amazon.com/Deep-Work-Focused-Success-Distracted/dp/1455586692)” time, to work on the newsletter and prepare for podcast episodes. Quite a luxury, I know, but even during my day-job days I blocked out two hours on Wednesday and Friday mornings for the same reason. In addition to this delicous focus time, a secondary benefit is that with the remaining (limited) number of hours in the day, you’re forced to say no more often.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/05861e98-6102-4082-b6b2-263890fd044e_1830x1262.png)
+![Image from On saying no](https://substack-post-media.s3.amazonaws.com/public/images/05861e98-6102-4082-b6b2-263890fd044e_1830x1262.png)
 
 5. **Ask to check back in a month from now:** If you’re open to the idea but aren’t sure, tell the person to ping you again in a month (or three months) to revisit the idea. Over half the time, they’ll never email you about it again. Problem solved.
 
@@ -126,7 +126,7 @@ Finally, here are actual templates I’ve set up for myself for asks I regularly
 
 ### Additional inspiration
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c4df30ac-33c7-4edd-a625-48f8453c30a5_1832x1844.png)![](https://substack-post-media.s3.amazonaws.com/public/images/9d17934b-c5d0-41e6-bed5-2ac013cbf720_1832x808.png)[Watch on YouTube](https://www.youtube.com/watch?v=sWdTsesGvfU)
+![Image from On saying no](https://substack-post-media.s3.amazonaws.com/public/images/c4df30ac-33c7-4edd-a625-48f8453c30a5_1832x1844.png)![Image from On saying no](https://substack-post-media.s3.amazonaws.com/public/images/9d17934b-c5d0-41e6-bed5-2ac013cbf720_1832x808.png)[Watch on YouTube](https://www.youtube.com/watch?v=sWdTsesGvfU)
 > “Just because you have all of these demands on your time and on you doesn't mean that you have to say yes. You get to decide because you’re the master of your fate, the captain of your soul. And understanding that really changed the meaning of my life in that I was no longer driven by what other people wanted me to do but took charge of my own destiny, making choices based on ‘what do I feel is the next right move for me?’” —Oprah Winfrey
 
 [Watch on YouTube](https://www.youtube.com/watch?v=H8eP99neOVs)

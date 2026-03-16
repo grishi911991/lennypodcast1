@@ -4,7 +4,7 @@ subtitle: "Rare insights from 17 of today's biggest marketplaces, including Airb
 date: "2019-11-25"
 type: "newsletter"
 tags: ["strategy", "growth", "b2b", "design", "b2c", "newsletter"]
-word_count: 2951
+word_count: 2965
 ---
 
 > **“Supply growth was all sales - door to door, walking into restaurants during their downtime, talking to owners**. It was very sales driven. What we did was take every excuse they had for not using GrubHub, and removed it as an obstacle. Fast forward to a couple of years later — you only pay when you receive orders, there are no hidden fees, you can cancel any time. We got to a place where there was zero downside to sign up and to give it a try.”
@@ -30,7 +30,7 @@ As we saw in the last post, the vast majority of marketplaces start off supply-c
 
 **With supply being so essential, how did today’s biggest marketplace companies grow their initial supply? Below we’ll dive into each and every lever, but here’s a cheat sheet:**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ae0aa833-5470-41bd-b3dc-f123fceaa4e2_2134x433.png)
+![Image from How to Kickstart and Scale a Marketplace Business – Part 3: Cracking the](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ae0aa833-5470-41bd-b3dc-f123fceaa4e2_2134x433.png)
 
 I’ve integrated all of my learnings and surprises into the individual sections below, but before we get there, one fascinating meta-learning that emerged from this research is how *few* levers individual companies found success in early-on. **The median number of levers that the biggest marketplace companies relied on to kickstart supply growth was just TWO (and the average was 2.5).** Though this isn’t necessarily true for everyone, the lesson here for most teams is to focus, focus, focus. Early on, you are more likely than not to find most of your success in a couple of levers. Figure out what those are and double down.
 

@@ -4,7 +4,7 @@ subtitle: "How stage, North Star metrics, and talent can impact this critical de
 date: "2024-06-25"
 type: "newsletter"
 tags: ["design", "growth", "leadership", "strategy", "engineering", "analytics"]
-word_count: 2516
+word_count: 2594
 ---
 
 > ## Q: I’m trying to decide if we should switch to a GM model. When (and why) do companies generally make this move, and what are some tips for making the transition successful?
@@ -17,11 +17,11 @@ Today’s guest authors, [Rohini Pandhi](https://www.linkedin.com/in/rohinipandh
 
 *[Mary Liu](https://www.linkedin.com/in/marygliu/) is a seasoned product leader specializing in core/growth products and AI for consumer and SaaS companies. She has founded and scaled new product and platform areas at [Square](https://squareup.com/us/en) and [Shopify](https://www.shopify.com/) and accelerated growth and engagement at [Dropbox](https://www.dropbox.com/about) and [Facebook](https://about.meta.com/technologies/facebook-app/). She now advises growth-stage companies as an interim product leader, devising product and talent strategies, often involving AI/ML transformations, to unlock their next level of growth. You can find her on [LinkedIn](https://www.linkedin.com/in/marygliu/).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b57956f5-9add-417f-ba3b-14ce39344174_1600x800.png)
+![Image from General management, functional, and hybrid models: Which org design works best](https://substack-post-media.s3.amazonaws.com/public/images/b57956f5-9add-417f-ba3b-14ce39344174_1600x800.png)
 
 Late last year, Block (formerly known as Square) made several striking announcements about its org structure. The company [laid off](https://www.businessinsider.com/jack-dorsey-warns-block-employees-job-cuts-internal-memo) about 10% of its headcount and moved Square from a general management (GM)-led organization to a functional model, which was a surprise to most employees and the press. For years, Square’s product and engineering teams had been organized into separate business units, each led by a general manager who owned the business outcomes and related product mandates. Now product and engineering are centralized into functional organizations, where engineering, product, and design discipline leaders co-lead product metrics that drive specific business outcomes.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6eb20cc5-a6b3-4fe0-a4d4-db65a196ad29_1452x512.png)
+![Image from General management, functional, and hybrid models: Which org design works best](https://substack-post-media.s3.amazonaws.com/public/images/6eb20cc5-a6b3-4fe0-a4d4-db65a196ad29_1452x512.png)
 
 As the founder and CEO of Block and Square, Jack Dorsey underscored the change to his [shareholders](https://s29.q4cdn.com/628966176/files/doc_financials/2023/q4/Block_4Q23_Shareholder_Letter.pdf):
 
@@ -31,7 +31,7 @@ Block is not alone in this type of restructuring. Other successful companies, in
 
 While there is no perfect organizational design, the optimal organizational structure involves carefully weighing the pros and cons that align with the company’s current lifecycle, values, and offerings. To make the most suitable choice, leading companies consider the inherent strengths of their products and business approaches, and the implications an org structure has on internal decision-making and talent retention.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f10d723e-3418-467d-b2c1-abe9221a3fdc_4000x3416.png)
+![Image from General management, functional, and hybrid models: Which org design works best](https://substack-post-media.s3.amazonaws.com/public/images/f10d723e-3418-467d-b2c1-abe9221a3fdc_4000x3416.png)
 
 ## How company stage informs organizational design
 
@@ -61,7 +61,7 @@ For example, Shopify’s core product is a single “back-office” that makes i
 
 Product cohesion also amplified organic growth flywheels. Synergies across core product lines enabled the core platform to scale across customer segments and make it easier to organically attach apps and services in flow, instead of needing ad-like “cross-sell” strategies. Although it takes longer for Shopify to win specific verticals (such as fulfillment) through first- and third-party apps, the overarching merchant experience has been highly defensible and sticky. Shopify is now the sole system of record and engagement for many customers.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a76ceea4-a26e-4df0-8e3e-003eda32414b_1600x893.png)
+![Image from General management, functional, and hybrid models: Which org design works best](https://substack-post-media.s3.amazonaws.com/public/images/a76ceea4-a26e-4df0-8e3e-003eda32414b_1600x893.png)
 
 ## Organizational structure’s downstream impact on **teams and talent**
 
@@ -85,7 +85,7 @@ In addition to the type of talent required, another consideration is talent rete
 
 One of the biggest advantages to a hybrid structure is that it provides additional flexibility in career ladders so that a company can retain strong talent across the board. Meta and Shopify have champions leading company-level priorities across disciplines and organizations, akin to GMs. Intuit and Coinbase have more “horizontal” product groups that drive shared missions across business units, such as platform and growth teams, which affords more opportunities for senior leaders to take on responsibilities with more breadth, akin to GMs, partnering across business units to make tough tradeoffs like balancing short- and long-term investments.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/931eefc9-eab0-41c8-9050-84e076a999ac_1600x878.png)
+![Image from General management, functional, and hybrid models: Which org design works best](https://substack-post-media.s3.amazonaws.com/public/images/931eefc9-eab0-41c8-9050-84e076a999ac_1600x878.png)
 
 ## **Summary**
 
@@ -93,7 +93,7 @@ The “right” organizational model is all about determining acceptable tradeof
 
 Companies often start with a more functional mindset and then swing to the other side of the spectrum, installing GMs who can drive additional growth. While the perfect hybrid state of balance is almost impossible to achieve, most organizations aim to get the best of both worlds as they scale and end up with a structure that leans toward one of the models described above, either with quasi-GMs installed or shadow functional organizations operating across the matrixed organization.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/66e3cb6f-aa8d-4ddc-bece-f0ee3b41824a_4000x4282.png)
+![Image from General management, functional, and hybrid models: Which org design works best](https://substack-post-media.s3.amazonaws.com/public/images/66e3cb6f-aa8d-4ddc-bece-f0ee3b41824a_4000x4282.png)
 
 *Thanks, [Rohini](https://www.linkedin.com/in/rohinipandhi/) and [Mary](https://www.linkedin.com/in/marygliu/)! Have a fulfilling and productive week 🙏*
 

@@ -1,16 +1,17 @@
 ---
 title: "Surviving reorgs, tactically and emotionally - Issue 32"
+subtitle: "If you find this newsletter valuable, consider sharing it with friends, or subscribe if you haven’t already 👇"
 date: "2020-06-30"
 type: "newsletter"
 tags: ["leadership", "design", "career", "newsletter", "strategy", "growth"]
-word_count: 2259
+word_count: 2268
 ---
 
 **If you find this newsletter valuable, consider sharing it with friends, or subscribe if you haven’t already 👇**
 
 ## Q: My company is constantly going through reorgs. It stresses me out. Partly because I can never feel fully settled, and partly because I feel like I should be taking advantage these opportunities to move ahead in my career. Any advice?
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/35cdc63f-c214-4edc-a91c-f9c99906c368_400x275.gif)](https://substackcdn.com/image/fetch/$s_!ZdLR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F35cdc63f-c214-4edc-a91c-f9c99906c368_400x275.gif)
+[![Image from Surviving reorgs, tactically and emotionally - Issue 32](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/35cdc63f-c214-4edc-a91c-f9c99906c368_400x275.gif)](https://substackcdn.com/image/fetch/$s_!ZdLR!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F35cdc63f-c214-4edc-a91c-f9c99906c368_400x275.gif)
 
 One of my co-workers at Airbnb liked to joke that if she’s been sitting in the same seat for more than six months, something was about to change. And she wasn’t wrong.
 
@@ -92,7 +93,7 @@ On a light note, here’s some final great advice from Bruce Lee. He deeply unde
 
 Be water, my friend.
 
-*You can learn more about Katherine Hosie at [www.Powerhouse-Coaching.com](http://www.powerhouse-coaching.com/), or by emailing her at [katherine@powerhouse-coaching.com](mailto:katherine@powerhouse-coaching.com).*
+*You can learn more about Katherine Hosie at [www.Powerhouse-Coaching.com](https://www.powerhouse-coaching.com/), or by emailing her at [katherine@powerhouse-coaching.com](mailto:katherine@powerhouse-coaching.com).*
 
 # **Inspiration for the week ahead 🧠**
 
@@ -104,7 +105,7 @@ Be water, my friend.
 
 [Watch on YouTube](https://www.youtube.com/watch?v=eAdanPfQdCA)
 
-3. **Listen**: [John Collison – Growing the Internet Economy](http://investorfieldguide.com/collison/) on Invest Like The Best podcast (or [read the summary notes here](https://www.notion.so/John-Collison-Stripe-14d7e8bc49804499819a4d8359550d25#337aecde2dc04b16ad18cff3541ba20e))
+3. **Listen**: [John Collison – Growing the Internet Economy](https://investorfieldguide.com/collison/) on Invest Like The Best podcast (or [read the summary notes here](https://www.notion.so/John-Collison-Stripe-14d7e8bc49804499819a4d8359550d25#337aecde2dc04b16ad18cff3541ba20e))
 
 **If you’re finding this newsletter valuable, consider [sharing it with friends](https://www.lennyrachitsky.com/), or subscribing if you aren’t already.**
 

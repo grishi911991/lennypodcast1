@@ -1,9 +1,10 @@
 ---
 title: "What is good retention?"
+subtitle: "Hello, and welcome to the free monthly editionof my weekly newsletter"
 date: "2020-06-09"
 type: "newsletter"
 tags: ["growth", "design", "b2b", "b2c", "pricing", "strategy"]
-word_count: 2692
+word_count: 2698
 ---
 
 *Hello, and welcome to the **free monthly edition**of my weekly newsletter. I’m [Lenny](https://twitter.com/lennysan), and each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*
@@ -47,7 +48,7 @@ Without further ado, let’s dive in.
 
 Here’s a handy visual guide, which links to a high-res PDF:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/56c42120-3472-426c-bc68-6498d214944a_2550x2944.png)
+![Image from What is good retention?](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/56c42120-3472-426c-bc68-6498d214944a_2550x2944.png)
 
 ## **Big thank-you to the experts**
 
@@ -150,7 +151,7 @@ This includes companies such as **Asana**, **Slack**, and **Atlassian** that pri
 
 - **Atlassian**: 98% 12-month customer retention ([source](https://seekingalpha.com/article/4289582-atlassian-is-repositioning-for-future))
 - **Slack:** 90%-95% 12-month customer retention ([source](https://www.rocketblocks.me/blog/slack-metrics.php), [source](https://www.thetaequity.com/slack-ipo))
-- **QuickBooks**: 79% 12-month customer retention ([source](http://analysisreport.morningstar.com/stock/research/c-report?t=XNAS%3AINTU&region=usa&culture=zh-CN&productcode=QS&cur=&urlCookie=8056723522&e=eyJhbGciOiJSU0EtT0FFUCIsImVuYyI6IkExMjhHQ00ifQ.jRbbMI400Bb9ZooVDzRwlWTjZLVQK8Wuoe4MTNuK_HRhEGWQC7iTj6RNX_QkUhRaIakTpCwLhioYtggMawqPo_MQQU9oqP5dJxQh_4aQBR9MdISHGljBgRaItM-6xRSIfSxa5GgnDmcwLALZe1tkPz0YI5rXlvXPDOflJOXHEuY.yO-n-CczhDqdbPMI.MPLk1bS9rMP369DrL5Q-RcyIIBeMhHp5svZmp0VIsOjaG0J9Sjk53Uq9PrFqk883utblUw2UqRXSn0ORFuXLSfQcS7fD1y1Y9a7VlubYNWqVfoBlbRZNxjaGidgk62ToWSvSkVztsyLfwQMbaBp1_G3ITrQ-Ud0GTNbK7oCzTZ7IMHwcvonZRt5gnVFRcSpe1EFT7Z3oZt3GtfwoNrI-mq8faPGpqForBnxtrDo.1-3ri8thKyjDFOjF2CIn2Q))
+- **QuickBooks**: 79% 12-month customer retention ([source](https://analysisreport.morningstar.com/stock/research/c-report?t=XNAS%3AINTU&region=usa&culture=zh-CN&productcode=QS&cur=&urlCookie=8056723522&e=eyJhbGciOiJSU0EtT0FFUCIsImVuYyI6IkExMjhHQ00ifQ.jRbbMI400Bb9ZooVDzRwlWTjZLVQK8Wuoe4MTNuK_HRhEGWQC7iTj6RNX_QkUhRaIakTpCwLhioYtggMawqPo_MQQU9oqP5dJxQh_4aQBR9MdISHGljBgRaItM-6xRSIfSxa5GgnDmcwLALZe1tkPz0YI5rXlvXPDOflJOXHEuY.yO-n-CczhDqdbPMI.MPLk1bS9rMP369DrL5Q-RcyIIBeMhHp5svZmp0VIsOjaG0J9Sjk53Uq9PrFqk883utblUw2UqRXSn0ORFuXLSfQcS7fD1y1Y9a7VlubYNWqVfoBlbRZNxjaGidgk62ToWSvSkVztsyLfwQMbaBp1_G3ITrQ-Ud0GTNbK7oCzTZ7IMHwcvonZRt5gnVFRcSpe1EFT7Z3oZt3GtfwoNrI-mq8faPGpqForBnxtrDo.1-3ri8thKyjDFOjF2CIn2Q))
 
 ### **Enterprise SaaS: ~75% is GOOD, ~90% is GREAT**
 

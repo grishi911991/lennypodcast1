@@ -4,7 +4,7 @@ subtitle: "Varun Parmar, Chief Product Officer at Miro, shares what they've lear
 date: "2023-05-09"
 type: "newsletter"
 tags: ["leadership", "design", "strategy", "organization", "growth", "analytics"]
-word_count: 3585
+word_count: 3681
 ---
 
 Varun Parmar’s [podcast appearance](https://www.youtube.com/watch?v=furNg4njlsg) about Miro’s unique approach to product got so much love that I knew I needed to go deeper. In part four of an ongoing series on how the best product teams build product (don’t miss [Figma](https://www.lennysnewsletter.com/p/how-figma-builds-product), [Coda](https://www.lennysnewsletter.com/p/how-coda-builds-product), and [Duolingo](https://www.lennysnewsletter.com/p/how-duolingo-builds-product)), Varun delves into Miro’s OKR process, planning systems, design reviews, product building philosophy, and, as always, shares tons of plug-and-play templates you can start using today. With over 50 million users, and a valuation of $17.5 billion (making it one of the 10 most valuable U.S. startups), there’s a lot we can learn from Miro’s journey.
@@ -19,13 +19,13 @@ What stood out to me most about Miro’s approach to product:
 6. The power of having a three-year “painted picture” vision
 7. Their epic team rituals, including MiroFest:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/49615afd-80ad-4c20-b35e-09798e49e0d2_1600x1067.png)
+![Image from How Miro builds product](https://substack-post-media.s3.amazonaws.com/public/images/49615afd-80ad-4c20-b35e-09798e49e0d2_1600x1067.png)
 
 Thank you, [Varun](https://www.linkedin.com/in/vparmar/), for taking the time to answer so many of my questions! Enjoy.
 
 # How Miro builds product
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/20901a5c-0876-4dfc-b22c-b50f21b97107_1067x1600.png)
+![Image from How Miro builds product](https://substack-post-media.s3.amazonaws.com/public/images/20901a5c-0876-4dfc-b22c-b50f21b97107_1067x1600.png)
 
 ### **1. How is the Miro product org structured?**
 
@@ -51,7 +51,7 @@ What we see is that the AMPED structure brings together all required functions i
 
 At the company level, we have a “three-year painted picture,” which is a high-level picture that Miro’s Leadership Team co-develops and that defines the outcomes we want to achieve—both for our users and for Miro as a company. The painted picture is bold and ambitious, and establishes a general direction for the entire company.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/256b756b-e603-4769-b1b1-4556b85be2ef_1600x283.png)![](https://substack-post-media.s3.amazonaws.com/public/images/c194ba05-eb4f-4c54-8d10-00d723313f46_1600x903.png)
+![Image from How Miro builds product](https://substack-post-media.s3.amazonaws.com/public/images/256b756b-e603-4769-b1b1-4556b85be2ef_1600x283.png)![Image from How Miro builds product](https://substack-post-media.s3.amazonaws.com/public/images/c194ba05-eb4f-4c54-8d10-00d723313f46_1600x903.png)
 
 The painted picture informs our annual strategy, which sets the direction for the entire AMPED org for the next 12 months. We build the product strategy collaboratively in three steps, between November and January.
 
@@ -83,13 +83,13 @@ There were three big problems with this setup:
 
 Today we represent our OKRs as a ladder framework, where companywide OKRs are the most encompassing, followed by AMPED, and then the Stream, to avoid duplication. We also reduced the set of metrics that we track. The Product stream leaders present these to me as Chief Product Officer and to our CTO, Vadim Barshtak, for review and sign-off. We have an AMPED-wide monthly traction meeting where we discuss the most important topics and try to address the challenges that we see.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cb7849eb-4ef9-49c0-bc05-4fe47261bcb1_1388x773.png)
+![Image from How Miro builds product](https://substack-post-media.s3.amazonaws.com/public/images/cb7849eb-4ef9-49c0-bc05-4fe47261bcb1_1388x773.png)
 
 ### **4. How large is the product organization, and how many PMs do you have?**
 
 AMPED is about 700 people, including over 50 PMs ([and we’re hiring](https://miro.com/careers/open-positions/?searchTerm=&selectedTeam=Product&selectedLocation=&currentPage=1)!). Geographically, the Product organization is based in Europe, and the go-to-market team is global.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3f17106c-9e23-444c-aaea-584f23394b30_1004x995.png)
+![Image from How Miro builds product](https://substack-post-media.s3.amazonaws.com/public/images/3f17106c-9e23-444c-aaea-584f23394b30_1004x995.png)
 
 ### **5. What would you say is unique or core to your product team’s philosophy for building products?**
 
@@ -101,7 +101,7 @@ It was simple and super-easy to understand and use. But it still didn’t help t
 
 I think that’s what makes us unique: focusing on customers, building with empathy, and iterating for better outcomes. (By the way, these are also three of Miro’s core values.)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/22bec7f1-a52c-4964-ab49-93995f8dc675_1280x726.png)
+![Image from How Miro builds product](https://substack-post-media.s3.amazonaws.com/public/images/22bec7f1-a52c-4964-ab49-93995f8dc675_1280x726.png)
 
 In the broader product organization, we’ve codified eight product principles, which have become especially essential at Miro’s scale and pace of growth. We use the principles to make choices in what we prioritize, what design options we choose, etc., which ensures that our decisions are calibrated and that the product remains in line with the team’s core DNA.
 
@@ -131,7 +131,7 @@ We spend about five hours per week on product review meetings for large initiati
 
 During the meeting, we use the full power of [interactive presentations](https://miro.com/presentations/interactive-presentations/) to share slides, relevant data from dashboards, and [Talktracks](https://miro.com/blog/improve-collaboration-with-talktrack-videos/) (board recordings), and also capture reactions and questions from *all* the participants right there on the frames. As the questions are captured on the board, everyone can see them, and often questions lead to meaningful conversations even outside the presenting team. After the meeting, the PMs share the details and decisions in a dedicated Slack channel so everyone can see what we’ll work on and why.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7241a323-081a-4878-b562-1fda7c214507_1328x752.png)![](https://substack-post-media.s3.amazonaws.com/public/images/91fa2d36-b2d9-4f0a-adf7-4ee74f2c8541_1600x843.png)
+![Image from How Miro builds product](https://substack-post-media.s3.amazonaws.com/public/images/7241a323-081a-4878-b562-1fda7c214507_1328x752.png)![Image from How Miro builds product](https://substack-post-media.s3.amazonaws.com/public/images/91fa2d36-b2d9-4f0a-adf7-4ee74f2c8541_1600x843.png)
 
 Overall, product reviews are one of the most engaging rituals we have. They’re a great opportunity for knowledge sharing, peer-to-peer learning, and raising the quality bar.
 
@@ -141,15 +141,15 @@ We rely on Jira for task management and bugs; Slack for async messaging; and a v
 
 We use Miro throughout the product development lifecycle — including for [design sprints](https://miro.com/miroverse/design-sprint-jake-knapp/), [product reviews](https://miro.com/miroverse/product-alignment-document-template/), [retros](https://miro.com/miroverse/sailboat-retro/), mapping user flows (see below), and other steps. One step for which we have yet to find the ideal tool is product roadmapping. It can be difficult to meet everyone’s diverse expectations and needs, so we’re still exploring solutions.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2acad9a2-c985-4c32-825b-b82d0d0d0ae3_1600x734.png)![](https://substack-post-media.s3.amazonaws.com/public/images/a6566327-fba6-4508-b6c3-46bc3b85e09d_1600x820.png)
+![Image from How Miro builds product](https://substack-post-media.s3.amazonaws.com/public/images/2acad9a2-c985-4c32-825b-b82d0d0d0ae3_1600x734.png)![Image from How Miro builds product](https://substack-post-media.s3.amazonaws.com/public/images/a6566327-fba6-4508-b6c3-46bc3b85e09d_1600x820.png)
 
 Talktrack is a new feature that’s becoming quite popular. I get Talktracks from the PMs a few days in advance and review them async. I and others add comments or questions right there on the board, and in the meeting we skip a lot of the “presentation” and jump to the important discussions—it’s a game changer.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8f85b8cf-fc9f-4d18-9451-2f9f752a7d55_600x365.gif)
+![Image from How Miro builds product](https://substack-post-media.s3.amazonaws.com/public/images/8f85b8cf-fc9f-4d18-9451-2f9f752a7d55_600x365.gif)
 
 Talktracks are used for async updates, and meetings focus on discussions.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5d547e37-fea6-42b4-8241-9faacdb421fd_800x800.gif)
+![Image from How Miro builds product](https://substack-post-media.s3.amazonaws.com/public/images/5d547e37-fea6-42b4-8241-9faacdb421fd_800x800.gif)
 
 ### **8. How does your team estimate work items, track velocity, and know when something’s off track?**
 
@@ -171,11 +171,11 @@ My favorite rituals are those that bring us together to learn from and create wi
 
 - **“Miro Connect,”** which started as a small experiment within the Product organization for teams to get together and showcase the cool stuff they’ve been working on. The teams loved it as a low-stress way to brainstorm, test their pitch, and get feedback. It became so popular, with over 140 teams presenting, that we’ve since opened it up to the full company across three locations the first Friday of every month. If I am in the office when Miro Connect is happening, I never miss attending because it’s so great to experience the energy.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/35520daa-8139-4f4b-a8b6-e715433e38c9_1600x1234.png)
+![Image from How Miro builds product](https://substack-post-media.s3.amazonaws.com/public/images/35520daa-8139-4f4b-a8b6-e715433e38c9_1600x1234.png)
 - **“Voice of the Customer” all-hands**, hosted by our fabulous UX Research team, features insights from their research as well as that of the Marketing Insights and wider Marketing team that, in turn, drive product and business decisions.
 - **Semi-annual hackathons** are a blast. Over two or three days, cross-functional teams transform an idea into a functional, user-tested prototype, many of which eventually make it to our public product release. It’s a great way to unlock creativity, meet new people, and have some fun along the way.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/693f1328-e32b-4238-b560-c70653beb0ae_1031x648.png)
+![Image from How Miro builds product](https://substack-post-media.s3.amazonaws.com/public/images/693f1328-e32b-4238-b560-c70653beb0ae_1031x648.png)
 - **In-person offsites** bring together teams from Miro’s global hubs to take a step back and focus on the big picture, alignment, planning, and bonding. At the company level, we hosted our first post-pandemic, in-person MiroFest in September last year (see photo at top of this post); we gathered global employees in three hubs across three continents for a two-day event, full of keynotes from and panels with company leaders, ice-breaker activities and workshops, and socializing. Later in the year, AMPED leadership came together in Barcelona to build out our annual product strategy. In addition to productive breakout sessions and workshops, we visited the Miró museum, celebrated a team member’s birthday, and had a lot of deep conversations.
 
 ## Bonus: Select clips from my conversation with Varun
@@ -192,7 +192,7 @@ P.S. I’ve got many more product-team deep dives in the works, but if there’s
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people who are passively open to new opportunities. I hand-review every application, and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f8eb7d1d-965c-4b8a-813d-b233fc74197b_1526x1240.png)
+![Image from How Miro builds product](https://substack-post-media.s3.amazonaws.com/public/images/f8eb7d1d-965c-4b8a-813d-b233fc74197b_1526x1240.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

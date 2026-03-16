@@ -4,7 +4,7 @@ subtitle: "How to effectively run your own WTP study, with templates, guides, ex
 date: "2024-02-13"
 type: "newsletter"
 tags: ["pricing", "design", "newsletter", "leadership", "growth", "strategy"]
-word_count: 5358
+word_count: 5421
 ---
 
 *P.S. Don’t miss* **[The Best of Lenny’s Newsletter](https://lennyswag.com/products/vol-1)** ***[book](https://lennyswag.com/products/vol-1)** (all proceeds going to charity), **[Lennybot](https://www.lennybot.com/)** (an AI chatbot trained on my newsletter posts, podcast interviews, and more), my **[recruiting service](https://www.lennysjobs.com/)** (focusing on Sr. PM and VP roles), and my new **[swag store](https://lennyswag.com/)****(great gifts for your favorite PM, or yourself!).*
@@ -19,7 +19,7 @@ Enter my friend [Kristen Berman](https://www.linkedin.com/in/kristenberman/). Kr
 
 *For more from Kristen, [you can reach out to her here](https://irrationallabs.com/contact/) if you want to chat about pricing, [watch her weekly teardowns on Substack](https://kristenberman.substack.com/), and [subscribe to the Irrational Labs newsletter](https://irrationallabs.com/newsletter/).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/87ec25ef-4b1d-4a61-841d-dd80df78b60d_4000x2000.png)
+![Image from The ultimate guide to willingness-to-pay](https://substack-post-media.s3.amazonaws.com/public/images/87ec25ef-4b1d-4a61-841d-dd80df78b60d_4000x2000.png)
 
 Pricing is one of the biggest levers to growth. Why are so few product teams testing their pricing?
 
@@ -35,7 +35,7 @@ These are legitimate reasons. However, the potential revenue gains from effectiv
 
 So if you do decide to change your prices, how should you go about it? This article will decode the four most commonly used quantitative WTP methods and provide a [template of questions](https://docs.google.com/document/d/1NOo6VYa8oCBe4_iR8HrmqqTfNb6x28Jqnqy6jkjS_MI/edit) you can use. Quant is very important, but it can be even more powerful paired with qualitative work. Likewise, we also included a robust [qualitative research guide](https://docs.google.com/document/d/1qJDcl0G6nE1SxGc-VDRhzIxAFLXKKPP84_59JeuKp44/edit), focused on helping B2B companies with pricing. While the optimal recipe is to do both qual and quant, anything is better than doing nothing. As pricing expert [Madhavan Ramanujam](https://www.linkedin.com/in/madhavan-ramanujam-1533063/) says on [Lenny’s Podcast](https://www.lennyspodcast.com/the-art-and-science-of-pricing-madhavan-ramanujam-monetizing-innovation-simon-kucher/), “Talk to at least one person. Most companies are not even doing that.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4ea9f4d4-86b0-42c4-8cfe-df1fd5676fa5_1600x900.png)
+![Image from The ultimate guide to willingness-to-pay](https://substack-post-media.s3.amazonaws.com/public/images/4ea9f4d4-86b0-42c4-8cfe-df1fd5676fa5_1600x900.png)
 
 ## Willingness-to-pay methods: The rundown
 
@@ -54,15 +54,15 @@ But first, a **big** **disclaimer**: Most of the below methods hold the product 
 
 - Stories can add measurable value to seemingly worthless items. Someone paid $51 for this [yellow bear figure](https://significantobjects.com/2010/02/10/yellow-bear/). Why? The story makes it feel scarce.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bf76ab35-7c58-4f62-9661-e3603404f156_1318x1048.png)
+![Image from The ultimate guide to willingness-to-pay](https://substack-post-media.s3.amazonaws.com/public/images/bf76ab35-7c58-4f62-9661-e3603404f156_1318x1048.png)
 
 - [Pasta](https://www.amazon.com/SFOGLINI-Cascatelli-Pasta-16-OZ/dp/B09YB51CFT) that is described as “sauceable” commands an 80% higher price. Why? The adjective implies quality. If the marketing team asked customers, “What’s the most you’d pay for pasta?,” “sauceability” wouldn’t factor in—and the results would be off.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cb19f415-eb2b-4a4f-a582-eb9420f0df89_934x1436.png)
+![Image from The ultimate guide to willingness-to-pay](https://substack-post-media.s3.amazonaws.com/public/images/cb19f415-eb2b-4a4f-a582-eb9420f0df89_934x1436.png)
 
 - How much would you pay for a virtual whiteboard? Probably not $960 a year. Yet “the visual workspace for innovation” [Miro](https://miro.com/) charges $80 a month for a team of 10 people. Clearly, they’ve figured out positioning.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/84dca09c-4c46-48f7-aae4-20c6e8924015_1548x840.png)
+![Image from The ultimate guide to willingness-to-pay](https://substack-post-media.s3.amazonaws.com/public/images/84dca09c-4c46-48f7-aae4-20c6e8924015_1548x840.png)
 
 Assuming that price is a “magic number” implies that people have predetermined their willingness to pay for your product; they have a number in their head. But in reality, most of your customers haven’t thought much about it. They are deciding in **[real time](https://people.duke.edu/~dandan/webfiles/PapersPI/Constructing%20Stable%20Preferences.pdf)** what they’re willing to pay based on the information they have about the product. As a product manager, marketer, or designer, you decide what that information is. In other words, customers aren’t walking in with an unmovable POV—you *shape* their POV.
 
@@ -129,7 +129,7 @@ In reality, though, we’re price *takers*: we go to a website and it tells us t
 
 The [multiple price list method](https://www.researchgate.net/publication/24076093_Valuation_using_multiple_price_list_formats) (MPL) was developed to address this. In the BDM, respondents must state a maximum WTP (price giving). In MPL, on the other hand, the respondents must say yes or no to a list of prices (price taking).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3301769a-ff96-4767-9793-94b2a8047c78_1280x1400.png)
+![Image from The ultimate guide to willingness-to-pay](https://substack-post-media.s3.amazonaws.com/public/images/3301769a-ff96-4767-9793-94b2a8047c78_1280x1400.png)
 
 Do you want to purchase this for $35? $45? $55? This lets you simplify the incentive-compatible element, because the researcher just tells the study participant: “One of your choices will be randomly selected and we will implement it. For instance, if you select $45 and you say yes to the $45 price point, you will have to buy it. If you say no to $45, you cannot buy it.”
 
@@ -157,7 +157,7 @@ Why does he like it? It leverages **relativity**. We can’t assume that respons
 
 You can design it simply, with a couple of straightforward options:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0633942e-74eb-4a3e-8bb4-b0da27203188_1372x264.png)
+![Image from The ultimate guide to willingness-to-pay](https://substack-post-media.s3.amazonaws.com/public/images/0633942e-74eb-4a3e-8bb4-b0da27203188_1372x264.png)
 
 Alternatively, you can ask the question six or seven different times and vary attributes. Here’s an example question using the discrete-choice-based experiment method for a random product:
 
@@ -174,13 +174,13 @@ As with the other methods, we need to add incentive alignment to avoid cheap tal
 
 If you’re familiar with [conjoint analysis](https://en.wikipedia.org/wiki/Conjoint_analysis), you might rightly ask: Isn’t this just that? Yep. This is one type of conjoint. [Qualtrics says it’s the simplest and most common](https://www.qualtrics.com/experience-management/research/types-of-conjoint/). Full conjoints focus more on individual attribute trade-offs and ranking (which can be less “real world”), versus complete product choices. They also tend to be longer studies—which risks causing decision fatigue for participants. Maybe more damningly, they can be time-consuming to set up and [hard to get right](https://sawtoothsoftware.com/resources/technical-papers/a-new-approach-to-adaptive-cbc), and thus more expensive.
 
-Discrete-choice-based studies are an art and a science. To avoid a long questionnaire, you’ll need to make some strategic choices on product bundles. And you need a statistical package you can use to analyze data. SurveyMonkey has [strong examples](https://www.surveymonkey.com/market-research/resources/when-to-use-discrete-choice-models/) of this on their blog (scroll down). Qualtrics (which Irrational Labs uses) [has survey design packages](https://www.qualtrics.com/experience-management/research/types-of-conjoint/). There’s also [Conjointly](http://conjointly.com).
+Discrete-choice-based studies are an art and a science. To avoid a long questionnaire, you’ll need to make some strategic choices on product bundles. And you need a statistical package you can use to analyze data. SurveyMonkey has [strong examples](https://www.surveymonkey.com/market-research/resources/when-to-use-discrete-choice-models/) of this on their blog (scroll down). Qualtrics (which Irrational Labs uses) [has survey design packages](https://www.qualtrics.com/experience-management/research/types-of-conjoint/). There’s also [Conjointly](https://conjointly.com).
 
 ## Which WTP method should you use?
 
 The main conclusion from all of these papers is: whatever you do, include some *incentive-compatible* element. We don’t want cheap talk. People should have some skin in the game (i.e. you may have to buy this widget at the price you said!).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/81d5520e-43d4-4df1-88f6-50b8c45ab0d5_868x784.png)
+![Image from The ultimate guide to willingness-to-pay](https://substack-post-media.s3.amazonaws.com/public/images/81d5520e-43d4-4df1-88f6-50b8c45ab0d5_868x784.png)
 
 In a clever study on [pricing a new cleaning product](https://sci-hub.se/10.1509/jmkr.48.1.172), researchers examined four different WTP methods, comparing them against real purchase data from an online store where purchase was mandatory. What they found out: incentive-compatible methods aligned more closely with actual WTP than non-incentive-compatible ones. This wasn’t just due to lower price estimates, but also because more participants said “would not purchase” in the incentive-compatible conditions.
 
@@ -228,7 +228,7 @@ How much you’d pay for this 10GB widget depends on how the widget is described
 
 Don’t ask event planners to evaluate IT software. You need a good screener to ensure that the people who answer your questions represent the actual audience you’ll be selling to.
 
-For a consumer or non-niche audience, I recommend [Prolific](https://www.prolific.com/). Recruiting 1,000 people for a 10-minute study would cost you $2,000. Irrational Labs uses this for our work (sign up via [this link](https://app.prolific.com/register/researcher/email) to get $10 off your first study). Other reputable tools for recruiting samples include [Sago](http://sago.com), [Guidepoint](http://guidepoint.com), [Disqo](https://www.disqo.com/solutions/researchers/), and [Respondent](https://www.respondent.io/).
+For a consumer or non-niche audience, I recommend [Prolific](https://www.prolific.com/). Recruiting 1,000 people for a 10-minute study would cost you $2,000. Irrational Labs uses this for our work (sign up via [this link](https://app.prolific.com/register/researcher/email) to get $10 off your first study). Other reputable tools for recruiting samples include [Sago](https://sago.com), [Guidepoint](https://guidepoint.com), [Disqo](https://www.disqo.com/solutions/researchers/), and [Respondent](https://www.respondent.io/).
 
 If you have a B2B specialized product, get scrappy. Does your audience hang out online somewhere (newsletters, forums, or Slack groups) where you could post a study? Or people they follow online who could promote your study?
 
@@ -242,7 +242,7 @@ Can’t do this? Try offering a product at a particular price instead, then givi
 
 Change my perception of your product’s value, and you’ll also change my WTP (and your conversions too). Price goes beyond a number. The lowest-cost way to impact your revenue is to better help people see and understand how your product benefits them. Ideally, you should include a clickable website, a demo video, or real mock-ups in your survey.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/45588139-9b8f-4176-8c46-97cc9464453b_968x756.png)
+![Image from The ultimate guide to willingness-to-pay](https://substack-post-media.s3.amazonaws.com/public/images/45588139-9b8f-4176-8c46-97cc9464453b_968x756.png)
 
 ## Here are templates to run your own studies
 

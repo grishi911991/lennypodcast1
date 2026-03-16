@@ -4,10 +4,10 @@ subtitle: "The fifteen best ways to inspire new ideas, and three to avoid"
 date: "2019-06-14"
 type: "newsletter"
 tags: ["strategy", "design", "leadership", "b2b", "product-management"]
-word_count: 303
+word_count: 312
 ---
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b2d1fab9-9ee8-49d4-920d-33bdc6d0d8c6_2600x1966.jpeg)](https://substackcdn.com/image/fetch/$s_!Qty1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb2d1fab9-9ee8-49d4-920d-33bdc6d0d8c6_2600x1966.jpeg)
+[![Image from Where Great Product Roadmap Ideas Come From](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b2d1fab9-9ee8-49d4-920d-33bdc6d0d8c6_2600x1966.jpeg)](https://substackcdn.com/image/fetch/$s_!Qty1!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb2d1fab9-9ee8-49d4-920d-33bdc6d0d8c6_2600x1966.jpeg)
 
 1. Talking to customers 👂️
 2. Talking to employees who talk to customers (e.g. sales, customer support, marketing) 🤗

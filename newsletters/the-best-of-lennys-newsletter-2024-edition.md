@@ -4,7 +4,7 @@ subtitle: "My all-time best posts and podcast episodes, categorized by the probl
 date: "2024-12-17"
 type: "newsletter"
 tags: ["newsletter", "growth", "design", "leadership", "career", "strategy"]
-word_count: 2083
+word_count: 2128
 ---
 
 *👋 Welcome to this month’s ✨ **free edition** ✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. If you’re not a subscriber, here’s what you missed this month:*
@@ -19,20 +19,20 @@ This was a big year for me—the biggest of my career:
 
 1. We hosted the first-ever **[Lenny and Friends Summit](https://lennyssummit.com/).** It was a huge undertaking, and a smashing success. [I shared some reflections](https://www.linkedin.com/posts/lennyrachitsky_some-reflections-on-the-lenny-and-friends-activity-7256770312699076609-zxJQ/), and [most of the videos](https://www.youtube.com/playlist?list=PL2fLjt2dG0N4z9w9pkeMgdPq2xcpME_N2) from the Summit are now online. Here’s a photo of the audience when I asked who came from outside the Bay Area.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/fd3bb713-ca29-473b-a7ba-7957e6649eb1_4032x3024.jpeg)
+![Image from The Best of Lenny’s Newsletter—2024 Edition](https://substack-post-media.s3.amazonaws.com/public/images/fd3bb713-ca29-473b-a7ba-7957e6649eb1_4032x3024.jpeg)
 
 2. [The reader community](https://www.lennysnewsletter.com/p/community) organized a record 287 meetups globally this year, including in cities like Cape Town, Cairo, Mexico City, Shanghai, Prague, Mumbai, Warsaw, Riyadh, and Zurich.
 
 3. The [newsletter](https://www.lennysnewsletter.com) hit 900,000 subscribers, and continues to be the #1 business newsletter on Substack.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ccc6a0e6-0812-470e-a767-3fb48e7c7df1_1312x972.png)
+![Image from The Best of Lenny’s Newsletter—2024 Edition](https://substack-post-media.s3.amazonaws.com/public/images/ccc6a0e6-0812-470e-a767-3fb48e7c7df1_1312x972.png)
 4. The [podcast](https://www.lennysnewsletter.com/podcast) crossed 10 million downloads, and is already approaching 20 million. It also continues to be a top-10 tech podcast globally. The two stats I’m most proud of:
 
 1. A 5.0- and 4.9-star rating on Apple and Spotify, respectively. Few podcasts of this scale continue to be so highly rated.
-   2. It’s the #1 most listened-to podcast for over 25,000 people on Spotify 😮![](https://substack-post-media.s3.amazonaws.com/public/images/b3cb17e2-dbbc-4b51-b4b0-30c108020bb2_1080x1080.png)
+   2. It’s the #1 most listened-to podcast for over 25,000 people on Spotify 😮![Image from The Best of Lenny’s Newsletter—2024 Edition](https://substack-post-media.s3.amazonaws.com/public/images/b3cb17e2-dbbc-4b51-b4b0-30c108020bb2_1080x1080.png)
 5. The [YouTube channel](https://www.youtube.com/@LennysPodcast) crossed 200,000 subscribers and 1 million hours watched. 😮 They sent me this fun plaque to celebrate 100,000 subscribers earlier this year.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8cc750b7-f4c5-4ea2-9fc0-5627306c18c1_3072x4096.jpeg)
+![Image from The Best of Lenny’s Newsletter—2024 Edition](https://substack-post-media.s3.amazonaws.com/public/images/8cc750b7-f4c5-4ea2-9fc0-5627306c18c1_3072x4096.jpeg)
 6. I launched [Lennybot](https://www.lennybot.com/)! I’m increasingly convinced this is the future of this newsletter, and that my job is to feed it more great content. When you play with it, make sure to check out the “call” feature.
 
 **Looking ahead, a few things I’m planning to explore in 2025 (no promises!):**
@@ -45,7 +45,7 @@ This was a big year for me—the biggest of my career:
 
 Now, on to this week’s post. Below I’ve collected my best posts and podcast episodes of all time—from day one until now—categorized by the problem you need solved.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3e4c433e-6433-4d45-9f2b-a824dc70c517_1456x720.jpeg)
+![Image from The Best of Lenny’s Newsletter—2024 Edition](https://substack-post-media.s3.amazonaws.com/public/images/3e4c433e-6433-4d45-9f2b-a824dc70c517_1456x720.jpeg)
 
 ### I want to learn to build better products
 

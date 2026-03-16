@@ -1,9 +1,10 @@
 ---
 title: "Should I become a product manager"
+subtitle: "> ## Q: I'm considering venturing into product management after being a software engineer for 3 years"
 date: "2021-01-19"
 type: "newsletter"
 tags: ["leadership", "product-management", "design", "engineering", "strategy", "career"]
-word_count: 1404
+word_count: 1412
 ---
 
 > ## Q: I'm considering venturing into product management after being a software engineer for 3 years. Primarily, because I feel I would enjoy it more (based on my perception at least). What are some markers I should look for?
@@ -20,7 +21,7 @@ To help you in your decision-making process, let’s first make sure you underst
 
 ### What you spend your time doing as a product manager
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/49b1bea7-35e2-440c-aa08-93272dd55981_1200x675.png)
+![Image from Should I become a product manager](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/49b1bea7-35e2-440c-aa08-93272dd55981_1200x675.png)
 
 As a product manager, your days are made up of three types of work:
 

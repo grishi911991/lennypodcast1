@@ -4,7 +4,7 @@ subtitle: "And that’s OK"
 date: "2023-05-16"
 type: "newsletter"
 tags: ["startups", "design", "strategy", "pricing", "growth", "leadership"]
-word_count: 2593
+word_count: 2609
 ---
 
 > ## Q: I’m told my idea isn’t “venture-scale.” What does that mean?
@@ -29,7 +29,7 @@ A high bar indeed.
 
 #### Making something people want is not enough
 
-You often hear about the importance of [making something people want](http://www.paulgraham.com/good.html), but that’s just step one. If not *enough* people want what you’ve built, or you *can’t make enough* money from these people, you won’t be able to build a venture-scale business. But, again, that’s OK. You can still build a great business. Here are some ideas that will (probably) never be venture-scale businesses but can still be great revenue-generating businesses (and many already are):
+You often hear about the importance of [making something people want](https://www.paulgraham.com/good.html), but that’s just step one. If not *enough* people want what you’ve built, or you *can’t make enough* money from these people, you won’t be able to build a venture-scale business. But, again, that’s OK. You can still build a great business. Here are some ideas that will (probably) never be venture-scale businesses but can still be great revenue-generating businesses (and many already are):
 
 1. On-demand car washing
 2. In-home chefs-as-a-service
@@ -90,7 +90,7 @@ On a scale of 1 to 10, how painful is the status quo? Is it a 9-10, or is it 4-5
 
 Top VCs generally prefer to invest in software-driven businesses. Businesses that grow by adding bodies (e.g. hiring more plumbers), buildings (e.g. opening retail locations), or hardware (e.g. watches) tend to take a lot more time and capital. They also generally make lower margins. Software, on the other hand, can scale infinitely and is very cost-efficient. This is why companies that are high-margin [are valued so much higher](https://medium.com/@harlemcapital/why-are-vcs-obsessed-with-software-38a4c48cbb08) and why “[software is eating the world](https://a16z.com/2011/08/20/why-software-is-eating-the-world/).”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6b7a16ca-0992-46df-8547-c4cc100e3e7c_2172x1214.jpeg)
+![Image from Your startup idea probably isn’t venture-scale](https://substack-post-media.s3.amazonaws.com/public/images/6b7a16ca-0992-46df-8547-c4cc100e3e7c_2172x1214.jpeg)
 
 As [Nina Achadjian](https://www.linkedin.com/in/nina-achadjian/) touched on above:
 
@@ -143,7 +143,7 @@ If you’ve had any experience bootstrapping, or raising money and finding out y
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people who are passively open to new opportunities. I hand-review every application, and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7bb5a176-c0ea-4970-8937-a09a9f0871c6_1492x1194.png)
+![Image from Your startup idea probably isn’t venture-scale](https://substack-post-media.s3.amazonaws.com/public/images/7bb5a176-c0ea-4970-8937-a09a9f0871c6_1492x1194.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

@@ -4,7 +4,7 @@ subtitle: "By special guest contributor Carole Robin, co-creator of Stanford's �
 date: "2021-05-18"
 type: "newsletter"
 tags: ["leadership", "product-management", "newsletter", "startups", "design", "growth"]
-word_count: 2617
+word_count: 2635
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a ✨ **once-a-month-free-edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*
@@ -29,7 +29,7 @@ I’ve had my own trials and tribulations with my co-founder, and what I’ve le
 
 *by Carole Robin*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6bde66e5-3cf6-48d6-b771-b95cba1f892e_1600x1067.jpeg)
+![Image from Healing your co-founder relationship](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6bde66e5-3cf6-48d6-b771-b95cba1f892e_1600x1067.jpeg)
 
 Most co-founder relationships start out with excitement, alignment, appreciation, respect, and a great deal of energy and enthusiasm. If those feelings between or among you were not present, you would not in all likelihood have decided to start a venture together. And as is the case in all relationships, co-founders go through ups and downs with each other. How and if they weather the downs is the difference between staying together and parting ways. It also has a major impact on the health of the organization.
 
@@ -39,7 +39,7 @@ When the relationships go awry, a good place to start is to consider what is goi
 
 It isn’t always that easy to identify our feelings. Often there may be more than one, they might be jumbled, or they might seem contradictory (for example, you love your co-founder, but there are things she does that drive you crazy). The course syllabus includes a [Vocabulary of Feelings](https://www.dropbox.com/s/s3zo7z4ut1gg69q/Vocabulary%20of%20Feelings_v3.pdf?dl=0), which turns out to be a tool that students use for decades after graduation. We’ve included it in our book’s appendix.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0be06a3b-bfba-4bab-ab7e-7a83ec721392_2986x2750.png)
+![Image from Healing your co-founder relationship](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0be06a3b-bfba-4bab-ab7e-7a83ec721392_2986x2750.png)
 
 ### **Explore the root causes of tension**
 
@@ -57,7 +57,7 @@ While there is a tendency to see the problem as “the other,” it’s importan
 
 There is another potential area of commonality, which is that if you are having trouble with the way I am showing up, maybe others are as well. That could move our conversation from “me vs. you” to a joint concern. It is also important to consider raising issues like this in ways that are likely to lead to a productive exchange. That requires “**sticking with your reality,**” a concept central to the Stanford course and the book. In any interaction between two people, there are actually three realities, as illustrated below. Initially, this man knows only two of the three—his intent/motives and his behavior. Likewise, this woman knows his behavior and its impact on her. Reality #2 is the only one they *both* know. The model includes a metaphorical net, as shown, between Reality #1 (his) and Reality #2, his behavior.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/808408c3-8737-4abe-9248-faae7447e39a_960x540.png)
+![Image from Healing your co-founder relationship](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/808408c3-8737-4abe-9248-faae7447e39a_960x540.png)
 
 If she can stick with the two “realities,” she knows she might say something like, “This is the third time this month you have decided you want to do something different than what we agreed to after discussing all the pros and cons multiple times” (his behavior, known to both of them) “and I am feeling more and more frustrated” (the impact on her) “and if this is becoming a problem for me, I’m also concerned this might be discouraging for others, which is another reason I think it is important that we talk about it.” Notice how in raising the issue in this way, she has stayed on her side of the “net,” meaning she has not attributed a motive, imputed any intent, or made any judgment. If she had gone over the net, she would have said, “You always have to have the last word” or “I feel that you don’t know what you want” (which does not have a single feeling word in it), which would likely make him defensive and argumentative.
 

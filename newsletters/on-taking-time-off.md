@@ -4,7 +4,7 @@ subtitle: "By special guest contributor DJ DiDonna, founder of The Sabbatical Pr
 date: "2021-04-20"
 type: "newsletter"
 tags: ["career", "leadership", "design", "newsletter", "organization", "analytics"]
-word_count: 2744
+word_count: 2780
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a ✨ **once-a-month-free-edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*
@@ -13,7 +13,7 @@ word_count: 2744
 
 I took a sabbatical while at Airbnb and it was one of the most transformative experiences of my life. I wouldn’t be doing this newsletter if not for that experience.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e00f4337-2f57-4d72-99bb-0df779595c5c_1080x809.jpeg)
+![Image from On taking time off](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e00f4337-2f57-4d72-99bb-0df779595c5c_1080x809.jpeg)
 
 I took three months off (after seven long years), and did all the cliche things—traveling, reading, a 10-day silent meditation retreat. Also a lot of days of nothing at all. I had every intention to come back to work after it was over, but by the end of it, it was crystal clear to me that I was ready to move on to a new adventure. I vividly remember checking my email about halfway through the sabbatical and distinctly feeling my heart dropping. My heart was no longer in the work. I didn’t yet know what I wanted to do next, but I knew it was time to shake things up.
 
@@ -29,16 +29,16 @@ Thus, I’ve decided to devote an entire issue to the topic of sabbaticals, and 
 
 *by DJ DiDonna*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f4dc10d7-9337-4930-8ec8-891ccc8995e2_6074x4480.jpeg)
+![Image from On taking time off](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f4dc10d7-9337-4930-8ec8-891ccc8995e2_6074x4480.jpeg)
 > **Q: I’ve always wanted to take extended time off from work – a sabbatical – but have never mustered up the courage to do so. Is it a good idea? How do I get the most out of my time off, and what pitfalls should I avoid?**
 
 First, you’re on the right track—I’ve interviewed more than 250 people from all walks of life, and I’ve never spoken to anyone who regretted taking time off. (And this includes people who got divorced while on sabbatical as well as those who spent most of their time off caring for a dying loved one.)
 
 > **Instead, people call their time off transformational, life-changing, and one of the best decisions of their lives.**
 
-This near-universal reaction is what spurred me to transition from a [fintech founder](https://www.nytimes.com/2013/12/31/business/credit-scores-from-a-test-not-a-history.html) to starting a research and advocacy organization on extended leave: [The Sabbatical Project.](http://thesabbaticalproject.com/) Our academic [research](https://www.thesabbaticalproject.org/research1) suggests that sabbaticals are a “peak life experience,” right up there with having a baby, getting married, and other life-defining moments.
+This near-universal reaction is what spurred me to transition from a [fintech founder](https://www.nytimes.com/2013/12/31/business/credit-scores-from-a-test-not-a-history.html) to starting a research and advocacy organization on extended leave: [The Sabbatical Project.](https://thesabbaticalproject.com/) Our academic [research](https://www.thesabbaticalproject.org/research1) suggests that sabbaticals are a “peak life experience,” right up there with having a baby, getting married, and other life-defining moments.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/919a1dc4-fb61-4164-9a1a-4388787d9162_1000x590.jpeg)
+![Image from On taking time off](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/919a1dc4-fb61-4164-9a1a-4388787d9162_1000x590.jpeg)
 
 BUT, considering how bad we are at taking time off from work in general\*, there are two lessons to learn about how to best take advantage of such a unique and powerful opportunity:
 
@@ -69,7 +69,7 @@ Most people in our study described needing at least six weeks(!) just to lose th
 
 Why does it take so much time? In our study, we found that sabbaticals create a safe, “liminal space” for transitioning across identities. This “identity workspace”—think of it like a yoga room or dojo for your personal development—allows us to reflect upon, and experiment with, our lives. For example, one of our interviewees spent several months working at an ecolodge in Hawaii to see if that was an attractive pre-retirement goal (it wasn’t).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2b5b64b1-963b-4a71-95b2-3b5ef7dfa92b_534x540.jpeg)
+![Image from On taking time off](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2b5b64b1-963b-4a71-95b2-3b5ef7dfa92b_534x540.jpeg)
 
 All of this to say: don’t short circuit your ability to fully rest, recover and experiment. Assign a block of time during which you will give yourself permission to be “off” from routine life. And yes, if you’re taking a sabbatical between jobs, commit to abstaining from job-searching. Opportunities will be there when you return and you’ll have a better story to tell if you give yourself time to do it right! Take this former attorney’s story:
 
@@ -85,7 +85,7 @@ Our research suggests that two other activities can be just as crucial for disco
 
 Somatic activities are simply those which [utilize your body.](https://www.nytimes.com/2009/05/24/magazine/24labor-t.html) Getting out of your head [heals you](https://hbr.org/2005/11/are-you-working-too-hard) and stimulates your creativity. Whether it’s yoga teacher training or ceramics class, [find a way to reconnect](https://www.npr.org/templates/story/story.php?storyId=106513632) your disembodied “knowledge worker” self with your flesh and bones. I remodeled my kitchen by myself, and rebuilt a deck with my cousin. It was horrible. It was also great!
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4f99816b-9d4c-47f0-b188-0d970b306605_1276x851.jpeg)
+![Image from On taking time off](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4f99816b-9d4c-47f0-b188-0d970b306605_1276x851.jpeg)
 
 Time in nature by itself has been shown to have transformative effects on mood, creativity, and fulfillment. Combine this with the extended time and space that sabbaticals offer, and getting outdoors accomplishes several things at once: it activates your body, forces isolation from regular life, and provides a chance to conquer hard-won physical goals.
 
@@ -105,7 +105,7 @@ It can be very difficult to fit a sabbatical into life, but our research suggest
 
 A: Yes, it’s okay to work, just don’t *Work*. Doing anything that resembles your current job will make it more difficult to reap the benefits of time off. Even if it’s “just a few hours consulting.” Those hours will expand to fill more time, prevent you from spur-of-the-moment planning, and in general, defeat the purpose of disconnecting from your work identity. If your “work” is experimenting with a new thing altogether, like being a [photographer](https://www.thesabbaticalproject.org/stories/marielena), or [sound healer,](https://www.thesabbaticalproject.org/stories/zhalisa) or trying to [cram as many national parks in 60 days off as possible](https://www.thesabbaticalproject.org/stories/justin), by all means, knock yourself out. Just be careful when using your time off to start a company…
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4af1d14d-a004-4a48-868c-df023f7b889c_1600x1202.jpeg)
+![Image from On taking time off](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4af1d14d-a004-4a48-868c-df023f7b889c_1600x1202.jpeg)
 
 #### **Q: I have a partner and/or kids - is it worth the effort? How should we do it?**
 

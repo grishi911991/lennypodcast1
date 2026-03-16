@@ -4,12 +4,12 @@ subtitle: "The biggest surprises about the switch, advice for setting yourself u
 date: "2020-10-13"
 type: "newsletter"
 tags: ["leadership", "product-management", "strategy", "design", "career", "growth"]
-word_count: 2025
+word_count: 2037
 ---
 
 ## **Q: What, in concrete terms, does the jump from Senior PM to manager of PMs look like and how do you set yourself up for that move?**
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8a55faa2-7e01-4bbc-8f06-7eabb8cc530e_4368x2912.jpeg)](https://unsplash.com/photos/QozzJpFZ2lg)
+[![Image from Moving from IC product manager to manager of product managers](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8a55faa2-7e01-4bbc-8f06-7eabb8cc530e_4368x2912.jpeg)](https://unsplash.com/photos/QozzJpFZ2lg)
 
 I moved into a PM manager role about four years into my PM career. There were a lot of surprises in the new role, and I hadso much impostor syndrome, but I never once wanted to go back. Having other amazing PMs doing the work — better than I would — what a dream!
 
@@ -165,7 +165,7 @@ That’s it for this week!
 ## **🔥 Job opportunities**
 
 1. **Product**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4124465003), [ClassDojo](https://boards.greenhouse.io/classdojo/jobs/2075731), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Product Hunt](https://www.notion.so/Head-of-Product-Product-Hunt-9d11d30d491a475c970accdb94eadc71)
-2. **Growth**: [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](http://levels.link/growth), [Shef](https://angel.co/company/shef-1/jobs/883288-head-of-marketplace-expansion), [Wren](https://projectwren.com/careers/marketing-generalist)
+2. **Growth**: [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](https://levels.link/growth), [Shef](https://angel.co/company/shef-1/jobs/883288-head-of-marketplace-expansion), [Wren](https://projectwren.com/careers/marketing-generalist)
 3. **Design**: [Pachama](https://jobs.lever.co/pachama/f4f49853-9d59-4dcc-9d0b-143ca63a53d2), [Office Hours](https://docs.google.com/document/d/1_aHEl08ahc6NjOhwmi9GQlNv8CvlOwf8hL-FyCrmAes/edit), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444), [Watershed](https://www.notion.so/Designer-Watershed-7cb7bf8bd750432399d36e83e4e32391)
 4. **Engineering manager**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003)
 5. **Frontend engineer**: [Cascade](https://www.cascade.io/jobs/front-end-product-engineer), [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Transform](https://transformdata.io/careers/)

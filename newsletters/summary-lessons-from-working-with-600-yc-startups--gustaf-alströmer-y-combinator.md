@@ -1,12 +1,13 @@
 ---
 title: "Summary: Lessons from working with 600+ YC startups | Gustaf Alströmer (Y Combinator, Airbnb)"
+subtitle: "Gustaf Alströmer is a Group Partner at Y Combinator, where he has worked with over 600 startups"
 date: "2024-08-13"
 type: "newsletter"
 tags: ["startups", "engineering", "design", "strategy", "leadership", "podcast"]
 word_count: 1734
 ---
 
-[Gustaf Alströmer](https://twitter.com/gustaf) is a Group Partner at [Y Combinator](http://ycombinator.com), where he has worked with over 600 startups. He’s also a fellow [Airbnb alumnus](http://gustafalstromer.com) along with Lenny and started the original Airbnb growth team.
+[Gustaf Alströmer](https://twitter.com/gustaf) is a Group Partner at [Y Combinator](https://ycombinator.com), where he has worked with over 600 startups. He’s also a fellow [Airbnb alumnus](https://gustafalstromer.com) along with Lenny and started the original Airbnb growth team.
 
 > If I drill down what makes companies fail, it’s quite simple. It’s just like they don’t talk to users, which means they don’t find product-market fit. And if they don’t find product-market fit, nothing else really matters. What mistakes  people make is all about that. It’s all about talking to customers and learning that you’re building something that’s actually useful. YC Slack headline is “Make things people want,” and it’s still true and it’s always going to be true.
 
@@ -21,7 +22,7 @@ You can also see the episode [transcript](https://www.lennyspodcast.com/lessons-
 
 ### [Motivations for starting companies ▶️](https://www.youtube.com/watch?v=ZoKLofsp8u0&t=631s)
 
-- “I disagree with [Elad Gil](http://twitter.com/eladgil) that starting up is an act of desperation; most founders start from a positive place.”
+- “I disagree with [Elad Gil](https://twitter.com/eladgil) that starting up is an act of desperation; most founders start from a positive place.”
 - Motivations can be diverse: solving technical problems, proving oneself, having a grand mission, or simply wanting to be successful. Motivation doesn’t necessarily determine success, and we have seen motivations change over time, e.g. just running the company and enjoying the process of building something big, even if the idea is not grand or shiny.
 - Being clear on the motivations also improves conflict resolution and self-awareness among co-founders.
 - Don’t start a company as a career step: If you’re successful, it will most likely be your entire career, and if it’s not successful, that’s not something you generally aspire to.
@@ -91,7 +92,7 @@ Are successful founders more focused on...?
 - Gustaf and David Rusenko (CEO of Weebly) wrote a [request for startups](https://www.ycombinator.com/blog/rfs-climatetech) in climate tech with a detailed list of ideas and areas of opportunity, and have invested in over 130 companies. It’s not just about doing good for the world; it has strong economic incentives as well, Tesla being a good example.
 - Software founders are realizing their skills are relevant in addressing climate change. What’s needed are core PM and engineering skills, not necessarily deep scientific knowledge or domain expertise.
 - Decarbonization and carbon removal require changes in transportation, energy, and home heating.
-- In shipping, [Seabound](https://www.seabound.co/) focuses on carbon capture and removal for ships, while [Fleetzero](http://fleetzero.com) builds electric ships. Carbon accounting and recommendation systems help companies track and reduce emissions like Unravel Carbon (Singapore), [Carbon Chain](https://www.carbonchain.com/) (U.K.), and [Sinai](https://www.ycombinator.com/companies/sinai) (Bay Area). [Enode](http://enode.com) is building a software platform for EV chargers and home energy systems, similar to Plaid. [Statiq](http://statiq.in) is the Airbnb for EV charging in India, creating a bottom-up EV charging system and platform. Aviation startups include [Heart Aerospace](http://heartaerospace.com) and [Right Electric](http://rightelectric.com), which focus on battery electric planes for commercial aviation.
+- In shipping, [Seabound](https://www.seabound.co/) focuses on carbon capture and removal for ships, while [Fleetzero](https://fleetzero.com) builds electric ships. Carbon accounting and recommendation systems help companies track and reduce emissions like Unravel Carbon (Singapore), [Carbon Chain](https://www.carbonchain.com/) (U.K.), and [Sinai](https://www.ycombinator.com/companies/sinai) (Bay Area). [Enode](https://enode.com) is building a software platform for EV chargers and home energy systems, similar to Plaid. [Statiq](https://statiq.in) is the Airbnb for EV charging in India, creating a bottom-up EV charging system and platform. Aviation startups include [Heart Aerospace](https://heartaerospace.com) and [Right Electric](https://rightelectric.com), which focus on battery electric planes for commercial aviation.
 - Climate tech is a profitable market, with battery prices and solar costs decreasing and wind power increasing. In the past 12 months: 1. Political change: In the U.S., the Inflation Reduction Act supports green energy and onshoring supply chains for the green economy. 2. Corporations as customers: Fortune 100 companies now invest in decarbonization solutions due to pressure from shareholders, governments, and public promises.
 
 ### [Lightning round ▶️](https://www.youtube.com/watch?v=ZoKLofsp8u0&t=4609s)

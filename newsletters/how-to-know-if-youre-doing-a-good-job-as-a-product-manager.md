@@ -4,7 +4,7 @@ subtitle: "The three things you need to get right"
 date: "2021-06-29"
 type: "newsletter"
 tags: ["leadership", "product-management", "newsletter", "design", "career", "organization"]
-word_count: 1373
+word_count: 1403
 ---
 
 > ## Q: I recently transitioned into a PM role, and I never quite know if I’m doing a good job. We have career ladders and performance reviews, but day to day, how can I tell if I’m doing what I should be doing?
@@ -19,7 +19,7 @@ There was a period a few years into my PM career when I was certain that if I ma
 
 Answer yes to these questions and you’re doing great. Answer no to any of them and you’re doing OK. Answer no to all of them and you’re failing.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/80b3319b-4845-4af7-9e1c-6fc9aeb06e63_2400x1350.png)
+![Image from How to know if you're doing a good job as a product manager](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/80b3319b-4845-4af7-9e1c-6fc9aeb06e63_2400x1350.png)
 
 ### 1. **Is your team delivering business impact?**
 
@@ -63,7 +63,7 @@ It’s easy to over-index here and focus *too* much on people liking you and doi
 
 The PM role is weird and complicated, but I hope the above gives a clearer sense of what your company is looking for from you. As a final takeaway, here’s a handy guide to help you get a sense of whether you’re doing a good job as a PM:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f9b3b250-3bd7-424a-9ea7-041262679bbb_2400x1350.png)
+![Image from How to know if you're doing a good job as a product manager](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f9b3b250-3bd7-424a-9ea7-041262679bbb_2400x1350.png)
 
 ### 📚 Further study
 

@@ -4,20 +4,20 @@ subtitle: "An exclusive companion piece to today's First Round Review"
 date: "2020-10-06"
 type: "newsletter"
 tags: ["growth", "strategy", "leadership", "design", "engineering", "b2c"]
-word_count: 1753
+word_count: 1809
 ---
 
 ### ✨ Special edition: This is a companion piece to today’s First Round Review ✨
 
 My friend [Dan Hockenmaier](https://www.linkedin.com/in/dan-hock) and I published an essay on consumer business growth strategy in [today’s First Round Review](https://firstround.com/review/drive-growth-by-picking-the-right-lane-a-customer-acquisition-playbook-for-consumer-startups/):
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/40792072-f1f0-4a0f-a788-dce615e3b254_2788x852.png)](https://firstround.com/review/drive-growth-by-picking-the-right-lane-a-customer-acquisition-playbook-for-consumer-startups/)
+[![Image from Top 5 most interesting things about Booking.com's early growth strategy – Issue](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/40792072-f1f0-4a0f-a788-dce615e3b254_2788x852.png)](https://firstround.com/review/drive-growth-by-picking-the-right-lane-a-customer-acquisition-playbook-for-consumer-startups/)
 
 For the piece, I interviewed [Arthur Kosten](https://www.linkedin.com/in/arthurkosten/), CMO of Booking.com from 2003 to 2012. A number of fascinating insights had to be cut from our chat (for brevity’s sake) and instead of leaving them on the cutting-room floor, I’m sharing them in this exclusive companion post. I hope you find this as fascinating as I did.
 
 # An inside look at Booking.com's early growth strategy
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b5de2ed5-38eb-43b4-a794-eb12d15d0d39_1714x804.png)](https://skift.com/oral-history-of-booking-acquisition/)
+[![Image from Top 5 most interesting things about Booking.com's early growth strategy – Issue](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b5de2ed5-38eb-43b4-a794-eb12d15d0d39_1714x804.png)](https://skift.com/oral-history-of-booking-acquisition/)
 
 Booking.com has been a fascinating company to watch, particularly for someone working on growth at Airbnb (aka me). Not only did they grow from a tiny startup in the Netherlands to [one of the greatest acquisitions of all time](https://skift.com/oral-history-of-booking-acquisition/), they’ve also always been world-class at one central skill: performance marketing.
 
@@ -67,7 +67,7 @@ As an outsider, I’ve always wondered how they did this. I was fortunate to get
 >
 > Critical to getting this Product-Market Fit right was our obsession with conversion improvements and A/B testing. Each A/B test that increased bookings, or monetization, increased the performance of marketing campaigns. Conversion improvements made unviable campaigns viable, improved competitiveness of existing campaigns, and further improved ROI on campaigns where we already were #1 — allowing us to invest those margins in new frontiers for the business.
 >
-> [![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ffa33a62-d5d7-4f77-a8e7-d3ddd0eaff25_1462x1256.png)](https://substackcdn.com/image/fetch/$s_!EVKg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fffa33a62-d5d7-4f77-a8e7-d3ddd0eaff25_1462x1256.png)
+> [![Image from Top 5 most interesting things about Booking.com's early growth strategy – Issue](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ffa33a62-d5d7-4f77-a8e7-d3ddd0eaff25_1462x1256.png)](https://substackcdn.com/image/fetch/$s_!EVKg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fffa33a62-d5d7-4f77-a8e7-d3ddd0eaff25_1462x1256.png)
 >
 > ###### Source: [HBR](https://www.hbs.edu/faculty/Pages/item.aspx?num=55158)
 >
@@ -87,7 +87,7 @@ As an outsider, I’ve always wondered how they did this. I was fortunate to get
 >
 > **At this time Expedia was 100x bigger than us, but with this approach we could pretend we were a big company in each of these specific cities, because no one knew we didn't have any supply anywhere else.** When people land on one of our landing pages, they were like wow, so many hotels in this city!”
 >
-> [![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d882ee3d-2bed-4a8d-896f-65b66c4d05e1_982x836.jpeg)](https://substackcdn.com/image/fetch/$s_!EUEl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fd882ee3d-2bed-4a8d-896f-65b66c4d05e1_982x836.jpeg)
+> [![Image from Top 5 most interesting things about Booking.com's early growth strategy – Issue](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d882ee3d-2bed-4a8d-896f-65b66c4d05e1_982x836.jpeg)](https://substackcdn.com/image/fetch/$s_!EUEl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fd882ee3d-2bed-4a8d-896f-65b66c4d05e1_982x836.jpeg)
 
 ### 5. They used Google Translate for localization
 
@@ -102,7 +102,7 @@ Till next week!
 ## **🔥 Job opportunities**
 
 - **Product**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4124465003), [Chime](https://www.chime.com/job-openings/?gh_jid=4778800002), [ClassDojo](https://boards.greenhouse.io/classdojo/jobs/2075731), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Product Hunt](https://www.notion.so/Head-of-Product-Product-Hunt-9d11d30d491a475c970accdb94eadc71)
-- **Growth**: [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](http://levels.link/growth), [Shef](https://angel.co/company/shef-1/jobs/883288-head-of-marketplace-expansion), [Wren](https://projectwren.com/careers/marketing-generalist)
+- **Growth**: [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](https://levels.link/growth), [Shef](https://angel.co/company/shef-1/jobs/883288-head-of-marketplace-expansion), [Wren](https://projectwren.com/careers/marketing-generalist)
 - **Design**: [Pachama](https://jobs.lever.co/pachama/f4f49853-9d59-4dcc-9d0b-143ca63a53d2), [Office Hours](https://docs.google.com/document/d/1_aHEl08ahc6NjOhwmi9GQlNv8CvlOwf8hL-FyCrmAes/edit), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444), [Watershed](https://www.notion.so/Designer-Watershed-7cb7bf8bd750432399d36e83e4e32391)
 - **Engineering manager**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003), [Chime](https://www.chime.com/job-openings/?gh_jid=4225358002), [Snackpass](https://jobs.lever.co/snackpass/00505223-bc85-4c28-8e4b-31217d05c2de)
 - **Frontend engineer**: [Cascade](https://www.cascade.io/jobs/front-end-product-engineer), [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Runway](https://www.notion.so/A-Product-first-Frontend-Engineer-beae09e5ae034664a38cb26573e8d403), [Transform](https://transformdata.io/careers/)

@@ -4,7 +4,7 @@ subtitle: "10 more timeless essays you probably haven’t read but should"
 date: "2025-08-12"
 type: "newsletter"
 tags: ["design", "newsletter", "startups", "strategy", "leadership", "growth"]
-word_count: 2218
+word_count: 2254
 ---
 
 *👋 Welcome to a **🔒 paid edition 🔒** of my weekly newsletter. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny)***
@@ -21,7 +21,7 @@ I’m not including books here—that list is yet to come. If you have suggestio
 
 *You can listen to this post in convenient podcast form here: [Spotify](https://open.spotify.com/show/0IIunA06qMtrcQLfypTooj) / [Apple](https://podcasts.apple.com/us/podcast/lennys-reads/id1810314693) / [YouTube](https://www.youtube.com/@lennysreads)*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/77f6a1f9-9234-41fc-b5ee-d4e1c0e3d07b_2912x1940.png)
+![Image from Essential reading for product builders—part 2](https://substack-post-media.s3.amazonaws.com/public/images/77f6a1f9-9234-41fc-b5ee-d4e1c0e3d07b_2912x1940.png)
 
 ### **1. [Building Products](https://medium.com/the-year-of-the-looking-glass/building-products-91aa93bea4bb), by Julie Zhuo**
 
@@ -46,7 +46,7 @@ I’m not including books here—that list is yet to come. If you have suggestio
 >
 > ‘Answer,’ ‘A,’ answer first at the top of a pyramid. Pyramid-shape your evidence underneath it, and it has to resolve the complication 100%. […] Every conversation in [your] life is an opportunity to SCQA. Friends, loved ones, pets, conversations at the deli counter, everything.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b4b4289c-bfc8-4853-a95a-f0d7a41aa076_676x398.png)
+![Image from Essential reading for product builders—part 2](https://substack-post-media.s3.amazonaws.com/public/images/b4b4289c-bfc8-4853-a95a-f0d7a41aa076_676x398.png)
 
 ### **4. [Distribution](https://a16z.com/distribution/), by Ben Horowitz**
 
@@ -62,13 +62,13 @@ I’m not including books here—that list is yet to come. If you have suggestio
 >
 > Thinking about the number of customers and the revenue per customer is a tremendously clarifying way to think about a single company.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/39b591b0-8d1d-4cad-b3bf-0b2ef74fc513_1210x582.png)
+![Image from Essential reading for product builders—part 2](https://substack-post-media.s3.amazonaws.com/public/images/39b591b0-8d1d-4cad-b3bf-0b2ef74fc513_1210x582.png)
 
 ### **6. [The Four Fits](https://brianbalfour.com/four-fits-growth-framework), by Brian Balfour**
 
 > “How do you grow? The ‘go-to’ answer for almost every question in startups is ‘build a great product’ or you need ‘product market fit.’ Every time I hear that answer, it feels completely [unsatisfying]. Building a great product is a piece of the puzzle, but it’s far from the full picture. There are terrible products that have reached $1B+ and amazing products that never make it anywhere. Why is that?”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/fa9fae11-cf31-482b-9eae-8b7e8beddb68_1782x1230.png)
+![Image from Essential reading for product builders—part 2](https://substack-post-media.s3.amazonaws.com/public/images/fa9fae11-cf31-482b-9eae-8b7e8beddb68_1782x1230.png)
 
 ### **7. [Startup = Growth](https://paulgraham.com/growth.html), by Paul Graham**
 

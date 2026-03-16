@@ -4,7 +4,7 @@ subtitle: "Ten strategies and 49 examples of successful buzz making"
 date: "2020-12-08"
 type: "newsletter"
 tags: ["go-to-market", "design", "strategy", "growth", "newsletter", "startups"]
-word_count: 1943
+word_count: 1959
 ---
 
 > ## Q: I’m planning to launch my product soon, and wondering how companies generate buzz when they launch?
@@ -23,7 +23,7 @@ Your goal is to create *something* *worth remarking about*. Something people wil
 
 Great, be remarkable. Thanks, Lenny! How the hell do you do that? Well, I’ve got some answers. I spent the past few weeks collecting and categorizing the buzziest launches I could find. **Below, you’ll find the ten most common strategies for launching** ***something worth remarking about*** (including 49 real-life examples).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ff8bd15f-c93c-409b-9119-ab0e5c6c13f8_2400x1350.png)
+![Image from Generating buzz](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ff8bd15f-c93c-409b-9119-ab0e5c6c13f8_2400x1350.png)
 
 I hope the examples below inspire you and your team to create something remarkable ✨
 
@@ -64,9 +64,9 @@ Let’s dive in.
 9. **[Gmail](https://googlepress.blogspot.com/2004/04/google-gets-message-launches-gmail.html)**: “Free email with 1GB of storage”
 10. **[Netflix](https://medium.com/better-marketing/how-netflix-destroyed-blockbuster-in-just-6-years-4c5c3006fe3e)**: “No Due Dates, No Late Fees”
 11. **[Warby Parker](https://www.inc.com/magazine/201505/graham-winfrey/neil-blumenthal-icons-of-entrepreneurship.html)**: “Try on five pairs of frames at home for free before buying any”
-12. **[Spotify](https://web.archive.org/web/20110614213044/http://www.spotify.com/int/)**: “All of the world’s music – for free”
+12. **[Spotify](https://web.archive.org/web/20110614213044/https://www.spotify.com/int/)**: “All of the world’s music – for free”
 13. **[Coin](https://gigaom.com/2013/11/14/meet-coin-a-startup-creating-a-universal-credit-card/)**: “Replace eight of your credit cards with just one”
-14. **[Eero](https://web.archive.org/web/20150228021831/http://www.eero.com/#)**: "Finally, WiFi that works”
+14. **[Eero](https://web.archive.org/web/20150228021831/https://www.eero.com/)**: "Finally, WiFi that works”
 
 ## **4. Execute a remarkable offline stunt**
 
@@ -80,7 +80,7 @@ Let’s dive in.
 
 17. **[WePay](https://techcrunch.com/2010/10/26/wepay-ice-paypal/amp/)** dropped 600 pounds of ice in front of PayPal’s conference
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/739f2353-ac89-429a-9617-d3f3ee15929e_629x841.png)
+![Image from Generating buzz](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/739f2353-ac89-429a-9617-d3f3ee15929e_629x841.png)
 
 18. **[Snapchat](https://www.theverge.com/2016/11/10/13584488/snapchat-snap-inc-spectacles-vending-machine-snapbot-available)** dropped off strange vending machines at random locations in LA with a limited number of Spectacles
 
@@ -88,7 +88,7 @@ Let’s dive in.
 
 19. **[Tommee Tippee](https://www.adweek.com/creativity/baby-brand-tommee-tippee-made-baby-wipes-reams-actual-parenting-advice-166428/)** turned parenting help books into limited-edition baby wipes.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/99772841-abd9-4ab0-9319-0133a9218755_1273x714.png)
+![Image from Generating buzz](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/99772841-abd9-4ab0-9319-0133a9218755_1273x714.png)
 
 ## **5. Start a remarkable controversy**
 
@@ -116,7 +116,7 @@ Let’s dive in.
 29. **[Dropbox](https://viral-loops.com/blog/dropbox-grew-3900-simple-referral-program/)** gave free storage for you and any friend you refer [*Contributed to growth from 100k to 4m users in 15 months*]
 30. **[Harry’s](https://tim.blog/2014/07/21/harrys-prelaunchr-email/)** gave users had the opportunity to earn free products by sharing an invite with friends. The more friends who signed up using your unique referral link, the bigger the prize you earned. [*Led to capturing 100,000 emails in one week*]
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b16c8b7a-a518-4410-a8c4-f3cf2c9b4998_1130x645.png)
+![Image from Generating buzz](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b16c8b7a-a518-4410-a8c4-f3cf2c9b4998_1130x645.png)
 
 31. **[Robinhood](https://viral-loops.com/blog/robinhood-referral-got-1-million-users/)** gave users priority access by referring their friends (along with a remarkable value prop, see above). [*Led to 1 million users before launch*]
 
@@ -126,7 +126,7 @@ Let’s dive in.
 
 ## **8.** Get a remarkable **hard-to-get product to be shared by influencers or press**
 
-33. **[Hey.com](http://Hey.com)**: Promoted by [DHH](https://twitter.com/dhh) (~400k Twitter followers), while being invite-only [*Lead to 180k people waitlist*]
+33. **[Hey.com](https://Hey.com)**: Promoted by [DHH](https://twitter.com/dhh) (~400k Twitter followers), while being invite-only [*Lead to 180k people waitlist*]
 34. **[Superhuman](https://druriley.com/superhuman-marketing-playbook-9-strategies-19-examples/#0-scarcity-marketing):** Used by an increasing number of tech influencers (which you can see in email signatures), while being invite-only [*Led to 275k people waitlist*]
 35. **[Clubhouse](https://twitter.com/blakeir/status/1257906709877702658)**: Mentioned by an increasing number of tech influencers (which you see on Twitter), while being invite-only
 36. **[ThirdLove](https://people.com/style/thirdlove-extended-bra-launch-waitlist/):** Launched with press and influencer marketing [*Led to 1.3 million people waitlist*]
@@ -181,7 +181,7 @@ See you next week!
 **✨ Group Product Managers at Quora**: [Subscriptions](https://grnh.se/7c4200392us) and [Moderation](https://grnh.se/35dbcae12us) **(**sponsored**) ✨**
 
 1. **Product**: [Descript](https://jobs.lever.co/descript-2/08f9b563-c3e6-49a4-be07-82fafc1868af), [KUDO](https://angel.co/company/kudo-meeting/jobs/913705-product-manager), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Prenda](https://apply.workable.com/prenda/j/63270A44BB/)
-2. **Growth**: [BasisOne](https://www.basisone.com/careers/growth-strategy-lead), [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Levels](http://levels.link/growth), [Prenda](https://apply.workable.com/prenda/j/AC98C5FDFB/)
+2. **Growth**: [BasisOne](https://www.basisone.com/careers/growth-strategy-lead), [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Levels](https://levels.link/growth), [Prenda](https://apply.workable.com/prenda/j/AC98C5FDFB/)
 3. **Design**: [Ashby](https://jobs.ashbyhq.com/ashby/145ff46b-1441-4773-bcd3-c8c90baa598a), [Cascade](https://www.cascade.io/jobs/analytical-product-designer), [Office Hours](https://docs.google.com/document/d/1_aHEl08ahc6NjOhwmi9GQlNv8CvlOwf8hL-FyCrmAes/edit), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444), [Watershed](https://www.notion.so/Designer-Watershed-7cb7bf8bd750432399d36e83e4e32391)
 4. **Engineering manager**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003)
 5. **Frontend engineer**: [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Practice](https://www.notion.so/Front-end-Developer-929e1933b9b4432a851043adbb7bff04)

@@ -4,7 +4,7 @@ subtitle: "Market segments, target personas, and sales motions—then and now"
 date: "2021-08-24"
 type: "newsletter"
 tags: ["b2b", "strategy", "design", "startups", "growth", "leadership"]
-word_count: 2649
+word_count: 2658
 ---
 
 > ## Q: I’m building a B2B SaaS startup and I’m trying to decide which market segment to go after (e.g. Mid-market, Enterprise, etc.) and how to get to them (product-led vs. sales-led). Do you have any advice?
@@ -51,7 +51,7 @@ But before we dive in, let’s first define some terms.
 
 Let’s dive deeper.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b2774061-76f6-487f-a7f2-1cb6974cb040_2400x9912.png)
+![Image from GTM motions of 30 B2B SaaS companies](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b2774061-76f6-487f-a7f2-1cb6974cb040_2400x9912.png)
 
 ### 1. 100% of product-led companies end up adding a sales team, if not going sales-led completely
 

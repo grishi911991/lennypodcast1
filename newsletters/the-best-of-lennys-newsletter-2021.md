@@ -4,7 +4,7 @@ subtitle: "My all-time best posts"
 date: "2021-08-17"
 type: "newsletter"
 tags: ["newsletter", "strategy", "product-management", "leadership", "growth", "career"]
-word_count: 1381
+word_count: 1389
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s*✨ ***free edition***✨ of my weekly newsletter*. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Subscribe to get this newsletter every week* 👇
@@ -25,7 +25,7 @@ After two and a half years of putting out this newsletter every single week, we�
 
 Going forward, I’ll make this post a living document to track all the best stuff I put out across any channel, so bookmark it for future reference. And enjoy!
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5d0529d9-b608-44e5-8711-76a3a7b74735_2048x1024.png)
+![Image from The Best of Lenny’s Newsletter 2021](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5d0529d9-b608-44e5-8711-76a3a7b74735_2048x1024.png)
 
 ## 📈 Growth strategy
 

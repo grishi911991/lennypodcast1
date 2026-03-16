@@ -4,7 +4,7 @@ subtitle: "Why it matters for startups to have a strong 'why now'—and also why
 date: "2021-07-21"
 type: "newsletter"
 tags: ["design", "leadership", "startups", "product-management", "strategy", "newsletter"]
-word_count: 2179
+word_count: 2191
 ---
 
 > ## Q: I’m raising money for my startup and I keep being asked, Why now? What’s the reason that what I’m building is only possible now? I don’t have a great answer. How important is it to have a “why now”?
@@ -21,7 +21,7 @@ word_count: 2179
 
 *Huge thank-you to Sarah Tavel, Ann Miura-Ko, Bill Trenchard, Josh Elman, Alexander Taussig, Garry Tan, Eric Vishria, and everyone who shared their insights [in this thread](https://twitter.com/lennysan/status/1415439833846083586) for contributing their wisdom to this post* 🙏
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/854d849d-6b5f-4108-b7d5-71e9219dcfd7_2362x6260.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/82cfc1ab-f339-49a3-a398-8486d40a1ed0_2352x3938.png)
+![Image from Why now](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/854d849d-6b5f-4108-b7d5-71e9219dcfd7_2362x6260.png)![Image from Why now](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/82cfc1ab-f339-49a3-a398-8486d40a1ed0_2352x3938.png)
 
 ### 1. A strong *why now* creates two distinct advantages
 
@@ -85,7 +85,7 @@ You could argue that there were macro trends that explain why a DoorDash or an I
 
 One way to think about this is to look at *why now* in terms of time horizons. The more recent the change, the stronger the current. COVID-19 drove many businesses to new highs (e.g. Zoom, Peloton, Clubhouse). The move to the cloud continues to help spur new businesses, but it has much less of an impact on whether a business succeeds or not. If you can catch an existing large current (e.g. SaaS) and execute like crazy, you’ll still have a shot at building a big business.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f63ea1df-9dd3-48ca-9330-7fcf55d6325f_2516x2780.png)
+![Image from Why now](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f63ea1df-9dd3-48ca-9330-7fcf55d6325f_2516x2780.png)
 
 As Bill points out, so many factors contribute to the success of a startup beyond a *why now,* including:
 
@@ -202,7 +202,7 @@ If you have any insights, thoughts, or questions, leave a comment and let me kno
 
 ## **🧠 Inspiration for the week ahead**
 
-1. **Read**: [38 ways to win an argument](http://www.mnei.nl/schopenhauer/38-stratagems.htm)
+1. **Read**: [38 ways to win an argument](https://www.mnei.nl/schopenhauer/38-stratagems.htm)
 2. **Read:** [Who influences the influencers?](https://www.adweek.com/performance-marketing/who-influences-the-influencers/)
 3. **Watch**: [The Incredible Logistics of the Tokyo Olympics](https://www.youtube.com/watch?v=B3FKtBNEBRc)
 

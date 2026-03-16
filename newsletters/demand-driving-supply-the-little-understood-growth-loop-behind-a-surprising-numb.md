@@ -4,7 +4,7 @@ subtitle: "Guest post by Brian Rothenberg, Partner at Defy.vc, former VP of Grow
 date: "2021-09-14"
 type: "newsletter"
 tags: ["growth", "design", "b2c", "strategy", "newsletter", "startups"]
-word_count: 5018
+word_count: 5354
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. If you’re not a subscriber, here’s what you missed this month:*
@@ -17,7 +17,7 @@ word_count: 5018
 
 #### Book of the month: *[The Cold Start Problem](https://www.amazon.com/Cold-Start-Problem-Andrew-Chen/dp/0062969749/ref=tmm_hrd_swatch_0)*, by Andrew Chen
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4b7999be-12bf-47cf-a5d2-36dc5702c082_1024x938.jpeg)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4b7999be-12bf-47cf-a5d2-36dc5702c082_1024x938.jpeg)
 
 Did you know that [Andrew Chen](https://andrewchen.com/) has a book coming out?? Yes, the same Andrew Chen who’s written some of the most well-known growth essays out there (and who for the past three years has been working on this book instead of blogging):
 
@@ -44,7 +44,7 @@ To study the growth loop you’ve identified within your business—where your d
 
 *by Brian Rothenberg*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/387b4e1f-d078-4803-8a1d-d61bc3d0b776_5694x4174.jpeg)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/387b4e1f-d078-4803-8a1d-d61bc3d0b776_5694x4174.jpeg)
 
 A surprisingly large number of iconic billion-dollar-plus companies—including Airbnb, DocuSign, Uber, Lyft, Square, Eventbrite, GoFundMe, and SurveyMonkey—share a unique and little-understood growth loop: **demand driving supply**.
 
@@ -58,7 +58,7 @@ Lenny and I have discussed this dynamic with other growth leaders, but there has
 
 To help bring this to life in the most tangible way possible, I’m going to explore a specific demand-driving-supply growth loop that we identified and successfully amplified during Eventbrite’s startup to scale-up days:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8b6662ab-bb41-4979-99a6-88b7882e10b0_1368x1238.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8b6662ab-bb41-4979-99a6-88b7882e10b0_1368x1238.png)
 
 1. Eventbrite recruits an event creator
 2. An attendee buys ticket(s) to the event through Eventbrite and gets excited about organizing their own event
@@ -74,7 +74,7 @@ Other hugely successful startups have benefited from this built-in dynamic as we
 
 Eventbrite’s Series A investor and board member [Roelof Botha](https://www.sequoiacap.com/people/roelof-botha/) from Sequoia Capital first saw this growth opportunity in his diligence process and talked about it in a 2009 TechCrunch interview with Kevin and Julia Hartz (13:01 in [video](https://techcrunch.com/2009/11/30/eventibrite-sequoia-roelof-botha-hartz-venture-capital/)):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3be8f689-98e0-4a2f-b1f4-356c091b1c9f_1874x1006.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3be8f689-98e0-4a2f-b1f4-356c091b1c9f_1874x1006.png)
 
 Building on anecdotes and qualitative evidence that buyer-to-seller conversion was already happening even at a very early stage, early employees [Felicia Evans](https://www.linkedin.com/in/feliciayiu), [Tamara Mendelsohn](https://www.linkedin.com/in/tamaramendelsohn), [Nels Gilbreth](https://www.linkedin.com/in/nels-gilbreth-36a9821/), and others conducted important preliminary data analysis, research, and initial experiments to further vet the opportunity for this growth loop. After I joined as Eventbrite’s first head of growth, our initial growth team chose to prioritize this as our top area for experimentation. Given our existing attendee-to-creator conversion, we hypothesized that we could materially increase this rate of conversion, and our modeling showed that doing so could provide a material lift to our organic growth.
 
@@ -84,7 +84,7 @@ If you’re thinking about exploring this viral loop for your business, my numbe
 
 Start by looking at your data, to see if demand-to-supply conversion is already happening (e.g. Lyft riders converting to drivers). How many and what percent of your supply side first interacted with your product as demand-side users?
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9961f41e-6894-4b62-a1b9-677cd439e477_936x748.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9961f41e-6894-4b62-a1b9-677cd439e477_936x748.png)
 
 This can start small at the earliest stages of your company. A seed-stage company I recently evaluated as a potential investment has just 38 sellers on its platform, but five of them started out as buyers on the platform. This at least gives me some early indication that this powerful demand-to-supply growth loop could emerge as a future growth driver. A small sample size is OK to start; you just want to see evidence that it’s happening organically.
 
@@ -98,11 +98,11 @@ For many businesses with this demand-to-supply dynamic, there tends to be some l
 
 1. **Buyer-to-seller conversion rates in the first month, after the second month, and so on.** Again, to start you are primarily looking to see if it’s happening even at very small numbers, say 0.1%. Then I’d suggest looking at whether this conversion rate holds constant, or ideally increases, over time. In the example chart below, looking at the blue line you can see that for Eventbrite some percent of attendees created their first event (became the supply side) in the same month that they bought a ticket. That percentage then grows after the first month (red line) and again after the second month (green line). So from this analysis we learned that demand-side users converted in the same month in which they attended an event, and also that this conversion continued to happen over subsequent months.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/39d21023-f389-40e9-b63c-f41b9be29d6d_862x674.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/39d21023-f389-40e9-b63c-f41b9be29d6d_862x674.png)
 
 2. **Look at cohort-based views.** You want to see cohorts following a reasonably consistent pattern in terms of the rate at which they convert, and how quickly. Why? If you know when your buyers are naturally converting, that may be a good guide in terms of when to concentrate your efforts around trying to convert more of them. In the example below, the conversion rate is highest in the same month that they bought a ticket, before stabilizing around month 5 or 6, so we focused our efforts on the first months after someone bought a ticket.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/88a0675e-c1fb-48cb-9e36-4bbc5c9e3de0_1736x738.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/88a0675e-c1fb-48cb-9e36-4bbc5c9e3de0_1736x738.png)
 
 If you aren’t yet at a stage or scale where you have this type of data, there are still directional signals you can look for. Just as Roelof at Sequoia did, you can ask customers where they learned about your product, either by directly talking with them or through a survey (e.g. “Where did you first learn about us?”). Sometimes this will also come through in sales conversations where a sales prospect will mention how they interacted with your platform from the demand side first.
 
@@ -146,81 +146,81 @@ Whether you should look at days, weeks, or months depends on a couple factors. O
 
 Using a low-latency cohort example from Eventbrite below, we’d look at our demand-to-supply conversion rate for users converting in the same week (e.g. buy a ticket, and then publish an event in the same 7-day period). This is the blue line, or “0 week,” on the chart below. We’d also look at conversion rates for users converting within 14 days (red line: “1 week”) and 21 days (green line: “2 week”). We were looking to see if there was an uptick in the fastest-converting users, as that was often a leading indicator that our changes would drive more sustained lifts in conversion.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1add7858-852c-4f36-83c9-07d943ef6e26_1016x620.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1add7858-852c-4f36-83c9-07d943ef6e26_1016x620.png)
 
 To be honest, at times it was not entirely scientific, but we were able over time to measure pre/post lift from our efforts in terms of when we made changes, and if we saw conversion lifts that sustained over time:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d365d933-3cd7-4b4b-b575-a4e19ff58f0e_1170x592.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d365d933-3cd7-4b4b-b575-a4e19ff58f0e_1170x592.png)
 
 ### **Time to start experimenting: learnings from Eventbrite, SurveyMonkey, Airbnb, and more**
 
 As I noted above, a core part of the effort here is showing prospective converts who you are (your brand) and what you do (your product’s value). To do so, it’s crucial to emphasize consistent branding and key messaging throughout the demand-side journey. For Eventbrite, most of our traffic initially flowed through our event ticketing pages. Early on, most of these pages had little to no branding, or were so customizable that they ended up looking like “Myspace for events,” making it nearly impossible for people who visited these pages to even know what Eventbrite was. Over time, we shifted to greater consistency, including more prominent branding.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4e33d2e0-f779-4d7e-a0f1-9434a764dd8d_1554x858.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4e33d2e0-f779-4d7e-a0f1-9434a764dd8d_1554x858.png)
 
 For some products for which the creator/customer is using and promoting your product to *their* customers (e.g. Patreon, DocuSign, SurveyMonkey, WordPress), I’ve observed a common tension where the creator/customer often wants to promote their branding and downplay/remove your product’s brand, effectively white-labeling your product. This customer desire is obviously at odds with my advice above. When trying to go from minimal to more branding, increase your logo size, or add in key messages and calls to action, do so slowly over time. These changes tend to not be as big of a deal as people think, but they’d likely overreact if you were to make them all at once.
 
 SurveyMonkey is another business that was able to drive meaningful growth through demand-to-supply conversion. One of SurveyMonkey’s most important user journeys is its core demand-side experience: taking a survey. SurveyMonkey used this important demand-side user flow to reinforce: (1) *who* it is (its brand), (2) *what* it does (“see how easy it is to create a survey”), and (3) a CTA to actually create a survey (introducing the supply-side funnel to the demand side).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/63528aac-e771-4a15-9bec-86c67be1805c_1178x744.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/63528aac-e771-4a15-9bec-86c67be1805c_1178x744.png)
 
 [Continue reading online 👉](https://www.lennysnewsletter.com/p/demand-driving-supply-marketplaces)
 
 When the survey taker clicks “Done” to submit their survey responses, they see the following page:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b040092b-4910-49e2-9161-afb7227b1d44_1021x584.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b040092b-4910-49e2-9161-afb7227b1d44_1021x584.png)
 
 Is that the homepage? Nope, it’s the “survey complete” page. What it lacks in subtlety it likely makes up for in effectiveness. I’ve heard from former SurveyMonkey employees that these efforts were highly impactful in dialing up the product’s built-in virality and conversion from survey takers (demand) to survey makers (supply).
 
 Similarly, at Eventbrite, immediately after a person completed their ticket purchase, we used part of the page to message that the platform could be used “to organize events of all kinds! Eventbrite makes it easy to create an event page and manage who’s coming.”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/17fc68c9-77b4-445b-9564-bed8e363d857_866x686.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/17fc68c9-77b4-445b-9564-bed8e363d857_866x686.png)
 
 Here’s an Airbnb experiment that I thought was clever. I assume the prospective-guest-to-host messaging flow is a pretty important flow for guests. In the example below, after sending a message to a host on Airbnb, it displays a modal urging you to “list your home in order to pay for your trip” (I didn’t capture the modal, but you get the point). I thought this was pretty smart, as they know you’re planning to be out of your home, so why not use your space to help pay for your trip?
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2301d33e-ae7b-42d1-86cd-7a1b17c74bfa_1248x1234.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2301d33e-ae7b-42d1-86cd-7a1b17c74bfa_1248x1234.png)
 
 For most marketplaces, product listings pages tend to see the highest traffic of any single page type. Furthermore, the people most likely to participate in your product on the supply side are often the same people who are already using (or will someday use) your product from the demand side. Put these two together, and it makes logical sense to use some of this screen real estate to promote the sell-side experience. Here’s an example from Etsy:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ecfe8007-991a-452f-8361-585e0f970ee7_1192x684.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ecfe8007-991a-452f-8361-585e0f970ee7_1192x684.png)
 
 [Thrilling](https://shopthrilling.com/), the leading marketplace for quality vintage clothing, helping 20,000+ small retailers digitize and sell their unique products online (disclaimer: I’m an investor), benefits from this viral loop as well. Below you can see a more prominent example of this type of messaging:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bd5f962b-fb1a-4300-a21b-36f8cfdfa65b_984x720.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bd5f962b-fb1a-4300-a21b-36f8cfdfa65b_984x720.png)
 
 Continuing with other high-impact areas of your product that you can use to position your service as being applicable to both the demand and supply side, let’s look at the header and/or primary navigation within your app. Again, your goal is to communicate: (1) “who” you are (your brand), (2) “what” you do (key things the demand and/or supply side should do), and (3) provide a CTA to take those key actions. While this falls into general best practice, it can be supremely beneficial in helping your demand-side users understand that they can also use your platform in a supply-side experience. For websites, the header is above-the-fold, it’s generally on all/most pages of the site, and helps users with not only literal site navigation but also in navigating “what’s this product do?”
 
 Let’s look at an old Airbnb example. I see (1) the “who” in terms of Airbnb’s brand and (2) the “what” in terms of users being able to either find local listings or become a host.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2349a743-8443-4ec3-b98b-3c2026fd1998_1254x736.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2349a743-8443-4ec3-b98b-3c2026fd1998_1254x736.png)
 
 Early on at Eventbrite, we did a pretty poor job of this. For a while we only had a tiny logo with messaging to contact the event organizer directly:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8ce6a3fb-7212-40d4-9128-922e8d80292d_1576x558.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8ce6a3fb-7212-40d4-9128-922e8d80292d_1576x558.png)
 
 We made this simple header change to “Create an event” or “Find events,” and it turned out to be one of our most impactful changes in terms of both general product understanding and also in lifting demand-to-supply conversion:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dbbc2375-a27a-4e03-87c2-1dd19a89a756_928x748.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dbbc2375-a27a-4e03-87c2-1dd19a89a756_928x748.png)
 
 If those header changes seem too subtle, check out the old Airbnb experiment that my former growth team colleague [Felicia](https://www.linkedin.com/in/feliciayiu/) captured:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fe9ea286-7355-47da-8ddc-ebf3e4942b70_767x240.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fe9ea286-7355-47da-8ddc-ebf3e4942b70_767x240.png)
 
 Beyond the general awesomeness of using a large pop-up with social proof to call attention to “List your space,” I love that [Gustaf Alstromer](https://www.linkedin.com/in/gustafalstromer), Airbnb’s former growth product lead, is the first person to show up. How meta is that to show up in your own experiment? :-)
 
 And here’s a native app example where Uber’s rider app is using their primary navigation to call out “Drive with Uber”:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cc2c2561-bd81-431b-9378-6c77d48b28cc_739x1600.jpeg)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cc2c2561-bd81-431b-9378-6c77d48b28cc_739x1600.jpeg)
 
 OK, so you’ve got your key user flows and high-traffic areas of your product covered. If you want to keep going from there, think through what other real estate you have.
 
 I mentioned earlier how Eventbrite’s event pages received a lot of traffic. Given that events naturally expire after their date, we had a lot of expired event pages that people would still organically find and continue to visit. We used this as an opportunity to (1) help those users find relevant live and upcoming events (the product experience improved greatly over time relative to the below), and (2) again communicate that they too can use the platform to “create an event.”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dac9dcf2-a904-49b9-89b8-149435cc2454_1782x1058.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dac9dcf2-a904-49b9-89b8-149435cc2454_1782x1058.png)
 
 In my final example, we even got creative with the paper tickets that people used to download, print, and bring with them to events. When standing in line waiting for an event, why not reiterate that the event-goer can also use Eventbrite to organize their own events?
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6a4879cf-0238-4a0e-8cbb-c6b7a6aa51a4_898x1202.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6a4879cf-0238-4a0e-8cbb-c6b7a6aa51a4_898x1202.png)
 
 OK, so we were a little shameless, but it worked :-)
 
@@ -236,7 +236,7 @@ Ask questions like:
 
 At Eventbrite, we looked at the data for predictive markers of the “aha” moment when buyers were converting at a higher rate.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a5103201-72d4-4232-ad69-a956b2c96dd8_764x640.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a5103201-72d4-4232-ad69-a956b2c96dd8_764x640.png)
 
 We found a point where this conversion rate jumped by many multiples. This was a pretty good signal to focus on this point within the user journey, and we piled our efforts into doing so.
 
@@ -244,17 +244,17 @@ Another insight I’ve heard from multiple more horizontal marketplaces is how c
 
 So for example, a first-time buyer who googles “handmade necklace,” finds Etsy, and purchases a piece of jewelry, may think, “I’ve bought on Etsy. They sell handmade jewelry.”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e2b3e968-4891-43da-8998-0c438e0237c3_1654x516.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e2b3e968-4891-43da-8998-0c438e0237c3_1654x516.png)
 
 Whereas when that same buyer later receives a link from a friend to a handmade toy on Etsy, they experience the “aha” that Etsy sells all kinds of handmade items.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/208912ea-f517-4469-b891-578b3ddbc9c5_1660x518.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/208912ea-f517-4469-b891-578b3ddbc9c5_1660x518.png)
 
 I have seen and heard multiple examples of cross-category purchase/usage being an unlock in terms of the demand side understanding the breadth of offerings, and thereby that the platform is more accessible to many/all categories and different use cases.
 
 Putting together the ideas from the above examples, at Eventbrite we created programmatic emails that went out to users right when they crossed the aha moment that we had uncovered in the data. Furthermore, we personalized the emails to each user, reminding them of the events they had previously bought tickets for. And then we tested different value propositions and wording, often using the exact words that prior users who had converted used to describe the key value of converting.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0028de71-5005-4b1b-83da-9db7e4d262a5_1502x672.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0028de71-5005-4b1b-83da-9db7e4d262a5_1502x672.png)
 
 Deeply understanding your users’ behavior can help you make additional optimizations, whether that be through more targeted and personalized notifications or well-timed calls to action.
 
@@ -264,7 +264,7 @@ If it’s naturally happening in your product, demand-to-supply conversion is yo
 
 Are you seeing this demand-to-supply growth loop emerging in your startup? [Let me know!](https://twitter.com/bmrothenberg)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/185f6df9-f982-4261-ba6e-3c5261b0fe33_1584x760.png)
+![Image from Demand driving supply: The little-understood growth loop behind a surprising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/185f6df9-f982-4261-ba6e-3c5261b0fe33_1584x760.png)
 
 *Thanks, Brian!*
 

@@ -71,7 +71,7 @@ Let’s look closer at each of these areas.
 
 **Additional reading:**
 
-- [How Can You Tell If Your Market Is A Good One?](http://blog.eladgil.com/2011/03/how-can-you-tell-if-your-market-is-good.html) by Elad Gil
+- [How Can You Tell If Your Market Is A Good One?](https://blog.eladgil.com/2011/03/how-can-you-tell-if-your-market-is-good.html) by Elad Gil
 - [A rising tide lifts all boats; the importance of market selection](https://lsvp.wordpress.com/2007/08/17/a-rising-tide-lifts-all-boats-the-importance-of-market-selection/) by Jeremy Liew
 - [7 Lessons from Andy Rachleff on Product-Market Fit](https://medium.com/parsa-vc/7-lessons-from-andy-rachleff-on-product-market-fit-9fc5eceb4432#:~:text=%E2%80%9CWhen%20a%20great%20team%20meets,market%2C%20something%20special%20happens.%E2%80%9D)
 
@@ -92,7 +92,7 @@ Let’s look closer at each of these areas.
 
 - [How to build a breakthrough](https://medium.com/@m2jr/how-to-build-a-breakthrough-3071b6415b06) by Mike Maples, Jr.
 - [Andy Rachleff and Startup Lessons of Greatness: You need a breakthrough insight](https://medium.com/starting-greatness/andy-rachleff-and-startup-lessons-of-greatness-you-need-a-breakthrough-insight-ae846196ba7)
-- [How Can You Tell If Your Market Is A Good One?](http://blog.eladgil.com/2011/03/how-can-you-tell-if-your-market-is-good.html)
+- [How Can You Tell If Your Market Is A Good One?](https://blog.eladgil.com/2011/03/how-can-you-tell-if-your-market-is-good.html)
 
 ### **4.** 👋 **Distribution ー Can you acquire these people efficiently?**
 
@@ -109,8 +109,8 @@ Let’s look closer at each of these areas.
 **Additional reading:**
 
 - [Peter Thiel’s CS183: Startup - Class 9 Notes Essay](https://blakemasters.com/post/22405055017/peter-thiels-cs183-startup-class-9-notes-essay)
-- [Product To Distribution](http://blog.eladgil.com/2018/04/product-to-distribution.html) by Elad Gil
-- [Startup = Growth](http://www.paulgraham.com/growth.html) by Paul Graham
+- [Product To Distribution](https://blog.eladgil.com/2018/04/product-to-distribution.html) by Elad Gil
+- [Startup = Growth](https://www.paulgraham.com/growth.html) by Paul Graham
 
 ### **5.** 🤝 **Team ー Is this the right team to build this?**
 
@@ -208,7 +208,7 @@ Next, once you feel like this is a good business as a *business*, it’s time to
 
 **Cautionary tales:**
 
-- [Exec](http://startupgraveyard.io/company/exec/)
+- [Exec](https://startupgraveyard.io/company/exec/)
 - [Prim](https://fortune.com/2014/01/22/prim-anatomy-of-a-folded-startup/)
 - [Zaarly](https://techcrunch.com/2013/03/16/marketplaces-businesses-are-tough-to-build/)
 
@@ -311,7 +311,7 @@ Next, once you feel like this is a good business as a *business*, it’s time to
 **Additional reading:**
 
 - [Hierarchy of Marketplaces — Level 2](https://medium.com/@sarahtavel/hierarchy-of-marketplaces-level-2-f1c44ed4a39) by Sarah Tavel
-- [10 Factors To Consider When Evaluating Digital Marketplaces](http://abovethecrowd.com/2012/11/13/all-markets-are-not-created-equal-10-factors-to-consider-when-evaluating-digital-marketplaces/) by Bill Gurley
+- [10 Factors To Consider When Evaluating Digital Marketplaces](https://abovethecrowd.com/2012/11/13/all-markets-are-not-created-equal-10-factors-to-consider-when-evaluating-digital-marketplaces/) by Bill Gurley
 - [The Guide to Marketplaces](https://versionone.vc/marketplaces-guide-ed2/) by Version One
 
 ### **7.** 🧩 **Fragmentation —** How hard is it for both sides to find each other today?
@@ -331,7 +331,7 @@ Next, once you feel like this is a good business as a *business*, it’s time to
 
 **Additional reading:**
 
-- [10 Factors To Consider When Evaluating Digital Marketplaces](http://abovethecrowd.com/2012/11/13/all-markets-are-not-created-equal-10-factors-to-consider-when-evaluating-digital-marketplaces/) by Bill Gurley
+- [10 Factors To Consider When Evaluating Digital Marketplaces](https://abovethecrowd.com/2012/11/13/all-markets-are-not-created-equal-10-factors-to-consider-when-evaluating-digital-marketplaces/) by Bill Gurley
 - [10 Marketplace KPIs That Matter](https://medium.com/@algovc/10-marketplace-kpis-that-matter-22e0fd2d2779) by Andrei Brasoveanu
 - [The NFX Marketplace Scorecard](https://www.nfx.com/post/the-nfx-marketplace-scorecard/)
 

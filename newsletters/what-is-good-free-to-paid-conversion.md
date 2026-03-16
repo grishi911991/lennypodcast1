@@ -4,7 +4,7 @@ subtitle: "Benchmarks of good and great free-to-paid conversion rates based on a
 date: "2023-08-01"
 type: "newsletter"
 tags: ["b2b", "growth", "design", "newsletter", "pricing", "strategy"]
-word_count: 2835
+word_count: 2898
 ---
 
 > ## Q: What is considered a good free-to-paid conversion rate?
@@ -33,7 +33,7 @@ An account could be made up of a single user or a collection of users. We’ve d
 
 ### 2. What is a *good* and *great* free-to-paid conversion rate?
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/387be486-c0c9-4dc3-8d81-3a74ea36036f_4000x2668.png)
+![Image from What is good free-to-paid conversion](https://substack-post-media.s3.amazonaws.com/public/images/387be486-c0c9-4dc3-8d81-3a74ea36036f_4000x2668.png)
 
 On average, 3%-5% is a GOOD conversion rate for a freemium self-serve product, and 6%-8% is GREAT. This group includes products like Canva, Trello, and Typeform.
 
@@ -47,7 +47,7 @@ My theory for why free trial products are so much higher is that these products 
 
 The numbers above are useful, but they don’t tell the full story. Free-to-paid conversion rates vary substantially from company to company and by product type. It’s not uncommon for one freemium business to see free-to-paid conversion rates below 1%, while another is able to get to closer to 20%.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/632dbe1d-afd4-4c62-a040-ec9ee7dd8888_8000x5340.png)
+![Image from What is good free-to-paid conversion](https://substack-post-media.s3.amazonaws.com/public/images/632dbe1d-afd4-4c62-a040-ec9ee7dd8888_8000x5340.png)
 
 **Here’s what we saw in the data for freemium products:**
 
@@ -67,7 +67,7 @@ The numbers above are useful, but they don’t tell the full story. Free-to-paid
 2. It’s a truism that developers are a tough crowd to sell to—and the data supports that intuition. The median conversion rate for developer-focused companies was 5%; this was half that of companies that do not sell to developers.
 3. We investigated conversion rates based on a long list of other factors, too. The data did not indicate statistically significant differences based on the revenue of the company, year-over-year growth rate, or whether the product was a horizontal app or vertical-specific app.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4b4e3077-3858-47ae-ad92-1a8beb88d16e_8000x5340.png)
+![Image from What is good free-to-paid conversion](https://substack-post-media.s3.amazonaws.com/public/images/4b4e3077-3858-47ae-ad92-1a8beb88d16e_8000x5340.png)
 
 ### 4. How do I increase my free-to-paid conversion?
 
@@ -75,7 +75,7 @@ Regardless of how your product stacks up, you’re probably thinking the same th
 
 #### a. Sales outreach
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6f5d5086-c682-47f1-84c2-072598f26919_8000x5340.png)
+![Image from What is good free-to-paid conversion](https://substack-post-media.s3.amazonaws.com/public/images/6f5d5086-c682-47f1-84c2-072598f26919_8000x5340.png)
 
 A main driver of increasing free-to-paid conversion is simple: having sales reach out to free accounts.
 
@@ -111,7 +111,7 @@ I collected a number of [product onboarding mishaps](https://kylepoyar.substack.
 
 Miro avoids these missteps and has one of my all-time favorite product onboarding experiences.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/354990c2-0df5-45dc-bd80-fc116ebd7f1d_1386x859.png)
+![Image from What is good free-to-paid conversion](https://substack-post-media.s3.amazonaws.com/public/images/354990c2-0df5-45dc-bd80-fc116ebd7f1d_1386x859.png)
 
 Onboarding begins on the homepage, where Miro combines compelling messaging (“take ideas from better to best”) with social proof (“based on 5,149+ reviews”) and product imagery across desktop, mobile, and presentation-ready devices. From there, the company nudges folks to sign up with a work email (“we recommend using your work email—it keeps work and life separate”), which positions Miro as a business-grade product and attracts higher-intent use cases.
 
@@ -130,7 +130,7 @@ I recommend that you replace sign-ups as a core marketing KPI with *activated si
 
 To drive more activated sign-ups, I’m a fan of [product-led marketing](https://www.lennysnewsletter.com/p/product-led-marketing), making it easy for end users to discover your product when they need it through two primary strategies: organic search/SEO and product virality.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/18e87de3-246f-483b-a65a-3a10784e56ba_1600x799.png)
+![Image from What is good free-to-paid conversion](https://substack-post-media.s3.amazonaws.com/public/images/18e87de3-246f-483b-a65a-3a10784e56ba_1600x799.png)
 
 Snyk, for example, does a fantastic job of attracting high-intent users through free sidecar products like [Snyk Advisor](https://snyk.io/advisor/) and [Snyk Vulnerability Database](https://security.snyk.io/). The Advisor product is an ungated resource to search and compare from more than a million open source packages. The product attracts—and provides tangible value to—security-conscious developers, and provides a compelling call-to-action to sign up for Snyk’s free version. (Former VP of PLG Ben Williams shared an in-depth case study in his [Product-Led Geek newsletter](https://www.plg.news/p/a-look-inside-snyks-biggest-growth).)
 
@@ -140,13 +140,13 @@ Free products need to walk a tightrope between letting users try before they buy
 
 I won’t dwell on the trade-offs between these two approaches. But I will suggest you contemplate a third option, the reverse trial. Popularized by growth leader Elena Verna ([she has a great run-down here](https://amplitude.com/blog/reverse-trial)), reverse trials give new users access to a free trial of the premium product, then downgrade users to the fully free version if the user chooses not to upgrade.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/65c0d08d-f822-4bcf-b240-7ad5bdc487ce_8000x6552.png)
+![Image from What is good free-to-paid conversion](https://substack-post-media.s3.amazonaws.com/public/images/65c0d08d-f822-4bcf-b240-7ad5bdc487ce_8000x6552.png)
 
 Reverse trials are a relatively new phenomenon—only 5% of respondents had one. The early data shows that there’s a solid conversion benefit. Reverse-trial businesses convert at twice the rate of classic freemium while maintaining a similar sign-up rate.
 
 Reverse-trial examples include up-and-coming PLG darlings like [Krisp](https://krisp.ai/pricing/) and [Coefficient](https://coefficient.io/pricing). My personal favorite case study is Airtable, the low-code/no-code app builder.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/661df342-763e-4f35-9302-40c69eeb2051_1213x775.png)
+![Image from What is good free-to-paid conversion](https://substack-post-media.s3.amazonaws.com/public/images/661df342-763e-4f35-9302-40c69eeb2051_1213x775.png)
 
 Airtable lets new users try the Pro plan for free for the first 14 days. This plan offers powerful app-building features such as extensions, granular interface permissions, and up to 50,000 records per base. If the user isn’t ready to buy, they have the space and time to stay on the free plan. There are ongoing opportunities to convert these users when they click on a call-to-action in the product, run into a usage paywall, or encounter a feature gate.
 
@@ -178,7 +178,7 @@ Remember that conversion is a team effort. It starts with attracting high-intent
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people who are passively open to new opportunities. I hand-review every application, and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
+![Image from What is good free-to-paid conversion](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

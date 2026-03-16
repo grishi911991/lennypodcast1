@@ -4,7 +4,7 @@ subtitle: "Part two in my exploration of the companies that find and develop the
 date: "2025-03-18"
 type: "newsletter"
 tags: ["design", "startups", "career", "product-management", "leadership", "newsletter"]
-word_count: 1679
+word_count: 1778
 ---
 
 *For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/)***
@@ -19,7 +19,7 @@ My first-ever deep dive a few months ago into which [companies accelerate PM car
 
 ### Across the board, here are the top companies that seem to produce the best PMs:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/339c7fbf-6760-4478-8ed6-294565235016_2913x2374.jpeg)
+![Image from Which companies produce the best product managers](https://substack-post-media.s3.amazonaws.com/public/images/339c7fbf-6760-4478-8ed6-294565235016_2913x2374.jpeg)
 
 The big change we made in this updated edition was zeroing in on just the past 10 years vs. the company’s entire history. We also went deeper into the founder data, looking at not just the raw number of founders but also how they’ve done. And we added a few companies to the list (e.g. Airbnb, DoorDash, Salesforce, Dropbox) that people pointed out we missed.
 
@@ -40,7 +40,7 @@ I’ll also give props to **Ramp**, **Airbnb**, and **Notion**, which came in ju
 
 Go work at one of these companies if your goal is to start your own company: **Palantir**, **Intercom**, **Dropbox**, **Plaid**, **N26**, **Revolut**, **Duolingo**, **Uber**, **LinkedIn**, **Coinbase**, **Ramp**, **Airbnb**, or **Notion.** But keep reading. . .
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/67eb925f-7188-4b0a-89ba-6c11e931dfa3_1457x2441.jpeg)
+![Image from Which companies produce the best product managers](https://substack-post-media.s3.amazonaws.com/public/images/67eb925f-7188-4b0a-89ba-6c11e931dfa3_1457x2441.jpeg)
 
 Next, we looked more closely at which companies create the most successful founders. It’s one thing to start a company—it’s another to start something that works.
 
@@ -52,7 +52,7 @@ The headline is **Chime**. Wow. Over 20% (one in five) of Chime’s PM alumni go
 
 Go work at one of these places if you want to build a venture-scale company: **Chime**, **Scale**, **Palantir**, **Faire**, **Dropbox**, **Robinhood**, **Stripe**, **Block/Square**, **Coinbase**, **Salesforce**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7e857c7d-104f-4be7-b48a-7fe7b02ee916_1457x2159.jpeg)
+![Image from Which companies produce the best product managers](https://substack-post-media.s3.amazonaws.com/public/images/7e857c7d-104f-4be7-b48a-7fe7b02ee916_1457x2159.jpeg)
 
 ## Which companies accelerate PM careers most?
 
@@ -74,7 +74,7 @@ Go work at one of these companies if you want the best education on the skill of
 
 Here’s the data that informed the above:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5dcfca3f-e2e5-4b78-ae28-a365f5dc2d6c_1457x2486.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/dc8e81e0-0c43-4280-912d-6211f524dddd_1457x2192.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/263a6663-5eff-4890-9add-a57c28c2988f_1457x2527.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/46673f66-0220-4f17-91d4-db10f8f2529d_1457x2277.jpeg)
+![Image from Which companies produce the best product managers](https://substack-post-media.s3.amazonaws.com/public/images/5dcfca3f-e2e5-4b78-ae28-a365f5dc2d6c_1457x2486.jpeg)![Image from Which companies produce the best product managers](https://substack-post-media.s3.amazonaws.com/public/images/dc8e81e0-0c43-4280-912d-6211f524dddd_1457x2192.jpeg)![Image from Which companies produce the best product managers](https://substack-post-media.s3.amazonaws.com/public/images/263a6663-5eff-4890-9add-a57c28c2988f_1457x2527.jpeg)![Image from Which companies produce the best product managers](https://substack-post-media.s3.amazonaws.com/public/images/46673f66-0220-4f17-91d4-db10f8f2529d_1457x2277.jpeg)
 
 ## Which companies create the most product leaders?
 
@@ -88,7 +88,7 @@ Next, we looked at which companies’ alumni PMs go on to become product leaders
 
 Go work at one of these companies if you want to one day lead product at a company: **eBay**, **Intercom**, **N26**, **Palantir**, **Notion**, **Revolut**, **Intuit**, **PayPal**,or **Dropbox**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4467cefd-c5d3-4a14-9edf-e4e301e8f7c2_1457x2023.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/e1c29d38-2fad-4be2-bf8b-46b08ad94a5b_1457x2230.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/0e374915-3514-430a-bd53-73bfc2cbb365_1457x2274.jpeg)
+![Image from Which companies produce the best product managers](https://substack-post-media.s3.amazonaws.com/public/images/4467cefd-c5d3-4a14-9edf-e4e301e8f7c2_1457x2023.jpeg)![Image from Which companies produce the best product managers](https://substack-post-media.s3.amazonaws.com/public/images/e1c29d38-2fad-4be2-bf8b-46b08ad94a5b_1457x2230.jpeg)![Image from Which companies produce the best product managers](https://substack-post-media.s3.amazonaws.com/public/images/0e374915-3514-430a-bd53-73bfc2cbb365_1457x2274.jpeg)
 
 ## Why didn’t Stripe PMs do better?
 
@@ -100,7 +100,7 @@ It turns out Stripe’s PMs get hired to be star PMs at rocketship companies. In
 
 Here’s a breakdown of where Stripe PM alumni go work:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/47a8fb65-880c-4d41-ba50-c5cb196415f3_1456x1917.jpeg)
+![Image from Which companies produce the best product managers](https://substack-post-media.s3.amazonaws.com/public/images/47a8fb65-880c-4d41-ba50-c5cb196415f3_1456x1917.jpeg)
 
 It’s interesting how many Stripe PM alumni go to earlier-stage companies and not to big tech companies (e.g. Google, Microsoft, Amazon, Meta). That may also explain why they see less career advancement on paper. This opens up some interesting opportunities for future explorations!
 

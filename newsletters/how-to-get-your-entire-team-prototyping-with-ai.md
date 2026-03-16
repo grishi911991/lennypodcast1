@@ -4,7 +4,7 @@ subtitle: "A guide to creating AI prototypes that match your brand and are integ
 date: "2025-06-10"
 type: "newsletter"
 tags: ["design", "ai", "leadership", "engineering", "newsletter", "organization"]
-word_count: 4333
+word_count: 4619
 ---
 
 [Colin Matthews](https://www.linkedin.com/in/colinmatthews-pm/) holds the distinct honor of having not one but *two* posts in my top 10 [most popular posts of all time](https://www.lennysnewsletter.com/?sort=top). Today he’s back with a post that I suspect will make it three.
@@ -15,7 +15,7 @@ I love Colin’s stuff because it’s always rooted in the real-life problems th
 
 *P.S. If you prefer, you can listen to this post in convenient podcast form: [Spotify](https://open.spotify.com/show/0IIunA06qMtrcQLfypTooj) / [Apple](https://podcasts.apple.com/us/podcast/lennys-reads/id1810314693) / [YouTube](https://www.youtube.com/@lennysreads).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2e8ff549-677d-4cce-b38c-8176c8c461dc_1456x1098.png)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/2e8ff549-677d-4cce-b38c-8176c8c461dc_1456x1098.png)
 
 Since I first shared a [guide to AI prototyping for product managers](https://www.lennysnewsletter.com/p/a-guide-to-ai-prototyping-for-product) in January, AI prototyping tools have become immensely popular. It’s now more common than not for product teams to use v0, Bolt, Replit, or Lovable to build a quick prototype to share their ideas and get feedback.
 
@@ -26,11 +26,11 @@ After having taught more than 500 PMs over the past five months how to get the b
 
 These common questions are the reasons product, design, and engineering teams are struggling to figure out team workflows for AI tools. Without handoff guidance or high-quality prototypes, AI prototyping is left to explorations and experiments, which are hard to operationalize and scale.
 
-In this post, I’ll walk you through three ways to create component libraries that consistently create great mocks; team workflows to reduce rework; and a step-by-step guide on how prototypes should be used. I’ll also give you plenty of time-, token-, and headache-saving tricks for most popular AI prototyping tools. I’ll be including [v0](http://v0.dev), [Bolt](http://bolt.new), [Cursor](https://www.cursor.com/), and [Magic Patterns](http://www.magicpatterns.com/?via=tfpl1) in this post, but these techniques work with any AI prototyping tool.
+In this post, I’ll walk you through three ways to create component libraries that consistently create great mocks; team workflows to reduce rework; and a step-by-step guide on how prototypes should be used. I’ll also give you plenty of time-, token-, and headache-saving tricks for most popular AI prototyping tools. I’ll be including [v0](https://v0.dev), [Bolt](https://bolt.new), [Cursor](https://www.cursor.com/), and [Magic Patterns](https://www.magicpatterns.com/?via=tfpl1) in this post, but these techniques work with any AI prototyping tool.
 
 To give you a quick example of what’s possible, here’s an Airbnb prototype I built with a single prompt: “*Build a homepage and a listing details page.”*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/83eb4332-a6d7-430c-a570-c8b023ac0681_810x453.gif)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/83eb4332-a6d7-430c-a570-c8b023ac0681_810x453.gif)
 
 Let’s get started!
 
@@ -44,7 +44,7 @@ There are three different approaches to building component libraries with AI pro
 2. Chrome extensions
 3. Code
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/34d32270-55dc-4a08-8b81-9fbf7c058613_2912x2140.png)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/34d32270-55dc-4a08-8b81-9fbf7c058613_2912x2140.png)
 
 Let’s go through each and discuss their tradeoffs.
 
@@ -84,11 +84,11 @@ Start by prompting your favorite AI prototyping tool with the following:
 
 Let’s give this a try with v0, re-creating a Google Calendar UI. Remember to include a screenshot!
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f6b3e2f9-7e1c-4d0f-868c-8a78df59e155_796x613.jpeg)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/f6b3e2f9-7e1c-4d0f-868c-8a78df59e155_796x613.jpeg)
 
 Here’s our initial result:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/883135d3-0c4a-4dda-9fc0-de2d932f25d9_1334x748.gif)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/883135d3-0c4a-4dda-9fc0-de2d932f25d9_1334x748.gif)
 
 One quick note: You may end up with a reproduction of the screenshot instead of a list of components. These AI tools are very tuned to reproduce screenshots, so you may need to push it with one more prompt, like *“Instead of showing me a page that re-creates the UI, the index page should be a list of components in the component library.”*
 From here, you can continue adding more components by pasting in additional screenshots with the prompt *“Add these components as well.”* If you want to refine the components, I recommend starting with this prompt:
@@ -103,7 +103,7 @@ For example, we can prototype an AI agent in Google Calendar that blocks deep-wo
 
 Here’s the result:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2e5aab6f-96f0-4f41-8056-5b3d6e9404ae_1456x695.gif)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/2e5aab6f-96f0-4f41-8056-5b3d6e9404ae_1456x695.gif)
 
 Spending time to improve your components is worth it. Every prototype made using them has better visual quality, is less distracting to stakeholders, and allows conversations to focus on the specific elements that are being tested.
 
@@ -113,7 +113,7 @@ The next option for creating component libraries is to use Chrome extensions. As
 
 Using the extension is simple: Select a UI element, extract its styling, and turn it into a reusable component.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b9eb6753-fee8-49a7-8701-43708be6b3a0_810x444.gif)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/b9eb6753-fee8-49a7-8701-43708be6b3a0_810x444.gif)
 
 I like to fire off multiple of these extracts at the same time to create as many components as I can in a short period of time. Once they land in Magic Patterns, you can continue to prompt your way through refinements.
 
@@ -121,7 +121,7 @@ The real magic comes in using these components. Let’s try the prompt *“Build
 
 Here’s the result from a single prompt:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b4479d89-0d28-4082-aeb6-8bc7c6233495_810x405.gif)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/b4479d89-0d28-4082-aeb6-8bc7c6233495_810x405.gif)
 
 ### **Method 3: Code**
 
@@ -131,7 +131,7 @@ To start, your engineering team will need to set up the repository so you can ru
 
 Here’s an example of an app I’m working on. All of the information you see is mocked up client-side, with no servers or databases connected.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4f3d0de7-2dac-4017-a94f-3074ae6f16ec_1600x876.gif)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/4f3d0de7-2dac-4017-a94f-3074ae6f16ec_1600x876.gif)
 
 This approach works best if you’re comfortable with GitHub, branches, and running basic terminal commands.
 
@@ -150,11 +150,11 @@ Here’s a quick side-by-side of a Figma [design library](https://www.figma.com/
 
 Figma:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/69d956a0-c7af-400f-bd7f-250504bb946f_1128x922.png)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/69d956a0-c7af-400f-bd7f-250504bb946f_1128x922.png)
 
 Code:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e59bc1bb-ef87-42d9-8064-532dcc3c6d21_810x468.gif)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/e59bc1bb-ef87-42d9-8064-532dcc3c6d21_810x468.gif)
 
 Here are the steps to build your components using Figma MCP:
 
@@ -180,7 +180,7 @@ Now that you have components to help you create realistic prototypes in a flash,
 
 Baselines and forks are an extension of the component libraries strategy. With components, you’re giving team members a head start by providing building blocks they can easily assemble into good-looking prototypes. “Baselines” go one step further, giving you a high-quality reproduction of your current product experience, allowing your team members to more easily experiment with new ideas using simple prompts. Forks build on this further, allowing you to duplicate a project and all of its contents without using any tokens, and keep you from screwing up your baseline.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/353ed3d8-4f36-492d-92fa-24131b3855ad_2912x2140.png)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/353ed3d8-4f36-492d-92fa-24131b3855ad_2912x2140.png)
 
 This is best explained with an example.
 
@@ -188,11 +188,11 @@ Let’s say I’m the PM at Airbnb working on the new Experiences product. This 
 
 Creating the initial page with my component library took me about 20 minutes, mostly ironing out all the little details to make the prototype really look like Airbnb (see my [previous guide](https://www.lennysnewsletter.com/p/a-guide-to-ai-prototyping-for-product) for advice on fine-tuning your prototypes). Here’s how it looks:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e57b11d4-19a4-4279-9f3b-597c3abe7583_1456x722.jpeg)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/e57b11d4-19a4-4279-9f3b-597c3abe7583_1456x722.jpeg)
 
 By the way, here’s the real site:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/036f085e-5a93-4a30-bf79-b3b85de845cb_1456x742.jpeg)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/036f085e-5a93-4a30-bf79-b3b85de845cb_1456x742.jpeg)
 
 Now that I have this page, I’ll treat it as my “baseline.” I won’t make any more changes and instead create a fork.
 
@@ -200,7 +200,7 @@ On the fork, I’ll enter a single prompt: “*Modify this page so that it runs 
 
 Here’s the result:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3c86b02d-4bcd-49c4-a5bc-0098e3a5721f_1456x725.gif)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/3c86b02d-4bcd-49c4-a5bc-0098e3a5721f_1456x725.gif)
 
 Now let’s test another idea: using the customer’s past travel history to suggest relevant experiences.
 
@@ -208,7 +208,7 @@ Again, I create a fork from the baseline. On the new copy, I prompt, *“Modify 
 
 Here’s the result:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/05a81208-a8fd-4be6-bdf0-6046efb2afdc_1456x797.jpeg)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/05a81208-a8fd-4be6-bdf0-6046efb2afdc_1456x797.jpeg)
 
 Baselines and forks are best used when you want to explore multiple different ideas without having to rebuild the starting page each time. They provide your team with another leg up in getting high-quality results quickly when using AI prototyping tools.
 
@@ -220,7 +220,7 @@ Before we get into the product development lifecycle, I want to briefly touch on
 
 Here’s an example of a mid-fi mock of Reddit. At first glance, it seems correct, but you’ll notice lots of imperfections, like two buttons for upvoting, too much padding on the left navigation, and the top right navigation items being pushed in too far from the right edge.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2d3b5e7c-0dfe-4bd4-8143-9965e00dce24_1338x834.png)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/2d3b5e7c-0dfe-4bd4-8143-9965e00dce24_1338x834.png)
 
 You can also definitely create high-fi mocks with AI prototyping tools—the key is how much time and effort you put into them.
 
@@ -228,7 +228,7 @@ It’s critically important to choose the appropriate fidelity for your prototyp
 
 Below, I’ve outlined the six main steps in the product development lifecycle and how prototypes can be leveraged, as well as what fidelity they should be and who is responsible for the prototype. I encourage you to take this as general guidance and apply what makes sense in your own company.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/afb538be-9085-4b2e-a14c-0466b0ffc881_2912x1654.png)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/afb538be-9085-4b2e-a14c-0466b0ffc881_2912x1654.png)
 
 Let’s walk through an example of the full development lifecycle for a new feature at Reddit called Reddit Answers. This will be a gen AI feature that allows users to ask questions and get quick answers based on past Reddit posts and comments.
 
@@ -236,7 +236,7 @@ Let’s walk through an example of the full development lifecycle for a new feat
 
 Starting in Discovery, you may choose to use an AI prototyping tool to quickly express an idea in medium fidelity. This is typically used only internally, and may just be between product, design, and your engineering lead. We might start out with something like this, which should take only about 20 minutes:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/47b20c8f-ec09-4662-9eeb-6cf36716690b_810x514.gif)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/47b20c8f-ec09-4662-9eeb-6cf36716690b_810x514.gif)
 
 This is a great asset for internal communication, but we probably wouldn’t want to show this off to any executives or customers.
 
@@ -396,7 +396,7 @@ Once we’ve firmed up the idea and want to build more buy-in internally, we lik
 
 We’ll refine our initial prototype, use our component library, and come out with a much more polished prototype. This can take anywhere from 20 to 60 minutes, depending on the complexity of your prototype.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f9e3a0d9-a2ab-456f-a53c-39e59900633c_810x533.gif)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/f9e3a0d9-a2ab-456f-a53c-39e59900633c_810x533.gif)
 
 #### Step 3: PRD and mocks
 
@@ -417,7 +417,7 @@ As we’re continuing to iterate on the idea, we can bring our high-fidelity pro
 
 Although direct user interviews are likely the best way to gather feedback, we can also scale our feedback collection with surveys. You can embed your favorite survey tools directly into the prototype to collect structured feedback by sharing it with actual users.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9af48762-269f-460d-a67d-ed188fefc7ff_810x533.gif)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/9af48762-269f-460d-a67d-ed188fefc7ff_810x533.gif)
 
 #### Step 5: Engineering scoping and delivery
 
@@ -438,27 +438,27 @@ The simple solution to this is to paste in a link to the exact image you want to
 
 Starting by grabbing the image directly, we can inspect the site and click on the logo. This image is an SVG, meaning there is no link to copy. We can instead copy the SVG content and paste that into our preferred AI tool.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cde8d4c6-75bc-4f5a-ad49-c1daf45d6da5_264x249.png)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/cde8d4c6-75bc-4f5a-ad49-c1daf45d6da5_264x249.png)
 
 Here’s the result in Bolt with a simple request to build a homepage:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6ddc2bd3-9228-461d-96e9-436995afce5d_1263x237.png)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/6ddc2bd3-9228-461d-96e9-436995afce5d_1263x237.png)
 
 To include your logo, simply paste the link or SVG text with a prompt like *“Add my logo to the header using this link.”*
 
 The second option is to look up the logo on a site like Brandfetch and copy the embed link. Paste that directly into your AI prototyping tool and you’ll get a clean logo instantly.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bfc51610-0712-447a-a4b9-f4bc6adc8d80_1373x623.png)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/bfc51610-0712-447a-a4b9-f4bc6adc8d80_1373x623.png)
 
 As you’d expect, this looks identical:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2790a01c-717a-4e7a-9234-3ce32216b2d7_1271x257.png)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/2790a01c-717a-4e7a-9234-3ce32216b2d7_1271x257.png)
 
 You can use these approaches for any images you want to include—just make sure you’re linking to the image itself, not a webpage. The URL will typically end in PNG or SVG.
 
 One last tip: If you need some realistic images for your prototype, just ask the AI tool to grab them from [Unsplash](https://unsplash.com/), which does a reasonably good job at picking relevant images. Here’s the Airbnb example once more, where the AI decided on these images based on the prompt *“Add images from Unsplash that make sense given the context.”*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/46318531-4992-4093-b086-ab4d69afc502_1456x797.jpeg)
+![Image from How to get your entire team prototyping with AI](https://substack-post-media.s3.amazonaws.com/public/images/46318531-4992-4093-b086-ab4d69afc502_1456x797.jpeg)
 
 # **Where to go from here**
 

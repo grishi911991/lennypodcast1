@@ -4,14 +4,14 @@ subtitle: "The single best way to discover my all-time best stuff across both th
 date: "2023-12-12"
 type: "newsletter"
 tags: ["newsletter", "design", "growth", "strategy", "product-management", "career"]
-word_count: 2479
+word_count: 2487
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny*’*s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
 
 *P.S. Don’t miss my brand-new **[swag store](https://lennyswag.com/)** (find great gifts for your favorite PM, or yourself) and **[Lennybot](https://www.lennybot.com/)** (an AI chatbot trained on every newsletter post, podcast interview, and more) ✨*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0cc98a55-f0dc-4adb-9b1d-a50340365e7f_2400x1186.png)
+![Image from The Best of Lenny’s Newsletter 2023](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0cc98a55-f0dc-4adb-9b1d-a50340365e7f_2400x1186.png)
 
 The end of the year is nigh, and as I do every year (here’s [2021](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter) and [2022](https://www.lennysnewsletter.com/p/the-best-of-lennys-newsletter-d61)), I’ve revisited *every single* past post and podcast episode (over 400 of them!) and picked out the cream of the crop, organized by their job-to-be-done. **This post is now the single best way to find my best stuff across both the newsletter and podcast.**
 

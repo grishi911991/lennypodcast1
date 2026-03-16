@@ -4,14 +4,14 @@ subtitle: "An optimistic case for the future of product management"
 date: "2024-08-20"
 type: "newsletter"
 tags: ["design", "ai", "product-management", "newsletter", "leadership", "strategy"]
-word_count: 1606
+word_count: 1645
 ---
 
 I’ve recently published a couple of pieces that have created anxiety in the PM community (i.e. [how AI is getting closer to replacing PMs](https://www.lennysnewsletter.com/p/how-close-is-ai-to-replacing-product), [which parts of the job are most likely to be impacted](https://www.lennysnewsletter.com/p/how-ai-will-impact-product-management)), so I wanted to take this week to share an important message: **I believe that product managers are the** ***best*****-positioned role in tech to thrive in a world of AI.**
 
 In fact, many jobs will start to look more like product management.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a5db0ed6-5e36-4539-803f-838510dff630_3714x2000.png)
+![Image from Why PMs are best positioned to thrive in an AI world](https://substack-post-media.s3.amazonaws.com/public/images/a5db0ed6-5e36-4539-803f-838510dff630_3714x2000.png)
 
 Pop quiz: Which tech role is best at:
 
@@ -54,7 +54,7 @@ Hard skills, like writing code, creating designs, analyzing data, extracting ins
 
 **A top-tier PM with the skills to fully harness AI’s capabilities is going to be the most valuable role in tech.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0cb2496f-33be-4b55-b8b2-c5d0c4b6c609_1998x2000.png)
+![Image from Why PMs are best positioned to thrive in an AI world](https://substack-post-media.s3.amazonaws.com/public/images/0cb2496f-33be-4b55-b8b2-c5d0c4b6c609_1998x2000.png)
 
 I’m not saying that engineers and designers and other roles will totally disappear; however, the engineers and designers with the strongest PM-type skills—identifying customer pain points, understanding business levers, clearly communicating, turning ambiguity into action—will do best.
 
@@ -74,7 +74,7 @@ Same as above. The more PM’y the designer, the better they’ll do. That said,
 
 PMs and founders are kind of the same role in many ways. There’s a reason PMs are often called the “CEO of the team.” So everything I’m describing about PMs applies to founders as well.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/401b974d-e79a-4c9c-9306-fde9ea64e14b_1832x664.png)
+![Image from Why PMs are best positioned to thrive in an AI world](https://substack-post-media.s3.amazonaws.com/public/images/401b974d-e79a-4c9c-9306-fde9ea64e14b_1832x664.png)
 
 ### Evidence of this already happening in other verticals
 

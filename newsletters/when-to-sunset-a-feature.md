@@ -4,7 +4,7 @@ subtitle: "A handy checklist to help decide when it’s time to sunset a product
 date: "2022-09-13"
 type: "newsletter"
 tags: ["design", "leadership", "strategy", "go-to-market", "growth", "newsletter"]
-word_count: 1808
+word_count: 1822
 ---
 
 > ## Q: I’m struggling to decide if I should sunset a feature that’s taking up a bunch of resources.
@@ -93,7 +93,7 @@ If you’ve got any experience sunsetting a product or feature, good or bad, I�
 
 Happy sunsetting!
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d731508b-6025-4fa2-9707-e41cf415b4e7_480x360.webp)
+![Image from When to sunset a feature](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d731508b-6025-4fa2-9707-e41cf415b4e7_480x360.webp)
 
 ### 📚 Further study
 
@@ -107,7 +107,7 @@ Happy sunsetting!
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from When to sunset a feature](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

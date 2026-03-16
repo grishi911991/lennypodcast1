@@ -4,12 +4,12 @@ subtitle: "Step 1: Come up with an idea"
 date: "2022-07-05"
 type: "newsletter"
 tags: ["startups", "design", "b2c", "newsletter", "strategy", "growth"]
-word_count: 14533
+word_count: 14733
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Subscribe today to get each and every issue.*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/722783c1-e10d-46fe-b570-36428239de53_4096x2048.png)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/722783c1-e10d-46fe-b570-36428239de53_4096x2048.png)
 
 As a startup founder, you need to do the impossible. You build something that has never been built before, with a team that’s never worked together before, while learning dozens of new skills, making countless no-going-back decisions, all before you run out of money (and energy). It’s like being lost in the wilderness, in the dark, with only a vague sense of where you’re heading.
 
@@ -34,7 +34,7 @@ Following these steps (or any steps!) won’t guarantee success—but it’ll ce
 
 Let’s dive right into Step 1.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c9513c6a-e831-4776-b9c6-4b5d4c00f217_4096x2048.png)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c9513c6a-e831-4776-b9c6-4b5d4c00f217_4096x2048.png)
 
 Whether it’s disappearing photos, cars on demand, DVDs by mail, or a marketplace for NFTs, it all starts with an idea. And as much as you’re told that ideas don’t matter—don’t buy it.
 
@@ -81,7 +81,7 @@ Based on my research of over 50 of the most successful consumer companies, there
 
 Here are these strategies mapped to today’s biggest consumer businesses:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d7918183-ed08-4fd1-b6c6-3c24596710ce_7144x4524.png)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d7918183-ed08-4fd1-b6c6-3c24596710ce_7144x4524.png)
 
 Below, I explore each strategy in depth and share the founding stories from each of these companies. Let’s get into it.
 
@@ -111,14 +111,14 @@ Below are stories from these founders sharing how they overcame a problem they w
 
 #### Dropbox
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/71a13212-ed99-43ff-8428-8b6651d2d269_2400x1300.jpeg)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/71a13212-ed99-43ff-8428-8b6651d2d269_2400x1300.jpeg)
 > “**I got really sick of having to carry my thumb drive everywhere, and if it wasn’t a bus ride I was getting on, I was about to put in the washing machine—it’s always one step away from disaster.** And then I was on a ride from Boston to New York, forgot my thumb drive, and I couldn’t get any work done and started writing the first lines of code for what became Dropbox, even though I had no idea where that was gonna go at the time.”
 >
 > —[Drew Houston](https://www.linkedin.com/in/drewhouston/), CEO and co-founder, via [foundr](https://foundr.com/articles/podcast/drew-houston-dropbox)
 
 #### Etsy
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/06d57f77-05d7-423d-8f87-49f5c4ffc4e3_3024x1654.png)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/06d57f77-05d7-423d-8f87-49f5c4ffc4e3_3024x1654.png)
 > “**I started my own company with woodworking and I was making these couture computer cases, and I looked for the best way to sell those.** I looked in the offline world, where there’s consignment and there’s wholesaling, and neither of those were really my cup of tea. I also looked at the online world and neither of those really worked out.
 >
 > And then the magical moment happened when I started working with Jean Railla, who was the creator of Get Crafty.... She asked me to help her rebuild Get Crafty. That was my introduction to designing websites.... **I was looking to sell my own furniture, and so that idea percolated** and I talked with Jean about adding a marketplace to Get Crafty. She said, and I probably agreed with her, that it would probably be better to start the marketplace separate instead of doing it inside of Get Crafty, because Get Crafty was really a community of people talking, so one thing led to another and the idea of creating the marketplace as a marketplace took birth.
@@ -137,7 +137,7 @@ Below are stories from these founders sharing how they overcame a problem they w
 
 #### Airbnb
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e0c55dca-8beb-487d-8d6f-7757e4f670a3_1400x780.jpeg)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e0c55dca-8beb-487d-8d6f-7757e4f670a3_1400x780.jpeg)
 > “**I get to San Francisco and Joe tells me the rent is $1,150. And I don’t have enough money to pay rent.** It turns out that weekend, though, an international design conference was coming to San Francisco. And all the hotels in San Francisco were sold out. And so that’s when we had this idea. **We said, ‘Well, what if we just turned our house into a bed and breakfast for the design conference?’**
 >
 > Unfortunately, I didn’t have any beds, but Joe had three air beds. So we pulled the air beds out of the closet. We inflated the air beds and we called it airbedandbreakfast.com.
@@ -148,7 +148,7 @@ Below are stories from these founders sharing how they overcame a problem they w
 
 #### Apple
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8bf6e59d-7a28-47cc-9c96-aeb0da95d3f7_630x372.jpeg)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8bf6e59d-7a28-47cc-9c96-aeb0da95d3f7_630x372.jpeg)
 > “**I didn’t want to pay to use somebody else’s computer, so I decided to design my own**. I wanted to have it all in one place, and I already had a terminal, so I was partway there.”
 >
 > —[Steve Wozniak](https://en.wikipedia.org/wiki/Steve_Wozniak), co-founder, via [Byte magazine](https://archive.org/details/byte-magazine-1984-12/page/n463/mode/2up?view=theater)
@@ -187,7 +187,7 @@ Below are stories from these founders sharing how they overcame a problem they w
 
 #### **Hipcamp**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bf379387-2883-4b26-bcac-cffb360e7232_1240x620.jpeg)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bf379387-2883-4b26-bcac-cffb360e7232_1240x620.jpeg)
 > “I was planning my first camping trip. I had been camping a ton before, but always with someone else doing the work, making the reservation. **I couldn’t believe how difficult the process was**. Everything was on so many different websites. So much was booked out. The information was super-fragmented.
 >
 > Finally I found a campground. We got down there and it was great. I walked out to the ocean and everyone was surfing. It turned out this place was a great surfing spot. I had read everything about the campground online, everything on their website, and nowhere had mentioned surfing. And I love to surf! **I just sat there looking at this beautiful wave breaking and realized I had tried so hard and still missed what was the best part of this campground experience.** I was driving back the next day when the idea came to me that getting outside was very broken, and that the internet could fix it.
@@ -198,7 +198,7 @@ Below are stories from these founders sharing how they overcame a problem they w
 
 #### Snapchat
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f6d211f7-92cd-418c-84f9-c4ff6a327cc5_1047x829.jpeg)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f6d211f7-92cd-418c-84f9-c4ff6a327cc5_1047x829.jpeg)
 > “Reggie Brown [co-founder] carefully ran his fingers over the blunt, admiring its tightly rolled perfection. It was almost a shame to smoke such a work of art. […] The subject of the conversation moved on to the girls. A dreamy expression appeared on Reggie’s face. **‘I wish I could send disappearing photos,’** he mused, almost absentmindedly. […]
 >
 > **Reggie focused on the usefulness of this new idea.** A way to send disappearing pictures. He wouldn’t have to worry about sending a hookup a picture of his junk! And girls would be way more likely to send him racy photos if they disappeared.
@@ -290,7 +290,7 @@ Here are the stories from founders who found their way to a massive business thr
 
 #### Coinbase
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9b827e1f-2823-40a3-8d44-3347a65d376d_1200x645.jpeg)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9b827e1f-2823-40a3-8d44-3347a65d376d_1200x645.jpeg)
 > “I happened to see [the Bitcoin white paper] on Hacker News. I was just sort of reading things on the internet…. I don’t claim to have understood it the first time I read it, but I did have a degree in computer science and economics, and something about it grabbed my attention. **I distinctly remember reading it and thinking, wow, this might be the most important thing I’ve read in like five years.** […]
 >
 > And then at Airbnb, we were trying to operate in 190 countries around the world. There were delays; it was impossible to know how money was going to get moved in all these countries. And so **I just had this sense that financial services are really holding back innovation in the world, and it’s holding back human progress** because people don’t have the freedom to participate in this global economy, because of all the barriers to innovation.
@@ -301,7 +301,7 @@ Here are the stories from founders who found their way to a massive business thr
 
 #### Google
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8e24ca7f-ffcd-43de-8d1f-f22a48b6e94a_500x375.jpeg)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8e24ca7f-ffcd-43de-8d1f-f22a48b6e94a_500x375.jpeg)
 > “[Larry] Page didn’t start out looking for a better way to search the web. Despite the fact that Stanford alumni were getting rich founding internet companies, **Page found the Web interesting primarily for its mathematical characteristics**. Each computer was a node, and each link on a web page was a connection between nodes—a classic graph structure. […]
 >
 > It proved a productive course of study. Page noticed that while it was trivial to follow links from one page to another, it was nontrivial to discover links back. In other words, when you looked at a web page, you had no idea what pages were linking back to it. **This bothered Page.** **He thought it would be very useful to know who was linking to whom.** […]Unaware of exactly what he was getting into, Page began building out his crawler.”
@@ -310,7 +310,7 @@ Here are the stories from founders who found their way to a massive business thr
 
 #### OpenSea
 
-> “Initially, the idea for OpenSea stemmed from our interest in CryptoKitties. While marketplaces for digital goods have existed for quite some time, they tend to be self-contained ecosystems: individual marketplaces for specific games, marketplaces for domain names, marketplaces for tickets, etc. **Scaling something like eBay for digital assets would be difficult because there was little standardization around digital ownership. With the introduction of [ERC721](http://erc721.org/), it felt like such an idea was possible for the first time.**
+> “Initially, the idea for OpenSea stemmed from our interest in CryptoKitties. While marketplaces for digital goods have existed for quite some time, they tend to be self-contained ecosystems: individual marketplaces for specific games, marketplaces for domain names, marketplaces for tickets, etc. **Scaling something like eBay for digital assets would be difficult because there was little standardization around digital ownership. With the introduction of [ERC721](https://erc721.org/), it felt like such an idea was possible for the first time.**
 >
 > We validated the idea by joining the various communities for the new ERC721 project […] and shipped the first version of OpenSea within a couple of months, in order to get a product out there in the wild and start testing with early adopters.”
 >
@@ -330,11 +330,11 @@ Here are the stories from founders who found their way to a massive business thr
 >
 > So we went off and built a prototype in two weeks and showed it to everyone in Odeo. They really dug it. We knew when Jack told us the idea it was a cool idea, but we built it and showed it to the team and everyone started using it. I think the first weekend we were using it, I was ripping up all the carpet in my house, having a terrible weekend, and my phone buzzed and I look down and saw that Jack was sipping wine in Napa. The idea that I was doing what I was doing, and I could look down and see what he was doing just struck me. ‘I can’t believe I know that,’ and it made me giggle that I knew that.”
 >
-> —[Biz Stone](https://en.wikipedia.org/wiki/Biz_Stone), co-founder, via [MediaShift](http://mediashift.org/2007/05/twitter-founders-thrive-on-micro-blogging-constraints137/)
+> —[Biz Stone](https://en.wikipedia.org/wiki/Biz_Stone), co-founder, via [MediaShift](https://mediashift.org/2007/05/twitter-founders-thrive-on-micro-blogging-constraints137/)
 
 #### Tinder
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b6b82cc3-d714-47e2-9d9a-fe509052aeeb_780x586.png)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b6b82cc3-d714-47e2-9d9a-fe509052aeeb_780x586.png)
 > “About two weeks after Sean [co-founder] started work, he participated in a hackathon. Sean had been talking about potentially building out a dating product for a while, so the two [Sean and Joe Muñoz] were paired together based on the compatibility of their two passion projects. Over the course of the hackathon in February, they built the first prototype of Tinder.”
 >
 > —[Jordan Crook, TechCrunch](https://techcrunch.com/2014/07/09/whitney-wolfe-vs-tinder/)
@@ -408,7 +408,7 @@ Here are stories from companies that found their way to a massive business throu
 
 #### Instagram
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8d1b3b01-c018-4dcc-b343-dd2bff0cddd3_1920x1080.jpeg)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8d1b3b01-c018-4dcc-b343-dd2bff0cddd3_1920x1080.jpeg)
 > “Most people don’t realize that we were doing a completely different startup before we did Instagram. We were doing something called Burbn. I remember we had maybe 100 users using the service. It was a check‑in app, a lot like Foursquare meets Gowalla meets everything else. […]
 >
 > **We knew it wasn’t working when we would give it to people and they’d just keep bouncing off. The one thing that people would continue to do on the service was post square images from either Hipstamatic or CameraBag or whatever filter app existed out in the world, and people loved these posts.**
@@ -439,7 +439,7 @@ Here are stories from companies that found their way to a massive business throu
 
 #### Pinterest
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/425dd23d-ed39-40c2-ab81-6ebbcca5f202_2000x1385.jpeg)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/425dd23d-ed39-40c2-ab81-6ebbcca5f202_2000x1385.jpeg)
 > “But while Tote users weren’t making purchases via the app, they were amassing growing collections of ‘favorite’ items to share with their friends. To Silbermann, who had collected insects as a kid, this was yet another example of people’s tendency to share their collections with one another. And while there was already a plethora of sites that allowed people to display virtual collections, they were all limited to a single item.
 >
 > So a year after launching Tote, Silbermann pivoted to offer people a visually appealing way to display all their collections—whether they were books, adorable dog images, or women’s clothes—on the same site. […] Six months after its launch, Pinterest, then still an invitation-only site, had 80,000 collections.”
@@ -472,7 +472,7 @@ Here are stories from companies that found their way to a massive business throu
 
 #### Discord
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/74fa39bd-0f8d-4111-b712-8f02fcb3de5a_655x434.webp)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/74fa39bd-0f8d-4111-b712-8f02fcb3de5a_655x434.webp)
 > “His first company started as a video game studio and even launched a game on the iPhone App Store’s first day in 2008. That petered out and eventually pivoted into a social network for gamers called OpenFeint, which Citron described as ‘essentially like Xbox Live for iPhones.’ He sold that to the Japanese gaming giant Gree, then started another company, Hammer & Chisel, in 2012 ‘with the idea of building a new kind of gaming company, more around tablets and core multiplayer games.’ It built a game called Fates Forever, an online multiplayer game that feels a lot like League of Legends. **It also built voice and text chat into the game, so players could talk to each other while they played.**
 >
 > And then that extremely Silicon Valley thing happened: Citron and his team **realized that the best thing about their game was the chat feature**. This was circa 2014, when everyone was still using TeamSpeak or Skype and everyone still hated TeamSpeak or Skype. Citron and the Hammer & Chisel team knew they could do better and decided they wanted to try.
@@ -632,7 +632,7 @@ Here are a number of examples of this working:
 
 #### Nextdoor
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d1619d95-c20a-4680-84ce-c811aeef2df2_512x387.jpeg)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d1619d95-c20a-4680-84ce-c811aeef2df2_512x387.jpeg)
 > “**We had no hierarchy at all. And we had this standing 10 a.m. meeting to come up with billion-dollar ideas. It was fun. We were kind of poking fun at it.**
 >
 > **And you would have ideas and they would come up and people would talk about them and then you’d find out, ‘Okay, who wants to go work on that?’**
@@ -645,12 +645,12 @@ Here are a number of examples of this working:
 
 #### DoorDash
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/08e7a7c4-90c6-457a-9949-6ab5b7795a9a_2800x2080.jpeg)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/08e7a7c4-90c6-457a-9949-6ab5b7795a9a_2800x2080.jpeg)
 > “**During our second year in b-school, we wanted to build something. We went door to door and asked business owners to tell us about their work. The most useful question, for me, was ‘Tell me everything you’ve done since getting here today.’**
 >
 > **Delivery first came up at a macaron shop. We were wrapping up an interview when we overheard the manager turn down a delivery order. If there was a light-bulb moment, this was it—why couldn’t businesses send things across town, on demand? There should be an on-demand FedEx!**
 >
-> We tested just the consumer part first. We made a static HTML page at http://paloaltodelivery.com with a Google Voice number and a few PDF menus from local restaurants, offering delivery for $6. We launched a small AdWords campaign to see if anyone was searching for it.
+> We tested just the consumer part first. We made a static HTML page at https://paloaltodelivery.com with a Google Voice number and a few PDF menus from local restaurants, offering delivery for $6. We launched a small AdWords campaign to see if anyone was searching for it.
 >
 > Hours later, Tony [Xu] and I were driving home when we got the first order. I grabbed a notebook and wrote down what the guy wanted from a local Thai restaurant. We placed a takeout order, drove to the restaurant, bought the food, took it to the customer, and charged him with Square.
 >
@@ -660,7 +660,7 @@ Here are a number of examples of this working:
 
 #### Bumble
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2d3185bc-0ff4-4cc4-9c86-f8bafc00ee9c_1020x608.webp)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2d3185bc-0ff4-4cc4-9c86-f8bafc00ee9c_1020x608.webp)
 > “I received an email from [Andrey Andreev](https://en.wikipedia.org/wiki/Andrey_Andreev)—we’d met back in 2013, and he’d always said he wanted to speak to me when I had my next step after [Tinder](https://en.wikipedia.org/wiki/Tinder_(app)). We got speaking—he was really convincing—and said, ‘Hey! You should come be the CMO for my dating app.’ At the time I was *allergic* to dating apps and didn’t *ever* want to be in the space again. I told him, ‘Thank you so much; it’s really kind of you to have that belief in me. I’d love to work with you, but I want to start my own company and be CEO. I’m thinking of starting a social network, where the currency is compliments, just for girls and women…’
 >
 > I’d had a really tumultuous summer where I was being abused on the internet by strangers, and I really wanted to clean up the internet for young girls. I shared this vision with Andrey and he said, ‘That’s a great vision; I believe in it. I see these issues all the time on the internet, and there’s definitely something here. Why don’t we turn the concept into a dating app?’ I thought he was mad. I thought he’d lost his mind, but you know what? He was absolutely right—there was a huge opportunity to improve the dating space for women.
@@ -727,7 +727,7 @@ Every product we’ve looked at can be explained in a sentence or two. We’ll s
 
 Broadly, if you can combine the right founder—who can’t stop thinking about that idea, has a unique insight into the opportunity and the right skills, with market timing—you create the opportunity for massive consumer businesses.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ca0914b9-2a23-4a99-89b2-fcac0f3f6a71_1684x1218.png)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ca0914b9-2a23-4a99-89b2-fcac0f3f6a71_1684x1218.png)
 
 This is also why you shouldn’t be super-worried about someone stealing your idea—the chances that anyone else has this rare combination at the right time are incredibly low.
 
@@ -741,7 +741,7 @@ As Walt Disney said, “The way to get started is to quit talking and begin doin
 
 > **Netflix:** “We turned the car around mid-commute and drove back down to the town we lived and tried to buy a DVD. And of course there weren’t any—it was in test market—so we bought a used music CD and mailed that to Reed’s house in Santa Cruz for the price of a postage stamp. And the next morning, we learned is it a good idea or a bad idea.”
 
-> **DoorDash:** “We tested just the consumer part first. We made a static HTML page at http://paloaltodelivery.com with a Google Voice number and a few PDF menus from local restaurants, offering delivery for $6. We launched a small AdWords campaign to see if anyone was searching for it. Hours later, Tony and I were driving home when we got the first order.”
+> **DoorDash:** “We tested just the consumer part first. We made a static HTML page at https://paloaltodelivery.com with a Google Voice number and a few PDF menus from local restaurants, offering delivery for $6. We launched a small AdWords campaign to see if anyone was searching for it. Hours later, Tony and I were driving home when we got the first order.”
 
 > **Rec Room:** “They built the first game within 90 days and launched it quietly on SteamVR.”
 
@@ -779,10 +779,10 @@ Two final words of wisdom:
 
 ## 📚 Further study
 
-1. [How to get startup ideas](http://paulgraham.com/startupideas.html) by Paul Graham
+1. [How to get startup ideas](https://paulgraham.com/startupideas.html) by Paul Graham
 2. [How to get and test startup ideas](https://www.youtube.com/watch?v=vDXkpJw16os&t=86s) by Michael Seibel
 3. [How to validate your startup idea](https://www.lennysnewsletter.com/p/validating-your-startup-idea?s=w) by Todd Jackson
-4. [How to start a startup](http://startupclass.samaltman.com/) by Sam Altman and Dustin Moskovitz
+4. [How to start a startup](https://startupclass.samaltman.com/) by Sam Altman and Dustin Moskovitz
 5. [How to build a breakthrough](https://medium.com/@m2jr/how-to-build-a-breakthrough-3071b6415b06) by Mike Maples, Jr.
 6. [12 frameworks for finding startup ideas](https://review.firstround.com/12-frameworks-for-finding-startup-ideas-advice-for-future-founders) by First Round Capital
 7. [Finding the right idea](https://pioneer.app/codex/idea) by Pioneer
@@ -794,7 +794,7 @@ Two final words of wisdom:
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from How to kickstart and scale a consumer business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

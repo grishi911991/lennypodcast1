@@ -4,14 +4,14 @@ subtitle: "And new products will continue to be added to this deal over time"
 date: "2025-04-15"
 type: "newsletter"
 tags: ["newsletter", "engineering", "b2c", "leadership"]
-word_count: 529
+word_count: 546
 ---
 
 **Important: This original offer has now been replaced with a new offer—click the image below to learn more 👇**
 
 ### **You can disregard everything else you see below this line….**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/12bf3ded-1a8f-4b84-bf45-df79a8a53a07_1456x994.jpeg)
+![Image from A new perk for annual subscribers: A free year of some of the world's most](https://substack-post-media.s3.amazonaws.com/public/images/12bf3ded-1a8f-4b84-bf45-df79a8a53a07_1456x994.jpeg)
 
 When you subscribe to Lenny’s Newsletter, you’ll get one free year of a rotating list of incredible products (while supplies last):
 
@@ -19,7 +19,7 @@ When you subscribe to Lenny’s Newsletter, you’ll get one free year of a rota
 2. **[Superhuman](https://superhuman.com)**
 3. **[Linear](https://linear.app/)**
 4. **[Perplexity Pro](https://www.perplexity.ai/pro)**
-5. **[Granola](http://granola.ai/lenny)**
+5. **[Granola](https://granola.ai/lenny)**
 
 *Sold out: Notion, Cursor, v0, Lovable, Replit.*
 
@@ -48,7 +48,7 @@ A yearly subscription is an absolute no-brainer. Click here to grab this deal �
 
 #### **Specifics of what you get:**
 
-1. **[Granola](http://granola.ai/lenny)**: One year of the Business plan for you and your team—up to 100 seats ($10,000+ value)
+1. **[Granola](https://granola.ai/lenny)**: One year of the Business plan for you and your team—up to 100 seats ($10,000+ value)
 2. **[Linear](https://linear.app/)**: One year of the Business plan—two seats ($336 value)
 3. **[Superhuman](https://superhuman.com)**: One year of the Starter plan ($300 value)
 4. **[Perplexity](https://www.perplexity.ai/pro)**: One year of the Pro plan ($240 value)

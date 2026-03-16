@@ -4,10 +4,10 @@ subtitle: "Part four of my seven-part series on kickstarting and scaling a B2B b
 date: "2023-09-05"
 type: "newsletter"
 tags: ["startups", "design", "b2b", "newsletter", "leadership", "growth"]
-word_count: 6597
+word_count: 6657
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a0474f2c-61c5-4a7d-9655-52bc5f5c3a69_2014x1007.png)
+![Image from How to find and win your first 10 B2B customers](https://substack-post-media.s3.amazonaws.com/public/images/a0474f2c-61c5-4a7d-9655-52bc5f5c3a69_2014x1007.png)
 
 Welcome to part four of our series on how to kickstart and scale a B2B business:
 
@@ -23,11 +23,11 @@ Let’s get into it.
 
 *A huge thank-you to **[Akshay Kothari](https://www.linkedin.com/in/akothari/)** (COO of Notion), **[Ali Ghodsi](https://www.linkedin.com/in/alighodsi/)** (CEO of Databricks), **[Barry McCardel](https://www.linkedin.com/in/barrymccardel/)** (CEO of Hex), **[Boris Jabes](https://www.linkedin.com/in/borisjabes/)** (CEO of Census), **[Calvin French-Owen](https://www.linkedin.com/in/calvinfo/)** (co-founder of Segment), **[Cameron Adams](https://www.linkedin.com/in/themaninblue/)** (co-founder and CPO of Canva), **[Christina Cacioppo](https://www.linkedin.com/in/ccacioppo/)** (CEO of Vanta), **[David Hsu](https://www.linkedin.com/in/dvdhsu/)** (CEO of Retool), **[Eilon Reshef](https://www.linkedin.com/in/eilonreshef/)** (CPO of Gong), **[Eric Glyman](https://www.linkedin.com/in/eglyman/)** (CEO of Ramp), **[Guy Podjarny](https://www.linkedin.com/in/guypo/)** (CEO of Snyk), **[Jori Lallo](https://www.linkedin.com/in/jorilallo/)** (co-founder of Linear), **[Julianna Lamb](https://www.linkedin.com/in/juliannaelamb/)** and **[Reed McGinley-Stempel](https://www.linkedin.com/in/reed-mcginley-stempel-17362245/)** (co-founders of Stytch), **[Mathilde Collin](https://www.linkedin.com/in/mathilde-collin-bb59492a/en/)** (CEO of Front), **[Rick Song](https://www.linkedin.com/in/rick-song-25198b24/)** (CEO of Persona), **[Rujul Zaparde](https://www.linkedin.com/in/rujulz/)** and **[Lu Cheng](https://www.linkedin.com/in/lu-cheng-973b7830/)** (co-founders of Zip), **[Ryan Glasgow](https://www.linkedin.com/in/ryanglasgow/)** (CEO of Sprig), **[Shahed Khan](https://www.linkedin.com/in/shahedkhan/)** (co-founder of Loom), **[Shishir Mehrotra](https://www.linkedin.com/in/shishirmehrotra/)** (CEO of Coda), **[Sho Kuwamoto](https://www.linkedin.com/in/shokuwamoto/)** (VP of Product of Figma), **[Spenser Skates](https://www.linkedin.com/in/spenserskates/)** (co-founder and CEO of Amplitude), and **[Tomer London](https://www.linkedin.com/in/tomerlondon/)** (co-founder and CPO of Gusto) for contributing to this series. Art by [Natalie Harney](https://www.natalieharney.com).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ccc079cd-aa13-494e-9a61-cfa291dbea27_2010x1006.png)
+![Image from How to find and win your first 10 B2B customers](https://substack-post-media.s3.amazonaws.com/public/images/ccc079cd-aa13-494e-9a61-cfa291dbea27_2010x1006.png)
 
 Let’s jump right into it.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c6b2a4b8-105f-42db-8916-930e1fe33fc6_2836x2084.png)
+![Image from How to find and win your first 10 B2B customers](https://substack-post-media.s3.amazonaws.com/public/images/c6b2a4b8-105f-42db-8916-930e1fe33fc6_2836x2084.png)
 
 ### Here’s my recommended sequence to find your early customers:
 
@@ -336,7 +336,7 @@ Sometimes you build it and they do come, like in the case of Segment, Stytch, an
 
 If you look back at the sequence above, it’s essentially a series of concentric circles with increasing distance from the founder. Or, put another way, decreasing levels of trust.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3551c556-f200-4d9c-be26-1d5e8a2b1e38_3000x2264.png)
+![Image from How to find and win your first 10 B2B customers](https://substack-post-media.s3.amazonaws.com/public/images/3551c556-f200-4d9c-be26-1d5e8a2b1e38_3000x2264.png)
 
 Takeaway: Start with the channels that have the most innate levels of trust, and work your way outward.
 
@@ -362,7 +362,7 @@ And Salesforce, from Marc Benioff, founder and CEO ([source](https://www.salesfo
 
 > **“It was challenging to convince prospects to try our service, and it was especially challenging to convince the first one**. Most people don’t want to be the first to take a giant risk. Realizing that truism was pivotal. We finessed our strategy to target pioneers who saw an opportunity to participate in something new and exciting.
 >
-> That first pioneer came in the form of [Blue Martini Software](http://en.wikipedia.org/wiki/Blue_Martini_Software), one of the small software companies in which I had previously invested. I knew I was asking for a favor when I called the founder, [Monte Zweben](http://twitter.com/mzweben), but I also knew I was offering something that he really needed.”
+> That first pioneer came in the form of [Blue Martini Software](https://en.wikipedia.org/wiki/Blue_Martini_Software), one of the small software companies in which I had previously invested. I knew I was asking for a favor when I called the founder, [Monte Zweben](https://twitter.com/mzweben), but I also knew I was offering something that he really needed.”
 
 And finally, [Shishir Mehrotra](https://www.linkedin.com/in/shishirmehrotra/), co-founder and CEO of Coda, who shares a strong perspective on targeting friends early on:
 
@@ -390,7 +390,7 @@ This problem is especially hard for certain spaces, as [Rick Song](https://www.l
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people who are passively open to new opportunities. I hand-review every application, and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
+![Image from How to find and win your first 10 B2B customers](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

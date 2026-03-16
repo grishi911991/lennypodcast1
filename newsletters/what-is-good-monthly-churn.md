@@ -4,14 +4,14 @@ subtitle: "Benchmarks for good and great monthly churn, broken down by segment a
 date: "2022-02-08"
 type: "newsletter"
 tags: ["growth", "b2b", "design", "newsletter", "b2c", "analytics"]
-word_count: 2316
+word_count: 2337
 ---
 
 > ## Q: What is a good monthly churn for a SaaS business?
 
 Look, I made a meme.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b93a2670-8b88-43e4-b760-635e30ea058d_5120x3412.png)
+![Image from What is good monthly churn](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b93a2670-8b88-43e4-b760-635e30ea058d_5120x3412.png)
 
 *You could even argue that churn is both a leading cause of business **death** and the biggest **tax** on your growth 🤣*
 
@@ -36,7 +36,7 @@ After hearing from the experts, and looking at Patrick’s data on the top perce
 - **For B2B SMB + Mid-Market:** Between 2.5% and 5% is GOOD, and less than 1.5% is GREAT
 - **For B2B Enterprise:** Between 1% and 2% is GOOD, and less than 0.5% is GREAT
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a15abbdc-c994-4688-bb26-3d75ee3d0366_2728x2320.png)
+![Image from What is good monthly churn](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a15abbdc-c994-4688-bb26-3d75ee3d0366_2728x2320.png)
 
 #### **Definitions**
 
@@ -101,7 +101,7 @@ Why would churn be highly correlated with price? Two reasons:
 
 To understand healthy monthly churn by price point (i.e. how much you charge each customer on average per month), [Patrick](https://twitter.com/patticus?lang=en) sliced and diced the data, and with input from the experts, this is what we found:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7bf3352f-bd4e-4347-ad33-2d843f82558c_5584x3360.png)
+![Image from What is good monthly churn](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7bf3352f-bd4e-4347-ad33-2d843f82558c_5584x3360.png)
 
 **Takeaways:**
 

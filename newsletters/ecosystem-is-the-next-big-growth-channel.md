@@ -4,7 +4,7 @@ subtitle: "How to stand out in a noisy landscape by leveraging partners who alre
 date: "2025-11-11"
 type: "newsletter"
 tags: ["growth", "design", "b2c", "strategy", "leadership", "ai"]
-word_count: 3371
+word_count: 3416
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[AI/PM courses](https://maven.com/lenny) | [Public speaking course](https://ultraspeaking.com/lennyslist?via=lenny)***
@@ -17,7 +17,7 @@ Below, Emily shares how you can implement this strategy yourself, along with doz
 
 *P.S. You can listen to this post in convenient podcast form: [Spotify](https://open.spotify.com/show/0IIunA06qMtrcQLfypTooj) / [Apple](https://podcasts.apple.com/us/podcast/lennys-reads/id1810314693) / [YouTube](https://www.youtube.com/@lennysreads).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/93162fea-515c-4810-a010-6bb96eaa2d67_1456x970.png)
+![Image from Ecosystem is the next big growth channel](https://substack-post-media.s3.amazonaws.com/public/images/93162fea-515c-4810-a010-6bb96eaa2d67_1456x970.png)
 
 You’ve built something great. Maybe even shipped it faster than you thought possible, thanks to AI. But here’s the catch: everyone else has that same speed advantage.
 
@@ -35,13 +35,13 @@ So in this new competitive, AI-driven landscape, how do you get your great produ
 
 [Tom Orbach](https://www.linkedin.com/posts/tomorbach_building-an-audience-from-scratch-is-stupid-activity-7376883159348428800-6cFa?rcm=ACoAAAC36HYBYwE6pfdDyi_36enIwk6IrfnVTyU), the director of growth marketing at Wiz, said it best: “Why start at zero when you can start at 10,000?”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0fb09e9e-0690-42a7-b342-2608f03bf3e1_1540x736.webp)
+![Image from Ecosystem is the next big growth channel](https://substack-post-media.s3.amazonaws.com/public/images/0fb09e9e-0690-42a7-b342-2608f03bf3e1_1540x736.webp)
 
 You’re likely familiar with the individual tactics within an ecosystem strategy: influencer and creator relationships, channel partnerships, developer relations, communities, product integrations, and customer marketing. But the growth unlock doesn’t come from any one of these activities on their own.
 
 Instead, a flywheel emerges when you properly implement this overarching strategy: your ecosystem partners create and distribute content, you amplify and repurpose their efforts, together you drive greater reach and credibility, new customers and partners come on board, and the cycle strengthens with each turn. Now your ecosystem is a powerful extension of your GTM team.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7919a2aa-fe3c-460d-9c72-5bf12811abbc_1456x1238.png)
+![Image from Ecosystem is the next big growth channel](https://substack-post-media.s3.amazonaws.com/public/images/7919a2aa-fe3c-460d-9c72-5bf12811abbc_1456x1238.png)
 
 ## Ecosystem is a force multiplier *and* differentiator
 
@@ -61,7 +61,7 @@ Clay grows through close partnerships with “GTM engineer” power users—cons
 
 → Without this creator ecosystem showing what’s possible, Clay’s flexibility could have been a liability instead of an advantage.
 
-#### [Lovable](http://lovable.dev)
+#### [Lovable](https://lovable.dev)
 
 Lovable helps builders quickly create apps that are naturally shareable—a classic driver of viral growth (think “Built with Webflow” or “Made in Typeform” badges). But Lovable accelerates this virality through community-driven initiatives like [hackathons](https://www.youtube.com/playlist?list=PLbVHz4urQBZmqUUa7Kh2y5NqpatC1KloT) and their [Discord, which just surpassed 100,000 members](https://www.linkedin.com/posts/lovable-dev_lovables-discord-community-just-passed-100000-activity-7372355679162007552-flWK?rcm=ACoAAAC36HYBYwE6pfdDyi_36enIwk6IrfnVTyU).
 
@@ -77,7 +77,7 @@ Gamma built an ecosystem of micro-influencers across TikTok, Instagram, X, and L
 
 #### [Vercel](https://vercel.com/)
 
-Vercel’s huge developer community builds on [Next.js](http://next.js) (which Vercel leads work on), and those projects naturally scale into Vercel enterprise deals.
+Vercel’s huge developer community builds on [Next.js](https://next.js) (which Vercel leads work on), and those projects naturally scale into Vercel enterprise deals.
 
 → Without the Next.js ecosystem and community contributions, Vercel likely never would have had the credibility or reach to move upmarket.
 
@@ -87,7 +87,7 @@ Vercel’s huge developer community builds on [Next.js](http://next.js) (which V
 
 → [ElevenLabs hit $100 million ARR with just 50 employees](https://www.nytimes.com/2025/02/20/technology/ai-silicon-valley-start-ups.html). Without its paid creator ecosystem (over *[$1 million to creators in 2025](https://elevenlabs.io/voice-library)*), the product itself would have fewer voices and it wouldn’t have spread as quickly.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3bdd10d6-1cfb-44f9-b0c8-beb6fb78259e_1456x2244.png)
+![Image from Ecosystem is the next big growth channel](https://substack-post-media.s3.amazonaws.com/public/images/3bdd10d6-1cfb-44f9-b0c8-beb6fb78259e_1456x2244.png)
 
 You’ll see ecosystem flywheels behind nearly every fast-growing AI startup, from **[Baseten](https://www.baseten.co/)**’s strategic partnerships with cloud providers, to **[Midjourney](https://www.midjourney.com/)** embedding its product in Discord from day one, to **[Anthropic](https://www.anthropic.com/)** building [MCP](https://www.anthropic.com/news/model-context-protocol) to make it easier for developers to connect tools and data to Claude and other LLMs.
 
@@ -135,13 +135,13 @@ Growth strategies are never one-size-fits-all, but most B2B startups today can g
 
 Because there are so many types of partners and ways to collaborate, there’s opportunity here for nearly every company. **The question isn’t** ***if*** **you should build an ecosystem strategy, it’s** ***who*** **your best partners are,** ***how*** **to activate them specifically, and** ***how*** **to reshape your team and process to prioritize that work.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/da18866a-b312-4d30-b5af-86fb02540385_1456x1206.png)
+![Image from Ecosystem is the next big growth channel](https://substack-post-media.s3.amazonaws.com/public/images/da18866a-b312-4d30-b5af-86fb02540385_1456x1206.png)
 
 #### 1. Recognize that an ecosystem is not a side project
 
 The most effective ecosystem strategies aren’t bolted on or handled by a single partner marketer. You need buy-in at the senior leadership level. Often, product needs to be deeply involved in the process in order to design integrations, build referral mechanics, create products or features for channel partners specifically, and embed themselves as product experts in communities.
 
-> *Example: At [Tracksuit](http://tracksuit.com), an always-on brand tracking tool, agency partners are both power users and advocates. Agencies drive so many referrals, the team is doubling down on this flywheel by building products to support agencies’ internal use cases.*
+> *Example: At [Tracksuit](https://tracksuit.com), an always-on brand tracking tool, agency partners are both power users and advocates. Agencies drive so many referrals, the team is doubling down on this flywheel by building products to support agencies’ internal use cases.*
 
 #### 2. Map your ecosystem
 
@@ -169,7 +169,7 @@ Also, when choosing partners, remember that it’s not just about their audience
 
 Don’t try to launch every kind of partnership at once. Pick one program that fits your product and audience and prove it works. If it is a win-win-win for you, the ecosystem partner, and your audience, go deeper or expand the program. But as you scale, don’t lose the human relationship and authenticity that created the success in the first place.
 
-> *Example: [Arrows](http://arrows.to) rebuilt their standalone customer onboarding product exclusively for HubSpot users. They’ve grown almost 40x since then and are now using it to expand into Salesforce and other ecosystems. [CEO Daniel Zarick](https://www.linkedin.com/feed/update/urn:li:activity:7374531049785102336?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7374531049785102336%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29) said, “Nobody would care about us if we didn’t try to make a mark with HubSpot first.”*
+> *Example: [Arrows](https://arrows.to) rebuilt their standalone customer onboarding product exclusively for HubSpot users. They’ve grown almost 40x since then and are now using it to expand into Salesforce and other ecosystems. [CEO Daniel Zarick](https://www.linkedin.com/feed/update/urn:li:activity:7374531049785102336?updateEntityUrn=urn%3Ali%3Afs_updateV2%3A%28urn%3Ali%3Aactivity%3A7374531049785102336%2CFEED_DETAIL%2CEMPTY%2CDEFAULT%2Cfalse%29) said, “Nobody would care about us if we didn’t try to make a mark with HubSpot first.”*
 
 #### 5. Remember: an ecosystem strategy only works when you’re leveraging multiple channels
 
@@ -181,7 +181,7 @@ Here are some examples:
 
 **Outbound:** Boost a sponsored influencer post on LinkedIn as a Thought Leader Ad from your company, use engagement with the post as a “signal,” then connect and follow up in a DM. *Here’s an example of a [sponsored post I did with an agency](https://www.linkedin.com/posts/emilykramer_sponsored-activity-7303084395828051969-pKPT?rcm=ACoAAAC36HYBYwE6pfdDyi_36enIwk6IrfnVTyU). They then boosted it and followed up with promising leads.*
 
-**Product virality:** Drive product adoption by offering an educational course, then make sure students show off what they learn. *[AirOps does this with their three-week AI marketing course](https://www.airops.com/cohort), and [GC AI](http://gc.ai) does this via [Maven courses](https://maven.com/ceciliaz/prompting-crash).*
+**Product virality:** Drive product adoption by offering an educational course, then make sure students show off what they learn. *[AirOps does this with their three-week AI marketing course](https://www.airops.com/cohort), and [GC AI](https://gc.ai) does this via [Maven courses](https://maven.com/ceciliaz/prompting-crash).*
 
 **Events:** Run programming in your trade-show booth with partners to get people to show up, without the gimmicks and throw-away-able swag. *Mercury hosts [expert sessions](https://www.linkedin.com/posts/mercuryhq_good-morning-from-techcrunch-disrupt-come-activity-7256709231838408704-V3GX?rcm=ACoAAAC36HYBYwE6pfdDyi_36enIwk6IrfnVTyU) directly from their booth at TechCrunch Disrupt.*
 

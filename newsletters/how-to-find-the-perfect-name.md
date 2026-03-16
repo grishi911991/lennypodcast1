@@ -4,7 +4,7 @@ subtitle: "A step-by-step playbook for naming in a noisy and AI-driven product l
 date: "2025-09-02"
 type: "newsletter"
 tags: ["design", "leadership", "newsletter", "career", "strategy", "b2c"]
-word_count: 2090
+word_count: 2114
 ---
 
 *👋 Welcome to Lenny’s Newsletter. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny)***
@@ -15,7 +15,7 @@ Vercel, Azure, Pentium, PowerBook, Sonos, Swiffer, BlackBerry, Impossible Foods�
 
 *You can also listen to this post in convenient podcast form: [Spotify](https://open.spotify.com/show/0IIunA06qMtrcQLfypTooj) / [Apple](https://podcasts.apple.com/us/podcast/lennys-reads/id1810314693) / [YouTube](https://www.youtube.com/@lennysreads).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d4fd77f7-22bf-43b8-832b-384cbbdb6714_1456x970.png)
+![Image from How to find the perfect name](https://substack-post-media.s3.amazonaws.com/public/images/d4fd77f7-22bf-43b8-832b-384cbbdb6714_1456x970.png)
 
 If you’re launching a new product or company, the name you choose may be the single most important decision you make. A great name creates a foundation of trust with consumers, gives meaning and voice to a new idea, and builds cumulative advantage over time. Names that are too descriptive and too comfortable won’t generate the interest or memorability that a new brand needs to succeed.
 
@@ -85,11 +85,11 @@ We use a framework called the Diamond Framework to force clarity on business, ma
 - What do we need to win?
 - What do we need to say?
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c6ada04e-250c-47d8-8987-b2e0ef7612d7_1456x1070.png)
+![Image from How to find the perfect name](https://substack-post-media.s3.amazonaws.com/public/images/c6ada04e-250c-47d8-8987-b2e0ef7612d7_1456x1070.png)
 
 This creates alignment on the role of the name versus other brand elements like design and messaging. Here are the results of the exercise we did while working with P&G to develop the Swiffer brand name.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d1603058-087c-41b2-9e6f-f6c6a908adaf_1456x1070.png)
+![Image from How to find the perfect name](https://substack-post-media.s3.amazonaws.com/public/images/d1603058-087c-41b2-9e6f-f6c6a908adaf_1456x1070.png)
 
 **Quantity breeds quality.** Developing a brand name is a treasure hunt. You need to explore, and then explore again. And you need to explore in places where you think there may be no chance of finding the name. Naming is hard work. We recommend generating at least 1,000 creative ideas before selecting a shortlist of 50 to 100 candidates. (We usually generate thousands.)
 

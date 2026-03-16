@@ -1,9 +1,10 @@
 ---
 title: "Managing up"
+subtitle: "> ## Q: I’m finding it tough to work with my manager"
 date: "2020-11-03"
 type: "newsletter"
 tags: ["leadership", "design", "engineering", "growth", "newsletter", "strategy"]
-word_count: 849
+word_count: 853
 ---
 
 > ## Q: I’m finding it tough to work with my manager. Do you have any advice for “managing up”?
@@ -14,7 +15,7 @@ Managing up is one of the most essential skills at every level. Even as a CEO. I
 
 Regularly share what you’re doing, what you plan to do, and what you’ve done with your manager. It’s nearly impossible to over-communicate. I suggest sending a simple weekly “State of The Me” email to your boss with (1) your current priorities, (2) things on your mind, and (3) blockers you need help with. Try it for two weeks — it’ll work wonders. Here’s a template you can use:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2561209b-884e-4159-8ebd-060af4c43c6f_1372x704.png)
+![Image from Managing up](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2561209b-884e-4159-8ebd-060af4c43c6f_1372x704.png)
 
 You can also highlight material changes to your priorities from the prior week to make it even easier for your manager (h/t to [Nishi Patel](https://www.linkedin.com/in/nishipatel/) for the idea).
 
@@ -41,7 +42,7 @@ Have any other advice? Leave a comment!
 ## **🔥 Job opportunities**
 
 1. **Product**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4124465003), [ClassDojo](https://boards.greenhouse.io/classdojo/jobs/2075731), [KUDO](https://angel.co/company/kudo-meeting/jobs/913705-product-manager), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Product Hunt](https://www.notion.so/Head-of-Product-Product-Hunt-9d11d30d491a475c970accdb94eadc71)
-2. **Growth**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4188468003), [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](http://levels.link/growth), [Reclaim](https://reclaim.ai/job-growth/), [Shef](https://angel.co/company/shef-1/jobs/883288-head-of-marketplace-expansion), [Wren](https://projectwren.com/careers/marketing-generalist)
+2. **Growth**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4188468003), [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](https://levels.link/growth), [Reclaim](https://reclaim.ai/job-growth/), [Shef](https://angel.co/company/shef-1/jobs/883288-head-of-marketplace-expansion), [Wren](https://projectwren.com/careers/marketing-generalist)
 3. **Design**: [Ashby](https://jobs.ashbyhq.com/ashby/145ff46b-1441-4773-bcd3-c8c90baa598a), [Cascade](https://www.cascade.io/jobs/analytical-product-designer), [Pachama](https://jobs.lever.co/pachama/f4f49853-9d59-4dcc-9d0b-143ca63a53d2), [Office Hours](https://docs.google.com/document/d/1_aHEl08ahc6NjOhwmi9GQlNv8CvlOwf8hL-FyCrmAes/edit), [Reclaim](https://reclaim.ai/job-designer/), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444), [Watershed](https://www.notion.so/Designer-Watershed-7cb7bf8bd750432399d36e83e4e32391)
 4. **Engineering manager**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003)
 5. **Frontend engineer**: [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Practice](https://www.notion.so/Front-end-Developer-929e1933b9b4432a851043adbb7bff04)

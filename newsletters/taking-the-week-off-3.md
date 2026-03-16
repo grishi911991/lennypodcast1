@@ -4,14 +4,14 @@ subtitle: "Back next week!"
 date: "2024-05-28"
 type: "newsletter"
 tags: ["newsletter", "career", "podcast"]
-word_count: 188
+word_count: 194
 ---
 
 I’m taking this week off to celebrate Memorial Day weekend with my family ([per my PTO policy](https://www.lennysnewsletter.com/about#§posting-schedule)).
 
 **In honor of Memorial Day, for the next 48 hours, [get an annual subscription for just $120 (20% off)](https://www.lennysnewsletter.com/memorialday2024). The last time I offered a discount was almost two years ago.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c47876df-9f10-40ba-9e1c-a46c273cc16f_5712x4284.jpeg)
+![Image from Taking the week off](https://substack-post-media.s3.amazonaws.com/public/images/c47876df-9f10-40ba-9e1c-a46c273cc16f_5712x4284.jpeg)
 
 If you’re looking for something to read or listen to in the meantime, a few suggestions:
 

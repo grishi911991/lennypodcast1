@@ -4,16 +4,16 @@ subtitle: "Tips for taking full advantage of the 15+ free premium products you h
 date: "2025-09-23"
 type: "newsletter"
 tags: ["design", "leadership", "ai", "podcast", "newsletter", "engineering"]
-word_count: 2293
+word_count: 2321
 ---
 
 *👋 Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny)***
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/911fe309-9d9c-4be2-a2fb-c5cd855686b6_1456x970.png)
+![Image from How to get the most out of your product pass, part 1](https://substack-post-media.s3.amazonaws.com/public/images/911fe309-9d9c-4be2-a2fb-c5cd855686b6_1456x970.png)
 
 After [introducing the product pass](https://www.lennysnewsletter.com/p/productpass) a couple of months ago, the most common question I get—other than “Wait, is this for real??”—is how I and others use these tools. So I’ve put together a short 2-part series about how I use each tool, what I love about it, and what it can help you with.
 
-This week I’ll cover [Replit](https://replit.com/), [Warp](http://go.warp.dev/lenny), [Linear](https://linear.app/), [Wispr Flow](https://wisprflow.ai/), [Gamma](https://gamma.app/partners/lenny), [Magic Patterns](https://magicpatterns.link/lpp1), [Descript](https://descript.com/lenny), and [Mobbin](https://mobbin.com/lenny). Next month I’ll cover [Lovable](https://lovable.dev/lenny), [Bolt](https://bolt.new/), [n8n](https://n8n.io/), [Granola](https://www.granola.ai/), [Superhuman](https://superhuman.com/), [Raycast](https://www.raycast.com/), [Perplexity](https://www.perplexity.ai/pro), and [ChatPRD](https://www.chatprd.ai/lenny).
+This week I’ll cover [Replit](https://replit.com/), [Warp](https://go.warp.dev/lenny), [Linear](https://linear.app/), [Wispr Flow](https://wisprflow.ai/), [Gamma](https://gamma.app/partners/lenny), [Magic Patterns](https://magicpatterns.link/lpp1), [Descript](https://descript.com/lenny), and [Mobbin](https://mobbin.com/lenny). Next month I’ll cover [Lovable](https://lovable.dev/lenny), [Bolt](https://bolt.new/), [n8n](https://n8n.io/), [Granola](https://www.granola.ai/), [Superhuman](https://superhuman.com/), [Raycast](https://www.raycast.com/), [Perplexity](https://www.perplexity.ai/pro), and [ChatPRD](https://www.chatprd.ai/lenny).
 
 My goal here isn’t to sell you the products ([you already get them for free](https://www.lennysnewsletter.com/p/productpass)!) but to help you get the most possible value out of your paid subscription.
 
@@ -47,7 +47,7 @@ The entire (surprisingly sophisticated) [product pass workflow](https://lennyspr
 
 Check out their [website](https://replit.com/) and their [PM-specific use cases](https://replit.com/usecases/product-managers).
 
-# 2. **[Warp](http://go.warp.dev/lenny)**
+# 2. **[Warp](https://go.warp.dev/lenny)**
 
 #### **What it is**
 
@@ -61,7 +61,7 @@ It’s truly a magical experience, and unlike anything else I’ve used. It make
 
 I’ve used it to download YouTube videos to convert them to MP3s (for my son’s [Yoto](https://us.yotoplay.com/)), analyze all of my locally-saved podcast transcripts to find the most-mentioned books, and install gnarly packages with a bunch of weird dependencies. I just tell it what I want to do, and it figures it out. Here’s me asking Warp to download the Linear YouTube video below:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6760b117-cc4f-4c98-88ae-82f19e328340_2008x614.png)
+![Image from How to get the most out of your product pass, part 1](https://substack-post-media.s3.amazonaws.com/public/images/6760b117-cc4f-4c98-88ae-82f19e328340_2008x614.png)
 
 #### **How other people are using it**
 
@@ -71,7 +71,7 @@ I’ve used it to download YouTube videos to convert them to MP3s (for my son’
 
 #### **Learn more**
 
-Visit their [website](http://go.warp.dev/lenny) or check out their many tutorials at [warp.dev/university](https://warp.dev/university).
+Visit their [website](https://go.warp.dev/lenny) or check out their many tutorials at [warp.dev/university](https://warp.dev/university).
 
 # **3. [Linear](https://linear.app/)**
 

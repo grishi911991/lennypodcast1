@@ -4,7 +4,7 @@ subtitle: "By April Dunford"
 date: "2021-01-26"
 type: "newsletter"
 tags: ["go-to-market", "strategy", "b2b", "design", "leadership", "startups"]
-word_count: 4159
+word_count: 4171
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a ✨ **once-a-month free edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*
@@ -29,7 +29,7 @@ Below, you’ll find what I believe is the most succinct and practical guide to 
 
 by [April Dunford](https://twitter.com/aprildunford)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2b74e4ff-5023-4068-9ef7-ea7bf0713ea8_5467x3657.jpeg)
+![Image from Positioning](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2b74e4ff-5023-4068-9ef7-ea7bf0713ea8_5467x3657.jpeg)
 
 My first job out of school 20 years ago was as a product marketer at a startup. I was assigned to work on a product that had been conceived as a “Microsoft Access killer” that supported SQL and could run on people’s desktops. Back then, SQL databases only ran on big servers. But after a significant marketing effort, we had barely sold 200 copies. We knew it was time to wind it down, but before we did, we decided to check in with buyers to see how upset they would be when we did. Being the new gal, I got the job to make the calls.
 
@@ -77,7 +77,7 @@ Positioning is like [context setting](https://www.aprildunford.com/post/how-to-t
 
 Let’s take the opening scene of *Apocalypse Now*. We see a grove of peaceful palm trees swaying the breeze and maybe you’re thinking, “Hey, maybe it’s not apocalypse right now,” but then you notice some smoke and a helicopter quickly flies past. Suddenly the palm trees burst into flames as Jim Morrison screams, “This is the end, my friend!”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/96da736e-421d-40ef-9e4c-f60615895aef_478x200.gif)
+![Image from Positioning](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/96da736e-421d-40ef-9e4c-f60615895aef_478x200.gif)
 
 We realize we are in the middle of the Vietnam War and it’s the apocalypse right now alright. Then slowly, the scene shifts and we see Martin Sheen’s face. He’s drinking and smoking, his hotel room is a total mess, and he’s clearly in psychological distress. He walks over to the window and we get the first line of dialogue in the movie: “Saigon. Shit. I’m still only in Saigon. Every time I think I’m gonna wake up back in the jungle.”
 
@@ -97,7 +97,7 @@ So if positioning is so important, how do we do it? Let’s start with what not 
 
 For many people, positioning was taught to them in school using the “positioning statement.” It’s a sort of Mad Libs fill-in-the-blanks exercise. The blanks are things like market category, value, competitors, etc. Typically it looks something like this:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b4cc5dc0-db9c-49e1-a6db-bf61bdcfcde0_1830x566.png)
+![Image from Positioning](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b4cc5dc0-db9c-49e1-a6db-bf61bdcfcde0_1830x566.png)
 
 **‍I believe this exercise is not only pointless but potentially dangerous**. The exercise assumes that there is only one answer for each of the blanks and you simply “know” what it is. However, most products could easily be positioned in multiple different market categories, with different competitors, providing a different value for different kinds of customers. How would this exercise help me understand that my “Microsoft Access killer” was really an “embeddable database for mobile devices?” The answer is that it would not.
 
@@ -129,7 +129,7 @@ The drawback to this method are obvious to anyone who’s worked at a startup: i
 
 Eventually, Clayton Christensen solved this problem for me. I was reading everything I could get my hands on about the Jobs to Be Done theory, and I had the realization that the starting point had to be competitive alternatives. If it wasn’t, what we ended up with was positioning that sounded good in the office but didn’t work with customers because it wasn’t differentiated. The flow has to look like this:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dc597ea0-acf1-4a8b-b18e-30c59d2f9616_1593x912.png)
+![Image from Positioning](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dc597ea0-acf1-4a8b-b18e-30c59d2f9616_1593x912.png)
 
 We start with **competitive alternatives**, or what customers would do if our solution didn’t exist. Once we have that, we can ask ourselves, “What do we have that the alternatives do not?” That gives us a list of differentiated features or **key unique attributes**. We can then go down that list and ask ourselves, “*So what* for customers?” Put another way, what is the **value** those capabilities enable for our buyers? Once we understand what our differentiated value is, then we can move to customer segmentation, or who the **customers who care** a lot about our value are. There is likely a wide range of buyers who care about that value, but certain customers care a lot more than others. What are the characteristics of a customer that makes them care a lot about your differentiated value? That gives us an idea of who our best-fit customers are. Lastly, we move to market category. Our best market category is the context we position our product in such that our value is obvious to our target customers. Put another way, it is the definition of the **market we intend to win**.
 

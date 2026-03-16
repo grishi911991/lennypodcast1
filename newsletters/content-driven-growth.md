@@ -4,7 +4,7 @@ subtitle: "Advice from HubSpot, Ahrefs, Intercom, Slidebean, and Webflow"
 date: "2021-03-02"
 type: "newsletter"
 tags: ["growth", "leadership", "design", "strategy", "startups", "newsletter"]
-word_count: 4792
+word_count: 4808
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a ✨ **once-a-month free edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*
@@ -21,13 +21,13 @@ This question got me thinking—what are all the ways that content can drive gro
 
 Here’s my best attempt at mapping out the landscape of content-driven growth:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d72a4061-7c9a-4262-8cb6-ae7c6e106ab6_2048x1024.png)
+![Image from Content-driven growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d72a4061-7c9a-4262-8cb6-ae7c6e106ab6_2048x1024.png)
 
 Where you sit on this 2x2 is based on what you’re optimizing for (SEO vs. virality) and who’s generating the content (users vs. employees).
 
 #### **I posit that there are five unique content-driven growth strategies:**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7c5d01ff-4dd0-4b85-ba95-bda9e7aac9d7_2048x1024.png)
+![Image from Content-driven growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7c5d01ff-4dd0-4b85-ba95-bda9e7aac9d7_2048x1024.png)
 
 Let’s break this down:
 
@@ -39,11 +39,11 @@ Let’s break this down:
 
 In previous posts, we’ve explored the top-left quadrant ([data and user-generated SEO](https://www.lennyrachitsky.com/p/crafting-an-seo-strategy-issue-34)), and the bottom half ([viral growth strategies](https://www.lennysnewsletter.com/p/increasing-virality)), so in this post I’d like to zero in on the less explored top-right quadrant, **editorially generated SEO-optimized (EGSO)**:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bfdcf754-87e8-4801-abb4-f6a114462d81_2048x1024.png)
+![Image from Content-driven growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bfdcf754-87e8-4801-abb4-f6a114462d81_2048x1024.png)
 
 [I asked Twitter](https://twitter.com/lennysan/status/1348764224739164160) which companies do this type of content-driven growth best, and four companies came up over and over: **Slidebean**, **Ahrefs**, **Intercom**,and **HubSpot**.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7c035ae8-13b5-4682-81fc-e0f582f554d5_2048x1024.png)
+![Image from Content-driven growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7c035ae8-13b5-4682-81fc-e0f582f554d5_2048x1024.png)
 
 (Also Webflow, but we’ll get to that later.)
 

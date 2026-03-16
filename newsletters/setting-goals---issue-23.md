@@ -1,9 +1,10 @@
 ---
 title: "Setting goals - Issue 23"
+subtitle: "🔐 This is a preview of a subscriber-only post🔐"
 date: "2020-04-29"
 type: "newsletter"
 tags: ["strategy", "leadership", "design", "newsletter", "engineering", "organization"]
-word_count: 555
+word_count: 561
 ---
 
 🔐 *This is a preview of a subscriber-only post*🔐
@@ -41,7 +42,7 @@ Let's look at [Tesla](https://www.tesla.com/about):
 
 How does Elon know whether Tesla is successfully executing this strategy? [GOALS](https://www.bloomberg.com/features/elon-musk-goals/)!
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/480f2e67-fe37-4259-a71a-001b4d2f4cea_2070x1056.png)](https://substackcdn.com/image/fetch/$s_!Ei06!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F480f2e67-fe37-4259-a71a-001b4d2f4cea_2070x1056.png)
+[![Image from Setting goals - Issue 23](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/480f2e67-fe37-4259-a71a-001b4d2f4cea_2070x1056.png)](https://substackcdn.com/image/fetch/$s_!Ei06!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F480f2e67-fe37-4259-a71a-001b4d2f4cea_2070x1056.png)
 
 Goals have three primary benefits:
 

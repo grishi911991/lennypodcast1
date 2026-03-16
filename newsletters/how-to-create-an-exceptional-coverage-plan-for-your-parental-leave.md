@@ -4,12 +4,12 @@ subtitle: "A step-by-step guide and plug-and-play template for going on leave wi
 date: "2023-06-20"
 type: "newsletter"
 tags: ["leadership", "design", "career", "newsletter", "organization", "b2c"]
-word_count: 2810
+word_count: 2849
 ---
 
 This week’s very on-topic special paternity-leave guest post comes from [Tamara Hinckley](https://www.linkedin.com/in/tvhinckley/). Tamara is a product leader at Pinterest, and in her awesome newsletter, [Half Moon Hustle](https://halfmoonhustle.substack.com/), writes about women’s health, motherhood, and everything else that stresses out ambitious women. You can find Tamara on [LinkedIn](https://www.linkedin.com/in/tvhinckley/), and for more, definitely [check out her newsletter](https://halfmoonhustle.substack.com/). Enjoy!
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/dd04cc61-e30f-445c-95de-0268f336b8ee_8000x4000.png)
+![Image from How to create an exceptional coverage plan for your parental leave](https://substack-post-media.s3.amazonaws.com/public/images/dd04cc61-e30f-445c-95de-0268f336b8ee_8000x4000.png)
 
 Imagine that you’re snuggling with your precious newborn while he or she is napping in your arms. Suddenly your phone rings, waking the baby. It’s your manager, asking you a question about a project at work.
 
@@ -25,7 +25,7 @@ A solid coverage plan will help you:
 
 When I was pregnant with my first child, I was grateful that my company offered a generous parental leave. I knew I needed to write a coverage plan, but I didn’t know where to start. When I realized there were no templates available, I did a lot of research and [created my own](https://docs.google.com/document/d/1exzxuP_SvI_HExQGt3uJkpQ6JJ49lx2Xb2TtvMjtoyk/edit#heading=h.5o9iuasufx3d).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/990fa2dc-4894-4bb5-b760-afc4616224b5_1440x1352.png)
+![Image from How to create an exceptional coverage plan for your parental leave](https://substack-post-media.s3.amazonaws.com/public/images/990fa2dc-4894-4bb5-b760-afc4616224b5_1440x1352.png)
 
 Since taking leave myself, I’ve helped many people prepare for their own parental leave, including direct reports, peers, and other coworkers. Now people use my coverage plan as a reference across the company, referring to it as the “gold standard” in the product organization.
 
@@ -140,7 +140,7 @@ By following this step-by-step playbook, you can create a stellar coverage plan 
 
 Congratulations on becoming a parent, and I wish you the best of luck!
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f8cec68e-e160-4f9c-8182-985914f8852c_1200x1600.png)
+![Image from How to create an exceptional coverage plan for your parental leave](https://substack-post-media.s3.amazonaws.com/public/images/f8cec68e-e160-4f9c-8182-985914f8852c_1200x1600.png)
 
 *Thanks, Tamara! Have a fulfilling and productive week 🙏*
 

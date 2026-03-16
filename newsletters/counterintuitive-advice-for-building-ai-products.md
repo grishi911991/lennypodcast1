@@ -4,12 +4,12 @@ subtitle: "Lessons from 20+ top product builders, including Scott Belsky, Elad G
 date: "2024-07-02"
 type: "newsletter"
 tags: ["design", "ai", "startups", "growth", "newsletter", "analytics"]
-word_count: 3429
+word_count: 3501
 ---
 
 You’re either building AI into your product now or you will be soon. And you’re probably already swimming in advice on the subject. But most of the advice out there is full of big, lofty ideas and light on tactics rooted in actual experience that you can implement today. So I teamed up with frequent collaborator [Kyle Poyar](https://www.linkedin.com/in/kyle-poyar/) to interview more than 20 successful builders and founders—people who have learned about building AI products the hard way—to share their biggest surprises and counterintuitive lessons. Many of these insights surprised me and got me thinking in a different way. I hope they will for you too.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f9f3fede-958e-4db1-959e-87180174e353_4000x2000.png)
+![Image from Counterintuitive advice for building AI products](https://substack-post-media.s3.amazonaws.com/public/images/f9f3fede-958e-4db1-959e-87180174e353_4000x2000.png)
 
 Let me guess: You have a high-priority project on your roadmap right now to add (more) AI features to your product.
 
@@ -19,7 +19,7 @@ Unfortunately, many of these efforts will end in failure. Most early AI apps hav
 
 I polled more than 20 of the sharpest AI product builders asking them for the most counterintuitive and surprising things they’ve learned about building AI into their products. These leaders have built many of today’s most loved and successful AI products, including products at Adobe, GitHub, Intercom, Perplexity, Canva, Runway, HeyGen, and Superhuman. Here’s what I learned:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a18d9636-1132-4b94-bba9-91968a13e0e1_6958x7088.png)
+![Image from Counterintuitive advice for building AI products](https://substack-post-media.s3.amazonaws.com/public/images/a18d9636-1132-4b94-bba9-91968a13e0e1_6958x7088.png)
 
 ### **1. You first need to learn to think differently**
 
@@ -51,7 +51,7 @@ I polled more than 20 of the sharpest AI product builders asking them for the mo
 >
 > *Many have discussed the AI ‘phantom PMF’ phenomenon, where novelty-driven acquisition leads to a steep churn cliff, but the reverse is also true. I frequently speak with customers who reject AI products that meet their needs simply because they don’t trust or want to embrace AI. With the right messaging and onboarding, these skeptics can become superusers! But they behave very differently from AI embracers. I sketched this out in the chart below.*
 >
-> ![](https://substack-post-media.s3.amazonaws.com/public/images/65afde2c-12b4-480e-a0dd-99080ecd7c4b_1600x955.png)
+> ![Image from Counterintuitive advice for building AI products](https://substack-post-media.s3.amazonaws.com/public/images/65afde2c-12b4-480e-a0dd-99080ecd7c4b_1600x955.png)
 >
 > *As a result, I’ve had to rethink our user testing approach from the ground up. When testing AI products, I focus on the following:*
 >
@@ -105,7 +105,7 @@ I polled more than 20 of the sharpest AI product builders asking them for the mo
 >
 > —[Paige Costello](https://www.linkedin.com/in/paigecostello/), head of AI at Asana
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7421589a-0cf8-4995-9a38-67f174653e9e_1036x820.png)
+![Image from Counterintuitive advice for building AI products](https://substack-post-media.s3.amazonaws.com/public/images/7421589a-0cf8-4995-9a38-67f174653e9e_1036x820.png)
 
 ### **6. Just calling your product “AI” could give you a boost**
 
@@ -113,7 +113,7 @@ I polled more than 20 of the sharpest AI product builders asking them for the mo
 >
 > —[James Evans](https://www.linkedin.com/in/james-evans-7086b3126/), co-founder and CEO at CommandBar
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6238a90d-59ab-4495-8f59-813d6aabbaf6_1600x923.jpeg)
+![Image from Counterintuitive advice for building AI products](https://substack-post-media.s3.amazonaws.com/public/images/6238a90d-59ab-4495-8f59-813d6aabbaf6_1600x923.jpeg)
 > ***“ ‘AI mandates’ at larger companies create a window for startups to gain customers faster than they could pre-AI**,simply because the board and CEO of larger companies are pushing for something in AI to happen in their org.”*
 >
 > —[Elad Gil](https://www.linkedin.com/in/eladgil/), technology entrepreneur and investor
@@ -136,14 +136,14 @@ I polled more than 20 of the sharpest AI product builders asking them for the mo
 >
 > —[Johnny Ho](https://www.linkedin.com/in/hjohnny/), co-founder and chief strategy officer at Perplexity
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1b54cc52-858e-4063-b90f-af426cc2f22f_1600x1036.png)
+![Image from Counterintuitive advice for building AI products](https://substack-post-media.s3.amazonaws.com/public/images/1b54cc52-858e-4063-b90f-af426cc2f22f_1600x1036.png)
 > *“It may seem obvious, but traditional software is deterministic—it either does a thing or doesn’t. Services built using LLMs, on the other hand, are probabilistic. They may occasionally produce a helpful response, and other times not. **The trick is achieving consistency in the model responses so that users can generally expect a good result.***
 >
 > *GitHub Copilot has an acceptance rate of 35%. That is to say, developers commit 35% of Copilot suggestions into their code editor. A ‘good enough’ acceptance rate will differ based on the use case and customer cohort. The best way to find out what’s right for you is to ask your customers, ‘Is this making your job easier?’ ”*
 >
 > —[Ryan J. Salva](https://www.linkedin.com/in/ryanjsalva/), vice president of product at GitHub
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4b5cb073-5fcf-4bf3-9034-5b7ed4905f40_1600x714.gif)
+![Image from Counterintuitive advice for building AI products](https://substack-post-media.s3.amazonaws.com/public/images/4b5cb073-5fcf-4bf3-9034-5b7ed4905f40_1600x714.gif)
 > *“A significant amount of AI innovation is in the prompt. Time and time again, I’ve seen teams reach this aha moment of realizing **they don’t necessarily need to build new features, but they need to spend time on making their prompts better**—prompts to improve quality, improve the results, or prompts which solve a problem for a customer in a unique way. A meaningful prompt can solve meaningful problems for customers.”*
 >
 > —[Sherif Mansour](https://www.linkedin.com/in/sherifmansour/?originalSubdomain=au), distinguished product manager at Atlassian
@@ -162,12 +162,12 @@ I polled more than 20 of the sharpest AI product builders asking them for the mo
 >
 > —[Chris Lu](https://www.linkedin.com/in/chris-lu11/), co-founder at Copy.ai
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3ceddcd3-c661-47ce-87e4-3c953ce39d1d_960x727.gif)
+![Image from Counterintuitive advice for building AI products](https://substack-post-media.s3.amazonaws.com/public/images/3ceddcd3-c661-47ce-87e4-3c953ce39d1d_960x727.gif)
 > *“It’s easy to build too much ‘scaffolding’ logic on top of base models in the pursuit of optimizing quality. Fine-tuning and few-shot example training the models directly have been far more effective at improving quality for us. Beyond those, the product needs to be designed to use the raw model output as directly as possible to maximize quality, not to mention support a wide range of inputs and work reliably.”*
 >
 > —[Henri Liriani](https://www.linkedin.com/in/hliriani/), co-founder and chief product officer of Tome
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/22fa3c07-168c-4e91-a74c-883b69aee0a2_800x450.gif)
+![Image from Counterintuitive advice for building AI products](https://substack-post-media.s3.amazonaws.com/public/images/22fa3c07-168c-4e91-a74c-883b69aee0a2_800x450.gif)
 
 ### **11. Keep an eye out for time spent in-app going down**
 

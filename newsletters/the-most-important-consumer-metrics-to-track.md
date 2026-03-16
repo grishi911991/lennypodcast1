@@ -4,7 +4,7 @@ subtitle: "Which metrics matter most when building a B2C product"
 date: "2021-11-23"
 type: "newsletter"
 tags: ["growth", "analytics", "design", "b2c", "leadership", "newsletter"]
-word_count: 1031
+word_count: 1040
 ---
 
 > ## Q: I’m building a consumer app and wondering what metrics I should focus on.
@@ -82,7 +82,7 @@ DTC businesses generally succeed through highly efficient acquisition costs, sus
 
 ## Summary image for reference
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2536735b-cb9c-4b4b-ac87-cf73a753c183_3038x5834.png)
+![Image from The most important consumer metrics to track](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2536735b-cb9c-4b4b-ac87-cf73a753c183_3038x5834.png)
 
 Have any suggestions or feedback? Found anything else to be essential, or not useful? I’d love to hear from you 👇👇👇
 

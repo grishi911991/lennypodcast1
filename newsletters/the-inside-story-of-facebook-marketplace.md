@@ -4,7 +4,7 @@ subtitle: "A guest post by Deb Liu"
 date: "2022-01-18"
 type: "newsletter"
 tags: ["strategy", "design", "go-to-market", "leadership", "newsletter", "growth"]
-word_count: 3332
+word_count: 3380
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to the ✨ **monthly free edition**✨ of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, working with humans, and anything else that’s stressing you out about work. If you’re not a subscriber, here’s what you missed this month:*
@@ -17,11 +17,11 @@ word_count: 3332
 
 Deb led the team that pitched, built, launched, and scaled Facebook Marketplace from just an idea to what it is today. During her 11 years at Facebook/Meta, she also led teams that built Facebook Login, Facebook Pay, Facebook Commerce Manager, and dozens of other foundational Facebook products. Deb left Facebook about a year ago and is now the CEO of [Ancestry](https://www.ancestry.com/). She also sits on the board of Intuit and is the author of the soon-to-be-released book *[Take Back Your Power: 10 New Rules for Women at Work](https://www.amazon.com/Take-Back-Your-Power-Rules/dp/031036485X/ref=tmm_hrd_swatch_0?_encoding=UTF8&qid=&sr=)* (I’ve already pre-ordered it and [so should you](https://www.amazon.com/Take-Back-Your-Power-Rules/dp/031036485X/ref=tmm_hrd_swatch_0?_encoding=UTF8&qid=&sr=)). To learn more from Deb, definitely [subscribe to her newsletter](https://debliu.substack.com/), and follow her on [LinkedIn](https://www.linkedin.com/in/deborahliu/). Enjoy!
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a64a9018-b4d0-4834-88ca-b3ac179cd9fb_4096x1368.png)
+![Image from The inside story of Facebook Marketplace](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a64a9018-b4d0-4834-88ca-b3ac179cd9fb_4096x1368.png)
 
 I pitched the idea for Facebook Marketplace in 2009, when Sheryl Sandberg interviewed me for a Product Marketing role at Facebook (aka Meta). We didn’t start working on Marketplace until 2015, however. Five years after launch, the Marketplace Tab on Facebook now has over a billion monthly active users, more than Snapchat and Twitter combined. The story behind it is well-known within the company but has rarely been publicly documented in detail . . . until now.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9696e2a1-023d-4cad-96c2-3477bf939639_1390x883.png)
+![Image from The inside story of Facebook Marketplace](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9696e2a1-023d-4cad-96c2-3477bf939639_1390x883.png)
 
 ## **The early days**
 
@@ -29,7 +29,7 @@ I knew I wanted to build commerce into Facebook from the moment I walked into my
 
 Unfortunately, I was terrible at selling the idea, and for five years, nothing happened. We tried hackathons, enlisting interns, and testing new products ([Wishlist](https://techcrunch.com/2012/10/08/facebook-collections/), I’m looking at you), but we never quite built up the momentum to get it going. This was in part because of previous failed commerce attempts, like [Beacon](https://en.wikipedia.org/wiki/Facebook_Beacon) and [Oodle](https://about.fb.com/news/2008/12/facebook-chooses-oodle-to-power-its-marketplace-application/), but also because the idea of selling something on Facebook seemed strange to many of the employees.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cee99795-0bac-4b30-9936-e4fb54e6c6e5_620x614.png)
+![Image from The inside story of Facebook Marketplace](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cee99795-0bac-4b30-9936-e4fb54e6c6e5_620x614.png)
 
 But I saw something they didn’t. In 2012, I was the only PM who was a mom. I used to joke that because I had three kids, and there were six women PMs, on average we each had half a kid—but I had to go home and take care of all of them. I was a member of multiple mom groups, where people bought and sold all sorts of things. Kids generate a lot of used goods, many of which are insanely expensive to buy new. I also had friends in Asia who talked about how meaningful buying and selling in groups was to them, and how Facebook was *the* place to connect for commerce. This put me in a unique position and allowed me to see what others in the company couldn’t. Although the efforts didn’t take for several years, I continued to toy with the idea and brainstorm ways of making it possible.
 
@@ -39,7 +39,7 @@ One day, a [rotational product manager](https://www.fbrpms.com/), Bowen Pan, joi
 
 At the time, commerce in groups was informal and completely organic. One of the biggest issues early on was that there was no way to know what groups were meant for selling things (vs. being purely social). We decided to set up a way to allow group admins to opt into becoming classified commerce groups. This allowed us to track organic behaviors on the platform. We found that many more people were part of Facebook Groups communities that had been set up specifically for buying, selling, and trading than we expected. Some were local mini-marketplaces (ex: [Denton Buy and Sale](https://www.facebook.com/groups/209684575903306)), some were interest groups (ex: [marble collectors trading](https://www.facebook.com/groups/2841117486164784)), and some were both (ex: [classic car sale groups](https://www.facebook.com/groups/classiccarsforsaletrade)). Some of our earliest experiments were simply structuring the groups so that items for sale showed up as listings rather than just discussion posts. We also started to rank the group content to help people discover products for sale. Prior to this, no group content was ranked—it was purely chronological.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/57b6d300-970c-4f7c-8b7d-06bbae2e6071_1600x1354.png)
+![Image from The inside story of Facebook Marketplace](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/57b6d300-970c-4f7c-8b7d-06bbae2e6071_1600x1354.png)
 
 We eventually ran into a problem. Being stuck within the Groups system was constraining, and most users had trouble discovering groups, joining them, and finding items. This meant that we faced the twin marketplace issues of limited seller liquidity and difficult buyer discovery. Buyers told us in research studies that they couldn’t find the items they wanted, and sellers felt that their reach was limited. We knew we had to think bigger.
 
@@ -66,7 +66,7 @@ Surprisingly, buyer engagement among weekly active users was relatively high at 
 
 The launch of Marketplace happened on October 4, 2016. This was the *New York Times* headline heralding the rollout of a product we had been working on for a year and a half, a product I had dreamt of for seven years:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2476ce01-916d-45ad-8bf1-29c53864bb99_1519x1600.png)
+![Image from The inside story of Facebook Marketplace](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2476ce01-916d-45ad-8bf1-29c53864bb99_1519x1600.png)
 
 Needless to say, it wasn’t pretty. A small bug in the fraud queues resulted in a massive flood of violating items. We were able to get it cleaned up quickly by reinstating the rules, but it was an inauspicious start, to say the least. But this was the first in many lessons about what could—and did—go wrong on the path to success.
 
@@ -100,7 +100,7 @@ Immediately upon launch, we also noticed that search numbers were incredibly low
 
 Following the data, we were able to iterate and evolve the product to be what users were looking for.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/067f9a00-be28-4d7b-84e2-eb950f94dc75_871x778.png)
+![Image from The inside story of Facebook Marketplace](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/067f9a00-be28-4d7b-84e2-eb950f94dc75_871x778.png)
 
 ### **2. Device matters**
 

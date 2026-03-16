@@ -4,7 +4,7 @@ subtitle: "Issue 72"
 date: "2021-04-06"
 type: "newsletter"
 tags: ["strategy", "design", "pricing", "b2b", "growth", "leadership"]
-word_count: 1822
+word_count: 1840
 ---
 
 > ## Q: I’m building a marketplace and I’m struggling to pick my take rate. How do I decide what % to charge?
@@ -28,7 +28,7 @@ Let’s get to it!
 
 ## 1. Take rates across the industry today
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0cb7b6f7-ca57-4dea-9d6d-793525b28ee6_1456x3033.png)
+![Image from Choosing a take rate](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0cb7b6f7-ca57-4dea-9d6d-793525b28ee6_1456x3033.png)
 
 *([Click here to check out the detailed spreadsheet](https://docs.google.com/spreadsheets/d/1VD_cb65dgIQr1bz33G1cGA5knDSz4S5yEQTSxyQOSlU/edit#gid=0))*
 
@@ -104,7 +104,7 @@ Say you’ve already set a take rate and you want to increase it. Coming back to
 
 ### 5. Should you lower your take rate?
 
-I can’t write a post about take rates without referencing [Bill Gurley’s seminal piece on take rates](http://abovethecrowd.com/2013/04/18/a-rake-too-far-optimal-platformpricing-strategy/), in which he argues that you are often better off *lowering* your take rate:
+I can’t write a post about take rates without referencing [Bill Gurley’s seminal piece on take rates](https://abovethecrowd.com/2013/04/18/a-rake-too-far-optimal-platformpricing-strategy/), in which he argues that you are often better off *lowering* your take rate:
 
 > “It may seem tautological that a higher rake is always better – that charging more would be better than charging less. But in fact, the opposite may often be true. The most dangerous strategy for any platform company is to price too high – to charge a greedy and overzealous rake that could serve to undermine the whole point of having a platform in the first place.”
 >
@@ -132,15 +132,15 @@ Coming back to [the list of take rates](https://docs.google.com/spreadsheets/d/1
 6. Cameo has the opportunity to charge a higher take rate, since as far as I can tell there is no competition for their supply.
 7. Companies like Upwork, Patreon, StockX, Doordash, Uber Eats, and Grubhub take advantage of The Take Rate Formula by offering different take rates for more or less Convenience and Demand. For example:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/386a85e0-c059-4c04-83a0-b3d1a77042ce_2366x1182.png)
+![Image from Choosing a take rate](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/386a85e0-c059-4c04-83a0-b3d1a77042ce_2366x1182.png)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/81752c56-e9e1-42bc-842b-9f837170b627_1866x1352.png)
+![Image from Choosing a take rate](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/81752c56-e9e1-42bc-842b-9f837170b627_1866x1352.png)
 
 And finally…
 
 ## 📚 Further study
 
-- [A Rake Too Far](http://abovethecrowd.com/2013/04/18/a-rake-too-far-optimal-platformpricing-strategy/) by Bill Gurley
+- [A Rake Too Far](https://abovethecrowd.com/2013/04/18/a-rake-too-far-optimal-platformpricing-strategy/) by Bill Gurley
 - [How to set pricing in your marketplace](https://www.sharetribe.com/academy/how-to-set-pricing-in-your-marketplace/) by Juho Makkonen
 - [My running collection of take rates](https://docs.google.com/spreadsheets/d/1VD_cb65dgIQr1bz33G1cGA5knDSz4S5yEQTSxyQOSlU/edit#gid=0)
 

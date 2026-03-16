@@ -4,14 +4,14 @@ subtitle: "The culmination of all my GTM and growth research in one image"
 date: "2022-10-11"
 type: "newsletter"
 tags: ["growth", "newsletter", "b2b", "strategy", "b2c", "go-to-market"]
-word_count: 1859
+word_count: 1967
 ---
 
 > ## Q: Can you go one level deeper on the [Racecar Growth Framework](https://www.reforge.com/blog/racecar-growth-framework)—how do I actually use it in practice?
 
 All my research into GTM and growth strategy can be summarized in this one (hot-off-the-press) image:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2b763a14-9134-4246-812d-0cbc65fdbbaf_8966x4492.png)
+![Image from The Racecar Growth Framework—expanded and illustrated](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2b763a14-9134-4246-812d-0cbc65fdbbaf_8966x4492.png)
 
 This image includes not just the components of how your startup grows, but also the most popular tactics within each component. I encourage you to use this as a source of inspiration for your growth ideation. When you’re developing a new growth strategy, or struggling to come up with tactical ideas, start here.
 
@@ -33,7 +33,7 @@ Please leave a comment and let me know what I might be missing or have wrong �
 
 #### 1. The Growth Engine
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/40011f61-0c78-42bb-a48c-c9c7fa627f74_3684x1680.png)
+![Image from The Racecar Growth Framework—expanded and illustrated](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/40011f61-0c78-42bb-a48c-c9c7fa627f74_3684x1680.png)
 
 **The growth engine** is a self-sustaining growth loop that drives nearly all your growth long-term. Of all the components, the growth engine is the most important because it’s the only component that can be self-sustaining—creating an output (e.g. revenue) that can then be reinvested into more growth (e.g. ads).
 
@@ -46,17 +46,17 @@ Please leave a comment and let me know what I might be missing or have wrong �
 
 **[Here’s an overview](https://www.lennysnewsletter.com/i/57395431/gtm-motions-of-todays-biggest-consumer-apps) of the growth engines behind today’s biggest consumer apps (second column):**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d1c316e1-1d3a-4197-bdc6-1ad12966393c_4792x6620.png)
+![Image from The Racecar Growth Framework—expanded and illustrated](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d1c316e1-1d3a-4197-bdc6-1ad12966393c_4792x6620.png)
 
 **[Here are the primary growth engines](https://www.lennysnewsletter.com/p/gtm-motions) of today’s biggest B2B products** (second column)—essentially it’s always sales, though some products have a product-led (aka self-service) element:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b2774061-76f6-487f-a7f2-1cb6974cb040_2400x9912.png)
+![Image from The Racecar Growth Framework—expanded and illustrated](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b2774061-76f6-487f-a7f2-1cb6974cb040_2400x9912.png)
 
 P.S. In the B2C list, you’ll notice there’s one additional growth engine, “Supply driving demand.” This can be thought of as a growth engine, and an incredibly powerful one at that, but it won’t be the source of your growth, because you still need to grow the supply in the first place (usually through sales), so I don’t spend a lot of time on it. [Read more about this engine here](https://www.lennysnewsletter.com/i/57395431/supply-driving-demand).
 
 ### 2. Kickstarts
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/926e599f-b02f-460c-93ad-35be770e6941_5056x2672.png)
+![Image from The Racecar Growth Framework—expanded and illustrated](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/926e599f-b02f-460c-93ad-35be770e6941_5056x2672.png)
 
 **Kickstarts** are unscalable tactics for acquiring your first 1,000 users. The nine most common (and effective) kickstarts, including links to examples of each in action:
 
@@ -102,15 +102,15 @@ In B2C you have many options, but in B2B you really only have three: friends and
 
 Here’s an overview of which products relied on which kickstarts [in B2C](https://www.lennysnewsletter.com/i/38506758/how-do-you-decide-which-tactic-to-pursue):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/39ffb188-49f1-440e-b2b8-b4e0f51c638a_3572x2878.png)
+![Image from The Racecar Growth Framework—expanded and illustrated](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/39ffb188-49f1-440e-b2b8-b4e0f51c638a_3572x2878.png)
 
 [And B2B](https://www.lennysnewsletter.com/p/how-todays-fastest-growing-b2b-businesses):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dac51716-54f1-48dd-bec3-5f9c820abbc1_6000x4074.png)
+![Image from The Racecar Growth Framework—expanded and illustrated](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dac51716-54f1-48dd-bec3-5f9c820abbc1_6000x4074.png)
 
 ### 3. Turbo boosts
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/da5d566b-1701-4b34-bce0-8a2bb3f381c5_3732x1420.png)
+![Image from The Racecar Growth Framework—expanded and illustrated](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/da5d566b-1701-4b34-bce0-8a2bb3f381c5_3732x1420.png)
 
 **Turbo boosts** are one-off events that accelerate growth temporarily but don’t last. There’s some overlap here with kickstarts, but the difference is that kickstarts are effective for getting you started (e.g. unscalable, scrappy, low investment), while turbo boosts can accelerate growth at any point.
 
@@ -134,7 +134,7 @@ Here’s an overview of which products relied on which kickstarts [in B2C](https
 
 ### 4. Lubricants
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1557658c-f72e-4cca-b30b-321b1195a231_2548x1196.png)
+![Image from The Racecar Growth Framework—expanded and illustrated](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1557658c-f72e-4cca-b30b-321b1195a231_2548x1196.png)
 
 **Lubricants** areoptimizations that help your growth engine(s) run more efficiently. Without enough lubrication, your engine will stop.
 
@@ -148,7 +148,7 @@ Here’s an overview of which products relied on which kickstarts [in B2C](https
 
 ### 5. Mid-stage growth accelerants
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/979afb29-6eeb-4e03-b9d2-d4a5137bb088_2702x1580.png)
+![Image from The Racecar Growth Framework—expanded and illustrated](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/979afb29-6eeb-4e03-b9d2-d4a5137bb088_2702x1580.png)
 
 **Mid-stage growth accelerants** aren’t really growth engines, and aren’t useful early on, but when used effectively, they can significantly (re)accelerate your growth.
 
@@ -166,7 +166,7 @@ Here’s an overview of which products relied on which kickstarts [in B2C](https
 
 ### 6. Fuel
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3a7dea6b-94fc-4405-970e-e50dbcf735f9_1746x994.png)
+![Image from The Racecar Growth Framework—expanded and illustrated](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3a7dea6b-94fc-4405-970e-e50dbcf735f9_1746x994.png)
 
 **Fuel** is the input that your engine runs on. The way to think about fuel tactically is to work backward from your engine—the more (right kind of) fuel you have (e.g. more users), the faster you’ll grow (e.g. more virality).
 
@@ -193,7 +193,7 @@ There’s a lot here, so don’t expect to remember it all. Use this post as a r
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from The Racecar Growth Framework—expanded and illustrated](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 
@@ -201,7 +201,7 @@ If you’re looking for a new gig, join to get personalized opportunities from h
 
 ## **🧠 Inspiration for the week ahead**
 
-1. **Read:** [AI Revolution — Transformers and Large Language Models (LLMs)](http://blog.eladgil.com/2022/08/ai-revolution-transformers-and-large.html) by Elad Gil
+1. **Read:** [AI Revolution — Transformers and Large Language Models (LLMs)](https://blog.eladgil.com/2022/08/ai-revolution-transformers-and-large.html) by Elad Gil
 2. **Read:** [The Tail End](https://waitbutwhy.com/2015/12/the-tail-end.html) by Wait But Why
 3. **Watch:** [Abbi and Ilana of](https://youtu.be/utBOYZ0pDo4) *[Broad City](https://youtu.be/utBOYZ0pDo4)* [on](https://youtu.be/utBOYZ0pDo4) *[Hot Ones](https://youtu.be/utBOYZ0pDo4)*
 

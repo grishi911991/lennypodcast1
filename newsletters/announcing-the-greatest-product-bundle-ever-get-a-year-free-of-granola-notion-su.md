@@ -4,20 +4,20 @@ subtitle: "New perk for paid subscribers of Lenny’s Newsletter"
 date: "2025-02-04"
 type: "newsletter"
 tags: ["newsletter", "engineering", "leadership", "pricing", "ai", "b2c"]
-word_count: 498
+word_count: 512
 ---
 
 # [See the updates to the deal here](https://www.lennysnewsletter.com/p/an-unbelievable-offer-now-get-one).
 
 ## (You can safely ignore everything below)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/54950b6d-11ef-43c1-a6e2-ee33d6e3c9c4_1456x1007.jpeg)
+![Image from Announcing the greatest product bundle ever: Get a year free of Granola](https://substack-post-media.s3.amazonaws.com/public/images/54950b6d-11ef-43c1-a6e2-ee33d6e3c9c4_1456x1007.jpeg)
 
 I’ve partnered with my favorite product companies to offer annual newsletter subscribers a deal you won’t find anywhere else.
 
 Paid subscribers to the Lenny’s Newsletter annual plan will now get:
 
-1. 1 year free of **[Granola](http://granola.ai/lenny)** for your entire company ($10,000+ value)
+1. 1 year free of **[Granola](https://granola.ai/lenny)** for your entire company ($10,000+ value)
 2. 1 year free of **[Notion Plus](https://www.notion.com/pricing)** with unlimited AI for 10 seats ($2,000+ value)
 3. 1 year free of **[Linear](https://linear.app/)** for two seats ($336 value)
 4. 1 year free of **[Superhuman](https://superhuman.com/)** ($300 value)
@@ -36,7 +36,7 @@ This bundle is worth over $13,000, all for just $200. Many subscribers expense t
 3. If you request a refund or chargeback for your subscription early, **your codes will be deactivated**.
 4. What you get:
 
-1. **[Granola](http://granola.ai/lenny)**: One year of the Business plan for you and your team (up to 100 seats)
+1. **[Granola](https://granola.ai/lenny)**: One year of the Business plan for you and your team (up to 100 seats)
    2. **[Notion](https://www.notion.com/pricing)**: One year of the Plus plan (plus unlimited AI) for you and your team (up to 10 seats)
    3. **[Linear](https://linear.app/)**: One year of the Business plan (two seats)
    4. **[Superhuman](https://superhuman.com/)**: One year of the Starter plan

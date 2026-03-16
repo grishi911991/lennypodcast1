@@ -4,7 +4,7 @@ subtitle: "Strategies from the data for your “pivotal” decision"
 date: "2024-05-14"
 type: "newsletter"
 tags: ["startups", "design", "growth", "go-to-market", "strategy", "newsletter"]
-word_count: 6872
+word_count: 7157
 ---
 
 > ## Q: How do I know if I should pivot or stay the course?
@@ -17,7 +17,7 @@ It’s heartbreaking to pivot. You are thinking about killing an idea you’ve b
 
 No single post, video, or tweet is going to give you a definitive answer for whether you should pivot or not, but the truth is that pulling the plug on one thing often allows something much better to flow through.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1280a4ab-6f34-427b-b49b-ec524eacdff0_1832x616.png)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/1280a4ab-6f34-427b-b49b-ec524eacdff0_1832x616.png)
 
 As [Dalton Caldwell](https://twitter.com/daltonc) (Managing Director at Y Combinator), in [his legendary talk on pivoting](https://www.youtube.com/watch?v=8pNxKX1SUGE) points out, **pivoting is all about opportunity cost:**
 
@@ -39,7 +39,7 @@ When looking at the data, a few interesting trends emerged:
 1. **Ideation pivots** generally happen within **three months** of launching your original idea. Note, a launch at this stage is typically just telling a bunch of your friends and colleagues about it.
 2. **Hard pivots** generally happen **within two years** after launch, and most around the **one-year mark**. I suspect the small number of companies that took longer regret not changing course earlier.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3e0ef3ee-ada9-42fa-a980-14be03a0e3d4_5492x8578.png)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/3e0ef3ee-ada9-42fa-a980-14be03a0e3d4_5492x8578.png)
 
 My takeaway is that you should have a hard conversation with your co-founder around the three-month mark, and depending on how it’s going (see below), either re-commit or change the idea. Then schedule a yearly check-in. If things are clicking, full speed ahead. If things feel meh, at least spend a few days talking about other potential directions.
 
@@ -58,7 +58,7 @@ Here are examples of each.
 
 If you see [very low retention](https://www.lennysnewsletter.com/p/what-is-good-retention-issue-29), a consistent growth plateau, and largely lukewarm interest in your idea, *and* you don’t have any more good ideas to drive growth, it’s probably time to pivot. It’s hard to put a super-strict time frame on this, but I’d say give it two to three months during the ideation phase, and six or more months if you have a live product with meaningful traction. But be sure to read this whole post before making the decision, since there are also good reasons to keep going.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c603c437-c898-4ab7-8b4d-074ad74cd7d2_2400x1350.png)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/c603c437-c898-4ab7-8b4d-074ad74cd7d2_2400x1350.png)
 
 To make this more real, here’s what it felt like to founders right before they pivoted:
 
@@ -68,7 +68,7 @@ To make this more real, here’s what it felt like to founders right before they
 >
 > —Kevin Systrom, CEO and co-founder
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4b0dbf15-a0a3-42b0-afa3-454984d43fbd_320x480.jpeg)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/4b0dbf15-a0a3-42b0-afa3-454984d43fbd_320x480.jpeg)
 
 **Amplitude:**
 
@@ -98,7 +98,7 @@ To make this more real, here’s what it felt like to founders right before they
 >
 > —Peter Reinhardt, co-founder and CEO
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5367419e-5d68-4fe7-b8e3-d8af383d0ed2_1024x768.png)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/5367419e-5d68-4fe7-b8e3-d8af383d0ed2_1024x768.png)
 
 **Lattice:**
 
@@ -118,7 +118,7 @@ To make this more real, here’s what it felt like to founders right before they
 >
 > —Shahed Khan, co-founder
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/36ef6e7b-aae3-4e4f-be4b-3fa900e8b78a_1368x758.png)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/36ef6e7b-aae3-4e4f-be4b-3fa900e8b78a_1368x758.png)
 
 #### **Sign #2: Realizing it’s never going to be as big as you thought**
 
@@ -136,7 +136,7 @@ For many founders, it wasn’t so much seeing hard data as it was just realizing
 >
 > —Stewart Butterfield, founder and former CEO, via *Business Insider*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/19dc6403-7d67-404a-b769-7fa88465bc72_1473x875.jpeg)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/19dc6403-7d67-404a-b769-7fa88465bc72_1473x875.jpeg)
 
 **YouTube:**
 
@@ -174,7 +174,7 @@ For many founders, it wasn’t so much seeing hard data as it was just realizing
 
 The best news of this post is that there are four clear paths to finding a better idea. And three of the four paths are simply about noticing what’s working when building your current product. This doesn’t mean you’ll find something that works, but it does give you a limited number of places to look.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9fb3bf3c-5ff9-4dce-800d-a69e8604c9b4_2294x1446.png)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/9fb3bf3c-5ff9-4dce-800d-a69e8604c9b4_2294x1446.png)
 
 Let’s look at the stories of each strategy.
 
@@ -190,7 +190,7 @@ Pivoting is often a story of narrowing and simplifying: stripping away what you�
 >
 > —Shahed Khan, co-founder
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8edec0b3-ca4c-46b2-8455-d768bef8bc03_1818x1452.png)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/8edec0b3-ca4c-46b2-8455-d768bef8bc03_1818x1452.png)
 
 **Notion:** Users unexpectedly loved and used the wiki editor and collaboration tools more than anything else.
 
@@ -224,7 +224,7 @@ Pivoting is often a story of narrowing and simplifying: stripping away what you�
 >
 > One day, Mike [Krieger], my co-founder, and I sat down, and we were like, ‘All right, we have to change something, because no one knows what we’re doing.’ We were like, ‘You know what? Let’s do what everyone’s doing on our service anyway. Let’s cut everything except for photos. Let’s build the filters in, and let’s allow for likes and comments and see what happens.’ I swear, the first day we launched it, we got 25,000 users.”
 >
-> —Kevin Systrom, CEO and co-founder, via [Startups.com](http://startups.com/)
+> —Kevin Systrom, CEO and co-founder, via [Startups.com](https://startups.com/)
 
 ![Instagram's History: Full Evolution of Instagram Timeline (2024)](https://substack-post-media.s3.amazonaws.com/public/images/6ba5ea41-ef7a-4f5f-a9aa-c27e4a0b1dcf_1187x738.png)
 
@@ -234,7 +234,7 @@ Pivoting is often a story of narrowing and simplifying: stripping away what you�
 >
 > —Stewart Butterfield, co-founder and former CEO, via “Masters of Scale”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e9904d4a-c6e0-45ce-a2f0-5bfe16e83cc8_1052x663.png)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/e9904d4a-c6e0-45ce-a2f0-5bfe16e83cc8_1052x663.png)
 
 **Okta:** Potential users were consistent about the one feature they wanted.
 
@@ -256,7 +256,7 @@ Along the same lines, many startups noticed that something they built internally
 >
 > —Clement Delangue, co-founder and CEO
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e320e6f1-d779-421a-b738-4ab0a0d4693c_750x505.png)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/e320e6f1-d779-421a-b738-4ab0a0d4693c_750x505.png)
 
 **Amplitude**:
 
@@ -268,7 +268,7 @@ Along the same lines, many startups noticed that something they built internally
 >
 > —Spenser Skates, co-founder and CEO
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/148fe753-1d03-4b29-87cb-472d75dfc9ea_307x512.jpeg)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/148fe753-1d03-4b29-87cb-472d75dfc9ea_307x512.jpeg)
 
 **Discord:**
 
@@ -288,7 +288,7 @@ Along the same lines, many startups noticed that something they built internally
 >
 > —Calvin French-Owen, co-founder
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4e4d90dc-4fbb-4247-8e18-4e91e3928d92_1974x1116.png)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/4e4d90dc-4fbb-4247-8e18-4e91e3928d92_1974x1116.png)
 
 **Shopify:**
 
@@ -296,7 +296,7 @@ Along the same lines, many startups noticed that something they built internally
 >
 > —Founderoo
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c40f4b35-2b98-4823-9ef9-893c3e15c746_2522x1080.png)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/c40f4b35-2b98-4823-9ef9-893c3e15c746_2522x1080.png)
 
 **Slack:**
 
@@ -324,7 +324,7 @@ Along the same lines, many startups noticed that something they built internally
 >
 > —Brian Armstrong, co-founder and CEO
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b4e4ab99-8e2a-402b-80ee-967a76232e63_1245x988.png)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/b4e4ab99-8e2a-402b-80ee-967a76232e63_1245x988.png)
 
 **PayPal:**
 
@@ -362,7 +362,7 @@ Along the same lines, many startups noticed that something they built internally
 >
 > —Aaron Levie, co-founder and CEO
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/535f6b1a-a843-43a1-86ec-bea7fdbadb4e_846x627.png)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/535f6b1a-a843-43a1-86ec-bea7fdbadb4e_846x627.png)
 
 **Twitch:**
 
@@ -424,17 +424,17 @@ Finally, a meaningful number of pivots (though only startups in the “ideation�
 
 The million-dollar question. Most companies that pivot still fail, and most companies that fail will go through at least one pivot. I ran a poll on both [LinkedIn](https://www.linkedin.com/posts/lennyrachitsky_if-youre-a-former-founder-please-take-this-activity-7194005401799987201-mo9c) and [X](https://x.com/lennysan/status/1788238310667903218) asking founders who had their startup fail if they had pivoted beforehand, and nearly two-thirds had attempted a pivot before giving up.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/66870ee0-f0a3-4d13-bb21-8e4fb8990cf1_910x530.png)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/66870ee0-f0a3-4d13-bb21-8e4fb8990cf1_910x530.png)
 
 All of this is to say, the odds of your startup succeeding are low, no matter what you do.
 
 To make the decision even harder, check out this chart from [my B2B series](https://www.lennysnewsletter.com/i/119122450/in-bb-it-normally-takes-two-years-to-start-feeling-product-market-fit) on how long it took for B2B startups to find PMF. It took many companies 3+ years.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6ae1275f-1b3e-49d3-afcb-f4ca9045279e_5438x6448.png)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://substack-post-media.s3.amazonaws.com/public/images/6ae1275f-1b3e-49d3-afcb-f4ca9045279e_5438x6448.png)
 
 [For B2C](https://www.lennysnewsletter.com/i/48314350/how-long-does-it-take-for-companies-to-find-pmf-in-bc), it’s generally much quicker—but it still took some companies 3+ years.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b5a35a80-d754-4264-a944-4273a785f9e8_3654x3286.png)
+![Image from The art of the pivot, part 2: How, why, and when to pivot](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b5a35a80-d754-4264-a944-4273a785f9e8_3654x3286.png)
 
 So going back to our question: How do you know if you should stay the course?
 

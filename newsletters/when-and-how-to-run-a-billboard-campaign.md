@@ -4,7 +4,7 @@ subtitle: "Is $20K for a spot on Highway 101 worth it?"
 date: "2024-06-18"
 type: "newsletter"
 tags: ["b2b", "startups", "strategy", "b2c", "growth", "newsletter"]
-word_count: 3881
+word_count: 4011
 ---
 
 When I see billboard ads as I drive around the Bay Area, I often wonder about the ROI behind these investments. As someone who’s always worked on product-oriented growth, I’ve never had a chance to understand the logic behind advertising out in the real world, and what kind of impact startups see from these levers. So when I came across [Reed McGinley-Stempel](https://www.linkedin.com/in/reed-mcginley-stempel-17362245/) (CEO and founder of [Stytch](https://stytch.com/)) [sharing his experience](https://www.linkedin.com/posts/reed-mcginley-stempel-17362245_are-billboard-campaigns-worth-it-we-run-activity-7193326973123715073-0TPu/) of running billboards for his startup, I immediately pinged him to see if he’d be up for expanding on his lessons.
@@ -15,7 +15,7 @@ Not only did Reed share many in-depth details (and numbers) from his company’s
 
 *[Reed McGinley-Stempel](https://www.linkedin.com/in/reed-mcginley-stempel-17362245/) is the co-founder of [Stytch](https://stytch.com/). For more from Reed, follow him on [LinkedIn](https://www.linkedin.com/in/reed-mcginley-stempel-17362245/) and [X](https://x.com/McStempel).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8005d11b-5cb0-4427-9dab-c69da941720b_4000x2000.png)
+![Image from When and how to run a billboard campaign](https://substack-post-media.s3.amazonaws.com/public/images/8005d11b-5cb0-4427-9dab-c69da941720b_4000x2000.png)
 
 Every two years, our team at Stytch runs a large out-of-home (OOH) campaign in San Francisco—physical or outdoor advertising such as billboards, bus ads, airport takeovers, or cyber-truck wraps. “Is it worth it?” is one of the most common questions I get from B2B SaaS founders and go-to-market leaders.
 
@@ -23,7 +23,7 @@ It may seem counterintuitive to advertise modern software on a medium as old-sch
 
 The value and strategy vary widely depending on the company or product profile, so to give you a holistic perspective on when and how to run a successful OOH campaign for a B2B software product, I asked leaders at Brex, Ramp, Notion, Vanta, Rippling, Canva, Writer, Bland, and Statsig about their lessons from running similar campaigns.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/817fa641-49f8-46c0-884e-e9cf6bf878f7_3000x3000.png)
+![Image from When and how to run a billboard campaign](https://substack-post-media.s3.amazonaws.com/public/images/817fa641-49f8-46c0-884e-e9cf6bf878f7_3000x3000.png)
 
 *Huge thanks to [Michael Burke](https://www.linkedin.com/in/michael-burke-223285175) from Bland, [Brandon Camhi](https://www.linkedin.com/in/bcamhi/) from Rippling, [Lisa Ferragano](https://www.linkedin.com/in/lisa-ferragano-07213b8/) from Canva, [Elizabeth George](https://www.linkedin.com/in/georgeelizabeth/) from Statsig, [Kira Klaas](https://www.linkedin.com/in/kirstenklaas/) from Notion, [Kasper Koczab](https://www.linkedin.com/in/kasperksf/) from Brex, [Cody Morgan](https://www.linkedin.com/in/cody-morgan/) from Ramp, [Andrew Racine](https://www.linkedin.com/in/andrewracine/) from Writer, and [Sarah Scharf](https://www.linkedin.com/in/sarah-scharf-55339a31/) from Vanta for sharing their insights in this piece, and to [MB](https://www.linkedin.com/in/maryboydcrosier/), [Gedney](https://www.linkedin.com/in/gedney-barclay/), [Aiden](https://www.linkedin.com/in/aidenforrest/), and [Robert](https://www.linkedin.com/in/rfenstermacher/) for their help on the Stytch side*.
 
@@ -33,7 +33,7 @@ When I get asked this, SaaS startup leaders and founders are often thinking abou
 
 Stytch’s most recent OOH campaign ran for a month in San Francisco in April 2024. For that campaign, we bought 80 bus ads, 130 bus and transit shelter ads, eight billboards on SF city streets, and, yes, three billboards on Highway 101. We used those billboards to sell our B2B SaaS product—in our case, authentication APIs—but also to communicate what Stytch is and establish our brand among the city’s high concentration of software engineers.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1c3a4696-6c96-4fc3-9c8a-040a95856d7c_1600x1131.png)
+![Image from When and how to run a billboard campaign](https://substack-post-media.s3.amazonaws.com/public/images/1c3a4696-6c96-4fc3-9c8a-040a95856d7c_1600x1131.png)
 
 And it worked! During the campaign, we saw a more than 25% uplift in branded search traffic and an over 70% increase in branded search clicks *globally* (social media is powerful!). We also sustained a 10% to 15% uplift after the billboards came down.
 
@@ -43,13 +43,13 @@ It’s important to remember that billboards and other OOH spots are broad-strok
 
 If the following traits match your B2B SaaS company, an out-of-home campaign is a no-brainer to my mind:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/57232f1e-58d5-4a5f-ac56-f76b50dc8147_1080x597.png)
+![Image from When and how to run a billboard campaign](https://substack-post-media.s3.amazonaws.com/public/images/57232f1e-58d5-4a5f-ac56-f76b50dc8147_1080x597.png)
 
 Unlike with digital demand generation (think: Google Ads), where there are tracking pixels, UTM tags, and a clear view of money in versus money out, attribution for physical ads is murky and imperfect. You may never get a big final number to share in your board presentation, and that’s OK.
 
 Instead, brand awareness from OOH affects a range of metrics up and down the funnel, which combine to make the investment worth it. I heard from other startup leaders about the impact they’ve seen from their campaigns:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/13e5b52b-8c3f-4c90-ba94-f98879aa86fd_2516x2569.png)
+![Image from When and how to run a billboard campaign](https://substack-post-media.s3.amazonaws.com/public/images/13e5b52b-8c3f-4c90-ba94-f98879aa86fd_2516x2569.png)
 
 To quote Brandon Camhi from Rippling, “With out-of-home advertising, you should make the investment because the logic makes sense. While you should try to get a directional read on OOH impact, you also have to use your best judgment around where your audience is and what message they respond to. Intuition can carry you far in marketing.”
 
@@ -61,7 +61,7 @@ It’s important to acknowledge that the value of out-of-home is contingent on m
 
 > *“Effective OOH is about frequency (how often it’s seen) and resonance (‘this feels relevant to me’), both of which help with recall.”*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/fd32eed1-36d1-4aed-8b2c-e40e3230a536_1600x707.png)
+![Image from When and how to run a billboard campaign](https://substack-post-media.s3.amazonaws.com/public/images/fd32eed1-36d1-4aed-8b2c-e40e3230a536_1600x707.png)
 
 In other words, you need either a lot of placements, a killer message, or a mix of both.
 
@@ -69,11 +69,11 @@ A single billboard can work, but for it to work, it has to be *extremely* resona
 
 Vanta’s SOC 2 billboard garnered [thousands of upvotes](https://www.reddit.com/r/Accounting/comments/ub7c5b/my_girlfriend_didnt_appreciate_this_billboard_but/) on Reddit (running an ad with any upvotes on Reddit is an achievement; getting 1,000 upvotes organically is next-level) and helped them land their biggest enterprise customer.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f36e91ac-5ff9-4424-baef-2ce3ec9c711b_1524x1126.png)
+![Image from When and how to run a billboard campaign](https://substack-post-media.s3.amazonaws.com/public/images/f36e91ac-5ff9-4424-baef-2ce3ec9c711b_1524x1126.png)
 
 Bland’s [billboard demo video](https://x.com/usebland/status/1785383574419718541) garnered 25 million views, tens of thousands of phone calls, and hundreds of qualified leads.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8137a631-b7b9-47be-8fc4-f5bc0a020fdf_1202x916.png)
+![Image from When and how to run a billboard campaign](https://substack-post-media.s3.amazonaws.com/public/images/8137a631-b7b9-47be-8fc4-f5bc0a020fdf_1202x916.png)
 
 For Michael Burke from Bland, the key to virality was sparking some controversy and then seeding virality with a clever video too:
 
@@ -96,12 +96,12 @@ One of the brands I’ve seen excel at having a holistic approach to OOH and onl
 
 > *“We don’t just think of OOH as ads; we think of them as experiences. The more you integrate your OOH strategy with complementary channels, frequency and resonance go up—and the more effective each can be…*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/20be0795-3af2-47cc-af50-ca3aaff42d11_960x960.png)
+![Image from When and how to run a billboard campaign](https://substack-post-media.s3.amazonaws.com/public/images/20be0795-3af2-47cc-af50-ca3aaff42d11_960x960.png)
 > *… As an example, Notion’s global pop-up series was a set of community-centered experiential marketing plays that focused on some of our top metropolitan cities. For each city, we chose a popular destination (e.g. where our target demographic lives or hangs out, where startups are based, which areas get high foot traffic) to host a Notion pop-up, orchestrating community meetups and driving both customers and prospects to stop by for a free treat and a chat with the team or an enthusiastic community member. Community leads from around the world organized their own complementary meetups and after-parties. We drove buzz on our own social channels and with partner influencers, and used limited swag giveaways to drive urgency—and, last but not least, we surrounded each city with OOH creative that created familiarity ahead of each activation and the feeling that ‘Notion is everywhere!’”*
 
 At the very least, if you buy a billboard, share it on social media, a lot.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/fc883840-f565-4bf3-aaaf-8bfcb907306a_1335x1159.png)
+![Image from When and how to run a billboard campaign](https://substack-post-media.s3.amazonaws.com/public/images/fc883840-f565-4bf3-aaaf-8bfcb907306a_1335x1159.png)
 
 Cody Morgan, VP of demand gen at Ramp, offered this advice:
 
@@ -115,7 +115,7 @@ At this point, we’ve talked about the “why” of out-of-home advertising. Bu
 
 Here are a few grounding questions when you’re considering how to approach your campaign:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5774800f-28ac-425d-aafa-d1fa6d5e4f16_1080x905.png)
+![Image from When and how to run a billboard campaign](https://substack-post-media.s3.amazonaws.com/public/images/5774800f-28ac-425d-aafa-d1fa6d5e4f16_1080x905.png)
 
 #### **Right places**
 
@@ -123,7 +123,7 @@ For out-of-home, it’s not enough to know who your ideal buyer is; you have to 
 
 For us at Stytch, we knew we wanted to target software engineers and tech workers, and we found that those people were heavily concentrated in San Francisco, or would at least visit for conferences. We mapped our target Sales accounts, typical commuting routes, and conference venues, then picked ad locations to maximize impressions near those locations.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3d380ed7-0046-4f2b-aa89-40e4bdaaa6ab_1600x827.png)
+![Image from When and how to run a billboard campaign](https://substack-post-media.s3.amazonaws.com/public/images/3d380ed7-0046-4f2b-aa89-40e4bdaaa6ab_1600x827.png)
 
 Lisa Ferragano, Canva’s Americas brand media lead, echoed this approach to targeting:
 
@@ -178,7 +178,7 @@ In addition to this post, there are plenty of other resources to help.
 
 Two great ones that are worth mentioning:
 
-- Kira Klaas has a public template that she used to plan large-scale OOH campaigns while at Notion, along with her campaign brief to share with media owners or agencies: [www.notion.so/templates/out-of-home-planning](http://www.notion.so/templates/out-of-home-planning)
+- Kira Klaas has a public template that she used to plan large-scale OOH campaigns while at Notion, along with her campaign brief to share with media owners or agencies: [www.notion.so/templates/out-of-home-planning](https://www.notion.so/templates/out-of-home-planning)
 - There are also lots of agencies and partners out there that can make this easier. At Stytch, we worked with [Division of Labor](https://www.divisionoflabor.com/work/best-startup-outdoor-advertising-stytch) on creative and with [Kasper from Brex Rewards](https://www.brex.com/product/rewards) to help pick out our ad placements. Their expertise has helped us maximize the impact of our spend and avoid potential pitfalls.
 
 ### **The TL;DR**
@@ -189,7 +189,7 @@ Whether it’s a single, resonant billboard that makes a big impression on a con
 
 It’s also really fun! As a founder, it’s unbelievably cool to get to see billboards or bus ads for Stytch on my way to work. So just think, this could be you someday too:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/fdf1484b-4005-4452-9a70-9bd983bb1a1d_826x1080.png)
+![Image from When and how to run a billboard campaign](https://substack-post-media.s3.amazonaws.com/public/images/fdf1484b-4005-4452-9a70-9bd983bb1a1d_826x1080.png)
 
 ### **Bonus tips**
 

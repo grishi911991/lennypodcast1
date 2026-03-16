@@ -4,10 +4,10 @@ subtitle: "Part two of my seven-part series on how to kickstart and scale a B2B 
 date: "2023-08-15"
 type: "newsletter"
 tags: ["startups", "design", "b2b", "newsletter", "career", "engineering"]
-word_count: 8459
+word_count: 8504
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b9c06d49-2beb-4de4-80b0-c9e0e9ad565e_2014x1007.png)
+![Image from How to validate your B2B startup idea](https://substack-post-media.s3.amazonaws.com/public/images/b9c06d49-2beb-4de4-80b0-c9e0e9ad565e_2014x1007.png)
 
 Welcome to part two of kickstarting and scaling a B2B business. Here’s where we’re at:
 
@@ -23,7 +23,7 @@ Let’s get into it.
 
 *A huge thank-you to **[Akshay Kothari](https://www.linkedin.com/in/akothari/)** (COO of Notion), **[Ali Ghodsi](https://www.linkedin.com/in/alighodsi/)** (CEO of Databricks), **[Barry McCardel](https://www.linkedin.com/in/barrymccardel/)** (CEO of Hex), **[Boris Jabes](https://www.linkedin.com/in/borisjabes/)** (CEO of Census), **[Calvin French-Owen](https://www.linkedin.com/in/calvinfo/)** (co-founder of Segment), **[Cameron Adams](https://www.linkedin.com/in/themaninblue/)** (co-founder and CPO of Canva), **[Christina Cacioppo](https://www.linkedin.com/in/ccacioppo/)** (CEO of Vanta), **[David Hsu](https://www.linkedin.com/in/dvdhsu/)** (CEO of Retool), **[Eilon Reshef](https://www.linkedin.com/in/eilonreshef/)** (CPO of Gong), **[Eric Glyman](https://www.linkedin.com/in/eglyman/)** (CEO of Ramp), **[Guy Podjarny](https://www.linkedin.com/in/guypo/)** (CEO of Snyk), **[Jori Lallo](https://www.linkedin.com/in/jorilallo/)** (co-founder of Linear), **[Julianna Lamb](https://www.linkedin.com/in/juliannaelamb/)** and **[Reed McGinley-Stempel](https://www.linkedin.com/in/reed-mcginley-stempel-17362245/)** (co-founders of Stytch), **[Mathilde Collin](https://www.linkedin.com/in/mathilde-collin-bb59492a/en/)** (CEO of Front), **[Rick Song](https://www.linkedin.com/in/rick-song-25198b24/)** (CEO of Persona), **[Rujul Zaparde](https://www.linkedin.com/in/rujulz/)** and **[Lu Cheng](https://www.linkedin.com/in/lu-cheng-973b7830/)** (co-founders of Zip), **[Ryan Glasgow](https://www.linkedin.com/in/ryanglasgow/)** (CEO of Sprig), **[Shahed Khan](https://www.linkedin.com/in/shahedkhan/)** (co-founder of Loom), **[Shishir Mehrotra](https://www.linkedin.com/in/shishirmehrotra/)** (CEO of Coda), **[Sho Kuwamoto](https://www.linkedin.com/in/shokuwamoto/)** (VP of Product of Figma), **[Spenser Skates](https://www.linkedin.com/in/spenserskates/)** (co-founder and CEO of Amplitude), and **[Tomer London](https://www.linkedin.com/in/tomerlondon/)** (co-founder and CPO of Gusto) for contributing to this series. Art by [Natalie Harney](https://www.natalieharney.com).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0f7c31c8-e43f-40b5-9ca3-2d1abf7cc108_1980x990.png)
+![Image from How to validate your B2B startup idea](https://substack-post-media.s3.amazonaws.com/public/images/0f7c31c8-e43f-40b5-9ca3-2d1abf7cc108_1980x990.png)
 
 Forty percent (nearly half!) of the companies I spoke with went through at least one failed idea before discovering something that worked. Some went through 10. As [Christina Cacioppo](https://www.linkedin.com/in/ccacioppo) eloquently put it, “Our first couple of ideas were just total crap.” Many shared the same sentiment. Here’s how some of today’s biggest B2B startups began:
 
@@ -59,7 +59,7 @@ The question we’ll be tackling in today’s post is this: Once you have your s
 6. *Every* prosumer collaboration product, including Figma, Notion, Coda, Airtable, Miro, and Slack, spent *three to four years* wandering in the dark until they stumbled on something that clicked. I’ll share these stories below.
 7. As I mentioned, about 40% of startups pivoted at least once before landing on their winning idea—oftentimes more than once. This rate is a lot higher than [in B2C](https://www.lennysnewsletter.com/i/48316625/high-level-takeaways), where it’s closer to 20%.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/38b68a4b-53c6-46cd-98cf-ec1024f0a886_2988x2000.png)
+![Image from How to validate your B2B startup idea](https://substack-post-media.s3.amazonaws.com/public/images/38b68a4b-53c6-46cd-98cf-ec1024f0a886_2988x2000.png)
 
 ## Four strategies for validating your B2B startup idea
 
@@ -115,7 +115,7 @@ The founders of **Zip** spoke with 75 potential users before committing to their
 >
 > **We also had a very stringent list of, I think, 16 criteria for the idea we were going to work on. And this idea actually met all of them.**
 >
-> ![](https://substack-post-media.s3.amazonaws.com/public/images/3fd6f009-7b67-4f0f-8239-9e6f6af379aa_2298x1150.png)
+> ![Image from How to validate your B2B startup idea](https://substack-post-media.s3.amazonaws.com/public/images/3fd6f009-7b67-4f0f-8239-9e6f6af379aa_2298x1150.png)
 >
 > But we were very honest with ourselves. We worked on a bunch of terrible ideas before, and if there’s anything we had learned, it’s that today will be the easiest day to kill the idea and do something better. It’ll always be harder tomorrow because you’ll have more customers if you’re fortunate (or unfortunate). You’ll be more emotionally attached to it; you’ll have more sunk cost.”
 >
@@ -428,7 +428,7 @@ Another big question many founders face is knowing when to commit to that one id
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people who are passively open to new opportunities. I hand-review every application, and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
+![Image from How to validate your B2B startup idea](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

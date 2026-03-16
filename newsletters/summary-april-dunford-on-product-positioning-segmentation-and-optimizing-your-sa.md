@@ -1,5 +1,6 @@
 ---
 title: "Summary: April Dunford on product positioning, segmentation, and optimizing your sales process"
+subtitle: "April Dunford is an expert at nailing positioning for scaling tech companies and wrote Obviously Awesome, a definitive guide to product"
 date: "2024-08-13"
 type: "newsletter"
 tags: ["go-to-market", "b2b", "strategy", "podcast", "startups", "design"]
@@ -61,7 +62,7 @@ And then you ask yourself, “Well, who cares a lot about that?" Not everybody, 
 - You can’t figure out what the “brand” stands for until you know the target buyer and the differentiation for the brand to be distinct.
 - Examples:
 
-- [Magic Leap](http://magicleap.com): Magic Leap is a VR headset, but April was like, so what? What am I actually going to do with that? She helped them pivot to selling B2B for manufacturing companies.
+- [Magic Leap](https://magicleap.com): Magic Leap is a VR headset, but April was like, so what? What am I actually going to do with that? She helped them pivot to selling B2B for manufacturing companies.
   - [Segway](https://www.segway.com): Segway’s founder pitched “Revolution in human transport.” And people were getting so excited because they believed it was a flying car. And then when they saw the actual product, they were disappointed because they saw a moped and didn’t know what to compare it to.
 
 #### [How should early-stage companies think about positioning? ▶](https://www.youtube.com/watch?v=hdjlCLb9Hl8&t=2912s)

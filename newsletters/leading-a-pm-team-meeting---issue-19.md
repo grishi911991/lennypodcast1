@@ -1,9 +1,10 @@
 ---
 title: "Leading a PM team meeting - Issue 19"
+subtitle: "Send me your questions (just reply to this email or DM me) and in return, I’ll humbly share free real-talk advice"
 date: "2020-03-24"
 type: "newsletter"
 tags: ["leadership", "product-management", "newsletter", "organization", "analytics", "b2c"]
-word_count: 856
+word_count: 865
 ---
 
 Hello and welcome to another edition of my weekly newsletter! My name is [Lenny](https://twitter.com/lennysan), and each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions (just reply to this email or [DM me](https://twitter.com/lennysan)) and in return, I’ll humbly share free real-talk advice**. 🤝**
@@ -12,7 +13,7 @@ Hello and welcome to another edition of my weekly newsletter! My name is [Lenny
 
 ## Q: Do you have any advice on running a recurring PM team meeting? My startup has recently grown to four PMs and I feel us getting slowly out of sync since so much more is going on now.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5b2d4565-503c-4df4-8702-837290cecd56_600x338.jpeg)](https://substackcdn.com/image/fetch/$s_!SUDX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5b2d4565-503c-4df4-8702-837290cecd56_600x338.jpeg)
+[![Image from Leading a PM team meeting - Issue 19](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5b2d4565-503c-4df4-8702-837290cecd56_600x338.jpeg)](https://substackcdn.com/image/fetch/$s_!SUDX!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F5b2d4565-503c-4df4-8702-837290cecd56_600x338.jpeg)
 
 I decided to tackle this question this week because during these turbulent times it’s especially important to strengthen the bonds between you and your teammates.
 

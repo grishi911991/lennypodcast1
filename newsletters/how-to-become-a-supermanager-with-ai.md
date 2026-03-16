@@ -4,7 +4,7 @@ subtitle: "AI is ushering in an era of “super ICs.” What about managers?"
 date: "2024-11-19"
 type: "newsletter"
 tags: ["leadership", "ai", "design", "product-management", "strategy", "newsletter"]
-word_count: 3778
+word_count: 3832
 ---
 
 [Last week’s guest post](https://www.lennysnewsletter.com/p/product-manager-is-an-unfair-role) about tactics for becoming a “super IC” is on track to being my most popular post of all time, so I’m thrilled to bring you a follow-up that’s designed specifically for *managers*. In spite of what you may hear, we will still need (great) managers in the future—to scale (well-functioning) teams, to mentor and coach individuals, and to think beyond the day-to-day. Below, [Hilary Gridley](https://www.linkedin.com/in/hilarygridley/), director of product management at WHOOP, shares strategies she’s learned to leverage the latest AI tools to not just become a better manager but to level up her entire team. These tactics and tools are practical and actionable, and you can start experimenting with them today, even if you’re not managing. This post blew my mind when I first read it, and I’m very excited to share it with you.
@@ -13,7 +13,7 @@ word_count: 3778
 
 *For more from Hilary, check out her [newsletter](https://hils.substack.com/), and follow her on [X](https://x.com/yourgirlhils) and [LinkedIn](https://www.linkedin.com/in/hilarygridley/).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c822459d-bc8f-4227-ab28-c68d2da7197d_4000x2000.png)
+![Image from How to become a supermanager with AI](https://substack-post-media.s3.amazonaws.com/public/images/c822459d-bc8f-4227-ab28-c68d2da7197d_4000x2000.png)
 
 I love managing people. My team inspires me, and it’s a genuine honor to help them sharpen their skills, build resilience, exceed their own expectations, and find meaning in their work.
 
@@ -39,7 +39,7 @@ Communication is a superpower in any role, but especially for product managers. 
 
 To scale myself, I distilled my most common writing feedback into a GPT called “The Executive Editor” (try it [here](https://chatgpt.com/g/g-67328e9be4988190baa9b07a00b2628c-hilary-s-executive-editor)). This tool allows my team to paste in their emails, decks, or Slack messages and receive a letter grade on structure, clarity, level of detail, and tone, along with actionable recommendations for improvement. Here’s an example output:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/db2e1cf8-8208-4103-a042-de7c8cc00e76_1470x878.png)![](https://substack-post-media.s3.amazonaws.com/public/images/c1722abf-eb63-489d-865e-9f898cd3d74e_1586x1110.png)![](https://substack-post-media.s3.amazonaws.com/public/images/24d2b3b1-71d9-4639-95c2-9a22467df09d_1606x1142.png)
+![Image from How to become a supermanager with AI](https://substack-post-media.s3.amazonaws.com/public/images/db2e1cf8-8208-4103-a042-de7c8cc00e76_1470x878.png)![Image from How to become a supermanager with AI](https://substack-post-media.s3.amazonaws.com/public/images/c1722abf-eb63-489d-865e-9f898cd3d74e_1586x1110.png)![Image from How to become a supermanager with AI](https://substack-post-media.s3.amazonaws.com/public/images/24d2b3b1-71d9-4639-95c2-9a22467df09d_1606x1142.png)
 
 Six months ago, I didn’t think this could work. But I’ve learned that LLMs are [only as effective as the prompts they’re given](https://www.lennysnewsletter.com/p/five-proven-prompt-engineering-techniques). If you don’t know what makes writing good, it’s tough to teach a model how to evaluate or generate quality writing. However, if you’re skilled at explaining something to people—as many great managers are—you’re well equipped to teach it to an AI, allowing you to create effective GPTs that give your team unlimited opportunities to get your feedback.
 
@@ -65,7 +65,7 @@ The good news is that anyone can learn the logical reasoning skills needed to bu
 
 Here’s an example output from the GPT:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b2ed51d7-f56e-4875-802b-d74bbed95e1e_1400x1414.png)![](https://substack-post-media.s3.amazonaws.com/public/images/390a7319-4424-458a-a716-e1c91267fde2_1346x1212.png)
+![Image from How to become a supermanager with AI](https://substack-post-media.s3.amazonaws.com/public/images/b2ed51d7-f56e-4875-802b-d74bbed95e1e_1400x1414.png)![Image from How to become a supermanager with AI](https://substack-post-media.s3.amazonaws.com/public/images/390a7319-4424-458a-a716-e1c91267fde2_1346x1212.png)
 
 While we wait for everyone to join our weekly team meeting, I’ll pull up this GPT to generate a discussion question for the team. It’s a fun, low-pressure way to sharpen our live debate skills while fostering team camaraderie (and requires no preparation from me). We decide on an answer, enter it, and the GPT provides a breakdown of the reasoning behind why each option is correct or incorrect. This allows us to learn from both the answer and one another’s thought processes.
 

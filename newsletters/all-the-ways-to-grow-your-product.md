@@ -4,7 +4,7 @@ subtitle: "Growth engines, turbo boosts, lubricants, kickstarts, and mid-stage a
 date: "2022-08-23"
 type: "newsletter"
 tags: ["growth", "newsletter", "strategy", "startups", "go-to-market", "design"]
-word_count: 2270
+word_count: 2297
 ---
 
 ### 🎖 Big week of milestones
@@ -26,7 +26,7 @@ Yes indeed, there are. There are two additional growth levers that I didn’t ge
 
 Coming back to the [Racecar Growth Framework](https://www.reforge.com/blog/racecar-growth-framework), there are five components that help a startup grow:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dbd1d49b-0226-468f-9b9f-7aa7a2153409_2730x1396.png)
+![Image from All the ways to grow your product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dbd1d49b-0226-468f-9b9f-7aa7a2153409_2730x1396.png)
 
 #### **[Kickstarts](https://www.lennysnewsletter.com/i/38506758/how-to-find-your-first-users)—the seven ways to acquire your early users and get your engine rolling:**
 
@@ -146,7 +146,7 @@ Broadly, expanding geographically is one of the biggest growth accelerants you�
 
 Beyond these two levers, there are certainly other ways to grow (e.g. adding a new business line, M&A), but for one product, within one business, here’s a summary of all the ways to grow (that I’ve collected so far, and that I’ll evolve as I learn more):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d7fb7ff7-aabb-416a-9069-be1aa8a3ca07_2411x2260.png)
+![Image from All the ways to grow your product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d7fb7ff7-aabb-416a-9069-be1aa8a3ca07_2411x2260.png)
 
 ### 📚 Further study
 
@@ -162,7 +162,7 @@ Have a fulfilling and productive week 🙏
 
 [Join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to get bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from All the ways to grow your product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join the collective to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

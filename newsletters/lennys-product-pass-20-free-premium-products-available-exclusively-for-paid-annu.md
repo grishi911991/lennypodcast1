@@ -4,18 +4,18 @@ subtitle: "Over $25,000 in value for just $350. All the tools, community, and ad
 date: "2025-07-29"
 type: "newsletter"
 tags: ["newsletter", "engineering", "design", "b2c", "b2b", "career"]
-word_count: 1090
+word_count: 1103
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b3576ec2-7a10-4ad4-b57c-2446802ffe4f_1200x630.png)
+![Image from Lenny's Product Pass: 20+ free premium products, available exclusively for paid](https://substack-post-media.s3.amazonaws.com/public/images/b3576ec2-7a10-4ad4-b57c-2446802ffe4f_1200x630.png)
 
 #### **I’m excited to announce the newest, most unbelievable collection of premium products now available exclusively to paid annual subscribers.**
 
 **Paid subscribers get a free year of (while supplies last):**
 
-1. **Research:** [Manus](http://www.manus.im/campaign/lenny), [Perplexity](https://www.perplexity.ai/pro)
+1. **Research:** [Manus](https://www.manus.im/campaign/lenny), [Perplexity](https://www.perplexity.ai/pro)
 2. **Design:** [Canva Business](https://www.canva.com/canva-business/)\*, [Framer](https://framer.link/RmH3UwE), [Gamma](https://gamma.app/partners/lenny)\*, [Mobbin](https://mobbin.com/lenny)
-3. **Build:** [Lovable](https://lovable.dev/lenny)\*, [Replit](https://replit.com/)\*, [Bolt](https://bolt.new/)\*, [n8n](https://n8n.io/), [Amp](http://ampcode.com/), [Factory](https://factory.ai/product/ide), [Devin](https://devin.ai/)\*, [Warp](https://go.warp.dev/lenny), [Magic Patterns](https://magicpatterns.link/lenny), [ElevenLabs](https://elevenlabs.io/)\*
+3. **Build:** [Lovable](https://lovable.dev/lenny)\*, [Replit](https://replit.com/)\*, [Bolt](https://bolt.new/)\*, [n8n](https://n8n.io/), [Amp](https://ampcode.com/), [Factory](https://factory.ai/product/ide), [Devin](https://devin.ai/)\*, [Warp](https://go.warp.dev/lenny), [Magic Patterns](https://magicpatterns.link/lenny), [ElevenLabs](https://elevenlabs.io/)\*
 4. **Scale:** [Railway](https://railway.com/)
 5. **Track:** [PostHog](https://posthog.com/)
 6. **Collaborate:** [Linear](https://linear.app/), [Wispr Flow](https://wisprflow.ai/), [Granola](https://www.granola.ai/), [ChatPRD](https://www.chatprd.ai/lenny)

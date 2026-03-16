@@ -4,7 +4,7 @@ subtitle: "Guest post by Kristen Berman, co-founder of Irrational Labs"
 date: "2021-09-17"
 type: "newsletter"
 tags: ["design", "analytics", "leadership", "b2b", "engineering", "growth"]
-word_count: 3008
+word_count: 3098
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a ✨ **bonus free edition**✨ of my weekly newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*
@@ -21,7 +21,7 @@ I’ll be honest, I wasn’t sure what to do with your question when I first got
 
 *By Kristen Berman*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d826ba63-c326-4f65-86cf-4e72efb3bc4b_2195x1646.png)
+![Image from How behavioral science can boost your conversion rates](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d826ba63-c326-4f65-86cf-4e72efb3bc4b_2195x1646.png)
 
 People don’t always act rationally. We say one thing and do another. We even act against our best interests.
 
@@ -43,7 +43,7 @@ We went through the behavioral design process with the goal of boosting the numb
 
 Why did this work? We used something called [forced choice](https://www.jstor.org/stable/30038845). This means we asked people to “accept” or “decline” the new feature. By asking people if they wanted to decline (which is definitive and final), there was now a cost to not accepting it—you might not get a second chance. Suddenly, “accept” looks much better in comparison. When we allow people to skip something or say “maybe later,” there’s very little cost to them.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f1584c90-8344-4464-90f1-088fee2c2da6_890x714.png)
+![Image from How behavioral science can boost your conversion rates](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f1584c90-8344-4464-90f1-088fee2c2da6_890x714.png)
 
 But we thought we could do better.
 
@@ -51,7 +51,7 @@ We then applied another behavioral science principle to improve this screen even
 
 Why did this work? The immediate benefit to the user of taking the action should be higher than the cost of the action. This is because we tend toward [“present bias](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3909663).” In the prior example, we increased the benefit of saying “yes,”  by making “no” relatively more costly (definitive and final). Now we increased the benefit of saying “yes” by focusing people on a short-term goal: completing setup. People (you, your users, your customers) all want to complete things. By making people feel closer to completing something, we delivered a bigger immediate benefit.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c448baf4-7e06-48ae-8dec-8bb488a31214_464x690.png)
+![Image from How behavioral science can boost your conversion rates](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c448baf4-7e06-48ae-8dec-8bb488a31214_464x690.png)
 
 **The behavioral science takeaway:** Always evaluate whether the immediate benefit to your user is more compelling than the cost to them. Typically, any step is friction—and friction presents a cost. Of course, [there are exceptions.](https://irrationallabs.com/blog/its-not-always-about-making-things-easier-when-to-make-your-sign-up-flow-harder/) But generally, more cost means you need more (immediate) benefits.
 
@@ -61,7 +61,7 @@ Our team worked with [Livongo](https://hello.livongo.com/), a diabetes managemen
 
 What was it? Switching email phrasing from “Join the program” to “Claim your welcome kit.”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b1cd4a4b-2144-4917-9021-703aaa7ff84c_1400x602.png)
+![Image from How behavioral science can boost your conversion rates](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b1cd4a4b-2144-4917-9021-703aaa7ff84c_1400x602.png)
 
 That may sound simple, but it leveraged a key psychological insight well-known by behavioral scientists. When we feel like something is ours (the “[endowment effect](https://www.sciencedirect.com/science/article/abs/pii/S0022103109001279)”), we may be likely to value it more. In addition, the opportunity to “claim your welcome kit” is both a more concrete and comparatively smaller ask. People only had to say “yes” to receiving a kit, not joining a program.
 
@@ -73,7 +73,7 @@ That may sound simple, but it leveraged a key psychological insight well-known b
 
 We created a basic A/B email test on a random selection of EarnUp’s user base. We asked both groups to start paying more than their minimum payment. But in one condition, we framed this request with psychologically pleasing numbers: round numbers. People were prompted to “round up” to an even number.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/336d96b8-f017-41aa-8660-5d5486bda0df_1358x688.png)
+![Image from How behavioral science can boost your conversion rates](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/336d96b8-f017-41aa-8660-5d5486bda0df_1358x688.png)
 
 [The results were impressive.](https://nextbillion.net/fintechs-elephant-seal-problem/) First, simply asking people to increase their mortgage payments led 10% of people to increase their mortgage payment by $60, saving them $8,000 in interest and decreasing their mortgage term by two years.
 
@@ -89,7 +89,7 @@ In a sample of data obtained from the fintech company [Digit](https://digit.co/)
 
 Access to credit is critical in today’s economy. It facilitates important life milestones like purchasing a car, which we know is often vital to both getting and keeping a job, especially among low-income households.
 
-To help people get credit and keep it high, Duke University’s [Common Cents Lab](http://commoncentslab.com) partnered with Latino Community Credit Union to help support borrowers with their loan repayment.
+To help people get credit and keep it high, Duke University’s [Common Cents Lab](https://commoncentslab.com) partnered with Latino Community Credit Union to help support borrowers with their loan repayment.
 
 After going through the behavioral design process and analyzing transactional data, the team decided to help people create a savings backstop. If borrowers ever missed a payment, the bank could withdraw from this no-fee fund and avoid hitting a person’s credit score or levying a fee.
 
@@ -121,7 +121,7 @@ Using [behavioral design](https://irrationallabs.com/learn/our-method/) to asses
 
 *[A 5-step guide to doing a literature review](https://irrationallabs.com/content/uploads/2020/04/Literature-Review-101.pdf)*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/82b88cc0-b2b4-417e-bbde-5b7d1371d859_754x522.png)
+![Image from How behavioral science can boost your conversion rates](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/82b88cc0-b2b4-417e-bbde-5b7d1371d859_754x522.png)
 
 2. **Pick a key behavior:** This is the number one place we think PMs should spend more time with their teams. When designing for behavior change, the most important thing is—quite literally—to pick the behavior you want to change. Most teams we work with focus on engagement and retention but fail to make a clear and unified hypothesis about the most important action to drive this. As behavioral scientists, we get uncomfortably specific about this.
 
@@ -130,11 +130,11 @@ Imagine you’re a PM at Airtable. You say that you want new users to create mor
 By outlining these specifics, the team can now debate how to design a successful intervention.
 3. **Behavioral map:** After aligning on a key behavior, it’s time to map the environment of decision-making. What is every single step someone needs to do to get to your key behavior? These are cognitive steps (making decisions) and logistical ones (filling out a form field). This is different from any “journey map” we’ve seen, in that it’s wildly more detailed. Doing this usually leads to several “ahas” for marketing and product teams.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9c8bdff3-9bf7-4025-b307-755dac68c593_972x1114.png)
+![Image from How behavioral science can boost your conversion rates](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9c8bdff3-9bf7-4025-b307-755dac68c593_972x1114.png)
 
 4. **Identify the psychologies at play:** At each step, what are the underlying forces driving our behavior? At Irrational Labs, we’ve boiled down the list of biases to a simple framework—the 3Bs. To drive a key behavior, we need to reduce the barriers and increase the (immediate) benefits. Translation: Humans tend to follow the path of least resistance and respond to immediate incentives. At each step of our map, we first identify barriers and benefits. These insights drive your roadmap.*[Learn more about the 3Bs](https://nudge.behavioraleconomicsbootcamp.com/3bs-sem-optimize-kpis-split-test/).*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3282d29f-44bf-4926-8288-645f416a9637_856x522.png)
+![Image from How behavioral science can boost your conversion rates](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3282d29f-44bf-4926-8288-645f416a9637_856x522.png)
 
 5. **Conduct theory-based experiments:** Experimentation is the cult religion of behavioral science. While you may already run experiments, there’s likely a way to make them more strategic. For example, by changing only one thing at a time (vs. launching a “redesign”), you can isolate what works and why. You’re then empowered to build a long-term roadmap around the insights. *[Get the experimentation guide](https://nudge.irrationallabs.com/experiment-design/).*
 
@@ -144,7 +144,7 @@ For more real-world case studies, sign up for the [Irrational Labs newsletter](h
 
 And I leave you with this:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6ed6d676-ed8d-4b1f-963a-16e2577a2b12_1148x890.png)
+![Image from How behavioral science can boost your conversion rates](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6ed6d676-ed8d-4b1f-963a-16e2577a2b12_1148x890.png)
 
 Sometimes we are all a bit irrational.
 

@@ -4,7 +4,7 @@ subtitle: "And why you are probably under-investing in influencers and PR"
 date: "2023-01-03"
 type: "newsletter"
 tags: ["growth", "design", "strategy", "b2c", "career", "startups"]
-word_count: 3715
+word_count: 3820
 ---
 
 Happy new year!
@@ -35,7 +35,7 @@ In [a recent interview on the Acquired podcast](https://www.youtube.com/watch?v=
 
 Before going further, let’s define virality. Something is viral when the average new user brings more than one additional user. This is often referred to as the viral coefficient, or [k-factor](https://en.wikipedia.org/wiki/K-factor_(marketing)), being higher than 1.0, and it looks something like the green or blue line:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3570f124-f412-4d61-bd7d-d8d84bc80334_1278x994.png)
+![Image from Virality is a myth (mostly)](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3570f124-f412-4d61-bd7d-d8d84bc80334_1278x994.png)
 
 When calculating k-factor for yourself, there’s an important nuance around the cycle time between new users and referred users (read more [here](https://david-pardy.medium.com/helpful-how-the-math-of-viral-growth-actually-works-a4fcee693ace) and [here](https://adamnash.blog/2012/04/04/user-acquisition-viral-factor-basics/)), but for the purpose of this discussion, let’s keep it simple and think of viral growth as primarily self-driving (i.e. users bringing in new users), and faster than linear growth.
 
@@ -43,7 +43,7 @@ Let’s dive deeper by starting with this excerpt from *[Hit Makers](https://www
 
 *It’s become fashionable to talk about ideas as if they were diseases. Some pop songs are infectious, and some products are contagious. Advertisers and producers have developed a theory of “viral” marketing, which assumes that simple word of mouth can easily take a small idea and turn it into a phenomenon. This has fed a popular conception of buzz that says that companies don’t need sophisticated distribution strategies for their product to go big. If they make something that is inherently infectious, they can sit back and wait for it to explode like a virus:*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5f059ce1-a830-4d94-904b-96e5af1de3c9_1066x804.png)
+![Image from Virality is a myth (mostly)](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5f059ce1-a830-4d94-904b-96e5af1de3c9_1066x804.png)
 
 *In epidemiology, “viral” has a specific meaning. It refers to a disease that infects more than one person before it dies or the host does. Such a disease has the potential to spread exponentially. One person infects two. Two infect four. Four infect eight. And before long, it’s a pandemic.*
 
@@ -61,7 +61,7 @@ Let’s dive deeper by starting with this excerpt from *[Hit Makers](https://www
 
 *Extended to the full world of hits, this new finding suggests that articles, songs, and products don’t spread like in the first picture we saw. Instead, almost all popular products and ideas have blockbuster moments where they spread from one source to many, many individuals at the same time—not like a virus, but something like this:*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a1d13fc4-241a-4940-8173-8db4fb488c22_1085x334.png)
+![Image from Virality is a myth (mostly)](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a1d13fc4-241a-4940-8173-8db4fb488c22_1085x334.png)
 
 *Imagine you go to work on a Monday and a coworker tells you about a new guacamole recipe she read in the* New York Times*. Several hours later, you go to lunch with another coworker, who asks if you’ve heard about the new guacamole recipe he read about in the* New York Times*. After work, you go home to your spouse, whose coworker evangelized a new guacamole recipe she found in the* New York Times*. The common observation is: “The* Times *article about guacamole went absolutely viral.” But the truer observation is that the article didn’t go viral in any meaningful sense of the word. It reached a lot of people who read the recipe section of a large international newspaper, and a few of them talked about it.*
 
@@ -75,7 +75,7 @@ Let’s dive deeper by starting with this excerpt from *[Hit Makers](https://www
 
 *The scientist John Snow disagreed. A doctor with the instincts of a journalist, Snow interviewed hundreds of sick and healthy families from the neighborhood. He plotted their cases on a map, where dark bars signified households with cholera.*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d40da845-cccb-433e-af7b-fe5c481dd686_1116x1038.png)
+![Image from Virality is a myth (mostly)](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d40da845-cccb-433e-af7b-fe5c481dd686_1116x1038.png)
 
 *Snow’s investigation uncovered several critical clues:*
 
@@ -87,7 +87,7 @@ Let’s dive deeper by starting with this excerpt from *[Hit Makers](https://www
 
 *Snow added more details to the map—restaurants, parks, water pumps—and he noticed something. On blocks where the Broad Street water pump was the nearest source of water, cholera cases were numerous. On blocks where the residents were more likely to retrieve water from another pump, cholera was rare. The families with cholera had one thing in common: They were drawing water from the same source.*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/409a03e0-3edf-4fc2-8c5e-1f34eda8c1a1_1063x497.png)
+![Image from Virality is a myth (mostly)](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/409a03e0-3edf-4fc2-8c5e-1f34eda8c1a1_1063x497.png)
 
 *“There were only ten deaths in houses situated decidedly nearer to another street-pump,” Snow wrote in a letter to the editor of the* Medical Times and Gazette*. “In five of these cases the families of the deceased persons informed me that they always sent to the pump in Broad Street, as they preferred the water to that of the pumps which were nearer. In three other cases, the deceased were children who went to school near the pump in Broad Street.” And what about the healthy brewers in the heart of the hot zone? They were lucky lushes. For their labor, the brewers received malt liquor, whose fermentation process required boiling the water and removing the toxic particulates.*
 
@@ -103,7 +103,7 @@ First, I revisited my research into [how the largest consumer products got start
 
 **Twitter (one influencer writing about it):**
 
-> “The first public mention of the service I can find is on [co-founder] Evan Williams’s blog late on July 13th, but you can see that even on the 12th there was a mini-boom in registrations. Then [Om Malik’s post on the 15th](http://gigaom.com/2006/07/15/valleys-all-twttr/) really pushed it over the top, with more than 250 people signing up the next day. What I find fascinating is that there were less than 600 people on the service at that point, so it was a very prescient plug. […]
+> “The first public mention of the service I can find is on [co-founder] Evan Williams’s blog late on July 13th, but you can see that even on the 12th there was a mini-boom in registrations. Then [Om Malik’s post on the 15th](https://gigaom.com/2006/07/15/valleys-all-twttr/) really pushed it over the top, with more than 250 people signing up the next day. What I find fascinating is that there were less than 600 people on the service at that point, so it was a very prescient plug. […]
 >
 > A recurring theme is the power of that initial publicity in driving the early users, and the feeling that it was a way to connect with an interesting group of people. Evan’s high profile and Om’s endorsement must have been a big help in building that sort of buzz.”
 
@@ -115,7 +115,7 @@ First, I revisited my research into [how the largest consumer products got start
 
 **Instagram (press on the day of launch):**
 
-> “People actually said to us, there’s no point contacting publications such as the *New York Times* and that we’d be wasting our time. But not only did [the](http://bits.blogs.nytimes.com/2010/10/19/a-photo-sharing-app-with-bigger-aspirations/) *[New York Times](http://bits.blogs.nytimes.com/2010/10/19/a-photo-sharing-app-with-bigger-aspirations/)* speak to us, they also sent someone to meet with us.’ On the day of launch in October 2010, all the press coverage happened at roughly the same time and their servers were hit hard.”
+> “People actually said to us, there’s no point contacting publications such as the *New York Times* and that we’d be wasting our time. But not only did [the](https://bits.blogs.nytimes.com/2010/10/19/a-photo-sharing-app-with-bigger-aspirations/) *[New York Times](https://bits.blogs.nytimes.com/2010/10/19/a-photo-sharing-app-with-bigger-aspirations/)* speak to us, they also sent someone to meet with us.’ On the day of launch in October 2010, all the press coverage happened at roughly the same time and their servers were hit hard.”
 
 **Notion (press; from my interview with [Camille Ricketts on my podcast](https://www.lennyspodcast.com/how-notion-leveraged-community-to-build-a-10b-business-camille-ricketts-notion-first-round-capital/#transcript)):**
 
@@ -127,15 +127,15 @@ Let’s dig further.
 
 I [asked founders on Twitter](https://twitter.com/lennysan/status/1583539227785994242) for examples of products growing virally. Though there were certainly times where k-factor was above 1.0 (e.g. [Nikita](https://twitter.com/nikitabier) and his breakout app [Gas](https://www.gasapp.co/), though it’ll be interesting to see how long this lasts) …
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/75dc11b4-d17d-41f0-952e-fefb34c4a1e4_1178x360.png)
+![Image from Virality is a myth (mostly)](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/75dc11b4-d17d-41f0-952e-fefb34c4a1e4_1178x360.png)
 
 … the thread also confirmed that real virality is very rare and, more importantly, never lasts very long:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c0532b2b-0051-4337-8a93-6b4b5db8d34e_1172x832.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/54d9c3ea-4c40-43a9-b929-19a57123ddc5_1184x268.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f08315c8-be17-483e-846b-571102ded711_1186x360.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/070797db-f9b0-4bf7-bca3-3c1a61669435_1188x234.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8af0ed1b-c91e-4d6f-864b-4cb9f179c8bc_1192x352.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/36fdf847-d50a-4335-afc5-6f1e91a53d04_1186x278.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/04399ec0-6b8d-4836-aeec-fc043714fdbf_1186x214.png)
+![Image from Virality is a myth (mostly)](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c0532b2b-0051-4337-8a93-6b4b5db8d34e_1172x832.png)![Image from Virality is a myth (mostly)](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/54d9c3ea-4c40-43a9-b929-19a57123ddc5_1184x268.png)![Image from Virality is a myth (mostly)](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f08315c8-be17-483e-846b-571102ded711_1186x360.png)![Image from Virality is a myth (mostly)](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/070797db-f9b0-4bf7-bca3-3c1a61669435_1188x234.png)![Image from Virality is a myth (mostly)](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8af0ed1b-c91e-4d6f-864b-4cb9f179c8bc_1192x352.png)![Image from Virality is a myth (mostly)](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/36fdf847-d50a-4335-afc5-6f1e91a53d04_1186x278.png)![Image from Virality is a myth (mostly)](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/04399ec0-6b8d-4836-aeec-fc043714fdbf_1186x214.png)
 
 Let’s linger on Dropbox for a moment. Dropbox is famous for early viral growth. But here’s Dropbox’s growth over time:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/07a0cb52-a3ba-47f0-8e11-769e7169ce17_906x531.webp)
+![Image from Virality is a myth (mostly)](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/07a0cb52-a3ba-47f0-8e11-769e7169ce17_906x531.webp)
 
 Looks pretty linear to me. Yes, there were moments of real virality (e.g. the “Space Race,” as ChenLi mentioned above, aka the [Dropbox referral program](https://twitter.com/joshpuckett/status/1583548671164964864?s=20)), but they were short-lived and don’t even register in the broader growth trajectory.
 
@@ -200,7 +200,7 @@ I’d love to know what you think! Leave a comment 👇
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from Virality is a myth (mostly)](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

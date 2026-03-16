@@ -4,7 +4,7 @@ subtitle: "Stories from the founders of Netflix, Uber, Airbnb, Substack, Stripe,
 date: "2020-09-29"
 type: "newsletter"
 tags: ["startups", "strategy", "go-to-market", "b2b", "b2c", "design"]
-word_count: 4268
+word_count: 4389
 ---
 
 👋 Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a ✨ **once-a-month-free-edition** ✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.
@@ -35,7 +35,7 @@ This is what you hear from successful founders when you ask them what product-ma
 
 After collecting and reviewing their stories (all of which you’ll find below), one thing became clear: every company *did* have a clear moment where they recognized they had PMF, and many *did* experience a sudden hard-to-miss pull from the market, BUT many companies *did not* see it immediately. For many companies, PMF became clear over time through a series of compounding wins or milestones. Here’s how it broke down across the companies I looked at:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ddea5493-43b6-4017-93b5-47a3b37e38b6_1766x994.png)
+![Image from What it feels like when you've found product-market fit](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ddea5493-43b6-4017-93b5-47a3b37e38b6_1766x994.png)
 
 #### **Some of my biggest takeaways from these stories:**
 
@@ -68,7 +68,7 @@ I covered this in [a previous post](https://www.lennyrachitsky.com/p/how-to-know
 2. **Make a profit delivering this product to people at scale** — companies like [Cherry](https://techcrunch.com/2012/12/23/cherry-car-wash-shut-down/), [Luxe](https://www.bizjournals.com/sanfrancisco/news/2017/04/27/valet-startup-luxe-shuts-down-its-door-to-door.html), and [Exec](https://techcrunch.com/2013/09/10/rip-lazy-times/) are valuable cautionary tales.
 3. **Find and keep these people, sustainably** — [check out this previous post](https://www.lennyrachitsky.com/p/how-to-know-if-youve-got-productmarket) that covers the quantitative side of PMF, like retention and sales yield.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d8975379-7419-4366-b1f5-5f074a3a9c21_2400x1350.png)
+![Image from What it feels like when you've found product-market fit](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d8975379-7419-4366-b1f5-5f074a3a9c21_2400x1350.png)
 
 Of these three milestones though, the most likely to kill your business is the first: not building something people want. And that what this post focuses on — **how do you know when you’ve built something people want**? Below you’ll find stories from twenty-five companies — many of which have never been shared before — revealing the moment they realized they had something special.
 
@@ -85,7 +85,7 @@ Let’s dive in!
 >
 > ー Drew Houston, CEO and co-founder
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8ee5dc69-f6f8-444e-aeb6-74de26e48cc5_418x135.png)
+![Image from What it feels like when you've found product-market fit](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8ee5dc69-f6f8-444e-aeb6-74de26e48cc5_418x135.png)
 > “With apologies to Justice Potter Stewart, I’ve often felt that Product Market Fit is not unlike hard core pornography: hard to define, but you know it when you see it. **It took us at Netflix 18 months to finally find the repeatable scalable business model that worked**.
 >
 > As you know, I called my book "That Will Never Work" because everyone I pitched that original idea had that reaction. (Including my wife!). But they were right. The original idea didn’t work. But hundreds of failed experiments later, and after many a sleepless night of worrying, we finally tested the unlikely combination of No Due Dates, No Late Fees, and Subscription that ultimately was the thing that ended up working. And boy did it work. **Within days of testing it we knew we had a winner.**
@@ -96,7 +96,7 @@ Let’s dive in!
 >
 > ー Marc Randolph, first CEO and co-founder
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9e84f3c5-f8b3-43c4-913b-19172788cd3b_278x132.png)
+![Image from What it feels like when you've found product-market fit](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9e84f3c5-f8b3-43c4-913b-19172788cd3b_278x132.png)
 > “Uber never really had a product market fit problem — **zero marketing budget and we were growing like a weed. Word of mouth was uncontrollable**, and especially as regulatory heat started it's all anyone could talk about (is how it felt). Marketing was free because media loved the story.”
 >
 > — Ryan Graves, first CEO, founding team
@@ -108,7 +108,7 @@ Let’s dive in!
 >
 > ー Jonathan Badeen, co-founder and CSO
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d5f9b73a-d940-4976-b653-bfb9f40474d2_900x280.png)
+![Image from What it feels like when you've found product-market fit](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d5f9b73a-d940-4976-b653-bfb9f40474d2_900x280.png)
 > “The biggest difference between our ideas pre-PMF vs. when we found **it was this feeling of** ***pull***. Before we had any sort of fit, it always felt like we had to push our ideas on other people. We had to nag people to use the product.
 >
 > **When we hit PMF, we started feeling 'pull' for the first time**. We solved one problem for people... so they started asking us to solve a second, third, fourth, and fifth. Most of our early product iteration was just responding to customer requests.”
@@ -125,7 +125,7 @@ Let’s dive in!
 >
 > **We just put up a wait list on our site and demand took off, over a couple months we had a huge wait list. We weren’t expecting it.**”
 >
-> — Patrick Collison, CEO and co-founder ([source](https://medium.com/notes-essays-cs183c-technology-enabled-blitzscalin/class-11-notes-essay-reid-hoffman-john-lilly-chris-yeh-and-allen-blue-s-cs183c-technology-ebf34cebae26), [source](http://techzinglive.com/page/939/168-tz-interview-patrick-collison-stripe))
+> — Patrick Collison, CEO and co-founder ([source](https://medium.com/notes-essays-cs183c-technology-enabled-blitzscalin/class-11-notes-essay-reid-hoffman-john-lilly-chris-yeh-and-allen-blue-s-cs183c-technology-ebf34cebae26), [source](https://techzinglive.com/page/939/168-tz-interview-patrick-collison-stripe))
 
 ![Patreon Png ,HD PNG . (+) Pictures - vhv.rs](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/72fca2d4-c92e-419e-aad1-724e9a19c3b0_992x394.png)
 > “For Patreon, it was actually right after we launched with Jack's music video on YouTube video and patrons and creators started writing in.
@@ -151,7 +151,7 @@ Let’s dive in!
 >
 > — Tom Preston-Werner, first CEO and co-founder
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/284047ac-81c2-41c5-b751-8e3cc5665165_611x180.png)
+![Image from What it feels like when you've found product-market fit](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/284047ac-81c2-41c5-b751-8e3cc5665165_611x180.png)
 > “I remember distinctly it was a Friday night. We had been working on the wait list in preparation for our press launch, which would have been, I think, the following Wednesday or Thursday. Everyone goes home, and I wake up Saturday morning, and I open up Google Analytics, and I see something like **600 concurrents on our site**, which nobody knew about at that point. I was just like, ‘What's going on? This is not normal. Something must be wrong. Right?’
 >
 > **I'm just screenshotting the page; I'm calling my parents saying, "Oh, this is crazy. It might actually be working."** And up until that point, we never really had an idea of what success, at least in the consumer space, was like. That was sort of the first moment where we built something that actually worked.
@@ -169,10 +169,10 @@ Let’s dive in!
 >
 > ー Chris Best, CEO and co-founder
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/06f514e4-7dea-48bc-b1c1-e6d15d0bbb32_512x80.png)
+![Image from What it feels like when you've found product-market fit](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/06f514e4-7dea-48bc-b1c1-e6d15d0bbb32_512x80.png)
 > "**We found pockets of PMF with specific segments of founders, managers, executives and business development professionals**. Once we recognized this, we were able to focus the entire company on serving that narrow segment better than anybody else. It’s a commonly held view that tailoring the product too narrowly to a smaller target market means that growth will hit a ceiling — but I don’t think that’s the case.
 >
-> ![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f26f716c-714c-4a25-9b43-6c5ffc063e5c_640x360.png)
+> ![Image from What it feels like when you've found product-market fit](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f26f716c-714c-4a25-9b43-6c5ffc063e5c_640x360.png)
 >
 > The biggest specific moment of realizing we had PMF though actually occurred just when I had arrived at a conference. Before I'd left, I'd asked our Head of Growth to update all our analytics.  **What we saw was that every single metric was amazing** — growth, DAU/MAU, PMF score, NPS, virality, CAC payback, CAC:LTV, activation rates, long-term retention rates, and so on. That was when I realized that I could put together a series B deck that would raise an awesome round. And so I did!
 >
@@ -200,7 +200,7 @@ Let’s dive in!
 >
 > — Sarah Leary, co-founder
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a07ff132-bef6-4a94-8850-0ddfa9e48ac9_608x187.png)
+![Image from What it feels like when you've found product-market fit](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a07ff132-bef6-4a94-8850-0ddfa9e48ac9_608x187.png)
 > “**We  didn't have a sudden influx of new users, but from the moment we flipped from closed to open beta, we started seeing a regular influx of sign-ups**, and as we added key features (such as alerting!), we saw them use our product more and more actively. This constant influx of new users has grown ever since then..”
 >
 > ー Olivier Pomel, CEO and co-founder
@@ -214,7 +214,7 @@ Let’s dive in!
 >
 > — Alex Solomon, CTO and co-founder
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6d4a83b9-8dc3-40c2-9191-0dc6a039ebc2_450x179.png)
+![Image from What it feels like when you've found product-market fit](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6d4a83b9-8dc3-40c2-9191-0dc6a039ebc2_450x179.png)
 > “We had about 10 customers pre-launch (about 12 months of selling before launching), and we got them all through founder based selling & our networks. So I wouldn't say we had product-market fit yet. **Although we knew something was there, we didn't yet know if this was a mainstream buyer or a niche.**
 >
 > For a little background, these customers were not your typical analytics software buyer & they weren’t already buying any other analytics tools at the time (data warehouses or BI tools). They were engineers who were stuck doing data projects for the business. They were developers at the core and gravitated to Looker because it was a developer oriented/code-based way to do analytics in the backend, with a frontend that any business user could use.
@@ -238,7 +238,7 @@ Let’s dive in!
 >
 > ー Ryan Hoover, CEO and co-founder
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a254f251-0ac6-4c5d-9462-922d6e5c712a_498x196.png)
+![Image from What it feels like when you've found product-market fit](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a254f251-0ac6-4c5d-9462-922d6e5c712a_498x196.png)
 > “**When my mom booked her first Airbnb**, I said to myself, I think we got something here!”
 >
 > ー Joe Gebbia, co-founder
@@ -269,7 +269,7 @@ Have any other stories of PMF to share? Please post them in the comments! Otherw
 ## **🔥 Job opportunities**
 
 - **Product**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4124465003), [Chime](https://www.chime.com/job-openings/?gh_jid=4778800002), [ClassDojo](https://boards.greenhouse.io/classdojo/jobs/2075731), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Product Hunt](https://www.notion.so/Head-of-Product-Product-Hunt-9d11d30d491a475c970accdb94eadc71)
-- **Growth**: [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](http://levels.link/growth), [Shef](https://angel.co/company/shef-1/jobs/883288-head-of-marketplace-expansion), [Wren](https://projectwren.com/careers/marketing-generalist)
+- **Growth**: [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](https://levels.link/growth), [Shef](https://angel.co/company/shef-1/jobs/883288-head-of-marketplace-expansion), [Wren](https://projectwren.com/careers/marketing-generalist)
 - **Design**: [Huddle](https://dribbble.com/jobs/49411-Sr-Product-Designer), [Pachama](https://jobs.lever.co/pachama/f4f49853-9d59-4dcc-9d0b-143ca63a53d2), [Office Hours](https://docs.google.com/document/d/1_aHEl08ahc6NjOhwmi9GQlNv8CvlOwf8hL-FyCrmAes/edit), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444), [Watershed](https://www.notion.so/Designer-Watershed-7cb7bf8bd750432399d36e83e4e32391)
 - **Engineering manager**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003), [Chime](https://www.chime.com/job-openings/?gh_jid=4225358002), [Snackpass](https://jobs.lever.co/snackpass/00505223-bc85-4c28-8e4b-31217d05c2de)
 - **Frontend engineer**: [Cascade](https://www.cascade.io/jobs/front-end-product-engineer), [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Runway](https://www.notion.so/A-Product-first-Frontend-Engineer-beae09e5ae034664a38cb26573e8d403), [Transform](https://transformdata.io/careers/)

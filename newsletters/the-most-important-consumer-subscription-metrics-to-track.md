@@ -1,20 +1,21 @@
 ---
 title: "The most important consumer subscription metrics to track"
+subtitle: "> ## Q: I read your post about the most important bottom-up SaaS metrics to track, and I was wondering – do you have the same kind of advice"
 date: "2021-01-05"
 type: "newsletter"
 tags: ["growth", "analytics", "b2c", "design", "pricing", "newsletter"]
-word_count: 1508
+word_count: 1528
 ---
 
 > ## Q: I read your post about [the most important bottom-up SaaS metrics to track](https://www.lennyrachitsky.com/p/the-most-important-bottom-up-saas), and I was wondering – do you have the same kind of advice but for a consumer subscription business?
 
 Whether you’re in B2B or B2C, subscription businesses are so hot right now. And it makes sense — recurring revenue is hard to beat. Instead of starting from $0 each month, you start each month essentially at the peak of your previous revenue.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bf09c953-aadb-4339-b268-f1780984499b_2332x1166.png)
+![Image from The most important consumer subscription metrics to track](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bf09c953-aadb-4339-b268-f1780984499b_2332x1166.png)
 
 B2C subscription businesses come in many shapes and sizes, but you can roughly break them down into three categories: Content, Software, and Physical Goods.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd93beb0-ff08-4e3e-b7f4-81ed959c56af_2048x1024.png)
+![Image from The most important consumer subscription metrics to track](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd93beb0-ff08-4e3e-b7f4-81ed959c56af_2048x1024.png)
 
 What they all have in common is that a regular person (not a business) decides to pay a monthly fee for access to something — content, software, or something they receive in the mail. And when it works, it works very well:
 

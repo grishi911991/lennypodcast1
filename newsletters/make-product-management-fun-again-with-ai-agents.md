@@ -4,14 +4,14 @@ subtitle: "A guide to AI agents for product managers"
 date: "2025-04-29"
 type: "newsletter"
 tags: ["ai", "design", "leadership", "product-management", "newsletter", "go-to-market"]
-word_count: 5473
+word_count: 5713
 ---
 
 Tal Raviv’s [last guest post](https://www.lennysnewsletter.com/p/product-manager-is-an-unfair-role) on working “unfairly” as a PM is my fourth most popular of all time, and [his podcast episode](https://www.youtube.com/watch?v=wFhurV1l6Jk) is a huge fan favorite. Now he’s back with a guide to using AI agents to make PMing fun again, which I predict will be in the top 5 most popular posts of all time. [Editor’s note: this prediction proved to be true].
 
 *For more from Tal, check out his [63 free video tutorials](https://talraviv.co/) on using AI agents at work, and his other guest post on [building your AI thinking partner](https://www.lennysnewsletter.com/p/build-your-personal-ai-copilot). You can also book Tal for an [AI build sprint](https://talraviv.co/build-sprints) with your team.*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/70119d0a-d718-435b-9de9-86f47bc13309_2912x2130.jpeg)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/70119d0a-d718-435b-9de9-86f47bc13309_2912x2130.jpeg)
 
 What’s beautiful about product management is that everything is our job.
 
@@ -31,7 +31,7 @@ While AI agents aren’t magic genies, they can take a lot of repetitive, energy
 
 ## What is an AI agent?
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/312f3fd5-95f0-404c-83fd-c0d76f4f56de_556x500.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/312f3fd5-95f0-404c-83fd-c0d76f4f56de_556x500.png)
 
 The term “AI agent” is admittedly fuzzy. Instead of debating names, it’s more useful to identify behaviors. Think of the term “agent” as a spectrum, where AI systems become “agentic” the more of the following behaviors they exhibit:
 
@@ -44,7 +44,7 @@ The term “AI agent” is admittedly fuzzy. Instead of debating names, it’s m
 
 With new startups launching weekly, this framework helps me appreciate each product’s place in the landscape. Each row here is a product category, and each column is a useful behavior.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7a2f4d73-bb94-4d79-ada4-2d7ac3b6b7c8_2913x3100.jpeg)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/7a2f4d73-bb94-4d79-ada4-2d7ac3b6b7c8_2913x3100.jpeg)
 
 Notice how each row checks some, but not all, boxes. AI systems are still very early, and each category approaches the opportunity from a different starting point.
 
@@ -68,19 +68,19 @@ Let’s quickly launch an AI agent that preps you for a customer call, and let i
 
 *Note that Zapier Agents is a new, separate product from the classic “Zaps” you may be familiar with.*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7b0fcb3c-a21f-47e7-8b1c-929fe4675c48_1600x899.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/7b0fcb3c-a21f-47e7-8b1c-929fe4675c48_1600x899.png)
 
 2. Select “Create a custom agent,” give it a name, and click “Start from scratch.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/57a1aab8-ba53-40c7-ab75-f1f40b8ae395_1600x911.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/57a1aab8-ba53-40c7-ab75-f1f40b8ae395_1600x911.png)
 
 3. Click “Configure” at the top and “Create behavior.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/897706f4-16fc-4730-9588-d6100c5ac190_1600x892.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/897706f4-16fc-4730-9588-d6100c5ac190_1600x892.png)
 
 4. Set our automation to run every day at 8 a.m.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e1dc45e2-982f-48d6-a1fd-5bcb8244ad5f_1600x920.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/e1dc45e2-982f-48d6-a1fd-5bcb8244ad5f_1600x920.png)
 
 5. Paste the following prompt into the instructions field:
 
@@ -94,45 +94,45 @@ Let’s quickly launch an AI agent that preps you for a customer call, and let i
 
 `- Name and relevant information of each external participant (formatted on their own line)`
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cc9ffbdd-cfe4-4fba-9e27-5e6ce9c0ec23_1600x887.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/cc9ffbdd-cfe4-4fba-9e27-5e6ce9c0ec23_1600x887.png)
 
 6. Delete the placeholder text “[CALENDAR FIND MULTIPLE EVENTS]” and, with your cursor still in that spot, click “Insert tools.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/969961f5-1f89-40d9-8d55-b25940a95f69_1600x897.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/969961f5-1f89-40d9-8d55-b25940a95f69_1600x897.png)
 
 If you’re using Google Calendar, choose “Find Multiple Events.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/66b0f44a-a34e-4567-9fcb-160af1350828_1600x912.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/66b0f44a-a34e-4567-9fcb-160af1350828_1600x912.png)
 
 7. Link your calendar software, and select your personal calendar.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1c6085b1-6b30-42de-b4c8-efce5c9cea83_1600x1122.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/1c6085b1-6b30-42de-b4c8-efce5c9cea83_1600x1122.png)
 
 You should see the calendar block inline with your prompt:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9dc850b4-db7f-4aaa-a13f-b2aa9770d0af_1600x891.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/9dc850b4-db7f-4aaa-a13f-b2aa9770d0af_1600x891.png)
 
 8. Delete the placeholder text “[SEND DIRECT MESSAGE]” and, with your cursor still in that spot, use the “Insert tools” menu to connect your favorite messaging service.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6431bf3b-93e2-4b62-8e5b-45fc0fb3934c_1600x933.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/6431bf3b-93e2-4b62-8e5b-45fc0fb3934c_1600x933.png)
 
 I’m using Slack, and I’ll set it to be able to send me a direct message.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2264812f-56a1-4d87-ab65-696d13bdc9c8_1600x938.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/2264812f-56a1-4d87-ab65-696d13bdc9c8_1600x938.png)
 
 *Constraining the agent to only DM frees us for worry-free experimentation.*
 
 9. Woo! We’re ready to run. Click “Save instructions & test.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/faf854ce-0d25-4f08-8501-0628c8917a24_1600x891.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/faf854ce-0d25-4f08-8501-0628c8917a24_1600x891.png)
 
 You’ll get a message like this:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0a88ed9c-1cfc-458f-b6d9-6b36fbbb8f10_1600x738.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/0a88ed9c-1cfc-458f-b6d9-6b36fbbb8f10_1600x738.png)
 
 10. If you’re happy with this, go ahead and turn it on. (Don’t sweat this decision, since the only action it can take is privately DMing you.)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/42e5b32f-189d-422b-bef6-e3db8b88ff66_1600x898.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/42e5b32f-189d-422b-bef6-e3db8b88ff66_1600x898.png)
 
 Congratulations. You’ve set up your first PM AI agent, now running in the background while you sit back and read Lenny’s Newsletter.
 
@@ -146,7 +146,7 @@ Ask yourself: What ongoing work requires some judgment and writing abilities—b
 
 Below are examples of use cases where product managers have gotten a lot of value from AI agents. (If any of them jump out at you, feel free to copy.)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c347d339-d5da-45d9-916f-ca1d8149b286_2912x4362.jpeg)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/c347d339-d5da-45d9-916f-ca1d8149b286_2912x4362.jpeg)
 
 *Note: Try to phrase this goal in one or two sentences, exactly the way you would in a Slack message to a junior intern.*
 
@@ -211,7 +211,7 @@ Examples of keeping a low downside, with high benefit:
 
 Keeping a low downside is also a matter of physically restricting access with permissions (and even more granular). This is where agent platforms that have hard access constraints can really shine, because those physically limit the AI system’s behavior.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/027db2e8-326f-40d4-a2e1-cac596863314_1328x1284.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/027db2e8-326f-40d4-a2e1-cac596863314_1328x1284.png)
 
 ### 4. Am I giving enough context?
 
@@ -257,7 +257,7 @@ None of these feel as smooth as giving instructions to a person, so I’ve creat
 
 Paste the following into your favorite LLM tool that has web search abilities and, ideally, reasoning. I recommend **OpenAI’s o3 Deep Research** or **Perplexity Deep Research** for this prompt.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1063e6ab-9aa5-4d73-aea4-2b517d639a6f_1416x390.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/1063e6ab-9aa5-4d73-aea4-2b517d639a6f_1416x390.png)
 
 ### AI agent builder prompt
 
@@ -295,11 +295,11 @@ I used it to review NPS survey responses that arrived in a Slack channel and dec
 
 Here I’ve implemented it in Lindy AI:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b103d0f9-348c-4d84-b6ef-b2db6814c717_1600x1074.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/b103d0f9-348c-4d84-b6ef-b2db6814c717_1600x1074.png)
 
 Not every tool will have what you need, but there’s usually a creative workaround. In Cassidy, there wasn’t a Zendesk “create ticket,” so I had it post in a channel instead:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a61c538f-210a-481b-8b8c-a7f84af7a506_1600x894.png)![](https://substack-post-media.s3.amazonaws.com/public/images/3d376246-6f14-4183-a0d5-970067803d34_1160x230.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/a61c538f-210a-481b-8b8c-a7f84af7a506_1600x894.png)![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/3d376246-6f14-4183-a0d5-970067803d34_1160x230.png)
 
 ## Choose a platform
 
@@ -343,7 +343,7 @@ If things aren’t going well, be candid with your feedback. Process, people, an
 
 Some tools can accept the feedback and translate it directly to their own instructions:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/313b6eb8-ae53-4f85-af33-7a1eb1467077_1312x1276.png)
+![Image from Make product management fun again with AI agents](https://substack-post-media.s3.amazonaws.com/public/images/313b6eb8-ae53-4f85-af33-7a1eb1467077_1312x1276.png)
 
 For other tools, what you can do is go back to the original AI thread above, and clarify and update your original prompt instruction (using the ✏️ icon). Then re-run it with the clarification.
 

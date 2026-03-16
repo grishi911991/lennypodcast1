@@ -4,7 +4,7 @@ subtitle: "A peek at this week's 🔓 subscriber-only 🔓 post"
 date: "2020-08-25"
 type: "newsletter"
 tags: ["growth", "analytics", "design", "newsletter", "strategy", "leadership"]
-word_count: 1591
+word_count: 1619
 ---
 
 *Below is a peek at what paid subscribers received this week. If you’d like to read the full post, [consider upgrading](https://www.lennyrachitsky.com/subscribe). Many subscribers expense this newsletter to their team’s learning and development budget, and a growing number of fund are offering it as a value-add to their portfolio companies (just ask!). For everyone else, next week’s post will available to everyone (the free monthly post) and I’m super excited about it, so stay tuned for that!* ❤️
@@ -15,11 +15,11 @@ If you read [my previous post about what good retention looks like](https://www
 
 Below I’ll share an exhaustive set of strategies to increasing your product’s retention, including dozens of examples from companies big and small. Here’s a preview:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c41dd98d-2ab1-4e94-bff6-ee3d889228d3_2400x1350.png)
+![Image from How to increase your retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c41dd98d-2ab1-4e94-bff6-ee3d889228d3_2400x1350.png)
 
 Be warned though — significantly increasing retention is hard.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/92756a72-4a0a-4293-8aa6-dc29c2167ba9_1082x614.png)
+![Image from How to increase your retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/92756a72-4a0a-4293-8aa6-dc29c2167ba9_1082x614.png)
 
 Why is that? Well, because people are busy and don’t want to spend more money. As Marc Andreessen once said, “people’s time is already fully allocated.” This is why most startups fail – they simply don’t end up creating something enough people want badly enough. And if they do happen to find something people sort-of-want, it’s difficult to make them want it significantly more. Nevertheless, this doesn’t mean you shouldn’t try. As [Brian Balfour](https://brianbalfour.com/) pointed out, “if you have poor retention, nothing else matters.” As you’ll see in the examples below, it is certainly possible to increase retention, and when you can pull it off it’s often the biggest lever you have to grow your business. For early-stage companies, *it’s the single most important growth metric to get right.*
 
@@ -33,7 +33,7 @@ Instead, I suggest looking at what’s called **cohort retention**: **What per
 
 The best way to understand cohort retention is to make a chart like the one below (in this case weekly cohort retention). In this case, only 14% of users who joined the week of May 5th are still active ten weeks later. Not good.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3050de6e-5634-47e2-accc-9ccfe0c63cb8_1456x1018.png)
+![Image from How to increase your retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3050de6e-5634-47e2-accc-9ccfe0c63cb8_1456x1018.png)
 
 With his one chart, you can quickly tell three important things about your business:
 
@@ -97,7 +97,7 @@ In businesses with network effects, like marketplaces (e.g. Airbnb) and social n
 
 Sometimes it’s better to be lucky than good.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9cb8c486-e710-4de3-8ecf-31cfe921cf10_1028x1092.png)
+![Image from How to increase your retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9cb8c486-e710-4de3-8ecf-31cfe921cf10_1028x1092.png)
 
 #### **7. Pivot to solving a different problem**
 

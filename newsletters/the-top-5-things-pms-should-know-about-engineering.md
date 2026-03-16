@@ -4,7 +4,7 @@ subtitle: "Guest post by Justin Gage, writer of Technically and growth at Retool
 date: "2021-12-16"
 type: "newsletter"
 tags: ["engineering", "design", "leadership", "newsletter", "product-management", "analytics"]
-word_count: 2341
+word_count: 2385
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to the ✨ **bonus free edition**✨ of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, working with humans, and anything else that’s stressing you out about work. If you’re not a subscriber, here’s what you missed this month:*
@@ -32,7 +32,7 @@ If you don’t understand some of the ideas here, that’s fine! The more you wo
 
 **What to know:** What technologies your company’s app, site, and infrastructure use. For example, [Technically.dev](https://technically.dev/) is built with React and Next.js, deployed on Vercel, and written in HTML, CSS, and JavaScript.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d37cfdbc-e3d1-4cab-86c5-e76da0bc3557_3836x4000.png)
+![Image from The top 5 things PMs should know about engineering](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d37cfdbc-e3d1-4cab-86c5-e76da0bc3557_3836x4000.png)
 
 **Why it matters:** Choices of programming languages, frameworks, and infrastructure all come with important trade-offs that impact what might make a project something that could take a few hours, or a few weeks. If you’re using a NoSQL database, you can skip migrations when adding new features, but you might run into data quality issues. If parts of the stack are legacy, you may want to avoid projects that touch them. But perhaps more qualitatively, speaking the language of your engineers helps build trust and improves communication.
 
@@ -40,7 +40,7 @@ If you don’t understand some of the ideas here, that’s fine! The more you wo
 
 First, look at your company’s GitHub repositories. You should be able to see what kinds of programming languages are in there, as well as any files or notes specific to what frameworks the app relies on. Here’s a screenshot of [Supabase’s main repo](https://github.com/supabase/supabase), an open source Firebase competitor. Note how GitHub tells you what languages the code is in (on the bottom right):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a561381a-c242-4e06-b701-8776399361ee_1600x715.png)
+![Image from The top 5 things PMs should know about engineering](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a561381a-c242-4e06-b701-8776399361ee_1600x715.png)
 
 Beyond languages, the structure of your team’s project might indicate what frameworks they’re using. If you see some files prepended with .next, your team is probably using NextJS. If you see “import { useState } from ‘React’ ” in any files, your team is probably using React. Reading through code files isn’t too fun and is not the best use of your time, but peeping at a few can at least give you some grounding.
 
@@ -64,7 +64,7 @@ A good example is how your company distributes cloud builds vs. on-premise build
 
 **How to learn about it:** Ask your developers, but you can also do some legwork before then by looking at pull requests (PRs) that have been merged and what the GitHub checks (or whatever else your version control system is) run for builds. Here’s an example from Supabase; it looks like the team is using [Vercel](https://vercel.com/) to deploy the app, since the Vercel bot commented on the PR with links to deploy previews.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ca385698-5dea-43df-9e40-d9a103dc339f_1600x812.png)
+![Image from The top 5 things PMs should know about engineering](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ca385698-5dea-43df-9e40-d9a103dc339f_1600x812.png)
 
 This is good to know—after doing some digging on Vercel, you might navigate to its site and learn that its product makes deploys quick and easy, usually sub-5 minutes. That information may come in handy later on when you’re wondering if you can get that copy change in before the deadline, or if asking your engineer for a quick change is going to be too bothersome. To find open PRs on your team’s repositories in GitHub, just navigate to the repository, click on the “Pull Requests” tab, and click on any one.
 
@@ -78,7 +78,7 @@ If your app also has customers that deploy it on-premise, you’ll want to get i
 
 **How to learn about it:** As you get started, sit down with your favorite engineer on your team and ask them to walk you through how to contribute code. It’s going to look *something* like cloning your app’s repository locally, running it locally, making a fix and committing your changes, and then opening a PR in GitHub. You can even cheat and edit some code directly in GitHub, as long as it’s low-risk (like this markdown file):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2b3c1d8a-cbda-4bc0-94e9-5569e63799d6_1600x1089.png)
+![Image from The top 5 things PMs should know about engineering](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2b3c1d8a-cbda-4bc0-94e9-5569e63799d6_1600x1089.png)
 
 Learning how to code is obviously beyond the scope of this post. Personally, I got my start by studying some slides from a Python class in college (that I *wasn’t* taking), brushed up with [Codecademy](https://www.codecademy.com/), and then ended up building full-stack apps in my free time over the course of my career. If your goal is to be dangerous, focus on your team’s primary programming language and set a reasonable goal with a developer. Maybe it’s updating the copy on the website or something simple. The hardest part tends to not be the code itself but rather the process around the code, like handling version control and CI (continuous integration).
 

@@ -4,10 +4,10 @@ subtitle: "SEO expert Ethan Smith shares actionable tips for using internal link
 date: "2024-08-06"
 type: "newsletter"
 tags: ["design", "growth", "ai", "strategy", "engineering", "b2b"]
-word_count: 1408
+word_count: 1419
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ba6b7abd-356a-4b50-bfc6-ba4ad78ba369_1280x720.jpeg)
+![Image from Ethan Smith: The power of internal linking for SEO](https://substack-post-media.s3.amazonaws.com/public/images/ba6b7abd-356a-4b50-bfc6-ba4ad78ba369_1280x720.jpeg)
 
 What do MasterClass, Medium, and Upwork have in common?
 

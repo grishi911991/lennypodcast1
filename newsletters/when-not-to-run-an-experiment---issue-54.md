@@ -1,9 +1,10 @@
 ---
 title: "When NOT to run an experiment – Issue 54"
+subtitle: "> ## Q: Should I always run an experiment when I make a change to my product?"
 date: "2020-12-01"
 type: "newsletter"
 tags: ["analytics", "design", "growth", "leadership", "newsletter", "engineering"]
-word_count: 1637
+word_count: 1647
 ---
 
 > ## Q: Should I always run an experiment when I make a change to my product? If not, when should I not?
@@ -54,7 +55,7 @@ It turns out you’d need *over 60,000 unique users* (per variation!) before you
 
 You can run this math yourself using this excellent [sample size calculator from Optimizely](https://www.optimizely.com/sample-size-calculator/), or [this one from Evan Williams](https://www.evanmiller.org/ab-testing/sample-size.html).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/763227f6-e383-464e-b2a4-8ddad794414b_1678x1144.png)
+![Image from When NOT to run an experiment – Issue 54](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/763227f6-e383-464e-b2a4-8ddad794414b_1678x1144.png)
 
 Furthermore, if you are looking to see the impact on your brand, network effects, long-term retention, or anything else that takes months/years to notice, you also shouldn’t wait for an experiment to run its course before making a call. Consider just launching it and keeping a small holdout to measure the long-term impact.
 
@@ -105,7 +106,7 @@ See you next week!
 
 ## **🧠 Inspiration for the week ahead**
 
-1. **Read**: [How to think for yourself](http://www.paulgraham.com/think.html), by Paul Graham
+1. **Read**: [How to think for yourself](https://www.paulgraham.com/think.html), by Paul Graham
 2. **Watch**: [Super Practical Guide to Color Theory, Color Models and Perfect Color Palettes](https://www.youtube.com/watch?v=GyVMoejbGFg)
 
 [Watch on YouTube](https://www.youtube.com/watch?v=GyVMoejbGFg)
@@ -115,7 +116,7 @@ See you next week!
 ## **🔥 Job opportunities**
 
 1. **Product**: [Descript](https://jobs.lever.co/descript-2/08f9b563-c3e6-49a4-be07-82fafc1868af), [KUDO](https://angel.co/company/kudo-meeting/jobs/913705-product-manager), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Prenda](https://apply.workable.com/prenda/j/63270A44BB/)
-2. **Growth**: [BasisOne](https://www.basisone.com/careers/growth-strategy-lead), [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](http://levels.link/growth), [Prenda](https://apply.workable.com/prenda/j/AC98C5FDFB/)
+2. **Growth**: [BasisOne](https://www.basisone.com/careers/growth-strategy-lead), [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](https://levels.link/growth), [Prenda](https://apply.workable.com/prenda/j/AC98C5FDFB/)
 3. **Design**: [Ashby](https://jobs.ashbyhq.com/ashby/145ff46b-1441-4773-bcd3-c8c90baa598a), [Cascade](https://www.cascade.io/jobs/analytical-product-designer), [Office Hours](https://docs.google.com/document/d/1_aHEl08ahc6NjOhwmi9GQlNv8CvlOwf8hL-FyCrmAes/edit), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444), [Watershed](https://www.notion.so/Designer-Watershed-7cb7bf8bd750432399d36e83e4e32391)
 4. **Engineering manager**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003)
 5. **Frontend engineer**: [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Practice](https://www.notion.so/Front-end-Developer-929e1933b9b4432a851043adbb7bff04)

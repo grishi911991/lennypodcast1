@@ -4,7 +4,7 @@ subtitle: "The seven places we learn about new stuff"
 date: "2021-06-08"
 type: "newsletter"
 tags: ["growth", "design", "b2b", "newsletter", "leadership", "b2c"]
-word_count: 2170
+word_count: 2212
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to this month’s* ✨ ***free edition*** ✨ *of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*
@@ -29,7 +29,7 @@ Let’s get into it!
 
 ## How people learn about new products
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1c5ca2ff-3f0f-47e1-846c-1fbdbea7c64a_2048x1086.png)
+![Image from How people discover new products](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1c5ca2ff-3f0f-47e1-846c-1fbdbea7c64a_2048x1086.png)
 
 ### 1. Friends or colleagues tell you about it
 
@@ -37,7 +37,7 @@ The oldest growth channel in the book—friends or colleagues telling you about 
 
 [In a previous post](https://www.lennysnewsletter.com/p/increasing-virality) I covered this topic in depth, including a look which products grew primarily through this channel:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c1b44cff-f5ad-4c50-9fba-e9e72b3a5834_2048x1250.png)
+![Image from How people discover new products](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c1b44cff-f5ad-4c50-9fba-e9e72b3a5834_2048x1250.png)
 
 You should invest in this channel if:
 
@@ -80,7 +80,7 @@ As I covered in [a previous post](https://review.firstround.com/drive-growth-by-
 
 Many new products are discovered by people simply happening upon them while being out and about in the world—noticing a new cereal on the shelf, seeing a Tesla drive by, peeping a Peloton sitting in a friend’s home.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6c249c98-81cf-47f4-a281-20bcc88b909a_4032x3024.jpeg)![DoorDash testing workaround to offset delivery fee caps | Nation&#39;s  Restaurant News](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3cf08c54-4706-4599-8aca-862af72d1edf_1200x628.jpeg)![After 57 days of lockdown, retail stores reopen in Kentucky](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1c5b8ec3-3e89-4da1-af58-06e175091c39_660x372.jpeg)
+![Image from How people discover new products](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6c249c98-81cf-47f4-a281-20bcc88b909a_4032x3024.jpeg)![DoorDash testing workaround to offset delivery fee caps | Nation&#39;s  Restaurant News](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3cf08c54-4706-4599-8aca-862af72d1edf_1200x628.jpeg)![After 57 days of lockdown, retail stores reopen in Kentucky](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1c5b8ec3-3e89-4da1-af58-06e175091c39_660x372.jpeg)
 
 Most CPG products grow through this channel (i.e., shelf placement), as do retailers (i.e. foot traffic), and some consumer electronics (e.g., those white iPod headphone people used to wear). This is an effective growth channel for physical products that:
 
@@ -108,7 +108,7 @@ This channel is best suited to:
 
 When you think of in-home advertising, you probably think of TV ads, but there’s so much more: direct mail, ads on the packaging itself, flyers inside packaging, radio ads, podcast ads, newspaper and magazine ads. A few examples:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9d415728-296f-40b6-9c40-17ff41c9118b_4032x3024.jpeg)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/69ff3d33-40c1-4f4c-bbba-68b43eea9be7_4032x3024.jpeg)![GM Cues Up Chevy Silverado Ad Blitz | WardsAuto](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8e8a785f-ae01-49eb-be90-86f395de1397_1540x800.jpeg)![55 Best Direct Mail Marketing Examples | Blog | Who&#39;s Mailing What!](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c99b31df-fe82-40ff-b60e-b722f259b1d6_1564x838.jpeg)
+![Image from How people discover new products](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9d415728-296f-40b6-9c40-17ff41c9118b_4032x3024.jpeg)![Image from How people discover new products](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/69ff3d33-40c1-4f4c-bbba-68b43eea9be7_4032x3024.jpeg)![GM Cues Up Chevy Silverado Ad Blitz | WardsAuto](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8e8a785f-ae01-49eb-be90-86f395de1397_1540x800.jpeg)![55 Best Direct Mail Marketing Examples | Blog | Who&#39;s Mailing What!](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c99b31df-fe82-40ff-b60e-b722f259b1d6_1564x838.jpeg)
 
 Direct mail particularly has become a staple of DTC product growth strategies, and podcast and newsletter ads have been an increasingly popular way to get in front of new customers.
 
@@ -123,7 +123,7 @@ This channel is best suited to:
 
 Finally, there’s outbound sales—someone coming to you to tell you about their product. This can be over the phone, email, DM, LinkedIn message, or door-to-door.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/39de9629-0671-4c01-98ff-dec4a080991f_932x1204.png)
+![Image from How people discover new products](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/39de9629-0671-4c01-98ff-dec4a080991f_932x1204.png)
 
 Large enterprise companies grow primarily through this channel (e.g., Oracle, Workday, and ADP each have outbound sales teams reaching out to people daily), as well as all the telemarketing- and door-to-door-driven businesses like Cutco and a lot of insurance companies. If you’re a founder, I can’t recommend [this book on doing sales](https://www.foundingsales.com/) highly enough.
 

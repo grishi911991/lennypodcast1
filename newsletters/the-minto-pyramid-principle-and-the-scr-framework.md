@@ -4,7 +4,7 @@ subtitle: "Issue 71"
 date: "2021-03-30"
 type: "newsletter"
 tags: ["leadership", "design", "strategy", "growth", "career", "b2b"]
-word_count: 2262
+word_count: 2362
 ---
 
 > ## Q: My manager recommended I learn the “Pyramid Principle.” I tried to look into it, but I don’t really understand it, or how to apply it in my job. What am I missing?
@@ -25,11 +25,11 @@ The Minto Pyramid Principle came out of a frustration Barbara had while working 
 
 What Barbara realized is that unlike a movie, where you want to build tension and wait until the very end for the big reveal…
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2dae6ddd-373c-491c-b94d-2425e524fcb3_480x270.gif)
+![Image from The Minto Pyramid Principle and the SCR Framework](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2dae6ddd-373c-491c-b94d-2425e524fcb3_480x270.gif)
 
 …in a business context you should do exactly the opposite: give away the punchline.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4fb8ae8f-a62b-46b7-9d1b-e66ec1fbae1f_480x257.gif)
+![Image from The Minto Pyramid Principle and the SCR Framework](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4fb8ae8f-a62b-46b7-9d1b-e66ec1fbae1f_480x257.gif)
 
 Your colleagues aren’t looking to be entertained. They are busy. They want to get sh\*t done. The solution: Start with the answer.
 
@@ -41,11 +41,11 @@ This is what is known Minto Pyramid Principle:
 
 And guess what? This ends up looking like a pyramid:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/17d07007-8a40-492c-8af0-58ca9ed3baab_2048x1024.png)
+![Image from The Minto Pyramid Principle and the SCR Framework](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/17d07007-8a40-492c-8af0-58ca9ed3baab_2048x1024.png)
 
 Unlike what many of us are naturally drawn to — the upside-down-pyramid:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0414c409-7e7b-4a5d-a604-205757dce4a3_2048x1024.png)
+![Image from The Minto Pyramid Principle and the SCR Framework](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0414c409-7e7b-4a5d-a604-205757dce4a3_2048x1024.png)
 
 Why do we naturally present in this backwards, less impactful, way? That’s how we came to this conclusion ourselves: information —> conclusions —> recommendation. It’s not surprising that we assume others need to go through this very same journey to be convinced. But effective presenting and effective learning work differently. As Barbara says, **“you think from the bottom up, but you present from the top-down.”** Save your audience time and effort by just telling them what you’ve concluded.
 
@@ -93,15 +93,15 @@ As a manager, which email would you prefer to receive? Trick question. The secon
 
 Think about the traditional story arc. Every movie, every book, essentially every story you’ve ever heard follows this arc:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ef319e67-4cd3-4ce6-bc8e-f3ed90a5d565_1310x790.png)
+![Image from The Minto Pyramid Principle and the SCR Framework](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ef319e67-4cd3-4ce6-bc8e-f3ed90a5d565_1310x790.png)
 
 For example, The Avengers: Endgame
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/af84375e-6100-40c5-9d2b-fa003bb1a85f_1850x1050.png)
+![Image from The Minto Pyramid Principle and the SCR Framework](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/af84375e-6100-40c5-9d2b-fa003bb1a85f_1850x1050.png)
 
 If you simplify this further, there are three parts to every narrative: Situation, Complication, Resolution.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fb84e5e7-2041-4b3d-bae8-25d46b31b378_1322x822.png)
+![Image from The Minto Pyramid Principle and the SCR Framework](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fb84e5e7-2041-4b3d-bae8-25d46b31b378_1322x822.png)
 
 1. **Situation:** What is the state of affairs today. Facts, data, and unambiguous background.
 2. **Complication**: What has changed that requires action. What is the problem?
@@ -111,7 +111,7 @@ Thus, when crafting an argument, first share the Situation, then the share the C
 
 Below I’ll share a few templates that leverage this framework, but first, let’s bring these two frameworks together: Use the The Minto Pyramid to lay out your proposed **Resolution,** like so**:**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7636ea5f-f415-455f-b262-05d14c7cabca_1334x804.png)
+![Image from The Minto Pyramid Principle and the SCR Framework](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7636ea5f-f415-455f-b262-05d14c7cabca_1334x804.png)
 
 1. **Situation:** What is the state of affairs today?
 2. **Complication**: What has changed that requires action?
@@ -147,11 +147,11 @@ Coming back to our email example, here’s how our email could look leveraging t
 
 Similarly, when crafting your product strategy, [my favorite product 1-Pager template](https://docs.google.com/document/d/1541V32QgSwyCFWxtiMIThn-6n-2s7fVWztEWVa970uo/edit) follows the SCR format fairly directly (Situation = Description, Complication = Problem, and Resolution = What):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dbc2d72a-bd0c-49bc-8189-68eedd2a2aae_1090x834.png)
+![Image from The Minto Pyramid Principle and the SCR Framework](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/dbc2d72a-bd0c-49bc-8189-68eedd2a2aae_1090x834.png)
 
 As does [my favorite strategy template](https://docs.google.com/document/d/1JI73WrGplrhNE46aLyRD_B74gEynI77EPgXn1ic6WeQ/edit) (you can think of your Mission and Vision as your *Situation*, the *Complication* is implied in that you haven’t yet achieved your Vision, and your Strategy and Strategic Pillars are your *Resolution*):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e74b235f-dc14-489e-bfa5-d65a71ad359b_1382x1170.png)
+![Image from The Minto Pyramid Principle and the SCR Framework](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e74b235f-dc14-489e-bfa5-d65a71ad359b_1382x1170.png)
 
 Again, once you learn this, you’ll start seeing it everywhere.
 
@@ -179,7 +179,7 @@ Again, once you learn this, you’ll start seeing it everywhere.
 
 1. Check out these two excellent videos by Harrison Metal: [Thank you, Barbara Minto](https://vimeo.com/305393045) and [Executive Communication](https://www.heavybit.com/library/video/executive-communication/)
 2. Read [How to Tell a Business Story Using the McKinsey Situation-Complication-Resolution (SCR) Framework](https://speakingsherpa.com/how-to-tell-a-business-story-using-the-mckinsey-situation-complication-resolution-scr-framework/)
-3. Read [How to do consulting presentations](http://www.elc-columbia.org/uploads/3/9/7/2/39724566/how_to_do_consulting_presentations__elc_.pdf)
+3. Read [How to do consulting presentations](https://www.elc-columbia.org/uploads/3/9/7/2/39724566/how_to_do_consulting_presentations__elc_.pdf)
 4. Read [How to write emails with military precision](https://hbr.org/2016/11/how-to-write-email-with-military-precision)
 
 Have a productive and fulfilling week 🙏

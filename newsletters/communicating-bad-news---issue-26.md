@@ -1,20 +1,21 @@
 ---
 title: "Communicating bad news - Issue 26"
+subtitle: "Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office"
 date: "2020-05-19"
 type: "newsletter"
 tags: ["leadership", "newsletter", "analytics", "go-to-market", "design", "b2c"]
-word_count: 994
+word_count: 1001
 ---
 
 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a **🔒 subscriber-only weekly edition 🔒** of my newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice**.**
 
-***🚨 Paid-subscribers only**: I’m exploring launching a private online community, exclusively for paid subscribers. If you’d like to join when it launches, [get on the waitlist here](http://email.mg1.substack.com/c/eJwlkNFKxTAMhp9mvRxZ1231oheCihcKgoiXo1vTnWLXjjZV9vb2nAOBhD8hf76smnCL6VSEmVjJmGZnFDMKJr5OC3N5tglx184rdpTFu1WTi-E61YEUA7uoYbKwcMk1lzCNGqYBYBGjFNaC6HFgR8w062IchhVVDP6cD-0M8-pCdOSmf2z4Sw0b057bzWOt47t4-iwfX_vr83dwb1YypzhwgKF7AOAj79uuJdNt_pjSbyNg37o2lyWTXn_aNe4sKY8hnFmH2t2uBDe5Qsw17yU4OmcMevFoFKWCjO5fuJ1L54Eq4F_2SITpLlZoIWQ_SladTKw7w93kH3Osb0E). I’ll use this waitlist to gauge the level of interest. #mvp*
+***🚨 Paid-subscribers only**: I’m exploring launching a private online community, exclusively for paid subscribers. If you’d like to join when it launches, [get on the waitlist here](https://email.mg1.substack.com/c/eJwlkNFKxTAMhp9mvRxZ1231oheCihcKgoiXo1vTnWLXjjZV9vb2nAOBhD8hf76smnCL6VSEmVjJmGZnFDMKJr5OC3N5tglx184rdpTFu1WTi-E61YEUA7uoYbKwcMk1lzCNGqYBYBGjFNaC6HFgR8w062IchhVVDP6cD-0M8-pCdOSmf2z4Sw0b057bzWOt47t4-iwfX_vr83dwb1YypzhwgKF7AOAj79uuJdNt_pjSbyNg37o2lyWTXn_aNe4sKY8hnFmH2t2uBDe5Qsw17yU4OmcMevFoFKWCjO5fuJ1L54Eq4F_2SITpLlZoIWQ_SladTKw7w93kH3Osb0E). I’ll use this waitlist to gauge the level of interest. #mvp*
 
 **If you find this newsletter valuable, consider sharing it with friends, and subscribe if you haven’t already 👇**
 
 ## **Q: I joined a team as a PM, in the middle of a complete overhaul of the onboarding journey. Fast forward six months, we launched the new experience and received positive feedback, but it turns out that the old experience performs better metrics-wise. Now I need to communicate the bad news while making sure that leadership doesn’t lose confidence in me. Any advice on how to approach this?**
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3498eef1-7284-4770-8e4b-384ceaeeaefe_480x480.gif)](https://substackcdn.com/image/fetch/$s_!hexi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F3498eef1-7284-4770-8e4b-384ceaeeaefe_480x480.gif)
+[![Image from Communicating bad news - Issue 26](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3498eef1-7284-4770-8e4b-384ceaeeaefe_480x480.gif)](https://substackcdn.com/image/fetch/$s_!hexi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F3498eef1-7284-4770-8e4b-384ceaeeaefe_480x480.gif)
 
 Feels like you got a raw deal, doesn’t it? Having to take the heat for a project you didn’t initiate — how unfair. Well, that’s part of the gig. No one ever said being a PM was easy. Many of the projects your team works on aren’t going to work out. So it’s important to get good at sharing bad news.
 

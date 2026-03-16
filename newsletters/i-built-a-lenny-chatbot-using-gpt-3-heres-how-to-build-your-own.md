@@ -4,7 +4,7 @@ subtitle: "A step-by-step guide to building an AI chatbot"
 date: "2023-02-07"
 type: "newsletter"
 tags: ["ai", "design", "newsletter", "b2c", "startups", "growth"]
-word_count: 4392
+word_count: 4647
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I humbly tackle reader questions about building product, driving growth, and working with humans.*
@@ -29,7 +29,7 @@ Dan walks us through the basics of AI and GPT-3, how to set up an environment to
 
 *by Dan Shipper*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6bf83feb-d725-4904-a08d-409b093ea786_3024x4032.jpeg)
+![Image from I built a Lenny chatbot using GPT-3. Here’s how to build your own](https://substack-post-media.s3.amazonaws.com/public/images/6bf83feb-d725-4904-a08d-409b093ea786_3024x4032.jpeg)
 
 Lenny’s Newsletter is great, but it’s inherently one-sided. It talks *to* you, but you can’t talk back. Wouldn’t it be awesome if you could ask Lenny’s Newsletter a question?
 
@@ -37,7 +37,7 @@ Well, now that’s possible.
 
 Over the course of last week I built an AI-powered chatbot for Lenny that uses his entire newsletter archive to answer any question you have about product, growth, and startups. It’s built with GPT-3 and it took a couple hours to do, end to end. In this post, I’ll break down exactly how the Lenny Bot works so you can learn to build one yourself.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/03379035-15b1-4cd6-a5ed-6a768e1f2949_1640x1298.png)
+![Image from I built a Lenny chatbot using GPT-3. Here’s how to build your own](https://substack-post-media.s3.amazonaws.com/public/images/03379035-15b1-4cd6-a5ed-6a768e1f2949_1640x1298.png)
 
 You can also use it right now 👇
 
@@ -73,13 +73,13 @@ The set of words you provide is called a *prompt*, and the answer you get back f
 
 Below is a simple example in the [GPT-3 Playground](https://platform.openai.com/playground?model=text-davinci-003). The non-green text is what I typed in as a prompt, and the green text is what GPT-3 returned as the completion:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/56ba3ae9-273e-4efb-a682-7e2f1731324d_1600x710.png)
+![Image from I built a Lenny chatbot using GPT-3. Here’s how to build your own](https://substack-post-media.s3.amazonaws.com/public/images/56ba3ae9-273e-4efb-a682-7e2f1731324d_1600x710.png)
 
 You can see that GPT-3 performs well on a simple completion like this. But it performs well even when the prompts get more complicated.
 
 You can, for example, prompt it to define product-market fit:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a10d7186-361d-464a-a561-e7df762021a6_1600x885.png)
+![Image from I built a Lenny chatbot using GPT-3. Here’s how to build your own](https://substack-post-media.s3.amazonaws.com/public/images/a10d7186-361d-464a-a561-e7df762021a6_1600x885.png)
 
 That’s not bad! Since it can already answer product questions, this looks like it will be useful for our Lenny Chatbot out of the box.
 
@@ -97,17 +97,17 @@ Ideally we want it to get messages from the user and give responses back. And we
 
 That’s pretty simple to do with GPT-3 as well. We can ask it to behave in this way in our prompt:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7192d681-668c-4fc7-befa-e2d4da5497ea_1600x1009.png)
+![Image from I built a Lenny chatbot using GPT-3. Here’s how to build your own](https://substack-post-media.s3.amazonaws.com/public/images/7192d681-668c-4fc7-befa-e2d4da5497ea_1600x1009.png)
 
 As you can see, GPT-3 has read enough chatbot transcripts and product management posts to be able to start a conversation with us based on this kind of prompt.
 
 We can continue our conversation with it by writing more of the transcript:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cf483800-74be-4633-8f04-7287ee6dbbe2_1600x1376.png)
+![Image from I built a Lenny chatbot using GPT-3. Here’s how to build your own](https://substack-post-media.s3.amazonaws.com/public/images/cf483800-74be-4633-8f04-7287ee6dbbe2_1600x1376.png)
 
 Notice what we’re doing—every time we run the model, we feed it the entire transcript of what came before in the conversation, and that guides its responses:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b5f606b3-de7e-4ad0-9e62-721258c9d9d2_1456x1600.png)
+![Image from I built a Lenny chatbot using GPT-3. Here’s how to build your own](https://substack-post-media.s3.amazonaws.com/public/images/b5f606b3-de7e-4ad0-9e62-721258c9d9d2_1456x1600.png)
 
 Success! It’s chatting with us at a high level about product management questions, like how to build a roadmap.
 
@@ -117,17 +117,17 @@ If we go back through Lenny’s archive, we find in his post “[What is a good 
 
 Let’s ask GPT-3 and see whether it knows this:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ab3affee-84ae-4269-9bc8-1e4974ae9c08_1540x1600.png)
+![Image from I built a Lenny chatbot using GPT-3. Here’s how to build your own](https://substack-post-media.s3.amazonaws.com/public/images/ab3affee-84ae-4269-9bc8-1e4974ae9c08_1540x1600.png)
 
 Not bad! It’s in the right ballpark, but its estimate for a good activation rate is a little lower than Lenny’s data says is the average. Ideally, since it’s a Lenny chatbot, we want it to return the benchmark he provides in his article.
 
 Once we start really probing the bot, this kind of problem only gets bigger. For example, if we ask it who Substack’s first publisher was—a topic Lenny covered in “[How to kickstart and scale a consumer business, Step 4](https://www.lennysnewsletter.com/p/consumer-business-find-first-users)”—it will say it was Andrew Sullivan:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b5605455-8b6c-4d73-a92f-98f3470eec0a_1568x1600.png)
+![Image from I built a Lenny chatbot using GPT-3. Here’s how to build your own](https://substack-post-media.s3.amazonaws.com/public/images/b5605455-8b6c-4d73-a92f-98f3470eec0a_1568x1600.png)
 
 This answer sounds confident, but it is incorrect. (The correct answer is [Bill Bishop](https://sinocism.com/).) This isn’t an isolated incident. For example, if I ask, “Is it best for consumer startup ideas to come from founders who are trying to solve their own problems?” it replies:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7d71a34e-430a-4738-9fd1-793b86f1070b_1600x1387.png)
+![Image from I built a Lenny chatbot using GPT-3. Here’s how to build your own](https://substack-post-media.s3.amazonaws.com/public/images/7d71a34e-430a-4738-9fd1-793b86f1070b_1600x1387.png)
 
 This is confident—and also wrong. As Lenny covered in “[How to kickstart and scale a consumer business](https://www.lennysnewsletter.com/p/kickstarting-and-scaling-a-consumer),” less than a third of consumer startup ideas came from founders solving their own problems. So it’s not “absolutely” a best practice.
 
@@ -154,7 +154,7 @@ Let’s go back to an example GPT-3 failed on earlier and see if we can correct 
 
 As I mentioned above, in “How to kickstart a consumer business,” Lenny notes that less than a third of the founders got their idea from trying to solve their own problem:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/28de9446-2042-4bcc-9424-5e2e43ed9655_1428x914.png)![](https://substack-post-media.s3.amazonaws.com/public/images/4a68d4d0-c3cc-4afb-a291-0b243ff79a0f_1563x661.jpeg)
+![Image from I built a Lenny chatbot using GPT-3. Here’s how to build your own](https://substack-post-media.s3.amazonaws.com/public/images/28de9446-2042-4bcc-9424-5e2e43ed9655_1428x914.png)![Image from I built a Lenny chatbot using GPT-3. Here’s how to build your own](https://substack-post-media.s3.amazonaws.com/public/images/4a68d4d0-c3cc-4afb-a291-0b243ff79a0f_1563x661.jpeg)
 
 Last time, when we asked GPT-3 if it was best for consumer business founders to try to solve their own problem, it responded, “Absolutely!” Which, given what’s in Lenny’s article, is wrong.
 
@@ -162,7 +162,7 @@ Let’s ask GPT-3 this question again—but let’s give it a little help. We’
 
 To make this fair, we won’t give it just the text containing the answer. We’ll give it a bunch of the surrounding text in the article as well to see how it does. Let’s see if it works:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1f193353-11e5-4092-84ad-cbfdf0c22e59_1552x1121.jpeg)
+![Image from I built a Lenny chatbot using GPT-3. Here’s how to build your own](https://substack-post-media.s3.amazonaws.com/public/images/1f193353-11e5-4092-84ad-cbfdf0c22e59_1552x1121.jpeg)
 
 Success! Now it tells us that less than a third of founders were trying to solve their own problem. This is great—all we have to do is write all of Lenny’s posts on a little notecard and feed it into the model along with any question we have, and it will answer based on what he’s written.
 
@@ -205,7 +205,7 @@ To construct the index, we first collect Lenny’s entire newsletter archive int
 
 The code looks like this:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/62015e67-94b6-48a7-b623-693cd3b0ca2b_1600x777.png)
+![Image from I built a Lenny chatbot using GPT-3. Here’s how to build your own](https://substack-post-media.s3.amazonaws.com/public/images/62015e67-94b6-48a7-b623-693cd3b0ca2b_1600x777.png)
 
 When we run this function, we’ll have created a file called index.json that contains chunks of Lenny’s articles converted into a format that makes them easily searchable. These are called [embeddings](https://platform.openai.com/docs/guides/embeddings)—a condensed mathematical representation of each chunk of text.
 
@@ -215,7 +215,7 @@ Embeddings are handy for us, because when a user asks a question, they’ll make
 
 With that in mind, let’s run the code and see what happens.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3e0446ef-b109-42c8-a839-243033d51008_1582x988.png)
+![Image from I built a Lenny chatbot using GPT-3. Here’s how to build your own](https://substack-post-media.s3.amazonaws.com/public/images/3e0446ef-b109-42c8-a839-243033d51008_1582x988.png)
 
 Success! The Lenny’s archive is fully indexed, and we can query it to find relevant chunks of documents and use those chunks to answer our questions. (Be careful if you do this with big documents, as embeddings cost $0.0004 for every 1,000 tokens.)
 
@@ -229,7 +229,7 @@ To query the index we created in the last section, all we have to do is paste a 
 
 Here’s what the code looks like:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/06b241d2-10e4-4b20-ae97-f72ec02a3883_1250x256.png)
+![Image from I built a Lenny chatbot using GPT-3. Here’s how to build your own](https://substack-post-media.s3.amazonaws.com/public/images/06b241d2-10e4-4b20-ae97-f72ec02a3883_1250x256.png)
 
 And if I ask it, “What is good retention for a consumer social product?” it says:
 
@@ -292,7 +292,7 @@ If you’re really into this and want to go deeper, I write a column over at Eve
 ### 📚 Further study
 
 1. [But what is a neural network?](https://www.youtube.com/watch?v=aircAruvnKk&list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi)
-2. [Neural networks and deep learning](http://neuralnetworksanddeeplearning.com/)
+2. [Neural networks and deep learning](https://neuralnetworksanddeeplearning.com/)
 3. [Transformers, explained](https://www.youtube.com/watch?v=SZorAJ4I-sA&t=143s)
 4. [Let’s build GPT: from scratch, in code, spelled out](https://www.youtube.com/watch?v=kCc8FmEb1nY&t=4511s)
 5. [The end of organizing](https://every.to/chain-of-thought/the-end-of-organizing)
@@ -307,7 +307,7 @@ If you’re really into this and want to go deeper, I write a column over at Eve
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people who are passively open to new opportunities. I hand-review every application and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e77cdc85-4a67-491a-9ae6-ee0fee2add2b_1498x1234.png)
+![Image from I built a Lenny chatbot using GPT-3. Here’s how to build your own](https://substack-post-media.s3.amazonaws.com/public/images/e77cdc85-4a67-491a-9ae6-ee0fee2add2b_1498x1234.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

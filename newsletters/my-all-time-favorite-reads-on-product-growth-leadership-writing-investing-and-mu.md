@@ -4,7 +4,7 @@ subtitle: "200+ links to the most actionable, highest signal-to-noise content"
 date: "2021-10-05"
 type: "newsletter"
 tags: ["startups", "strategy", "b2b", "growth", "design", "newsletter"]
-word_count: 3706
+word_count: 3718
 ---
 
 > ## Q: I’m taking some time off and looking to study up on all things product and company building. Any recommendations?
@@ -31,13 +31,13 @@ Finally, some advice for not getting overwhelmed by this amount of content:
 2. Save this email and come back to it when you’re looking for inspiration in a subject
 3. Archive this email immediately and get back to work
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b9654246-b8b0-432c-bdd9-12776264fa26_2048x1024.png)
+![Image from My all-time favorite reads on product, growth, leadership, writing, investing](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b9654246-b8b0-432c-bdd9-12776264fa26_2048x1024.png)
 
 ## 🚀 Growth
 
 #### General
 
-1. [Startup = growth](http://www.paulgraham.com/growth.html) by Paul Graham
+1. [Startup = growth](https://www.paulgraham.com/growth.html) by Paul Graham
 2. [Growth wins](https://www.reforge.com/blog/growth-wins) by Casey Winters, Brian Balfour, and Kevin Kwok
 3. [Growth](https://www.youtube.com/watch?v=n_yHZ_vKjno) by Alex Schultz
 4. [Growing a startup](https://www.julian.com/guide/growth/intro) by Julian Shapiro
@@ -54,7 +54,7 @@ Finally, some advice for not getting overwhelmed by this amount of content:
 #### B2B sales
 
 1. [Founding sales](https://www.foundingsales.com/) by Pete Kazanjy
-2. [Fear of sales](http://blog.eladgil.com/2019/10/fear-of-sales.html) by Elad Gil
+2. [Fear of sales](https://blog.eladgil.com/2019/10/fear-of-sales.html) by Elad Gil
 3. [The “$20M to $500m” question: Adding top down sales](https://a16z.com/2020/12/03/adding-top-down-sales-bottom-up-enterprise-startup/) by a16z
 4. [B2B SaaS marketing guide](https://www.kracov.co/writing/b2b-saas-marketing-guide) by Alex Kracov
 5. [How I’ve approached founder-led sales](https://www.kracov.co/writing/founder-sales) by Alex Kracov
@@ -113,7 +113,7 @@ Finally, some advice for not getting overwhelmed by this amount of content:
 #### General
 
 1. [Startup advice](https://blog.samaltman.com/startup-advice) by Sam Altman
-2. [The hardest lessons for startups to learn](http://www.paulgraham.com/startuplessons.html) by Paul Graham
+2. [The hardest lessons for startups to learn](https://www.paulgraham.com/startuplessons.html) by Paul Graham
 3. [Building product](https://www.youtube.com/watch?v=C27RVio2rOs) by Michael Seibel
 4. [The cadence: How to operate a SaaS startu](https://medium.com/craft-ventures/the-cadence-how-to-operate-a-saas-startup-436aa8099e8)p by David Sacks
 5. [Choosing your north star metric](https://future.a16z.com/north-star-metrics/) (by me)
@@ -166,7 +166,7 @@ Finally, some advice for not getting overwhelmed by this amount of content:
 
 ## ✍️ Writing
 
-1. [How to write usefully](http://www.paulgraham.com/useful.html) by Paul Graham
+1. [How to write usefully](https://www.paulgraham.com/useful.html) by Paul Graham
 2. [On Writing Well](https://www.amazon.com/dp/B0090RVGW0/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1) by William Zinsser
 3. [The day you became a better writer](https://dilbertblog.typepad.com/the_dilbert_blog/2007/06/the_day_you_bec.html) by Scott Adams
 4. [Why you should write](https://perell.com/essay/why-you-should-write/) by David Perell
@@ -177,7 +177,7 @@ Finally, some advice for not getting overwhelmed by this amount of content:
 ## 💸 Angel investing
 
 1. [How to angel invest](https://nav.al/angel-1) by Naval
-2. [How to be an angel investor](http://www.paulgraham.com/angelinvesting.html) by Paul Graham
+2. [How to be an angel investor](https://www.paulgraham.com/angelinvesting.html) by Paul Graham
 3. [Investing in public: Non-obvious lessons from 100+ angel investments](https://sacerdoti.medium.com/investing-in-public-non-obvious-lessons-from-100-angel-investments-a5951985593e) by Tod Sacerdoti
 4. [Spearhead blog](https://spearhead.co/blog) by Naval and Nivi
 5. [Angel](https://www.amazon.com/Angel-Invest-Technology-Startups-Timeless-Investor/dp/0062560700) by Jason Calacanis
@@ -313,7 +313,7 @@ Finally, some advice for not getting overwhelmed by this amount of content:
 5. [Shishir’s tips for executive onboarding](https://coda.io/@shishir/executive-onboarding) by Shishir Mehrotra
 6. [Exec 101: First 30 days](https://sriramk.com/exec-101-first-thirty-days) by Sriram Krishnan
 7. [A career cold start algorithm](https://boz.com/articles/career-cold-start) by Boz
-8. [Say no](http://growth.eladgil.com/book/the-role-of-the-ceo/role-of-the-ceo-managing-yourself/#say-no) by Elad Gil
+8. [Say no](https://growth.eladgil.com/book/the-role-of-the-ceo/role-of-the-ceo-managing-yourself/#say-no) by Elad Gil
 
 ## 🏗 Frameworks
 

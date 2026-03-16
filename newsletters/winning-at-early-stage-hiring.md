@@ -4,7 +4,7 @@ subtitle: "Hiring advice from founders who are crushing it"
 date: "2021-07-06"
 type: "newsletter"
 tags: ["leadership", "startups", "career", "design", "product-management", "strategy"]
-word_count: 2307
+word_count: 2313
 ---
 
 > ## Q: I’m the founder of a small startup and I’m having a really hard time hiring. What have you seen work best for startups within your network?
@@ -13,7 +13,7 @@ I’ve angel-invested in almost a hundred companies over the past five years, an
 
 To answer your question, I reached out to a half-dozen of these early-stage founders and asked them what contributes *most* to their hiring success. Five consistent themes emerged:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/78d74b98-dac2-4f66-b822-2170a48a8bee_2048x1024.png)
+![Image from Winning at early-stage hiring](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/78d74b98-dac2-4f66-b822-2170a48a8bee_2048x1024.png)
 
 Let’s dig in.
 
@@ -57,7 +57,7 @@ These hires can’t just *good*—they need to be *great.* Hires who are world-c
 
 Whenever I see an inflection in a startup’s ability to hire, it almost always comes after a founder realizes that they need to spend a lot more time on hiring. And then they do.
 
-> “**Be prepared to commit ~100 hours for each hire you make.** Interview a lot of people. Ask your network for introductions. Reach out to people on LinkedIn. Get creative on how you source candidates. Write excellent [job descriptions](http://levels.link/eng). There are no shortcuts.” —Sam Corcos, [Levels](https://www.levelshealth.com/)
+> “**Be prepared to commit ~100 hours for each hire you make.** Interview a lot of people. Ask your network for introductions. Reach out to people on LinkedIn. Get creative on how you source candidates. Write excellent [job descriptions](https://levels.link/eng). There are no shortcuts.” —Sam Corcos, [Levels](https://www.levelshealth.com/)
 
 > “**Sell at every stage of the process**, including the cold outreach email and the first phone call, where it’s critical to get them excited. We also treat every other interview as an opportunity to get them excited about the team, product, and vision.” —Julianna Lamb, [Stytch](https://stytch.com/)
 

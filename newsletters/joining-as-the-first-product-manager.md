@@ -4,7 +4,7 @@ subtitle: "And surviving it to tell the tale"
 date: "2020-05-05"
 type: "newsletter"
 tags: ["product-management", "leadership", "design", "startups", "career", "strategy"]
-word_count: 2332
+word_count: 2340
 ---
 
 ***If you find this newsletter valuable, consider [sharing it with friends](https://www.lennyrachitsky.com/)***
@@ -13,7 +13,7 @@ word_count: 2332
 
 > ## **Q: I'll soon be starting a new role at a startup (Series A, 40 people) as their first product hire. [I've read your past advice](https://www.lennyrachitsky.com/p/q-and-a-must-reads-on-growth-what)** on what to focus on as new PM**, however do you have any specific advice for someone** joining as the *first* product hire?
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c6649583-e090-4910-b4c6-f99c4c04c89c_534x300.gif)
+![Image from Joining as the first product manager](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c6649583-e090-4910-b4c6-f99c4c04c89c_534x300.gif)
 
 First of all, congrats on the new role! This sounds like an amazing opportunity, particularly at a time like this.
 

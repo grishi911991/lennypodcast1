@@ -4,7 +4,7 @@ subtitle: "Steps, methods, tools, and use cases for locating predictable user ac
 date: "2023-05-02"
 type: "newsletter"
 tags: ["growth", "analytics", "newsletter", "design", "ai", "product-management"]
-word_count: 3521
+word_count: 3711
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
@@ -25,7 +25,7 @@ To help us out, making her [return appearance](https://www.lennysnewsletter.com/
 
 *You can find Olga on [LinkedIn](https://www.linkedin.com/in/olgaberezovsky/) and [Twitter](https://twitter.com/OlgaBerezovsky), and [subscribe to her newsletter](https://dataanalysis.substack.com/) for all kinds of great, actionable advice on data analysis and product analytics. Also, don’t miss Olga’s other guest post, on [measuring cohort retention](https://www.lennysnewsletter.com/p/measuring-cohort-retention).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f96f8914-8651-4375-9d0c-f67756b4329a_8000x4000.png)
+![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/f96f8914-8651-4375-9d0c-f67756b4329a_8000x4000.png)
 
 Linear regression and correlation analysis are two of the most common (and crucial) methods for getting insights from data. Both are used as a foundation for predictions and forecasting, but they are hard to understand, often confused with each other, and difficult to do without prior training.
 
@@ -35,7 +35,7 @@ In this post, I will cover the fundamentals of both linear regression and correl
 
 Correlation analysis illustrates **the degree of a relationship** between two variables, i.e. how closely they are correlated. The result is always between -1.0 and 1.0, where 1.0 denotes the highest positive correlation, -1.0 stands for the highest negative correlation (explained below), and 0 means no correlation:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2c4dd36d-ef1e-45af-8499-b94875043d75_1600x431.png)
+![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/2c4dd36d-ef1e-45af-8499-b94875043d75_1600x431.png)
 
 Correlation does not imply causation, but it’s the simplest and fastest way to locate which features or metrics correlate the most with high or low user engagement.
 
@@ -79,7 +79,7 @@ Per the last point, linear regression is also often used for predicting averages
 
 ### The difference between linear regression and correlation analysis
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/62413fa0-3d80-411c-af93-ebd0f096a26a_1042x644.png)
+![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/62413fa0-3d80-411c-af93-ebd0f096a26a_1042x644.png)
 
 Correlation analysis confirms **the relationship** and **connection** between two variables.
 
@@ -96,7 +96,7 @@ To demonstrate both of these analyses, I’ll share some of the work my team did
 
 MyFitnessPal is the leading nutrition and food-tracking app, offering the tools to log meals quickly and easily. Using the app, users can track meals, learn about their habits, and reach their weight goals.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c3827257-40ba-4493-afab-8b1ecaa464e3_1486x932.png)
+![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/c3827257-40ba-4493-afab-8b1ecaa464e3_1486x932.png)
 
 For my analysis, I will be using “food logging events” to measure and analyze user engagement ([see my previous guest post](https://www.lennysnewsletter.com/i/70174617/step-define-active) for advice on how to pick your “active” user metric). For your product, your active user metric could be app opens, session starts, screen views, requesting rides, booking a room, etc.
 
@@ -123,11 +123,11 @@ In Amplitude, you can click into the *Analysis* section and pick the [Compass](h
 2. Pick the metric you want to see an impact on—retention, trial, churn, activation, etc.
 3. Adjust the time range for the user activity—e.g. 7 days after signup, for example:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/78e896f2-95f7-48ee-9b9b-54afade0ed89_1600x262.png)
+![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/78e896f2-95f7-48ee-9b9b-54afade0ed89_1600x262.png)
 
 Compass returns the correlation score based on your input data (using a sample of data for reference):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2baa5a31-974f-4d36-9ca0-143669f4e8d0_794x436.png)
+![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/2baa5a31-974f-4d36-9ca0-143669f4e8d0_794x436.png)
 
 We received a 0.564 correlation score, which proves there is a relationship between food logging and user retention in this dataset. Amplitude says it’s “highly predictive,” meaning there is a high likelihood of food logging predicting high retention. That said, it **doesn’t mean that new users registering tomorrow and logging more foods will have better retention**. There is still work to do to prove that. This just indicates that based on our historical data:
 
@@ -138,7 +138,7 @@ There is no proof yet that every new user who will log in twice as often will sh
 
 My next step here was to run the same analysis for other user activities and see if there is as strong a relationship for other MyFitnessPal features: water intake logging, plan activation, intermittent fasting, logging an exercise, etc. As you can see below, many other features don’t show as strong a correlation with retention:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2b0d4576-4b64-44f1-acc7-6b5e44b58755_1600x983.png)
+![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/2b0d4576-4b64-44f1-acc7-6b5e44b58755_1600x983.png)
 
 As a bonus, the Compass report in Amplitude also shows the impact of the *frequency* of activity on retention. For example, it helped us determine if logging food once in 7 days (versus, say, five times) is sufficient to detect improvement (it is).
 
@@ -146,7 +146,7 @@ As a bonus, the Compass report in Amplitude also shows the impact of the *freque
 
 In Mixpanel, you can use the [Signal](https://help.mixpanel.com/hc/en-us/articles/115004567503-Signal-Report) feature to confirm the relationship and connection between user activity and any of your metrics. To access this feature, click on Mixpanel Apps in the top navigation bar:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/fa43cedf-6c5c-4c86-9004-1834eb8014f6_586x752.png)
+![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/fa43cedf-6c5c-4c86-9004-1834eb8014f6_586x752.png)
 
 Signal analyzes the correlation between an action and an outcome, to help you understand what user behavior drives conversion, retention, or growth.
 
@@ -159,21 +159,21 @@ To create a Signal report in Mixpanel, follow these steps:
 5. Add additional filters to the selected user activity (such as specific time, device type, or geo)
 6. Click “Correlate”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8e337589-70ec-4914-a080-8c27c63ba1a2_1600x448.png)
+![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/8e337589-70ec-4914-a080-8c27c63ba1a2_1600x448.png)
 
 Signal returns the correlation score based on your inputs:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1e69ca2a-9ffc-4948-98d7-663ce47dd701_1600x148.png)
+![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/1e69ca2a-9ffc-4948-98d7-663ce47dd701_1600x148.png)
 
 In our example, we received a 0.78 correlation score, which proves logging food is strongly correlated with second-week retention in this dataset. If you click on “Details,” you can view the heatmap that helps you locate the ideal frequency of food logs to get the highest retention (not actual data; using an example for reference):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3b519473-fc93-4ef5-a103-028630c7b1e5_1600x989.png)
+![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/3b519473-fc93-4ef5-a103-028630c7b1e5_1600x989.png)
 
 Mixpanel suggests that this action needs to be completed at least 2 times within 3 days of registration to have an impact on user retention (see the green box above).
 
 We can run the same analysis for other user activities in our app to confirm if there is a strong relationship for other features, using the “Top features” breakdown:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a7a8aedf-95b6-482c-85ad-6f299c0a30ae_840x960.png)![](https://substack-post-media.s3.amazonaws.com/public/images/c7c739bc-4c61-48f3-9732-c5729c79bb62_1600x527.png)
+![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/a7a8aedf-95b6-482c-85ad-6f299c0a30ae_840x960.png)![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/c7c739bc-4c61-48f3-9732-c5729c79bb62_1600x527.png)
 
 Mixpanel returns a list of top activities in the app along with their correlation score to user retention. It makes it very easy to locate strong product features.
 
@@ -183,13 +183,13 @@ This can be done in Excel, Google Sheets, or in a number of free online tools.
 
 For Excel, you will need to install an additional package, the [Analysis ToolPak](https://support.microsoft.com/en-us/office/load-the-analysis-toolpak-in-excel-6a63e598-cd6d-42e3-9317-6b40ba1a66b4). Once it’s downloaded, from the Data menu select Data Analysis, then select Regression. For running either a correlation or linear regression in Excel, you need to create two columns with your input data, like so (again, using made-up data):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c2e8f0f1-fc74-4244-8d72-cf3f60ce40b1_988x970.png)
+![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/c2e8f0f1-fc74-4244-8d72-cf3f60ce40b1_988x970.png)
 
 For Google Sheets, you can leverage functions and a scatterplot chart:
 
 1. Correlation =CORREL(X range, Y range):
 
-> ![](https://substack-post-media.s3.amazonaws.com/public/images/1dfeb900-e932-49d9-847b-90cf739235a2_1176x458.png)
+> ![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/1dfeb900-e932-49d9-847b-90cf739235a2_1176x458.png)
 
 2. Linear regression, instead use *=LINEST(Y range, X range, true, true)*, where *true* stands for if you want to see additional statistics or calculate intercept.
 
@@ -199,7 +199,7 @@ Alternatively, you can upload the same input data into online calculators such a
 
 Note: Addressing outliers for linear regression is important. Depending on their value and position, outliers can affect the regression and change its trend line. In some cases, you should keep them, because they make your regression more precise (the image below on the left). In other cases, outliers deviate from the whole result and must be eliminated (the image on the right):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ee4bea31-3c86-4d10-bff1-73e0d26c68ec_1600x697.png)
+![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/ee4bea31-3c86-4d10-bff1-73e0d26c68ec_1600x697.png)
 
 *[Learn more about outliers in linear regression](https://www.statisticshowto.com/probability-and-statistics/regression-analysis/find-a-linear-regression-equation/#definition)*
 
@@ -207,13 +207,13 @@ To understand which outliers should be removed, you have to see the whole distri
 
 That’s why running linear regression on your own in Excel can be tricky. It’s safer to leverage online tools and statistical applications that can build the regression for you. If you need help with exploring outliers, different types of regressions, or distributions, I recommend using a product called [Wizard](https://www.wizardmac.com/). It helps you build a scatterplot in seconds, find outliers, find correlation scores, and more:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d754829c-8750-4337-9674-b91adfd950a8_1126x1050.png)
+![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/d754829c-8750-4337-9674-b91adfd950a8_1126x1050.png)
 
 ### **To recap, here are the steps to run correlation and linear regression:**
 
 **Hypothesis:** An increase in food logs will improve active user day-30 retention.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/94a29cc5-cd83-491e-9f6c-6b9a332596bd_1278x974.png)
+![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/94a29cc5-cd83-491e-9f6c-6b9a332596bd_1278x974.png)
 
 ## To conclude
 
@@ -244,7 +244,7 @@ That’s why running linear regression on your own in Excel can be tricky. It’
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f8eb7d1d-965c-4b8a-813d-b233fc74197b_1526x1240.png)
+![Image from How to do linear regression and correlation analysis](https://substack-post-media.s3.amazonaws.com/public/images/f8eb7d1d-965c-4b8a-813d-b233fc74197b_1526x1240.png)
 
 If you’re looking for a new gig, join the collective to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

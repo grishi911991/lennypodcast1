@@ -4,7 +4,7 @@ subtitle: "A special edition of Lenny's Newsletter"
 date: "2021-02-16"
 type: "newsletter"
 tags: ["startups", "b2c", "design", "strategy", "leadership", "newsletter"]
-word_count: 3028
+word_count: 3058
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a* **✨ special edition ✨** *of my weekly newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Enjoy this week’s special edition, and next week we’ll be back to our regularly scheduled programming.*
@@ -23,7 +23,7 @@ Over the past year, I’ve been fortunate to get to work with Li on a number of 
 
 [Atelier](https://www.atelierventures.co/) is focused on companies that support a “human-centered vision of the future of work,” says Li, including platforms that broaden access to new forms of work, lower the barriers to entrepreneurship, and democratize the means of production and distribution. Typical check sizes will range from $100,000 to $300,000. Although the fund is just being announced, Li has already made several investments, including in Substack, Stir, Geneva, Streamloots, Descript, and Dumpling.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8fb2cb1b-e4e0-4382-9007-9c0cacecffbc_1600x900.png)
+![Image from Li Jin launches Atelier Ventures, her debut fund to invest in the passion](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8fb2cb1b-e4e0-4382-9007-9c0cacecffbc_1600x900.png)
 
 With Atelier, Li joins a rarified group of female fund managers who have set up their own firms, and an even smaller cohort of fund managers who have launched new funds entirely during COVID, all over Zoom.
 
@@ -31,7 +31,7 @@ Oversubscribed beyond her initial target of $10 million, her LPs include Andrew 
 
 It’s clear what Atelier’s differentiation is, even in a crowded venture capital landscape. Li is now widely considered to be the godmother of the passion economy, with incisive writing and thinking that sway the strategies of all sorts of businesses, from startups to public companies. She has been [credited](https://twitter.com/web/status/1353077556849868806) with the current fervor around the creator economy and reviving interest in consumer social. With a solo GP fund, she is also now living her own thesis that power is shifting from institutions to individuals.
 
-Beyond just talking and writing about the passion economy, she is also an active participant in it, with creative side projects including a [podcast](https://pod.link/1527481453); newsletters ([free](http://li.substack.com) and [paid](https://every.to/means-of-creation)); [founder community](https://www.atelierventures.co/passion-economy-pals); [Side Hustle Stack](http://sidehustlestack.co), a resource for finding flexible work; and an upcoming cohort-based [course](http://creatoreconomycourse.com) about the creator economy. These projects and the fund are mutually reinforcing, aiding her companies to sharpen their strategies, leverage new distribution channels, and get in front of creators and users.
+Beyond just talking and writing about the passion economy, she is also an active participant in it, with creative side projects including a [podcast](https://pod.link/1527481453); newsletters ([free](https://li.substack.com) and [paid](https://every.to/means-of-creation)); [founder community](https://www.atelierventures.co/passion-economy-pals); [Side Hustle Stack](https://sidehustlestack.co), a resource for finding flexible work; and an upcoming cohort-based [course](https://creatoreconomycourse.com) about the creator economy. These projects and the fund are mutually reinforcing, aiding her companies to sharpen their strategies, leverage new distribution channels, and get in front of creators and users.
 
 I sat down (virtually) with Li to learn about her plans for the fund, her latest thinking around the passion economy, and what it’s like to raise a fund completely over Zoom. I hope you enjoy this conversation as much as I did.
 
@@ -41,7 +41,7 @@ I sat down (virtually) with Li to learn about her plans for the fund, her latest
 
 “Atelier” is French for an artist’s studio or workshop. I was deliberate in choosing a name that reflected my background as an artist ([li-jin.co/art](https://li-jin.co/art)) and that also felt more feminine and distinct from most VC names. An atelier is where artists create, and I wanted to honor the creative process that founders go through when taking something that had previously only existed in their imaginations and translating it to reality.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0185cd5a-3798-4cfb-9878-32626288cc2b_739x554.jpeg)
+![Image from Li Jin launches Atelier Ventures, her debut fund to invest in the passion](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0185cd5a-3798-4cfb-9878-32626288cc2b_739x554.jpeg)
 
 ### **Why start a fund? Aren’t there enough seed funds out there?**
 
@@ -107,7 +107,7 @@ But at the same time, it’s so gratifying to see every facet of the venture bus
 
 I encourage folks to first start with side hustles before graduating to a full hustle, to both discover whether the work is something they enjoy, and to build their confidence in their skills. Passion economy life is akin to being an entrepreneur: it’s more uncomfortable in many ways vs. a traditional job that has a stable paycheck and a built-in support system. It’s certainly not for everyone, but for the right person, at the right time in their lives, it can be an incredible option.
 
-Also, check out [Side Hustle Stack](http://sidehustlestack.co/), a website that I built with Lila Shroff and Brandon Handoko to help folks find flexible, platform-based work. Flexible work is way more than just gig work now, and there are so many platforms that are helping people to monetize different skills or interests they have.
+Also, check out [Side Hustle Stack](https://sidehustlestack.co/), a website that I built with Lila Shroff and Brandon Handoko to help folks find flexible, platform-based work. Flexible work is way more than just gig work now, and there are so many platforms that are helping people to monetize different skills or interests they have.
 
 ### **What should we expect to see unfold in the next few years in the passion economy? Give us your vision of the future.**
 
@@ -117,7 +117,7 @@ I think about this constantly! A few predictions:
 2. **Education changes dramatically to equip creators rather than training employees for traditional jobs.** There’s a dearth of creator-focused education today, and many creators tell me they’re figuring things out as they go through trial-and-error. Various programs are moving to fill this gap, like YouTube Creator Academy and independent, creator-led courses. I’d love to see more startups playing in this space and bridging the education gap through mentorship and content.
 3. **Some form of [Universal Creative Income](https://li.substack.com/p/building-the-middle-class-of-the) (UCI) will become prevalent across social platforms** as the arms race to attract creators heats up. Platforms will compete with each other on the basis of their total “comp package” for creators, which will include a financial component.
 4. **More financing options emerge to help creators invest in their businesses**, and for investors/supporters to share in the upside of creators’ success. I’m also really inspired by new crypto business models like what [Mirror](https://mirror.xyz/) (a decentralized blogging platform) enables, which align the interests of creators, audiences, and platforms.
-5. **There will be new models that provide an option between being an employee and being a solo creator**. We’re already seeing this with [Forbes](https://www.axios.com/forbes-paid-newsletter-subscriptions-ab423ae1-0b90-4863-acad-40a373adce80.html) and [Every](http://every.to), where writers get support, community, and downside protection from the company, but also retain more ownership and upside. I think this model will spread to other creator verticals and increase the total population who can participate in the passion economy.
+5. **There will be new models that provide an option between being an employee and being a solo creator**. We’re already seeing this with [Forbes](https://www.axios.com/forbes-paid-newsletter-subscriptions-ab423ae1-0b90-4863-acad-40a373adce80.html) and [Every](https://every.to), where writers get support, community, and downside protection from the company, but also retain more ownership and upside. I think this model will spread to other creator verticals and increase the total population who can participate in the passion economy.
 
 I could go on forever because I really believe the passion economy is going to transform so much of life and society. Founders should reach out to me if they want to discuss any of these ideas in more detail!
 

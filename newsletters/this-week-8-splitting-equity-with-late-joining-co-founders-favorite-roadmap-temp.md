@@ -4,7 +4,7 @@ subtitle: "With special guest contributor Hunter Walk!"
 date: "2019-11-12"
 type: "newsletter"
 tags: ["leadership", "design", "startups", "engineering", "newsletter", "product-management"]
-word_count: 2033
+word_count: 2081
 ---
 
 Hello and welcome to my humble newsletter, where I attempt to answer your questions and offer candid advice about building product, driving growth, working with other humans, and anything else that’s stressing you out at the office 🤝
@@ -15,7 +15,7 @@ If you’re returning from last week, thank you! If you’re new, nice to have y
 
 On to this week’s questions…
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0aa9a6c7-0ddc-48ad-89b0-5f46b2ad122f_220x164.gif)](https://substackcdn.com/image/fetch/$s_!cgQI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F0aa9a6c7-0ddc-48ad-89b0-5f46b2ad122f_220x164.gif)
+[![Image from This Week #8: Splitting equity with late-joining co-founders, favorite roadmap](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0aa9a6c7-0ddc-48ad-89b0-5f46b2ad122f_220x164.gif)](https://substackcdn.com/image/fetch/$s_!cgQI!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F0aa9a6c7-0ddc-48ad-89b0-5f46b2ad122f_220x164.gif)
 
 ### Q: I have bootstrapped my startup to our recently launched MVP by using paid contractors, and I’m now looking to bring in key team members (at least a CTO) as co-founders. Given that I have not raised any funds yet, one of the potential CTO candidates has agreed to join me on an equity basis. What do you recommend I offer the CTO candidate to demonstrate that I really want to work with him as a co-founder, but at the same time not make a decision that will deter potential investors (e.g. issuing him preferred instead of vested common stock for his work/contributions)?
 
@@ -43,15 +43,15 @@ Below is a peek, but make sure to [check out the full template](https://docs.goo
 
 **Option 1: Organized by lever (my preference)**
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6aae58cd-80dd-4cce-8ddf-484427814d99_2078x828.png)](https://substackcdn.com/image/fetch/$s_!JjOv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F6aae58cd-80dd-4cce-8ddf-484427814d99_2078x828.png)
+[![Image from This Week #8: Splitting equity with late-joining co-founders, favorite roadmap](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6aae58cd-80dd-4cce-8ddf-484427814d99_2078x828.png)](https://substackcdn.com/image/fetch/$s_!JjOv!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F6aae58cd-80dd-4cce-8ddf-484427814d99_2078x828.png)
 
 **Option 2: Organized by product**
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6f5d4e42-2554-4c4b-8fd7-8ef9c50838b8_1184x636.png)](https://substackcdn.com/image/fetch/$s_!nHg-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F6f5d4e42-2554-4c4b-8fd7-8ef9c50838b8_1184x636.png)
+[![Image from This Week #8: Splitting equity with late-joining co-founders, favorite roadmap](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6f5d4e42-2554-4c4b-8fd7-8ef9c50838b8_1184x636.png)](https://substackcdn.com/image/fetch/$s_!nHg-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F6f5d4e42-2554-4c4b-8fd7-8ef9c50838b8_1184x636.png)
 
 **Bonus: A timeline per team member**
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/459a71c9-6cea-4624-9d5d-a6b8fa7e019a_2080x878.png)](https://substackcdn.com/image/fetch/$s_!ae9I!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F459a71c9-6cea-4624-9d5d-a6b8fa7e019a_2080x878.png)
+[![Image from This Week #8: Splitting equity with late-joining co-founders, favorite roadmap](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/459a71c9-6cea-4624-9d5d-a6b8fa7e019a_2080x878.png)](https://substackcdn.com/image/fetch/$s_!ae9I!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F459a71c9-6cea-4624-9d5d-a6b8fa7e019a_2080x878.png)
 
 If you have something better, I’d love to see it! Reply to this email and share the wealth 🧐
 
@@ -91,7 +91,7 @@ That’s it for this week!
 
 ### Inspirations for the week ahead
 
-1. **Read**: [Beyond Coffee — A Sustainable Guide to Nootropics, Adaptogens, and Mushrooms](http://geni.us/beyondcoffee). Written by [James Beshara](https://www.linkedin.com/in/jjbeshara/) (of Tilt, and [Below the Line podcast](https://podcasts.apple.com/us/podcast/below-the-line-with-james-beshara/id1457400066) fame), and just released today. It’s the most informative, well-research, and digestible (pun intended) read on these substances you’ll ever find. 🧠
+1. **Read**: [Beyond Coffee — A Sustainable Guide to Nootropics, Adaptogens, and Mushrooms](https://geni.us/beyondcoffee). Written by [James Beshara](https://www.linkedin.com/in/jjbeshara/) (of Tilt, and [Below the Line podcast](https://podcasts.apple.com/us/podcast/below-the-line-with-james-beshara/id1457400066) fame), and just released today. It’s the most informative, well-research, and digestible (pun intended) read on these substances you’ll ever find. 🧠
 2. **Watch**: [Advice on Organizing and Running Growth Teams from Dan Hockenmaier and Gustaf Alströmer](https://blog.ycombinator.com/advice-on-organizing-and-running-growth-teams-from-dan-hockenmaier-and-gustaf-alstromer/). This video is from earlier this year but I just discovered it, and was super impressed with how much damn wisdom it has packed into it. 📈
 3. **Subscribe**: [Nonzero Newsletter by Robert Wright](https://nonzero.substack.com/). Wright wrote some of my favorite books, like [Why Buddhism is True](https://www.amazon.com/dp/B01MPZNG63/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1) and [Nonzero](https://www.amazon.com/Nonzero-Logic-Destiny-Robert-Wright-ebook/dp/B000Q9IRBY/ref=sr_1_1?crid=3BP7RRVM2HMQQ&keywords=nonzero&qid=1573490997&s=digital-text&sprefix=nonzero%2Cdigital-text%2C197&sr=1-1), so I was rather excited to find that he has his own Substack now. And it’s awesome. 🤓
 

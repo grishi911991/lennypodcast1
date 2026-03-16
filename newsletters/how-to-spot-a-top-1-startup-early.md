@@ -4,7 +4,7 @@ subtitle: "Three key lessons from people who picked multiple iconic companies be
 date: "2025-12-09"
 type: "newsletter"
 tags: ["design", "startups", "leadership", "strategy", "career", "newsletter"]
-word_count: 2677
+word_count: 2707
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[AI/PM courses](https://maven.com/lenny) | [Public speaking course](https://ultraspeaking.com/lennyslist?via=lenny)***
@@ -17,7 +17,7 @@ After reading the early draft of this post, my approach to investing and giving 
 
 *P.S. You can listen to this post in convenient podcast form: [Spotify](https://open.spotify.com/show/0IIunA06qMtrcQLfypTooj) / [Apple](https://podcasts.apple.com/us/podcast/lennys-reads/id1810314693) / [YouTube](https://www.youtube.com/@lennysreads).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1f1cf63c-0c3e-4ee0-942c-7f9392a3095d_1456x970.png)![](https://substack-post-media.s3.amazonaws.com/public/images/b3237a8e-9fc8-4fc2-a20c-eae06d44b6e7_1178x338.png)
+![Image from How to spot a top 1% startup early](https://substack-post-media.s3.amazonaws.com/public/images/1f1cf63c-0c3e-4ee0-942c-7f9392a3095d_1456x970.png)![Image from How to spot a top 1% startup early](https://substack-post-media.s3.amazonaws.com/public/images/b3237a8e-9fc8-4fc2-a20c-eae06d44b6e7_1178x338.png)
 
 There are endless posts and podcasts about how investors pick startups. But Lenny and I were curious about a quiet class of employees who seem just as good as—if not better than—the most famous VCs at spotting generational companies before they blow up.
 
@@ -25,7 +25,7 @@ How do these rare folks keep joining world-changing companies before most of the
 
 To find out, we interviewed five people whose resumes include some of Silicon Valley’s most remarkable companies: **Palantir**, **OpenAI**, **Facebook**, **Stripe**, **Linear**, **Figma**, **Notion**, **Slack**, **Box**, **Spotify**, and **Dropbox**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2a5af163-9243-4a03-b132-feb10d3c7901_1638x1676.png)
+![Image from How to spot a top 1% startup early](https://substack-post-media.s3.amazonaws.com/public/images/2a5af163-9243-4a03-b132-feb10d3c7901_1638x1676.png)
 
 Each joined at least two of these companies early—an extraordinary feat, especially since they committed as full-time employees, not diversified investors. Their “hit rate” is phenomenal.
 

@@ -4,7 +4,7 @@ subtitle: "Growth lessons from over a dozen of today's fastest-growing labor mar
 date: "2021-07-13"
 type: "newsletter"
 tags: ["strategy", "design", "career", "growth", "b2c", "newsletter"]
-word_count: 2699
+word_count: 2731
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to this month’s*✨ ***free edition*** ✨ *of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*
@@ -23,13 +23,13 @@ I’ve spent a lot of time [thinking about marketplaces](https://www.lennysnewsl
 
 For example, [The Mom Project](https://themomproject.com/) connects mothers who are returning to the workforce with flexible job opportunities. [Roo](https://roo.vet/) connects on-demand veterinarians with understaffed veterinary hospitals. [Instawork](https://www.instawork.com/) connects small businesses with vetted hourly workers. Many of these marketplaces are all exploding right now as people reenter the workforce post-pandemic.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d77405b5-de05-44d0-8faa-3d25d33fefe3_2048x1024.png)
+![Image from Kickstarting supply in a labor marketplace](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d77405b5-de05-44d0-8faa-3d25d33fefe3_2048x1024.png)
 
 Labor marketplaces are generally heavily supply-constrained—meaning their growth is bottlenecked by their lack of supply—so it’s crucial that founders of labor marketplaces nail their supply growth strategy.
 
 To answer your question, I researched about a dozen of today’s most successful and fastest-growing labor marketplaces and found there are essentially four primary ways to drive your supply in the early days:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fe964627-5ac4-49c4-a8e6-e576f33292fb_2400x1704.png)
+![Image from Kickstarting supply in a labor marketplace](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fe964627-5ac4-49c4-a8e6-e576f33292fb_2400x1704.png)
 
 Below are first-hand stories and tactics from the founders and early team members behind these amazing companies (plus a bunch of great one-off ideas that anyone may find helpful). Enjoy!
 
@@ -41,14 +41,14 @@ Below are first-hand stories and tactics from the founders and early team member
 
 No question, the single most popular channel for early supply growth in a labor marketplace, particularly for companies that focus on one type of role (e.g. nurses), is posting a generic role to an existing job board like Indeed, ZipRecruiter, or Craigslist. For example:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/98a203a8-c188-458f-b151-f0fa4ba5668c_530x175.png)
-> “**Our customers tell us they use job boards when looking for work**, so we go where our customers go: job boards (like [Indeed](http://Indeed.com)). In the early days, we got a major portion of supply this way.” —Wei Deng, [Clipboard Health](https://clipboardhealth.com/)
+![Image from Kickstarting supply in a labor marketplace](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/98a203a8-c188-458f-b151-f0fa4ba5668c_530x175.png)
+> “**Our customers tell us they use job boards when looking for work**, so we go where our customers go: job boards (like [Indeed](https://Indeed.com)). In the early days, we got a major portion of supply this way.” —Wei Deng, [Clipboard Health](https://clipboardhealth.com/)
 
-> “**We used [Indeed.com](http://Indeed.com) and [simplyhired.com](http://simplyhired.com)** to get started on supply growth.” —Sander Daniels, [Thumbtack](https://www.thumbtack.com/)
+> “**We used [Indeed.com](https://Indeed.com) and [simplyhired.com](https://simplyhired.com)** to get started on supply growth.” —Sander Daniels, [Thumbtack](https://www.thumbtack.com/)
 
-> “**Job boards like [Indeed](http://Indeed.com), [ZipRecruiter](https://www.ziprecruiter.com/)**, and others provided approximately 50% of our supply early on.” —Peter Faist, [Staffy](https://staffy.com/)
+> “**Job boards like [Indeed](https://Indeed.com), [ZipRecruiter](https://www.ziprecruiter.com/)**, and others provided approximately 50% of our supply early on.” —Peter Faist, [Staffy](https://staffy.com/)
 
-> “**We used job boards** like [Craigslist](https://craigslist.org) to find supply. Honestly, we tried [Indeed](http://Indeed.com) and other sites, but Craigslist was by far the best for us.” —Dave Lu, [Pared](https://www.pared.com/)
+> “**We used job boards** like [Craigslist](https://craigslist.org) to find supply. Honestly, we tried [Indeed](https://Indeed.com) and other sites, but Craigslist was by far the best for us.” —Dave Lu, [Pared](https://www.pared.com/)
 
 > “**In the early days, we were able to leverage job boards** to recruit candidates at scale. But as we became more of a known player in the space, these relationships became more restricted/complicated. As you can imagine, many job boards don’t want a competitor openly advertising on their platform.” —Ryan Mapes, [Hired](https://hired.com/)
 
@@ -60,7 +60,7 @@ Whether it was cold outreach to strangers or reconnecting with former colleagues
 
 > “**We acquired most of our early Pros through direct outreach, often in person**. For example, we would visit San Francisco restaurants in the morning and in the late evening, waiting outside the back door to recruit cooks, dishwashers, and servers who were taking the trash out or on a break. We would walk them through our onboarding flow (speaking Spanish if needed!) and help them sign up immediately.” —Sumir Meghani, [Instawork](https://www.instawork.com/)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1f82a69f-5ac1-483a-86d2-8c032ffbe490_1907x1430.png)
+![Image from Kickstarting supply in a labor marketplace](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1f82a69f-5ac1-483a-86d2-8c032ffbe490_1907x1430.png)
 > “**We started with the nurses in our network (family and friends, and friends of friends)** and asked each of them to refer 5 more nurses, and asked those for 5 more etc. That got us to the first 100-200. We did it that way so we could stay in touch with the first few, hear about their experience on the platform, and have really fast feedback loops.” —Iman Abuzeid, [Incredible Health](https://www.incrediblehealth.com/)
 
 > “A successful growth channel for us in the early days was me **personally reaching out to moms via social channels** with a personalized invite.” —Allison Robinson, [The Mom Project](https://themomproject.com/)

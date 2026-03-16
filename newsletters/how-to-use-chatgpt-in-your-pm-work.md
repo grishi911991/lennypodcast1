@@ -4,7 +4,7 @@ subtitle: "Real-life examples (and actual prompts) of how PMs are already using 
 date: "2023-04-11"
 type: "newsletter"
 tags: ["ai", "newsletter", "product-management", "design", "engineering", "career"]
-word_count: 987
+word_count: 1017
 ---
 
 > ## Are PMs actually using ChatGPT/GPT-4 for getting real work done, and if so, how?
@@ -23,7 +23,7 @@ For example:
 
 Here’s what it suggested when I did this:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e641adac-5adc-459d-9a81-aeda03113db2_1470x548.png)![](https://substack-post-media.s3.amazonaws.com/public/images/6e8c5cd3-baa9-4456-b12e-40fbf902e581_1318x1210.png)
+![Image from How to use ChatGPT in your PM work](https://substack-post-media.s3.amazonaws.com/public/images/e641adac-5adc-459d-9a81-aeda03113db2_1470x548.png)![Image from How to use ChatGPT in your PM work](https://substack-post-media.s3.amazonaws.com/public/images/6e8c5cd3-baa9-4456-b12e-40fbf902e581_1318x1210.png)
 
 The future is coming fast.
 
@@ -125,7 +125,7 @@ Also, to expand your brain further:
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people who are passively open to new opportunities. I hand-review every application, and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f8eb7d1d-965c-4b8a-813d-b233fc74197b_1526x1240.png)
+![Image from How to use ChatGPT in your PM work](https://substack-post-media.s3.amazonaws.com/public/images/f8eb7d1d-965c-4b8a-813d-b233fc74197b_1526x1240.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

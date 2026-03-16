@@ -4,7 +4,7 @@ subtitle: "Going freemium, adding a trial, business model disruption, and more"
 date: "2022-03-08"
 type: "newsletter"
 tags: ["pricing", "design", "leadership", "b2b", "growth", "strategy"]
-word_count: 1944
+word_count: 1959
 ---
 
 > ## Q: When does it make sense to make my product free? And how do I decide between offering a free trial or having a freemium product?
@@ -19,7 +19,7 @@ Making a product free isn’t a revenue, pricing, or monetization strategy—it�
 
 There are two primary strategies for using free to drive growth:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd5781de-adaf-41a1-9e90-1dac4cfceb2b_5932x2128.png)
+![Image from Freemium vs. trial](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd5781de-adaf-41a1-9e90-1dac4cfceb2b_5932x2128.png)
 
 **1. Business model disruption: Giving away the core product while making money in some other way**
 
@@ -52,7 +52,7 @@ For the purpose of this post, I’m going to stick to typical free strategies fo
 
 I looked at the pricing models of about 50 SaaS products, and the takeaways are fascinating.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8e319f3b-19d5-495d-8806-1f7567c24da7_4468x2116.png)
+![Image from Freemium vs. trial](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8e319f3b-19d5-495d-8806-1f7567c24da7_4468x2116.png)
 
 1. **You don’t have to choose—you can do both.** Nearly 90% of freemium products (e.g. Slack, Canva, Airtable) also offer a 7- to 30-day trial of their paid product, and about 50% of all the SaaS companies I looked at do both. If you have a freemium product, you almost certainly should experiment with offering a free trial of your pro plan.
 2. **Go with freemium, and without a trial, if your premium product can be fully understood without experiencing it.** I’ve come across only three freemium products—Figma, Miro, and Amplitude—that don’t also offer a trial. I suspect this is because their pro versions can easily be understood without being experienced (e.g. enabling increased collaboration, better administration, or support for more data). If you can get your customers to upgrade without trialing the product, you may as well!
@@ -79,7 +79,7 @@ This is a deep and nuanced topic, and I’m far from a pricing expert, so I’ll
 
 For further inspiration, [here are pricing tiers of 50+ SaaS products](https://airtable.com/shrCT6ToQg0xnCvZA/tblkxppVHddRti4l4), collected by a16z:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/793152a0-eaa8-4de5-9171-77827926dddc_2684x1430.png)
+![Image from Freemium vs. trial](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/793152a0-eaa8-4de5-9171-77827926dddc_2684x1430.png)
 
 Finally, a bit of advice from [Patrick Campbell](https://twitter.com/Patticus), CEO of ProfitWell, from his previous guest post on [SaaS pricing strategy](https://www.lennysnewsletter.com/p/saas-pricing-strategy):
 

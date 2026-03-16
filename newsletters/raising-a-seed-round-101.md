@@ -4,7 +4,7 @@ subtitle: "The whys, whats, and hows of seed funding, with advice from the found
 date: "2024-09-17"
 type: "newsletter"
 tags: ["startups", "design", "newsletter", "strategy", "b2b", "b2c"]
-word_count: 5391
+word_count: 5412
 ---
 
 > ## **Q: I’m a founder and I’m planning to raise a seed round. What do I need to understand to raise a great round?**
@@ -32,7 +32,7 @@ To make this guide even more practical, they’ve integrated anecdotes and advic
 
 *Jack is the founder of [Alt Capital](https://www.altcap.com/), a brand-new early-stage venture that raised its first $150 million fund in February. Before starting Alt, he was the founder and CEO of [Lattice](https://lattice.com/), where he currently serves as chairman. For more from Jack, [follow him on X](https://x.com/jaltma).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/42e59033-f889-41bb-a667-96a83caac2b8_4000x2000.png)
+![Image from Raising a seed round 101](https://substack-post-media.s3.amazonaws.com/public/images/42e59033-f889-41bb-a667-96a83caac2b8_4000x2000.png)
 
 We’ve watched this process play out from both the VC and founder sides. Collectively, we’ve seen over 1,000 seed fundraises—including tactics that work and tactics that are harmful.
 
@@ -90,7 +90,7 @@ If you want to raise $2M to 3M, it’s also better to say you are raising $2M th
 
 Here is a table outlining common dilution scenarios from a seed round.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6b0e961d-092c-47d7-bbc1-bd225a2d7775_1716x688.png)
+![Image from Raising a seed round 101](https://substack-post-media.s3.amazonaws.com/public/images/6b0e961d-092c-47d7-bbc1-bd225a2d7775_1716x688.png)
 
 It’s worth remembering that when you take the venture path, outcomes tend to be sufficiently binary so that if you are the founder of a successful startup, you will end up with life-changing money regardless of the dilution you took.
 
@@ -108,7 +108,7 @@ Most rounds are put together with at least one big check (seed fund or multi-sta
 
 There is no universal “right” way to put together a seed round. You can do it with a single seed fund, a constellation of angels, with a multi-stage VC, and everything in between. Below are some examples:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/751d82eb-d7e5-44ba-8276-f7321a14bf22_1720x476.png)
+![Image from Raising a seed round 101](https://substack-post-media.s3.amazonaws.com/public/images/751d82eb-d7e5-44ba-8276-f7321a14bf22_1720x476.png)
 
 Rising above the numbers, Dylan Field of Figma advises, “Treat this as the start of a very long-term relationship, not a one-off transaction or optimization puzzle. Find people you love spending time with and want to learn from over time.”
 

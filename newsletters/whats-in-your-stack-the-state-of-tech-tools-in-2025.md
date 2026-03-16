@@ -4,7 +4,7 @@ subtitle: "Insights from 6,500 tech professionals on their favorite and least fa
 date: "2025-01-21"
 type: "newsletter"
 tags: ["design", "ai", "leadership", "newsletter", "strategy", "engineering"]
-word_count: 4677
+word_count: 4950
 ---
 
 *👋 Welcome to this month’s ✨ **free edition** ✨ of Lenny’s Newsletter. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. If you’re not a subscriber, here’s what you missed this month:*
@@ -23,7 +23,7 @@ To help me design and run this survey, I pulled in my former colleague [Noam Seg
 
 Let’s get into it.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/331167af-934d-40f4-8f05-c7b4d408bad1_1456x1215.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/331167af-934d-40f4-8f05-c7b4d408bad1_1456x1215.jpeg)
 
 ## The evolution of tech tools: A five-year journey
 
@@ -47,7 +47,7 @@ Based on prior research, the breakdown of company size among Lenny’s community
 
 If we define sub-1,000-employee companies as “not enterprise,” about 70% of Lenny’s community work in startups or midsize companies. You could say this is the early-adopter crowd.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/16475c40-1929-4cd2-9871-315ece0b7c8c_1588x1450.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/16475c40-1929-4cd2-9871-315ece0b7c8c_1588x1450.jpeg)
 
 ## The big 10 headlines 🗞️
 
@@ -64,7 +64,7 @@ Before we get into the details, here are 10 key themes that emerged:
 9. **Notion and Slack are the CRM and customer support surprises.** Turns out that even with powerful incumbents, tool flexibility counts for a lot.
 10. **Three meta-takeaways:** bundling, craft, and mix-and-match. More on this below.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/633ec6d6-395f-4261-8d62-53183f1350a5_1457x1516.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/633ec6d6-395f-4261-8d62-53183f1350a5_1457x1516.jpeg)
 
 Now, let’s break down what’s happening in each space.
 
@@ -84,7 +84,7 @@ Role-specific AI tools are also gaining serious traction:
 - 21% of engineers have adopted Cursor
 - Though they weren’t included in the response options, tools like ChatPRD and Grammarly are becoming popular and were mentioned by 5% to 10% of people who chose to add their AI assistant tools under “other”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/abf52b0d-cd64-4190-92ae-4cc27720eca1_1588x820.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/abf52b0d-cd64-4190-92ae-4cc27720eca1_1588x820.jpeg)
 
 ## Cursor and other AI-native IDEs are rapidly emerging
 
@@ -96,7 +96,7 @@ Almost two-thirds of participants use GitHub; however, the most popular “other
 
 VS Code has established a strong position among engineers, with a 48% adoption rate. Its success reflects its technical capabilities and Microsoft’s successful platform evolution into a highly extensible, community-driven tool.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bc53a82c-08e3-45cb-92f6-ef77f0e61f23_1588x1450.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/bc53a82c-08e3-45cb-92f6-ef77f0e61f23_1588x1450.jpeg)
 
 ## As the third-most-used tool overall, Slack continues to crush it
 
@@ -105,7 +105,7 @@ The numbers tell the story:
 - In Lenny’s [previous survey](https://x.com/lennysan/status/1507040234000760836), Slack emerged as #1 overall. This trend continued here, with an enormous 72% of respondents using Slack as their primary communication hub (just behind Gmail).
 - Microsoft Teams technically holds about 33% market share (according to [financial statements](https://www.notta.ai/en/blog/microsoft-teams-statistics)), but I believe this is due to their enterprise bundling strategy and their actual usage isn’t what people think. And as you’ll see below in the section on switching tools, users aren’t happy about using Teams. Also 👇🏻
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/caea52eb-a05b-49e8-beba-8d0c5f82f32a_1320x534.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/caea52eb-a05b-49e8-beba-8d0c5f82f32a_1320x534.jpeg)
 
 🤿 Deeper dive: Why is Slack winning? Two hypotheses:
 
@@ -114,7 +114,7 @@ The numbers tell the story:
 
 🔍 Another interesting finding: WhatsApp is used by a whopping 20% of respondents in their work, and Telegram is making inroads in work communication, with 15% of respondents who chose “other” using it daily. WhatsApp and Telegram were never designed to be work communication tools, and yet a non-trivial number of people are using them as such 🤷‍♂️.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2e9c170b-7e80-4231-a971-e584a344c4cd_1588x960.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/2e9c170b-7e80-4231-a971-e584a344c4cd_1588x960.jpeg)
 
 ## The Jira paradox and Linear’s insurgency
 
@@ -126,7 +126,7 @@ Enter Linear: the fastest-growing alternative to Jira, founded in 2019 and alrea
 
 Meanwhile, Notion is playing a clever game. It’s become the second-most-popular project management tool and the fourth-most-popular docs, and it’s gaining traction as a CRM tool. Participants consistently praised its flexibility (“It’s my go-to for … anything”) and how it enables teams to build a shared understanding.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2220b1f6-dd5f-4438-b78f-51674b419de8_1588x1380.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/2220b1f6-dd5f-4438-b78f-51674b419de8_1588x1380.jpeg)
 
 ## Figma Slides and Canva have become big players in presentations
 
@@ -140,7 +140,7 @@ AI is also entering the presentation game. Newcomers like Pitch, Gamma, and Beau
 
 Another trend emerged from the data: Miro kept showing up in our “other” category, suggesting people aren’t just switching presentation tools—they’re questioning whether they need traditional slides at all. The line between presentations, whiteboards, and collaborative spaces is blurring, and this might be just the beginning.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c2a305ed-f562-4bf5-81d1-9a0ff812e3d2_1588x1100.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/c2a305ed-f562-4bf5-81d1-9a0ff812e3d2_1588x1100.jpeg)
 
 ## Google Docs remains a go-to for collaboration, but Notion is gaining steam
 
@@ -152,7 +152,7 @@ The docs space has consolidated around three platforms, each serving distinct ne
 
 Google Sheets keeps gaining ground in the spreadsheet landscape, but Excel shows surprising resilience. Meanwhile, tools like Evernote, Quip, Coda, and Dropbox Paper are fading into the background as companies seek to consolidate their tool stack.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/efbecb0b-e6a9-4dd0-b4ee-a7fbb100f687_1588x1240.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/efbecb0b-e6a9-4dd0-b4ee-a7fbb100f687_1588x1240.jpeg)
 
 ## Figma continues to be the ubiquitous tool for design and UX
 
@@ -160,7 +160,7 @@ If you’re in design, you’re almost certainly using Figma. It’s that simple
 
 The surprise player is Canva. While it’s not competing directly with Figma for professional UX work, it’s democratizing design for everyone else. Product managers, marketers, and engineers are using it to create quick visuals without bothering their design teams.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5f80f65a-66fd-449e-8bb4-93ae2ea6c628_1588x820.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/5f80f65a-66fd-449e-8bb4-93ae2ea6c628_1588x820.jpeg)
 
 ## Miro continues to stay ahead of FigJam in the virtual whiteboarding space, just barely
 
@@ -170,7 +170,7 @@ Perhaps having observed Figma’s approach, Atlassian and Microsoft developed vi
 
 Conversely, Mural and Whimsical don't seem to be growing.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4726c5e5-ea40-43a3-96cf-a5a6d21e51b6_1588x820.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/4726c5e5-ea40-43a3-96cf-a5a6d21e51b6_1588x820.jpeg)
 
 ## Notion and Slack are the CRM and customer support surprises
 
@@ -182,7 +182,7 @@ HubSpot has stepped into this gap, particularly among small-to-midsize businesse
 
 But then comes a surprise. Coming in third, 11% of our participants selected Notion as their CRM of choice. According to the results, *flexibility* is the key to its success: “Notion offers a ton of flexibility that our team got, and perhaps would be the most difficult to replace.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7448db9a-3201-4501-a6c5-7184a1771f4f_1588x1240.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/7448db9a-3201-4501-a6c5-7184a1771f4f_1588x1240.jpeg)
 
 The customer support tool landscape shows similar patterns of established leaders, as Zendesk maintains its position as the primary support platform, with 29%.
 
@@ -192,7 +192,7 @@ We hypothesize that participants in this survey skew toward earlier-stage compan
 
 Slack lets you create an external shared channel for each customer or design partner, where co-founders or early employees can engage with their customers directly. This insight reveals another variable behind Salesforce’s decision to acquire Slack for nearly $30 billion several years ago.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b445cf0c-4ee0-4dac-ab77-6887a097d517_1588x1100.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/b445cf0c-4ee0-4dac-ab77-6887a097d517_1588x1100.jpeg)
 
 ## Three meta takeaways: bundling, craft, and mix-and-match
 
@@ -219,7 +219,7 @@ Therefore, we adjusted the ranking based on the ratio of general popularity to m
 
 We ended up with the “adjusted most valued” (AMV) metric, and the top 5 tools tell a compelling story.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/41f1a808-8587-4451-a20e-f7757554647b_1457x1397.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/41f1a808-8587-4451-a20e-f7757554647b_1457x1397.jpeg)
 
 #### Linear: Craft is winning
 
@@ -247,7 +247,7 @@ We also asked participants what tools they’d ideally love to switch out, and w
 
 The biggest winners here? Linear, Slack, and Notion, a lineup people seem to consider the modern stack for project management, communication, and collaboration. Atlassian’s Jira and Confluence did not fare well, nor did Microsoft Teams.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a9cee6fd-e377-44e6-b3b0-e165fe8689e1_1456x2021.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/a9cee6fd-e377-44e6-b3b0-e165fe8689e1_1456x2021.jpeg)
 
 ## Other significant insights: user research, analytics, email
 
@@ -275,7 +275,7 @@ But here’s where the landscape gets really interesting. A whole crew of specia
 - Optimal Workshop tackles information architecture
 - Dscout owns diary and longitudinal research
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/295ccc7a-3e78-463d-bc7e-9fa505c36163_1588x1520.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/295ccc7a-3e78-463d-bc7e-9fa505c36163_1588x1520.jpeg)
 
 ### 2. Analytics: power players vs. specialists
 
@@ -304,7 +304,7 @@ We’re also witnessing the rise of highly specialized tools:
 - Segment is the go-to for data pipeline management
 - Fullstory and Heap are making names for themselves in behavioral data collection
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e4d7152a-3b96-40ff-a615-476e2cde51ec_1588x1240.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/e4d7152a-3b96-40ff-a615-476e2cde51ec_1588x1240.jpeg)
 
 30% of the responses were in the “other” category. The two leading platforms, with around 200 responses each, were neck and neck:
 
@@ -325,11 +325,11 @@ Microsoft is maintaining its enterprise presence, but the satisfaction gap is wi
 
 Power users gravitate toward specialized tools like Superhuman and Front, which remain relatively niche, but their users report significant productivity gains that justify higher costs (“Superhuman is a game changer”).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a60c187b-fb9a-464f-8ab6-adf49df78bd5_1588x820.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/a60c187b-fb9a-464f-8ab6-adf49df78bd5_1588x820.jpeg)
 
 ## The big picture
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/642c30dd-1ac7-4cc4-9b8e-b5e61c883fae_2913x4548.jpeg)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/642c30dd-1ac7-4cc4-9b8e-b5e61c883fae_2913x4548.jpeg)
 
 When we zoom out of all this data, there are a few big ideas that become very clear. First, AI isn’t just the new normal; it’s ubiquitous. Teams aren’t just leveraging AI—they’re building entire workflows around it. ChatGPT isn’t just winning; it’s dominating. Respondents shared that ChatGPT packs a double punch: it expands their thinking when ideating or brainstorming and streamlines critical workflows like data analysis or writing.
 
@@ -337,7 +337,7 @@ Another theme that’s coming through is that when it comes to picking tools, us
 
 Which is why we may see tool migrations accelerate. We’re noticing strong negative sentiment toward tools that aren’t up to par with the modern stack, and a strong willingness to switch from legacy tools to those modern alternatives. Bundling can get you only so far before well-built tools eat your lunch.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ef83f269-7795-4562-8c4b-e6bf6314f720_1174x288.png)
+![Image from What’s in your stack: The state of tech tools in 2025](https://substack-post-media.s3.amazonaws.com/public/images/ef83f269-7795-4562-8c4b-e6bf6314f720_1174x288.png)
 
 And we’re noticing that savvy teams and individuals are mixing and matching tools within the same space, choosing the perfect one for each nuanced context or need. For example, people are catching on to which AI assistant can help most for specific use cases and holding strong opinions on which presentation tool is best fit for the type of presentation they need.
 

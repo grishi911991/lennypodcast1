@@ -4,14 +4,14 @@ subtitle: "Taking a moment to celebrate and reflect—and then back to work"
 date: "2025-03-04"
 type: "newsletter"
 tags: ["newsletter", "growth", "design", "leadership", "b2c", "podcast"]
-word_count: 3266
+word_count: 3286
 ---
 
 *👋 Welcome to a**✨ free-edition ✨**of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. Annual subscribers now get a free year of **[Perplexity Pro, Notion Plus, Superhuman, Linear, and Granola](https://www.lennysnewsletter.com/p/announcing-the-greatest-product-bundle).** For more: **[Lennybot](https://www.lennybot.com/) | [Podcast](https://www.lennysnewsletter.com/podcast) | [Courses](https://maven.com/lenny) | [Hiring](https://www.lennysjobs.com/) | [Swag](https://lennyswag.com/).***
 
 This newsletter just hit a big milestone: one *million* subscribers. This is both exciting and absurd. No part of me imagined it would reach these heights.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b02b7f87-00d9-48cf-bdbc-e10f3e8f58af_480x264.gif)
+![Image from 1,000,000](https://substack-post-media.s3.amazonaws.com/public/images/b02b7f87-00d9-48cf-bdbc-e10f3e8f58af_480x264.gif)
 
 What started as an “[experiment](https://www.lennysnewsletter.com/p/advice-on-growth-product-and-leadership)” just over five years ago is now the world’s largest product newsletter, podcast, and community. I’m feeling very proud.
 
@@ -27,7 +27,7 @@ An added thank-you to Jean-Francois Monfette, Rashi Kakkar, David Anderson, Jona
 
 On to the mailbag. . .
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/df80d241-d9c0-40ce-8766-d85d3a0a948a_2913x1530.jpeg)
+![Image from 1,000,000](https://substack-post-media.s3.amazonaws.com/public/images/df80d241-d9c0-40ce-8766-d85d3a0a948a_2913x1530.jpeg)
 
 ### **What! So many product managers?**
 
@@ -67,7 +67,7 @@ There was a moment nine months in, after publishing something every single week,
 
 I found my Ikigai.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ef483c6f-5451-4f72-b825-08e460e33de8_1414x1524.png)
+![Image from 1,000,000](https://substack-post-media.s3.amazonaws.com/public/images/ef483c6f-5451-4f72-b825-08e460e33de8_1414x1524.png)
 
 ### In the beginning, did you feel like you were preaching in the desert?
 
@@ -83,7 +83,7 @@ As I write out the answer to this question, I see that the key was getting enoug
 
 Here you go:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b87bb799-d3e6-4fb5-904a-defb7ebaece2_2913x1530.jpeg)
+![Image from 1,000,000](https://substack-post-media.s3.amazonaws.com/public/images/b87bb799-d3e6-4fb5-904a-defb7ebaece2_2913x1530.jpeg)
 
 Three things that most helped me grow in the beginning:
 

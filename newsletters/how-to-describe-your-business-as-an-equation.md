@@ -4,7 +4,7 @@ subtitle: "And why you don’t fully understand your business until you can"
 date: "2024-01-16"
 type: "newsletter"
 tags: ["b2b", "growth", "b2c", "strategy", "newsletter", "pricing"]
-word_count: 2919
+word_count: 2999
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
@@ -71,7 +71,7 @@ Below, we’ll look at the three most common B2B SaaS business models, sharing b
 
 **Examples:** Figma, Slack, Zoom, Adobe Creative Cloud, Asana, Jira.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/146643fa-898f-480b-bd5b-eee6b29fef3a_2000x1500.png)
+![Image from How to describe your business as an equation](https://substack-post-media.s3.amazonaws.com/public/images/146643fa-898f-480b-bd5b-eee6b29fef3a_2000x1500.png)
 
 #### **ARR = New ARR + Expansion ARR + Reactivation ARR – Churned ARR – Contraction ARR**
 
@@ -133,7 +133,7 @@ Below, we’ll look at the three most common B2B SaaS business models, sharing b
 
 **Examples:** AWS, Datadog, Twilio
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d3e2efe3-0faa-4141-8bc4-d65bf4c7ecfb_2000x1500.png)
+![Image from How to describe your business as an equation](https://substack-post-media.s3.amazonaws.com/public/images/d3e2efe3-0faa-4141-8bc4-d65bf4c7ecfb_2000x1500.png)
 
 #### **ARR = New ARR + Expansion ARR + Reactivation ARR – Churned ARR – Contraction ARR**
 
@@ -199,7 +199,7 @@ Below, we’ll look at the three most common B2B SaaS business models, sharing b
 
 This category includes both seat-based and usage-based pricing and normally ends up as a predetermined negotiated annual contract.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8bf410a3-fb5f-4aeb-b616-78abf52baba9_2000x1500.png)
+![Image from How to describe your business as an equation](https://substack-post-media.s3.amazonaws.com/public/images/8bf410a3-fb5f-4aeb-b616-78abf52baba9_2000x1500.png)
 
 #### **ARR = New ARR + Expansion ARR + Reactivation ARR – Churned ARR – Contraction ARR**
 
@@ -272,7 +272,7 @@ Consumer products typically monetize in one of two ways—*subscriptions* (e.g. 
 
 **Examples:** Duolingo, Spotify, Tinder, Calm, Strava, MyFitnessPal
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c094eaca-4150-4953-8f79-d37c8059eb04_2000x1500.png)
+![Image from How to describe your business as an equation](https://substack-post-media.s3.amazonaws.com/public/images/c094eaca-4150-4953-8f79-d37c8059eb04_2000x1500.png)
 
 #### **ARR = MRR x 12 = (New subs + Retained subs + Reactivated subs) \* Average monthly revenue per sub \* 12**
 
@@ -304,7 +304,7 @@ Consumer products typically monetize in one of two ways—*subscriptions* (e.g. 
 
 **Examples:** Instagram, Google, TikTok, Meta, Snap, Twitter
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d97a112e-d292-46ca-b5d4-150758f84597_2000x1500.png)
+![Image from How to describe your business as an equation](https://substack-post-media.s3.amazonaws.com/public/images/d97a112e-d292-46ca-b5d4-150758f84597_2000x1500.png)
 
 #### **Revenue = Active users \* Impressions per user \* CPM/CPC/CPA**
 
@@ -361,7 +361,7 @@ There are two types of marketplaces—B2C marketplaces, which cater to individua
 
 **Examples:** Airbnb, Uber, DoorDash, Etsy, eBay
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/82e850a5-cf28-454a-940c-5877716b4f54_1600x1200.png)
+![Image from How to describe your business as an equation](https://substack-post-media.s3.amazonaws.com/public/images/82e850a5-cf28-454a-940c-5877716b4f54_1600x1200.png)
 
 #### **Revenue = Transactions \* AOV \* Take rate**
 
@@ -399,7 +399,7 @@ There are two types of marketplaces—B2C marketplaces, which cater to individua
 
 **Examples:** Faire, Amazon Business, Pachama, Novi
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1b05c673-8d86-47df-aaf0-3e5b10d472ab_1600x1200.png)
+![Image from How to describe your business as an equation](https://substack-post-media.s3.amazonaws.com/public/images/1b05c673-8d86-47df-aaf0-3e5b10d472ab_1600x1200.png)
 
 #### **Revenue = Transactions \* AOV \* Take rate**
 
@@ -452,7 +452,7 @@ There are two types of marketplaces—B2C marketplaces, which cater to individua
 
 Finally, we have direct-to-consumer (DTC) and e-commerce businesses, which sell a physical product to individuals. This includes companies like Warby Parker, Casper, Glossier, and Dollar Shave Club.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7fff73c7-1523-4e70-892d-f43f0388309c_1600x1200.png)
+![Image from How to describe your business as an equation](https://substack-post-media.s3.amazonaws.com/public/images/7fff73c7-1523-4e70-892d-f43f0388309c_1600x1200.png)
 
 ### **Revenue = Transactions \* AOV**
 

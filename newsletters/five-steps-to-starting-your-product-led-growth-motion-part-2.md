@@ -4,10 +4,10 @@ subtitle: "A guide to setting up your PLG infrastructure, tool stack, and team"
 date: "2023-01-17"
 type: "newsletter"
 tags: ["growth", "leadership", "b2b", "design", "engineering", "analytics"]
-word_count: 2594
+word_count: 2726
 ---
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9a771aa5-d4c1-410b-a496-6cdcf340ff69_4000x2000.png)
+![Image from Five steps to starting your product-led growth motion, part 2](https://substack-post-media.s3.amazonaws.com/public/images/9a771aa5-d4c1-410b-a496-6cdcf340ff69_4000x2000.png)
 
 If you’re just joining us, make sure to read [part one of this series](https://www.lennysnewsletter.com/p/five-steps-to-starting-your-plg-motion), where I cover the first three steps of starting your PLG motion:
 
@@ -15,7 +15,7 @@ If you’re just joining us, make sure to read [part one of this series](https:/
 - **[Step 2: Pick a starting point](https://www.lennysnewsletter.com/i/89869825/step-pick-a-starting-point)**
 - **[Step 3: Anticipate the most common pitfalls](https://www.lennysnewsletter.com/i/89869825/step-anticipate-the-most-common-pitfalls)**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d84b759b-51d4-4190-902d-1e6b8a6938f7_4000x2000.png)
+![Image from Five steps to starting your product-led growth motion, part 2](https://substack-post-media.s3.amazonaws.com/public/images/d84b759b-51d4-4190-902d-1e6b8a6938f7_4000x2000.png)
 
 Now let’s continue with step 4.
 
@@ -38,7 +38,7 @@ All PLG companies need three important pieces of infrastructure to enable the mo
 
 In a way, product-led growth is data-led growth. You give away your free product in exchange for distribution to a large group of users, plus the insights into how they use your product. Without data, you are flying blind. You may be getting free users, but you have no idea how they are using your product and how to activate and convert them.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8df73d3e-2bd4-43ab-aafe-e6464280b042_3894x952.png)
+![Image from Five steps to starting your product-led growth motion, part 2](https://substack-post-media.s3.amazonaws.com/public/images/8df73d3e-2bd4-43ab-aafe-e6464280b042_3894x952.png)
 
 The first component of your data infrastructure is **product analytics tools and data instrumentation**.Tools such as Amplitude and Mixpanel are commonly used here, but, as the saying goes, “garbage in, garbage out.” Companies need to dedicate engineering resources to instrument tracking properly. Many B2B companies are significantly lacking in product analytics—watching product usage closely is less important when you sell via human touch—but without a strong foundation of product analytics, PLG will never work.
 
@@ -58,7 +58,7 @@ An emerging category of product-led sales/PQL tools—such as [Pocus](https://ww
 
 Once you havedata infra in place, the next important piece of PLG infrastructure is a product experimentation platform. Many companies go through a journey like this:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2a6c43cf-1b03-4acf-9598-261c71cdfe0f_4000x860.png)
+![Image from Five steps to starting your product-led growth motion, part 2](https://substack-post-media.s3.amazonaws.com/public/images/2a6c43cf-1b03-4acf-9598-261c71cdfe0f_4000x860.png)
 
 The most common mistake I see is that companies skip buying and jump right into building. In other words, they bypass the option of using a third-party experimentation tool, often because the engineering and product teams feel like they can build anything.
 
@@ -70,7 +70,7 @@ Many SaaS products that originated from sales-led motions use Marketo or HubSpot
 
 For a PLG product, however, you’ll leverage channels like email, in-app messages, push notifications, and SMS to drive product usage and user engagement—so lifecycle marketing tools such as Customer.io and Braze are commonly used to trigger the right message to the right user at the right time.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/262fb461-cd60-48f0-9eb8-099af3545e1f_2358x1474.png)
+![Image from Five steps to starting your product-led growth motion, part 2](https://substack-post-media.s3.amazonaws.com/public/images/262fb461-cd60-48f0-9eb8-099af3545e1f_2358x1474.png)
 
 ### 2. PLG tool stack
 
@@ -78,7 +78,7 @@ Once you have the critical PLG infrastructure in place, you’ll find that there
 
 Below are some commonly used PLG tool categories. As a disclaimer: I haven’t used all of them personally, and I stumbled upon many tools through extensive reading and research with other PLG experts. My intention is not to recommend specific tools but rather to highlight some tool categories and examples that can help you solve specific PLG problems.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/92ca20f6-5348-47e3-a5f4-65b1dbfc7c10_2642x2000.png)
+![Image from Five steps to starting your product-led growth motion, part 2](https://substack-post-media.s3.amazonaws.com/public/images/92ca20f6-5348-47e3-a5f4-65b1dbfc7c10_2642x2000.png)
 
 **🔑 Takeaway:** If you want to launch a PLG motion, data infrastructure is an absolute must. You need to be willing to make the investment to build it out. Once you have it in place, implement an experimentation platform and lifecycle marketing tools to test things out and move the needle. From there, adopt pieces from the PLG tool stack as needed to solve your most pressing problems more efficiently.
 
@@ -101,13 +101,13 @@ A typical PLG organization includes a dedicated product growth team, plus dedica
 
 I’d also like to point out that the “Head of Product-Led Sales” is the least developed role in the PLG org. This [job posting](https://www.linkedin.com/jobs/view/head-of-product-led-sales-at-canva-3066885612/) from Canva is probably the most specific version of it. But in reality, it is common that the head of SMB/self-service/online sales, or a sales manager, is assigned to collaborate with growth product and marketing teams.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b54374d5-67a7-41bb-90cc-45989457278d_4000x1318.png)
+![Image from Five steps to starting your product-led growth motion, part 2](https://substack-post-media.s3.amazonaws.com/public/images/b54374d5-67a7-41bb-90cc-45989457278d_4000x1318.png)
 
 Sometimes you may see a head of growth reporting to a CRO, or head of GTM. In this setup, the head of growth acts more like a general manager (GM) for the self-service product line. They usually own self-service ARR as a KPI, which adds up to the overall ARR the sales org is responsible for. They need to be able to drive both marketing and growth product teams so they can control the entire PLG self-service funnel.
 
 The benefit of this model is that it minimizes the potential conflict between the growth team and the sales org, because the growth team is not taking away revenue/quotas/commissions from the sales team, and the CRO is incentivized to drive the highest ARR at the lowest cost. This model is more common among B2B companies with established sales and GTM orgs, such as GitHub and Cloudflare.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ee8a0950-5e41-4079-9a9b-c9add9367672_4000x1490.png)
+![Image from Five steps to starting your product-led growth motion, part 2](https://substack-post-media.s3.amazonaws.com/public/images/ee8a0950-5e41-4079-9a9b-c9add9367672_4000x1490.png)
 
 ### **3. Scaling phase**
 
@@ -115,11 +115,11 @@ Over time, the growth team will become bigger and more established. Under a head
 
 Again, there is no standard setup, as the subteams should be centered around the biggest levers and gaps in your growth model.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0823fb1c-5733-44ce-8201-b7d7da177116_4000x2000.png)
+![Image from Five steps to starting your product-led growth motion, part 2](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0823fb1c-5733-44ce-8201-b7d7da177116_4000x2000.png)
 
 Within each subteam, there will be a PM, plus an analyst, engineer, and designer—the essential roles of a growth squad. But for B2B growth teams, I have also seen companies add relevant team members from marketing and sales/customer success to specific squads, to make the team more effective.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4e6ef4a9-05f2-47e9-8122-d51e448034fb_4000x1092.png)
+![Image from Five steps to starting your product-led growth motion, part 2](https://substack-post-media.s3.amazonaws.com/public/images/4e6ef4a9-05f2-47e9-8122-d51e448034fb_4000x1092.png)
 
 **🔑 Takeaway:** You need a dedicated team to work on PLG. But instead of building out a full organization, start small with a growth product team or a cross-functional tiger team. Then, once PLG is proven to be a good fit, invest more. Heads of growth most commonly report to product leaders, but sometimes they may roll up into sales/GTM organizations to better align incentives and KPIs.
 
@@ -152,7 +152,7 @@ And finally, don’t miss [part one of this series](https://www.lennysnewsletter
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people, who are passively open to new opportunities. I hand-review every application, and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e77cdc85-4a67-491a-9ae6-ee0fee2add2b_1498x1234.png)
+![Image from Five steps to starting your product-led growth motion, part 2](https://substack-post-media.s3.amazonaws.com/public/images/e77cdc85-4a67-491a-9ae6-ee0fee2add2b_1498x1234.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

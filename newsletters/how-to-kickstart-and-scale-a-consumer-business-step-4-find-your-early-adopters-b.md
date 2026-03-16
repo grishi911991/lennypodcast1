@@ -4,12 +4,12 @@ subtitle: "Also, how today’s biggest consumer products got their first 1,000 u
 date: "2022-07-26"
 type: "newsletter"
 tags: ["startups", "b2c", "newsletter", "design", "growth", "strategy"]
-word_count: 11937
+word_count: 12321
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. Subscribe to get each and every issue.*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cddbe16e-5f6e-423e-a317-6dde005d543c_4096x2048.png)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cddbe16e-5f6e-423e-a317-6dde005d543c_4096x2048.png)
 
 Welcome to part four (maybe my favorite!) of our six-part series on kickstarting and scaling a consumer business. At this point, you have [your startup idea](https://www.lennysnewsletter.com/p/kickstarting-and-scaling-a-consumer), a good sense of [your super-specific who](https://www.lennysnewsletter.com/p/consumer-business-super-specific-who), and a [hook](https://www.lennysnewsletter.com/p/how-to-kickstart-and-scale-a-consumer). In this post, we bring it all together to go find your first 1,000 users.
 
@@ -26,7 +26,7 @@ If you’re just joining us, here’s where we are at, and what’s ahead:
 
 This post is an updated and fully revised take on [my previous post on this subject](https://www.lennysnewsletter.com/p/how-the-biggest-consumer-apps-got?s=w) (my single most popular post of all time). Again, an important disclaimer: following these steps does not guarantee success—but I’m confident it will increase your odds. Let’s get into it.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9e45e594-1125-49bf-b1ab-29105de8865d_4096x2048.png)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9e45e594-1125-49bf-b1ab-29105de8865d_4096x2048.png)
 
 Should I try to get press? Run Facebook ads? Find email addresses and cold-email people? Where should I start, and what’s worth my time?
 
@@ -42,7 +42,7 @@ Let’s get right to it. After reviewing the early growth strategies of more tha
 
 You can think of this list as a menu of options for kickstarting your product’s growth:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5872682a-69f3-4c50-aaf7-7fc2da53c166_2048x2048.png)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5872682a-69f3-4c50-aaf7-7fc2da53c166_2048x2048.png)
 
 On occasion, a startup finds success with something “off menu,” and at the end of this post I’m including examples of that for completeness and inspiration. However, the core seven strategies account for 99% of all B2C startups’ early growth.
 
@@ -71,11 +71,11 @@ To make your decision even easier, here’s what I’ve found to be the three co
 1. Get press
 2. Try to create viral content
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5cd369d1-9491-4bb3-bdeb-b342670bc6aa_2730x2048.png)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5cd369d1-9491-4bb3-bdeb-b342670bc6aa_2730x2048.png)
 
 Below I’ll share dozens of stories from founders pursuing each of these tactics, but broadly, here’s a summary of which tactics were most impactful for all of the largest consumer tech companies:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/39ffb188-49f1-440e-b2b8-b4e0f51c638a_3572x2878.png)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/39ffb188-49f1-440e-b2b8-b4e0f51c638a_3572x2878.png)
 
 *Thank you to [Alexa Mateen Abdi](https://www.linkedin.com/in/alexa-mateen-843a6587/) and [Jonathan Badeen](https://twitter.com/badeen) (Tinder) [Alyssa Ravasio](https://www.linkedin.com/in/alyssa-ravasio-23114717/) (Hipcamp), [Andrew Chen](https://www.linkedin.com/in/andrewchen/) (Uber), [Casey Winters](https://www.linkedin.com/in/caseywinters/) (Grubhub), [Cem Kansu](https://www.linkedin.com/in/cemkansu/) (Duolingo), [Devon Townsend](https://www.linkedin.com/in/devspinn/) (Cameo), [Emily Castor Warren](https://www.linkedin.com/in/emilycwarren/) (Lyft), [Evan Moore](https://twitter.com/evancharles) (DoorDash), [Gagan Biyani](https://www.linkedin.com/in/gaganbiyani/) (Udemy), [Georg Bauser](https://www.linkedin.com/in/georgdanielbauser/) (Airbnb), [Gilad Horev](https://www.linkedin.com/in/gilad-horev-65902827/) (Eventbrite), [Gokul Rajaram](https://www.linkedin.com/in/gokulrajaram1/) (Caviar), [Hamish McKenzie](https://www.linkedin.com/in/hamishmckenzie/) (Substack), [Joey Grassia](https://www.linkedin.com/in/joeygrassia/) (Shef), [Max Mullen](https://www.linkedin.com/in/maxmullen/) (Instacart), [Michael Horvath](https://www.linkedin.com/in/mtkhorvath/) (Strava), [Nickey Skarstad](https://www.linkedin.com/in/nickeyskarstad/) and [Dan McKinley](https://www.linkedin.com/in/mcfunley/) (Etsy), [Nikhil Jhunjhnuwala](https://www.linkedin.com/in/nikhiljhunjhnuwala/) (Noom), [Rahul Vohra](https://www.linkedin.com/in/rahulvohra/) (Superhuman), [Russel Simmons](https://www.linkedin.com/in/russel-simmons-9562/) (Yelp), [Ryan Hoover](https://www.linkedin.com/in/ryanrhoover/) (Product Hunt), [Sander Daniels](https://www.linkedin.com/in/sander-daniels/) (Thumbtack), [Scott Belsky](https://www.linkedin.com/in/scottbelsky/) (Behance), [Sriram Krishnan](https://www.notion.so/sriramkri/Sriram-Krishnan-5a434396fb9d43bfaebce6aa5c1f5e01) (Spotify), [Stefan Heinrich Henriquez](https://www.linkedin.com/in/stefanheinrichhenriquez/) (TikTok), and [Steve Chen](https://www.linkedin.com/in/stevechen2/) (YouTube) for sharing your stories with me for this post 🙏*
 
@@ -99,7 +99,7 @@ Stories that show this tactic in action:
 >
 > —[Russel Simmons](https://www.linkedin.com/in/russel-simmons-9562/), co-founder
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b84bbfc9-039f-4afa-a480-2e8b43e08c3d_670x611.png)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b84bbfc9-039f-4afa-a480-2e8b43e08c3d_670x611.png)
 
 #### Lyft
 
@@ -107,7 +107,7 @@ Stories that show this tactic in action:
 >
 > —[Emily Castor Warren](https://www.linkedin.com/in/emilycwarren/), early employee
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/85603956-c43e-4cdf-8184-b08fff8333ab_1456x1026.webp)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/85603956-c43e-4cdf-8184-b08fff8333ab_1456x1026.webp)
 
 #### Facebook
 
@@ -135,7 +135,7 @@ Stories that show this tactic in action:
 
 #### Substack
 
-> “**It all started with Bill Bishop, author of [Sinocism](http://sinocism.com/), who I knew from my days as a reporter in Hong Kong (and later, a visiting reporter in China)**. He had been publishing Sinocism as a free newsletter for five years, and I was a reader. In 2017 he started telling his readers he was going to put up a paywall. This was around the time that Chris [Best] and I were talking about starting Substack. I asked Bill if he’d be interested in being Substack’s first publisher, and he said ‘Sure!’ So we built the first version of the product to suit his needs and iterated from there. Through suggestions from friends, and friends of friends, I also recruited Kelly Dwyer, formerly of Yahoo Sports and now author of [The Second Arrangement](http://tsa.substack.com/), and Daniel Lavery, one of the founders of The Toast and now author of [The Shatner Chatner](http://shatnerchatner.com/). They were the first three publishers on Substack. And from there, I kept asking smart friends, many of whom worked in media, for writer recommendations, and then in each call or meeting with a writer, I’d ask that writer for more recommendations.”
+> “**It all started with Bill Bishop, author of [Sinocism](https://sinocism.com/), who I knew from my days as a reporter in Hong Kong (and later, a visiting reporter in China)**. He had been publishing Sinocism as a free newsletter for five years, and I was a reader. In 2017 he started telling his readers he was going to put up a paywall. This was around the time that Chris [Best] and I were talking about starting Substack. I asked Bill if he’d be interested in being Substack’s first publisher, and he said ‘Sure!’ So we built the first version of the product to suit his needs and iterated from there. Through suggestions from friends, and friends of friends, I also recruited Kelly Dwyer, formerly of Yahoo Sports and now author of [The Second Arrangement](https://tsa.substack.com/), and Daniel Lavery, one of the founders of The Toast and now author of [The Shatner Chatner](https://shatnerchatner.com/). They were the first three publishers on Substack. And from there, I kept asking smart friends, many of whom worked in media, for writer recommendations, and then in each call or meeting with a writer, I’d ask that writer for more recommendations.”
 >
 > —[Hamish McKenzie](https://www.linkedin.com/in/hamishmckenzie/), co-founder
 
@@ -243,7 +243,7 @@ Here are some stories that illustrate this tactic in action:
 
 #### Nextdoor (supply side): Door to door, phone
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2df11107-8f0a-493f-9741-310426bf4978_810x540.jpeg)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2df11107-8f0a-493f-9741-310426bf4978_810x540.jpeg)
 > “Back then, the founding team knew that it would only work if they could find a neighborhood to embrace the idea of a social network for neighborhoods, as well as test it along the way. Choosing the right neighborhood was essential.
 >
 > That neighborhood is known as Lorelei. Nestled close to the Bay on streets shaded by trees, the neighborhood was close-knit and small yet vibrant, with the longest-standing homeowner’s association in the state of California. The community already had some ways to communicate with each other, which was a promising sign. **We reached out to board members of the homeowners association, and they were more than willing to hear us out.** After an initial conversation, they invited us to present the concept to more residents at their next board meeting.”
@@ -279,7 +279,7 @@ Stories of this tactic in action:
 > “**We realized early on the only way to find DVD owners was in the fringe communities of the internet: user groups, bulletin boards, web forums, and all of the other digital watering holes where enthusiasts met up**.... Posing as a home theater enthusiast or cinephile, [Corey Bridges] would join the conversation in communities geared toward DVD fanatics and movie buffs, befriend the major players, and slowly, over time, alert the most respected commenters, moderators, and website owners about this great new site called Netflix. We were months from launch, but he was planting seeds that would pay off ... big time.”
 > —[Marc Randolph](https://www.linkedin.com/in/marcrandolph/), via *[That Will Never Work](https://www.amazon.com/That-Will-Never-Work-Netflix/dp/0316530204)*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5ee60bb7-aeec-44b4-90b3-0e5fc2bb8310_599x385.jpeg)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5ee60bb7-aeec-44b4-90b3-0e5fc2bb8310_599x385.jpeg)
 
 #### Morning Brew: Business classes (offline)
 
@@ -351,7 +351,7 @@ Stories of this tactic in action:
 
 #### Robinhood: Hacker News (online)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bc570c7f-76fd-46db-a96e-abaf2abac78b_900x506.webp)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bc570c7f-76fd-46db-a96e-abaf2abac78b_900x506.webp)
 > “The last thing from our minds when we launched Robinhood, the initial website, was that it would blow up overnight, so we were kind of cavalier in the way we approached it.
 >
 > [The website] had a description in very simple language saying, ‘Commission-free trading, stop paying up to $10 per trade.’ And then there was a button that let you sign up, and then when you signed up, you put in your email, and you would join this wait list where we would actually show you: There’s this many people ahead of you, this many people behind you. […]
@@ -398,7 +398,7 @@ Stories of this tactic in action:
 >
 > —[Alexa Mateen Abdi](https://www.linkedin.com/in/alexa-mateen-843a6587/), founding team and the head of US expansion
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/58054f92-a552-4649-99f8-0fe3c1cca753_1170x1157.jpeg)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/58054f92-a552-4649-99f8-0fe3c1cca753_1170x1157.jpeg)
 
 #### Bumble: College campuses (offline)
 
@@ -408,7 +408,7 @@ Stories of this tactic in action:
 >
 > —[Whitney Wolfe Herd](https://www.linkedin.com/in/whitney-wolfe-herd-1791a299/), co-founder, via [How I Built This](https://www.npr.org/2019/04/12/712909267/bumble-whitney-wolfe)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5a3d7169-ee8e-4e6e-9e52-57ff391ec685_2400x1877.jpeg)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5a3d7169-ee8e-4e6e-9e52-57ff391ec685_2400x1877.jpeg)
 
 #### Wealthfront: Seminars at startup offices (offline)
 
@@ -466,7 +466,7 @@ Some examples of this tactic in action:
 >
 > —[Ryan Hoover](https://www.linkedin.com/in/ryanrhoover/), founder, via *[Fast Company](https://www.fastcompany.com/3024472/how-we-got-our-first-2000-users-doing-things-that-dont-scale)*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/80b2cfb6-32d2-4202-8689-4918ad7fce63_596x318.png)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/80b2cfb6-32d2-4202-8689-4918ad7fce63_596x318.png)
 
 #### Spotify
 
@@ -494,17 +494,17 @@ Some examples of this tactic in action:
 
 #### Twitter
 
-> “This is the day-by-day chart for the initial launch. The first public mention of the service I can find is on [co-founder] Evan Williams’s blog late on July 13th, but you can see that even on the 12th there was a mini-boom in registrations. **Then [Om Malik’s post on the 15th](http://gigaom.com/2006/07/15/valleys-all-twttr/) really pushed it over the top, with more than 250 people signing up the next day**. What I find fascinating is that there were less than 600 people on the service at that point, so it was a very prescient plug. […]
+> “This is the day-by-day chart for the initial launch. The first public mention of the service I can find is on [co-founder] Evan Williams’s blog late on July 13th, but you can see that even on the 12th there was a mini-boom in registrations. **Then [Om Malik’s post on the 15th](https://gigaom.com/2006/07/15/valleys-all-twttr/) really pushed it over the top, with more than 250 people signing up the next day**. What I find fascinating is that there were less than 600 people on the service at that point, so it was a very prescient plug. […]
 >
 > A recurring theme is **the power of that initial publicity in driving the early users**, and the feeling that it was a way to connect with an interesting group of people. Evan’s high profile and Om’s endorsement must have been a big help in building that sort of buzz.”
 >
 > —[Pete Warden](https://petewarden.com/), via [Dharmesh Shah](https://blog.hubspot.com/blog/tabid/6307/bid/6505/The-March-Of-Twitter-Analysis-of-How-And-Where-Twitter-Spread.aspx)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f9b1a721-1ea3-489a-a009-bba1b07d19aa_1022x713.jpeg)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/39e2bb1e-9617-4c56-b30a-c73023fc04f6_613x320.png)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f9b1a721-1ea3-489a-a009-bba1b07d19aa_1022x713.jpeg)![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/39e2bb1e-9617-4c56-b30a-c73023fc04f6_613x320.png)
 
 #### Reddit
 
-> “**[Paul Graham] forced their hand to launch when he referenced Reddit in his famous [‘What I Did This Summer](http://www.paulgraham.com/sfp.html)’ essay, where he unleashed YC into the world.** Just like that, Reddit was launched (without the founders’ knowledge or blessing), and traffic was spiking.... With that unplanned launch, just a day in, Reddit got over their first-1,000-user mark.”
+> “**[Paul Graham] forced their hand to launch when he referenced Reddit in his famous [‘What I Did This Summer](https://www.paulgraham.com/sfp.html)’ essay, where he unleashed YC into the world.** Just like that, Reddit was launched (without the founders’ knowledge or blessing), and traffic was spiking.... With that unplanned launch, just a day in, Reddit got over their first-1,000-user mark.”
 >
 > —[Ali Abouelatta](https://twitter.com/abouelatta_ali), via [First 1000](https://read.first1000.co/p/-reddit?s=r)
 
@@ -550,7 +550,7 @@ Some examples of startups using press to get their early users:
 >
 > —[PandoDaily](https://pandodaily.com/2017/01/13/brian-cheskys-unbelievable-journey)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/17125da7-2c55-475e-9918-1d9621b96cd7_640x526.jpeg)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/17125da7-2c55-475e-9918-1d9621b96cd7_640x526.jpeg)
 
 #### **Udemy**
 
@@ -558,7 +558,7 @@ Some examples of startups using press to get their early users:
 >
 > —[Gagan Biyani](https://www.linkedin.com/in/gaganbiyani/), co-founder
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/093ce3fa-a2bb-4287-83f4-426297df6cee_1902x1112.png)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/093ce3fa-a2bb-4287-83f4-426297df6cee_1902x1112.png)
 
 #### Spotify
 
@@ -584,15 +584,15 @@ Some examples of startups using press to get their early users:
 >
 > —[Rahul Vohra](https://www.linkedin.com/in/rahulvohra/), co-founder
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/617f350b-1f1a-4cb0-b487-34b149f95c57_1716x636.png)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/617f350b-1f1a-4cb0-b487-34b149f95c57_1716x636.png)
 
 #### Instagram
 
-> “They also contacted the press directly rather than using a PR firm, and Kevin [Systrom] notes that this went down very well. A good product, pitched by the passionate creators themselves, and as it happens they secured a load of good coverage for launch. ‘We were shameless about contacting people who we thought would love the product,’ says Kevin. ‘But it paid off. People actually said to us, there’s no point contacting publications such as the *New York Times* and that we’d be wasting our time. But not only did [the](http://bits.blogs.nytimes.com/2010/10/19/a-photo-sharing-app-with-bigger-aspirations/) *[New York Times](http://bits.blogs.nytimes.com/2010/10/19/a-photo-sharing-app-with-bigger-aspirations/)* speak to us, they also sent someone to meet with us.’ On the day of launch in October 2010, all the press coverage happened at roughly the same time and their servers were hit hard.”
+> “They also contacted the press directly rather than using a PR firm, and Kevin [Systrom] notes that this went down very well. A good product, pitched by the passionate creators themselves, and as it happens they secured a load of good coverage for launch. ‘We were shameless about contacting people who we thought would love the product,’ says Kevin. ‘But it paid off. People actually said to us, there’s no point contacting publications such as the *New York Times* and that we’d be wasting our time. But not only did [the](https://bits.blogs.nytimes.com/2010/10/19/a-photo-sharing-app-with-bigger-aspirations/) *[New York Times](https://bits.blogs.nytimes.com/2010/10/19/a-photo-sharing-app-with-bigger-aspirations/)* speak to us, they also sent someone to meet with us.’ On the day of launch in October 2010, all the press coverage happened at roughly the same time and their servers were hit hard.”
 >
 > —[TNW](https://thenextweb.com/video/2011/09/18/kevin-systrom-on-instagrams-meteoric-rise-and-when-is-it-coming-to-android-interview/)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8eeb15dd-5b9c-4c5a-92c0-eac5c392c62d_1260x1228.png)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8eeb15dd-5b9c-4c5a-92c0-eac5c392c62d_1260x1228.png)
 
 ### Strategy 6: Create viral content
 
@@ -622,7 +622,7 @@ Some stories of viral content in action:
 >
 > —[Jack Conte](https://www.linkedin.com/in/jack-conte-a15a3686/), co-founder, via [How I Built This](https://www.npr.org/2021/01/08/954876726/patreon-jack-conte-and-sam-yam)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c78b04aa-ca0e-4a51-af8e-307c9cec7655_2320x1174.png)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c78b04aa-ca0e-4a51-af8e-307c9cec7655_2320x1174.png)
 
 #### Superhuman
 
@@ -644,7 +644,7 @@ Some stories of viral content in action:
 
 #### Substack
 
-> “It helped a lot that we published our founding essay, [‘A better future for news](https://blog.substack.com/p/a-better-future-for-news),’ before we had even started building the first version of the product. NiemanLab picked up on that essay and [published a story](https://www.niemanlab.org/2017/10/stratechery-as-a-service-substack-aims-to-streamline-the-creation-of-independent-subscription-news-sites/) about our aspirations, which led to some inbound interest from other publishers, including [Petition](http://petition.substack.com/). And then we convinced a *Wall Street Journal* reporter to [write about Bill [Bishop] and Kelly [Dwyer]’s success](https://www.wsj.com/articles/niche-online-publishers-bank-on-subscriptions-over-advertising-1509530403) and the new model Substack represented, and that brought us interest from more writers, including Judd Legum of [Popular Information](https://popular.info/).”
+> “It helped a lot that we published our founding essay, [‘A better future for news](https://blog.substack.com/p/a-better-future-for-news),’ before we had even started building the first version of the product. NiemanLab picked up on that essay and [published a story](https://www.niemanlab.org/2017/10/stratechery-as-a-service-substack-aims-to-streamline-the-creation-of-independent-subscription-news-sites/) about our aspirations, which led to some inbound interest from other publishers, including [Petition](https://petition.substack.com/). And then we convinced a *Wall Street Journal* reporter to [write about Bill [Bishop] and Kelly [Dwyer]’s success](https://www.wsj.com/articles/niche-online-publishers-bank-on-subscriptions-over-advertising-1509530403) and the new model Substack represented, and that brought us interest from more writers, including Judd Legum of [Popular Information](https://popular.info/).”
 >
 > —[Hamish McKenzie](https://www.linkedin.com/in/hamishmckenzie/), co-founder
 
@@ -700,11 +700,11 @@ To summarize, these are the seven most common early growth strategies:
 
 Before we move on, one interesting way to think about this list of strategies is as a series of concentric circles, with the founder at the center. The further out from the center the founder gets, the harder (and less likely to succeed) these strategies generally are. So in your decision of where to start, start with the easy stuff and migrate outward if nothing is working.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/202d269b-12fb-44a2-8b6f-b7778022d071_2048x1496.png)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/202d269b-12fb-44a2-8b6f-b7778022d071_2048x1496.png)
 
 And again for reference, your menu of options for finding your first 1,000 users:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/53c9f02b-ae2a-4786-afd3-d9b039f42573_2048x2048.png)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/53c9f02b-ae2a-4786-afd3-d9b039f42573_2048x2048.png)
 
 ### Bonus: Off-menu early growth strategies
 
@@ -787,7 +787,7 @@ Hopefully this bonus list feeds your creative juices.
 
 #### **4. Host a launch party:** Hinge
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a0fa0d33-9fd0-4134-9e75-9df6a12e0e7d_300x199.jpeg)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a0fa0d33-9fd0-4134-9e75-9df6a12e0e7d_300x199.jpeg)
 > “We took our last $25,000 and we threw a 2,500-person launch party in D.C. We set the date and we just worked backwards from that. […]
 >
 > We were just like, we’ve gotta get everyone on at once. No one’s gonna stick around if there’s not a lot of people on this thing. We’re just gonna, like, get 2,500 people in here. They’re gonna be like the coolest, trendiest people in D.C. And they’re all gonna see each other downloading the app. And so they’re gonna think it’s cool and they’re gonna keep using it.
@@ -812,7 +812,7 @@ See you next week! Until then, have a fulfilling and productive week 🙏
 
 [Join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from How to kickstart and scale a consumer business—Step 4: Find your early adopters](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join the collective to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

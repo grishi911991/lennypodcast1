@@ -4,7 +4,7 @@ subtitle: "by Jackie Bavaro"
 date: "2021-02-09"
 type: "newsletter"
 tags: ["strategy", "leadership", "product-management", "career", "design", "go-to-market"]
-word_count: 2515
+word_count: 2522
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a*🔓 ***free bonus edition*** 🔓*of my weekly newsletter. I decided to make this issue available to everyone, so enjoy!*
@@ -29,7 +29,7 @@ Below you’ll find the best framing I’ve come across for what to focus on to 
 
 *by [Jackie Bavaro](https://twitter.com/jackiebo)*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c66bd7bc-d901-4ddf-9f91-61c65da26c11_4000x2666.jpeg)
+![Image from Becoming a senior Product Manager](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c66bd7bc-d901-4ddf-9f91-61c65da26c11_4000x2666.jpeg)
 
 As an early-career PM, it can be hard to understand what it takes to become a “senior” PM, and how to get there. That’s because senior PMs don’t actually need to be much better than a regular PM at the kind of work a regular PM does. The biggest differences are behind the scenes.
 

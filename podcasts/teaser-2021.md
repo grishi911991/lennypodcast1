@@ -1,8 +1,8 @@
 ---
-title: "Teaser_2021"
+title: "Teaser 2021"
 undated: true
 type: "podcast"
-guest: "Teaser_2021"
+guest: "Teaser 2021"
 channel: "Lenny's Podcast"
 description: "So how are we going to ensure this is different than everything else out there, covering consumer products, product design, and career development."
 tags: ["b2c", "design", "career", "startups", "leadership", "podcast"]

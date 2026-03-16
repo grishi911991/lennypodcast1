@@ -4,7 +4,7 @@ subtitle: "How to not be an annoying PM"
 date: "2021-08-10"
 type: "newsletter"
 tags: ["leadership", "design", "product-management", "newsletter", "career", "engineering"]
-word_count: 1614
+word_count: 1632
 ---
 
 > ## Q: I’m new to product management and I worry sometimes that I’m frustrating or annoying my team without knowing it. I want to avoid that, while still delivering impact. What should I be watchful for?
@@ -27,7 +27,7 @@ Let’s dive in.
 
 # Five habits of highly annoying PMs
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cdc0557a-3eea-430d-b359-0fdabce87964_390x259.gif)
+![Image from Five habits of highly annoying product managers](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cdc0557a-3eea-430d-b359-0fdabce87964_390x259.gif)
 
 ### 1. Obsessing over frameworks, processes and the “right way” to do product
 
@@ -71,7 +71,7 @@ Another tactic you can use is to say, “It seems like we’re not going to get 
 
 For more on decision-making, check out my post on [autonomy vs. direction](https://www.lennysnewsletter.com/p/dff9723f-a141-43ec-913a-03b8b16697fe).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e3dc62b4-1fec-4d59-aafb-d54e090e9246_1456x1830.jpeg)
+![Image from Five habits of highly annoying product managers](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e3dc62b4-1fec-4d59-aafb-d54e090e9246_1456x1830.jpeg)
 
 ### 5. Being overly prescriptive
 

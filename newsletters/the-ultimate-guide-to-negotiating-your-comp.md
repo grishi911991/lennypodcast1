@@ -4,18 +4,18 @@ subtitle: "The step-by-step guide that’s helped hundreds of leaders secure lif
 date: "2025-05-06"
 type: "newsletter"
 tags: ["leadership", "design", "strategy", "career", "organization", "newsletter"]
-word_count: 6369
+word_count: 6414
 ---
 
 I’m excited to share the most practical and specific guide to negotiating comp that I’ve ever seen. This approach is targeted at leaders (e.g., senior ICs and managers), but no matter your role, anyone can benefit from this incredibly pragmatic, direct, and practical collection of tactics and advice.
 
 A bunch of my trusted friends have been raving about [Jacob Warwick](https://www.thinkwarwick.com/), a full-time negotiation coach for executives. Over the last 10+ years, he’s guided more than 3,500 senior leaders through high-stakes comp negotiations. This post is a synthesis of everything he’s learned over the past 15 years. You won’t find anything like this elsewhere.
 
-For more from Jacob, check out his [free LinkedIn profile analysis tool](https://www.producthunt.com/posts/free-linkedin-profile-review), which just went live on Product Hunt today, his [interview preparation report](http://www.interviewreports.com) service, and his individual consulting services at [ThinkWarwick Global](http://www.thinkwarwick.com). You can also find him on [LinkedIn](https://www.linkedin.com/in/jacobwarwick/) and [X](https://x.com/jacobwarwick).
+For more from Jacob, check out his [free LinkedIn profile analysis tool](https://www.producthunt.com/posts/free-linkedin-profile-review), which just went live on Product Hunt today, his [interview preparation report](https://www.interviewreports.com) service, and his individual consulting services at [ThinkWarwick Global](https://www.thinkwarwick.com). You can also find him on [LinkedIn](https://www.linkedin.com/in/jacobwarwick/) and [X](https://x.com/jacobwarwick).
 
 *P.S. If you prefer, you can listen to this post in podcast form: [Spotify](https://open.spotify.com/show/0IIunA06qMtrcQLfypTooj) / [Apple](https://podcasts.apple.com/us/podcast/lennys-reads/id1810314693) / [YouTube](https://www.youtube.com/@lennysreads)*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9b0b742f-6619-487f-8fe1-b12104d3513f_2912x1923.jpeg)
+![Image from The ultimate guide to negotiating your comp](https://substack-post-media.s3.amazonaws.com/public/images/9b0b742f-6619-487f-8fe1-b12104d3513f_2912x1923.jpeg)
 
 Two equally qualified product leaders walk into the same negotiation. One leaves with a standard package—market-rate base salary, typical equity, standard benefits. The other walks away with double the compensation, accelerated vesting schedules, and a signing bonus that covers their mortgage for a year.
 
@@ -35,7 +35,7 @@ I’ll show you exactly how they do it.
 
 Every successful negotiation starts with leverage. Whether you’re planning six months ahead or sitting in discussions right now, here’s the process I’ve developed through trial and error with clients over 15 years.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/41507665-96a6-4da8-ba3e-f1dcdc8a4b4c_2912x1552.jpeg)
+![Image from The ultimate guide to negotiating your comp](https://substack-post-media.s3.amazonaws.com/public/images/41507665-96a6-4da8-ba3e-f1dcdc8a4b4c_2912x1552.jpeg)
 
 **G: Gather intelligence.** Go beyond the obvious. Dig into the company’s real challenges, understand who truly makes decisions (hint: it’s not always on the org chart), and know their market better than they do.
 
@@ -77,7 +77,7 @@ During the interview, ask questions such as:
 
 ### **2. Decision-maker psychology**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2371f48b-8273-4ac3-a41f-b87b29a15ffd_1456x888.jpeg)
+![Image from The ultimate guide to negotiating your comp](https://substack-post-media.s3.amazonaws.com/public/images/2371f48b-8273-4ac3-a41f-b87b29a15ffd_1456x888.jpeg)
 
 Decisions are made by people. Understand what drives them.
 
@@ -172,7 +172,7 @@ Don’t be afraid to ask challenging questions to assess how well aligned you ar
 
 ### **2. Child-like curiosity**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3e91a67c-7e5c-463a-811a-36d2d16d0169_1456x888.jpeg)
+![Image from The ultimate guide to negotiating your comp](https://substack-post-media.s3.amazonaws.com/public/images/3e91a67c-7e5c-463a-811a-36d2d16d0169_1456x888.jpeg)
 
 Big, bold questions that others may tiptoe around can demonstrate both competence and humility.
 
@@ -493,7 +493,7 @@ The difference between securing an offer and securing success often comes down t
 
 ## **Bring the entire negotiation playbook together**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b27a4152-2c55-4027-a9a8-25c3f56dae37_1456x892.jpeg)
+![Image from The ultimate guide to negotiating your comp](https://substack-post-media.s3.amazonaws.com/public/images/b27a4152-2c55-4027-a9a8-25c3f56dae37_1456x892.jpeg)
 
 To illustrate how these principles work together in real life, let me share the story of “Carol,” a client whose strategic patience transformed her career.
 
@@ -551,7 +551,7 @@ It’s about showing up differently every single day:
 
 The question isn’t whether you can negotiate better—it’s whether you’re willing to work to create genuine negotiation power.
 
-To continue mastering the art of negotiation, I share strategic influence frameworks in [my weekly newsletter](http://www.execsandthecity.com), offer a complimentary [LinkedIn profile analysis](https://www.producthunt.com/posts/free-linkedin-profile-review), and provide [comprehensive interview preparation reports](http://www.interviewreports.com) that transform ordinary conversations into significant outcomes.
+To continue mastering the art of negotiation, I share strategic influence frameworks in [my weekly newsletter](https://www.execsandthecity.com), offer a complimentary [LinkedIn profile analysis](https://www.producthunt.com/posts/free-linkedin-profile-review), and provide [comprehensive interview preparation reports](https://www.interviewreports.com) that transform ordinary conversations into significant outcomes.
 
 Stay fearless, friends.
 

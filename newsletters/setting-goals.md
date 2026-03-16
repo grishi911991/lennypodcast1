@@ -1,9 +1,10 @@
 ---
 title: "Setting goals"
+subtitle: "If you find this newsletter valuable, consider sharing it with friends"
 date: "2020-04-28"
 type: "newsletter"
 tags: ["leadership", "design", "strategy", "growth", "newsletter", "go-to-market"]
-word_count: 1556
+word_count: 1560
 ---
 
 **If you find this newsletter valuable, consider [sharing it with friends](https://www.lennyrachitsky.com/)**
@@ -41,7 +42,7 @@ Let's look at [Tesla](https://www.tesla.com/about):
 
 How does Elon know whether Tesla is successfully executing this strategy? [GOALS](https://www.bloomberg.com/features/elon-musk-goals/)!
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/480f2e67-fe37-4259-a71a-001b4d2f4cea_2070x1056.png)](https://substackcdn.com/image/fetch/$s_!Ei06!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F480f2e67-fe37-4259-a71a-001b4d2f4cea_2070x1056.png)
+[![Image from Setting goals](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/480f2e67-fe37-4259-a71a-001b4d2f4cea_2070x1056.png)](https://substackcdn.com/image/fetch/$s_!Ei06!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F480f2e67-fe37-4259-a71a-001b4d2f4cea_2070x1056.png)
 
 Goals have three primary benefits:
 

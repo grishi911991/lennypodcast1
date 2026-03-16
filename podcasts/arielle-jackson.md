@@ -1,5 +1,5 @@
 ---
-title: "The art of building legendary brands | Arielle Jackson (Google, Square, Marketer in Residence at First Round Capital)"
+title: "The art of building legendary brands | Arielle Jackson (Google, Square, Marketer in Residence at First Round Capital)"
 date: "2022-08-18"
 type: "podcast"
 guest: "Arielle Jackson"

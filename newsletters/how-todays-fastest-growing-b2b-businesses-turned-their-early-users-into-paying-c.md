@@ -1,9 +1,10 @@
 ---
 title: "How today's fastest-growing B2B businesses turned their early users into paying customers – Issue 36"
+subtitle: "They then worked with their power-users to figure out what the paid plans should be"
 date: "2020-07-28"
 type: "newsletter"
 tags: ["b2b", "strategy", "leadership", "pricing", "go-to-market", "startups"]
-word_count: 1586
+word_count: 1729
 ---
 
 *This is a peek at this week’s* 🔓 ***subscriber-only newsletter*** 🔓 If you’d like to read the full post you can [become a subscriber](https://www.lennyrachitsky.com/subscribe), or enjoy [the first part in this series](https://www.lennyrachitsky.com/p/how-todays-fastest-growing-b2b-businesses) for free.
@@ -22,7 +23,7 @@ Once you’ve [found your early users](https://www.lennyrachitsky.com/p/how-tod
 
 Here’s how the companies I looked at map to these three strategies:
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/10044eef-b69f-40f0-a04b-33a4b4f10c20_3000x1687.png)](https://substackcdn.com/image/fetch/$s_!z508!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F10044eef-b69f-40f0-a04b-33a4b4f10c20_3000x1687.png)
+[![Image from How today's fastest-growing B2B businesses turned their early users into paying](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/10044eef-b69f-40f0-a04b-33a4b4f10c20_3000x1687.png)](https://substackcdn.com/image/fetch/$s_!z508!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F10044eef-b69f-40f0-a04b-33a4b4f10c20_3000x1687.png)
 
 #### **My biggest surprises and takeaways:**
 
@@ -51,13 +52,13 @@ Let’s dive in!
 >
 > It also helped us when it came to understanding how to price the v1. We sent our users the [Van Westendorp survey](https://en.wikipedia.org/wiki/Van_Westendorp%27s_Price_Sensitivity_Meter) to get a good feel for what they thought was a fair price for Segment. It essentially gives you these 4 pricing curves, and you can plot out what makes sense for most of your users. This was the email we sent back in 2013...
 >
-> [![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4991eea4-9b47-426c-9647-395d9b12fa2f_879x356.png)](https://substackcdn.com/image/fetch/$s_!F93_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F4991eea4-9b47-426c-9647-395d9b12fa2f_879x356.png)
+> [![Image from How today's fastest-growing B2B businesses turned their early users into paying](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4991eea4-9b47-426c-9647-395d9b12fa2f_879x356.png)](https://substackcdn.com/image/fetch/$s_!F93_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F4991eea4-9b47-426c-9647-395d9b12fa2f_879x356.png)
 >
 > In terms of getting early customers to pay, we worked with our enterprise customers to onboard them, but for **the early users we made it all self-service.**We sent out some sort of form or link to enter a card in Stripe, before turning it into a real self-service flow down the road.”
 >
 > — Calvin French-Owen, CTO
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b3fa84c8-2997-4c3a-9945-b7cd162afaad_1806x1496.png)](https://web.archive.org/web/20141231114510/https://segment.com/pricing)
+[![Image from How today's fastest-growing B2B businesses turned their early users into paying](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b3fa84c8-2997-4c3a-9945-b7cd162afaad_1806x1496.png)](https://web.archive.org/web/20141231114510/https://segment.com/pricing)
 
 ### **Figma**
 
@@ -74,7 +75,7 @@ Let’s dive in!
 >
 > — Dylan Field, CEO
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/03547b1a-dd3a-4db4-90dd-c737faee2f7e_2236x1504.png)](https://web.archive.org/web/20180707231831/https://www.figma.com/pricing/)
+[![Image from How today's fastest-growing B2B businesses turned their early users into paying](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/03547b1a-dd3a-4db4-90dd-c737faee2f7e_2236x1504.png)](https://web.archive.org/web/20180707231831/https://www.figma.com/pricing/)
 
 ### **Slack**
 
@@ -89,7 +90,7 @@ Let’s dive in!
 >
 > — Fareed Mosavat, early growth PM
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c2e0a557-cd9e-47c2-be55-caaf4567e4a3_2146x1496.png)](https://web.archive.org/web/20140212215245/https://slack.com/pricing)
+[![Image from How today's fastest-growing B2B businesses turned their early users into paying](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c2e0a557-cd9e-47c2-be55-caaf4567e4a3_2146x1496.png)](https://web.archive.org/web/20140212215245/https://slack.com/pricing)
 
 ### **Shopify**
 
@@ -104,7 +105,7 @@ Let’s dive in!
 >
 > — Tobi Lütke, CEO
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1b9c4b59-85c4-499c-8660-f490ef72fa6e_2236x1286.png)](https://web.archive.org/web/20060413221209/http://shopify.com:80/)
+[![Image from How today's fastest-growing B2B businesses turned their early users into paying](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1b9c4b59-85c4-499c-8660-f490ef72fa6e_2236x1286.png)](https://web.archive.org/web/20060413221209/https://shopify.com:80/)
 
 ## Stripe
 
@@ -115,9 +116,9 @@ Let’s dive in!
 
 > “It very much spread through a word of mouth process. That was surprising to us because it’s a payment system not a social network so it’s not something you’d think would have any virality whatsoever. But it became clear that everything else was so bad and so painful to work with that people actually were selling this to their friends.”
 >
-> — Patrick Collison, CEO ([source](http://techzinglive.com/page/939/168-tz-interview-patrick-collison-stripe))
+> — Patrick Collison, CEO ([source](https://techzinglive.com/page/939/168-tz-interview-patrick-collison-stripe))
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a0b9510d-b256-4bc9-9206-e86b5e4acc32_1968x1476.png)](https://web.archive.org/web/20140122052841/https://stripe.com/us/pricing)
+[![Image from How today's fastest-growing B2B businesses turned their early users into paying](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a0b9510d-b256-4bc9-9206-e86b5e4acc32_1968x1476.png)](https://web.archive.org/web/20140122052841/https://stripe.com/us/pricing)
 
 ### Atlassian
 
@@ -130,7 +131,7 @@ Let’s dive in!
 >
 > — Early user
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0d43b8bb-e7e7-4fb9-b341-d7cb0ed81924_1206x822.png)](https://web.archive.org/web/20051130005730/http://www.atlassian.com/software/jira/pricing.jsp)
+[![Image from How today's fastest-growing B2B businesses turned their early users into paying](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0d43b8bb-e7e7-4fb9-b341-d7cb0ed81924_1206x822.png)](https://web.archive.org/web/20051130005730/https://www.atlassian.com/software/jira/pricing.jsp)
 
 ### Canva
 
@@ -139,7 +140,7 @@ Let’s dive in!
 - **How they charge today**: Per-seat monthly subscription
 - **Free tier**: Freemium
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4b8b13b7-d763-414a-bc68-65ba40d6fdd0_2222x1294.png)](https://web.archive.org/web/20170501225444/https://about.canva.com/pricing/)
+[![Image from How today's fastest-growing B2B businesses turned their early users into paying](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4b8b13b7-d763-414a-bc68-65ba40d6fdd0_2222x1294.png)](https://web.archive.org/web/20170501225444/https://about.canva.com/pricing/)
 
 ### Twilio
 
@@ -148,7 +149,7 @@ Let’s dive in!
 - **How they charge today**: Usage-based
 - **Free tier**: Freemium
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cf134147-55a9-4568-89a4-779cf97b6e76_1588x942.png)](https://web.archive.org/web/20111127230952/http://www.twilio.com/pricing)
+[![Image from How today's fastest-growing B2B businesses turned their early users into paying](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cf134147-55a9-4568-89a4-779cf97b6e76_1588x942.png)](https://web.archive.org/web/20111127230952/https://www.twilio.com/pricing)
 
 ### Plaid
 
@@ -157,7 +158,7 @@ Let’s dive in!
 - **How they charge today**: Usage-based
 - **Free tier**: Freemium
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8c31f06a-67dd-4a66-bf0d-b17ea58d9e11_2518x1114.png)](https://web.archive.org/web/20170326214526/https://plaid.com/pricing/)
+[![Image from How today's fastest-growing B2B businesses turned their early users into paying](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8c31f06a-67dd-4a66-bf0d-b17ea58d9e11_2518x1114.png)](https://web.archive.org/web/20170326214526/https://plaid.com/pricing/)
 
 # 2. Bottom-up + support from inside sales
 

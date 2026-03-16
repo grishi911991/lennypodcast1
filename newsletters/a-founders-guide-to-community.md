@@ -4,20 +4,20 @@ subtitle: "When to invest in community, how to get started, setting goals, craft
 date: "2021-11-30"
 type: "newsletter"
 tags: ["b2c", "design", "growth", "startups", "leadership", "b2b"]
-word_count: 7260
+word_count: 7351
 ---
 
-*👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a ✨ **free monthly edition**✨ of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. [Subscribe](http://lennysnewsletter.com/subscribe) to get this newsletter weekly.*
+*👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a ✨ **free monthly edition**✨ of my weekly newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work. [Subscribe](https://lennysnewsletter.com/subscribe) to get this newsletter weekly.*
 
 > ## Q: My co-founder and I are thinking about building a community around our product. Should we? And how do we get started?
 
 Community—so hot right now. Ask any founder if they’ve thought about building a community and 9 out of 10 times you’ll get an immediate yes. And for good reason. Companies like [Atlassian](https://cmxhub.com/build-award-winning-communities-with-these-tips-from-the-atlassian-community/), [Glossier](https://blog.tokywoky.com/community-decoded-glossier), [Datadog](https://openviewpartners.com/blog/datadog-community-lightning/#.YaPVnPHMKrM), [Twitch](https://blog.twitch.tv/en/2019/03/22/meet-our-twitch-ambassadors-8a1bf129acf5/), [dbt](https://www.getdbt.com/community/), [Salesforce](https://nira.com/salesforce-history/), [Peloton](https://researchci.com/the-network-effect-why-pelotons-community-is-its-secret-weapon-amidst-competition/), and [many others](https://twitter.com/lennysan/status/1465038676598030341) have succeeded in large part due to the passionate community they built around their early products. A thriving community creates a sticky and evangelical user base, becomes a great source of ideas, and can even become a clever way to [scale customer support](https://www.airbnb.com/askasuperhost) (e.g. Airbnb):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6318fa9a-4b55-4f99-8ae1-970759948bb1_2762x1336.png)
+![Image from A founder’s guide to community](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6318fa9a-4b55-4f99-8ae1-970759948bb1_2762x1336.png)
 
-To guide you on your community-building journey (and even make sure it’s worth doing), I’ve invited [David Spinks](https://twitter.com/DavidSpinks), the author of the book *[The Business of Belonging](https://cmxhub.com/the-business-of-belonging/),* a popular [weekly newsletter for community builders](https://davidspinks.substack.com/), co-founder of [CMX](http://cmxhub.com/) (a community of 30K+ community professionals), andVP of Community at [Bevy](http://www.bevy.com/) (a conference and community events platform) to share his hard-fought wisdom with us. When I saw the first draft of this post, this was my response:
+To guide you on your community-building journey (and even make sure it’s worth doing), I’ve invited [David Spinks](https://twitter.com/DavidSpinks), the author of the book *[The Business of Belonging](https://cmxhub.com/the-business-of-belonging/),* a popular [weekly newsletter for community builders](https://davidspinks.substack.com/), co-founder of [CMX](https://cmxhub.com/) (a community of 30K+ community professionals), andVP of Community at [Bevy](https://www.bevy.com/) (a conference and community events platform) to share his hard-fought wisdom with us. When I saw the first draft of this post, this was my response:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/35d1d41e-3e8f-4934-907a-54031b06fca1_1286x226.png)
+![Image from A founder’s guide to community](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/35d1d41e-3e8f-4934-907a-54031b06fca1_1286x226.png)
 
 Below, you’ll find a plug-and-play comprehensive guide to building your product community. Here’s what David has in store for you:
 
@@ -43,7 +43,7 @@ Below, you’ll find a plug-and-play comprehensive guide to building your produc
 
 Enjoy!
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ed8e5a3a-a4d7-4d5d-89ce-f7a44f2e4fed_2048x684.png)
+![Image from A founder’s guide to community](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ed8e5a3a-a4d7-4d5d-89ce-f7a44f2e4fed_2048x684.png)
 
 Community! It’s the talk of startupland these days.
 
@@ -51,7 +51,7 @@ In the [2021 CMX Community Industry Report](https://cmxhub.com/the-2021-communit
 
 And according to First Round, even in 2019, 80% of startups were investing in community, and 28% considered it to be “their moat and critical to their success.”
 
-Through my work on [CMX](http://cmxhub.com), [Bevy](http://www.bevy.com), [my podcast](http://pod.cmxhub.com), and [my book](https://cmxhub.com/the-business-of-belonging/), I’ve had the opportunity to advise and learn from thousands of community teams small and large.
+Through my work on [CMX](https://cmxhub.com), [Bevy](https://www.bevy.com), [my podcast](https://pod.cmxhub.com), and [my book](https://cmxhub.com/the-business-of-belonging/), I’ve had the opportunity to advise and learn from thousands of community teams small and large.
 
 This article takes many of the core lessons and frameworks from my work and applies them specifically to the needs of founders and startups who are just getting started with community.
 
@@ -75,7 +75,7 @@ It’s a subtle but massive difference in mindset. Traditionally, businesses cre
 
 Take Lenny’s Newsletter, for example. Lenny has built an incredible audience by creating valuable content that helps founders and product leaders. But Lenny saw an opportunity to scale the value he could provide to all of you by offering a community where members could support each other, and invited members of the community like me to contribute content. Now the amount of content and value that’s created isn’t limited by Lenny’s time and resources; it’s limited only by the motivation and ability of the community to contribute.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/80d02704-d600-4e24-b238-40069f345697_2238x1406.png)
+![Image from A founder’s guide to community](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/80d02704-d600-4e24-b238-40069f345697_2238x1406.png)
 
 Community unlocks the ability to scale value creation, with a relatively small team. It’s how Duolingo is able to run [2,600 events every month](https://www.youtube.com/watch?v=C5h79SwDcFU) with a community team of three people. It’s how [83% of questions](https://cmxhub.com/building-community-is-smart-business-erica-kuhl/) asked by Salesforce customers are answered by other customers. It’s how [a subreddit with 155,000 members](https://www.reddit.com/r/Notion/) helps Notion users exchange ideas for how to be more successful with the product. They all empower their community members to contribute.
 
@@ -107,7 +107,7 @@ There are six objectives that a community can drive. To help businesses wrap the
 
 Each objective comes with a different set of metrics that you’ll likely want to use to measure the business impact of the community:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/874714c0-0f4a-45f1-974c-71a550837df5_1600x902.png)
+![Image from A founder’s guide to community](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/874714c0-0f4a-45f1-974c-71a550837df5_1600x902.png)
 
 In my experience, the objective that startups focus on depends on their current stage.
 
@@ -131,7 +131,7 @@ Of course, with any community program, you get the added benefit of making custo
 
 It’s great that you have business goals, but if your members aren’t motivated to contribute to those objectives, your community program will fail. For example, if you want product feedback but people aren’t motivated to try your product and share their feedback with you, your community will be silent. Or if you want members to start organizing events but your members don’t have that motivation, there’s a misalignment that will result in failure.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4bcff88a-d6c3-4f7c-acf5-6fbeb81c1f98_1600x861.png)
+![Image from A founder’s guide to community](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4bcff88a-d6c3-4f7c-acf5-6fbeb81c1f98_1600x861.png)
 
 **You have to talk to your potential members and identify their needs and motivations.**
 
@@ -149,7 +149,7 @@ But make no mistake, the number one thing you can start doing today is talking t
 
 The key questions to answer in your interviews ([part 1 of the worksheet](https://docs.google.com/document/d/1dBID0wCPTQSptUoUkYk4VIEBUsTP0NJemoTPGO7ZmSo/edit?usp=sharing)):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bdc6461e-3c97-41e2-8226-da640b3acb7e_1524x1170.png)
+![Image from A founder’s guide to community](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bdc6461e-3c97-41e2-8226-da640b3acb7e_1524x1170.png)
 
 Once you’ve done your research on what your business goals are and what your members’ needs are, you can rank each of the objectives and narrow it down to the one to three objectives you’ll focus on (I wouldn’t recommend going bigger than that). I also recommend accounting for how measurable each objective is for you right now, because if you can’t measure it, you’ll have no way of knowing if your community program is successful.
 
@@ -163,7 +163,7 @@ Here’s an exercise you can do to help identify the business objectives for you
 
 Then add the numbers up and put in your total rating in the last column to see which objectives are rated highest and, therefore, may be the most important ones for you to focus on.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d369c464-ad7c-42f7-81ed-e503086f6d68_1286x942.png)
+![Image from A founder’s guide to community](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d369c464-ad7c-42f7-81ed-e503086f6d68_1286x942.png)
 
 #### Who should own community?
 
@@ -224,7 +224,7 @@ I recommend planning your community out on an annual, quarterly, and monthly bas
 
 I recommend planning to report on community progress every month. We send out a monthly CMX Report that updates the rest of our team on each of the three levels I listed above. Here’s an example of the table of contents from a recent report:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f7970902-082b-41db-b635-76a0ba78a2cc_1246x1404.png)
+![Image from A founder’s guide to community](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f7970902-082b-41db-b635-76a0ba78a2cc_1246x1404.png)
 
 Revisit your community strategy every quarter and set new community- and tactical-level goals. Try not to change it up too much within the quarter. At the least, your top-level business goals should remain the same unless there’s a big shift for the business.
 
@@ -284,7 +284,7 @@ Once you start collecting this data, you’ll be able to use it to inform future
 
 Here’s a cheat sheet for measuring community health ([also in our worksheet](https://docs.google.com/document/d/1dBID0wCPTQSptUoUkYk4VIEBUsTP0NJemoTPGO7ZmSo/edit#heading=h.cdxn1nejfszz)):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6bd9f367-f152-42d8-b451-26c03f6d59e6_1264x1366.png)
+![Image from A founder’s guide to community](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6bd9f367-f152-42d8-b451-26c03f6d59e6_1264x1366.png)
 
 #### Creating tactical-level goals
 
@@ -394,13 +394,13 @@ These members are part of your founding team. They’re like the concentrate in 
 
 When we launched a private paid community for CMX back in 2017, we created a founding members group on Facebook to build the foundation of community before we migrated to a dedicated platform. We shared this overview with our founding members:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c5bf8ca6-5d93-413b-b0e6-8c4b7e200add_1196x1218.png)
+![Image from A founder’s guide to community](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c5bf8ca6-5d93-413b-b0e6-8c4b7e200add_1196x1218.png)
 
 Your ask of these community members is simple: seed quality content and conversations in the space, so that when you start to open it up to more people, the “vibes are already flowing.” New members will see the types of questions being asked, the quality of the answers, and the kinds of people who are participating, and they’ll replicate that example.
 
 Ask your founding members to post thoughtful questions in the community. Then message other founding members and ask them to jump in and answer those questions. Aim to get at least three quality answers per post. You can make it more structured by asking a member to do an Ask Me Anything (AMA) in the community where they get to be the expert, and it’ll generate a lot of quality content.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a696a85d-f040-4fe4-ac15-41277f848559_534x704.png)
+![Image from A founder’s guide to community](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a696a85d-f040-4fe4-ac15-41277f848559_534x704.png)
 
 You can also organize curated experiences for your founding members. Host a dinner or a private Zoom call. Engage them through live experiences that help them more deeply connect with each other and feel like they’re part of something special. You can start doing this before you even have a forum or message board for them to engage in.
 
@@ -416,7 +416,7 @@ Take [Finimize](https://www.finimize.com/), for example. Its team of three commu
 
 In addition to being able to scale quickly, it also personalizes the community experience for your members, since your hosts will more closely understand the needs of the communities they organize, either because it’s an in-person event and they understand the local culture, or it’s a virtual event and they focus on a specific topic.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4f08bfab-474c-4630-ade0-e677e59b15ef_1600x751.png)
+![Image from A founder’s guide to community](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4f08bfab-474c-4630-ade0-e677e59b15ef_1600x751.png)
 
 To kick off a program like this, start by hosting the events yourself. You want to find community-market fit for your events and ensure that the format and content is resonating with your members. You’ll know your events are working when they’re growing—you’re starting to see people come back to multiple events, and attendees rate the events very highly in your post-event surveys.
 
@@ -453,9 +453,9 @@ The key is to just keep showing up, keep talking to your members and making them
 
 Eventually your community will start to grow organically and you’ll be able to take more of an operational role, optimizing the system and making it easier for your members and leaders to contribute to the community.
 
-If you ever get stuck, you can always turn to your fellow members here in Lenny’s community, and of course the [CMX community](http://cmxhub.com/community) is packed with others who are building communities just like you.
+If you ever get stuck, you can always turn to your fellow members here in Lenny’s community, and of course the [CMX community](https://cmxhub.com/community) is packed with others who are building communities just like you.
 
-I’m also always happy to help. You can DM me on Twitter anytime [@DavidSpinks](http://twitter.com/davidspinks) or follow along on [my newsletter](http://davidspinks.substack.com).
+I’m also always happy to help. You can DM me on Twitter anytime [@DavidSpinks](https://twitter.com/davidspinks) or follow along on [my newsletter](https://davidspinks.substack.com).
 
 **Thank you for building community <3**
 

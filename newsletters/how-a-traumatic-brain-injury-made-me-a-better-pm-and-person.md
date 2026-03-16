@@ -4,7 +4,7 @@ subtitle: "Takeaways from a period of extreme adversity"
 date: "2023-06-06"
 type: "newsletter"
 tags: ["design", "newsletter", "product-management", "growth", "leadership", "organization"]
-word_count: 6092
+word_count: 6302
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
@@ -13,7 +13,7 @@ If you’re getting this post, that means my wife’s due date is very near (�
 
 *For more from Amol, make sure to follow him on [LinkedIn](https://www.linkedin.com/in/amolavasare/) and [Twitter](https://twitter.com/theamolavasare?lang=en). He also writes a great newsletter, [Time to Ship](https://www.timetoship.co/), which is a daily digest of the latest features shipped by your favorite product teams.*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/afc5e5d5-5f71-4952-8ae7-979f888df863_8000x4000.png)
+![Image from How a traumatic brain injury made me a better PM—and person](https://substack-post-media.s3.amazonaws.com/public/images/afc5e5d5-5f71-4952-8ae7-979f888df863_8000x4000.png)
 
 *“The real troubles in your life are apt to be things that never crossed your worried mind—the kind that blindside you at 4 p.m. on some idle Tuesday.”* —Baz Luhrmann, [“Everybody’s Free”](https://www.youtube.com/watch?v=sTJ7AzBIJoI)
 
@@ -27,7 +27,7 @@ What I thought would be a quick stint on the sidelines turned into the most diff
 
 Most mild TBIs heal within weeks, but for [10% to 20%](https://journals.plos.org/plosmedicine/article?id=10.1371%2Fjournal.pmed.1003652) of people, including yours truly, symptoms don’t get better and persist for a much longer time. Everyone’s symptoms vary, but generally, the body’s capacity for stimuli falls to a much lower level. This makes it a lot harder to engage in daily life activities. For example, while most people would feel nauseous if they worked on their laptop for 16 hours straight, a TBI patient may feel the same way after just a few minutes of screen time.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/847899a6-040a-4749-b538-9a4543cb0985_1440x982.png)
+![Image from How a traumatic brain injury made me a better PM—and person](https://substack-post-media.s3.amazonaws.com/public/images/847899a6-040a-4749-b538-9a4543cb0985_1440x982.png)
 
 My main physical symptoms were dizziness, nausea, headaches, noise sensitivity, fatigue, and a range of GI issues.
 
@@ -54,13 +54,13 @@ The ANS regulates a range of involuntary processes throughout our bodies. Exampl
 1. **Sympathetic nervous system:** The “fight or flight” response, which ramps up our body’s response to a perceived threat and keeps us on edge if it thinks we’re unsafe
 2. **Parasympathetic nervous system:** The “rest and digest” response, which relaxes our body, conserves energy, and promotes digestion
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/36159c3d-f486-464e-80af-255d7b199912_1540x1430.png)
+![Image from How a traumatic brain injury made me a better PM—and person](https://substack-post-media.s3.amazonaws.com/public/images/36159c3d-f486-464e-80af-255d7b199912_1540x1430.png)
 
 In a healthy ANS, these systems are in a state of flux and balance each other as situations arise.
 
 After my TBI, I developed ANS dysfunction, with my nervous system getting stuck in “sympathetic dominance.” In other words, the fight-or-flight response became my default state. This led to a range of issues, including excessive anxiety, insomnia, digestive issues, higher cortisol, and more.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/752b294a-98ad-4e2e-84c0-087e44b9c252_1492x758.png)
+![Image from How a traumatic brain injury made me a better PM—and person](https://substack-post-media.s3.amazonaws.com/public/images/752b294a-98ad-4e2e-84c0-087e44b9c252_1492x758.png)
 
 Why is this relevant to you? Turns out that chronic stress also results in sympathetic dominance, where your fight-or-flight response gets stuck in overdrive. If you’re dealing with higher baseline stress levels than you’d like, this system is playing a key role.
 
@@ -80,7 +80,7 @@ The frame of viewing my calendar as a tool for energy management was a game chan
 
 One simple exercise here is to map out your working energy levels. For one week, at the end of each day draw a curve of how your energy levels fluctuated over the course of that day. Make note of anything that preceded increases or decreases in energy.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cb29b9b6-e692-4152-bbf3-117e172e8446_1600x733.png)
+![Image from How a traumatic brain injury made me a better PM—and person](https://substack-post-media.s3.amazonaws.com/public/images/cb29b9b6-e692-4152-bbf3-117e172e8446_1600x733.png)
 
 At the end of the week, draw a curve of how your energy levels fluctuated over the course of the week.
 
@@ -110,7 +110,7 @@ During these breaks, I disconnect from screens and focus on activities that stim
 
 I’ve found that I often go into these breaks feeling somewhat frenetic, with anxious energy, but generally leave being much more at peace and rocking “no big deal” vibes.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9ca88adb-9aaf-4bc1-907a-ddf7004dc6ab_1600x702.png)
+![Image from How a traumatic brain injury made me a better PM—and person](https://substack-post-media.s3.amazonaws.com/public/images/9ca88adb-9aaf-4bc1-907a-ddf7004dc6ab_1600x702.png)
 
 For the first few months back at work, I was ultra-strict with taking breaks, as I just couldn’t function without them. Over time, I’ve relaxed this as my physical capacity has improved. I still try my best to take at least 15 minutes mid-morning and mid-afternoon to disconnect and chill out, but nowadays I’ll schedule over my blocks if I have to.
 
@@ -120,7 +120,7 @@ If you often feel run-down at the end of your workday, I challenge you to add st
 
 [Parkinson’s law](https://en.wikipedia.org/wiki/Parkinson%27s_law) refers to the observation that work expands to fill the time that’s available for its completion. The corollary here is that work shrinks if we’re given less time in which to complete a task.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b14a0ac3-c405-478e-82c3-a9e2b19eca02_1040x694.png)
+![Image from How a traumatic brain injury made me a better PM—and person](https://substack-post-media.s3.amazonaws.com/public/images/b14a0ac3-c405-478e-82c3-a9e2b19eca02_1040x694.png)
 
 In my case, the TBI meant that in my first few months back at work, I simply didn’t have the physical tolerance that I had in the past. I needed to take breaks, I couldn’t work long hours, and I had to prioritize my health and recovery over anything else (yes, that included my OKRs!).
 
@@ -146,7 +146,7 @@ During the earlier stages of my recovery, I struggled to adjust to my newfound r
 
 In TBI recovery, excessive anxious and depressive feelings kick off a self-reinforcing negative loop that impedes recovery. Higher stress leads to sympathetic dominance of the nervous system as the fight-or-flight response gets stuck in overdrive. Sympathetic dominance causes insomnia, which has a huge impact, given how critical sleep is for TBI recovery. Sympathetic dominance also causes digestive issues such as irritable bowel syndrome and nausea, both of which in turn lead to more anxiety and stress.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ebcaecd1-1248-4442-becc-39d4b3c1486d_1600x1058.png)
+![Image from How a traumatic brain injury made me a better PM—and person](https://substack-post-media.s3.amazonaws.com/public/images/ebcaecd1-1248-4442-becc-39d4b3c1486d_1600x1058.png)
 
 There are a few tactics that I now consider table stakes in how I manage my psychology, both in a work context and in life more broadly.
 
@@ -220,7 +220,7 @@ I set up part of my room for this specific purpose with the following props:
 - Speaker to play calming music
 - Steel tongue drum if I want to actively play music
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/622d9e5e-2aa7-41aa-b996-010acde69f8b_1200x1600.png)
+![Image from How a traumatic brain injury made me a better PM—and person](https://substack-post-media.s3.amazonaws.com/public/images/622d9e5e-2aa7-41aa-b996-010acde69f8b_1200x1600.png)
 
 I use this space to calm my nerves before a meeting, chill out whenever I’m feeling a bit frenetic, and during my scheduled breaks over the course of a day. Sometimes Taco (the cat) is helpful, other times he most certainly is not. . .
 
@@ -250,7 +250,7 @@ Leading TBI [experts](https://completeconcussions.com/team/dr-cameron-marshall/)
 
 In a nutshell, the anti-inflammatory diet favors fruits, vegetables, whole grains, lean protein, and healthy fats. On the other hand, processed foods, added sugar, red meats, and alcohol are discouraged.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/554fce99-9f6b-4b8a-93b9-2b21965311a5_1440x1496.png)
+![Image from How a traumatic brain injury made me a better PM—and person](https://substack-post-media.s3.amazonaws.com/public/images/554fce99-9f6b-4b8a-93b9-2b21965311a5_1440x1496.png)
 
 While acute inflammation is essential to our body’s healing process, inflammation that doesn’t go away can be a big problem. [Chronic inflammation](https://www.health.harvard.edu/staying-healthy/understanding-acute-and-chronic-inflammation#:~:text=Research%20has%20shown%20that%20chronic,to%20know%20its%20exact%20impact.), a common byproduct of our modern diet and lifestyle, is associated with heart disease, diabetes, cancer, arthritis, and bowel diseases such as Crohn’s disease and ulcerative colitis.
 
@@ -284,7 +284,7 @@ The first few months after my accident were the toughest. I couldn’t play spor
 
 My lesson here is that when life goes south, you need to find at least one activity that brings positivity to your life. Having just one positive thing to look forward to can flip your perspective on life, even if everything else is completely fucked.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/35e492f7-f8d7-456e-a799-4380ff253919_1200x846.png)
+![Image from How a traumatic brain injury made me a better PM—and person](https://substack-post-media.s3.amazonaws.com/public/images/35e492f7-f8d7-456e-a799-4380ff253919_1200x846.png)
 
 #### **Meditation**
 
@@ -308,7 +308,7 @@ If you’re feeling like you’re in a bit of a rut or that you’re not getting
 
 They say that success rarely looks linear, and instead more closely resembles a squiggly chaotic line that goes all over the place before eventually heading up and to the right (in the ideal world).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5e467463-280f-480c-b26a-af411abad95a_1600x1031.png)
+![Image from How a traumatic brain injury made me a better PM—and person](https://substack-post-media.s3.amazonaws.com/public/images/5e467463-280f-480c-b26a-af411abad95a_1600x1031.png)
 
 My recovery process was a squiggly line in every regard. So many times, just when things were starting to get better, I’d have a major setback and feel like I lost months of progress. To say this was demoralizing would be the understatement of the year.
 
@@ -324,7 +324,7 @@ Let’s say you’ve been hard at work on a project or improving some aspect of 
 
 Zooming out and taking a wider frame of reference is helpful in a bi-directional way. Looking at progress over months and years instead of days and weeks may help you realize that in fact you are progressing, and that it makes sense to stay the course.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3e278799-0e1c-40ce-be45-5347b012d7f1_725x448.png)
+![Image from How a traumatic brain injury made me a better PM—and person](https://substack-post-media.s3.amazonaws.com/public/images/3e278799-0e1c-40ce-be45-5347b012d7f1_725x448.png)
 
 However, the converse is also true here. After zooming out and taking a multi-year view, you might realize that you’ve gotten stuck and aren’t progressing as quickly as you’d like. This can act as a wakeup call to start taking stronger actions to make a difficult change.
 
@@ -334,7 +334,7 @@ It’s been a tough ride, to say the least, but I’m immensely grateful for my 
 
 I’m thankfully continuing to get better and better over time. Last month I went scuba diving in the Great Barrier Reef, and in December I’m flying to Nepal to do Everest Base Camp. In true growth PM fashion, I also successfully converted my girlfriend to fiancée!
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8d606484-6bf2-4c1d-9c9c-f7d92d1fc528_1200x1600.png)
+![Image from How a traumatic brain injury made me a better PM—and person](https://substack-post-media.s3.amazonaws.com/public/images/8d606484-6bf2-4c1d-9c9c-f7d92d1fc528_1200x1600.png)
 
 All of us will experience a major decline in health at some point. That’s life, until the day we’re no longer here. However, we can maximize the probability of staying healthy over the long run by maintaining positive habits and lifestyle choices.
 
@@ -346,7 +346,7 @@ I consider myself fortunate to have experienced firsthand what it’s like to be
 
 *Finally, here’s a handy checklist of all of Amol’s lessons:*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5986b10d-565a-4abc-ab79-8fc9cecd07af_1545x2000.png)
+![Image from How a traumatic brain injury made me a better PM—and person](https://substack-post-media.s3.amazonaws.com/public/images/5986b10d-565a-4abc-ab79-8fc9cecd07af_1545x2000.png)
 
 *Have a fulfilling and productive week 🙏*
 

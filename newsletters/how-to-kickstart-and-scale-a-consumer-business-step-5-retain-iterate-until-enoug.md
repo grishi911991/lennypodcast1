@@ -4,10 +4,10 @@ subtitle: "How to know if you’ve got product-market fit, how to iterate toward
 date: "2022-08-09"
 type: "newsletter"
 tags: ["growth", "startups", "strategy", "b2c", "design", "analytics"]
-word_count: 9595
+word_count: 9805
 ---
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/72ed7b91-9bc1-44b5-827b-3ba9d959eb6a_4096x2048.png)
+![Image from How to kickstart and scale a consumer business—Step 5: RETAIN: Iterate until](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/72ed7b91-9bc1-44b5-827b-3ba9d959eb6a_4096x2048.png)
 
 Welcome to part five (omg almost the end!) of our six-part series on kickstarting and scaling a consumer business. If you’re just joining us, here’s where we’re at:
 
@@ -33,7 +33,7 @@ Again, a disclaimer: following these steps (or any steps) will not guarantee you
 
 Let’s get into it.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9f3dd93c-edb3-4c01-a676-052d62d985b8_4096x2048.png)
+![Image from How to kickstart and scale a consumer business—Step 5: RETAIN: Iterate until](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9f3dd93c-edb3-4c01-a676-052d62d985b8_4096x2048.png)
 
 Building something people want, and making money doing it at scale, is extraordinarily hard. [Ninety percent of all startups fail](https://explodingtopics.com/blog/startup-failure-stats), [75% of venture-backed startups don’t return cash to their investors](https://www.wsj.com/articles/SB10000872396390443720204578004980476429190#:~:text=About%20three%2Dquarters%20of%20venture%2Dbacked%20firms%20in%20the%20U.S.%20don%27t%20return%20investors%27%20capital%2C%20according%20to%20recent%20research%20by%20Shikhar%20Ghosh%2C%20a%20senior%20lecturer%20at%20Harvard%20Business%20School.), and the vast majority of startups [run out of money](https://www.cbinsights.com/research/startup-failure-reasons-top/) before finding product-market fit.
 
@@ -59,7 +59,7 @@ Here are the four clearest signs, in decreasing levels of confidence, that you h
 
 There’s no better way to tell that people want your product than by people’s revealed preferences: using, and continuing to use, your product. In other words, retention.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/82a4aa1c-5205-431c-abc1-6fd3b859a878_800x604.png)
+![Image from How to kickstart and scale a consumer business—Step 5: RETAIN: Iterate until](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/82a4aa1c-5205-431c-abc1-6fd3b859a878_800x604.png)
 
 There are a few ways to look at retention, but the most informative is to look at what’s called cohort-based retention: the percentage of users who continue to use your product x months/weeks/days later.
 
@@ -67,7 +67,7 @@ You measure cohort retention by bucketing all the users who joined during a cert
 
 You can track this data either as a table:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3050de6e-5634-47e2-accc-9ccfe0c63cb8_1456x1018.png)
+![Image from How to kickstart and scale a consumer business—Step 5: RETAIN: Iterate until](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3050de6e-5634-47e2-accc-9ccfe0c63cb8_1456x1018.png)
 
 Or as a curve, which is often more interesting:
 
@@ -181,7 +181,7 @@ Many question the validity of this survey approach (and surveys in general), but
 
 For more advice on interviewing your users around PMF, [don’t miss this great post by Matt Gallivan](https://www.lennysnewsletter.com/p/interviewing-users-for-product-market) (Sr. Director of Product Research at Slack), and for much more, read [how Rahul Vohra operationalized this PMF survey](https://review.firstround.com/how-superhuman-built-an-engine-to-find-product-market-fit) to iterate Superhuman toward product-market fit.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/83aece46-f751-4109-9ddb-e25413b2d3ce_2056x1157.png)
+![Image from How to kickstart and scale a consumer business—Step 5: RETAIN: Iterate until](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/83aece46-f751-4109-9ddb-e25413b2d3ce_2056x1157.png)
 
 ### Sign #4 of PMF: Visceral excitement
 
@@ -197,7 +197,7 @@ Finally, if you’re just at the idea or early prototype stage, without any data
 
 Kind of like this:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b74de1f3-ad18-45d6-baf3-44c7ee03fb6b_500x381.gif)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d05df695-59b8-43b2-a74a-402c4db03f2c_380x177.gif)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/61fe9886-ade5-49f4-aa38-47c74e008f45_356x200.gif)
+![Image from How to kickstart and scale a consumer business—Step 5: RETAIN: Iterate until](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b74de1f3-ad18-45d6-baf3-44c7ee03fb6b_500x381.gif)![Image from How to kickstart and scale a consumer business—Step 5: RETAIN: Iterate until](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d05df695-59b8-43b2-a74a-402c4db03f2c_380x177.gif)![Image from How to kickstart and scale a consumer business—Step 5: RETAIN: Iterate until](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/61fe9886-ade5-49f4-aa38-47c74e008f45_356x200.gif)
 
 Why does it need to be this strong? Because if it isn’t immediately blowing people’s minds, they will quickly forget and move on to the next shiny app. You need them to not want to let go.
 
@@ -217,7 +217,7 @@ Why does it need to be this strong? Because if it isn’t immediately blowing pe
 
 Here’s a summary of how long it took today’s biggest B2C companies to find product-market fit after launching:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b5a35a80-d754-4264-a944-4273a785f9e8_3654x3286.png)
+![Image from How to kickstart and scale a consumer business—Step 5: RETAIN: Iterate until](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b5a35a80-d754-4264-a944-4273a785f9e8_3654x3286.png)
 
 **A few takeaways (and you’ll find their stories below):**
 
@@ -235,11 +235,11 @@ Here’s a summary of how long it took today’s biggest B2C companies to find p
 4. **Milestone:** Glimmers early on, and with steady and consistent growth you hit a meaningful milestone that finally tells you it’s working (usually takes 6-24 months)
 5. **Grind:** 2-10 years of iterating, and eventually you get there
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3040e25c-c3a5-4a44-98da-edc425affc11_2400x1582.png)
+![Image from How to kickstart and scale a consumer business—Step 5: RETAIN: Iterate until](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3040e25c-c3a5-4a44-98da-edc425affc11_2400x1582.png)
 
 Plus, a sixth, sad, archetype (let’s call it **15 minutes of fame**) that initially looks like PMF, but then fizzles out.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5309b9d5-d2c3-4cd7-b2c5-41c7562b5b58_2400x1582.png)
+![Image from How to kickstart and scale a consumer business—Step 5: RETAIN: Iterate until](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5309b9d5-d2c3-4cd7-b2c5-41c7562b5b58_2400x1582.png)
 
 *Shoutout to [Alex Ross](https://twitter.com/AreteRoss/status/1556367453554413569) ([Greg app](https://greg.app/)) and [Hayley Barna](https://firstround.com/person/hayley-barna/#mystory) ([First Round Capital](https://firstround.com/)) for inspiring these archetype names.*
 
@@ -371,7 +371,7 @@ Below are stories from founders sharing what it took for them to find PMF, acros
 >
 > —[Rahul Vohra](https://www.linkedin.com/in/rahulvohra/), CEO and co-founder
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f26f716c-714c-4a25-9b43-6c5ffc063e5c_640x360.png)
+![Image from How to kickstart and scale a consumer business—Step 5: RETAIN: Iterate until](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f26f716c-714c-4a25-9b43-6c5ffc063e5c_640x360.png)
 
 **Product Hunt (~3 months):**
 
@@ -481,7 +481,7 @@ But that’s just the beginning. For **True Product-Market Fit**, aka building a
 
 I call this “True Product-Market Fit”:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b40c4531-24a9-4bf8-972c-982a6cd1045c_2400x1350.png)
+![Image from How to kickstart and scale a consumer business—Step 5: RETAIN: Iterate until](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b40c4531-24a9-4bf8-972c-982a6cd1045c_2400x1350.png)
 
 [Michael Seibel](https://www.youtube.com/watch?v=FBOLk9s9Ci4&t=521s), co-founder of Justin.tv (aka Twitch), shared a perfect illustration of this trifecta (or lack thereof):
 
@@ -659,7 +659,7 @@ See you next week!
 
 [Join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to get bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from How to kickstart and scale a consumer business—Step 5: RETAIN: Iterate until](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join the collective to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

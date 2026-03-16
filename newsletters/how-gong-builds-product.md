@@ -4,7 +4,7 @@ subtitle: "Co-founder and chief product officer Eilon Reshef on autonomy, OKRs, 
 date: "2024-01-23"
 type: "newsletter"
 tags: ["design", "leadership", "b2b", "organization", "newsletter", "analytics"]
-word_count: 4631
+word_count: 4691
 ---
 
 *P.S. Don’t miss **[Lennybot](https://www.lennybot.com/)** ✨ (an AI chatbot trained on my newsletter posts, podcast interviews, and more) and my new **[swag store](https://lennyswag.com/)** (great gifts for your favorite PM, or yourself!).*
@@ -31,7 +31,7 @@ To learn more about Gong, check out their [website](https://www.gong.io/), [demo
 
 # How Gong builds product
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/166b5927-a571-48f5-b014-33fa2562ca8f_6000x4000.jpeg)
+![Image from How Gong builds product](https://substack-post-media.s3.amazonaws.com/public/images/166b5927-a571-48f5-b014-33fa2562ca8f_6000x4000.jpeg)
 
 ### **1. How far out do you plan in detail, and how has that evolved over the years?**
 
@@ -53,11 +53,11 @@ Each quarter, we run a trimmed-down version of this process. Oftentimes, there i
 
 Here’s the first page of our FY2024 Q3 plan (8-10/2023):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/344853f9-6385-4566-965e-3ec272ab71bc_597x791.png)
+![Image from How Gong builds product](https://substack-post-media.s3.amazonaws.com/public/images/344853f9-6385-4566-965e-3ec272ab71bc_597x791.png)
 
 We also provide an abridged version of the high-level rocks, for executive consumption:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/39fb50b2-f12b-4555-824a-fb329101fc0d_924x519.png)
+![Image from How Gong builds product](https://substack-post-media.s3.amazonaws.com/public/images/39fb50b2-f12b-4555-824a-fb329101fc0d_924x519.png)
 
 Also during this process, we provide (relatively light) updates to the annual plan. In principle, we aim to provide a rolling 12-month window of the plan, with a decreasing level of clarity.
 
@@ -79,7 +79,7 @@ Now that we’re bigger, pods are assembled into “groups,” and each group ro
 
 The structure is along the lines below:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b20d1ef8-4a09-41d8-a1a6-16b267008d07_1600x580.png)
+![Image from How Gong builds product](https://substack-post-media.s3.amazonaws.com/public/images/b20d1ef8-4a09-41d8-a1a6-16b267008d07_1600x580.png)
 
 While this works in theory, we do have exceptions.
 
@@ -137,7 +137,7 @@ The engineering team uses Jira for the development lifecycle, which includes bug
 
 Here’s a typical Jira case:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a90ab930-9795-4485-9f16-bb3b03ff9a37_1260x399.png)
+![Image from How Gong builds product](https://substack-post-media.s3.amazonaws.com/public/images/a90ab930-9795-4485-9f16-bb3b03ff9a37_1260x399.png)
 
 However, the product team does not “live” in Jira. In fact, some product managers create Jira cases for features. Some don’t even do this.
 
@@ -147,7 +147,7 @@ For new product capabilities, the PM and UX teams use Productboard to collect in
 
 Here’s a typical view of our Productboard instance:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/baeb5573-a970-4480-9a06-eddd2bfaaefe_1441x394.png)
+![Image from How Gong builds product](https://substack-post-media.s3.amazonaws.com/public/images/baeb5573-a970-4480-9a06-eddd2bfaaefe_1441x394.png)
 
 As we’ve scaled, we found out that having a dedicated person to filter and route the Productboard features is helpful, since this way the PMs can focus on the substance versus the mechanics of that tool.
 
@@ -155,7 +155,7 @@ We use Airtable quite heavily to organize our high-level feature release plan. A
 
 Here’s a partial view of our release tracker:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a0837971-54e9-4655-b9f4-020bc054bce0_1600x350.png)
+![Image from How Gong builds product](https://substack-post-media.s3.amazonaws.com/public/images/a0837971-54e9-4655-b9f4-020bc054bce0_1600x350.png)
 
 In terms of bugs, we’ve taken a pretty aggressive approach (some may say controversial) and decided that bugs would be handled by engineering, versus product. Our assumption is that engineers have enough business context to assess the severity and priority of each bug. And that most bugs take less time to fix than to prioritize. This way, the engineering teams (and oftentimes the engineering team manager) prioritize and fix the bugs. If a bug requires a disproportionate amount of time, they’d flag it to the product manager and they’d make a joint decision.
 
@@ -203,11 +203,11 @@ A couple of years ago, I documented the principles behind the assignment:
 
 Here’s an example of a business background we gave candidates a while back.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/27537e88-1c29-4c0d-94ae-8becfb2cade1_1238x696.png)
+![Image from How Gong builds product](https://substack-post-media.s3.amazonaws.com/public/images/27537e88-1c29-4c0d-94ae-8becfb2cade1_1238x696.png)
 
 And the customer needs:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e0e4906d-5ba9-44ba-b762-24b87fb03b2a_1238x696.png)
+![Image from How Gong builds product](https://substack-post-media.s3.amazonaws.com/public/images/e0e4906d-5ba9-44ba-b762-24b87fb03b2a_1238x696.png)
 
 Given that Gong’s solution includes a conversation intelligence product, and given that all our customer meetings are recorded, we always give candidates snippets of related conversations with customers, so they can sense the real need.
 
@@ -233,7 +233,7 @@ Now that the company is bigger, this is hard to maintain. But several team membe
 
 Here’s a photo I was able to dig up from one of the toasts. You’ll see the alcohol and, this time, also some cakes.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/eac6c978-3c4f-4a95-8835-e61e9ef75ef9_1600x1200.jpeg)
+![Image from How Gong builds product](https://substack-post-media.s3.amazonaws.com/public/images/eac6c978-3c4f-4a95-8835-e61e9ef75ef9_1600x1200.jpeg)
 
 *Thank you, Eilon! Follow him on [LinkedIn](https://www.linkedin.com/in/eilonreshef/) and [X](https://twitter.com/eilonreshef), and to learn more about Gong, check out their [website](https://www.gong.io/), [demo page](https://www.gong.io/demo/), and new [AI platform](https://www.gong.io/product/ai/).*
 

@@ -4,7 +4,7 @@ subtitle: "Benchmarks and advice for increasing your activation rate, based on a
 date: "2022-10-25"
 type: "newsletter"
 tags: ["growth", "design", "b2b", "newsletter", "strategy", "leadership"]
-word_count: 3065
+word_count: 3105
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*
@@ -22,7 +22,7 @@ Increasing activation rate is one of the highest-leverage growth levers across m
 
 To finally get you an answer, I teamed up with [Yuriy Timen](https://www.linkedin.com/in/yuriytimen/) (growth advisor and [recent podcast guest](https://www.lennyspodcast.com/how-to-grow-a-subscription-business-yuriy-timen-grammarly-canva-airtable/)) to run a global benchmarking survey, asking readers to contribute their activation rate and what they’ve learned about increasing it. We exceeded our expectations and ended up with over 500 responses, which I believe is the largest survey of its kind. Here’s a sampling of products represented in this survey:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8b155a38-2fd3-4dac-8b74-8272a20f9f24_4000x2000.png)
+![Image from What is a good activation rate](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8b155a38-2fd3-4dac-8b74-8272a20f9f24_4000x2000.png)
 
 Below, you’ll find GOOD and GREAT activation rates (by product type), the most common ways to increase activation rates, examples of great activation milestones, and a bunch of advice for setting and improving your activation rates.
 
@@ -34,7 +34,7 @@ And finally, if you filled out [our survey](https://form.typeform.com/to/d6MFIBA
 
 Let’s get into it.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5c9f01f5-5a7b-4c83-be1e-b3296b334dc2_2048x1024.png)
+![Image from What is a good activation rate](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5c9f01f5-5a7b-4c83-be1e-b3296b334dc2_2048x1024.png)
 
 ## 1. What is activation rate?
 
@@ -66,7 +66,7 @@ In the survey, we looked at activation rates by eight product types:
 
 Below are some of the most common activation milestones, categorized by product type:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6abe4714-0ba1-4b9d-98df-0e159b4ccbf1_2400x3556.png)
+![Image from What is a good activation rate](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6abe4714-0ba1-4b9d-98df-0e159b4ccbf1_2400x3556.png)
 
 A few of our favorite examples of activation milestones:
 
@@ -93,7 +93,7 @@ For just SaaS products (removing marketplaces, e-commerce, and DTC), the **avera
 
 Here’s what activation rates look like by individual product types:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8a395e25-1c25-48d2-aa0f-35f486280d0f_2792x3166.png)
+![Image from What is a good activation rate](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8a395e25-1c25-48d2-aa0f-35f486280d0f_2792x3166.png)
 
 #### Why such variance in activation rates?
 
@@ -333,7 +333,7 @@ Share how you set activation milestone
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from What is a good activation rate](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join the collective to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

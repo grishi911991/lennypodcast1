@@ -4,7 +4,7 @@ subtitle: "Metrics to focus on, what tools to use, and how to best visualize and
 date: "2020-10-20"
 type: "newsletter"
 tags: ["growth", "analytics", "pricing", "b2b", "startups", "design"]
-word_count: 825
+word_count: 840
 ---
 
 > ## **Q: I’m curious what metrics early-stage bottom-up SaaS startups track and how they visualize these metrics –– especially metrics other than MRR and revenue?**
@@ -109,6 +109,6 @@ Courtesy of [@craigzingerline](https://twitter.com/craigzingerline/status/13122
 
 Courtesy of [@garrett\_wj](https://twitter.com/garrett_wj/status/1312422060845608966?s=20):
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/43f69af0-d6cd-414d-a2ca-74bc894389ad_828x852.jpeg)](https://substackcdn.com/image/fetch/$s_!m6k4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F43f69af0-d6cd-414d-a2ca-74bc894389ad_828x852.jpeg)
+[![Image from The most important bottom-up SaaS metrics to track (and how to best visualize](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/43f69af0-d6cd-414d-a2ca-74bc894389ad_828x852.jpeg)](https://substackcdn.com/image/fetch/$s_!m6k4!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F43f69af0-d6cd-414d-a2ca-74bc894389ad_828x852.jpeg)
 
 [Subscribe to continue reading 👉](https://www.lennyrachitsky.com/subscribe)

@@ -4,7 +4,7 @@ subtitle: "Insights from 17 of today's biggest marketplaces, including Airbnb, D
 date: "2019-11-20"
 type: "newsletter"
 tags: ["strategy", "growth", "newsletter", "design", "startups", "career"]
-word_count: 2533
+word_count: 2553
 ---
 
 > “Everyone's always looking for the hack - what's the channel that will unlock something big? But every time we looked for a reason we weren't growing, it always came back to the basics –– selection, delivery quality, pricing. That's it. Always come back to first principles. Whenever we made a mistake, we forgot this.”
@@ -67,7 +67,7 @@ With those caveats in mind, let’s dive in!
 
 Once a marketplace business is operating, supply (i.e. restaurants, homes, drivers) happily serve demand (i.e. eaters, travelers, passengers). However, when your marketplace is just getting started, and you have neither supply nor demand, **it’s challenging to get the flywheel going. You must convince one side of the marketplace to commit before the other side.** For example, without restaurants onboard, a customer looking for food has no reason to check your app. And without customers using your app, restaurants have very little reason to spend time onboarding onto your platform. This is known as the “chicken-and-egg problem”, and solving it is one of the biggest barriers to launching a marketplace business. Below, and over the next few posts, we’ll walk through the steps that the biggest marketplaces worked through in order to crack this problem. Also, here’s a cheat sheet:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a7da5fd8-bbf4-4c66-af5e-cf03056d575f_2135x1686.png)
+![Image from How to kickstart and scale a marketplace business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a7da5fd8-bbf4-4c66-af5e-cf03056d575f_2135x1686.png)
 
 ### Step 1: Constrain the marketplace 🔬
 
@@ -75,7 +75,7 @@ Once a marketplace business is operating, supply (i.e. restaurants, homes, drive
 
 The research points to two ways to constrain a marketplace: (1) by **geography**, and (2) by **category**. If the offering requires supply and demand to be in the same physical location, the constraint is always geographical (e.g. a limited set of markets). Otherwise, it’s category-based (e.g. handmade goods). And the one exception to this rule, Thumbtack, is a fascinating case study in and of itself.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e2802120-0e27-4daf-a03b-38bec7453147_1900x860.png)
+![Image from How to kickstart and scale a marketplace business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e2802120-0e27-4daf-a03b-38bec7453147_1900x860.png)
 
 #### If the service requires supply and demand to meet, it always started with a **geographical constraint (i.e. a single market)**
 

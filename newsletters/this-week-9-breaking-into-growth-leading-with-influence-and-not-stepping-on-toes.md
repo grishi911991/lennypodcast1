@@ -4,7 +4,7 @@ subtitle: "With special guest contributor Brian Balfour – Founder and CEO of 
 date: "2020-01-07"
 type: "newsletter"
 tags: ["leadership", "growth", "design", "newsletter", "startups", "strategy"]
-word_count: 2431
+word_count: 2445
 ---
 
 Hello and welcome to this week’s edition of my humble newsletter, where I attempt to answer your questions and offer candid advice about building product, driving growth, working with other humans, and anything else that’s stressing you out at the office 🤝
@@ -19,7 +19,7 @@ If you’re returning from the last edition (or the marketplace series), thank y
 
 On to this week’s questions…
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4417d797-40ad-4780-846f-9176566d9e05_480x360.gif)](https://substackcdn.com/image/fetch/$s_!lpwS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F4417d797-40ad-4780-846f-9176566d9e05_480x360.gif)
+[![Image from This Week #9: Breaking into growth, leading with influence, and (not) stepping](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4417d797-40ad-4780-846f-9176566d9e05_480x360.gif)](https://substackcdn.com/image/fetch/$s_!lpwS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F4417d797-40ad-4780-846f-9176566d9e05_480x360.gif)
 
 ### Q: How does one break into a “growth” role?
 
@@ -41,7 +41,7 @@ Instead, they want to see that you are really strong at the foundational tools a
 
 This week’s featured open role comes from a company that I’ve increasingly come to both rely on and respect: **[Wealthfront](https://www.wealthfront.com/).**
 
-**[Wealthfront is hiring a Senior Product Manager for their fast-growing Cash product — click here to learn more](http://bit.ly/wealthfront-senior-pm-cash)** 👈
+**[Wealthfront is hiring a Senior Product Manager for their fast-growing Cash product — click here to learn more](https://bit.ly/wealthfront-senior-pm-cash)** 👈
 
 Not only do I keep some of my own savings with Wealthfront, and have friends who work there and love it, I’ve also been eating up all of the wisdom that their CEO Andy Rachleff has been sharing lately. Don’t miss [his chat about PMF with Mike Maples Jr.](https://tim.blog/2019/11/25/starting-greatness-mike-maples/) and [this chat with Jason Calacanis](https://thisweekinstartups.com/e1002-wealthfront-ceo-co-founder-andy-rachleff-on-hitting-escape-velocity-at-wealthfront-pioneering-self-driving-money-for-consumers-shares-insights-on-product-building-in-1980s-vs-today/) about investing, startups, and fintech. Before Wealthfront, Andy co-founded a VC firm you may have heard of…Benchmark Captial.
 
@@ -49,7 +49,7 @@ I’m asking every company that I feature to share a piece of wisdom with our re
 
 > "Design exclusively for our target customer" is one of Wealthfront's most important product principles. We take this to an extreme: we will periodically fire non-target customers who demand things we know we will never build. Our success depends on delighting our customers, and this segment will never be satisfied with our product. If we will never delight them, we believe it's better not to serve them. This enables our product, design, and engineering teams to remain laser-focused on delivering delightful product experiences to the customers that matter to our growth and success.
 
-Thanks, [Wealthfront](http://bit.ly/wealthfront-senior-pm-cash)!
+Thanks, [Wealthfront](https://bit.ly/wealthfront-senior-pm-cash)!
 
 ### Q: In your articles, you discuss the importance of leading via influence, rather than authority. How do you influence getting something out the door if you are burdened by excessive bureaucracy? I've experienced trivially small bugfixes get ping-ponged to the EM, VP, other PM's, and even to the CEO. Instead of 2 minutes, it becomes a 2-week issue with an excessive number of people involved.
 

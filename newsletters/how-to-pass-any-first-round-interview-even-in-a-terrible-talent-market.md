@@ -4,7 +4,7 @@ subtitle: "Learn how to get that strong yes without burning yourself out with in
 date: "2023-07-04"
 type: "newsletter"
 tags: ["career", "design", "leadership", "newsletter", "strategy", "engineering"]
-word_count: 4936
+word_count: 5062
 ---
 
 *👋 Hey, Lenny here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
@@ -22,7 +22,7 @@ This week’s post comes from the amazing [Coach Erika](https://coacherika.co/).
 
 For more, follow Coach Erika on [LinkedIn](https://www.linkedin.com/in/egemzer/), [Twitter](https://twitter.com/ErikaCoaches/), and definitely check out her newsletter, [The Career Whispers](https://thecareerwhispers.substack.com/).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f3cbfb8d-5a19-41db-83bb-454801ac8d4c_8000x4000.png)
+![Image from How to pass any first-round interview (even in a terrible talent market)](https://substack-post-media.s3.amazonaws.com/public/images/f3cbfb8d-5a19-41db-83bb-454801ac8d4c_8000x4000.png)
 
 Today I’m going to teach you how to pass any first-round interview in tech, even in a difficult talent market.
 
@@ -40,7 +40,7 @@ Interviews are *very* expensive for employers (time, coordination, resources, op
 
 ### How first-round interviews fit in the broader interview process
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e24a39eb-70f0-4521-8536-7fc73f709c48_1408x1056.png)
+![Image from How to pass any first-round interview (even in a terrible talent market)](https://substack-post-media.s3.amazonaws.com/public/images/e24a39eb-70f0-4521-8536-7fc73f709c48_1408x1056.png)
 
 By the time you get to a first-round interview, you likely have already:
 
@@ -141,7 +141,7 @@ You can use mirroring in your interview process. How? Use *their* language when 
 
 **Example:**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cdc0f0ea-c0a4-41d9-bd5e-b8a066f9cd8d_926x840.png)![](https://substack-post-media.s3.amazonaws.com/public/images/12908a0e-5733-479c-95d7-e5cab50dfa48_1422x1002.png)
+![Image from How to pass any first-round interview (even in a terrible talent market)](https://substack-post-media.s3.amazonaws.com/public/images/cdc0f0ea-c0a4-41d9-bd5e-b8a066f9cd8d_926x840.png)![Image from How to pass any first-round interview (even in a terrible talent market)](https://substack-post-media.s3.amazonaws.com/public/images/12908a0e-5733-479c-95d7-e5cab50dfa48_1422x1002.png)
 
 In the interview, use their language when you describe your experiences: *“When I was **on-call** for a **multi-datacenter system**, I diagnosed and **resolved a major technical issue** and ensured services were restored. Later, I wrote **automation** to programmatically detect this type of issue in the future.”*
 
@@ -157,7 +157,7 @@ Writing down the answers to hundreds of behavioral questions is a common way I s
 
 To avoid burnout and get better results, I instead coach candidates to pick three to five recent major projects in their careers, and then remember *every single detail they can recall* about those projects, for example:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a89baa80-568b-4c2f-830e-89fb76cf488a_1528x1172.png)
+![Image from How to pass any first-round interview (even in a terrible talent market)](https://substack-post-media.s3.amazonaws.com/public/images/a89baa80-568b-4c2f-830e-89fb76cf488a_1528x1172.png)
 
 Writing all of this down will help you reference the details before future interviews (especially if you have an extended job search, as is common in difficult talent markets like the one we’re experiencing this year).
 
@@ -191,7 +191,7 @@ A refresher on the STAR method if you’re unfamiliar or haven’t interviewed r
 - **A:** Action—what you did to solve the problem and deliver outcomes
 - **R:** Result—the impact of your actions
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b3807284-9c75-4e8e-a246-fc8477c43660_1418x572.png)
+![Image from How to pass any first-round interview (even in a terrible talent market)](https://substack-post-media.s3.amazonaws.com/public/images/b3807284-9c75-4e8e-a246-fc8477c43660_1418x572.png)
 
 Simple, right? Yet there’s more to it…
 
@@ -445,7 +445,7 @@ Results:
 
 If you’re a running fan, you know that the Boston Marathon is often won or lost at one single point in the race—Heartbreak Hill—including in this year’s marathon.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/411e91cc-8d95-41ec-965c-7205be82bb44_1600x1200.png)
+![Image from How to pass any first-round interview (even in a terrible talent market)](https://substack-post-media.s3.amazonaws.com/public/images/411e91cc-8d95-41ec-965c-7205be82bb44_1600x1200.png)
 
 Interviews are often won or lost by the questions *you* ask the interviewer at the end. Half of the battle is preparing well and showing up to answer *the interviewer’s*questions; the other half is asking *them*questions that get them thinking (and make you stand out).
 
@@ -465,13 +465,13 @@ An example of a high-signal question that one of my coaching clients formulated 
 
 > *In your three years at Cruise, the privacy world has expanded, with the CCPA and other states discussing more regulations for consumer privacy—how has this impacted the nature of your work, and what do you see as the biggest challenge or area of focus as Cruise continues to expand to new geos?*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7f60af5f-e193-4008-a225-c39cd2439e3c_1001x599.png)
+![Image from How to pass any first-round interview (even in a terrible talent market)](https://substack-post-media.s3.amazonaws.com/public/images/7f60af5f-e193-4008-a225-c39cd2439e3c_1001x599.png)
 
 **🎉 Voilà!** You’re ready for your next interview.
 
 Here’s a recap checklist you can use for your next first-round interview prep:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f0c83e45-ddbf-45e9-a336-b429af8edfa0_2000x1882.png)
+![Image from How to pass any first-round interview (even in a terrible talent market)](https://substack-post-media.s3.amazonaws.com/public/images/f0c83e45-ddbf-45e9-a336-b429af8edfa0_2000x1882.png)
 
 **Some timing guidelines:**
 

@@ -4,7 +4,7 @@ subtitle: "The rise of ICs, the unexpected salary dip for managers, why salary o
 date: "2024-10-22"
 type: "newsletter"
 tags: ["leadership", "design", "newsletter", "product-management", "career", "strategy"]
-word_count: 2775
+word_count: 2863
 ---
 
 *👋 Hey, Lenny here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. If you’re not a subscriber, here’s what you missed this month:*
@@ -20,7 +20,7 @@ word_count: 2775
 
 I’m thrilled to share part two of the Lenny’s Newsletter Compensation survey results. I suspect this is the edition most of you have been waiting for: in-depth compensation benchmarks for product manager roles by level. Also, a few surprises. Credit to [Louise Beryl](https://www.linkedin.com/in/louise-beryl-13225833/) for designing, analyzing, and articulating the most interesting findings from this (massive) survey. Also, a big thank you to [Pave](https://www.pave.com/benchmarking) for helping us sanity-check these numbers.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ba580a7a-9986-47b0-8695-9a52e9d9f80a_4000x2000.png)
+![Image from How much do U.S. product managers really make?](https://substack-post-media.s3.amazonaws.com/public/images/ba580a7a-9986-47b0-8695-9a52e9d9f80a_4000x2000.png)
 
 Salary transparency is an increasingly important topic in tech, as professionals are keen to maximize their compensation, and companies are looking to hire and retain top talent. Many states have also recently passed pay transparency legislation in order to promote more equitable outcomes for workers across industries. With comp on everyone’s minds, we want to help U.S. product managers at all levels understand current salary trends and provide useful benchmarks to guide discussions and career planning.
 
@@ -42,7 +42,7 @@ We found that leveling up within the individual contributor track can lead to si
 
 However, when comparing senior ICs at private versus publicly traded companies, there isn’t a major difference in the percentage earning higher wages—**33.44%** at private companies versus **36%** at publicly traded ones. This small difference is mainly due to a few senior ICs at publicly traded companies making $300K to $400K, a salary range not seen among private companies in our dataset.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5990e974-fb58-4f49-9a88-e2cfa1a0abfe_2592x1862.png)
+![Image from How much do U.S. product managers really make?](https://substack-post-media.s3.amazonaws.com/public/images/5990e974-fb58-4f49-9a88-e2cfa1a0abfe_2592x1862.png)
 
 #### **2. There’s a surprising dip in salary at a manager level**
 
@@ -52,7 +52,7 @@ One of the more unexpected findings was a salary dip when moving from senior IC 
 
 **Which level in management matches the numbers we see for senior ICs?** Senior ICs are most closely matched to senior managers, particularly comparing quartiles and median salaries. That said, senior ICs still have a higher mode salary band of $175K to $200K compared with $150K to $175K for senior managers, and senior IC roles have a tighter salary range between the low and high points in the range than senior manager roles.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6dbaa03b-d04d-49fc-8fa4-42cb1b5793c8_2160x2186.png)
+![Image from How much do U.S. product managers really make?](https://substack-post-media.s3.amazonaws.com/public/images/6dbaa03b-d04d-49fc-8fa4-42cb1b5793c8_2160x2186.png)
 
 To be sure, more senior and executive levels of management outpace on average the senior IC roles surveyed here; nevertheless, the data reveal that senior ICs are well compensated for their high level of expertise.
 
@@ -64,7 +64,7 @@ Does money buy happiness, as the old adage goes? In our data, the correlation be
 
 Let’s further break down base salaries for U.S. product managers, starting with ICs and moving up through management and executive roles.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/13eb0c3f-6184-48e0-af44-64ca79323a79_2160x2696.png)
+![Image from How much do U.S. product managers really make?](https://substack-post-media.s3.amazonaws.com/public/images/13eb0c3f-6184-48e0-af44-64ca79323a79_2160x2696.png)
 
 The box plot above shows where the bulk of our data lies and provides a snapshot of its spread and variability, making it easy to compare different datasets. Here’s how to interpret the key parts:
 
@@ -78,13 +78,13 @@ The box plot shows a wider distribution of salary midpoints for more senior role
 
 Below is a different view of the same data on the distribution of salary for U.S. product managers across levels. It shows key statistics, such as lowest and highest salary bands reported and percentiles, including the median salary band (or 50th percentile). For example, the C-Suite has a median salary band of $275,000-$299,999 and a wide salary range from $50,000-$599,999. In contrast, Entry-level IC roles have a median salary band of $100,000-$124,999 and a tighter salary range from $49,999 or less to $175,000-$199,999. The data highlights the progression of salaries across levels, with higher-ranking roles generally having higher medians and wider salary ranges.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1159d899-de41-4f86-8a27-026da2ccdf5f_4198x1862.png)
+![Image from How much do U.S. product managers really make?](https://substack-post-media.s3.amazonaws.com/public/images/1159d899-de41-4f86-8a27-026da2ccdf5f_4198x1862.png)
 
 ## How we created the benchmarks
 
 As we mentioned at the outset, function, geography, and level have the biggest impact on salary. At a high level, the charts below show the distribution of salary bands (annual cash only in USD, not including equity or bonuses) for product managers at three different levels—individual contributor (IC, does not oversee people), people manager (oversees ICs), and executive (oversees people managers)—and compares those who work from the U.S. to those who work outside of the U.S. Even with a quick glance, you can see how the U.S. salary bands (orange bars) skew higher than salary bands for those working outside of the U.S. (blue bars).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b7435801-0a3c-4211-9006-793e55fa2249_1600x954.png)![](https://substack-post-media.s3.amazonaws.com/public/images/be7fe444-1dac-42da-87b5-01e7a3784a9f_1600x954.png)![](https://substack-post-media.s3.amazonaws.com/public/images/e95f4432-3ce8-4972-8ab0-626e669111e6_1600x954.png)
+![Image from How much do U.S. product managers really make?](https://substack-post-media.s3.amazonaws.com/public/images/b7435801-0a3c-4211-9006-793e55fa2249_1600x954.png)![Image from How much do U.S. product managers really make?](https://substack-post-media.s3.amazonaws.com/public/images/be7fe444-1dac-42da-87b5-01e7a3784a9f_1600x954.png)![Image from How much do U.S. product managers really make?](https://substack-post-media.s3.amazonaws.com/public/images/e95f4432-3ce8-4972-8ab0-626e669111e6_1600x954.png)
 
 **Job levels vs. years of experience:** Years of experience—often assumed to be a major predictor of salary—is actually an anti-pattern when it comes to compensation. CEO Matt Schulman at Pave explains, “Here’s why: A product professional with 10 years of experience could be at an IC 5 level at one company and an IC 3 level at another. So saying, ‘This is how much someone with 10 years of experience makes’ implies a direct relationship between experience and compensation. But in reality, the more important relationship is between level and salary, and years of experience is only a correlated variable to job level.”
 

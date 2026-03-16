@@ -4,7 +4,7 @@ subtitle: "Step-by-step tactics for facing your fears and making the ask—inclu
 date: "2024-08-06"
 type: "newsletter"
 tags: ["leadership", "design", "newsletter", "career", "analytics", "product-management"]
-word_count: 4573
+word_count: 4625
 ---
 
 ### Photos from recent reader meetups 🥰
@@ -13,11 +13,11 @@ If you’d like to attend (or host!) a meetup, join our paid subscriber Slack an
 
 People sometimes believe that asking for help will make them look weak, or even incapable of doing their job. But in fact, it’s the complete opposite. Every successful person you know became successful *because* they were skilled at asking for help. What I’ve heard repeatedly from the many leaders I’ve met, and have found to be true in my own career, is that knowing when and how to enlist support is a career unlock. **You’re slowing your trajectory if you don’t build this muscle.**
 
-In her phenomenal inaugural guest post, [Newsletter Fellow](https://www.lennysnewsletter.com/p/meet-your-lennys-newsletter-fellows) [Natalie Rothfels](http://natalierothfels.com) shares a step-by-step guide for when, who, and how to ask for help, including how to get over your fears about asking for help, practical templates, example scripts, and tactical advice—rooted in her coaching practice and personal experience.
+In her phenomenal inaugural guest post, [Newsletter Fellow](https://www.lennysnewsletter.com/p/meet-your-lennys-newsletter-fellows) [Natalie Rothfels](https://natalierothfels.com) shares a step-by-step guide for when, who, and how to ask for help, including how to get over your fears about asking for help, practical templates, example scripts, and tactical advice—rooted in her coaching practice and personal experience.
 
-Natalie is an executive coach who works with co-founders and executive teams, helping them build interpersonal skills to become more effective leaders. She spent a decade as a product manager building educational tools at [Quizlet](https://quizlet.com/gb) and [Khan Academy](https://www.khanacademy.org/) and now helps leaders build their emotional intelligence, influence, relationships, and ability to navigate conflict. She is a certified Internal Family Systems practitioner and a facilitator for Stanford Graduate School of Business’s Interpersonal Dynamics course, aka “Touchy Feely.” She also recently launched [The Ripple Deck](http://rippledeck.com), a facilitation tool for building connection. You can follow her on [LinkedIn](https://www.linkedin.com/in/nrothfels) and [Twitter](https://x.com/natatouille).
+Natalie is an executive coach who works with co-founders and executive teams, helping them build interpersonal skills to become more effective leaders. She spent a decade as a product manager building educational tools at [Quizlet](https://quizlet.com/gb) and [Khan Academy](https://www.khanacademy.org/) and now helps leaders build their emotional intelligence, influence, relationships, and ability to navigate conflict. She is a certified Internal Family Systems practitioner and a facilitator for Stanford Graduate School of Business’s Interpersonal Dynamics course, aka “Touchy Feely.” She also recently launched [The Ripple Deck](https://rippledeck.com), a facilitation tool for building connection. You can follow her on [LinkedIn](https://www.linkedin.com/in/nrothfels) and [Twitter](https://x.com/natatouille).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ae90ef5d-8b2e-4d75-a5cf-7a52fdb31d1b_4000x2000.png)
+![Image from On asking for help (even when you really don’t want to)](https://substack-post-media.s3.amazonaws.com/public/images/ae90ef5d-8b2e-4d75-a5cf-7a52fdb31d1b_4000x2000.png)
 
 In late 2021, after pushing myself to the edge of burnout, I made it a goal to ask for help at least once a week.
 
@@ -37,7 +37,7 @@ This tendency to hold onto everything can be especially salient among product ma
 
 I’m writing this post now to share everything I’ve learned about asking for help so far. I’ll help you navigate the fears associated with asking and give you a toolkit for making your asks more effective, including template scripts you can start using today, based on the ones I created for myself and my clients.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8567dee3-950f-45bc-ba43-4b9459ae6fb7_1504x802.png)
+![Image from On asking for help (even when you really don’t want to)](https://substack-post-media.s3.amazonaws.com/public/images/8567dee3-950f-45bc-ba43-4b9459ae6fb7_1504x802.png)
 
 ## Step 1: Navigate the fear
 
@@ -125,7 +125,7 @@ Once you’ve navigated the fear, the next step is the big one: making the ask. 
 
 Start with this template. You don’t need to use all of its parts, nor in this exact sequence, nor with these specific words. Treat it as an example, and modify it based on the strength of the connection, overlap in your goals, and expertise of the recipient.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e3a478b5-00e0-42dd-9f87-9c8f16fabd5b_1600x1087.png)
+![Image from On asking for help (even when you really don’t want to)](https://substack-post-media.s3.amazonaws.com/public/images/e3a478b5-00e0-42dd-9f87-9c8f16fabd5b_1600x1087.png)
 
 1. **Signpost:** “I’d like to ask for your help with something.”
 2. **Clear request:** “Specifically, I need [type of help] with [specific task/problem].”
@@ -166,7 +166,7 @@ Now that we’ve covered how to structure your ask, you need to clarify what typ
 4. **Empathetic support:** Being a shoulder to lean on, providing supportive challenge, helping you access your own strengths or resourcefulness, being a mirror and reflecting back, mitigating interpersonal conflict. Think of this as a ship to help you navigate the stormy seas.
 5. **Advocacy:** Opening doors, championing you, holding you accountable, celebrating your wins, believing in you, providing new opportunities. Think of this as a propeller or catalyst.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1637abbd-b7cf-4d5f-8651-36ba098d015f_1600x1029.png)
+![Image from On asking for help (even when you really don’t want to)](https://substack-post-media.s3.amazonaws.com/public/images/1637abbd-b7cf-4d5f-8651-36ba098d015f_1600x1029.png)
 
 Meena benefited from seeking multiple types of help at once. She needed a combination of task progression (help with prioritizing work across teams) and advocacy (support in securing additional resources). Throughout our coaching, she also leaned on our sessions for emotional support to navigate the stress. As that became more comfortable, she started to seek additional support across her peers. It turned out that Meena was not the only one feeling the overwhelm. She enjoyed providing support for her peers as well, which reminded her how good it can feel on the other side of being asked.
 
@@ -283,7 +283,7 @@ I know the same is possible for you.
 2. Learn about [David Rock’s SCARF model](https://www.mindtools.com/akswgc0/david-rocks-scarf-model). Asking for help triggers threat responses for many of us. We are all wired to move away from interpersonal threats, but the good news is that we can help ourselves move toward rewards once we know what’s so threatening to us.
 3. Ed Batista’s [article on the importance of safety, trust, and intimacy](https://www.edbatista.com/2010/03/safety.html), the foundation for risk-taking and experimentation.
 
-*Thanks, Natalie! For more, check out her [website](https://natalierothfels.com/) and [The Ripple Deck](http://rippledeck.com),* *and follow her on [LinkedIn](https://www.linkedin.com/in/nrothfels) and [Twitter](https://x.com/natatouille).*
+*Thanks, Natalie! For more, check out her [website](https://natalierothfels.com/) and [The Ripple Deck](https://rippledeck.com),* *and follow her on [LinkedIn](https://www.linkedin.com/in/nrothfels) and [Twitter](https://x.com/natatouille).*
 
 *Have a fulfilling and productive week 🙏*
 

@@ -4,7 +4,7 @@ subtitle: "Ten tactics I use every single day"
 date: "2024-08-13"
 type: "newsletter"
 tags: ["design", "newsletter", "leadership", "career", "product-management", "strategy"]
-word_count: 2802
+word_count: 2842
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. If you’re not a subscriber, here’s what you missed this month:*
@@ -23,7 +23,7 @@ There are a lot of big ideas out there for how to use your time most effectively
 
 Instead of adding to-dos to an app, try slotting some into your calendar. You don’t need any fancy tools for this—literally just make your to-do into an event and put it on your calendar:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/fecacfc1-1edd-4c4d-9385-f32735dc062c_266x318.png)
+![Image from Time management techniques that actually work](https://substack-post-media.s3.amazonaws.com/public/images/fecacfc1-1edd-4c4d-9385-f32735dc062c_266x318.png)
 
 If something comes up and you aren’t able to do the task at that time, move the event to a new slot.
 
@@ -43,13 +43,13 @@ Next time you’re about to add a task to your to-do list and you think it would
 
 Whenever you ask someone to do something for you, add them to your “waiting for” list. I keep this alongside my to-do list:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f1171ed6-2004-4831-9c1f-6abc9de50f38_6000x3375.png)
+![Image from Time management techniques that actually work](https://substack-post-media.s3.amazonaws.com/public/images/f1171ed6-2004-4831-9c1f-6abc9de50f38_6000x3375.png)
 
 This tactic also comes from the Getting Things Done framework, and it changed my life. One of the [most important habits of highly effective PMs](https://www.lennysnewsletter.com/i/33702655/great-pms-build-an-aura-of-ive-got-this) is creating an aura of “I got this,” and the best way to build that aura is to never drop the ball. This tactic allows you to keep track of every open thread, versus relying on your memory, and makes it easy to remember to check in when someone else is dropping the ball. Once your brain knows that the information is written down somewhere, it can relax and create space for much more valuable thinking.
 
 If you’re using a to-do app, you can alternatively note who you’re waiting on (aka who’s blocking progress on that task) within the task description:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1124578c-0599-4741-976c-15aca29b4d5c_748x178.png)
+![Image from Time management techniques that actually work](https://substack-post-media.s3.amazonaws.com/public/images/1124578c-0599-4741-976c-15aca29b4d5c_748x178.png)
 
 ### 4. Each morning, write down just 1-3 things you *have* to accomplish that day
 
@@ -57,7 +57,7 @@ Before you open up your to-do list—and definitely before you dive into your wo
 
 Write these items down. Don’t write more than three. Even better, create time in your calendar to work on these items each morning.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/27e4b7ff-2ac4-4dae-ab98-db59230f000d_1280x150.png)
+![Image from Time management techniques that actually work](https://substack-post-media.s3.amazonaws.com/public/images/27e4b7ff-2ac4-4dae-ab98-db59230f000d_1280x150.png)
 
 Mornings are great for trying to knock these out because your mind is at its most productive, and after you get the most important things done, the rest of your day is going to feel like gravy.
 
@@ -116,7 +116,7 @@ It’s so easy to schedule a meeting. No sweat off that person’s back to send 
 
 The worst part is that it isn’t just the meeting time itself you’re wasting. It’s also the time before the meeting, when you aren’t able to go deep on anything (it’s almost meeting time!), and the time after the meeting, when you have to rebuild context on whatever you were doing.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/93bb9943-e91e-4914-9e6b-9d7cb7c0c679_1536x1536.jpeg)
+![Image from Time management techniques that actually work](https://substack-post-media.s3.amazonaws.com/public/images/93bb9943-e91e-4914-9e6b-9d7cb7c0c679_1536x1536.jpeg)
 
 I’ll add, though, that sometimes meetings can indeed be great and a much better use of time than going back and forth over email. It’s just that this is *usually* not the case, so meetings shouldn’t be the default.
 

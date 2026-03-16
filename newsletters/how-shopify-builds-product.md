@@ -4,7 +4,7 @@ subtitle: "VP of Product Glen Coates on how Shopify plans around yearly themes, 
 date: "2023-07-25"
 type: "newsletter"
 tags: ["design", "leadership", "newsletter", "organization", "engineering", "strategy"]
-word_count: 4526
+word_count: 4586
 ---
 
 Shopify has always done things a bit differently. They’ve been remote-friendly long before Covid, recently [canceled all of their recurring meetings](https://www.fastcompany.com/90888605/shopify-exec-this-is-what-happened-when-we-canceled-all-meetings) (and now even [show how much each meeting is costing attendees](https://qz.com/if-you-want-fewer-meetings-measure-them-in-cash-1850632407)!), and famously are on a mission to “[arm the rebels](https://qz.com/1954108/shopify-is-arming-the-rebels-against-amazon).”
@@ -27,7 +27,7 @@ Glen is also going to be announcing a swath of product updates to the Shopify pl
 
 # How Shopify builds product
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/586ee879-d8a7-48e0-b926-e49cd1f2378b_1066x1600.jpeg)
+![Image from How Shopify builds product](https://substack-post-media.s3.amazonaws.com/public/images/586ee879-d8a7-48e0-b926-e49cd1f2378b_1066x1600.jpeg)
 
 ### 1. How far out do you plan in detail, and how has that evolved over the years?
 
@@ -59,7 +59,7 @@ On the other hand, there are some parts of Shopify where we do care a lot about 
 
 We care a lot about the speed and quality of the product itself, but we’re not the kind of company that would deem something a failure or not approve something to go ahead just because you can’t put a metric on it. As an example, right now we’re working to significantly change the look and feel of the Shopify Admin [the seller dashboard] for no reason other than it’ll look better and we think it’s the right thing to do. There’s zero metrics attached to it. The only thing that matters is that we come out the other side, look at it, and think: *That’s rad. I’m psyched. Merchants are psyched.* That’s it.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7e7776f4-5947-44a4-ba22-fcd68db0bf16_1600x900.png)
+![Image from How Shopify builds product](https://substack-post-media.s3.amazonaws.com/public/images/7e7776f4-5947-44a4-ba22-fcd68db0bf16_1600x900.png)
 
 ### **3. How do product/design review meetings work?**
 
@@ -73,7 +73,7 @@ Shopify has an internal system called GSD, which is a bit like Jira or a task ma
 
 Here’s what this looks like in an actual screenshot of GSD:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9547ef9b-2db8-495e-bc95-2a839ba7fb55_1118x184.png)
+![Image from How Shopify builds product](https://substack-post-media.s3.amazonaws.com/public/images/9547ef9b-2db8-495e-bc95-2a839ba7fb55_1118x184.png)
 
 We have a system called OK1 and OK2, and for any particular team there’s a front line of reviewers. On OK1s, it’s usually the directors from product, UX, engineering, and sometimes data who all have to sign off. And then it comes up to the senior leadership team (SLT), which we call OK2, which includes, again, product, UX, engineering, and data, who all have to sign off on it as well.
 
@@ -89,7 +89,7 @@ Tobi is the head of R&D (and also CEO) at Shopify, and there are two people who 
 
 In my org, product, UX, marketing, ops, and partnerships all report up into me, and engineering and data have their own functional orgs separately. Under me, the reporting lines go functional. So the head of UX reports to me, and all of UX reports to her. I have a head of product marketing, and all of product marketing reports to her.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e05b4b6b-dbf3-4343-ba71-f654233198b8_1600x1074.png)
+![Image from How Shopify builds product](https://substack-post-media.s3.amazonaws.com/public/images/e05b4b6b-dbf3-4343-ba71-f654233198b8_1600x1074.png)
 
 In 2018 we had a GM structure, with about 10 GMs at Shopify, each of whom had all the functions for their business unit reporting to them. Then, about two and a half years ago, Tobi reorged the company from 10 divisions to two.
 
@@ -112,7 +112,7 @@ Part of the reason we focus teams around jobs to be done is to honor a promise S
 
 We want teams to think about the whole spectrum. Everyone from my mom, if she wants to get started selling pottery tomorrow, all the way up to big brands like Supreme. We don’t want there to be any rough edges on that curve. As a merchant’s business gets bigger, we don’t want there to be a weird moment where Shopify flips into enterprise mode, where suddenly everything’s different. We want that to be a smooth curve all the way up, and we just need every team to care about that, so there is no “Enterprise Team” or “Small Business Team”; each team needs to think about “hello world through to IPO” for their features.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a79c9d4d-bfa3-4531-95f9-889f58033e93_1600x900.png)
+![Image from How Shopify builds product](https://substack-post-media.s3.amazonaws.com/public/images/a79c9d4d-bfa3-4531-95f9-889f58033e93_1600x900.png)
 
 In terms of jobs to be done, we don’t use the hardcore, capital JTBD framework or anything like that. There are gray areas around the edges of some of these things. There’s also a very big variance in the maturity between different jobs to be done within the company. Shopify is a world leader in checkout, for example. I think the next company to us in the world, in the landscape of checkouts on the internet, isn’t even close. We’re world leaders by a big margin. But then you take our Engage team, which builds the marketing tools and customer segmentation—that’s really like a challenger, an upstart, versus a Salesforce Marketing Cloud or things that are much more steeped in those categories.
 
@@ -138,7 +138,7 @@ I think most companies think of hierarchy and jobs basically as this sort of sin
 2. **Assembling:** operational stuff to bring the right people together and keep them on track
 3. **Achieving:** the day-to-day work of getting shit done (GSD) like design, code, etc.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a7bbd378-4e42-4fe3-b827-474992cc56fc_744x824.png)
+![Image from How Shopify builds product](https://substack-post-media.s3.amazonaws.com/public/images/a7bbd378-4e42-4fe3-b827-474992cc56fc_744x824.png)
 
 I was honestly very skeptical of it, but I’ve found them to be very useful. I’m glad to have been proven wrong. It’s been useful to identify people who are actually passionate about one more than the other. You don’t want to take on a leadership job and suddenly be responsible for aiming when you’re really passionate about assembly, or the other way around. It’s helped us put people in the right roles and not just have one dimension of leadership that everyone has to conform to.
 
@@ -148,7 +148,7 @@ On projects, it’s really good to be able to know who’s the aimer, responsibl
 
 It’s a little bit of a cliché, but I would say the fact that Shopify is still founder-led is a big deal. I don’t think anyone can or will ever care as much about Shopify the product and its merchants as much as Tobi does. I think everyone really believes and feels that. Tobi’s also really good at pushing out the values of being merchant-obsessed. This is also one of the things that I learned when I got to Shopify that was one of those nice luxuries. Shopify has been and still is such a successful company that Tobi was able to both establish and live by a set of very merchant-focused values for a very long time. That, just by osmosis, seeped into everyone’s brain. There’s such an insane culture here of doing the right thing for merchants, even at the expense of revenue or other users like buyers or developers. You can have that culture if you have a successful business where you can live that and the business still succeeds. That’s a cultural thing that runs through everything.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e4b04981-3945-4d15-9abc-14892fe23685_1200x1600.jpeg)
+![Image from How Shopify builds product](https://substack-post-media.s3.amazonaws.com/public/images/e4b04981-3945-4d15-9abc-14892fe23685_1200x1600.jpeg)
 
 The other thing we have is a super-high quality bar. We’re constantly asking, “Is this good enough? Are we proud of this?” Honestly, the main motto inside of Shopify is this kind of mantra. It goes:
 
@@ -156,7 +156,7 @@ The other thing we have is a super-high quality bar. We’re constantly asking, 
 2. Our second priority is to make some money so we can do more of number one.
 3. The third priority is never to reverse priorities one and two.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/48976cc0-ddf8-4e8c-863f-572a515b29f9_720x405.png)
+![Image from How Shopify builds product](https://substack-post-media.s3.amazonaws.com/public/images/48976cc0-ddf8-4e8c-863f-572a515b29f9_720x405.png)
 
 There’s a militant hard line about quality that has been really cool for me. I came from a startup, where you’re just constantly forced to cut corners and do shit that you don’t like to make the next round or to close the next deal. One of the things that I started feeling last year was that I just insist that Shopify is a great product at the level of something that Steve Jobs would have been willing to put his name on. I’m not here to do the version that’s kind of, sort of okay, or thinking that whatever makes money is good enough. This could very likely be the most widely distributed software product I ever work on in my career.
 
@@ -170,7 +170,7 @@ I’m looking to understand how a person thinks about what good or bad looks lik
 
 Honestly, I’m looking for sheer horsepower and grit. I don’t care that much about people who are super-frameworky, people who are super-processy. I just want people who are tenacious builders who are really smart and have done the work to be reflective about what they would actually do differently.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8d7dca6d-2d27-48a0-9aac-0a2c78baa537_1600x1200.png)
+![Image from How Shopify builds product](https://substack-post-media.s3.amazonaws.com/public/images/8d7dca6d-2d27-48a0-9aac-0a2c78baa537_1600x1200.png)
 
 *Thank you, Glen! For more from Glen, check him out on [LinkedIn](https://www.linkedin.com/in/glcoates/) and [Twitter](https://twitter.com/glencoates?lang=en), and don’t miss the [Shopify Editions Summer ’23 launch](https://www.shopify.com/editions), which Glen will be hosting.*
 
@@ -180,7 +180,7 @@ Honestly, I’m looking for sheer horsepower and grit. I don’t care that much 
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people who are passively open to new opportunities. I hand-review every application, and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
+![Image from How Shopify builds product](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

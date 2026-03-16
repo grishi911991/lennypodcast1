@@ -4,7 +4,7 @@ subtitle: "🤩 Community Wisdom - Issue 12"
 date: "2020-12-04"
 type: "newsletter"
 tags: ["leadership", "design", "product-management", "career", "b2b", "newsletter"]
-word_count: 4196
+word_count: 4232
 ---
 
 *👋 Hello and welcome to this week’s edition of ✨ **Community Wisdom** ✨ — a weekly email highlighting the most helpful advice from our subscriber Slack community. As always, a b​i​g thank you to [Kiyani](https://www.linkedin.com/in/kiyanibamba?originalSubdomain=ca) for pulling this email together.*
@@ -98,7 +98,7 @@ Anyway, those are my thoughts on backlinks and how they relate to SEO. It’s ni
 
 **[Wayne Vernon](https://twitter.com/wplusv):** Mind map in question
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0e4e3e49-4cd6-423f-bf26-6e0af1e41db2_1483x836.jpeg)
+![Image from SEO keywords, career ladders, backlog tools, copywriting, OnlyFans, AMA with](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0e4e3e49-4cd6-423f-bf26-6e0af1e41db2_1483x836.jpeg)
 
 **[Ben Ritchie](https://www.linkedin.com/in/benritchie1/)**: I really like Ravi Mehta's product competency approach. He introduces his framework here but the full guide has a rubric for the skill level at each seniority: [What’s Your Shape? A Product Manager’s Guide to Growing Yourself and Your Team](https://www.ravi-mehta.com/product-manager-roles/)
 
@@ -116,7 +116,7 @@ Anyway, those are my thoughts on backlinks and how they relate to SEO. It’s ni
 
 I also did this exercise for my time a while back and you can find it here. Although, I'm planning to revisit it again and looking forward to inputs on this thread.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bf4fa8d3-fb2f-499e-a458-651f2d65b70e_1834x1156.png)
+![Image from SEO keywords, career ladders, backlog tools, copywriting, OnlyFans, AMA with](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bf4fa8d3-fb2f-499e-a458-651f2d65b70e_1834x1156.png)
 
 ### 3. Backlog tools
 
@@ -191,7 +191,7 @@ For item 2), ask your team to fill out one of these templates ([link](https://ww
 - Book: [On Writing Well](https://www.amazon.com/dp/B0090RVGW0/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1), timeless advice about writing William Zinsser. [Short review of the book](https://www.betaglyph.com/on-writing-well/).
 - Tips from Amazon:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ae068e3d-940f-4c37-8d4d-a32b2da86152_800x1034.jpeg)
+![Image from SEO keywords, career ladders, backlog tools, copywriting, OnlyFans, AMA with](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ae068e3d-940f-4c37-8d4d-a32b2da86152_800x1034.jpeg)
 
 **[Saushank](https://www.linkedin.com/in/saushank/)**: [Nobody wants to read your ebook](https://www.amazon.in/Nobody-Wants-Read-Your-Sh-ebook/dp/B01GZ1TJBI). Also, this course was quite good: [Copywriting For Beginners: How To Write Web Copy That Sells Without Being Cheesy](https://www.skillshare.com/classes/Copywriting-For-Beginners-How-To-Write-Web-Copy-That-Sells-Without-Being-Cheesy/627184083?via=user-profile).
 

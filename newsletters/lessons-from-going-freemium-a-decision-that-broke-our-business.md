@@ -4,7 +4,7 @@ subtitle: "How freemium and no-friction onboarding reversed our growth, and how 
 date: "2023-11-28"
 type: "newsletter"
 tags: ["design", "b2b", "growth", "startups", "pricing", "analytics"]
-word_count: 3194
+word_count: 3446
 ---
 
 *P.S. Don’t miss [Lennybot](https://www.lennybot.com/), my AI chatbot that’s trained on every newsletter post and every podcast interview.*
@@ -15,11 +15,11 @@ Every founder without a freemium plan grapples with the question of whether they
 
 *For more from Bobby Pinero, follow him on [X](https://twitter.com/bobbypinero) and [LinkedIn](https://www.linkedin.com/in/bobbypinero/), and check out [Equals](https://equals.com/). And a big thank you to [Elena Verna](https://www.linkedin.com/in/elenaverna/) and [Patrick Campbell](https://www.linkedin.com/in/patrickccampbell/) for important feedback on early drafts of this post.*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8a74f2b9-678b-41e1-a45d-2f10fb7a72a1_8000x4000.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/8a74f2b9-678b-41e1-a45d-2f10fb7a72a1_8000x4000.png)
 
 It seems almost every SaaS founder wrestles with the question of freemium. Do we or don’t we?
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8f8e2075-d338-4dac-a8bc-cd4c4ec1586c_1562x1151.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/8f8e2075-d338-4dac-a8bc-cd4c4ec1586c_1562x1151.png)
 
 The temptation is real.
 
@@ -41,13 +41,13 @@ First, some context. What is Equals? It’s a [next-generation spreadsheet](http
 
 We launched Equals in April 2022. We made a big splash.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/557bd7f8-355f-42b4-8253-a254e471bcaa_1600x1174.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/557bd7f8-355f-42b4-8253-a254e471bcaa_1600x1174.png)
 
 Because expectations for how a spreadsheet should look and feel are insanely high, we gated initial access to the product. We onboarded every single customer manually. We wanted to understand their use case. We wanted to establish a close relationship so they’d give us the benefit of the doubt when they inevitably ran into issues.
 
 From day one, you couldn’t get Equals without (1) jumping on a call with us *and* (2) paying up front. There was no trial. There was no self-serve version of Equals. It was about as high-friction an onboarding process as you can get in SaaS.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ec5155af-2e5b-4680-98b0-3a8acda1239a_1600x879.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/ec5155af-2e5b-4680-98b0-3a8acda1239a_1600x879.png)
 
 That strategy worked really well. In fact, it worked so well that revenue took off. In just five months, we were able to raise a $16 million Series A funding round from one of the best investors in the world, a16z.
 
@@ -59,15 +59,15 @@ After being in the market for a handful of months, we started to hear a lot of c
 
 They wanted a self-serve option.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/204ac9ff-6f0f-4749-9c82-13cfab97ccd6_1356x946.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/204ac9ff-6f0f-4749-9c82-13cfab97ccd6_1356x946.png)
 
 They wanted a way to skip our data source requirement during onboarding.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/36b33f3b-436c-40cc-8102-2dca23ee64fe_1600x904.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/36b33f3b-436c-40cc-8102-2dca23ee64fe_1600x904.png)
 
 And most of all, they wanted a free plan. Not a free trial. No time limit or credit card required.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2fbd5ee3-a5ba-4ccf-8196-76d0021fa03e_1600x483.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/2fbd5ee3-a5ba-4ccf-8196-76d0021fa03e_1600x483.png)
 
 It felt like we were missing a massive opportunity.
 
@@ -87,25 +87,25 @@ When we [announced our Series A](https://x.com/bobbypinero/status/15903749868368
 
 🚧 However, we still did require people to connect a data source to get started.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4e7b15fe-a8d9-406f-9ac3-d1c33857c5f4_1600x1077.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/4e7b15fe-a8d9-406f-9ac3-d1c33857c5f4_1600x1077.png)
 
 Let the masses sign up, we thought. And they did. For a little while, at least.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c92e527b-f382-465e-9df8-7f3313cea96b_1430x1392.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/c92e527b-f382-465e-9df8-7f3313cea96b_1430x1392.png)
 
 We knew ARR would take a hit short-term, with the bet that we’d drive more companies to get stuck into Equals and drive ARR higher long-term. As a result, we reoriented the entire company, board, and investor base to focus on the metric of weekly active companies, not ARR. Our North Star was now to get as many companies using Equals as possible, with the belief that we’d later monetize them.
 
 Almost immediately, we 4x’d the number of companies using Equals on a daily and weekly basis.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a23231e1-1591-4610-bcc2-679264e913aa_1600x1005.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/a23231e1-1591-4610-bcc2-679264e913aa_1600x1005.png)
 
 But then, over the course of the next few months, we stalled. And struggled to retain companies.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d6de5cad-54fb-4689-91e2-ba3a9409e723_1600x1014.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/d6de5cad-54fb-4689-91e2-ba3a9409e723_1600x1014.png)
 
 The initial surge in new, active companies came from pent-up demand. Many were people who were on our waitlist who for some time had been looking to try Equals. Once we’d worked through that initial demand, we quickly got to a point where we couldn’t grow our active company base. For every new company we’d bring in, someone else would drop off—a precarious situation.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ba090a8b-9d92-4b60-a537-db10bd93457e_1390x900.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/ba090a8b-9d92-4b60-a537-db10bd93457e_1390x900.png)
 
 For freemium to work, we knew we needed to quickly and aggressively grow the number of active companies using Equals. Knowing that only a small fraction of active companies would ever convert to paid over time, not growing our active company base was an early indicator that we’d struggle to grow revenue at the rate we needed to in the future.
 
@@ -113,13 +113,13 @@ For freemium to work, we knew we needed to quickly and aggressively grow the num
 
 While Equals was now free to get started, we still had a decent amount of friction in onboarding. We still required users to connect a live data source—you couldn’t create a workbook and actually see “the next-generation spreadsheet” until you’d completed this critical step. And it wasn’t working. So we heeded the feedback we continued to get: “Just let us in!”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5fca0295-5da1-406a-9082-ab7a3c28715e_680x367.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/5fca0295-5da1-406a-9082-ab7a3c28715e_680x367.png)
 
 This only made things worse.
 
 As we embarked further down the path of less friction, our hypothesis and goal was to accelerate the number of new companies making it deep into Equals. We thought perhaps that the more they got into the product, perhaps the more motivation they’d have to ultimately get set up—by seeing Equals, they’d see the potential of what it could do! Perhaps some people would even use us without a data source.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/fc2bac6f-f8db-4266-8ddb-c411edb974c9_1600x995.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/fc2bac6f-f8db-4266-8ddb-c411edb974c9_1600x995.png)
 
 We ran two key experiments.
 
@@ -129,7 +129,7 @@ Nope. This only hurt engagement further.
 
 Yes, more people made it to the step of using the product. But ultimately fewer of them became engaged, retained users. Not only were fewer people getting stuck in, but we were actually *losing* people who would have otherwise connected a live data source. It turned out that less friction *cost* us engaged users*.* Which in hindsight makes sense—a CSV is stale data. You’re missing most of the value of Equals when auto-updating analysis on live data.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d01bef4c-63a1-45f9-ad69-cb681f1c1dc6_1600x528.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/d01bef4c-63a1-45f9-ad69-cb681f1c1dc6_1600x528.png)
 
 Next, we tried a more extreme experiment. We allowed everyone to bypass the data source setup step altogether. Just get them in, let them see the next-generation spreadsheet. We also created setup guides, in-product nudges, and follow-up messages all pushing folks to connect a data source thereafter.
 
@@ -137,7 +137,7 @@ And it worked! We blew up. Thousands and thousands of active companies using Equ
 
 Just kidding. It was awful.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3baed9e8-c97e-4b58-9a2d-8750926a9ed0_1375x1600.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/3baed9e8-c97e-4b58-9a2d-8750926a9ed0_1375x1600.png)
 
 At this point, we were stuck in the mud.
 
@@ -155,15 +155,15 @@ We still held the fundamental belief that Equals should be self-serve. The next-
 
 Yet we intuitively knew that the data source requirement itself wasn’t enough for users to have “skin in the game”—to have that motivation to get to the aha moment and activate. So this time we decided to require every signup to start a 14-day free trial and input a credit card, a step between a free self-serve product and having to get on the phone with us. This worked.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6edaa67f-0198-4408-870c-d2aeeb5897a4_1600x1168.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/6edaa67f-0198-4408-870c-d2aeeb5897a4_1600x1168.png)
 
 ARR (and customers) almost immediately bounced back. And it’s important to add that we didn’t change pricing for anyone who signed up during the free period; we didn’t force anyone who originally signed up for free to suddenly start paying. This growth was all new customers.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7e5a6330-d75a-465b-8ece-229078c5ae68_1600x966.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/7e5a6330-d75a-465b-8ece-229078c5ae68_1600x966.png)
 
 But even more interestingly, the number of deeply engaged users went *up*.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ec339f22-0c0b-4afe-9b23-74199447fbac_1600x1001.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/ec339f22-0c0b-4afe-9b23-74199447fbac_1600x1001.png)
 
 With the same number of new companies signing up, we were once again growing the number of customers and ARR but *also* the number of companies active in Equals. We were once again activating and converting people *who in the previous world would have signed up and dropped off*.
 
@@ -181,7 +181,7 @@ We found two real ways to build and maintain momentum. First, the allure of seei
 
 In all of our pursuit of getting people into the product, the thing we forgot is that the goal of onboarding is not for people to complete onboarding. It’s not to just get people into the product. **The goal of onboarding is for people to get their first moments of value from your product.** To get “activated.” And *removing* friction is actually detached from this goal.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/756ba8b8-f9e2-477f-8d97-291c25670440_1600x900.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/756ba8b8-f9e2-477f-8d97-291c25670440_1600x900.png)
 
 Second, we found that forcing users to invest upfront, in the form of a credit card and a limited-time window to make a decision, adds inertia and urgency to get set up. The act of putting in their credit card increases their level of commitment to go through the hard steps. A free plan does the opposite.
 
@@ -207,7 +207,7 @@ For us, we fell down in areas 2, 3, and 4. Our time to value is long. We’re mo
 
 Many users will kick and scream when you ask them to do the hard things to use your product.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5dd3f75f-34d1-481c-b7a7-39cccb58cf5b_1518x390.png)
+![Image from Lessons from going freemium: a decision that broke our business](https://substack-post-media.s3.amazonaws.com/public/images/5dd3f75f-34d1-481c-b7a7-39cccb58cf5b_1518x390.png)
 
 I can now confidently read a message like that and know that this person doesn’t feel enough of the pain Equals solves. Not in any near-term window were they going to be a paying Equals customer.
 

@@ -4,7 +4,7 @@ subtitle: "With guest author Jules Walter"
 date: "2022-03-15"
 type: "newsletter"
 tags: ["design", "b2c", "newsletter", "product-management", "analytics", "growth"]
-word_count: 4029
+word_count: 4113
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a ✨ **monthly free edition**✨ of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, working with humans, and anything else that’s stressing you out about work.*
@@ -23,21 +23,21 @@ To help you build your product sense, I’ve asked [Jules Walter](https://www.li
 
 *You can follow Jules on [Twitter](https://twitter.com/julesdwalt) and [LinkedIn](https://www.linkedin.com/in/juleswalter).*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9a440cde-98a4-4954-a5b4-365ba9df0786_1600x534.png)
+![Image from How to develop product sense](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9a440cde-98a4-4954-a5b4-365ba9df0786_1600x534.png)
 
 Product sense is not only one of the most important PM skills (see chart below from [Lenny’s survey of ~1,000 PMs](https://www.lennysnewsletter.com/p/product-management-survey?s=w#:~:text=Being%20a%20Product%20Manager))—it’s also the most vague. And it’s often the hardest to learn.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/816acf1f-88a1-49ed-a1fc-f0d71fe8dde8_1850x1132.png)
+![Image from How to develop product sense](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/816acf1f-88a1-49ed-a1fc-f0d71fe8dde8_1850x1132.png)
 
 There isn’t much written on the subject, and as a PM trying to improve your product sense, you may not know if you’re any good at it, or how to get better. I want to help.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a689526b-d2e8-4569-951e-ad25ac521ff9_1188x860.png)
+![Image from How to develop product sense](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a689526b-d2e8-4569-951e-ad25ac521ff9_1188x860.png)
 
 ## What exactly is product sense? 🤔
 
 **Product sense is the skill of consistently being able to craft products (or make changes to existing products) that have the intended impact on their users.** Product sense relies on (1) **empathy** to discover meaningful user needs and (2) **creativity** to come up with solutions that effectively address those needs.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/21522827-3cb5-45d5-b9fe-63fefa4b8ed7_1684x1218.png)
+![Image from How to develop product sense](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/21522827-3cb5-45d5-b9fe-63fefa4b8ed7_1684x1218.png)
 
 You likely have good product sense if you’ve championed successful features or products that were not obvious to others. Here are some examples of products born out of strong product sense:
 
@@ -85,7 +85,7 @@ When I joined Slack in 2016, our data indicated high churn rates for new users o
 
 These new insights led us to come up with experiment ideas that enabled us to improve Slack’s product experience for new users and significantly increase the product’s retention rate. Below is one such experiment, which removed friction in the invite step and addressed users’ concerns around giving permission to their address books.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5d6907a8-a0b9-4183-ad0e-7337ceb7b87e_1486x1078.png)
+![Image from How to develop product sense](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5d6907a8-a0b9-4183-ad0e-7337ceb7b87e_1486x1078.png)
 
 After observing hundreds of people use products I’ve worked on (whether in research sessions or coffee shops etc.) and asking them questions about their usage, I’ve developed better instincts about how people will react to various product experiences. Here are five quick lessons about product usage that have stuck with me:
 
@@ -109,7 +109,7 @@ Another approach to developing empathy is to observe *yourself* using everyday p
 
 If you want to go deeper in your understanding of a product, I recommend also looking at other products in the same category and comparing and contrasting them. For example, to better understand a product like [Cash App](https://cash.app/), compare it with [Venmo](https://venmo.com/). You’ll see that these two seemingly similar money apps are fundamentally different. Below are a few dimensions you can look at to compare two products and better understand how they approach product decisions.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e3b78633-a349-4d48-9a0c-7d6453bf9952_2106x1188.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2cd1cd61-ce75-46df-97ec-e659236d988e_1958x988.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2d48045f-c48e-4112-b748-352dfd5f10d8_1998x1192.png)
+![Image from How to develop product sense](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e3b78633-a349-4d48-9a0c-7d6453bf9952_2106x1188.png)![Image from How to develop product sense](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2cd1cd61-ce75-46df-97ec-e659236d988e_1958x988.png)![Image from How to develop product sense](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2d48045f-c48e-4112-b748-352dfd5f10d8_1998x1192.png)
 
 By comparing a product with others in the space, some of the product design choices become more salient and it’s easier to get hints of the product’s strategy. For example, in the Cash App vs. Venmo comparison, it seems Venmo’s strategy is to lean into its social graph (use Venmo because your friends are already on it and you can easily make sure you’re sending the money to the right person), whereas Cash App is focused on ease of use and breadth of capabilities for people who want to go beyond just peer-to-peer transfers (run your personal finances or small business from your phone).
 
@@ -123,13 +123,13 @@ I also note moments when I experience delight, such as:
 - Carta’s stock-vesting email could have been just text letting me know that I’ve vested into more shares, but it also includes an animation with confetti that takes my feeling of celebration to another level.
 - Google Photos collages combine multiple photos of the people who matter to me the most in delightful ways.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fa8fa82d-fd54-419b-9384-8c119caf1741_558x1152.png)
+![Image from How to develop product sense](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fa8fa82d-fd54-419b-9384-8c119caf1741_558x1152.png)
 
 One bonus practice I recommend for improving your empathy and observation skills is meditation. I’ve been meditating for years, and it’s helped me become more perceptive—not just of other people’s feelings but also of my own. If you are new to meditation, I recommend starting with an [app](https://www.fitmind.co/fitmind-meditation-app) or joining a [meditation community](https://sundaysangha.net/) to help you form a daily habit.
 
 ​​The more frequently and closely you observe people (and yourself), the more insight you will gain into their motivations and needs, and the more your empathy will grow.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/21fdfbfa-972d-446f-89c7-decc5d3e1d68_960x540.png)
+![Image from How to develop product sense](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/21fdfbfa-972d-446f-89c7-decc5d3e1d68_960x540.png)
 
 ### 3. Learn from great product thinkers 📓
 
@@ -143,13 +143,13 @@ One of the things I learned from my exposure to Stewart Butterfield is that *eve
 
 For example, if a user tries to use @channel to message a large number of teammates across multiple time zones in Slack, they’ll see a cartoon rooster (below) asking them to think twice about notifying these people. It’s a detail that wasn’t built to move metrics but rather to prevent anxiety for people who would otherwise receive work notifications at odd hours. The rooster icon was chosen to keep the tone playful so that the message sender doesn’t feel ashamed or guilty when they read the warning.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8b6ffd43-4710-4916-85f6-6353f57bc0a6_456x1056.png)
+![Image from How to develop product sense](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8b6ffd43-4710-4916-85f6-6353f57bc0a6_456x1056.png)
 
 This type of product detail can mean a lot to users. When I would review customer tickets at Slack, many of them were positive feedback from people thanking us for the thoughtfulness that the team put into the product. Sometimes people couldn’t even say exactly *why* they loved Slack—partly because what drew them wasn’t one big feature, but rather the attention to details across the product. I’ve learned that if you remove from your product lots of small annoyances that people deal with on a daily basis, the value you get from doing that adds up to something meaningful.
 
 Another lesson I learned from Stewart is to spend time understanding user problems and framing them in a way that sets strong constraints for the team. Many PMs jump into solution-finding before they truly understand the problem. This leads to ineffective solutions, or indecisiveness as their teams struggle to eliminate potential solutions. If you understand why a problem exists and frame it clearly, you will identify enough constraints that only a few solutions will be left, streamlining the decision-making process. For example, in the article [Are You Solving the Right Problems?](https://hbr.org/2017/01/are-you-solving-the-right-problems), Thomas Wedell-Wedellsborg gives an example of how two different framings of a problem lead to completely different solutions:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5cbfbb97-19d1-4157-95dc-7591f9130767_1064x464.png)
+![Image from How to develop product sense](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5cbfbb97-19d1-4157-95dc-7591f9130767_1064x464.png)
 
 This ability to reframe problems and set opinionated constraints is a key skill I’ve seen product thinkers use to drive creative solutions.
 
@@ -184,7 +184,7 @@ There are many places to keep up with macro technology trends. For example, you 
 
 While the macro trends are helpful in seeing where the industry is going, many of the non-obvious opportunities lie in deeply understanding micro changes that may unlock new possibilities. For example, Figma’s high-quality browser-based application for designers became possible only once WebGL became performant enough. In order to understand the nuances of micro changes, I recommend meeting with engineers and domain experts and going deep with them on topics of interest, such as new APIs or platform capabilities.
 
-As Paul Graham said in [How to Get Startup Ideas](http://paulgraham.com/startupideas.html), “Live in the future, then build what’s missing.” Living in the future is also an effective approach to developing your product sense.
+As Paul Graham said in [How to Get Startup Ideas](https://paulgraham.com/startupideas.html), “Live in the future, then build what’s missing.” Living in the future is also an effective approach to developing your product sense.
 
 ## How to tell if you’re getting better at product sense 📈
 

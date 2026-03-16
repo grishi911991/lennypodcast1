@@ -1,5 +1,6 @@
 ---
 title: "This Week #1: Must reads on growth, what PMs should focus on when joining a new team, and the value of an MBA"
+subtitle: "I was half-worried no one would take me up on the offer — instead, we now have a backlog of over two dozen intriguing questions"
 date: "2019-09-17"
 type: "newsletter"
 tags: ["leadership", "growth", "product-management", "design", "career", "strategy"]

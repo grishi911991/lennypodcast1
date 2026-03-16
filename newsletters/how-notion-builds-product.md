@@ -4,7 +4,7 @@ subtitle: "Chief Product and Technology Officer Michael Manapat on Notion’s ev
 date: "2023-05-30"
 type: "newsletter"
 tags: ["leadership", "design", "organization", "product-management", "newsletter", "engineering"]
-word_count: 4355
+word_count: 4415
 ---
 
 Last week I was working in my home office, and I heard my wife in the other room yell, “I love Notion!” I know what she means. With over 20 million people and hundreds of thousands of teams using Notion around the world to organize their work and get things done, she’s not alone. Notion is currently the [fourth fastest-growing app](https://www.okta.com/businesses-at-work/) in the world (it was [#1 last year)](https://www.okta.com/businesses-at-work/2022/) and, unsurprisingly, has also been the most requested team for me to chronicle in my ongoing series on how the best product teams build product.
@@ -27,7 +27,7 @@ Also, as you’ll see below, Notion is launching **Notion Projects** tomorrow, M
 
 # How Notion builds product
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3bed5169-37d1-4b5f-ab6e-0594fbe3fb9a_1500x1200.png)
+![Image from How Notion builds product](https://substack-post-media.s3.amazonaws.com/public/images/3bed5169-37d1-4b5f-ab6e-0594fbe3fb9a_1500x1200.png)
 
 ### 1. How far out do you plan in detail, and how has that evolved over the years?
 
@@ -35,13 +35,13 @@ I make the joke that we change how we plan every planning cycle and that we need
 
 All that said, we roughly plan for each half, with differing resolutions for the two quarters. As an example, at the beginning of this year, we said for Q1, list out all of your projects in detail with a prioritization of the roadmap, and for Q2, just give some high-level bullet points of what you think you’ll be working on. We then did planning for Q2 as the quarter started, taking those bullet points and making them concrete, with some added guidance for things that changed in the company strategy between Q1 and Q2.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/60aeef65-06dd-4487-839b-9d6028d24550_3840x2160.png)
+![Image from How Notion builds product](https://substack-post-media.s3.amazonaws.com/public/images/60aeef65-06dd-4487-839b-9d6028d24550_3840x2160.png)
 
 In terms of how teams operate within each quarter, one thing philosophically is that I don’t like mandating organization-wide process approaches—at least in terms of how teams run themselves. (We do have org-wide processes for product review; see below.) We generally leave it to individual groups or teams to figure out what type of cadence makes sense for them. These days, however, it is the case that all product teams operate on two-week sprint cycles, and those cycles are all aligned across the organization. This last sprint just started yesterday, actually, across the whole company.
 
 What individual teams do for sprints varies a lot. Some are quite disciplined and precise—they actually write down all of the commitments they think will get done, and at the end of the sprint they will assess what exactly got done that sprint. For the teams that are, say, doing longer-term work on infrastructure, sprints are more just a unit of time and not an accountability mechanism. So the only thing that’s really shared is this two-week cycle, but there’s a lot of variation in what people do within their team.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6417bab0-a541-476a-bcde-2f896c22c9bb_1920x1080.gif)
+![Image from How Notion builds product](https://substack-post-media.s3.amazonaws.com/public/images/6417bab0-a541-476a-bcde-2f896c22c9bb_1920x1080.gif)
 
 I’m always wondering—we’re not that large a company, at 550 people—can we just be a bit more dynamic? We know what the strategy is and what our goals overall are, so can we do something a bit more continuous? The whole “we’re going to stop the whole world to figure out what to do for the next half”—it’s really important, especially for coordination with our go-to-market teams and other cross-functional ones, but *within* the product org it’s not clear to me that it suits our needs particularly well. But I also don’t have a better approach yet.
 
@@ -55,7 +55,7 @@ One thing that’s interesting about Notion is that no part of the product can r
 
 Yes, we use OKRs at the company level as part of planning. The output of each of these twice-yearly planning cycles is a set of company objectives and a set of key results.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4b0f8342-037a-40a8-b81a-04d23d945c79_3840x2160.png)
+![Image from How Notion builds product](https://substack-post-media.s3.amazonaws.com/public/images/4b0f8342-037a-40a8-b81a-04d23d945c79_3840x2160.png)
 
 There’s more variation below the company-level OKRs. Some teams or groups do have OKRs; for example, teams working on product-led growth. In other areas, things are sufficiently nascent that a lot of our key results end up being like “ship this thing,” and it has frankly been a journey for us to figure out when so much of what we’re trying to do is zero-to-one work, and how we actually measure success. What does that look like? What is the right framework for it? I would say we’re certainly far from Google, where they have OKRs at the company, the group, the team, and the individual level.
 
@@ -92,7 +92,7 @@ But now everyone has visibility into what the organization overall is working on
 
 Right now there are essentially four layers of teams. There are teams working on user-facing use cases or stories or workflows—for example, the project management team, or the docs and wiki team. And they own making sure that the user problems around that use case are solved well by Notion through a combination of leveraging existing primitives in the product, extending them as needed, and developing custom functionality. And then below that, figuratively speaking, there are teams that own what you might call underlying primitives, things like databases in Notion. Databases actually power both the wiki and also project management, so the team that is thinking about wikis and the team that is thinking about project management are both “clients” of this databases team (which we call “Collections” internally).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e62c8def-2f7b-4db1-a22a-411ab010ba95_1920x1080.gif)
+![Image from How Notion builds product](https://substack-post-media.s3.amazonaws.com/public/images/e62c8def-2f7b-4db1-a22a-411ab010ba95_1920x1080.gif)
 
 And then below that there are Notion-wide systems, like search, notifications, the sidebar, and so forth, with a PM lead—[Ekin](https://www.linkedin.com/in/eoflazer/)—who oversees all of these. And then below that is Infrastructure. That’s sort of how our grouping is right now. (To be clear, these layers are metaphorical and don’t correspond exactly to org structure.)
 
@@ -102,15 +102,15 @@ Sometimes things don’t always map cleanly onto any of these single teams. We h
 
 We use Notion for almost everything—writing, project management, presentations, etc. And we hope at least for product teams that it really can be (almost) everything for them. The “almost” here is a reference to the fact that some important things you do in product—for example, design (we use [Figma](https://www.figma.com/)), experiment setup and analysis (we use [Statsig](https://statsig.com/)), or data analysis (we use [Hex](https://hex.tech/)) you can’t do in Notion, and these aren’t use cases that would make sense in Notion—at least for a while. You can embed your work from many of these tools in Notion, of course, which helps keep Notion the “hub” for all our work.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/55285fb8-43cd-4321-9376-3df8387eb3dd_1920x1080.gif)
+![Image from How Notion builds product](https://substack-post-media.s3.amazonaws.com/public/images/55285fb8-43cd-4321-9376-3df8387eb3dd_1920x1080.gif)
 
 Unsurprisingly, project management is a big deal for us, both in terms of how we run projects internally and how Notion can enable users to run projects as part of a connected workspace with their other knowledge (their docs, wikis, meetings, etc.). Traditionally you needed to do a fair amount of setup to get the sort of project management framework (with projects, tasks, subtasks, etc.) in Notion that you might in another, project management-specific tool. It was possible given the generality of Notion’s primitives but not always easy. We have a big launch this week that we’re very excited about—it’ll be much easier to use Notion for project management, whether for general use or for issue-tracking for engineering and product teams, and there’ll be direct support for things like sprints. Starting on the 31st, you’ll be able to add [our new project management tools](https://ntn.so/lennynotionprojects) to any teamspace.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/70825540-3411-4f4f-94ba-3c2c76497e19_3840x2160.png)
+![Image from How Notion builds product](https://substack-post-media.s3.amazonaws.com/public/images/70825540-3411-4f4f-94ba-3c2c76497e19_3840x2160.png)
 
 Notion AI is also getting extended so that it’ll automatically infer and complete information for you—by keeping project properties updated as other information changes automatically. We think this will be a big advance for how people use Notion for project management.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7b97dff0-6250-4f41-aa75-28918549fe16_1920x1080.gif)
+![Image from How Notion builds product](https://substack-post-media.s3.amazonaws.com/public/images/7b97dff0-6250-4f41-aa75-28918549fe16_1920x1080.gif)
 
 ### 8. You built one of the most beloved and successful products out there. What would you say is unique or central to your approach to product that leads to such a great and successful product?
 
@@ -134,7 +134,7 @@ We want EMs and PMs to have joint responsibility for everything. Both should be 
 
 When we were just a few dozen people, Elad Gil published his book *[High Growth Handbook](https://www.google.com/search?q=High+Growth+Handbook&ie=UTF-8),* and there was a chapter on Claire Johnson (also a former colleague of mine from Stripe) and [her handbook](https://growth.eladgil.com/book/the-role-of-the-ceo/insights-working-with-claire/) on how to work with her. Internally, everybody wanted Ivan to publish his own version of that handbook; he is a product visionary but also sometimes intense, and people wanted to understand how to work with him. So anyway, he wrote his handbook—as a Notion doc, of course—but said, “Hey, before I share this doc, let me share my life story.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9e99b021-6570-4d3d-8cd7-11d4e2e50e42_3840x2160.png)
+![Image from How Notion builds product](https://substack-post-media.s3.amazonaws.com/public/images/9e99b021-6570-4d3d-8cd7-11d4e2e50e42_3840x2160.png)
 
 And he ended up talking for 45 minutes about his life and how he got to where he is now—his family, his childhood interests and passions, Notion’s very early days, and more. When he ended, we were like, “You know what? That’s the perfect handbook. We don’t need to see the other doc; just seeing your life story actually gives me enough to know how to work with you.” And that description of the life story has become a ritual. Every Friday someone walks through their story over lunch, and everyone loves it.
 
@@ -146,7 +146,7 @@ And he ended up talking for 45 minutes about his life and how he got to where he
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people who are passively open to new opportunities. I hand-review every application, and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
+![Image from How Notion builds product](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

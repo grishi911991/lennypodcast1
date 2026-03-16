@@ -4,14 +4,14 @@ subtitle: "How to align stakeholders so decisions go your way"
 date: "2024-10-01"
 type: "newsletter"
 tags: ["leadership", "organization", "newsletter", "pricing", "strategy", "design"]
-word_count: 2981
+word_count: 3030
 ---
 
 [Jules Walter](https://www.linkedin.com/in/juleswalter/)*—*an illustrious [Newsletter Fellow](https://www.lennysnewsletter.com/p/meet-your-lennys-newsletter-fellows) and the author of one of my most beloved guest posts, [How to develop product sense](https://www.lennysnewsletter.com/p/product-sense)—is known for his ability to align difficult stakeholders on the gnarliest projects in record time. He’s developed this skill over his more than 10 years leading products and teams at YouTube, Slack, and Google Gemini, as well as mentoring hundreds of PMs through the [Black Product Managers](https://www.blackproductmanagers.com/) network that he co-founded. Below, Jules demystifies what might be the central skill of great product managers: influence.
 
 ***[Jules Walter](https://www.linkedin.com/in/juleswalter/)** is a product leader at Google working on Gemini. Previously he was at YouTube, where he launched Primetime Channels with more than 40 streaming packages, such as NFL Sunday Ticket. Prior to Google, Jules spent four years as a product leader at Slack on their growth and monetization teams. While there, he was a key contributor to Slack’s 10x growth. Jules is passionate about building helpful products at scale and improving inclusion and diversity in the industry. He serves on the boards of [CodePath](https://www.codepath.org/) and [Black Product Managers](https://www.blackproductmanagers.com/), two organizations he co-founded to support underrepresented people in tech. He lives with his wife and two kids in Berkeley, California. Follow him on [LinkedIn](https://www.linkedin.com/in/juleswalter/) and [X](https://x.com/julesdwalt?lang=en).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d08b4f27-2d97-4ec4-9ff4-167fa7c75b43_4000x2000.png)
+![Image from A PM’s guide to influence](https://substack-post-media.s3.amazonaws.com/public/images/d08b4f27-2d97-4ec4-9ff4-167fa7c75b43_4000x2000.png)
 
 As a product manager, or basically any leader, your ability to influence others can move your career forward or keep you stuck. And even though it’s such a critical skill for PMs, there isn’t much practical advice on how to develop it. Through years of trial, error, and mentorship, I got better at influence—so much so that a respected Google leader once told me that I “bend people to alignment.”
 
@@ -19,7 +19,7 @@ At Slack, I successfully navigated a significant and controversial shift in the 
 
 In this article, I’ll share five proven tactics I’ve used to drive alignment on complex initiatives at Slack, YouTube, and now Gemini, that you can leverage in your own work.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/82442f37-40d4-485f-ad10-50a33c0c18c7_1600x527.png)
+![Image from A PM’s guide to influence](https://substack-post-media.s3.amazonaws.com/public/images/82442f37-40d4-485f-ad10-50a33c0c18c7_1600x527.png)
 
 ## **Tactic 1: Seek intel on how each stakeholder makes decisions**
 
@@ -38,7 +38,7 @@ When having these early discussions, I first focus on establishing rapport. I co
 
 Another way I find intel on stakeholders, especially executives, is to pay attention to what they say in other meetings and forums. I keep a notes doc where I write down the questions execs ask and the feedback they give. This helps me identify their patterns and anticipate questions and reactions for future discussions when I need their support. Below is what a notes doc might look like.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1aba7481-cacc-4ef0-897e-4d2cbf31f8e0_1272x566.png)
+![Image from A PM’s guide to influence](https://substack-post-media.s3.amazonaws.com/public/images/1aba7481-cacc-4ef0-897e-4d2cbf31f8e0_1272x566.png)
 
 Based on the intel I gathered about the partner team at YouTube, I realized it wouldn’t be enough to emphasize how strategic my project was to the company. The partner team had a long backlog of requests from other teams that I was competing against, and they needed more confidence in my project’s expected impact on a particular metric they cared about. So I decided to walk key folks on that team through my project’s detailed forecast model to show that we would contribute meaningfully to their goals. I also recommended specific projects they could potentially *deprioritize*. This informed approach made it easier to influence that team, and they decided to support my team’s project, which allowed us to launch on time. This experience was a good reminder that I shouldn’t assume that others will agree that my project is a priority for the business—a tendency we PMs have—and instead be prepared to think through the right framing for my ask and provide impact assessments and other info that can help make tradeoff decisions compared with other projects.
 
@@ -58,7 +58,7 @@ We had scheduled a review with the CEO and a few of his VPs to discuss the propo
 
 Once we framed the issue with this user-centric lens, the CEO was more open to our proposal and let us try a couple of experiments in this new direction. This user-centric framing also got the cross-functional team more excited and set an aspirational North Star with clear guardrails, which then enabled various teammates to contribute productively to the project. After we tested two iterations of our monetization experiment, we landed on a version that resulted in a significant increase in revenue for Slack (a 20% increase in teams paying for Slack) and we used what we learned to shift Slack’s monetization strategy into a new, more successful direction.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d52fb8cb-6c79-47c8-b9a1-0dfc5494db2c_1600x1101.png)
+![Image from A PM’s guide to influence](https://substack-post-media.s3.amazonaws.com/public/images/d52fb8cb-6c79-47c8-b9a1-0dfc5494db2c_1600x1101.png)
 
 ## **Tactic 3: Prime detractors and champions alike in the “meeting before the meeting”**
 
@@ -82,15 +82,15 @@ Managing emotions in the meeting is another critical aspect to driving alignment
 
 The most common way I try to make people feel heard is by playing back their statements in my own words, especially when they raise concerns. I use statements such as:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/70a2cbd8-3db8-4093-89e9-3a35798be2e7_1600x452.png)
+![Image from A PM’s guide to influence](https://substack-post-media.s3.amazonaws.com/public/images/70a2cbd8-3db8-4093-89e9-3a35798be2e7_1600x452.png)
 
 I seek various points in meetings to synthesize the conversation to make various people feel heard and to ensure that everyone is following along and on the same page. I can surface any misunderstandings quickly and bring people back to the crux of the issue so we can make progress. This also helps me secure progressive alignment, which de-risks the decision-making process. Instead of waiting until the end of the meeting to confirm full alignment, during the meeting I might say something like this:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2050f88c-49aa-4d04-bdff-f14ac19f061f_1600x823.png)
+![Image from A PM’s guide to influence](https://substack-post-media.s3.amazonaws.com/public/images/2050f88c-49aa-4d04-bdff-f14ac19f061f_1600x823.png)
 
 When Slack’s CEO had concerns about my team’s proposal to drive self-serve revenue growth, we made sure he felt heard by acknowledging his feedback through statements along the lines of:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/041bf471-0325-4b65-a2b0-e10644f42b7e_1600x827.png)
+![Image from A PM’s guide to influence](https://substack-post-media.s3.amazonaws.com/public/images/041bf471-0325-4b65-a2b0-e10644f42b7e_1600x827.png)
 
 ## **Tactic 5: Manage the clock**
 

@@ -4,7 +4,7 @@ subtitle: "Unexpected parallels and hidden lessons about leadership and product 
 date: "2023-04-25"
 type: "newsletter"
 tags: ["leadership", "organization", "design", "newsletter", "career", "product-management"]
-word_count: 2116
+word_count: 2176
 ---
 
 So, I had jury duty last week. Like everyone ever, I expected to get dismissed at some point in the process—until I was juror #1 on a weeklong criminal case.
@@ -56,11 +56,11 @@ Here’s Daymond John (from *Shark Tank*) sharing this lesson in 30 seconds—us
 
 Most people imagine a trial going like this:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0589baf4-3d41-4299-b48e-80c085ded760_476x200.gif)
+![Image from What jury duty taught me about product management](https://substack-post-media.s3.amazonaws.com/public/images/0589baf4-3d41-4299-b48e-80c085ded760_476x200.gif)
 
 When they’re really mostly like this:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ea04b963-e170-4270-ba5a-206873d71b8e_480x304.gif)
+![Image from What jury duty taught me about product management](https://substack-post-media.s3.amazonaws.com/public/images/ea04b963-e170-4270-ba5a-206873d71b8e_480x304.gif)
 
 Trials are very low-drama for one simple reason: [lawyers are taught](https://www.youtube.com/watch?v=B1piLVzrlko) never to ask a question they don’t already know the answer to. To accomplish this, they spend a lot of time behind the scenes, pre-trial, deposing witnesses, doing research, and preparing. Most of the work they do to win their case happens before the trial even begins.
 
@@ -70,7 +70,7 @@ Trials are very low-drama for one simple reason: [lawyers are taught](https://ww
 2. **Get alignment outside of a high-pressure room:** Aim for one-on-one low-stakes discussions vs. letting one loudmouth sway everyone.
 3. **Think like a Jedi:** Be less Tom Cruise, passionately arguing your case, and more Obi-Wan, pulling strings behind the scenes.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c316af2b-c9af-4957-8a59-da12441a0446_471x200.gif)
+![Image from What jury duty taught me about product management](https://substack-post-media.s3.amazonaws.com/public/images/c316af2b-c9af-4957-8a59-da12441a0446_471x200.gif)
 
 ### **4. Hunt for misalignment, and quickly push everyone back into alignment**
 
@@ -124,11 +124,11 @@ Essentially, we were told to focus on just the evidence and how much we trusted 
 
 Finally, I’ll leave you with this clip from a new reality show called *[Jury Duty](https://www.amazon.com/Jury-Duty-Season-1/dp/B0B8JM2BBS)*:
 
-[![](https://substack-post-media.s3.amazonaws.com/public/images/08b50214-e677-4309-ae1e-caab4971aeec_672x1232.jpeg)](https://www.tiktok.com/@keshascastle/video/7219733026379418922)
+[![Image from What jury duty taught me about product management](https://substack-post-media.s3.amazonaws.com/public/images/08b50214-e677-4309-ae1e-caab4971aeec_672x1232.jpeg)](https://www.tiktok.com/@keshascastle/video/7219733026379418922)
 
 [@keshascastle](https://www.tiktok.com/@keshascastle)[this is not even an ad im just urging u to watch bc its a hilarious show😭💀 #juryduty #jurydutyonfreevee #tvshow #theoffice #funny #showrecommendations](https://www.tiktok.com/@keshascastle/video/7219733026379418922)
 
-![](https://substackcdn.com//img/alert-circle.svg)Tiktok failed to load.
+![Image from What jury duty taught me about product management](https://substackcdn.com//img/alert-circle.svg)Tiktok failed to load.
 
 Enable 3rd party cookies or use another browser
 
@@ -138,7 +138,7 @@ Enable 3rd party cookies or use another browser
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people who are passively open to new opportunities. I hand-review every application, and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f8eb7d1d-965c-4b8a-813d-b233fc74197b_1526x1240.png)
+![Image from What jury duty taught me about product management](https://substack-post-media.s3.amazonaws.com/public/images/f8eb7d1d-965c-4b8a-813d-b233fc74197b_1526x1240.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

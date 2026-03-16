@@ -4,21 +4,21 @@ subtitle: "A long and growing list of ideas to inspire your team’s thinking on
 date: "2023-03-14"
 type: "newsletter"
 tags: ["newsletter", "design", "growth", "b2b", "go-to-market", "leadership"]
-word_count: 1560
+word_count: 1568
 ---
 
 > ## Q: Love your frameworks, but I could use some concrete growth ideas.
 
 Sometimes you just need ideas. I get that! Here are a bunch to get your juices flowing. My advice is to get your team together and go through this list with the mindset of “How might we…?”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0f6a702d-30d9-43d0-8464-102363115533_2048x1024.png)
+![Image from Growth ideas](https://substack-post-media.s3.amazonaws.com/public/images/0f6a702d-30d9-43d0-8464-102363115533_2048x1024.png)
 
 #### **Drive more top-of-funnel (short-term)**
 
 1. Convince an important (niche) influencer to mention you (e.g. [Tinder](https://www.lennysnewsletter.com/i/101715830/tinder-sochi-olympics-and-return-to-college), [Twitter](https://www.lennysnewsletter.com/i/38506758/twitter), [Clubhouse](https://www.lennysnewsletter.com/i/101715830/clubhouse-elon-musk-joining-for-an-interview))
 2. Do something controversial to get people talking about you ([here’s some advice](https://www.getflack.com/p/the-danger-of-playing-it-safe))
 3. Buy lots of billboards in a concentrated area (e.g. [Brex](https://www.wsj.com/video/the-surprising-power-of-old-school-billboards-in-driving-sales/5C27A4E7-6C48-4FBF-B5CE-3D496FC51F2B.html), [Airtable](https://www.tiktok.com/@lennyrachitsky/video/7194279500082105646), [Venmo](https://neilshah.com/downloads/venmo-lucas-case-study.pdf))
-4. Release a shareable one-off product (e.g. [Copy.ai](https://www.copy.ai/tools/cold-email-generator), [Ahrefs](https://ahrefs.com/awt), [Calm](http://www.donothingfor2minutes.com/), [UberPuppies](https://www.youtube.com/watch?v=HEwBCtO4BBs), and [a bunch more advice](https://www.lennysnewsletter.com/i/107886686/i-free-sidecar-products-built-with-marketing-intent))
+4. Release a shareable one-off product (e.g. [Copy.ai](https://www.copy.ai/tools/cold-email-generator), [Ahrefs](https://ahrefs.com/awt), [Calm](https://www.donothingfor2minutes.com/), [UberPuppies](https://www.youtube.com/watch?v=HEwBCtO4BBs), and [a bunch more advice](https://www.lennysnewsletter.com/i/107886686/i-free-sidecar-products-built-with-marketing-intent))
 5. Launch on Product Hunt and hustle to get to #1 ([guide](https://www.linkedin.com/feed/update/urn:li:activity:7037062826099666944/), [guide](https://airinc.notion.site/airinc/How-to-win-at-Product-Hunt-9b14b5c1eb234deba3d966988e2f7847), [guide](https://paper.dropbox.com/doc/The-Ultimate-Guide-to-Statistics-of-Projects-at-Product-Hunt-nHlShXZxjrAcNMzJ9V41x), [guide](https://www.producthunt.com/launch), [guide](https://launchpedia.co/product-hunt-launch-guide/))
 6. Publish a viral piece of content (e.g. [Clancy’s Auto Body TikTok video](https://www.nbcnews.com/news/florida-auto-shop-viral-tiktok-rcna72817), [Dropbox](https://www.reddit.com/r/startups/comments/9pgudv/how_dropbox_got_their_first_users/), [Superhuman](https://www.acquired.fm/episodes/superhuman#:~:text=Ben%3A%20How%20did,your%20initial%20idea.))
 7. Get a popular newsletter or podcast to cover you (e.g. [Ramp and Packy](https://www.notboring.co/p/ramping-up), [Vanta and](https://www.acquired.fm/episodes/reverse-interview-with-ben-and-david-at-vanta) *[Acquired](https://www.acquired.fm/episodes/reverse-interview-with-ben-and-david-at-vanta)*, [Substack and The Generalist](https://thegeneralist.substack.com/p/substack))
@@ -113,7 +113,7 @@ Bookmark this post as I’ll be adding to this list as I come across more ideas.
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people who are passively open to new opportunities. I hand-review every application, and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f8eb7d1d-965c-4b8a-813d-b233fc74197b_1526x1240.png)
+![Image from Growth ideas](https://substack-post-media.s3.amazonaws.com/public/images/f8eb7d1d-965c-4b8a-813d-b233fc74197b_1526x1240.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

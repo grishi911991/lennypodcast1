@@ -4,7 +4,7 @@ subtitle: "With guest contributor Lex Roman - Growth Designer, Writer, Speaker"
 date: "2020-01-14"
 type: "newsletter"
 tags: ["leadership", "design", "analytics", "product-management", "newsletter", "growth"]
-word_count: 2019
+word_count: 2031
 ---
 
 Hello and welcome to my humble newsletter where I attempt to answer your questions about building product, driving growth, working with other humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll give you candid real-talk advice 🤝
@@ -18,7 +18,7 @@ If you’re returning from last week, thank you! If you’re new to this newslet
 
 On to this week’s questions…
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/57d7e70e-3b88-43e3-bfcf-4fee2fdbbd3d_4272x2848.jpeg)](https://substackcdn.com/image/fetch/$s_!POGJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F57d7e70e-3b88-43e3-bfcf-4fee2fdbbd3d_4272x2848.jpeg)
+[![Image from This Week #10: Keeping designers and engineers excited about metrics +](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/57d7e70e-3b88-43e3-bfcf-4fee2fdbbd3d_4272x2848.jpeg)](https://substackcdn.com/image/fetch/$s_!POGJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F57d7e70e-3b88-43e3-bfcf-4fee2fdbbd3d_4272x2848.jpeg)
 
 ### Q: I’m finding it difficult to keep the designers and engineers on my team excited about driving metrics. We debate timelines, quality, and priorities and it’s never easy to get everyone on the same page. Any advice for getting everyone aligned around outcomes?
 
@@ -91,13 +91,13 @@ You can also try shipping some of the projects or improvements your engineers an
 
 **[Sponsored 🎁]** This week’s featured open role comes from a company that I’ve been a fan of for many years: [Scott’s Cheap Flights](https://scottscheapflights.com/). Just a month ago, my wife and I flew to Mexico City solely because of an incredible deal we found through their weekly emails.
 
-**[Scott’s Cheap Flights is hiring for a Head of Product — click here to learn more](http://bit.ly/scotts-cheap-flights-head-of-product)** 👈
+**[Scott’s Cheap Flights is hiring for a Head of Product — click here to learn more](https://bit.ly/scotts-cheap-flights-head-of-product)** 👈
 
 I asked their product team to share one tactic that they leverage internally to build great product:
 
 > “Support tickets are a gold mine of customer feedback and sentiment. Set up an automatic feed of product-related tickets in Slack to keep the entire team in the loop using an existing workflow.”
 
-Thanks, **[Scott’s Cheap Flights](http://bit.ly/scotts-cheap-flights-head-of-product)**!
+Thanks, **[Scott’s Cheap Flights](https://bit.ly/scotts-cheap-flights-head-of-product)**!
 
 [![Image result for red pill blue pill](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a854dfda-f95d-45a2-be27-3dc5e36e72fe_960x638.jpeg "Image result for red pill blue pill")](https://substackcdn.com/image/fetch/$s_!J99i!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa854dfda-f95d-45a2-be27-3dc5e36e72fe_960x638.jpeg)
 

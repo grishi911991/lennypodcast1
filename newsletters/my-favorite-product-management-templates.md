@@ -4,14 +4,14 @@ subtitle: "1-pagers, strategy, GTM, and more"
 date: "2020-08-04"
 type: "newsletter"
 tags: ["strategy", "design", "engineering", "leadership", "b2b", "go-to-market"]
-word_count: 1100
+word_count: 1107
 ---
 
 *Hello and welcome to the**free monthly edition**of my weekly newsletter. I’m [Lenny](https://twitter.com/lennysan), and each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*
 
 # **Q: I’ve seen you share a few PM templates in the past. Do you have a place to find all of your favorite templates?**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/39598850-5c8f-4928-90bd-d56799dba39b_6016x4016.jpeg)
+![Image from My favorite product management templates](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/39598850-5c8f-4928-90bd-d56799dba39b_6016x4016.jpeg)
 
 Now I do!
 

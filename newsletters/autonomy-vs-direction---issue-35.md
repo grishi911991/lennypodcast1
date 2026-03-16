@@ -1,5 +1,6 @@
 ---
 title: "Autonomy vs. direction - Issue 35"
+subtitle: "If you find this newsletter valuable, consider sharing it with friends, or subscribe if you haven’t already 👇"
 date: "2020-07-21"
 type: "newsletter"
 tags: ["leadership", "design", "newsletter", "b2b", "engineering", "career"]

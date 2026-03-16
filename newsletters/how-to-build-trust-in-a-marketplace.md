@@ -4,7 +4,7 @@ subtitle: "Lessons from Lyft, Thumbtack, Rover, Snackpass, Peerspace, Shef, Good
 date: "2022-06-14"
 type: "newsletter"
 tags: ["design", "strategy", "b2c", "startups", "growth", "career"]
-word_count: 3448
+word_count: 3493
 ---
 
 > ## Q: I’m building a marketplace startup. How do I build trust for my new marketplace?
@@ -40,7 +40,7 @@ Here’s Joe Gebbia (co-founder of Airbnb) talking about the power of reviews fo
 
 > #### “For the longest time, we only had star ratings on our platform. But we found that ratings alone weren’t enough to help customers make efficient decisions. As a result, we also began publishing full text reviews *and* photos of the dishes that were being reviewed to help customers avoid the paradox of choice and make well-informed decisions more quickly, which has had a positive impact on acquisition and retention.”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1b1fbf06-009f-49f1-b569-a09555fabf58_3456x1948.png)
+![Image from How to build trust in a marketplace](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1b1fbf06-009f-49f1-b569-a09555fabf58_3456x1948.png)
 
 [Matt Bendett](https://www.linkedin.com/in/bendett/) (co-founder of [Peerspace](https://peerspace.com/)) had the same experience building Peerspace, but with a twist:
 
@@ -60,7 +60,7 @@ And at [Udemy](https://www.udemy.com), [Archie Abrams](https://www.linkedin.com/
 
 > #### “There’s an interesting tension in something like number of ratings and the number of students. Look at the screenshot below. By putting the number of ratings in the review, you signal to the student you can trust this (good), but you also make the increments (i.e. courses with a lot of ratings) much more entrenched, hurting trust with instructors (particularly new ones). This was a constant balancing act.”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/02af7a06-7c2a-487f-aed2-aeb176744fd9_1437x864.png)
+![Image from How to build trust in a marketplace](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/02af7a06-7c2a-487f-aed2-aeb176744fd9_1437x864.png)
 
 If you have a trust issue and you don’t have a review system—the path is clear.
 
@@ -144,7 +144,7 @@ While working on this post, I came across [a study](https://www.sciencedirect.co
 
 > #### “High-quality photos are incredibly important for building trust with customers, especially in the food industry. From day one, we over-indexed on processes that enabled ‘shefs’ to upload beautiful photos of their amazing dishes, and it’s been instrumental for new user conversion.”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/86681d67-0ad2-495b-aadc-4f4034492da2_3456x1870.png)
+![Image from How to build trust in a marketplace](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/86681d67-0ad2-495b-aadc-4f4034492da2_3456x1870.png)
 
 Beyond photos, there are other ways to create quality. Udemy found that price (i.e. a high price) also created a perception of quality, and thus helped build trust:
 
@@ -158,7 +158,7 @@ And Good Dog found that transparency and education made a big impact:
 >
 > #### —[Lauren McDevitt](https://www.linkedin.com/in/laurenmcdevitt/), co-founder
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fc7cedb4-77d3-410e-9a69-379e7a43daaf_2778x3153.png)
+![Image from How to build trust in a marketplace](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fc7cedb4-77d3-410e-9a69-379e7a43daaf_2778x3153.png)
 
 What’s one change you can make to your site to improve the perception of the quality of your marketplace?
 
@@ -234,7 +234,7 @@ I hope this gives you enough to go on to build trust in your own marketplace. I�
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from How to build trust in a marketplace](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

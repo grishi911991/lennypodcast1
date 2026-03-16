@@ -4,7 +4,7 @@ subtitle: "What Frodo Baggins from Lord of the Rings can teach us about influenc
 date: "2022-09-20"
 type: "newsletter"
 tags: ["leadership", "strategy", "design", "growth", "newsletter", "analytics"]
-word_count: 2702
+word_count: 2782
 ---
 
 > ## Q: I know that as a PM I need to lead through influence. So how do I get better at influence?
@@ -17,7 +17,7 @@ The best way to improve your influence skills is to study people who are really 
 
 If you’re not familiar with *[The Lord of the Rings](https://en.wikipedia.org/wiki/The_Lord_of_the_Rings)*, Frodo is a very unassuming character (he’s like 3 feet tall), without any superpowers of any kind. In spite of that, he was entrusted with the most important mission in the world—to travel across Middle Earth to destroy a very dangerous ring.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5bf8faf2-b464-42a7-a72d-540af114de5f_439x200.gif)
+![Image from How to get better at influence](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5bf8faf2-b464-42a7-a72d-540af114de5f_439x200.gif)
 
 And he does it (sorry for the spoiler). Not through any real power over anyone but through grit, determination, and … influence.
 
@@ -25,19 +25,19 @@ By studying Frodo’s journey, we can learn how to become better influencers our
 
 I present seven ways to improve your influence skills, as taught to us by Frodo Baggins and *The* *Lord of the Rings*.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/878661f2-8aa0-4b19-8a03-5d25b7dee9ac_3436x1938.png)
+![Image from How to get better at influence](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/878661f2-8aa0-4b19-8a03-5d25b7dee9ac_3436x1938.png)
 
 ### Strategy 1. Make their goals your goals
 
 How did Frodo convince the most badass people in the world to risk their lives and help him get the ring to Mount Doom? By connecting his goals to their goals.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3f92e051-645a-48f8-9879-70b98634b641_220x124.gif)
+![Image from How to get better at influence](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3f92e051-645a-48f8-9879-70b98634b641_220x124.gif)
 
 Everyone wanted this ring destroyed. Frodo knew that. He made it clear that he was going to risk his life to achieve this KPI. Everyone immediately had a great reason to help him get there.
 
 In one real-life example, I was leading the launch of the [Superhost program](https://airbnb.com/superhost) at Airbnb, and I had to convince the search team to be OK with adding a Superhost badge to the listing cards (see top left below).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fe23863b-3c61-4be7-a9e8-7a240b553025_2730x1616.png)
+![Image from How to get better at influence](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fe23863b-3c61-4be7-a9e8-7a240b553025_2730x1616.png)
 
 The search team was really skeptical, thinking this new visual badge would pull people to listings that weren’t optimal (e.g. lower-ranked listings). Initially, my pitch was around my team’s goals: increasing host retention and host engagement. But after a bit of back-and-forth, I adjusted my pitch to focus on what I knew the search team cared about most: increasing guest-side conversion. I told them this had a good shot at actually increasing conversion, and that we would run a specific A/B test to find out. They finally agreed, the results ended up being positive, and everyone was happy.
 
@@ -86,7 +86,7 @@ You can charge your battery by doing things that build trust, and tap into your 
 
 Why did [Samwise Gamgee](https://en.wikipedia.org/wiki/Samwise_Gamgee) leave everything behind and risk his life to help Frodo? Because Frodo’s trust battery was off the charts. Frodo has helped Sam his whole life. When Frodo needed help, there was so much trust built up that Sam had no doubts that he’d go to the ends of the (Middle) Earth to help him.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/64ba6d58-c62b-4310-90f7-ef10aaece786_593x256.gif)
+![Image from How to get better at influence](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/64ba6d58-c62b-4310-90f7-ef10aaece786_593x256.gif)
 
 **Ask yourself:** What can I do this week to charge my trust battery with influential people?
 
@@ -144,7 +144,7 @@ If you’re not able to influence others, focus on showing more success more oft
 
 Influencing others is often as simple as showing them hard data. If you’re struggling to convince someone, think about what evidence convinced you of this path. Often we think someone disagrees with us because of a personal issue, when in reality you just don’t have a convincing case.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/824473b1-d006-48a6-88be-49b92f48c9f6_456x200.gif)
+![Image from How to get better at influence](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/824473b1-d006-48a6-88be-49b92f48c9f6_456x200.gif)
 
 In one real-life example, our team was exploring the idea of changing the way the Airbnb review system worked. Instead of seeing the other person’s review as soon as it was submitted, what if we only showed you the review after you left *your* review? Our thinking was that this would lead to more honest reviews.
 
@@ -190,7 +190,7 @@ A final strategy for increasing your influence is simply to be likable. It may s
 
 Think about it. Who are you more likely to go along with—this guy?
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/500c658f-17be-4aab-8e7a-c36467c207ed_472x200.gif)
+![Image from How to get better at influence](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/500c658f-17be-4aab-8e7a-c36467c207ed_472x200.gif)
 
 Or this guy?
 
@@ -223,11 +223,11 @@ Note, this doesn’t mean that you let people walk all over you, or that you sho
 
 To extend this metaphor even further, you can even think of your project as the ring—unpredictable, hard to control, and huge burden. But, if handled well, it’s also something that can bring you great power (e.g. a promotion).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/aea5410c-26a9-4aba-ad74-7f18d55441de_356x200.gif)
+![Image from How to get better at influence](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/aea5410c-26a9-4aba-ad74-7f18d55441de_356x200.gif)
 
 Now, with your newfound influence skills, I’m confident you’ll achieve great things. Good luck!
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d7e65c26-1d25-4064-a108-ab802ff069e7_446x200.gif)
+![Image from How to get better at influence](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d7e65c26-1d25-4064-a108-ab802ff069e7_446x200.gif)
 
 Here’s a handy recap of how to increase your influence:
 
@@ -252,7 +252,7 @@ Here’s a handy recap of how to increase your influence:
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from How to get better at influence](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

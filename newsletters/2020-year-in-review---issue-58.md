@@ -4,18 +4,18 @@ subtitle: "Most popular posts, tweets, and a reflection on the year"
 date: "2020-12-29"
 type: "newsletter"
 tags: ["growth", "newsletter", "strategy", "b2c", "b2b", "design"]
-word_count: 973
+word_count: 989
 ---
 
 I started this newsletter a year and a half ago, as an experiment.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/572504b3-f0f4-4d01-b548-b1c29b4438f7_1186x692.png)
+![Image from 2020 Year in Review – Issue 58](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/572504b3-f0f4-4d01-b548-b1c29b4438f7_1186x692.png)
 
 At the beginning of this year, six months into the experiment, I had 6,000 subscribers, a couple dozen posts, and no real plan for where all of this was going. I still thought I wanted to start a company, and this newsletter was still a distracting side-project. As the year progressed though, the picture became clearer.
 
 Today, with nearly 45,000 subscribers, over ~3,000 paid subscribers, a Slack community of over 2,500 helpful-smart-driven people, and ~100 posts, I’ve never been clearer on what I should be doing: this.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cb0eb167-1e70-47f1-ad15-e7d799f0632e_1546x1038.png)
+![Image from 2020 Year in Review – Issue 58](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cb0eb167-1e70-47f1-ad15-e7d799f0632e_1546x1038.png)
 
 To all of you who subscribe, share, ask questions, and share words of encouragement: THANK YOU. I could not be more grateful to you for allowing me to do this work 💖
 
@@ -78,7 +78,7 @@ Thank you again so much for your support, and see you next year ✨
 **✨**Sponsored job of the week: **[Product Manager at UserLeap](https://boards.greenhouse.io/userleap/jobs/4279026003) ✨**
 
 1. **Product**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4124465003), [Descript](https://jobs.lever.co/descript-2/08f9b563-c3e6-49a4-be07-82fafc1868af), [KUDO](https://angel.co/company/kudo-meeting/jobs/913705-product-manager), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Prenda](https://apply.workable.com/prenda/j/63270A44BB/)
-2. **Growth**: [BasisOne](https://www.basisone.com/careers/growth-strategy-lead), [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Levels](http://levels.link/growth), [Prenda](https://apply.workable.com/prenda/j/AC98C5FDFB/)
+2. **Growth**: [BasisOne](https://www.basisone.com/careers/growth-strategy-lead), [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Levels](https://levels.link/growth), [Prenda](https://apply.workable.com/prenda/j/AC98C5FDFB/)
 3. **Design**: [Ashby](https://jobs.ashbyhq.com/ashby/145ff46b-1441-4773-bcd3-c8c90baa598a), [Office Hours](https://docs.google.com/document/d/1_aHEl08ahc6NjOhwmi9GQlNv8CvlOwf8hL-FyCrmAes/edit), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444), [Watershed](https://www.notion.so/Designer-Watershed-7cb7bf8bd750432399d36e83e4e32391)
 4. **Engineering manager**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003)
 5. **Frontend engineer**: [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Practice](https://www.notion.so/Front-end-Developer-929e1933b9b4432a851043adbb7bff04), [Tome](https://www.linkedin.com/jobs/view/2323962506/)

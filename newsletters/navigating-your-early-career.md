@@ -1,9 +1,10 @@
 ---
 title: "Navigating your early career"
+subtitle: "Things like knowing what role to be in a company, when to quit a job, when and set out for another new adventure?"
 date: "2020-08-11"
 type: "newsletter"
 tags: ["career", "design", "leadership", "newsletter", "engineering", "startups"]
-word_count: 1977
+word_count: 1995
 ---
 
 ## **Q: How can one plan a better career path when I’m in my early 20s? Things like knowing what role to be in a company, when to quit a job, when and set out for another new adventure?**
@@ -18,7 +19,7 @@ word_count: 1977
 
 Surprisingly, Steve Jobs and Mike Tyson have the same career advice: You can plan all you want, but it won’t work out the way you expect. Instead, they suggest, follow your interests — be they building computers or punching people in the mouth — and only looking backward will it make any sense.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a2e30ca4-8424-46ed-8b6c-19292325fc6f_480x392.gif)](https://substackcdn.com/image/fetch/$s_!Wdes!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2e30ca4-8424-46ed-8b6c-19292325fc6f_480x392.gif)
+[![Image from Navigating your early career](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a2e30ca4-8424-46ed-8b6c-19292325fc6f_480x392.gif)](https://substackcdn.com/image/fetch/$s_!Wdes!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fa2e30ca4-8424-46ed-8b6c-19292325fc6f_480x392.gif)
 
 I’ve found this to be spot-on.
 
@@ -34,7 +35,7 @@ So below are five strategies I’ve found valuable in navigating my own early ca
 
 I made this drawing back in 2012, while deciding between a couple of career paths, and I still think about it:
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8029ae6c-4b34-44c2-9da4-18cfddbb9eac_1280x1280.jpeg)](https://substackcdn.com/image/fetch/$s_!sz_l!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F8029ae6c-4b34-44c2-9da4-18cfddbb9eac_1280x1280.jpeg)
+[![Image from Navigating your early career](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8029ae6c-4b34-44c2-9da4-18cfddbb9eac_1280x1280.jpeg)](https://substackcdn.com/image/fetch/$s_!sz_l!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F8029ae6c-4b34-44c2-9da4-18cfddbb9eac_1280x1280.jpeg)
 
 Many of our career decisions early on are driven by a need to check checkboxes:
 
@@ -61,7 +62,7 @@ What I’ve learned is that the pressure to keep building your resume *never* en
 
 When I consider career opportunities, I always come back to this Venn diagram:
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b0a9ba31-863b-4077-94ea-d2d50cd9391c_1912x1326.png)](https://substackcdn.com/image/fetch/$s_!PGOV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb0a9ba31-863b-4077-94ea-d2d50cd9391c_1912x1326.png)
+[![Image from Navigating your early career](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b0a9ba31-863b-4077-94ea-d2d50cd9391c_1912x1326.png)](https://substackcdn.com/image/fetch/$s_!PGOV!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb0a9ba31-863b-4077-94ea-d2d50cd9391c_1912x1326.png)
 
 What people often miss when following their passions/interests is creating value for others. Without that, it’s just a hobby or a dead-end. You won’t always know what you enjoy or what you’re good at until you try it, but I try to make this my north star.
 

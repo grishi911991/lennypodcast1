@@ -4,7 +4,7 @@ subtitle: "My favorite resources for getting ready for product interviews"
 date: "2022-04-19"
 type: "newsletter"
 tags: ["career", "product-management", "leadership", "strategy", "newsletter", "design"]
-word_count: 1240
+word_count: 1261
 ---
 
 > ## Q: I’m interviewing for a PM role. What should I do to prepare?
@@ -25,7 +25,7 @@ If there’s anything else you’ve found helpful in your own interview prep pro
 
 *Disclaimer: This guide will help you prepare for an interview, but it won’t help you do the actual job. Be careful about becoming so good at interviewing that you get into a role you aren’t ready for and end up having a bad time.*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/82c20790-61d8-4c5a-8037-5e5314ed1ec9_4096x2048.png)
+![Image from Preparing for a PM interview](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/82c20790-61d8-4c5a-8037-5e5314ed1ec9_4096x2048.png)
 
 ### 1. Research
 
@@ -101,7 +101,7 @@ Finally, while you’re practicing, study up on frameworks, best practices, and 
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of hand-curated product and growth people open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/08085e94-3a8c-418e-a973-e9a484f0f100_1486x886.png)
+![Image from Preparing for a PM interview](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/08085e94-3a8c-418e-a973-e9a484f0f100_1486x886.png)
 
 If you’re looking for a new gig, join to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 
@@ -124,7 +124,7 @@ If you’re looking for a new gig, join to get personalized opportunities from h
 
 **3. Read:** [The Marketplace 100: 2022](https://future.a16z.com/marketplace-100/) by a16z
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f3114aac-a859-4d20-bc84-c9837f0b153a_1200x1179.jpeg)
+![Image from Preparing for a PM interview](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f3114aac-a859-4d20-bc84-c9837f0b153a_1200x1179.jpeg)
 
 **If you’re finding this newsletter valuable, consider sharing it with friends, or subscribing if you haven’t already.**
 

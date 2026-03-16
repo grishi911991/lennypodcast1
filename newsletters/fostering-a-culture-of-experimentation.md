@@ -1,9 +1,10 @@
 ---
 title: "Fostering a culture of experimentation"
+subtitle: "Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office"
 date: "2020-09-22"
 type: "newsletter"
 tags: ["leadership", "analytics", "design", "growth", "engineering", "strategy"]
-word_count: 2465
+word_count: 2472
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan), and welcome to a**🔒 subscriber-only edition 🔒**of my newsletter. Each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions and in return, I’ll humbly offer actionable real-talk advice 🤜🤛*
@@ -14,7 +15,7 @@ From the outside, Airbnb may look like a design-driven company but much of its s
 
 One of my favorite examples of this in action is the continued lack of a “sort by price” filter (vs. a price range):
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9245bf98-133a-464f-8c7a-1a213e114cd2_1668x1030.png)](https://substackcdn.com/image/fetch/$s_!Ue6M!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9245bf98-133a-464f-8c7a-1a213e114cd2_1668x1030.png)
+[![Image from Fostering a culture of experimentation](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9245bf98-133a-464f-8c7a-1a213e114cd2_1668x1030.png)](https://substackcdn.com/image/fetch/$s_!Ue6M!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9245bf98-133a-464f-8c7a-1a213e114cd2_1668x1030.png)
 
 It feels like an obvious user-experience win: let people sort any way they want! Well, it turns out every time a team attempted to add this feature, conversion plummeted. Why? Because travelers unknowingly end up focusing on listings that are unlikely to work out – homes that are lower-rated and hosts who are less responsive and reject more often. Thus travelers have a bad time and leave forever. Without having data to tell us this was happening, over the years, hundreds of thousands of guests would not have found a place to stay.
 
@@ -130,7 +131,7 @@ See you next week!
 **Sponsored job of the week**: ✨ [0→1 Product Leader at ClassDojo](https://boards.greenhouse.io/classdojo/jobs/2075731) ✨
 
 - **Product**: [ClassDojo](https://boards.greenhouse.io/classdojo/jobs/2075731), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [KUDO](https://angel.co/company/kudo-meeting/jobs/913705-product-manager), [Product Hunt](https://www.notion.so/Head-of-Product-Product-Hunt-9d11d30d491a475c970accdb94eadc71)
-- **Growth**: [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](http://levels.link/growth), [Shef](https://angel.co/company/shef-1/jobs/883288-head-of-marketplace-expansion)
+- **Growth**: [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](https://levels.link/growth), [Shef](https://angel.co/company/shef-1/jobs/883288-head-of-marketplace-expansion)
 - **Design**: [Huddle](https://dribbble.com/jobs/49411-Sr-Product-Designer), [Pachama](https://jobs.lever.co/pachama/f4f49853-9d59-4dcc-9d0b-143ca63a53d2), [Office Hours](https://docs.google.com/document/d/1_aHEl08ahc6NjOhwmi9GQlNv8CvlOwf8hL-FyCrmAes/edit), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444), [Watershed](https://www.notion.so/Designer-Watershed-7cb7bf8bd750432399d36e83e4e32391)
 - **Engineering lead**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003), [Snackpass](https://jobs.lever.co/snackpass/00505223-bc85-4c28-8e4b-31217d05c2de)
 - **Frontend engineer**: [Cascade](https://www.cascade.io/jobs/front-end-product-engineer), [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Runway](https://www.notion.so/A-Product-first-Frontend-Engineer-beae09e5ae034664a38cb26573e8d403), [Transform](https://transformdata.io/careers/)

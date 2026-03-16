@@ -4,7 +4,7 @@ subtitle: "The first set of results from our inaugural compensation survey revea
 date: "2024-10-08"
 type: "newsletter"
 tags: ["design", "startups", "leadership", "growth", "career", "newsletter"]
-word_count: 2559
+word_count: 2583
 ---
 
 Last month, I announced our inaugural Lenny’s Newsletter Compensation Survey, and the response was far beyond what I’d hoped for. Readers immediately jumped in to share raw numbers and what matters most to them when it comes to comp—and many told us things I didn’t anticipate.
@@ -13,7 +13,7 @@ My aim with this survey series is to create a trusted compensation benchmark for
 
 With over 5,000 detailed responses, I haven’t seen another compensation survey reach this scale. To help me design and run this survey, I tapped my former colleague [Louise Beryl](https://www.linkedin.com/in/louise-beryl-13225833/), who recently helped lead the research team at Figma and, prior to that, was managing teams and doing research at Airbnb, Instagram, and Chegg. She’s my go-to advisor on all things surveys, and I’m thrilled to be collaborating on this work with her. Enjoy!
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8da1d451-f09e-4ace-b429-23d68b641407_4000x2000.png)
+![Image from Why cash is king](https://substack-post-media.s3.amazonaws.com/public/images/8da1d451-f09e-4ace-b429-23d68b641407_4000x2000.png)
 
 When it comes to evaluating a compensation package, especially in the tech industry, everyone has their priorities. But what really matters to people today when they receive offers and try to negotiate? We analyzed just over 5,000 survey responses from this community (all subscribers of Lenny’s Newsletter, globally!) who are currently employed in full-time jobs (or have been in the past six months) and found clear—and surprising—trends that reveal what truly matters in compensation in 2024.[1](#footnote-1)
 
@@ -21,7 +21,7 @@ When it comes to evaluating a compensation package, especially in the tech indus
 
 When evaluating a job offer, the most common priority for tech and other professionals is clear: **salary**. A significant 75% of respondents selected salary over equity as their top priority during negotiations (n=5,035) [see pie chart below that shows the breakdown of equity vs. salary]. This was surprising, given that in the tech sector, FAANG (aka the Magnificent Seven) stock has historically been lucrative and startup equity has been seen as the path to life-changing wealth. Just 13% of respondents selected equity over salary, while 4% highlighted several other considerations beyond salary or equity (and 8% indicated that the question wasn’t applicable or preferred not to answer). We are also surprised by the strength and clarity of their preference and reasoning, given the diversity among respondent demographic profiles (in gender, geographic location, years of experience, and education level) and professional profiles (industry, company stage, functions).[2](#footnote-2)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0cd9bbe2-8c2e-4ece-be8c-ffee76e2285f_3840x2160.png)
+![Image from Why cash is king](https://substack-post-media.s3.amazonaws.com/public/images/0cd9bbe2-8c2e-4ece-be8c-ffee76e2285f_3840x2160.png)
 
 So why did salary dominate this survey? Our takeaway from qualitative answers is that after Covid, years of inflation, and a potential recession, people are ultimately looking for stability. They need to meet the demands of life, and many have experienced setbacks that make them approach compensation offers more practically than we anticipated.
 
@@ -39,7 +39,7 @@ Equity, once considered the golden ticket to long-term wealth in tech, is now vi
 
 The sentiment that “equity is a lottery ticket” captures the general mistrust and preference for the immediate, tangible benefits of a strong base salary. “Equity is Monopoly money,” quipped a female VP/head of product at a series C startup in the U.S.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/dc338a2e-c5f3-4d77-bd1c-8b91d003d412_3246x2500.png)
+![Image from Why cash is king](https://substack-post-media.s3.amazonaws.com/public/images/dc338a2e-c5f3-4d77-bd1c-8b91d003d412_3246x2500.png)
 
 “Equity is Mickey Mouse money and can be an amazing upside in the long term, but we can’t count on it,” echoed a male VP/head of product at a series C startup working from Brazil. And there are some who have stronger opinions: “(Hot take) I believe equity is a scam to get early-career employees to work more for less. Even in the best-case scenario, an IC at a seed startup, [you] might exit with enough to buy a car but not enough to buy a house. The days of becoming a millionaire through equity are few and far between. With a higher salary invested over time, you’ll end up with the same amount,” said a female senior IC working from Canada for a series A startup.
 
@@ -59,7 +59,7 @@ Overall, the interplay between a person’s demographics, experience, location, 
 
 ## Beyond salary and equity: reminders of what else matters
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c31c39f0-a634-49bc-bf50-d34f8347ef3b_1296x1296.png)
+![Image from Why cash is king](https://substack-post-media.s3.amazonaws.com/public/images/c31c39f0-a634-49bc-bf50-d34f8347ef3b_1296x1296.png)
 
 Although we asked respondents to primarily consider salary or equity as options, a few respondents (n=182) chose to write in their answer. These serve as a good reminder that there are other options to consider maximizing as part of a total compensation package. **Financial options** include sign-on bonuses, performance-based bonuses, and 401(k) or pension plans. Similarly, there are **benefits (i.e. non-financial levers)** to negotiate for, such as asking for more vacation days, certain work-life flexibility, or benefits like insurance or family planning. Moreover, some respondents called out the value of asking for things that help with **career growth**, including titles, mentoring opportunities, learning and development funds, and opportunities for early promotion. “I was hired a long time ago. What was important to me then, i.e. workplace growth [and] mentorship, did not have a monetary value. . . I prioritised growing my earning potential, as opposed to my compensation, at that point in time,” an executive in Australia noted, reflecting a long-term perspective that goes beyond immediate financial gain.
 

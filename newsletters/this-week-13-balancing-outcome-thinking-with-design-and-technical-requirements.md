@@ -1,9 +1,10 @@
 ---
 title: "This Week #13: Balancing outcome-thinking with design and technical requirements ⚖️"
+subtitle: "Send me your questions (just reply to this email or DM me) and in return I’ll give you free actionable real-talk advice 🤝"
 date: "2020-02-11"
 type: "newsletter"
 tags: ["leadership", "design", "newsletter", "engineering", "growth", "strategy"]
-word_count: 955
+word_count: 966
 ---
 
 Hello and welcome to another edition of my weekly newsletter! Each week, I’ll tackle reader questions (keeping your name and company anonymous) about building product, driving growth, and anything else that’s stressing you out at the office. Send me your questions (just reply to this email or [DM me](https://twitter.com/lennysan)) and in return I’ll give you free actionable real-talk advice 🤝
@@ -12,7 +13,7 @@ Hello and welcome to another edition of my weekly newsletter! Each week, I’ll 
 
 ### Q: How did Airbnb balance outcome-thinking with design and technical requirements? I know there is probably no “all teams operated this way“ answer, but I would love to hear how the company as a whole managed this.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7ea8d5c6-8fe6-45a3-a7d1-f7a20c059693_1940x900.jpeg)](https://substackcdn.com/image/fetch/$s_!0leJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F7ea8d5c6-8fe6-45a3-a7d1-f7a20c059693_1940x900.jpeg)
+[![Image from This Week #13: Balancing outcome-thinking with design and technical](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7ea8d5c6-8fe6-45a3-a7d1-f7a20c059693_1940x900.jpeg)](https://substackcdn.com/image/fetch/$s_!0leJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F7ea8d5c6-8fe6-45a3-a7d1-f7a20c059693_1940x900.jpeg)
 
 I’d venture to say that outcome-thinking was one of the most important ingredients in Airbnb’s success. Really. From the day I joined until the day I left seven years later, the majority of Airbnb teams thought in the outcomes they wanted to achieve, not in features they wanted to build or products we wanted to launch. And just as importantly, prioritized work and structured the teams around these outcomes.
 
@@ -49,7 +50,7 @@ Good luck!
 ### **Inspirations for the week ahead 🧠**
 
 1. **Read**: [A Data-Driven Guide to Effective Personal Climate Action](https://erikareinhardt.com/personal-climate-action) by Erika Reinhardt — “This post details the most effective individual changes you can make to fight climate change in your personal life” 🌎
-2. **Watch**: [Google Maps Hacks](http://www.simonweckert.com/googlemapshacks.html) — Watch how this guy creates a virtual traffic jam in Google Maps with a pile of phones, a cart, and a stroll 🚶‍♂️🛒📱
+2. **Watch**: [Google Maps Hacks](https://www.simonweckert.com/googlemapshacks.html) — Watch how this guy creates a virtual traffic jam in Google Maps with a pile of phones, a cart, and a stroll 🚶‍♂️🛒📱
 3. **Subscribe**: [Alex Danco's Newsletter](https://danco.substack.com/) — Every issue makes me smarter about business and tech. Start with his [latest edition](https://danco.substack.com/p/debt-is-coming) 🤯
 
 That’s it for this week!

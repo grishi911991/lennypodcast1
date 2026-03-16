@@ -4,7 +4,7 @@ subtitle: "Guest post by Niya Dragova, co-founder of Candor"
 date: "2021-09-24"
 type: "newsletter"
 tags: ["design", "career", "leadership", "startups", "newsletter", "b2b"]
-word_count: 2666
+word_count: 2674
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a ✨ **bonus edition**✨ of my weekly newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*
@@ -29,7 +29,7 @@ Since I’m so bad at this, I pulled in [Niya Dragova](https://www.linkedin.com/
 
 *You can find Niya on [LinkedIn](https://www.linkedin.com/in/stefaniyadragova/) and [Twitter](https://twitter.com/mediumsizecats), you can learn more about Candor [here](https://candor.co/), and don’t miss [Niya’s insightful weekly newsletter](https://candor.co/newsletter) that highlights hiring trends across the largest tech companies.*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1c89c41d-0c4a-4f0d-ab1a-68f26e896821_2048x1340.png)
+![Image from The 10 commandments of salary negotiation](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1c89c41d-0c4a-4f0d-ab1a-68f26e896821_2048x1340.png)
 
 # The 10 commandments of salary negotiation
 

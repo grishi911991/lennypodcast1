@@ -4,12 +4,12 @@ subtitle: "An interview with Jeff Hollan, Director of Product for Snowflake’s 
 date: "2023-07-11"
 type: "newsletter"
 tags: ["leadership", "design", "engineering", "organization", "strategy", "newsletter"]
-word_count: 3782
+word_count: 3842
 ---
 
 Snowflake is the type of business every founder dreams of building. Nine years in, they’re generating $2B in revenue/year, with a net revenue retention of 150%, a market cap of $50B, growing 70% YoY (and 100% YoY the year before), and an NPS of 72. When they went public 2.5 years ago, they were in the upper percentiles of essentially every important business metric.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/856a6db5-54cc-4005-9bc2-f0b780a662ca_1654x999.jpeg)
+![Image from How Snowflake builds product](https://substack-post-media.s3.amazonaws.com/public/images/856a6db5-54cc-4005-9bc2-f0b780a662ca_1654x999.jpeg)
 
 This type of success doesn’t just happen, so I’ve been hankering to get an inside peek at how Snowflake builds product. They’re by far the biggest company I’ve chronicled in this series, so I approached this interview a bit differently. Instead of going to the CPO, I interviewed someone closer to the day-to-day work of the product team: [Jeff Hollan](https://www.linkedin.com/in/jeffhollan/), Director of Product for Snowflake’s Developer Platform and Ecosystem. A huge thank-you to Jeff for spending time with me and sharing so much about what it’s really like to build product at Snowflake.
 
@@ -26,7 +26,7 @@ This type of success doesn’t just happen, so I’ve been hankering to get an i
 
 # How Snowflake builds product
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7c0bbcd0-1829-4996-b949-d2a19aa4fd14_1008x780.jpeg)
+![Image from How Snowflake builds product](https://substack-post-media.s3.amazonaws.com/public/images/7c0bbcd0-1829-4996-b949-d2a19aa4fd14_1008x780.jpeg)
 
 ### **1. How far out do you plan in detail, and how has that evolved over the years?**
 
@@ -42,7 +42,7 @@ If a prioritization decision ever has to be made, we consider customer value, i.
 
 I will say, one of the harder challenges in product isn’t having ideas of what we *could* do for our customers, it’s being clear on what we *won’t*be focusing on right now. We want to avoid being “an inch deep and a mile wide,” as Frank loves to caution. Instead, we really home in on customer value, and prioritize putting our customers’ needs first to determine what products and features are most important.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bfd39a56-3ada-42c7-b2f1-e1ca6b1c1068_1600x1140.png)![](https://substack-post-media.s3.amazonaws.com/public/images/6933920e-d2d7-4422-8558-ef4613ed8140_676x402.png)
+![Image from How Snowflake builds product](https://substack-post-media.s3.amazonaws.com/public/images/bfd39a56-3ada-42c7-b2f1-e1ca6b1c1068_1600x1140.png)![Image from How Snowflake builds product](https://substack-post-media.s3.amazonaws.com/public/images/6933920e-d2d7-4422-8558-ef4613ed8140_676x402.png)
 
 As one can imagine, a big part of quarterly planning is coordinating work across different teams. If there’s ever a question about competing priorities, we flag them and review them in our quarterly planning roundtable the last week of every planning cycle. Anyone is welcome to add an item to the agenda for this roundtable, the purpose of which is to make sure we’re aligned on the relative priority of investments. It’s led by “BTCG,” the common acronym you’ll hear in the Snowflake halls for **B**enoit Dageville and **T**hierry Cruanes (Snowflake co-founders), **C**hristian Kleinerman (SVP of Product), and **G**reg Czajkowski (SVP of Engineering). This is where any questions around competing priorities can be adequately addressed at the right levels across the company. Teams and BTCG have an open discussion and help resolve priority mismatch, and these meetings are typically very open and conversational. One reason this process works so well is that by the time we get to the roundtable, teams are already roughly aligned on company priorities based on the big boulders and annual plans, and are genuinely looking to find the right areas to focus on in order to bring customer experiences to the fore.
 
@@ -54,7 +54,7 @@ One unique element of Snowflake is that we have a data science organization embe
 
 While I can’t share the data itself, here’s just a feel for the recent [Snowflake worksheets](https://docs.snowflake.com/en/user-guide/ui-snowsight-worksheets-gs) (worksheets provide a powerful and versatile method for running SQL queries or Python code, as well as performing other Snowflake data loading, definition, and manipulation tasks) that I personally have been using within the past months where I explore and understand the data for my product areas.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9f4a021f-4ec2-4dc9-9fb3-b492246ab14d_1140x1340.png)
+![Image from How Snowflake builds product](https://substack-post-media.s3.amazonaws.com/public/images/9f4a021f-4ec2-4dc9-9fb3-b492246ab14d_1140x1340.png)
 
 The focus on and attention to data is something we see led from the top down as well. One of the products I help lead right now is called [Snowpark](https://www.snowflake.com/en/data-cloud/snowpark/), which enables developers to build in their language of choice and run code in Snowflake. I quickly got accustomed to Slack messages from Christian Kleinerman asking me questions on changes or trends on the dashboards. I don’t mean monthly changes; I’m talking about things that happened 24 to 48 hours ago—showing just how ingrained everyone is in looking at the data and our dashboards. Data plays a huge role in how we stay connected with our products and how we ensure the best possible outcomes for customers.
 
@@ -68,11 +68,11 @@ A week before a product review, Snowflake product managers share a six-page docu
 
 The goal of a product review isn’t to “sell” the leadership team on a new investment but to detail customer requirements, align on relative business priorities, and provide a clear direction of how to address these challenges. Attendees of these meetings (including product and engineering leadership, architects, directors, and relevant stakeholders) all review and comment on the document prior to the meetings. There are some amazing discussions and conversations that happen in the comments section of review documents. Understandably, most of these comments I can’t share publicly, but here’s just one example of a small interaction I had shortly after sharing a product review document with the two founders of Snowflake. They are engaged and eager to contribute toward the product goals. 🙂
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5593824b-48b8-442a-96f4-7b57b3d49d7a_852x522.png)
+![Image from How Snowflake builds product](https://substack-post-media.s3.amazonaws.com/public/images/5593824b-48b8-442a-96f4-7b57b3d49d7a_852x522.png)
 
 One of the things that impressed me the most when joining Snowflake was how involved the leadership team is in these reviews. Snowflake’s co-founders Benoit Dageville and Thierry Cruanes attend each review, alongside Christian and Greg. They each actively comment and join discussions on each document. Every product manager at Snowflake can relate to the excited feeling you get when you see your co-founders commenting and engaging on a document you’ve worked on. And while they are invested and involved, unless there is a fundamental misalignment, decisions are generally left to the combination of the product, engineering, and architect leaders for their respective areas of expertise.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a0095d15-66fe-46f3-b7b5-e5368c40ed0e_650x433.png)
+![Image from How Snowflake builds product](https://substack-post-media.s3.amazonaws.com/public/images/a0095d15-66fe-46f3-b7b5-e5368c40ed0e_650x433.png)
 
 ### **4. How are your teams organized? Has this changed over the years?**
 
@@ -96,15 +96,15 @@ A big source of the bottom-up ideas are the big boulder themes I mentioned above
 
 My personal favorite is “Cheesy Thursdays.” I work out of Snowflake’s Bellevue office near Seattle, and it is a tradition that every Thursday we have “cheesy,” which means that the office offers cheese, wine, and snacks from 4 to 6 p.m. while we all have a chance to catch up and socialize. This tradition also takes place at various Snowflake locations across the globe. It’s simple, but a great way to chat with and get to know other employees on a more personal level. Not to mention, the food is amazing!
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a1d7627c-27a7-4758-b339-75d35e6d5abe_1116x618.png)
+![Image from How Snowflake builds product](https://substack-post-media.s3.amazonaws.com/public/images/a1d7627c-27a7-4758-b339-75d35e6d5abe_1116x618.png)
 
 Another favorite tradition for Snowflake’s product teams is the “Snowvation” hackathon week—we love our snow puns ❄️. This is a huge weeklong event at Snowflake across all of product and engineering.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/125b9808-fd02-4a64-ac33-62e88951e9a4_1600x905.png)
+![Image from How Snowflake builds product](https://substack-post-media.s3.amazonaws.com/public/images/125b9808-fd02-4a64-ac33-62e88951e9a4_1600x905.png)
 
 Teams form to go solve and build something interesting around anything they are passionate about, all using Snowflake. Have a great idea for a new Snowflake feature that could delight our users? Want to try out some new Snowflake features combined with your other favorite tools and technologies? Whatever it is, you can build it with your team. It doesn’t have to be fully fleshed out or complete, but it’s a great chance to test, experiment, and explore. The week culminates in presentations to all participants and our “esteemed judges,” including our co-founders. It’s always amazing to see what innovative solutions teams come up with over the course of a week, and the demos and presentations get everyone excited. A good amount of the features we announce at events like our annual [Snowflake Summit](https://www.snowflake.com/summit/) originated as a Snowvation project idea.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b5f28ae2-ce5e-4182-af92-e535fcf9f213_1600x1200.png)
+![Image from How Snowflake builds product](https://substack-post-media.s3.amazonaws.com/public/images/b5f28ae2-ce5e-4182-af92-e535fcf9f213_1600x1200.png)
 
 ### **8. What would you say is unique or core to your product team’s philosophy for building product?**
 

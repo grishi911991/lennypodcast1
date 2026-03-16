@@ -4,14 +4,14 @@ subtitle: "Back next week!"
 date: "2025-08-26"
 type: "newsletter"
 tags: ["newsletter", "podcast", "analytics", "b2c"]
-word_count: 244
+word_count: 254
 ---
 
 I’m taking this week off to recharge ✨
 
 My family from L.A. has been in town to spend time with our son (so special), and we’re heading up north this week for our first (and only) little summer vacation.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/94e349b8-aab9-4be3-af84-8d853039d7fc_5712x4284.jpeg)
+![Image from Taking the week off + a newsletter cadence update](https://substack-post-media.s3.amazonaws.com/public/images/94e349b8-aab9-4be3-af84-8d853039d7fc_5712x4284.jpeg)
 
 I also want to take this moment to announce that when I return, I’ll be experimenting with some tweaks to my newsletter and podcast cadence. Here are the details:
 

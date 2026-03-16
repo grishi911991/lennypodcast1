@@ -1,14 +1,15 @@
 ---
 title: "What to ask your users about Product-Market Fit"
+subtitle: "When I talk to my users, do you have any advice on what questions I should ask them to help me know if I’m on the right track?"
 date: "2020-06-02"
 type: "newsletter"
 tags: ["strategy", "design", "growth", "newsletter", "startups", "b2c"]
-word_count: 1542
+word_count: 1552
 ---
 
 > ## **Q: I'm struggling to know whether my product has Product-Market Fit. When I talk to my users, do you have any advice on what questions I should ask them to help me know if I’m on the right track?**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/13d140ed-05f7-4fc5-96d7-38628da30ded_480x362.gif)
+![Image from What to ask your users about Product-Market Fit](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/13d140ed-05f7-4fc5-96d7-38628da30ded_480x362.gif)
 
 Oh, that fabled product-market fit ✨
 

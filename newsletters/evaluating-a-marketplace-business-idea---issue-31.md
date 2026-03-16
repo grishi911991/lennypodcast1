@@ -4,7 +4,7 @@ subtitle: "A free preview of this week's subscriber-only post"
 date: "2020-06-23"
 type: "newsletter"
 tags: ["strategy", "growth", "startups", "design", "leadership", "newsletter"]
-word_count: 753
+word_count: 762
 ---
 
 If you’d like to read the full post, get these weekly, or get access to a private Slack community of paid subscribers, **consider subscribing** 👇
@@ -15,7 +15,7 @@ After looking at 100+ marketplace businesses over the past few years, I’ve lea
 
 **Most marketplaces fail not because of the marketplace, but because of more fundamental reasons** — not building something people want, too small a market, inability to acquire users, etc. So start by looking at the bigger picture before focusing on whether this works as a marketplace.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/49f4e7d3-6ed8-4f39-a7e6-41a906f946ba_1238x1220.png)](https://substackcdn.com/image/fetch/$s_!G7kx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F49f4e7d3-6ed8-4f39-a7e6-41a906f946ba_1238x1220.png)
+[![Image from Evaluating a (marketplace) business idea - Issue 31](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/49f4e7d3-6ed8-4f39-a7e6-41a906f946ba_1238x1220.png)](https://substackcdn.com/image/fetch/$s_!G7kx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F49f4e7d3-6ed8-4f39-a7e6-41a906f946ba_1238x1220.png)
 
 Let’s look closer at each of these areas.
 
@@ -53,7 +53,7 @@ Let’s look closer at each of these areas.
 
 **Additional reading:**
 
-- [How Can You Tell If Your Market Is A Good One?](http://blog.eladgil.com/2011/03/how-can-you-tell-if-your-market-is-good.html) by Elad Gil
+- [How Can You Tell If Your Market Is A Good One?](https://blog.eladgil.com/2011/03/how-can-you-tell-if-your-market-is-good.html) by Elad Gil
 - [A rising tide lifts all boats; the importance of market selection](https://lsvp.wordpress.com/2007/08/17/a-rising-tide-lifts-all-boats-the-importance-of-market-selection/) by Jeremy Liew
 - [7 Lessons from Andy Rachleff on Product-Market Fit](https://medium.com/parsa-vc/7-lessons-from-andy-rachleff-on-product-market-fit-9fc5eceb4432#:~:text=%E2%80%9CWhen%20a%20great%20team%20meets,market%2C%20something%20special%20happens.%E2%80%9D)
 
@@ -74,7 +74,7 @@ Let’s look closer at each of these areas.
 
 1. [How to build a breakthrough](https://medium.com/@m2jr/how-to-build-a-breakthrough-3071b6415b06) by Mike Maples, Jr.
 2. [Andy Rachleff and Startup Lessons of Greatness: You need a breakthrough insight](https://medium.com/starting-greatness/andy-rachleff-and-startup-lessons-of-greatness-you-need-a-breakthrough-insight-ae846196ba7)
-3. [How Can You Tell If Your Market Is A Good One?](http://blog.eladgil.com/2011/03/how-can-you-tell-if-your-market-is-good.html)
+3. [How Can You Tell If Your Market Is A Good One?](https://blog.eladgil.com/2011/03/how-can-you-tell-if-your-market-is-good.html)
 
 ### **4.** 👋 **Distribution ー Can you acquire these people efficiently?**
 
@@ -91,8 +91,8 @@ Let’s look closer at each of these areas.
 **Additional reading:**
 
 - [Peter Thiel’s CS183: Startup - Class 9 Notes Essay](https://blakemasters.com/post/22405055017/peter-thiels-cs183-startup-class-9-notes-essay)
-- [Product To Distribution](http://blog.eladgil.com/2018/04/product-to-distribution.html) by Elad Gil
-- [Startup = Growth](http://www.paulgraham.com/growth.html) by Paul Graham
+- [Product To Distribution](https://blog.eladgil.com/2018/04/product-to-distribution.html) by Elad Gil
+- [Startup = Growth](https://www.paulgraham.com/growth.html) by Paul Graham
 
 ### **5.** 🤝 **Team ー Is this the right team to build this?**
 

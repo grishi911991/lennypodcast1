@@ -4,7 +4,7 @@ subtitle: "Tactical tips for teeing up critical decisions without pissing leader
 date: "2024-09-10"
 type: "newsletter"
 tags: ["leadership", "product-management", "newsletter", "design", "strategy", "organization"]
-word_count: 4784
+word_count: 4874
 ---
 
 We all know that sinking feeling you get when everything is on track, your team is humming—and then an exec drops a high-priority feature request on your team. How you handle that ask, and how well you’re able to articulate the tradeoffs required to take on this new work, is a PM superpower. It’s one that can save you and your team from unnecessary stress while helping you do what’s best for the company’s future.
@@ -13,9 +13,9 @@ We all know that sinking feeling you get when everything is on track, your team 
 
 Below, she shares her hard-earned playbook for making tradeoffs crystal clear to even the busiest leaders. I wish I’d had this guide when I was a PM.
 
-*Tara is currently working on a new startup in the creative-tools space within [Sutter Hill Ventures](https://shv.com/), co-hosts a podcast called [The Red Queen](https://podcasts.apple.com/us/podcast/red-queen-podcast/id1744818916), and writes about the friction between our private and working selves at [Working Assumptions](http://worktopia.substack.com/). Follow her on [LinkedIn](https://www.linkedin.com/in/tarstarr) and [X](https://x.com/tarstarr).*
+*Tara is currently working on a new startup in the creative-tools space within [Sutter Hill Ventures](https://shv.com/), co-hosts a podcast called [The Red Queen](https://podcasts.apple.com/us/podcast/red-queen-podcast/id1744818916), and writes about the friction between our private and working selves at [Working Assumptions](https://worktopia.substack.com/). Follow her on [LinkedIn](https://www.linkedin.com/in/tarstarr) and [X](https://x.com/tarstarr).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4b4e1be4-1b50-4b02-925b-f4640282990a_4000x2000.png)
+![Image from How to communicate tradeoffs so leaders will listen](https://substack-post-media.s3.amazonaws.com/public/images/4b4e1be4-1b50-4b02-925b-f4640282990a_4000x2000.png)
 
 For years, communicating tradeoffs to senior leaders was one of my biggest challenges. While presenting the pros and cons between two priorities, I’d somehow always end up committing to doing *both*, and in less time than I had planned. As you’d expect, this usually went … badly. I’d burn myself out or, worse, burn out my team.
 
@@ -43,7 +43,7 @@ This involves a lot of repetition of your priorities, your projects, and your st
 
 There are many ways to do this up-front planning and evangelism, but my favorite way is to create a public and ongoing stack rank (OSR) of projects:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8bd95e86-1e1d-4d6e-a588-e3b00d7102bc_1600x386.png)
+![Image from How to communicate tradeoffs so leaders will listen](https://substack-post-media.s3.amazonaws.com/public/images/8bd95e86-1e1d-4d6e-a588-e3b00d7102bc_1600x386.png)
 
 In your OSR, every discrete project is sequenced according to its priority, its resourcing, and its outcomes. It is complementary to your OKRs, which might be at a higher level and less numerous. With an OSR, it is clear when a specific project is “above” or “below” the resourcing cutline. [Here’s a template](https://docs.google.com/spreadsheets/d/1E_K0CIuREcBmKPHZbZ9-YKGOnVmurDdGC7NZv3bsCd0/edit?gid=1930726146#gid=1930726146) for an OSR (remixed from one created by my friend [Brie Wolfson](https://www.briewolfson.com/)).
 
@@ -51,11 +51,11 @@ The OSR takes a common PM statement like “I don’t think this new request is 
 
 I like to make the OSR document extremely accessible to everyone around the company. I present it at the smallest provocation. I always share it with the team during fortnightly GTM catch-ups, embed a slide version in executive presentations (right up front!), and email a set of short summary statements in our weekly team progress updates. I try to become the “repeater-in-chief,” as Jeff Bezos called himself.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/98f53df9-e7c5-4981-b613-1c7f8a7234a4_1600x908.png)
+![Image from How to communicate tradeoffs so leaders will listen](https://substack-post-media.s3.amazonaws.com/public/images/98f53df9-e7c5-4981-b613-1c7f8a7234a4_1600x908.png)
 
 On one memorable occasion, I mapped the top 10 features on our OSR to the Billboard Top 10 and turned the features into specific song lyrics (“Metered billing-oh-na-na” to the tune of Camila Cabello’s “Havana,” anyone?). I will note that it was unbelievably cringe and that I still hate myself for doing this, but it was effective. Every single person on our broader cross-functional team remembered our 10 most important features.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0e3abcab-2428-43c0-b703-84daffad6f00_970x1014.png)
+![Image from How to communicate tradeoffs so leaders will listen](https://substack-post-media.s3.amazonaws.com/public/images/0e3abcab-2428-43c0-b703-84daffad6f00_970x1014.png)
 
 ### **2. “Steelman the request” to find your blind spots**
 
@@ -69,7 +69,7 @@ When you steelman a request, you’re not necessarily saying that the request is
 
 An excellent example of this is from a [PM at Amazon](https://www.reddit.com/r/ProductManagement/comments/kwrtlz/a_product_lesson_when_i_got_a_from_jeff_bezos/) who once received the dreaded “?” email from Jeff Bezos, in reference to why screws were so hard to find in Amazon search. (Bezos was famous for forwarding customer requests sent to jeff@amazon.com with simply a “?” to the unsuspecting Amazon employee.)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/60d66f9d-973c-4a37-8ee7-d3cb29851855_458x212.png)
+![Image from How to communicate tradeoffs so leaders will listen](https://substack-post-media.s3.amazonaws.com/public/images/60d66f9d-973c-4a37-8ee7-d3cb29851855_458x212.png)
 
 In this situation, most PMs would think, “How can I explain to the CEO why finding screws on Amazon.com is a low-priority, low-impact issue?” Instead, the PM steelmanned the request.
 
@@ -77,7 +77,7 @@ He looked into the data and investigated the issue deeply, even though it seemed
 
 Fixing this class of issue, rather than the specific issue of just screws, required a meaningful amount of engineering and product work. It likely derailed the existing roadmap to make that possible. But the PM now knew it was a problem worth solving.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d878db55-b789-4960-8800-51f6917d95f4_1600x589.png)
+![Image from How to communicate tradeoffs so leaders will listen](https://substack-post-media.s3.amazonaws.com/public/images/d878db55-b789-4960-8800-51f6917d95f4_1600x589.png)
 
 ### **3. Company first, team second**
 
@@ -144,7 +144,7 @@ By treating all of these small requests as real tradeoffs, you can keep the team
 
 When Jeff Huber, a former Google SVP, asked the Google Video Product Lead if they should acquire YouTube, the product lead balked at the prospect. He said, basically, “I think we just need one more good Java/UI engineer and we’d be kicking butt vs. YouTube.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6f3d414f-9782-436f-b87e-9d698c517f80_1216x1370.png)
+![Image from How to communicate tradeoffs so leaders will listen](https://substack-post-media.s3.amazonaws.com/public/images/6f3d414f-9782-436f-b87e-9d698c517f80_1216x1370.png)
 
 It’s funny to think about this request for one “Java/UI engineer” making Google Video competitive with YouTube, but this mindset is actually more common than you’d think.
 
@@ -178,7 +178,7 @@ Ultimately, the best way to frame a tradeoff is to put yourself into the CEO rol
 - [Harrison Metal: Executive Communication](https://www.heavybit.com/library/video/executive-communication/)
 - [Lucy Spence: A Devilish Approach to Tradeoffs](https://www.youtube.com/watch?v=zNfoSKIobK8)
 
-*Thanks, Tara! For more from Tara, check out her newsletter, [Working Assumptions](http://worktopia.substack.com/), and follow her on [LinkedIn](https://www.linkedin.com/in/tarstarr) and [X](https://x.com/tarstarr).*
+*Thanks, Tara! For more from Tara, check out her newsletter, [Working Assumptions](https://worktopia.substack.com/), and follow her on [LinkedIn](https://www.linkedin.com/in/tarstarr) and [X](https://x.com/tarstarr).*
 
 *Have a fulfilling and productive week 🙏*
 
@@ -210,4 +210,4 @@ Next: Now, help me edit my planned response to his request to be less defensive 
 
 Chris Sacca’s tweet, if you don’t follow him and thus can’t see it on X:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/075089a0-a070-4f43-bfe7-bc3034dcd101_1076x1892.png)![](https://substack-post-media.s3.amazonaws.com/public/images/f7ba06f5-15c7-41ca-acfb-e17c4481329d_1046x1312.png)
+![Image from How to communicate tradeoffs so leaders will listen](https://substack-post-media.s3.amazonaws.com/public/images/075089a0-a070-4f43-bfe7-bc3034dcd101_1076x1892.png)![Image from How to communicate tradeoffs so leaders will listen](https://substack-post-media.s3.amazonaws.com/public/images/f7ba06f5-15c7-41ca-acfb-e17c4481329d_1046x1312.png)

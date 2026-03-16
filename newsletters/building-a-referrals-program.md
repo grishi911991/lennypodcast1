@@ -1,9 +1,10 @@
 ---
 title: "Building a referrals program"
+subtitle: "Send me your questions (just reply to this email or DM me) and in return I’ll humbly share actionable free real-talk advice"
 date: "2020-03-03"
 type: "newsletter"
 tags: ["design", "growth", "leadership", "strategy", "newsletter", "analytics"]
-word_count: 1360
+word_count: 1366
 ---
 
 *Hello and welcome to another edition of my weekly newsletter! My name is [Lenny](https://twitter.com/lennysan), and each week I tackle reader questions about building product, driving growth, working with humans, and anything else that’s stressing you out at the office. Send me your questions (just reply to this email or [DM me](https://twitter.com/lennysan)) and in return I’ll humbly share actionable free real-talk advice**. 🤝***
@@ -18,7 +19,7 @@ Since I haven’t written much about this before, I’m going to take this oppor
 
 A referral program incentivizes you existing users (usually with cash or credit) to refer new users. The program is normally self-service and built into the product experience. Some examples from Airbnb, Uber, and Dropbox:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e351fe9b-d582-4ce3-a353-4cf38056dc9b_1910x988.png)
+![Image from Building a referrals program](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e351fe9b-d582-4ce3-a353-4cf38056dc9b_1910x988.png)
 
 #### **WHY build a referral program**
 

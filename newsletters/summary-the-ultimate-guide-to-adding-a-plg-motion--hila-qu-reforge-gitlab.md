@@ -1,5 +1,6 @@
 ---
 title: "Summary: The ultimate guide to adding a PLG motion | Hila Qu (Reforge, GitLab)"
+subtitle: "### Why companies should have PLG and sales ▶️"
 date: "2024-08-12"
 type: "newsletter"
 tags: ["growth", "b2b", "design", "leadership", "strategy", "pricing"]

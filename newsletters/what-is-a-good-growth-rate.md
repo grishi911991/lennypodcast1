@@ -4,7 +4,7 @@ subtitle: "Benchmarks and insights from the world’s best investors"
 date: "2022-04-26"
 type: "newsletter"
 tags: ["growth", "b2c", "startups", "go-to-market", "pricing", "design"]
-word_count: 2745
+word_count: 2793
 ---
 
 > ## Q: What growth rates do investors expect at each stage of the business?
@@ -13,7 +13,7 @@ To get you a clear answer, I reached out to two dozen of the smartest investors 
 
 *Huge thank-you to the following amazing people for sharing their insights: [Alexander Taussig](https://lsvp.com/team/alex-taussig/) and [Arsham Memarzadeh](https://lsvp.com/team/arsham-memarzadeh/) (Lightspeed), [Andrew Chen](https://a16z.com/author/andrew-chen/) and [Olivia Moore](https://www.linkedin.com/in/oliviamoore94/) (a16z), [Arra Malekzadeh](https://www.craftventures.com/team/arra-malekzadeh) (Craft), [Caitlin Bolnick Rellas](https://www.crv.com/team/caitlin-bolnick-rellas) (CRV), [Daniel Levine](https://www.accel.com/people/daniel-levine) (Accel), [Elad Gil](https://twitter.com/eladgil), [Ellen Chisa](https://ellenchisa.com/) (Boldstart), [Grace Ge](https://www.menlovc.com/grace-ge) (Menlo), [Grant Ebenger](https://www.linkedin.com/in/grant-ebenger-8558b224/) (Tiger), [John Luttig](https://foundersfund.com/team/john-luttig/) (Founders Fund), [Jonathan Golden](https://www.nea.com/team/jonathan-golden) (NEA), [Kanyi Maqubela](https://kindredventures.com/about) (Kindred), [Kimberly Tan](https://www.linkedin.com/in/kimberlywtan/) (a16z), [Leo Polovets](https://twitter.com/lpolovets) (Susa), [Mike Duboe](https://greylock.com/team/mike-duboe/) (Greylock), [Mike Vernal](https://www.sequoiacap.com/people/mike-vernal/) (Sequoia), [Niko Bonatsos](https://twitter.com/bonatsos) (GC), [Nina Achadjian](https://www.indexventures.com/team/nina-achadjian/) (Index), [Patrick Chase](https://www.redpoint.com/our-people/patrick-chase/) (Redpoint), [Rebecca Kaden](https://www.usv.com/people/rebecca-kaden/) (USV), [Sandhya Hegde](https://www.linkedin.com/in/sandhyahegde/) (Unusual Ventures), and [Todd Jackson](https://firstround.com/person/todd-jackson/#mystory) (First Round) 🙏*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8911046e-9cad-455e-a1d0-dde3dbeb5139_4636x7788.png)
+![Image from What is a good growth rate](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8911046e-9cad-455e-a1d0-dde3dbeb5139_4636x7788.png)
 
 ## Takeaways
 
@@ -41,7 +41,7 @@ As John Luttig (Founders Fund) put it:
 
 Broadly, the expectation is that getting to $1m ARR within a year of launch is GOOD, and getting there in three quarters (9 months) is GREAT.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/683db424-e114-4c61-a69b-e012241da0bd_4572x1060.png)
+![Image from What is a good growth rate](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/683db424-e114-4c61-a69b-e012241da0bd_4572x1060.png)
 
 As Sandhya Hegde (Unusual Ventures) said, “You start the growth clock the month you go GA.”
 
@@ -105,7 +105,7 @@ As did Niko Bonatsos (GC):
 
 Along those lines, Olivia Moore and Andrew Chen at a16z generously pulled data on what growth rates they’ve been seeing recently across three categories of consumer businesses approaching Series A:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/56165a4d-9e49-4e77-af59-d7bca327b78e_4636x2188.png)
+![Image from What is a good growth rate](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/56165a4d-9e49-4e77-af59-d7bca327b78e_4636x2188.png)
 
 Prior to Series A, Olivia and Andrew similarly focus on engagement, retention, and virality (i.e. organic growth):
 
@@ -130,7 +130,7 @@ Lastly, if you’re building an open-source-based business, Elad Gil pointed out
 
 #### 5. Once you’re off and running, expectations around growth rate from B2B and B2C businesses are fairly standard
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c7349f43-e637-44b5-bb49-40aa78a1c78f_4636x3388.png)
+![Image from What is a good growth rate](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c7349f43-e637-44b5-bb49-40aa78a1c78f_4636x3388.png)
 > *“Classic top-level growth for Tier 1 ventures investors is 3x, 3x, 2x, 2x, 2x after 1M in revenue, so 1M to 3M to 9M to 18M to 36M, etc. Anything above that is obviously great, but many other factors come into play.”*
 >
 > *—Jonathan Golden, NEA*
@@ -161,7 +161,7 @@ Though consumer social businesses do have a slightly elevated bar because, as Mi
 
 #### 6. By funding round, expected growth rates are also fairly consistent across investors
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b5ed934c-1a10-422c-aaff-6c50b56e685a_4636x3456.png)
+![Image from What is a good growth rate](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b5ed934c-1a10-422c-aaff-6c50b56e685a_4636x3456.png)
 
 *(For reference, investors roughly equate Series A to $1-5m in revenue, Series B to $5-10m, and Series C to $10m+.)*
 
@@ -192,7 +192,7 @@ If you’re looking for a new gig, [join my Talent Collective](https://www.lenny
 
 If you’re hiring, [apply](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities. [Learn more or apply now](https://www.lennysjobs.com/talent/).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/08085e94-3a8c-418e-a973-e9a484f0f100_1486x886.png)
+![Image from What is a good growth rate](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/08085e94-3a8c-418e-a973-e9a484f0f100_1486x886.png)
 
 [Apply Now](https://www.lennysjobs.com/talent/welcome)
 

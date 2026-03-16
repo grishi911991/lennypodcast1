@@ -4,7 +4,7 @@ subtitle: "Art, gadgets, household items, health and wellness ideas, kids’ stu
 date: "2024-11-26"
 type: "newsletter"
 tags: ["design", "newsletter", "leadership", "engineering", "ai", "growth"]
-word_count: 3027
+word_count: 3155
 ---
 
 *👋 Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. If you’re not a subscriber, here’s what you missed this month:*
@@ -26,7 +26,7 @@ Enjoy, and happy holidays!
 
 P.S. Don’t sleep on [my swag store](https://www.lennyslightninground.com/products/) for that special PM or growth friend in your life!
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/df4eef87-9c76-4b89-ae03-1a0152872f3f_1456x728.png)
+![Image from Lenny’s Newsletter holiday gift guide 2024](https://substack-post-media.s3.amazonaws.com/public/images/df4eef87-9c76-4b89-ae03-1a0152872f3f_1456x728.png)
 
 ## Household
 
@@ -42,13 +42,13 @@ P.S. Don’t sleep on [my swag store](https://www.lennyslightninground.com/produ
 5. **[Quarterly ceramic cup club](https://www.cloutierceramics.com/limited-edition/cup-club-2025):** From Bay Area artist Julie Cloutier. Receive four unique handmade ceramic mugs over the course of a year. [Thanks for the tip, Rebecca!]
 6. **[Talbot and Yoon Goober Candle](https://www.areaware.com/products/goober-candle?variant=1001524658180&country=US&currency=USD&sc=ppc001)**: Delightful on any bookshelf. [This other candle](https://www.dsanddurga.com/products/big-sur-after-rain-candle) is also great.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/30911079-696d-48ad-9257-a9328d3ddc90_2700x1414.png)
+![Image from Lenny’s Newsletter holiday gift guide 2024](https://substack-post-media.s3.amazonaws.com/public/images/30911079-696d-48ad-9257-a9328d3ddc90_2700x1414.png)
 
 ## Gadgets
 
 1. **[Teenage Engineering choir](https://teenage.engineering/products/choir):** “Wooden dolls made to serenade you with a repertoire of choral classics as well as perform your own original compositions through MIDI over BLE. Each member has their own characteristic vocal range. Individually one can sing a dynamic solo, together they perform an immersive a cappella concert.” Not cheap, but so cool.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/77da02bf-0de7-4ee2-b17b-75a3c264275d_2206x896.png)
+![Image from Lenny’s Newsletter holiday gift guide 2024](https://substack-post-media.s3.amazonaws.com/public/images/77da02bf-0de7-4ee2-b17b-75a3c264275d_2206x896.png)
 
 2. **[Daylight](https://daylightcomputer.com/)\*:** Kindle meets iPad meets laptop. Elegant and practical.
 
@@ -58,7 +58,7 @@ P.S. Don’t sleep on [my swag store](https://www.lennyslightninground.com/produ
 4. **[Aura frames](https://auraframes.com/gifting):** A beautiful smart digital picture frame. Easy to update the photos using your phone. A perfect gift for grandparents.
 5. **[Elgato Stream Deck Neo](https://www.amazon.com/Elgato-Stream-Deck-Neo-Customizable/dp/B0CVY4566H?th=1):** Originally designed for Twitch streamers but so handy for launching my favorite apps, controlling speaker volume, and adjusting lights. There’s also [a smaller version](https://www.amazon.com/Elgato-Stream-Deck-Mini-customizable/dp/B07DYRS1WH), [a larger version](https://www.amazon.com/Elgato-Production-Controller-Streaming-Customizable/dp/B0BJL8SJ59), and [a very large version](https://www.amazon.com/Elgato-Stream-Deck-MK-2-Controller/dp/B09738CV2G).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/520d1b5f-344f-4557-9553-11d1ed67b4de_1382x981.png)
+![Image from Lenny’s Newsletter holiday gift guide 2024](https://substack-post-media.s3.amazonaws.com/public/images/520d1b5f-344f-4557-9553-11d1ed67b4de_1382x981.png)
 
 4. **[Shure MV7 USB mic](https://www.amazon.com/dp/B0CTJ7PVN1?th=1):** A nice gift for that friend who’s thinking about starting a podcast—or is stuck on Zoom calls all day. It sounds great and works with USB. This was my first mic; I upgraded to [the XLR version](https://www.amazon.com/gp/product/B0CCSVYWMH?th=1) just last month, but that’s only because I do a podcast as a job now.
 5. **[Anker Prime 100W USB C charger](https://www.amazon.com/Anker-Charger-Compact-MacBook-Pixelbook/dp/B0C4DGBHY2?crid=1OAEJV5UFCBNK&dib=eyJ2IjoiMSJ9.nTU1XqQtYYRyuW0xOzHGWpoic3aP814FF38aO-VRTAupsUGuS6EBYMtbr1YMZUJbyJ_JA40VC6DGAzhRFWFXo_KLdkWpe_eyzGuO6nINuEhIO5alTHZOg_WJRv0bLdSdlnIQN_HD6g79rnp1f_HCyOmDN72HMVknsYZfAwwjJZohaDhifPQhe0vUVsIWnt8ilH54e58MMs0T9y10yxPueI1iWGNMMZmXdXirnAyJ-I0.2_2N1XDmtKNvJT7HW6q_I3Q_xFMKQygKATXSSDzRGj4&dib_tag=se&keywords=anker+prime+100w+gan+wall+charger&qid=1732304119&sprefix=Anker+Prime+100W+GaN+Wall+Charger%2Caps%2C242&sr=8-3):** Best and most versatile portable charger I’ve found. Fast charging for your laptop, iPhone, iPad, or whatever else, in a super-compact form. This **[Anker USB C portable charger, 3-in-1](https://www.amazon.com/Anker-Charger-Charging-Portable-Foldable/dp/B0CFKSJMVJ?th=1)** is also awesome for on-the-go power, with built-in cord and display of how much power remains. [Thanks for the tip, [Brent Brookler](https://x.com/brentbrookler/status/1857477119582023800)!]
@@ -70,39 +70,39 @@ I sent a draft of this list to my [wife](https://www.amazon.com/stores/Michelle-
 
 1. **[Pigeon Toe tumbler](https://pigeontoeceramics.com/collections/drinkware/products/biggie-tumbler?variant=37416293695676):** Cozy, cute cups for tea or coffee.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cb0ecc3b-b71c-47f0-b384-00f74b817f0b_1100x1100.png)
+![Image from Lenny’s Newsletter holiday gift guide 2024](https://substack-post-media.s3.amazonaws.com/public/images/cb0ecc3b-b71c-47f0-b384-00f74b817f0b_1100x1100.png)
 
 2. **[Bathing Culture Cosmic Rainbow hand towel](https://bathingculture.com/collections/towels/products/organic-cosmic-rainbow-towel?variant=40445088235609):** For the friend whose bathroom only has soggy bath towels to dry your hands on.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/26dbe310-b240-462e-81c1-b1b5b1355514_1080x1362.webp)
+![Image from Lenny’s Newsletter holiday gift guide 2024](https://substack-post-media.s3.amazonaws.com/public/images/26dbe310-b240-462e-81c1-b1b5b1355514_1080x1362.webp)
 
 3. **[Studio Inko cutting boards](https://www.studioinko.com/cuttingboards):** For the friend who has a display cutting board and a cutting-cutting board.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e0d0c079-c193-45d6-b71f-cc4f7bb00a76_1046x1392.png)
+![Image from Lenny’s Newsletter holiday gift guide 2024](https://substack-post-media.s3.amazonaws.com/public/images/e0d0c079-c193-45d6-b71f-cc4f7bb00a76_1046x1392.png)
 
 4. **[Secondhand Heath Ceramics](https://passtheplate.heathceramics.com/):** The Bay Area’s favorite ceramics, at a discount.
 5. **[Public Goods hand soap and refill set](https://www.publicgoods.com/products/hand-soap-refill-bundle?variant=43538961629322):** For the grandma who waters down her hand soap.
 6. **[Everyday Oil](https://everydayoil.com/products/everyday-oil-mainstay-blend?variant=7540908227):** For your essential-oils friend.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/30dfd13b-caf2-4ef1-be00-1de868a1a976_1536x1470.png)
+![Image from Lenny’s Newsletter holiday gift guide 2024](https://substack-post-media.s3.amazonaws.com/public/images/30dfd13b-caf2-4ef1-be00-1de868a1a976_1536x1470.png)
 
 7. **[East Fork x Field Notes: The Dreamers’ Bundle](https://www.eastfork.com/products/the-dreamers-bundle?variant=42263298703439):** An Asheville, N.C.–based company donating their Black Friday sales to disaster relief.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8efc69a4-e1a3-4591-8109-28b79e93bebf_1000x552.png)
+![Image from Lenny’s Newsletter holiday gift guide 2024](https://substack-post-media.s3.amazonaws.com/public/images/8efc69a4-e1a3-4591-8109-28b79e93bebf_1000x552.png)
 
 8. **[“You’ll Think of Something” camp flag](https://oxfordpennant.com/products/youll-think-of-something-camp-flag):** For your artist friend who is out of ideas.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/589e80bc-1943-4990-ab92-c534923a3324_990x595.png)
+![Image from Lenny’s Newsletter holiday gift guide 2024](https://substack-post-media.s3.amazonaws.com/public/images/589e80bc-1943-4990-ab92-c534923a3324_990x595.png)
 
 9. **[Esqueleto gift card](https://www.shopesqueleto.com/products/gift-card):** For your cute-shit-loving partner ;-)
 10. **[Segundo Madre tea towels](https://www.madrelinen.com/collections/tea-towels-1/products/segundo-madre-tea-towels?variant=44335785246881):** 100% linen, Oeko-Tex-certified, woven in a mill that runs on green energy.
 11. **[Franca color-block pillar vase](https://www.francanyc.com/shop/pillar-vase-color-block):** For the friend who puts fresh flowers in a Nalgene.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/060ac61a-b3f2-4de6-ac5c-de395aac7286_789x377.png)
+![Image from Lenny’s Newsletter holiday gift guide 2024](https://substack-post-media.s3.amazonaws.com/public/images/060ac61a-b3f2-4de6-ac5c-de395aac7286_789x377.png)
 
 12. **[“Try not to lose it” keychain](https://buyolympia.com/Item/adam-jk-lose-it-keychain):** “A useful message for keys but also for everyone.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4c2b391b-8b87-4dfc-bdc6-68ff2dc56164_1912x852.png)
+![Image from Lenny’s Newsletter holiday gift guide 2024](https://substack-post-media.s3.amazonaws.com/public/images/4c2b391b-8b87-4dfc-bdc6-68ff2dc56164_1912x852.png)
 
 13. **Whimsical art**
 
@@ -122,7 +122,7 @@ I sent a draft of this list to my [wife](https://www.amazon.com/stores/Michelle-
 
 1. **[Cocofloss](https://www.amazon.com/COCOFLOSS-Coconut-Oil-Delicious-Dentist-Designed-Cruelty-Free/dp/B082BF4TYW?th=1):** Once you go Cocofloss, you won’t go back. The most luxurious floss you’ve ever tried. Feels good and tastes good. A great stocking stuffer.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8bea9c9b-bce6-4550-8726-b96dbf875cd0_1500x1487.png)
+![Image from Lenny’s Newsletter holiday gift guide 2024](https://substack-post-media.s3.amazonaws.com/public/images/8bea9c9b-bce6-4550-8726-b96dbf875cd0_1500x1487.png)
 
 2. **[WAOAW sleep mask](https://www.amazon.com/dp/B09712FSLY):** Will change your sleep, and thus your life. My wife and I both wear these to sleep every night, and it feels crazy to sleep without one. This has been a staple of my gift guides, and you’d be shocked how many times I’ve heard from readers that this one tip has been the most helpful thing they’ve read in my newsletter (🤣😭).
 3. **[JOCO Flask Velvet Grip](https://www.amazon.com/JOCO-Flask-Velvet-600ml-Amberlight/dp/B088BBL41B?th=1) or [Owala FreeSip insulated stainless-steel water bottle](https://www.amazon.com/gp/product/B0C59B9VJ4):** I’m still looking for the *perfect* water bottle (e.g. straw and spout, no plastic, fits in a cup holder), but these are my two favorites right now. My wife loves the **[Klean Kanteen insulated water bottle](https://www.kleankanteen.com/collections/drinkware/products/insulated-water-bottle-tkwide-20-oz-twist-cap?variant=41374934433987)**.
@@ -133,7 +133,7 @@ I sent a draft of this list to my [wife](https://www.amazon.com/stores/Michelle-
 
 1. **[Owala Kids insulated stainless-steel tumbler](https://www.amazon.com/Owala-Lian-Li-LANCOOL-MESH/dp/B0C768CWDF?th=1):** My favorite cup for our toddler.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/76465ef0-394b-4e5f-b694-bb41161a30a3_1081x1080.png)
+![Image from Lenny’s Newsletter holiday gift guide 2024](https://substack-post-media.s3.amazonaws.com/public/images/76465ef0-394b-4e5f-b694-bb41161a30a3_1081x1080.png)
 
 2. **[Uncle Goose wooden alphabet blocks](https://www.bellalunatoys.com/products/uncle-goose-classic-wooden-alphabet-abc-blocks):** Thecutest friggin’ blocks. The sides include letters, numbers, and animals. And they feel really nice in your hand.
 
@@ -151,7 +151,7 @@ I sent a draft of this list to my [wife](https://www.amazon.com/stores/Michelle-
 
 [jessicahischeandfriends](https://instagram.com/jessicahischeandfriends)
 
-[![](https://substack-post-media.s3.amazonaws.com/public/images/__ss-rehost__IG-meta-CybzlW7yDUk.jpg)](https://instagram.com/p/CybzlW7yDUk)
+[![Image from Lenny’s Newsletter holiday gift guide 2024](https://substack-post-media.s3.amazonaws.com/public/images/__ss-rehost__IG-meta-CybzlW7yDUk.jpg)](https://instagram.com/p/CybzlW7yDUk)
 
 A post shared by [@jessicahischeandfriends](https://instagram.com/jessicahischeandfriends)
 
@@ -185,7 +185,7 @@ A post shared by [@jessicahischeandfriends](https://instagram.com/jessicahischea
 
 ## Remembering Enrique Allen
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/de78e2e5-d5a4-4a21-90d4-f8e7adb40337_3088x2316.jpeg)
+![Image from Lenny’s Newsletter holiday gift guide 2024](https://substack-post-media.s3.amazonaws.com/public/images/de78e2e5-d5a4-4a21-90d4-f8e7adb40337_3088x2316.jpeg)
 
 Finally, a gift that’s close to my heart: A dear friend, [Enrique Allen](https://www.designerfund.com/page/RememberingEnriqueAllen), passed away last week from an aggressive form of cancer. He was the best of us; the strongest, happiest, most generous person I have known. Warm, kind, enthusiastic, genuine, passionate about the environment—he’s an inspiration to me for how to live a good life.
 

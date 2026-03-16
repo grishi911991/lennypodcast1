@@ -4,14 +4,14 @@ subtitle: "Stories behind growth unlocks for Figma, Facebook, Airbnb, YouTube, T
 date: "2023-02-14"
 type: "newsletter"
 tags: ["growth", "go-to-market", "design", "strategy", "leadership", "newsletter"]
-word_count: 4769
+word_count: 4801
 ---
 
 > ## Q: My product is growing, but slowly. I’m wondering if growth will ever take off. What have you found most often precedes an inflection in growth?
 
 I love this question. Though I’ve written about [how to kickstart a product’s growth](https://www.lennysnewsletter.com/p/consumer-business-find-first-users), [ways to boost growth](https://www.lennysnewsletter.com/p/turbo-boosts), and [what it feels like once you’ve found product-market fit](https://www.lennysnewsletter.com/p/what-it-feels-like-when-youve-found), I’ve never looked into what precedes sudden inflections in growth.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8d81d5f0-bd32-4002-9915-17f08ac0291a_2134x1600.png)
+![Image from Growth inflections](https://substack-post-media.s3.amazonaws.com/public/images/8d81d5f0-bd32-4002-9915-17f08ac0291a_2134x1600.png)
 
 To find an answer, I spent the past couple of weeks researching inflection points for two dozen of today’s most successful products, and I found a few surprises:
 
@@ -21,7 +21,7 @@ To find an answer, I spent the past couple of weeks researching inflection point
 
 Below, I’ll share stories of growth inflections from Figma, DoorDash, Tinder, YouTube, Snap, Airbnb, and many others. Here’s a quick overview:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8caac5aa-d8dc-4c06-a730-a4ee4f515fcf_2318x1159.png)
+![Image from Growth inflections](https://substack-post-media.s3.amazonaws.com/public/images/8caac5aa-d8dc-4c06-a730-a4ee4f515fcf_2318x1159.png)
 
 It’s important to note that long-term sustainable growth is never as simple as just one thing. Although a single moment can (and often does) ignite growth, to build a durable business you’ll eventually need to get all three pieces right:
 
@@ -57,7 +57,7 @@ Though Andrew Chen popularized the [Next Feature Fallacy](https://andrewchen.com
 
 #### **Facebook (adding translations, and then mobile)**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/48f5d7a4-dce8-4ec6-b9b6-ff1adfa986a9_1564x878.png)
+![Image from Growth inflections](https://substack-post-media.s3.amazonaws.com/public/images/48f5d7a4-dce8-4ec6-b9b6-ff1adfa986a9_1564x878.png)
 > “This is the timeline of Facebook from 2004 to 2015, their growth story.
 >
 > Facebook had an excellent data science team, and they came to the conclusion that Facebook would be roughly 400 million users by 2015. Now we know that wasn’t really true, as they actually started growing really fast in 2008-2009. This actually was a result of something that the growth team came up with: translations. You want to make your product available for as many people in the world, and Facebook started hitting the limit on people who spoke English. They assumed that since the content was in the language while Facebook was in English that it would continue to scale, but that wasn’t the case. **So they implemented this new platform that automatically translated Facebook into hundreds of languages, and the growth re-accelerated.**
@@ -86,7 +86,7 @@ Though Andrew Chen popularized the [Next Feature Fallacy](https://andrewchen.com
 
 #### Duolingo (launching on mobile)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/aaa411e9-57cb-4e6d-8cb7-dfcb6cfb678d_1232x536.png)
+![Image from Growth inflections](https://substack-post-media.s3.amazonaws.com/public/images/aaa411e9-57cb-4e6d-8cb7-dfcb6cfb678d_1232x536.png)
 > “**The first big growth unlock for Duolingo was the launch of the mobile apps, and betting on mobile as our main platform.** Duolingo originally launched as a website. In October 2012 we launched the iPhone app, and it quickly became the number-one downloaded app in the education category. We sent traffic from our website to fuel these downloads. We launched the Android app in May 2013, about seven months after the iPhone app launch. At the end of 2013, Apple chose Duolingo as the iPhone app of the year.”
 >
 > —[Cem Kansu](https://www.linkedin.com/in/cemkansu/), VP of Product
@@ -95,14 +95,14 @@ In marketplace businesses, the user product experience is tied directly to the q
 
 #### **Airbnb (expanding internationally and adding translations)**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/89416a06-a20a-4cbe-ab99-1533cdef3cf3_1636x576.png)
+![Image from Growth inflections](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/89416a06-a20a-4cbe-ab99-1533cdef3cf3_1636x576.png)
 > “No sooner had we learned to build supply than competition came knocking on our door in the form of a European copycat. (And when I say copycat, I mean it. We even found our job reqs on their site—some with Airbnb still listed as employer!) The competitor had just received $90 million in funding and ramped up to 400 employees in two months. Our guests use Airbnb to travel, and if we lost Europe, we really wouldn’t be in the business of travel anymore. Growing on our own timetable was officially out the window.
 >
 > We needed to change tactics and go on an all-out blitz to capture as much of the European market as we could. First and foremost, that meant we had to be local. It was September 2011, and our site was woefully U.S.-centric. In just over three months, I purchased top-level domains for nine countries, assembled a global translation team, contracted with Akamai to reduce site load time, and restructured the UI on every front-facing interaction to support long text strings (crucial when you go from ‘average’ to ‘*durchschnittliche*’). We also shifted to a multi-currency payment platform.
 >
 > Logistics in hand, it was time to build supply and demand. We’d already seen the value of having people on the ground, so we opened offices in eight European cities. [Co-founder and CEO] Brian [Chesky] cared about the types of people we hired, focusing on ‘missionaries’ and not ‘mercenaries.’ Emphasizing culture, we brought in employees who cared about and who wanted to grow the community. We also bought Accoleo and Crashpadder, two smaller players in Europe, to seed supply in Germany and the U.K. On the demand side, we had to think broader, with potential travelers coming from all over Europe. In January 2012, to officially launch in Europe, we did a PR blitz to drum up as much press as possible with campaigns like ‘Rent the country of Liechtenstein on Airbnb.’
 >
-> ![](https://substack-post-media.s3.amazonaws.com/public/images/e308420f-2201-4426-b653-b8bdd5224085_780x526.jpeg)
+> ![Image from Growth inflections](https://substack-post-media.s3.amazonaws.com/public/images/e308420f-2201-4426-b653-b8bdd5224085_780x526.jpeg)
 >
 > This pace might sound too fast—and it was. The night before the international launch, we were still trying to get the homepage translated! And on the home front, we were undeniably neglecting operational challenges. But it was worth it. When competition comes after you, move ridiculously fast. Marketplaces are normally winner-take-all markets. If we had lost ground to European competitors in 2012, we may have never gotten it back.”
 >
@@ -246,7 +246,7 @@ A final category, which I love seeing, is when large growth inflections come fro
 >
 > Below you can see how PayPal showcased their proto-referral program on their homepage in 2000:
 >
-> ![](https://substack-post-media.s3.amazonaws.com/public/images/3537b836-e64a-4efa-b347-1c2a34b6ba3f_1887x887.png)
+> ![Image from Growth inflections](https://substack-post-media.s3.amazonaws.com/public/images/3537b836-e64a-4efa-b347-1c2a34b6ba3f_1887x887.png)
 >
 > PayPal’s referral incentives landed them a crazy viral growth rate; we’re talking a 7% to 10% daily growth rate. To be more precise, PayPal reached 100 million users.”
 >
@@ -280,7 +280,7 @@ If you’ve got a story of a product going through a growth inflection point, I�
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people, who are passively open to new opportunities. I hand-review every application, and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e77cdc85-4a67-491a-9ae6-ee0fee2add2b_1498x1234.png)
+![Image from Growth inflections](https://substack-post-media.s3.amazonaws.com/public/images/e77cdc85-4a67-491a-9ae6-ee0fee2add2b_1498x1234.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

@@ -1,9 +1,10 @@
 ---
 title: "One team, one roadmap - Issue 30"
+subtitle: "If you find this newsletter valuable, consider sharing it with friends or subscribe if you haven’t already 👇"
 date: "2020-06-16"
 type: "newsletter"
 tags: ["leadership", "product-management", "design", "newsletter", "organization", "growth"]
-word_count: 760
+word_count: 776
 ---
 
 **If you find this newsletter valuable, consider sharing it with friends or subscribe if you haven’t already 👇**
@@ -12,7 +13,7 @@ word_count: 760
 
 # **Q: One of the more frustrating challenges I've encountered in my role as Head of Design has been the many disparate sources of truth. As one example, the design team has a prioritized roadmap doc created in partnership with product managers AND the eng team has a different roadmap doc (using a totally different tool). That's broken, true?**
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c96a0197-a991-40f8-a4a4-f51f7e7caf17_480x360.gif)](https://substackcdn.com/image/fetch/$s_!XEhg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fc96a0197-a991-40f8-a4a4-f51f7e7caf17_480x360.gif)
+[![Image from One team, one roadmap - Issue 30](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c96a0197-a991-40f8-a4a4-f51f7e7caf17_480x360.gif)](https://substackcdn.com/image/fetch/$s_!XEhg!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fc96a0197-a991-40f8-a4a4-f51f7e7caf17_480x360.gif)
 
 Yep! Nice work recognizing an opportunity to level up your teams.
 
@@ -20,7 +21,7 @@ Though it's normal for high-growth companies to go through periods where there a
 
 I like to think of PM as the conductors of an orchestra — they both lead a cross-functional team to create something beautiful. In that sense, a roadmap is like the musical score. It tells everyone on the team who’s responsible what, when they need to start and finish, and how all of the parts come together to create something great. In an orchestra where the violins have one plan and the tubas has another, it does not end well.
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b72bc2f6-c965-4297-bd43-7b5b87225d73_480x270.gif)](https://substackcdn.com/image/fetch/$s_!kar3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb72bc2f6-c965-4297-bd43-7b5b87225d73_480x270.gif)
+[![Image from One team, one roadmap - Issue 30](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b72bc2f6-c965-4297-bd43-7b5b87225d73_480x270.gif)](https://substackcdn.com/image/fetch/$s_!kar3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2Fb72bc2f6-c965-4297-bd43-7b5b87225d73_480x270.gif)
 
 To zoom out, what's even the point of a roadmap doc? I see five main benefits:
 

@@ -1,16 +1,17 @@
 ---
 title: "What COVID taught me about product management"
+subtitle: "I caught COVID over the weekend and I’m taking the week off"
 date: "2022-06-21"
 type: "newsletter"
 tags: ["strategy", "leadership", "product-management", "growth", "design", "career"]
-word_count: 489
+word_count: 516
 ---
 
 Just kidding 😜
 
 I caught COVID over the weekend and I’m taking the week off.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bdd6c0bc-0150-4dfe-83c8-d80babc3d3e5_1536x2048.jpeg)
+![Image from What COVID taught me about product management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/bdd6c0bc-0150-4dfe-83c8-d80babc3d3e5_1536x2048.jpeg)
 
 So far it’s been fairly mild, but I’m forcing myself to take it easy.
 
@@ -29,7 +30,7 @@ So far it’s been fairly mild, but I’m forcing myself to take it easy.
 
 ✔️ What it takes to become a CPO someday
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/aff438be-b9cc-4223-a699-174755068d3f_4096x4096.png)
+![Image from What COVID taught me about product management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/aff438be-b9cc-4223-a699-174755068d3f_4096x4096.png)
 
 [Listen to Gibson Biddle](https://link.chtbl.com/LennysPodcastGibsonBiddle)
 
@@ -41,7 +42,7 @@ P.S. If you’re looking to uplevel your career, applications for Reforge are no
 
 If you’re hiring, join [Lenny’s Talent Collective](https://www.lennysjobs.com/talent/) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c55d42ab-3382-463f-80fb-cd6f1aab52fd_1456x844.webp)
+![Image from What COVID taught me about product management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c55d42ab-3382-463f-80fb-cd6f1aab52fd_1456x844.webp)
 
 If you’re looking for a new gig, join to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

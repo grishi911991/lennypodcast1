@@ -4,7 +4,7 @@ subtitle: "Seven tips and five myths"
 date: "2024-03-05"
 type: "newsletter"
 tags: ["go-to-market", "startups", "b2c", "growth", "design", "b2b"]
-word_count: 4783
+word_count: 5008
 ---
 
 *P.S. Don’t miss **[Lennybot](https://www.lennybot.com/)** (an AI chatbot trained on my newsletter posts, podcast interviews, and more), my **[PM recruiting service](https://www.lennysjobs.com/)** (helping you hire Sr. PMs and VPs), and my **[swag store](https://lennyswag.com/)****(great gifts for your favorite PM, or yourself!).*
@@ -21,7 +21,7 @@ I asked Leo if he’d be up for sharing his best advice, and I’m so happy he a
 
 *A huge thank-you to Leo for sharing his hard-earned wisdom. If you want to chat with Leo about your launch, [learn more about his service here](https://www.socialgrowthlabs.co/), and [grab a time to chat with him here](https://www.socialgrowthlabs.co/schedule-a-call/). When working with Leo’s team, the launch preparations will take on average around 10 hours, versus 50 to 120 hours when managing the campaign entirely in-house.*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5bf62c98-6db3-433f-b344-203a92593ec9_4000x2000.png)
+![Image from How to successfully launch on Product Hunt (when it’s right for your startup)](https://substack-post-media.s3.amazonaws.com/public/images/5bf62c98-6db3-433f-b344-203a92593ec9_4000x2000.png)
 
 It’s tempting to see Product Hunt as the golden ticket to startup fame. Many founders we talk to expect a PH launch to cause their servers to buckle under a tsunami of traffic, venture capitalists to queue up with checks, and instant startup stardom to be theirs—all before their morning coffee even cools down. But the truth is, launching on Product Hunt is not for everyone. Every week our agency receives a dozen requests from founders looking for help launching on Product Hunt, and we convince 70% of them that they aren’t ready. So before I get into how to win on Product Hunt, I’ll first try to convince you that Product Hunt might not be the best use of your time right now.
 
@@ -58,7 +58,7 @@ So you’ve weighed the pros and cons and decided to go for it. Here are 7 tips 
 
 First things first—set a conversion goal for your product. It’s great to aim for the top spot on Product Hunt, but what actually matters are your business KPIs: website visits, new signups, and trial conversions to paid. These are the metrics that will truly drive your growth. You can use [this template](https://docs.google.com/spreadsheets/d/1pYP4Cj_Og_Xgwyb0elOUNLtoHxsZGKP_irvMOPy9xQ8/edit?usp=sharing) to decide on what metrics you are optimizing for.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4368b74c-fab4-431c-a72a-67c70b9335ac_2038x943.png)
+![Image from How to successfully launch on Product Hunt (when it’s right for your startup)](https://substack-post-media.s3.amazonaws.com/public/images/4368b74c-fab4-431c-a72a-67c70b9335ac_2038x943.png)
 
 ### **2. Warm up your audience: start 30 days before launch**
 
@@ -74,7 +74,7 @@ High-level, here’s what you need to be doing weeks before launch:
 
 [Here’s a template](https://socialgrowthlab.notion.site/Email-templates-to-engage-your-network-ba26eafaa9804c5db961c556286e7d6e?pvs=4) I use with my clients to help them craft these early outreach messages.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4549e3d9-74c5-4171-8a48-4e886da89095_807x818.png)
+![Image from How to successfully launch on Product Hunt (when it’s right for your startup)](https://substack-post-media.s3.amazonaws.com/public/images/4549e3d9-74c5-4171-8a48-4e886da89095_807x818.png)
 
 Remember to focus on connecting with users within your ideal customer profile (ICP). For example, if you already know that your product is particularly popular among product managers, seek these people out on Product Hunt and connect with them on LinkedIn. This will help you not only get your product in front of the general Product Hunt crowd (startup founders, developers, product marketers, and investors) but will increase your outreach conversion rate, as you have tailored it to those Product Hunt users for whom your product is most useful.
 
@@ -84,7 +84,7 @@ If your supporters have not signed up to Product Hunt in advance and they create
 
 For a full launch preparation agenda, [see our Notion template here](https://socialgrowthlab.notion.site/Engaging-your-network-for-a-PH-Launch-fc37ed8746ba46ee914bc24e46d92dbd?pvs=4).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ac8d7cb3-86c4-47cf-abd1-c819305b28d9_1482x1384.png)
+![Image from How to successfully launch on Product Hunt (when it’s right for your startup)](https://substack-post-media.s3.amazonaws.com/public/images/ac8d7cb3-86c4-47cf-abd1-c819305b28d9_1482x1384.png)
 
 ### **3. Be strategic about launch day: consider time zones and day-of logistics**
 
@@ -104,7 +104,7 @@ One of the most overlooked strategies is playing the time-zone game to your adva
 
 As D-Day approaches, make sure you have a detailed plan for what you’re going to do throughout the day. [Here’s a template](https://socialgrowthlab.notion.site/Launch-Day-Timeline-40bfd3e9858a480e94533f200b1a142c?pvs=4) to create your launch-day war plan and assign tasks to your team members.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8b371928-e850-4d0f-bd48-8cba1546dd5a_936x818.png)
+![Image from How to successfully launch on Product Hunt (when it’s right for your startup)](https://substack-post-media.s3.amazonaws.com/public/images/8b371928-e850-4d0f-bd48-8cba1546dd5a_936x818.png)
 
 Also, before the big day, double-check your preparations:
 
@@ -115,13 +115,13 @@ Also, before the big day, double-check your preparations:
 
 > **Pro tip from [Rajiv Ayyangar](https://www.linkedin.com/in/rajiv-ayyangar) (CEO of Product Hunt):** “On launch day, don’t forget to use [an embed on your web page](https://help.producthunt.com/en/articles/2731371-how-to-add-a-product-hunt-badge-to-your-website?q=live+on+product+hunt) that shows live upvotes. It’s a great way to help your community know about the launch, plus it creates some excitement and shows visual engagement, since the upvotes are live-updating. Plus, you can keep the badge up afterwards.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/37e0ce90-87da-4265-8ab9-49b33d7e6430_744x219.png)
+![Image from How to successfully launch on Product Hunt (when it’s right for your startup)](https://substack-post-media.s3.amazonaws.com/public/images/37e0ce90-87da-4265-8ab9-49b33d7e6430_744x219.png)
 
 ### **4. Pick the right day of the week: your goals determine your day**
 
 Picking the right day of the week to launch according to your objectives is a crucial part of successful campaign planning, and one that often gets overlooked by startups. Once you have decided what your launch goals are, pick a day that increases your chances of hitting those objectives.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5ba4993f-e9f8-4eee-b3da-90b706be0a9b_1253x565.png)
+![Image from How to successfully launch on Product Hunt (when it’s right for your startup)](https://substack-post-media.s3.amazonaws.com/public/images/5ba4993f-e9f8-4eee-b3da-90b706be0a9b_1253x565.png)
 
 Source: <https://compile.blog/product-hunt/best-time-to-post/>
 
@@ -140,7 +140,7 @@ The Product Hunt ranking algorithm is a bit of a black box, but several key fact
 - **Upvotes:** It’s not just the number but the velocity and timing that count. A sudden spike in votes might raise flags.
 - **Engagement:** Comments and discussions around your product matter. It shows that the community is genuinely interested. And if you can get reviews or comments from notable Product Hunt users, these will have a significant impact on your ranking, since Product Hunt values users with high “karma” scores.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/85734b78-a78b-4dd6-a9e9-d055b017f907_719x457.png)
+![Image from How to successfully launch on Product Hunt (when it’s right for your startup)](https://substack-post-media.s3.amazonaws.com/public/images/85734b78-a78b-4dd6-a9e9-d055b017f907_719x457.png)
 
 - **Upvoter quality:** Product Hunt will highlight notable upvotes in your own launch dashboard.
 - **Product quality:** It goes without saying, but Product Hunt values innovative, well-crafted products.
@@ -155,11 +155,11 @@ In the past, having a big hunter was super-valuable, because all of their follow
 - **Community support:** In the past, Product Hunt communities (oftentimes these were secretive upvoting rings) would band together to support each other’s launches. However, recent changes have started to crack down on these practices to ensure fairness.
 - **Bots and fake accounts:** Similar to how 500 new signups from your own users on launch day can trigger the Product Hunt algorithm, competitors can intentionally abuse this tactic by deploying bots and flooding products with newly created accounts to provoke deranking and gain an edge for themselves.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/69c99eef-3e9f-482a-b1da-e96427cd36a8_779x709.png)
+![Image from How to successfully launch on Product Hunt (when it’s right for your startup)](https://substack-post-media.s3.amazonaws.com/public/images/69c99eef-3e9f-482a-b1da-e96427cd36a8_779x709.png)
 
 If you notice an influx of comments from new users (as indicated by a red balloon next to their name), use the reporting function to mark them as spam. This helps Product Hunt keep the platform legitimate.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2d337358-af48-42f0-9e87-fa0e27448912_303x172.png)
+![Image from How to successfully launch on Product Hunt (when it’s right for your startup)](https://substack-post-media.s3.amazonaws.com/public/images/2d337358-af48-42f0-9e87-fa0e27448912_303x172.png)
 
 ### **6. Invest in the right assets: spend time on these four elements**
 
@@ -173,7 +173,7 @@ This is one of the most important marketing assets you will create. The tagline 
 
 Example of a great tagline that clearly outlines the value proposition
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/fa9f91dd-f6b5-43f5-b50b-cb232ea038ff_750x755.png)
+![Image from How to successfully launch on Product Hunt (when it’s right for your startup)](https://substack-post-media.s3.amazonaws.com/public/images/fa9f91dd-f6b5-43f5-b50b-cb232ea038ff_750x755.png)
 
 If you can, include an action verb and call people to action.
 
@@ -193,7 +193,7 @@ We always recommend embedding captions within the image itself so the audience k
 
 Example of a gallery image where the captions straightforwardly outline the value prop:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ae00956a-b35c-4788-8114-9723d6b3343d_985x581.png)
+![Image from How to successfully launch on Product Hunt (when it’s right for your startup)](https://substack-post-media.s3.amazonaws.com/public/images/ae00956a-b35c-4788-8114-9723d6b3343d_985x581.png)
 
 #### Video
 
@@ -215,7 +215,7 @@ Finish off the maker’s comment with a quick outline of how people can get star
 
 [Here’s a great example](https://www.producthunt.com/products/daydream-3#daydream-3):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/addd43cf-5a84-4af9-9392-4fdec0606547_798x298.png)
+![Image from How to successfully launch on Product Hunt (when it’s right for your startup)](https://substack-post-media.s3.amazonaws.com/public/images/addd43cf-5a84-4af9-9392-4fdec0606547_798x298.png)
 
 ### **7. Going beyond upvotes: comments and reviews matter, for a different reason**
 
@@ -225,13 +225,13 @@ When launching on Product Hunt, it’s easy to get caught up in the race for upv
 
 Genuine, positive feedback can dramatically increase the conversion rate from your Product Hunt page to your website. Many users will check out the review section of your product to see what others think. The quality of these reviews will have a big impact on how many people will click through to your website and sign up. Think of this as the Amazon reviews section for SaaS products. One-liner reviews don’t drive purchasing decisions. If you can get some of your current power users to chime in on what they love about your product, this will usually drive the best results.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/765f81e8-e16e-4cff-8ec4-73c24d5969ab_695x818.png)
+![Image from How to successfully launch on Product Hunt (when it’s right for your startup)](https://substack-post-media.s3.amazonaws.com/public/images/765f81e8-e16e-4cff-8ec4-73c24d5969ab_695x818.png)
 
 #### The power of engagement
 
 Engagement in the form of comments on your launch page can significantly impact your product’s success. While the algorithm values quality engagement over quantity, a high number of comments on your page can increase the click-through rate from the Product Hunt home page to your launch page.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/401def50-7f0c-4b93-b953-9b08984cf024_670x420.png)
+![Image from How to successfully launch on Product Hunt (when it’s right for your startup)](https://substack-post-media.s3.amazonaws.com/public/images/401def50-7f0c-4b93-b953-9b08984cf024_670x420.png)
 
 ## **Five myths about launching on Product Hunt that could cost you a ton of time and impact**
 

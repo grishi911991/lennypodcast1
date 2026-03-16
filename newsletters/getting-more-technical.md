@@ -1,9 +1,10 @@
 ---
 title: "Getting more technical"
+subtitle: "> ## Q: I don’t have a technical background, and I find it hard to follow what my engineers are saying sometimes and, even worse, to make"
 date: "2021-09-21"
 type: "newsletter"
 tags: ["engineering", "product-management", "leadership", "design", "newsletter", "growth"]
-word_count: 1273
+word_count: 1278
 ---
 
 > ## Q: I don’t have a technical background, and I find it hard to follow what my engineers are saying sometimes and, even worse, to make informed trade-off decisions. How can I level up my tech skills to become a more effective PM?
@@ -14,7 +15,7 @@ However, the majority of PMs are in your same boat—never having written a line
 
 Here’s the good news: You don’t have to learn to code to see most of the benefits. Frankly, I wouldn’t spend any time there (unless you *really* want to). Instead, I’d start by learning a few basic concepts and then asking your engineering partners a ton of questions. Start at the bottom of this pyramid, and work your way up.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/87031309-b5be-48a6-a9dd-56b741888d05_2400x1350.png)
+![Image from Getting more technical](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/87031309-b5be-48a6-a9dd-56b741888d05_2400x1350.png)
 
 Let’s explore each step.
 

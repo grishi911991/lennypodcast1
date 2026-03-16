@@ -4,7 +4,7 @@ subtitle: "Templates and guides to help you make better decisions with less dram
 date: "2024-02-06"
 type: "newsletter"
 tags: ["design", "leadership", "newsletter", "career", "b2b", "b2c"]
-word_count: 2050
+word_count: 2074
 ---
 
 > ## Q: What are your favorite decision-making frameworks?
@@ -21,7 +21,7 @@ First, a few caveats:
 
 To help you evaluate these frameworks, and your decision-making process broadly, [Brian Armstrong](https://www.linkedin.com/in/barmstrong) came up with a great set of attributes to aim for:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d31a2e7a-2bf8-4ada-b0cb-4cd506e07f4d_1137x1200.png)
+![Image from My favorite decision-making frameworks](https://substack-post-media.s3.amazonaws.com/public/images/d31a2e7a-2bf8-4ada-b0cb-4cd506e07f4d_1137x1200.png)
 
 Keep in mind as you work on your decision-making process, as Jeff Bezos [said](https://www.youtube.com/watch?v=JL4OoKJyNrc) in his conversation with Lex Fridman, that “humans are social animals. Not truth-seeking animals. Important truths can be uncomfortable and make people defensive. Any high-functioning organization has to have mechanisms and a culture that supports truth-telling. You have to talk about that and how it takes energy.”
 
@@ -43,7 +43,7 @@ This popular framework, by [Gokul Rajaram](https://www.linkedin.com/in/gokulraja
 
 Here’s a [template](https://coda.io/@gokulrajaram/gokuls-spade-toolkit/s-p-a-d-e-template-2), [instructions](https://coda.io/@gokulrajaram/gokuls-spade-toolkit), and an [example](https://coda.io/@gokulrajaram/gokuls-spade-toolkit/ats-selection-4). This framework is best used when making a major decision, at the company or strategy level.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/84c56410-f33b-44b2-85c6-57128c5099e8_1368x1418.png)
+![Image from My favorite decision-making frameworks](https://substack-post-media.s3.amazonaws.com/public/images/84c56410-f33b-44b2-85c6-57128c5099e8_1368x1418.png)
 
 ### 2. Coinbase’s decision-making framework
 
@@ -59,7 +59,7 @@ This framework is very similar to S.P.A.D.E. but is more compact (everything fit
 
 Here’s a [template](https://docs.google.com/spreadsheets/d/1xYCr46GeyeZ-JJMyxWRM0sb-1DI3lqNGwQ5iBxKCOqA/edit#gid=0), and [instructions](https://barmstrong.medium.com/how-we-make-decisions-at-coinbase-cd6c630322e9) for how to use it. This framework is best used when you need a framework that you can apply to both big and small decisions.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3fcd6bc2-8a99-4206-9bca-43a510ffdf76_1400x876.png)
+![Image from My favorite decision-making frameworks](https://substack-post-media.s3.amazonaws.com/public/images/3fcd6bc2-8a99-4206-9bca-43a510ffdf76_1400x876.png)
 
 ### 3. Dory and Pulse
 
@@ -91,7 +91,7 @@ This framework was developed by [Bain & Company](https://www.bain.com/insights/r
 
 Here’s a [template](https://docs.google.com/document/d/1ZJZbv4J6FZ8Dnb0JuMhJxTnwl-dwqx5xl0s65DE3wO8/edit#heading=h.z5d90jym0qho), [instructions](https://docs.google.com/document/d/1hPdWQjYfdK0SB2i3ViZ9XsMPjTYEi7Do1WI22ofmEdo/edit), and an [example](https://docs.google.com/document/d/1vkxl-OI_XHbBWqgRCbpP86SJwSnEgCIzVOjbhWCHZng/edit), courtesy of [Matt Mochary](https://www.linkedin.com/in/matt-mochary-34bb4/) (who’s a big proponent of RAPID). This framework is best used when you mostly just need to clarify people’s roles in the decision-making process, versus needing a full plug-and-play decision-making process.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cab2caf9-5082-473f-b71b-3076c8aa08aa_1440x810.png)
+![Image from My favorite decision-making frameworks](https://substack-post-media.s3.amazonaws.com/public/images/cab2caf9-5082-473f-b71b-3076c8aa08aa_1440x810.png)
 
 ### 5. Eisenhower Matrix
 

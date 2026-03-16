@@ -4,7 +4,7 @@ subtitle: "Technical foundations for product managers"
 date: "2024-03-26"
 type: "newsletter"
 tags: ["engineering", "design", "leadership", "newsletter", "product-management", "ai"]
-word_count: 2918
+word_count: 3038
 ---
 
 *P.S. Don’t miss my **[PM recruiting service](https://www.lennysjobs.com/)** (to hire your next Sr. PM or VP), **[Lennybot](https://www.lennybot.com/)** (an AI chatbot trained on my newsletter posts, podcast interviews, and more), and my **[swag store](https://lennyswag.com/)****(great gifts for your favorite PM, or yourself!)*
@@ -17,7 +17,7 @@ To help you level up, I teamed up with [Colin Matthews](https://www.linkedin.com
 
 *For more from Colin, [check out Colin’s Maven course](https://maven.com/tech-for-product/tech-fundamentals?promoCode=LENNY25)—the next cohort kicks off on May 6! [Use this link to get 25% off](https://maven.com/tech-for-product/tech-fundamentals?promoCode=LENNY25).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0942a45c-a8af-4249-8eb6-7d4334f2ef47_4000x2000.png)
+![Image from Become a more technical product manager](https://substack-post-media.s3.amazonaws.com/public/images/0942a45c-a8af-4249-8eb6-7d4334f2ef47_4000x2000.png)
 
 Building a strong foundation of technical skills improves your ability to bridge technical and business domains, uncover implementation issues before they’re in production, and improve your working relationships with your technical counterparts. This quick guide will help get you up to speed and start building your skills with hands-on practice.
 
@@ -31,7 +31,7 @@ The server processes requests from the client.
 
 The database is your permanent storage of data.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/da847544-73b7-4327-907e-6c7c8b2e879e_1600x1020.png)
+![Image from Become a more technical product manager](https://substack-post-media.s3.amazonaws.com/public/images/da847544-73b7-4327-907e-6c7c8b2e879e_1600x1020.png)
 
 Your client communicates with your server through an application programming interface, or API.
 
@@ -45,7 +45,7 @@ APIs can also be private. These are intended to be used only within that applica
 
 As a quick example, let’s look at how Airbnb might fetch listings to show you when you search for Toronto.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e1faa688-ea6a-428b-bab1-26f483f079fa_1600x573.png)
+![Image from Become a more technical product manager](https://substack-post-media.s3.amazonaws.com/public/images/e1faa688-ea6a-428b-bab1-26f483f079fa_1600x573.png)
 
 Breaking this down, we can see that:
 
@@ -60,11 +60,11 @@ Is the API the server? Kind of. As we said above, the API is the server’s fron
 
 Going back to our Airbnb example, in addition to fetching Listings, you could imagine the API also allows a client to access Users, Bookings, Prices, and more. We commonly call these **endpoints** or **resources**.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3bf479fb-04ff-4431-85b7-7acbc4446257_1600x859.png)
+![Image from Become a more technical product manager](https://substack-post-media.s3.amazonaws.com/public/images/3bf479fb-04ff-4431-85b7-7acbc4446257_1600x859.png)
 
 Let’s take a look at another example: OpenAI. OpenAI supports a wide range of actions via their API. You can create images, transcribe audio, and get chat responses. Here’s what their API endpoints look like:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a5163957-c391-49c0-932c-6e0033d55cf8_1600x780.png)
+![Image from Become a more technical product manager](https://substack-post-media.s3.amazonaws.com/public/images/a5163957-c391-49c0-932c-6e0033d55cf8_1600x780.png)
 
 OpenAI has organized their API into a few groups—images, chat, and audio. Within each, there are a few endpoints that allow you to take different actions. For example, you could send a request to ***/audio/speech*** to create an ​​MP3 file of text-to-speech with the AI voice of your preference.
 
@@ -90,13 +90,13 @@ In its simplest form, this content can be an HTML file that your browser display
 
 Let’s update our Airbnb example above to specify the request type.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1daedca6-1581-4578-884c-af1abe5ec32b_1600x572.png)
+![Image from Become a more technical product manager](https://substack-post-media.s3.amazonaws.com/public/images/1daedca6-1581-4578-884c-af1abe5ec32b_1600x572.png)
 
 Now we can see that we’re sending a ***GET*** request to the ***/listings*** endpoint. We also specified that we only want listings in ***Toronto***.
 
 Let’s break the request down into its components:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4f39c658-bd8b-42f7-b7b5-3192103f6a68_999x256.png)
+![Image from Become a more technical product manager](https://substack-post-media.s3.amazonaws.com/public/images/4f39c658-bd8b-42f7-b7b5-3192103f6a68_999x256.png)
 
 1. **Base URL:** The “home” for all API endpoints
 2. **Endpoint:** The specific resource we want to access
@@ -108,11 +108,11 @@ POST requests are used to submit new data to the server. For example, we would u
 
 We would also include a ***body*** with the request, which contains data to be processed by the server. Here’s what that might look like:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5ba36e38-cad7-494f-b632-662441ffa51d_1600x555.png)
+![Image from Become a more technical product manager](https://substack-post-media.s3.amazonaws.com/public/images/5ba36e38-cad7-494f-b632-662441ffa51d_1600x555.png)
 
 As long as we have access, OpenAI will respond to this request with the cutest baby sea otter you’ve ever seen.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5e990493-6ff3-4645-8b6b-bc8b363dc15f_1024x1024.png)
+![Image from Become a more technical product manager](https://substack-post-media.s3.amazonaws.com/public/images/5e990493-6ff3-4645-8b6b-bc8b363dc15f_1024x1024.png)
 
 Remember that text-to-speech example with an AI-generated voice that we got from OpenAI’s API? Well, that was a POST request.
 
@@ -137,7 +137,7 @@ Want to try a request for yourself? Follow along to generate your own images usi
 1. Sign up for an API account at <https://platform.openai.com/signup>
 2. Navigate to API Keys. Verify your account and create your first API key. Make sure you copy it!
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/89ebaba6-e0e5-492c-aef6-eeaa97734661_1600x666.png)
+![Image from Become a more technical product manager](https://substack-post-media.s3.amazonaws.com/public/images/89ebaba6-e0e5-492c-aef6-eeaa97734661_1600x666.png)
 
 3. Using [Postman](https://www.postman.com/) or a web-based API request tool ([here’s a free one](https://stackblitz.com/edit/github-18edst?embed=1&file=README.md&hideExplorer=1&view=preview)), make a POST request to **<https://api.openai.com/v1/images/generations>**
 4. Add the following Headers
@@ -161,7 +161,7 @@ Want to try a request for yourself? Follow along to generate your own images usi
 
 6. Send your request!
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d22ebc1d-3c16-401e-afd9-c9c74df8efa5_1600x866.png)
+![Image from Become a more technical product manager](https://substack-post-media.s3.amazonaws.com/public/images/d22ebc1d-3c16-401e-afd9-c9c74df8efa5_1600x866.png)
 
 ## Software development lifecycle
 
@@ -207,7 +207,7 @@ When an engineer wants to make a change, they **commit** it from their local cop
 
 But having a bunch of disorganized commits would be like everyone changing a Google Doc at the same time—an absolute mess. To solve for this, engineers create **branches**. A branch is a copy of the code. Engineers use these to make their changes in isolation from each other.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7d712ca1-75cf-48d9-b091-219490455626_1036x422.gif)
+![Image from Become a more technical product manager](https://substack-post-media.s3.amazonaws.com/public/images/7d712ca1-75cf-48d9-b091-219490455626_1036x422.gif)
 
 Once they’re done, they submit a **pull request** from their branch back into the **main branch**. This request will be reviewed by other engineers, who can suggest improvements before it is accepted.
 
@@ -215,7 +215,7 @@ Once the pull request is approved, the independent branch will be **merged** bac
 
 Another style of version control typically found in legacy workflows is called Gitflow. This has many more layers of branches, such as Develop and Release. It usually requires specific approvals to move code up from a lower branch to a higher branch, until it eventually reaches the main branch after a scheduled release.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/71b31e4e-5545-49b0-87c3-9b5b100dabfb_1600x555.png)
+![Image from Become a more technical product manager](https://substack-post-media.s3.amazonaws.com/public/images/71b31e4e-5545-49b0-87c3-9b5b100dabfb_1600x555.png)
 
 ### Testing
 
@@ -234,7 +234,7 @@ Testing is a high-leverage area for PMs to quickly improve your product quality.
 
 Unit tests are code written in combination with new functions, to test a variety of functionality. For example, we might have a function called Double, which doubles any number we send it. A unit test would provide *4* and check that the result is *8*.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7b6a245d-935e-426b-95f6-70ad1b299301_1060x684.gif)
+![Image from Become a more technical product manager](https://substack-post-media.s3.amazonaws.com/public/images/7b6a245d-935e-426b-95f6-70ad1b299301_1060x684.gif)
 
 This is the lowest level of testing. The percentage of the code base that has associated unit tests is called **coverage**.
 
@@ -264,7 +264,7 @@ Deployment practices follow one of two patterns: scheduled or continuous. Schedu
 
 Continuous deployment is usually paired with **continuous integration (CI)**, which refers to running tests *automatically* every time new code is added to a branch. This can include unit tests, integration tests, vulnerability assessments, and more. CI helps developers ensure that their changes work without manual testing.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/217106ec-1ef8-40be-863c-ab996c4ad9ea_1600x980.png)
+![Image from Become a more technical product manager](https://substack-post-media.s3.amazonaws.com/public/images/217106ec-1ef8-40be-863c-ab996c4ad9ea_1600x980.png)
 
 [Popularized by Eric Ries](https://www.lennyspodcast.com/reflections-on-a-movement-eric-ries-creator-of-the-lean-startup-methodology/), CI/CD helps teams move quickly and keep the pace of shipping code to production high. For example, [Stripe’s annual letter](https://twitter.com/dps/status/1767936528729477344) highlights their robust deployment and testing methodologies, with more than 400 deployments per day and 1.4 million automated tests!
 

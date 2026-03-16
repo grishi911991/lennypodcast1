@@ -4,7 +4,7 @@ subtitle: "25 quick wins from top leaders at Ramp, Canva, HubSpot, Wiz, Google G
 date: "2024-04-23"
 type: "newsletter"
 tags: ["design", "growth", "strategy", "pricing", "leadership", "newsletter"]
-word_count: 4200
+word_count: 4236
 ---
 
 *P.S. Check out my **[PM recruiting service](https://www.lennysjobs.com/)** (helping you hire Sr. PMs and VPs), **[Lennybot](https://www.lennybot.com/)** (an AI chatbot trained on my newsletter posts, podcast interviews, and more), and my **[swag store](https://lennyswag.com/)****(great gifts for your favorite PM, or yourself!).*
@@ -13,7 +13,7 @@ Today’s post, by [returning](https://www.lennysnewsletter.com/p/product-led-ma
 
 Kyle has spent the past 14 years working with and advising top startups as a consultant at Simon-Kucher turned VC operating partner at OpenView. He shares tactical insights about how to grow faster in his newsletter, [Growth Unhinged](https://www.growthunhinged.com/), and on [LinkedIn](https://www.linkedin.com/in/kyle-poyar/).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8c3a3e8c-ee25-45bd-a036-61e8eb96fb38_4000x2000.png)
+![Image from How to make an impact in your first 90 days](https://substack-post-media.s3.amazonaws.com/public/images/8c3a3e8c-ee25-45bd-a036-61e8eb96fb38_4000x2000.png)
 
 Your first 90 days at a new job have an outsize impact on your next one to two years at that company. It’s your chance to establish trust, influence, and build a reputation within the org. To do this well, you want to show quick wins: low-effort, high-impact changes that create a sense of “Holy shit, this person is amazing.”
 
@@ -21,7 +21,7 @@ To help you do just that, I asked the sharpest tech operators I know about their
 
 Even if you’re not starting a new job, most of these ideas can be implemented anytime. A surprising commonality that came through as I was collecting them is that these ideas are typically hiding in plain sight—a beginner’s mind and a new way of analyzing the funnel can unlock missed growth opportunities and potential revenue that’s gone unnoticed.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f802b3d2-a30c-4648-9b55-d0dbbcab6edb_2098x2406.png)
+![Image from How to make an impact in your first 90 days](https://substack-post-media.s3.amazonaws.com/public/images/f802b3d2-a30c-4648-9b55-d0dbbcab6edb_2098x2406.png)
 
 ## Find friction in the funnel (and fix it)
 
@@ -71,7 +71,7 @@ Hunt for unnecessary friction points—especially during signup and onboarding�
 >
 > —[Tom Orbach](https://www.linkedin.com/in/tomorbach/?originalSubdomain=il), head of growth marketing at Wiz and author of [Marketing Ideas](https://www.marketingideas.com/)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/838d2807-b38b-4a54-b1ad-84e1bbc645e5_1267x729.png)
+![Image from How to make an impact in your first 90 days](https://substack-post-media.s3.amazonaws.com/public/images/838d2807-b38b-4a54-b1ad-84e1bbc645e5_1267x729.png)
 
 #### **6. Test a new call to action (CTA) where drop-off is highest**
 

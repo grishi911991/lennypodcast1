@@ -1,9 +1,10 @@
 ---
 title: "This Week #5: Overcoming impostor syndrome, introducing growth to an org, and how to partner with your data scientist"
+subtitle: "What helped me most during that period was actually talking to a professional coach"
 date: "2019-10-15"
 type: "newsletter"
 tags: ["growth", "leadership", "design", "strategy", "newsletter", "analytics"]
-word_count: 3129
+word_count: 3143
 ---
 
 Hello and welcome to my humble newsletter, where I attempt to answer your questions and offer candid advice about building product, driving growth, working with other humans, and anything else that’s stressing you out at the office. 🤝
@@ -14,7 +15,7 @@ If you’re returning from last week, thank you! If you’re new, nice to have y
 
 On to this week’s questions. . .
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/97ac70fe-c2dc-43c8-ada8-c731852f10ce_480x270.gif)
+![Image from This Week #5: Overcoming impostor syndrome, introducing growth to an org, and](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/97ac70fe-c2dc-43c8-ada8-c731852f10ce_480x270.gif)
 
 ### Q: I’m wondering if you had any thoughts on impostor syndrome and product management? This job is really freaking hard, and most days I feel like I’m terrible at my job despite external signals like getting put up for promotion.
 
@@ -78,7 +79,7 @@ Here’s what you do. Send the following email to your partners on the team, and
 
 *Hello,*
 
-*I asked this guy [Lenny](http://lennyrachitsky.com) for advice on how to get the most value out of your data scientist, and here’s what he said:*
+*I asked this guy [Lenny](https://lennyrachitsky.com) for advice on how to get the most value out of your data scientist, and here’s what he said:*
 
 1. ***Treat them as a partner:** Share* what *you are trying to achieve and* why*, not just the queries you need run. If they are senior (and good), you’ll be astounded by how many new ideas and novel insights they’ll bring to the table. 🤝*
 2. ***Know what motivates them:** Find out what kind of work your DS partner enjoys doing most, and try to give them as much of that type of work as possible (when there is flexibility). Some DSs love knocking out answers to questions. Some love tackling long-term deep problems. Some love low-level infrastructure work. 🤗*

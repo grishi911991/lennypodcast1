@@ -4,7 +4,7 @@ subtitle: "A deep dive into the formulas, visualizations, and SQL you need to ac
 date: "2022-08-30"
 type: "newsletter"
 tags: ["growth", "analytics", "b2c", "newsletter", "design", "b2b"]
-word_count: 4061
+word_count: 4145
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out about work.*
@@ -25,7 +25,7 @@ To help us out, I’ve tapped [Olga Berezovsky](https://www.linkedin.com/in/olga
 
 *You can follow Olga on [LinkedIn](https://www.linkedin.com/in/olgaberezovsky/) and [Twitter](https://twitter.com/OlgaBerezovsky), and [subscribe to her newsletter here](https://dataanalysis.substack.com/).*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/601ece17-3366-47f7-ab8c-5b0accdbef5e_4096x1368.png)
+![Image from How to measure cohort retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/601ece17-3366-47f7-ab8c-5b0accdbef5e_4096x1368.png)
 
 Many analysts (and product managers, founders, and most people) are intimidated by retention. The graphs can be difficult to read, the definitions vary for each product and business type, and the SQL is complex. At the same time, retention is both the most important and the least understood metric at most companies. In my experience, it takes up to six months to nail accurate retention reporting.
 
@@ -35,7 +35,7 @@ On every team I was a part of over my 10+ year tenure as an analyst, I would con
 
 To recap, retention measures the ability of your product to keep users active over time. Retention for consumer businesses would have a different meaning than for enterprise, B2B, or B2C companies:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/788ee8c2-6fc8-44fc-968b-ce92ac45c32c_2318x1112.png)
+![Image from How to measure cohort retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/788ee8c2-6fc8-44fc-968b-ce92ac45c32c_2318x1112.png)
 
 ## **Step 1. Define “active”**
 
@@ -53,7 +53,7 @@ At different companies, I had to report DAU and retention based on all these eve
 
 Most companies use logins or app opens as main events for the “active users” definition.But given that I always aim for the cleanest and most precise data reporting, **I’d recommend using the main user action as the activity event**, for example:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4430235c-6770-46b1-b329-e83f6008f80f_2318x2316.png)
+![Image from How to measure cohort retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4430235c-6770-46b1-b329-e83f6008f80f_2318x2316.png)
 
 **Pros to this approach:**
 
@@ -71,7 +71,7 @@ Once your team agrees on what “active” means for your product, the next step
 
 Depending on your business model, your retention output will be built on a different metric input, for example:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/014c7768-3222-4913-a03e-fc177adadd23_2318x1112.png)
+![Image from How to measure cohort retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/014c7768-3222-4913-a03e-fc177adadd23_2318x1112.png)
 
 These metrics are your baseline for calculating retention. Now that you know who your active user or active customer is (e.g. a paid user who logged an exercise or a free user who read an article), you can start building retention to learn how often they come back.
 
@@ -90,7 +90,7 @@ The method you choose will significantly affect your results.
 
 X-day (also known as N-day or bounded) tells you the percentage of users who come back on a specific day. For example, for all users who join, what percentage return to your app on exactly day 14:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1ebda1bb-0adf-463c-b2e3-4b8b543e16c9_1456x1042.png)
+![Image from How to measure cohort retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1ebda1bb-0adf-463c-b2e3-4b8b543e16c9_1456x1042.png)
 
 This is the most conservative retention approach and will return you a lower retention percentage.
 
@@ -102,7 +102,7 @@ If your goal is to match retention with your user churn, this is the way to go. 
 
 So which approach should you use? Both are correct, yet both will return completely different retention data:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b0a226d8-6d58-4572-a70d-e5075a8d038e_1458x794.png)
+![Image from How to measure cohort retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b0a226d8-6d58-4572-a70d-e5075a8d038e_1458x794.png)
 
 My general favorite method is unbounded retention because (1) I like my KPIs to be connected, proportional, and correlated to each other, and (2) unbounded retention is the inverse of churn, so it gives me another way to validate and test my data, increasing the confidence in my reporting (the higher the churn, the lower the retention, and vice versa).
 
@@ -167,11 +167,11 @@ or via multiple subqueries, self-joins, window functions, or a combination of al
 
 Regardless of SQL complexity, your output raw data may look similar to this for simple retention:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d00fc185-cfc5-424e-a29d-8e5c9fb9ac56_852x340.png)
+![Image from How to measure cohort retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d00fc185-cfc5-424e-a29d-8e5c9fb9ac56_852x340.png)
 
 And this is the underlying table structure for cohorted retention:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a87bc5bc-dec9-461e-adda-69086fcb7fc5_1278x516.png)
+![Image from How to measure cohort retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a87bc5bc-dec9-461e-adda-69086fcb7fc5_1278x516.png)
 
 Here is a sample SQL to replicate the cohorted table above:
 
@@ -225,15 +225,15 @@ If you are looking for a quick template for a cohorted retention graph, I recomm
 
 Regarding retention visualization format, quite often I see a line chart or a stacked line chart. Product analytics tools like [Amplitude](https://amplitude.com/) and [Mixpanel](https://mixpanel.com/) by default create line charts similar to these:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a4fd11c5-8770-4a34-aed4-74204483a9b5_1562x1268.png)
+![Image from How to measure cohort retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a4fd11c5-8770-4a34-aed4-74204483a9b5_1562x1268.png)
 
 For a KPIs dashboard, it’s a good practice to have **a simple summary table** with retention stats:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ef73ed43-d245-4b31-b242-1119b099d1cd_1296x304.png)
+![Image from How to measure cohort retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ef73ed43-d245-4b31-b242-1119b099d1cd_1296x304.png)
 
 The best practice for reporting retention is **cohorts**:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/875a7a40-cabc-406c-b531-6fe972d41f35_1300x604.png)
+![Image from How to measure cohort retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/875a7a40-cabc-406c-b531-6fe972d41f35_1300x604.png)
 
 This chart shows how many users registered each week and how many of them were retained in each subsequent week. It is filtered to only “New Users.” Additionally, you can segment retention reporting for active users, churned users, inactive users, and reactivated users. That can help you locate your power users and understand what makes them stick. It’s expected that retention for these cohorts will be significantly different. So you should always cohort your users into different behavioral segments if you can. Like I said, your ability to create multiple user cohorts is linearly correlated with how well your analytics is set up.
 
@@ -273,7 +273,7 @@ Thank you for reading! If you want to learn more about analyzing, measuring, or 
 6. [What is good retention](https://www.lennysnewsletter.com/p/what-is-good-retention-issue-29)
 7. [User Engagement and Activity Histogram Analysis](https://dataanalysis.substack.com/p/user-engagement-and-activity-histogram) from Olga
 8. [Day of the Week Analysis in SQL](https://dataanalysis.substack.com/p/day-of-the-week-analysis-in-sql-issue) from Olga
-9. [Excel template for cohort analyses in SaaS](http://christophjanz.blogspot.com/2013/10/excel-template-for-cohort-analyses-in.html) from Christoph Janz
+9. [Excel template for cohort analyses in SaaS](https://christophjanz.blogspot.com/2013/10/excel-template-for-cohort-analyses-in.html) from Christoph Janz
 10. [How Cohort Analysis Improves Retention & Reduces Churn](https://heap.io/topics/how-cohort-analysis-improves-retention-reduces-churn) from Heap
 
 *Thanks, Olga! Have a fulfilling and productive week 🙏*
@@ -282,7 +282,7 @@ Thank you for reading! If you want to learn more about analyzing, measuring, or 
 
 [Join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to get bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from How to measure cohort retention](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join the collective to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

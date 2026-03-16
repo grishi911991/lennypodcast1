@@ -4,7 +4,7 @@ subtitle: "Insights from today's biggest marketplaces, including Airbnb, DoorDas
 date: "2019-12-17"
 type: "newsletter"
 tags: ["strategy", "leadership", "design", "b2b", "newsletter", "startups"]
-word_count: 3059
+word_count: 3083
 ---
 
 > **“French fries and buffalo wings are the most difficult problem in the restaurant delivery industry today.** We are obsessed with challenging ourselves to consistently deliver them hot and crispy.”
@@ -13,7 +13,7 @@ word_count: 3059
 
 Welcome to the second-to-last 😳 post of my eight-part limited series on kickstarting and scaling a marketplace business. **In this post, I’ll share the top ten strategies that today’s biggest marketplace companies use to maintain the** ***quality*** **of their marketplaces.** And later this week, in our final post, I’ll share what the leaders I spoke to would do differently if they could do it all over again. 🔮
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/18f5adc8-c6cb-4605-85a6-ab0247b09baf_220x161.gif)
+![Image from Maintaining Quality 🏅 Phase 2 of Kickstarting and Scaling a Marketplace](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/18f5adc8-c6cb-4605-85a6-ab0247b09baf_220x161.gif)
 
 This post contains some of my most favorite stories from the entire series — funny, surprising, and super insightful. Read on!
 
@@ -23,7 +23,7 @@ The topic of maintaining quality is one of the top five most common questions I 
 
 *The top ten strategies today’s biggest marketplaces employ to maintain quality:*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/37e69650-4e6f-408e-a766-f1e5e1c4ec36_2134x519.png)
+![Image from Maintaining Quality 🏅 Phase 2 of Kickstarting and Scaling a Marketplace](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/37e69650-4e6f-408e-a766-f1e5e1c4ec36_2134x519.png)
 
 ### **1. Standards + penalties**
 

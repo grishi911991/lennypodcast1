@@ -4,7 +4,7 @@ subtitle: "Interview structure, skills to test, questions to ask, project exampl
 date: "2022-03-22"
 type: "newsletter"
 tags: ["career", "leadership", "product-management", "design", "newsletter", "growth"]
-word_count: 4425
+word_count: 4446
 ---
 
 > ## Q: How should I structure my PM interview process?
@@ -39,7 +39,7 @@ High-level, I’d set up your interview process like so:
 
 To benchmark a typical hiring funnel, I asked [Benji Encz](https://www.linkedin.com/in/benjaminencz/), CEO of the recruiting platform [Ashby](https://ashbyhq.com/), to share stats he had on conversion rates at each step, and wow, did he deliver. Here are hot-off-the-presses stats his team pulled for me, based on over 75,000 recent applications across high-growth tech companies. Takeaway: You need to talk to an average of 23 PM candidates to hire one great one.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0c4ede2f-8f42-4730-aa3a-db1d66227f69_2024x1012.png)
+![Image from How to interview product managers](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0c4ede2f-8f42-4730-aa3a-db1d66227f69_2024x1012.png)
 > #### “Many early-stage teams underestimate how many candidates they need to speak to to make one hire. In our data we also saw that only 13% of inbound applicants even make it to the first screen. You will either need a lot of inbound, or more likely, you will have to fill the funnel with sourced candidates and referrals.”
 >
 > #### —[Benji Encz](https://www.linkedin.com/in/benjaminencz/), CEO of [Ashby](https://ashbyhq.com/)
@@ -57,11 +57,11 @@ There are [10 core skills of product management](https://www.lennysnewsletter.co
 5. Impact
 6. Product sense
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/72e7fff6-10dc-429e-bd57-2a2a9d8d9711_2048x1654.png)
+![Image from How to interview product managers](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/72e7fff6-10dc-429e-bd57-2a2a9d8d9711_2048x1654.png)
 
 Interestingly, product sense isn’t ever on PM career ladders, but [it is something that companies interview for](https://www.lennysnewsletter.com/p/what-is-product-management?s=w#:~:text=The%20most%20important%20PM%20skills%20when%20interviewing), so I’ve included it in the list above.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a2286546-990f-48f3-88d1-140a51e48271_925x566.png)
+![Image from How to interview product managers](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a2286546-990f-48f3-88d1-140a51e48271_925x566.png)
 
 ### What interview questions to ask
 
@@ -283,7 +283,7 @@ Finally, after you’ve found the person you want to hire, the final step is con
 
 1. [Julianna Lamb](https://www.linkedin.com/in/juliannaelamb/) (CTO of [Stytch](https://stytch.com/)): “**We see the actual offer stage as a big place you can stand out.** We do a Zoom to surprise the candidate with everyone from their interview panel to share why they’re excited about the candidate potentially joining.”
 2. [Siqi Chen](https://www.linkedin.com/in/siqic/) (CEO of [Runway](https://runway.com/)): “**We treat closing a candidate almost exactly the same as closing an investor.** In fact, we’ve found the best candidates will do even more diligence than the average investor. Arguably, candidates are investing something even more valuable than capital: their time. Our pitch and demo for our Series A is pretty much exactly the pitch and demo we do for candidates.”
-3. [Sam Corcos](https://www.linkedin.com/in/samcorcos/) (CEO of [Levels](https://www.levelshealth.com/)): “**Be prepared to commit ~100 hours for each hire you make.** Interview a lot of people. Ask your network for introductions. Reach out to people on LinkedIn. Get creative on how you source candidates. Write excellent [job descriptions](http://levels.link/eng). There are no shortcuts.”
+3. [Sam Corcos](https://www.linkedin.com/in/samcorcos/) (CEO of [Levels](https://www.levelshealth.com/)): “**Be prepared to commit ~100 hours for each hire you make.** Interview a lot of people. Ask your network for introductions. Reach out to people on LinkedIn. Get creative on how you source candidates. Write excellent [job descriptions](https://levels.link/eng). There are no shortcuts.”
 
 ## 📚 Further study
 

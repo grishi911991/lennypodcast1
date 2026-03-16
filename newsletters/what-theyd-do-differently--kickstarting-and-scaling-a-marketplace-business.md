@@ -4,7 +4,7 @@ subtitle: "Insights from today's biggest marketplaces, including Airbnb, DoorDas
 date: "2019-12-19"
 type: "newsletter"
 tags: ["growth", "strategy", "newsletter", "leadership", "design", "startups"]
-word_count: 2681
+word_count: 2693
 ---
 
 > “At TaskRabbit, we scaled before we had product market fit. We should have focused on fill rate — the percentage of tasks posted that were complete. It was well under 100%, and people who didn’t get matched never came back. **The company instead skewed too far into top-line growth, and should have focused on this much earlier before scaling.**”
@@ -37,7 +37,7 @@ On a related note, as one follow-up to this series, I’m planning to interview 
 
 ## What would you do differently if you could do it all over again? 🔮
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7d474ed4-ee97-4454-af7c-9a7294eb844a_480x251.gif)
+![Image from What They'd Do Differently 🔮 Kickstarting and Scaling a Marketplace Business](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7d474ed4-ee97-4454-af7c-9a7294eb844a_480x251.gif)
 
 ### **1. More focus**
 

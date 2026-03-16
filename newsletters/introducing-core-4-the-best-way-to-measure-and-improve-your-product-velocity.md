@@ -4,7 +4,7 @@ subtitle: "A unified developer productivity framework from the creators of DORA,
 date: "2025-01-14"
 type: "newsletter"
 tags: ["engineering", "analytics", "leadership", "design", "newsletter", "career"]
-word_count: 3699
+word_count: 3819
 ---
 
 I talk a lot on my podcast and in this newsletter about the correlation between successful companies and an obsession with velocity. So I’ve been on the hunt for a framework that actually helps you measure and increase your velocity. I’ve finally found it. From the creators of DORA, SPACE, and DevEx, and in collaboration with [Laura Tacho](https://www.linkedin.com/in/lauratacho/) and the team at [DX](https://getdx.com/), I’m excited to introduce you to **Core 4**.
@@ -15,7 +15,7 @@ Below you’ll find everything you need to start using this framework within you
 
 [Laura Tacho](https://www.linkedin.com/in/lauratacho/) *is the CTO at [DX](https://getdx.com/), has taught over 1,000 tech leaders through [her course on developer productivity metrics](https://lauratacho.com/developer-productivity-metrics-course), and on the side is an executive coach for engineering leaders. Her background is in developer tools and distributed systems. For more, check out her [LinkedIn](https://www.linkedin.com/in/lauratacho/) and her [blog](https://lauratacho.com/).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f2e3ded9-41ac-4e1c-a51d-e82e00fd36ac_1456x1229.jpeg)
+![Image from Introducing Core 4: The best way to measure and improve your product velocity](https://substack-post-media.s3.amazonaws.com/public/images/f2e3ded9-41ac-4e1c-a51d-e82e00fd36ac_1456x1229.jpeg)
 
 If you’re reading this, you’re probably looking for ways to work more efficiently, “do more with less,” and move faster. I’ve yet to come across a software leader who isn’t.
 
@@ -23,7 +23,7 @@ Unfortunately, if yours is like most companies, your product and engineering tea
 
 But “going faster” is only part of the equation. Product velocity is about speed *and* direction. When teams get too focused on “moving fast” but don’t have alignment on what to work on, they end up working on competing priorities and pulling in different directions. In those cases, trying to move faster can actually slow you down.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a0926e59-22f8-4b8f-86f5-8bffe8fbab67_1798x720.png)
+![Image from Introducing Core 4: The best way to measure and improve your product velocity](https://substack-post-media.s3.amazonaws.com/public/images/a0926e59-22f8-4b8f-86f5-8bffe8fbab67_1798x720.png)
 
 Executing quickly means getting these arrows all pointing in the same direction.
 
@@ -49,7 +49,7 @@ Core 4 is a set of metrics that unifies the principles behind DORA, SPACE, and D
 
 “The SPACE framework was never meant to provide prescriptive metrics or tell you what exactly to measure. Core 4 gives you a list of things to start with that’s aligned to SPACE and DevEx, making it more practical for companies to use,” says Storey.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bbec3635-771c-441f-9a27-6e8a8b8b4946_2912x1828.jpeg)
+![Image from Introducing Core 4: The best way to measure and improve your product velocity](https://substack-post-media.s3.amazonaws.com/public/images/bbec3635-771c-441f-9a27-6e8a8b8b4946_2912x1828.jpeg)
 
 The four dimensions of Core 4 are designed to hold each other in tension: we don’t want to increase speed at the expense of developer experience, or spend more time on new features while quality takes a nosedive. These metrics are designed to be used together as a system to provide a balanced look at overall team performance. This is not a recommendation of singular metrics to track, but rather a basket of metrics that must be used together to be meaningful.
 
@@ -67,7 +67,7 @@ To get faster, it’s important to start with where you’re at today. With Core
 
 Here’s a [template for a survey](https://docs.google.com/spreadsheets/d/1brKPLRJ9DDQAAFr1GM4hcFZg9zGUAGplQw2OkVx52Ls/edit?usp=sharing) you can send to your team to get a baseline on the key metrics in the Core 4 framework. You can use any surveying tool to do this—Google Forms, Microsoft Forms, Typeform, etc.—just make sure you can view the responses in a spreadsheet in order to calculate averages. Important: responses must be anonymous to preserve trust, and this survey is designed for people who write code as part of their job.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/345ead3a-b966-490d-a994-bfe5d7f6cb59_2912x7483.jpeg)
+![Image from Introducing Core 4: The best way to measure and improve your product velocity](https://substack-post-media.s3.amazonaws.com/public/images/345ead3a-b966-490d-a994-bfe5d7f6cb59_2912x7483.jpeg)
 
 Depending on your company’s size, you may want to collect certain demographic information, such as team identity and tenure, in order to analyze the results. There are some considerations to take into account, which I elaborate on in [this article](https://lauratacho.com/blog/a-deep-dive-into-developer-experience-surveys).
 
@@ -80,7 +80,7 @@ Once you’ve collected survey responses, it’s time to calculate your results.
 
 To illustrate how to use these metrics, let’s look at a real organization’s results.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/37424000-51cc-416a-acb8-71f9cfaaa10f_2912x1310.jpeg)
+![Image from Introducing Core 4: The best way to measure and improve your product velocity](https://substack-post-media.s3.amazonaws.com/public/images/37424000-51cc-416a-acb8-71f9cfaaa10f_2912x1310.jpeg)
 
 After looking into their data and using benchmarking data as a reference point (more on this later), they decided to focus on increasing Speed and Effectiveness to start with. Their hypothesis is that Impact will increase in the long term, after a short dip to focus on these internal improvements.
 
@@ -123,11 +123,11 @@ Once you’ve got a baseline, you can start to regularly re-run this survey to t
 
 For this organization, the investment is already starting to pay off as predicted. Speed, Effectiveness, and Quality improved by making investments in their CI and release workflows. Impact took a temporary dip, as they expected, as work shifted away from new features to work on these improvements. In their next quarterly measurement, they hope to see the Impact score surpass previous levels.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d0063b6f-b87b-4834-a078-2fd2c4fae4b5_2912x1310.jpeg)
+![Image from Introducing Core 4: The best way to measure and improve your product velocity](https://substack-post-media.s3.amazonaws.com/public/images/d0063b6f-b87b-4834-a078-2fd2c4fae4b5_2912x1310.jpeg)
 
 They did hit their target of reducing merge wait times by 25%, with the actual reduction of PR cycle time coming in around 40%. That surpasses their target of saving 1,000 hours of wait time, taking into account their improved Speed metric of 6.6 PRs per engineer per week.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/fc2a41af-0095-42b5-a720-69a0c9aa9410_2912x1242.jpeg)
+![Image from Introducing Core 4: The best way to measure and improve your product velocity](https://substack-post-media.s3.amazonaws.com/public/images/fc2a41af-0095-42b5-a720-69a0c9aa9410_2912x1242.jpeg)
 
 Right now, there are hundreds of companies just like this one using Core 4 to decide what to invest in when it comes to productivity improvements.
 
@@ -141,7 +141,7 @@ Benchmarking data, both internal and external, will help contextualize your resu
 
 Here are external benchmarks for the key metrics in the Core 4 framework.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bd6f681e-e959-4d58-968f-23fdd70fef71_2922x2070.jpeg)
+![Image from Introducing Core 4: The best way to measure and improve your product velocity](https://substack-post-media.s3.amazonaws.com/public/images/bd6f681e-e959-4d58-968f-23fdd70fef71_2922x2070.jpeg)
 
 You can also [download full benchmarking data](https://getdx.com/research/benchmarks/), including segments on company size, sector, and even benchmarks for mobile engineers.
 

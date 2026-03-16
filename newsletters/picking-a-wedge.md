@@ -4,7 +4,7 @@ subtitle: "When, why, and how to pick a wedge for your product"
 date: "2021-10-26"
 type: "newsletter"
 tags: ["strategy", "design", "startups", "engineering", "b2b", "go-to-market"]
-word_count: 2798
+word_count: 2823
 ---
 
 > ## Q: I’m hearing from investors that I need a wedge, to narrow our product focus and our GTM. What exactly is a wedge, and how do I pick the right wedge?
@@ -15,7 +15,7 @@ Whenever I think of wedges, I think of this guy:
 
 A wedge in business is the same idea—you drive a wedge into the market and then use that wedge to win the market:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e21e663c-448e-492d-b35d-42a7b08ad0bc_2570x974.png)
+![Image from Picking a wedge](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e21e663c-448e-492d-b35d-42a7b08ad0bc_2570x974.png)
 
 Twilio started with an API to send SMSs and is now the de facto communication API platform, worth over $60B. Airbnb started out allowing people to rent their extra rooms and now accounts for a fifth of the $90B vacation rental market. Amazon started out selling books and now represents about 40% of *all* U.S. e-commerce. If these companies had gone at their massive markets head-on, they’d arguably have had a much harder time. But by using a wedge strategy—focusing all their energy at one precise point—they were able to break in, build momentum, and win.
 
@@ -27,7 +27,7 @@ Twilio started with an API to send SMSs and is now the de facto communication AP
 
 A wedge is simply a strategy to win a large market by initially capturing (1) a tiny part of a larger market or (2) a large part of a small adjacent market.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b36d496a-c006-40e4-b773-8f8e604a5864_3038x5686.png)
+![Image from Picking a wedge](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b36d496a-c006-40e4-b773-8f8e604a5864_3038x5686.png)
 
 In business, as in rock cutting, a wedge is made up of two parts: (1) the right tool and (2) the right place to strike. In other words, the right initial product and the right initial market.
 
@@ -37,7 +37,7 @@ Tesla’s wedge (into the larger transportation market) was a luxury car targete
 
 I don’t think so. Companies like Zoom, Slack, Workday, Notion, Datadog, Spotify, and Peloton went straight at their respective (large) markets with an amazing product and won. You can argue about semantics, but in practical terms, as far as I can tell, these companies didn’t use a wedge strategy—they attacked a large market straight-on.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e264f95c-0f60-4664-b193-eebde2453b5e_374x200.gif)
+![Image from Picking a wedge](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e264f95c-0f60-4664-b193-eebde2453b5e_374x200.gif)
 > #### “We kept hearing that to enter a big market, you need a wedge—something really sharp and really specific, and then you expand from there. It turns out for some classes of problems, such as infrastructure management, which is what we do, the wedge doesn’t work. There is a large amount of stuff you need to do from day one if you want your product to be useful. Our initial product was positioned as a very broad platform to bring multiple teams together, and actually didn’t have that wedge aspect. That disconcerted some investors.”
 >
 > #### —Olivier Pomel, CEO and co-founder of Datadog ([source](https://www.thetwentyminutevc.com/olivier-pomel/))
@@ -46,7 +46,7 @@ I don’t think so. Companies like Zoom, Slack, Workday, Notion, Datadog, Spotif
 
 A wedge seems most essential when you’re going after a market that is (1) entrenched or (2) crowded. When it’s hard to break in head-on.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/62a9dbb5-57f5-437e-965f-25c00edfe8f5_200x200.gif)
+![Image from Picking a wedge](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/62a9dbb5-57f5-437e-965f-25c00edfe8f5_200x200.gif)
 
 The more entrenched and competitive the market, the more valuable a wedge will be. Chime needed a wedge to get a foothold in the entrenched banking market. Stripe needed a wedge to break into the entrenched payments market. Airbnb needed a wedge to get traction in the competitive accommodations market.
 
@@ -169,7 +169,7 @@ If you’re building a consumer product, here’s some advice on how to [build](
 
 Now, get out there and find that 🎯
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/43a76e69-0292-42a2-9293-146c2a8de02b_220x387.gif)
+![Image from Picking a wedge](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/43a76e69-0292-42a2-9293-146c2a8de02b_220x387.gif)
 
 ### 📚 Further study
 

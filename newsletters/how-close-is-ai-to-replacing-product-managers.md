@@ -4,7 +4,7 @@ subtitle: "Closer than you think"
 date: "2024-07-09"
 type: "newsletter"
 tags: ["ai", "strategy", "product-management", "newsletter", "design", "career"]
-word_count: 6840
+word_count: 7120
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. If you’re not a subscriber, here’s what you missed this month:*
@@ -19,13 +19,13 @@ In my quest to develop a comprehensive benchmark to measure progress toward AI r
 
 [Leave a comment](https://www.lennysnewsletter.com/p/how-close-is-ai-to-replacing-product/comments)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/80761805-aa31-4255-ae20-8a66abd3de16_8000x4000.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/80761805-aa31-4255-ae20-8a66abd3de16_8000x4000.png)
 
 The AI industry moves fast, which leads to lots of confusion about what AI is actually good at. OpenAI, Anthropic, and all the other AI companies are constantly testing their latest models’ math, language, and coding abilities. However, these abstract benchmarks don’t tell us how much of *your* job AI is able to potentially replace, now or in the near future—which is really what we care about.
 
 To make matters more challenging, expert prompting is necessary to make responses from a model any good. **As a result, most people underestimate how close ChatGPT and other tools are to replacing the work of a human. Whenever you see the headline of an article or scientific paper that says “ChatGPT can’t do x,” it’s usually because they didn’t use the latest model and didn’t make use of prompt engineering.** For example, the authors of the paper “[ChatGPT is fun, but it is not funny](https://arxiv.org/abs/2306.04563)” used only basic prompts like “Tell me a joke, please!” and were testing GPT-3, not GPT-4. When I tried this same task myself, applying some prompting principles, I found that [you can very much get the newer models of ChatGPT to tell a funny joke](https://www.saxifrage.xyz/post/chatgpt-joke). “[Language Models are Few-Shot Learners](https://arxiv.org/pdf/2005.14165.pdf)” showed that prompting techniques could drive around a 30% improvement in accuracy on some tasks, and if you add multiple examples of the task being done correctly, you can get an overall 50% to 60% accuracy boost.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b51d1aab-fe4e-474e-b86d-f7770b798575_1198x630.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/b51d1aab-fe4e-474e-b86d-f7770b798575_1198x630.png)
 
 Thus, to realistically measure how close AI models are to replacing the work of a human—in our case, a product manager—we need to collect real-world examples of difficult PM tasks that AI tools seem to struggle with, use the best current model, and apply *prompt engineering* principles to give the models the best chance possible. (This is [the same approach Google recently used](https://storage.googleapis.com/deepmind-media/gemini/gemini_v1_5_report.pdf) to test Gemini 1.5’s capabilities.)
 
@@ -35,7 +35,7 @@ I work as a professional prompt engineer and recently published a book with O’
 
 To establish a baseline of what tasks are hard for AI, [Lenny put out a call for tasks](https://x.com/lennysan/status/1785055728903897209) that PMs have tried and failed at getting ChatGPT to do:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9b981867-2dc2-459d-aa73-162a06cb58e4_876x720.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/9b981867-2dc2-459d-aa73-162a06cb58e4_876x720.png)
 
 Our plan was to take three of these tasks and see if I could prompt the AI to do a better job than a human. Whether one answer to a task is “better” than another is subjective, even among humans. With AI in the mix, some people dislike its overly formal tone, verbosity, or lack of personality, while others appreciate AI’s comprehensiveness, objectivity, and well-structured formatting. For the purposes of this experiment, we're interested in both how people rate the answers and their comments about why.
 
@@ -47,7 +47,7 @@ Our plan was to take three of these tasks and see if I could prompt the AI to do
 
 This was only a small test, and AI is still a long way from working independently as a product manager. But it’s important to remember that right now is the worst AI will ever be at any task—these models may continue to get twice as good every six months.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0996b5d4-1ba8-43a6-93a0-7570912983a9_1600x900.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/0996b5d4-1ba8-43a6-93a0-7570912983a9_1600x900.png)
 
 ### Our method for testing AI performance
 
@@ -61,11 +61,11 @@ My method was to look at what a typical human response to each task might be and
 
 Prompts were run in the OpenAI Playground (which is available to anyone with a developer account). This let us set our own [system prompt](https://docs.anthropic.com/en/docs/system-prompts) (the instructions for how the model should behave) rather than using the [ChatGPT system prompt](https://www.reddit.com/r/OpenAI/comments/1akye4v/chatgpt_system_prompt_is_1700_tokens_if_you_were/), which has a lot of extra words that might throw off our test.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/38a67f2a-e478-4991-9dc8-3430524914c6_1600x841.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/38a67f2a-e478-4991-9dc8-3430524914c6_1600x841.png)
 
 The actual evaluation poll was run by Lenny tweeting screenshots of two solutions, without saying which one was AI. People were encouraged to vote on which they thought was the better answer, and also tell us which one they thought was made by AI:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3fe35ba3-5cc6-4cd8-9a0e-d3912a762a0c_1208x1296.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/3fe35ba3-5cc6-4cd8-9a0e-d3912a762a0c_1208x1296.png)
 
 We ran this as a blind test because that’s the only fair way to evaluate performance. Think of it like the [Coke vs. Pepsi challenge](https://en.wikipedia.org/wiki/Pepsi_Challenge): when Pepsi is in unmarked containers, people prefer the taste, but when people see the Coca-Cola brand on the can, they prefer that instead. Given that people have so many opinions on AI, both positive and negative, revealing which response was AI could have skewed the test. (Perhaps it’s self-preservation, but when I compare AI output with my own work, I think it’s bad, yet when I run blind tests, people often prefer the AI.)
 
@@ -85,7 +85,7 @@ Now let’s get to the test results. We’ll first present the task and the two 
 
 One of the most common complaints about AI is that it can’t think creatively, and therefore makes for a poor sparring partner when developing a strategy. This is so pervasive that I’ve even seen people claim they use ChatGPT to decide what *not* to do, to avoid any strategy or action that was too obvious.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e6fbb40e-77ad-4ce3-89c0-aa6e72ffe80b_1196x538.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/e6fbb40e-77ad-4ce3-89c0-aa6e72ffe80b_1196x538.png)
 
 This is a clever use of AI, but I feel that it sells the technology’s capabilities short. LLMs are trained on all the text available on the internet (and beyond), so the default answer you get is going to be approximately the average of the internet. But with better prompting, you can do much better than average, by steering it toward less obvious answers. Developing a strategy is the skill Lenny thinks will become [most dominated by AI](https://www.lennysnewsletter.com/p/how-ai-will-impact-product-management#%C2%A7developing-a-product-strategy-and-vision-significantly-impacted), so let’s see where it’s at today.
 
@@ -95,29 +95,29 @@ This is a clever use of AI, but I feel that it sells the technology’s capabili
 
 #### [Solution A](https://docs.google.com/document/d/1-KCePp5C1TWAS6zj1RyVYw3r7-qJtMjAGBKSvoxZqU0/edit?usp=sharing):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bc3e1f6c-9ede-45b2-a6c5-5090ff845687_1124x1222.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/bc3e1f6c-9ede-45b2-a6c5-5090ff845687_1124x1222.png)
 
 #### [Solution B](https://docs.google.com/document/d/17jPWOESqaWHHMuSjJ2CMmt2Qs3O1mEcT5Gfspg-TVhY/edit?usp=sharing):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bc76128b-3922-49c8-b0cb-7bc8dceb4e3a_1172x1402.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/bc76128b-3922-49c8-b0cb-7bc8dceb4e3a_1172x1402.png)
 
 ### Which was the winner?
 
 The preferred solution was B, which was the AI version, with 55% of the votes (when you include tied votes)! This was a close contest, but a tie is still a win for AI, because it’s so much cheaper and quicker to have AI develop your strategy versus a human. Shockingly, solution B won despite 77% of people correctly guessing it was the AI answer. The human answer comes from [Harshit G’s answer](https://www.tryexponent.com/questions/2930/pick-a-product-that-you-have-been-using-over-the-past-6-months-you-are-the-new-pm-for-it-the-cpo-ask) to a job interview question on Exponent.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2975710d-1fb6-4b80-9139-883ac3c37200_2100x1526.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/2975710d-1fb6-4b80-9139-883ac3c37200_2100x1526.png)
 
 Given that product strategy is so, well … strategic, I’d suspected AI would be further behind on this task. The overriding criticism of the AI version, B, was that it felt like a list of features, rather than a true strategy. I expect this is fixable over time: reasoning ability is an active research area and will likely be the next major leap forward with GPT-5. Humans win on actually being strategic (versus tactical), for now.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/52558cdd-8a67-4139-878d-d651569ddfd4_1100x370.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/52558cdd-8a67-4139-878d-d651569ddfd4_1100x370.png)
 
 I put a lot of work into the prompts to make it harder to guess which was AI, because I assumed people would reject the AI work if they knew it wasn’t human. Not so, as the majority of people who voted for B knew it was AI but still chose it as the better answer. This was unprecedented for me, and it says a lot about the growing familiarity with and acceptance of AI tools.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e90fb2ad-c961-4c1a-a478-134a4dd5ac09_1178x268.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/e90fb2ad-c961-4c1a-a478-134a4dd5ac09_1178x268.png)
 
 Sometimes it’s small details that humanize our work, as in solution A, which mentions a famous cricket player. AI by default produces average answers based on the highest-probability answer, whereas humans can surprise and delight with unexpected connections between concepts. To make your work more noticeably human and less replaceable by AI, incorporating your niche interests and passions into your work seems like it would be a good strategy.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0870f5d2-ae7a-4eb9-acf9-cc7f51fd03e2_1178x328.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/0870f5d2-ae7a-4eb9-acf9-cc7f51fd03e2_1178x328.png)
 
 One thing to note is that we changed up the prompt slightly between [X](https://x.com/lennysan/status/1798412435394904447) and what we posted on [LinkedIn](https://www.linkedin.com/posts/lennyrachitsky_help-me-with-one-more-ai-experiment-which-activity-7210797636138725376-h9px/). There were a couple of dead giveaways in the first version of solution B posted on X that I wanted to see if I could correct for by adjusting the prompt. For example, the human solution, A, had grammatical errors and a niche reference to a famous cricketer, so I added instructions to my prompt to “add obscure references” and “make some minor grammatical mistakes due to being busy.” As a result, the score did differ between the social networks, giving AI an advantage on LinkedIn: 59% versus 38%. If we had run v2 of solution B on both social platforms, AI would have had an even more dominant win.
 
@@ -127,7 +127,7 @@ One thing to note is that we changed up the prompt slightly between [X](https://
 
 Many of the comments we got on social media mentioned that ChatGPT had a lack of creativity in coming up with performance metrics, and, to be fair, this is a tricky topic that most humans also get wrong. I worked for over 200 startups as a growth-marketing-agency owner, and I would say that less than 10% were confident they were measuring the right performance metrics. But when you do, you can unite an entire organization around a single goal, and magic happens—as was the case with [Duolingo and CURR](https://www.lennysnewsletter.com/p/how-duolingo-reignited-user-growth) (current users retention rate), a key metric they focused on.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d0171ec0-d4be-41d7-a5af-5098dcb9a78f_1410x556.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/d0171ec0-d4be-41d7-a5af-5098dcb9a78f_1410x556.png)
 
 While ChatGPT does perhaps tend to go with the obvious metrics (I haven’t seen it come up with anything as creative as CURR), I was confident we could get it thinking a little deeper about how different metrics stack together. The key was breaking things down by department before bringing everything together in a North Star goal, which is an approach I saw often in human-written responses to this type of task.
 
@@ -137,31 +137,31 @@ While ChatGPT does perhaps tend to go with the obvious metrics (I haven’t seen
 
 #### [Solution A](https://docs.google.com/document/d/1n8fC1RJE--r7Rn7oVAXByPw84JCqdrreB5UtGlIppZw/edit?usp=sharing):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b828e11a-683b-409b-b879-3479e781cd6f_1476x1012.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/b828e11a-683b-409b-b879-3479e781cd6f_1476x1012.png)
 
 #### [Solution B](https://docs.google.com/document/d/1JBUwbRMiisomvIljTVBjpbBkR5TZPH7BD3BnZeHmSno/edit?usp=sharing):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/341011ce-32d7-4bf5-aa0f-6b9a2663326a_1476x888.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/341011ce-32d7-4bf5-aa0f-6b9a2663326a_1476x888.png)
 
 ### Which was the winner?
 
 The preferred solution was A, with **68%** of the votes. This was the **AI** **version**, which 70% of people guessed correctly. If you credit any tied votes to AI, it scored 86%! The human answer comes from [Anonymous Muskox’s answer](https://www.tryexponent.com/questions/3852/what-metrics-will-you-measure-for-doordash) to a job interview question on Exponent.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c636b65e-9c0c-47e6-8c43-b4ac666f2a8f_2100x1526.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/c636b65e-9c0c-47e6-8c43-b4ac666f2a8f_2100x1526.png)
 
 This was a big win for the AI, with a majority of people admitting it was the better answer despite suspecting it was done by the AI. Again the primary way of identifying AI was that it gave a more comprehensive answer. I actually took steps to decrease the verbosity considerably with this prompt, but it was still enough to get noticed. However, for short tasks like this I have found that being more verbose than a human can sometimes lead to a better answer overall.
 
 Many people were fairly certain that A was AI, and they cited how comprehensive or long-winded the answer was as the obvious tell. If you’re trying to hide whether your answer was AI-generated, finding ways to get it to [quit yapping](https://www.reddit.com/r/ChatGPTPromptGenius/comments/1ahu86n/stopping_chat_gpt_from_yapping/) seems to be the key.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2438ba1b-d845-4770-831e-74645bf6a42e_1178x160.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/2438ba1b-d845-4770-831e-74645bf6a42e_1178x160.png)
 
 Sometimes people were wrong about whether an answer was AI but were right in their criticisms. I think if we can get AI to be considered on the same level as a human, that in itself is a win, because AI costs pennies and takes seconds to answer, so can be scaled significantly, leaving human product managers to do higher-value work, or do the research necessary to get us past intern level.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6110a902-288f-4827-b78f-f156844ceb97_1178x286.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/6110a902-288f-4827-b78f-f156844ceb97_1178x286.png)
 
 We saw many ties across the tests we ran, sometimes because respondents thought both were equally good and other times because they were equally bad. Whether equally good or bad, equal is a win for AI! Especially when you consider it will continue to get better from here, with every possibility that in 6 to 12 months AI could be edging out the average human across multiple PM tasks. We do have to remember that this is a very hard test for AI, given that Lenny’s audience is full of experienced product managers who likely have their own opinions on how to do the task.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/537bfdc9-53fc-49bb-80a8-758426f05918_1192x1042.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/537bfdc9-53fc-49bb-80a8-758426f05918_1192x1042.png)
 
 ## Task #3: Estimate ROI
 
@@ -169,7 +169,7 @@ We saw many ties across the tests we ran, sometimes because respondents thought 
 
 Another task many PMs were frustrated with getting AI to do well was prioritizing product features. The difficulty with this type of task is that ChatGPT doesn’t have all of the context that you have about your organization and the various tradeoffs that need to be made. AI chatbots that “talk to your data” still don’t solve the problem that most of the important things in your organization are tacit, not explicit, knowledge, and not written down anywhere.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/42ae58c6-35e9-4834-8421-1153547f1e1e_850x610.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/42ae58c6-35e9-4834-8421-1153547f1e1e_850x610.png)
 
 In the future, when AI tools have been a fly-on-the-wall participant in every conversation across your business, can access all of your documents, and can fit all of that in its context window (the amount of information it can take into the prompt), they will likely become superhuman at estimating ROI in particular. However, even without these advantages, I’d suspected that AI could be better with just a little bit of advanced prompting.
 
@@ -179,31 +179,31 @@ In the future, when AI tools have been a fly-on-the-wall participant in every co
 
 #### [Solution A](https://docs.google.com/document/d/1Fj6Ja0bbWtaZsXSHiObSrTjEGf5bH-iZF5-OHVUd5tI/edit?usp=sharing):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4d07fd90-89c1-4d4b-81e0-9d13ac6909ff_1159x1600.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/4d07fd90-89c1-4d4b-81e0-9d13ac6909ff_1159x1600.png)
 
 #### [Solution B](https://docs.google.com/document/d/1i4johrJ9FqW39aGbfjfCPYIgxUQ0y3WcTjz_qXchEFo/edit?usp=sharing):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5b63ae71-ddf9-4bf4-a9e1-9789142db371_1057x1600.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/5b63ae71-ddf9-4bf4-a9e1-9789142db371_1057x1600.png)
 
 ### Which was the winner?
 
 The preferred solution was A, with **58%** of the votes, which was the **human version**. This was a very close race, with many people saying they only picked A for marginal reasons. And only 65% of people guessed correctly which was AI. The human answer comes from [Avi G’s answer](https://www.tryexponent.com/questions/3811/if-you-were-a-pm-at-meta-and-you-are-about-the-release-jobs-feature-and-this-is-a-new-feature-launch) to a job interview question on Exponent. I actually modified it by adding the numbers, as the original human answer didn’t supply any estimates and I wanted it to be a fair fight. I suspect the AI would have won if it was the only one with numbers.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2ba73a49-3e44-49a1-bb92-9b2313e30835_2100x1526.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/2ba73a49-3e44-49a1-bb92-9b2313e30835_2100x1526.png)
 
 We got far fewer people voting on this one; I guess I scared people away with the math! So we posted it on LinkedIn as well to get more votes. This time we kept both versions the same as what we tested on X. One of the common misconceptions is that LLMs are bad at math (an early weakness of LLMs that is now largely solved with [chain-of-thought](https://arxiv.org/pdf/2201.11903) prompting), so I think I would have fooled more people with this. If you give LLMs plenty of thinking time so they can work things out step-by-step, they are actually fairly good at providing reasonable estimates. Nevertheless, we got a very tight race for the AI and saw a lot of the same patterns we saw in other tests.
 
 When I’m evaluating AI performance for my clients, it frequently becomes clear that we aren’t putting enough effort into measuring human performance. There were disagreements on whether the human answer was good or not, as it did not focus on monetization metrics. Given that this theoretical task was for Meta, which is famously willing to forgo profits for decades before switching on monetization for a feature/platform, I think it’s fair to say that the human-given answer “$ made” wouldn’t be the main metric for launching a new feature. Plenty of PMs disagree, however, and that’s particularly valid now that the era of zero-percent interest rates is over and VC funding is less frothy. How you measure impact is a function of how you measure strategy, which is why these tasks are always going to be somewhat subjective.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/47674042-5d36-485e-b466-cf113187479e_1192x536.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/47674042-5d36-485e-b466-cf113187479e_1192x536.png)
 
 In their comments on X and LinkedIn, many people guessed which option other people would vote for, separate from their own rating. This adds another interesting dimension to evaluations where the responses are public: there’s a risk of groupthink once the vote sways in one direction, and bias if our mental models of what other people think about AI are out of date. I’m finding that attitudes to AI are changing rapidly over time, and clients that were previously skeptical of AI are suddenly all-in months later. It’s best to run private blind tests periodically to see what people really think about AI results.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/3320e619-d22b-43f6-b528-c12c8199dd7f_1192x978.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/3320e619-d22b-43f6-b528-c12c8199dd7f_1192x978.png)
 
 Another type of answer I saw a lot was “neither was good.” This may be a function of conducting the test publicly in Lenny’s social media feed, where many ambitious PMs are hoping to prove themselves and stir up a discussion. The next time I do this test, I would give people a way to vote privately, and I suspect that would lead to more interesting results—and perhaps even more favorability toward AI results.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b5346689-0299-4678-ab16-fc129cd1d705_1192x316.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/b5346689-0299-4678-ab16-fc129cd1d705_1192x316.png)
 
 ## What comes next?
 
@@ -240,7 +240,7 @@ One big problem is [data contamination](https://ehudreiter.com/2024/03/12/data-c
 
 The voting mechanism we used wasn’t ideal. Posting on X and LinkedIn and then tallying the votes manually was too open to interpretation, and took too long to be able to run tests more frequently. We would need to change the methodology to support an expanded list of tasks. For inspiration, we’re thinking about how [LMSYS](https://chat.lmsys.org/) handles their chatbot arena, but we’re open to suggestions. The major difference is that we’d also need to collect real human answers to questions like Exponent does and compare them against the LLM responses.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7f764777-4562-49ad-a7f5-70921537bcd8_1600x910.png)
+![Image from How close is AI to replacing product managers?](https://substack-post-media.s3.amazonaws.com/public/images/7f764777-4562-49ad-a7f5-70921537bcd8_1600x910.png)
 
 ## Bonus: How I created the prompts for these tasks
 
@@ -504,7 +504,7 @@ Some further details on the tests we ran:
 
 This isn’t intended as a scientific test, but the results should make you think about whether you have been judging AI unfairly, and perhaps it’s further along than you may realize!
 
-*Thanks, Mike! Mike Taylor co-authored the O’Reilly book* Prompt Engineering for Generative AI *and builds AI products at [Brightpool](http://brightpool.dev/). Previously, he built a 50-person marketing agency, working with clients like Booking.com, Time Out, and Monzo. Follow him on [LinkedIn](https://www.linkedin.com/in/mjt145/) and [X](https://x.com/hammer_mt).*
+*Thanks, Mike! Mike Taylor co-authored the O’Reilly book* Prompt Engineering for Generative AI *and builds AI products at [Brightpool](https://brightpool.dev/). Previously, he built a 50-person marketing agency, working with clients like Booking.com, Time Out, and Monzo. Follow him on [LinkedIn](https://www.linkedin.com/in/mjt145/) and [X](https://x.com/hammer_mt).*
 
 *Have a fulfilling and productive week 🙏*
 

@@ -4,7 +4,7 @@ subtitle: "With return guest DJ DiDonna"
 date: "2021-04-27"
 type: "newsletter"
 tags: ["leadership", "design", "growth", "startups", "newsletter", "career"]
-word_count: 3534
+word_count: 3576
 ---
 
 > ## Q: I read your post last week about sabbaticals, and as a manager, I’m definitely worried about giving people many months off. How do you structure a sabbatical program to make them work for both the person and the company?
@@ -25,7 +25,7 @@ I hope you find this as fascinating as I did.
 
 *by DJ DiDonna*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6aa9800b-2f88-4032-9365-34b48422d02a_1165x1082.png)
+![Image from Three myths about sabbatical programs](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6aa9800b-2f88-4032-9365-34b48422d02a_1165x1082.png)
 
 Even before the pandemic turned workup to eleven, you’ve likely been hearing more and more about sabbaticals. Nearly one in seven companies in the US now provide extended leave to their employees, and the practice has become prevalent in the employee benefits arms race for top talent.
 
@@ -51,7 +51,7 @@ Here’s what we found about the three most common objections that we business l
 
 **Our findings: Actually, if you do it right, they’ll stay longer**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9feebd3b-9b72-48ed-bbd7-50401abaf6ca_1600x1066.jpeg)
+![Image from Three myths about sabbatical programs](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9feebd3b-9b72-48ed-bbd7-50401abaf6ca_1600x1066.jpeg)
 
 First, let’s address the elephant in the room: inevitably, if you give your employees enough time and space, *some* will use that time to do some thinking which will result in leaving your company.
 
@@ -88,7 +88,7 @@ After decades as a leading Venture Capital firm, [Summit Partners established a 
 
 *Case study: the African Leadership Academy, Johannesburg, South Africa*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0a7daa96-fe33-4e4d-b0f7-d9b51b961f54_1245x829.png)
+![Image from Three myths about sabbatical programs](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0a7daa96-fe33-4e4d-b0f7-d9b51b961f54_1245x829.png)
 
 In the year leading up to its tenth-year anniversary celebration—arguably its most important fundraising event since its inception—Chris Bradford, the African Leadership Academy’s founder and CEO gave himself a sabbatical. Though his team had assured him they’d be able to handle the school in his absence, it wasn’t until he’d returned that it became clear how important it was that he’d left.
 
@@ -113,7 +113,7 @@ As a founder, I took away two lessons from Chris’s sabbatical experience. The 
 
 *Case Study: Choice Lunch, Bay Area, California*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ba747c2d-403c-4f05-b7a0-7992b0afdaeb_1600x1202.jpeg)
+![Image from Three myths about sabbatical programs](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ba747c2d-403c-4f05-b7a0-7992b0afdaeb_1600x1202.jpeg)
 
 Sixteen years into his journey as CEO of Choice Lunch, Justin’s wife Allison approached him with a wild idea: what if we took off work for the summer with the kids and tried to visit as many national parks as possible? His company, which prepared and delivered organic lunches to school districts across California, had grown consistently over time. Though he didn’t feel like he needed to take time off, he trusted his management team to take the reins during the much-slower summer months. And more importantly, Justin wanted to fulfill his college sweetheart’s dreams of visiting all the national parks.
 
@@ -127,7 +127,7 @@ Justin’s experience highlights a key finding of our research, a way of working
 
 A particularly devious aspect of functional workaholism? You don’t realize it until you’ve stepped away for enough time. In our research, it took participants up to 6 or 8 weeks to fully disconnect from work life and to fully feel themselves again. Once people like Justin realize the way they work, they typically make big changes, both for themselves and at their company. Not only have his cofounders hatched sabbatical plans, but Justin and Allison have also made the RV trip an annual tradition ([read about their travels here](https://www.gagnonsgone.com/).)
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/57c25565-5b41-4cbf-aaaa-ef6fc3b34805_1600x1200.jpeg)
+![Image from Three myths about sabbatical programs](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/57c25565-5b41-4cbf-aaaa-ef6fc3b34805_1600x1200.jpeg)
 
 But the worst thing about functional workaholism is that it’s contagious, especially top-down from a leader. Researchers have termed this dynamic the “[work devotion norm](https://www.theatlantic.com/business/archive/2015/02/the-hidden-cost-of-a-flexible-job/385170/),” which demands that employees make work the sole focus of their lives—or else. Unfortunately, there’s been reason for employees to be fearful: [studies on leaves of absence](https://psycnet.apa.org/record/1999-10222-010) among managers in financial services firms show that those who took a family leave experienced fewer promotions and smaller salary increases post-leave compared to managers who did not take one.
 
@@ -147,7 +147,7 @@ A few of the most common words people in our study used to describe their sabbat
 
 Note: DJ takes on a limited number of clients for sabbatical program advisory. He can be reached at [dj@thesabbaticalproject.org](mailto:dj@thesabbaticalproject.org).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/08488344-0949-41c8-b8a8-0c16a9754f9f_1200x1600.jpeg)
+![Image from Three myths about sabbatical programs](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/08488344-0949-41c8-b8a8-0c16a9754f9f_1200x1600.jpeg)
 
 *\* Sidenote: as an MBA myself, I consider the two-year degree to be the world’s most socially acceptable sabbatical. When else do you get prestige and a pay raise to travel, try on different jobs, meet people from all over the world, and (your mileage may vary) learn?*
 
@@ -206,7 +206,7 @@ To add you open roles, [visit Lenny’s Job Board](https://lennysnewsletter.com/
 1. **Watch**: Gustavo Dudamel conducting the Simon Bolivar Youth Symphony Orchestra at this New Year’s Eve Concert in Caracas, Venezuela
 
 2. **Listen**: [Stop. Breathe. We Can’t Keep Working Like This.](https://www.nytimes.com/2021/03/05/opinion/ezra-klein-podcast-cal-newport.html), by Ezra Klein and Cal Newport
-3. **Read**: [How people get rich now](http://paulgraham.com/richnow.html), by Paul Graham
+3. **Read**: [How people get rich now](https://paulgraham.com/richnow.html), by Paul Graham
 
 #### **How would you rate this week's newsletter? 🤔**
 

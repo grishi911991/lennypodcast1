@@ -4,7 +4,7 @@ subtitle: "Inspiration for who to raise from when you’re raising your early ro
 date: "2024-12-24"
 type: "newsletter"
 tags: ["startups", "design", "b2b", "ai", "leadership", "b2c"]
-word_count: 2582
+word_count: 2609
 ---
 
 My popular post on fundraising, [Raising a seed round 101](https://www.lennysnewsletter.com/p/raising-a-seed-round-101) by [Terrence Rohan](https://x.com/tmrohan) and [Jack Altman](https://x.com/jaltma), shared advice about every aspect of early-stage fundraising, except one: *who* to try to raise money from. The [top funds are a known quantity](https://www.forbes.com/lists/midas/), but the top angel investors are not. And that’s who generally makes up the majority of early-stage funding and cap tables. Especially if you’re trying to bootstrap and take just a few small checks.
@@ -25,7 +25,7 @@ When you go through the list below, you’ll probably be wondering, “But how d
 
 ## **The most active angel investors of the past five years**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/71273b2b-30bf-454d-a361-c1d1d3192d16_2912x4810.png)
+![Image from Top angel investors in the U.S](https://substack-post-media.s3.amazonaws.com/public/images/71273b2b-30bf-454d-a361-c1d1d3192d16_2912x4810.png)
 
 #### 1. [Edward Lando](https://www.linkedin.com/in/edwardlando/) and [Nadav Ben-Chanoch](https://www.linkedin.com/in/nadavbc/) / [Pareto Holdings](https://pareto20.com/) 🥇
 
@@ -41,7 +41,7 @@ Elad, like Gokul, is both a legendary operator and investor. His list of investm
 
 #### 4. [Scott Belsky](https://www.scottbelsky.com/) 🏅
 
-Scott is a product person’s product person. He’s the co-founder of Behance, spent five years as Chief Product Officer of Adobe Creative Cloud, and is currently Adobe’s Chief Strategy Officer and Executive Vice President of Design and Emerging Products. He is/was an early advisor and investor to Pinterest, Uber, Flexport, Carta, Airtable, Ramp, Eight Sleep, WorkOS, The Browser Company, and Sweetgreen. He’s also the author of *[The Messy Middle](https://www.amazon.com/Messy-Middle-Finding-Through-Hardest/dp/0735218072/ref=tmm_hrd_swatch_0?_encoding=UTF8&qid=&sr=),* *[Making Ideas Happen](http://www.amazon.com/Making-Ideas-Happen-Overcoming-Obstacles/dp/1591844118)*, and his newsletter [Implications](https://implications.com/). He seems to gravitate most to consumer products, which is rare these days. [Learn more and reach out to him here](https://www.scottbelsky.com/). [Here’s my podcast episode with Scott](https://www.youtube.com/watch?v=HCKosdV1J-8), and [his talk at the Lenny and Friends Summit](https://www.youtube.com/watch?v=XYMvtmPGcmU).
+Scott is a product person’s product person. He’s the co-founder of Behance, spent five years as Chief Product Officer of Adobe Creative Cloud, and is currently Adobe’s Chief Strategy Officer and Executive Vice President of Design and Emerging Products. He is/was an early advisor and investor to Pinterest, Uber, Flexport, Carta, Airtable, Ramp, Eight Sleep, WorkOS, The Browser Company, and Sweetgreen. He’s also the author of *[The Messy Middle](https://www.amazon.com/Messy-Middle-Finding-Through-Hardest/dp/0735218072/ref=tmm_hrd_swatch_0?_encoding=UTF8&qid=&sr=),* *[Making Ideas Happen](https://www.amazon.com/Making-Ideas-Happen-Overcoming-Obstacles/dp/1591844118)*, and his newsletter [Implications](https://implications.com/). He seems to gravitate most to consumer products, which is rare these days. [Learn more and reach out to him here](https://www.scottbelsky.com/). [Here’s my podcast episode with Scott](https://www.youtube.com/watch?v=HCKosdV1J-8), and [his talk at the Lenny and Friends Summit](https://www.youtube.com/watch?v=XYMvtmPGcmU).
 
 #### 5. [Jon Oringer](https://www.linkedin.com/in/shutterstock/)
 
@@ -71,7 +71,7 @@ Here’s a fun visual of the above data over time:
 
 ## **The most active angel investors in 2024**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/77bd2c75-a3de-490e-b1b4-bc32ea4b85f7_2912x4330.png)
+![Image from Top angel investors in the U.S](https://substack-post-media.s3.amazonaws.com/public/images/77bd2c75-a3de-490e-b1b4-bc32ea4b85f7_2912x4330.png)
 
 Congrats, [Sahin Boydas](https://www.linkedin.com/in/sahinboydas/), on being the most active angel investor in all of 2024 (based on the data we have)🥇 He and Elad Gil are killing it for non-web3 investors 🏆
 
@@ -107,7 +107,7 @@ Guillermo is CEO and co-founder of Vercel, one of the hottest AI startups today 
 
 ### **Angel investors with the most exits in the past six years**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6328ac0e-cd11-4a7c-b10c-97919477e0f0_2912x4330.png)
+![Image from Top angel investors in the U.S](https://substack-post-media.s3.amazonaws.com/public/images/6328ac0e-cd11-4a7c-b10c-97919477e0f0_2912x4330.png)
 
 [Edward Lando](https://www.linkedin.com/in/edwardlando/) racking them up! With Jon Oringer at #3. Good work, team Pareto!
 
@@ -133,7 +133,7 @@ Any other suggestions? Leave a comment!
 2. [Raising a seed round 101](https://www.lennysnewsletter.com/p/raising-a-seed-round-101)
 3. [How to Angel Invest, Part 1](https://nav.al/angel-1) by Naval
 4. [How to Angel Invest, Part 2](https://nav.al/angel-2) by Naval
-5. [How to be an angel investor](http://www.paulgraham.com/angelinvesting.html) by Paul Graham
+5. [How to be an angel investor](https://www.paulgraham.com/angelinvesting.html) by Paul Graham
 
 *Have a fulfilling and productive week 🙏*
 

@@ -4,7 +4,7 @@ subtitle: "VP of Product Sho Kuwamoto on the importance of feel, service, and st
 date: "2023-06-02"
 type: "newsletter"
 tags: ["design", "leadership", "newsletter", "b2b", "b2c", "startups"]
-word_count: 3298
+word_count: 3386
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a ✨ **bonus** **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
@@ -24,7 +24,7 @@ To help us all learn what Figma has done so right, I’m excited to bring you a 
 
 *For more from Sho, follow him on [LinkedIn](https://www.linkedin.com/in/shokuwamoto/), [Twitter](https://twitter.com/skuwamoto), [Mastodon](https://mastodon.social/@skuwamoto), and [Bluesky](https://bsky.app/profile/skuwamoto.bsky.social). And don’t forget to [sign up for Config](https://config.figma.com/), Figma’s annual design conference, happening live in San Francisco (and streamed online) June 21–22. Hear from speakers like Sho, Figma CPO Yuhki Yamashita ([past newsletter guest](https://www.lennysnewsletter.com/p/how-figma-builds-product)!), and Stripe’s Head of Design, Katie Dill, and CTO David Singleton (also a [past podcast guest](https://www.youtube.com/watch?v=F0_IKKY3HCk)!). Sign up [here](https://config.figma.com/).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0946ae49-ac18-4e9d-b9ad-58a75fc68eb8_8000x4000.png)
+![Image from What working at Figma taught me about customer obsession](https://substack-post-media.s3.amazonaws.com/public/images/0946ae49-ac18-4e9d-b9ad-58a75fc68eb8_8000x4000.png)
 
 About a month into my new job at Figma, an engineer shipped a bug that broke the site. We knew we needed to fix it, but we were still in stealth mode, and the eng team was in the middle of some complicated projects. I didn’t want to thrash the team to jump on this bug, but Dylan Field, our CEO, wanted us to drop everything and fix the bug immediately, which I didn’t understand. The conversation went something like this:
 
@@ -60,7 +60,7 @@ When we launched our first private beta, we were fielding so many support reques
 
 Even after we hired a dedicated support team, our designers and developers continued to respond directly to customers in our support channel. They liked being close to customers. Yes, it took time away from coding or designing (sometimes 20% of an engineer’s time or more), and, yes, sometimes our customer support manager cringed a little when we said the wrong thing, but support—especially in the early days—was a key part of how we did business, and we couldn’t imagine doing it any other way.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/593047e8-4985-4c6e-a3af-d093f498b485_1600x1066.png)
+![Image from What working at Figma taught me about customer obsession](https://substack-post-media.s3.amazonaws.com/public/images/593047e8-4985-4c6e-a3af-d093f498b485_1600x1066.png)
 
 Our rhythm was simple: (1) understand the customer’s problem, (2) unblock the customer by giving them immediate support, and (3) if needed, change the product so that other customers don’t run into the same problem. We used this approach for bug fixing, of course, but also to find gaps in our product, which we would address through bigger, bolder features.
 
@@ -72,7 +72,7 @@ This culture of customer care repeated whenever we found ourselves talking to cu
 
 I think this, more than anything, explains why our users seem to like Figma so much.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c72bfcd2-3e32-476f-bdaa-2cbc878564e5_3000x2051.jpeg)
+![Image from What working at Figma taught me about customer obsession](https://substack-post-media.s3.amazonaws.com/public/images/c72bfcd2-3e32-476f-bdaa-2cbc878564e5_3000x2051.jpeg)
 
 **Takeaways:**
 
@@ -92,7 +92,7 @@ One trick that I use is to think of Figma as if we were in the service industry.
 
 There are a lot of frameworks out there to help teams build better products, but in those frameworks, the user problem is often just a tool to help figure out how to *make the product better*. They take a product-oriented mindset. With a service-oriented mindset, it’s the opposite: the product is just a tool to help *solve the user problem*, which is the ultimate goal. Both are similar, but thinking about building *in* *terms of service*,for us, means that we’re prioritizing customer experience, and using that as our metric benchmarks for success.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/01e5b34c-7514-49c5-9f37-0f7e6b72d42d_1600x738.png)
+![Image from What working at Figma taught me about customer obsession](https://substack-post-media.s3.amazonaws.com/public/images/01e5b34c-7514-49c5-9f37-0f7e6b72d42d_1600x738.png)
 
 Figma is in the design tool business. In a more traditional framework (e.g. jobs to be done), you would identify a job, like “manage a design system” or “deliver a component update to my designers,” and use that as a lens for understanding how to make Figma the product better for users. In other words, the “job” is just a way of understanding the ultimate goal, which is building the product.
 
@@ -100,7 +100,7 @@ I think of it backward. **My job, as a Figma employee, is to help people do grea
 
 This mindset shift makes it easier to help me stay out of the trap of focusing on internal business needs over user needs.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/870c6474-6bda-48f3-9b1a-f7a73fae001a_1600x1005.png)
+![Image from What working at Figma taught me about customer obsession](https://substack-post-media.s3.amazonaws.com/public/images/870c6474-6bda-48f3-9b1a-f7a73fae001a_1600x1005.png)
 
 I find that keeping these different levels of user goals in mind makes it easier to evaluate product trade-offs. When you are simply trying to balance feature X vs. feature Y vs. feature Z, I find that traditional frameworks are somewhat artificial. You can write down a strategy, but the devil is in the details. You can try to create a set of metrics and goal yourself against them, but there will always be competing metrics that you need to balance between. For me, it feels easier to just go back to this mindset of serving customers well in order to figure out what to do. For a given user, is feature X or feature Y more valuable? What about for a room full of users? Or a stadium full of users? What decision best serves the most people?
 
@@ -120,7 +120,7 @@ Because of this, the “feeling” of the tool is something we tried to get righ
 
 Cutting multiplayer out of the initial release was really tough, but our thinking was that **if we had started with something that felt bad—even with all the right features—we would’ve started with a credibility problem**. We would’ve had to then spend the majority of our time convincing people that we *weren’t bad anymore*. Even though we didn’t have every feature from the start, this trust allowed our customers to believe that we would continue to improve and add features based on their feedback.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c84d66c3-49ab-4356-a503-1df2823ab4a2_1600x1065.png)
+![Image from What working at Figma taught me about customer obsession](https://substack-post-media.s3.amazonaws.com/public/images/c84d66c3-49ab-4356-a503-1df2823ab4a2_1600x1065.png)
 
 Every product will have different aspects that are important to get right for the feel of it. For Figma, we focused on the following:
 
@@ -150,7 +150,7 @@ I imagine myself running a high-end restaurant. Yes, I want the decor to be good
 
 Because why else do we make software? Don’t we all want to work on software that makes people happy?
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/227c6b7b-0cb3-4305-bbee-90262b2be705_4400x2928.jpeg)
+![Image from What working at Figma taught me about customer obsession](https://substack-post-media.s3.amazonaws.com/public/images/227c6b7b-0cb3-4305-bbee-90262b2be705_4400x2928.jpeg)
 
 *Thank you, Sho! For more from Sho, follow him on [LinkedIn](https://www.linkedin.com/in/shokuwamoto/), [Twitter](https://twitter.com/skuwamoto?lang=en), [Mastodon](https://mastodon.social/@skuwamoto), and [Bluesky](https://bsky.app/profile/skuwamoto.bsky.social), and don’t forget to [sign up for Config](https://config.figma.com/), Figma’s annual design conference, happening live in San Francisco (and streamed online) June 21–22.*
 
@@ -160,7 +160,7 @@ Because why else do we make software? Don’t we all want to work on software th
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a1ef5004-959a-42ec-b2e8-a3a5f7cf44be_1492x1194.png)
+![Image from What working at Figma taught me about customer obsession](https://substack-post-media.s3.amazonaws.com/public/images/a1ef5004-959a-42ec-b2e8-a3a5f7cf44be_1492x1194.png)
 
 If you’re looking for a new gig, join the collective to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

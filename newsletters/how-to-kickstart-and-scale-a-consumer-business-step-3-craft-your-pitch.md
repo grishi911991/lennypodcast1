@@ -4,10 +4,10 @@ subtitle: "Lessons from Pinterest, Netflix, Tinder, Dropbox, DoorDash, Robinhood
 date: "2022-07-19"
 type: "newsletter"
 tags: ["design", "go-to-market", "strategy", "b2c", "newsletter", "growth"]
-word_count: 2370
+word_count: 2520
 ---
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/733df44f-e335-4413-a00a-eef436c938a5_4096x2048.png)
+![Image from How to kickstart and scale a consumer business—Step 3: Craft your pitch](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/733df44f-e335-4413-a00a-eef436c938a5_4096x2048.png)
 
 Welcome to part three of our six-part series “Kickstarting and scaling your consumer business.” If you’re just joining us, here are links to previous posts, and a sense of what’s ahead:
 
@@ -22,7 +22,7 @@ Welcome to part three of our six-part series “Kickstarting and scaling your co
 
 Again, a disclaimer: following these steps will not guarantee success. But it will increase your odds.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4cabdf61-9abf-4dac-b647-71f5761c0ca2_4096x2048.png)
+![Image from How to kickstart and scale a consumer business—Step 3: Craft your pitch](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4cabdf61-9abf-4dac-b647-71f5761c0ca2_4096x2048.png)
 
 People are busy. They’re bombarded with ads and life responsibilities, and have absolutely no reason to pay attention to your product. As venture capitalist Marc Andreessen put it, “Their time is already allocated.”
 
@@ -57,7 +57,7 @@ The question you need to be asking yourself: **What is your remarkable hook?**
 
 Here are some examples of great hooks that helped launch massive consumer businesses:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c9c489a5-3e04-4983-940a-eee9e9b346f1_2374x5634.png)
+![Image from How to kickstart and scale a consumer business—Step 3: Craft your pitch](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c9c489a5-3e04-4983-940a-eee9e9b346f1_2374x5634.png)
 
 Nail your hook and you’ll notice an immediate shift in interest, growth, and engagement. Miss the mark and you’ll continue to struggle.
 
@@ -82,7 +82,7 @@ Now compare this alternative with your product. **What’s** ***unique*** **to y
 
 For Netflix, it was **no late fees**:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/de177d42-2d0b-4848-b0e8-cb0c8b766d7f_1348x1198.png)
+![Image from How to kickstart and scale a consumer business—Step 3: Craft your pitch](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/de177d42-2d0b-4848-b0e8-cb0c8b766d7f_1348x1198.png)
 
 For Robinhood, it’s **$0 commission**:
 
@@ -94,15 +94,15 @@ For Amazon, it was access to **millions of books at a low cost**:
 
 For WhatsApp, it was a fast, clean experience:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d384f240-92c8-4f85-a1bb-8c44c0a187b5_480x542.jpeg)
+![Image from How to kickstart and scale a consumer business—Step 3: Craft your pitch](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d384f240-92c8-4f85-a1bb-8c44c0a187b5_480x542.jpeg)
 
 [Arielle Jackson](https://www.linkedin.com/in/ariellerjackson) shares a bunch of great examples of finding a “foil” in [this excellent First Round Review piece](https://review.firstround.com/great-startups-deserve-great-brands-build-a-strong-foundation-by-avoiding-these-mistakes#mistake-3-not-carefully-considering-your-category#mistake-5-emphasizing-emotional-instead-of-functional-benefits-in-your-early-messaging#mistake-4-focusing-on-the-wrong-foil#mistake-5-emphasizing-emotional-instead-of-functional-benefits-in-your-early-messaging#mistake-4-focusing-on-the-wrong-foil):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4d68d698-2e6b-4fa7-b215-7c6dd472dfc5_1626x1066.png)
+![Image from How to kickstart and scale a consumer business—Step 3: Craft your pitch](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4d68d698-2e6b-4fa7-b215-7c6dd472dfc5_1626x1066.png)
 
 Here are a bunch more examples courtesy of [Julian Shapiro](https://www.demandcurve.com/playbooks/above-the-fold#2b792zvigbgm724x4udiri), comparing a bad alternative and good alternative, to isolate the differentiating element:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7caebf51-6475-491e-9bf3-ae990bff94d5_1702x1368.png)
+![Image from How to kickstart and scale a consumer business—Step 3: Craft your pitch](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7caebf51-6475-491e-9bf3-ae990bff94d5_1702x1368.png)
 
 **What’s your** ***differentiated*** **value?**
 
@@ -134,7 +134,7 @@ Uber got right down to the job you need done—getting a car on demand:
 
 Simply match the needs and wants of your users with how you pitch your product: I need X + we have Y = magic.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/50507913-f205-4e04-9e67-922e7accb07e_1684x1218.png)
+![Image from How to kickstart and scale a consumer business—Step 3: Craft your pitch](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/50507913-f205-4e04-9e67-922e7accb07e_1684x1218.png)
 
 [Here’s a guide](https://uxdesign.cc/8-things-to-use-in-jobs-to-be-done-framework-for-product-development-4ae7c6f3c30b) to help you think through the jobs to be done for your product.
 
@@ -150,7 +150,7 @@ Zillow got attention early on by launching its Zestimate tool, with the pitch �
 
 Duolingo [pitched](https://www.youtube.com/watch?v=-Ht4qiDRZE8) “Learn a new language [for free!] while simultaneously translating the web.” Bold!
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8fca1e46-9f72-4726-825f-108f62b470fe_1602x902.png)
+![Image from How to kickstart and scale a consumer business—Step 3: Craft your pitch](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8fca1e46-9f72-4726-825f-108f62b470fe_1602x902.png)
 
 [Everydae](https://www.everydae.com/) pitched acing the SAT with just 10 minutes of studying a day. How could a student not pay attention to that?
 
@@ -213,7 +213,7 @@ Subscribe to get the next issue in your inbox
 
 [Join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from How to kickstart and scale a consumer business—Step 3: Craft your pitch](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join the collective to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

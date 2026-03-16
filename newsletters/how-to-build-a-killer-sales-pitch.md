@@ -4,7 +4,7 @@ subtitle: "And why your real competition is “no decision”"
 date: "2023-10-17"
 type: "newsletter"
 tags: ["b2b", "design", "go-to-market", "startups", "strategy", "newsletter"]
-word_count: 3791
+word_count: 3818
 ---
 
 I suck at selling. I bet you do too. But if you’re building a startup, or leading a product team, you need to build this muscle. We saw in [last week’s post](https://www.lennysnewsletter.com/i/135973645/always-start-with-founder-led-sales) how important founder-led sales is in the early days of a startup, and as we’ll see in next week’s post, it only gets more critical as your product grows. Thus, I’m always on the lookout for actionable advice on how to get better at sales. When I heard that [April Dunford](https://www.aprildunford.com/about) ([frequent](https://www.lennysnewsletter.com/p/positioning) [collaborator](https://www.lennysnewsletter.com/p/april-dunford-on-product-positioning#details), and author of the amazing bestseller *[Obviously Awesome](https://www.amazon.com/Obviously-Awesome-Product-Positioning-Customers/dp/1999023005)*) was working on a new book about sales, I knew it would be outstanding (it is). So I convinced her to write a guest post sharing some of the best advice from the book. Per usual, she overdelivered. I suspect this post will transform how you pitch your product.
@@ -19,7 +19,7 @@ I suck at selling. I bet you do too. But if you’re building a startup, or lead
 
 *For more from April, do not miss her new book,* [Sales Pitch: How to Craft a Story to Stand Out and Win](https://www.amazon.com/Sales-Pitch-Craft-Story-Stand/dp/1999023021/)*—it just came out this week! April also has a [new podcast](https://www.positioning.show/), where she shares bite-size lessons on positioning, marketing, sales, and standing out from the competition, and you can follow her on [LinkedIn](https://www.linkedin.com/in/aprildunford/?originalSubdomain=ca) and [X](https://twitter.com/aprildunford).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9399c17e-9f29-41ea-92d9-98aaaaa3699b_8000x4000.png)
+![Image from How to build a killer sales pitch](https://substack-post-media.s3.amazonaws.com/public/images/9399c17e-9f29-41ea-92d9-98aaaaa3699b_8000x4000.png)
 
 In Matthew Dixon and Ted McKenna’s new book, *[The JOLT Effect](https://www.amazon.com/JOLT-Effect-Performers-Overcome-Indecision/dp/0593538102/)*, they analyzed over 2 million sales calls looking for patterns that could teach us what works and doesn’t work in successful sales processes. One of their key findings was that 40% to 60% of B2B purchase processes result in “no decision.” And in the majority of the cases, the company didn’t decide to stick with the status quo because they decided it was better than other options. They failed to buy because they couldn’t figure out how to confidently make a decision. In B2B software, it turns out buyers are more worried about messing up than they are about missing out. Let’s understand why, and what we can do about it to significantly improve your sales success.
 
@@ -65,7 +65,7 @@ The pitch structure is composed of two main parts: the setup and the follow-thro
 
 At a very high level, the structure looks like this:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b2d300bb-5699-4361-8d4d-869e024f4faa_960x540.png)
+![Image from How to build a killer sales pitch](https://substack-post-media.s3.amazonaws.com/public/images/b2d300bb-5699-4361-8d4d-869e024f4faa_960x540.png)
 
 The “market insight” stage gives customers a way to think about the entire market so they can understand the trade-offs associated with different approaches and confidently make better decisions. Differentiated value (the value we can deliver to a customer’s business that nobody else can) is the core of our positioning, so it makes sense that it should form the core of our sales pitch.
 
@@ -121,7 +121,7 @@ The setup phase should be a conversation with the prospect. At each step we are 
 
 Let’s break the setup down into the smaller components and then walk through another example:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/42066253-200e-44bc-b526-ffe43a1c4260_1012x533.png)
+![Image from How to build a killer sales pitch](https://substack-post-media.s3.amazonaws.com/public/images/42066253-200e-44bc-b526-ffe43a1c4260_1012x533.png)
 
 The setup comprises three components: insight, alternatives, and “the perfect world.”
 

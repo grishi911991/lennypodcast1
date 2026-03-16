@@ -4,7 +4,7 @@ subtitle: "Don’t kill the golden goose, maintain a sense of urgency to drive c
 date: "2024-04-02"
 type: "newsletter"
 tags: ["analytics", "growth", "go-to-market", "strategy", "design", "leadership"]
-word_count: 5226
+word_count: 5274
 ---
 
 *P.S. Check out my **[recruiting service](https://www.lennysjobs.com/)** (helping you hire Sr. PMs and VPs of Product), **[Lennybot](https://www.lennybot.com/)** (an AI chatbot trained on my newsletter posts, podcast interviews, and more), and my **[swag store](https://lennyswag.com/)****(great gifts for your favorite PM, or yourself!)*
@@ -13,17 +13,17 @@ word_count: 5226
 
 In the past five years, Sean’s team has grown Duolingo’s daily active users from 5 million to nearly 30 million today (over 6x!), and [the stock](https://www.google.com/finance/quote/DUOL:NASDAQ?sa=X&ved=2ahUKEwidxfKMz6GFAxW0ADQIHa85DvsQ3ecFegQILxAf&window=5Y) has nearly 3x’d in the past two years, largely thanks to methodical product iteration and experimentation. This re-acceleration is something you almost never see at a company that’s over a decade old, especially after a multi-year deceleration.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6a5d0692-48c4-4814-9231-a623d7053633_1171x726.png)
+![Image from The secret to Duolingo’s exponential growth](https://substack-post-media.s3.amazonaws.com/public/images/6a5d0692-48c4-4814-9231-a623d7053633_1171x726.png)
 
 In this post, Sean shares five of his biggest growth lessons over these five years at Duolingo. If you’re looking for ideas and strategies to drive your own product’s growth, this post is for you.
 
 *For more from Sean, follow him on [LinkedIn](https://www.linkedin.com/in/seancolombo/).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a9cf144d-e69c-4666-b020-1611445799a7_4000x2000.png)
+![Image from The secret to Duolingo’s exponential growth](https://substack-post-media.s3.amazonaws.com/public/images/a9cf144d-e69c-4666-b020-1611445799a7_4000x2000.png)
 
 When we were bringing all our Growth teams under one org, I made an internal doc called “Colombo’s Musings on Growth” with some opinions on what I felt was driving our massive re-accelerated growth over the past few years and how we could keep up the momentum. The doc seemed to resonate well with my fellow Duos, and so this post is an attempt to share several of these musings with a larger audience—a continuation of Jorge’s post, in a way. It covers both strategic and tactical things that we learned during the growth we’ve sustained for over five years.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/867cd52c-82af-4bd6-8cf9-31f414381cf6_1600x774.png)
+![Image from The secret to Duolingo’s exponential growth](https://substack-post-media.s3.amazonaws.com/public/images/867cd52c-82af-4bd6-8cf9-31f414381cf6_1600x774.png)
 
 ### 1. 📈 Maintain a sense of urgency to drive compound growth
 
@@ -99,7 +99,7 @@ Our CEO, [Luis von Ahn](https://en.wikipedia.org/wiki/Luis_von_Ahn), has said ma
 
 This strategic advantage plays out well in a number of ways. One especially important thing I’ve learned is that if we give users *useful* notifications (with an easy way to turn them off for those who don’t find them valuable), those tend to be well-received.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b99adec4-7d94-400a-be53-dd6e0dc3ec4e_1179x372.png)
+![Image from The secret to Duolingo’s exponential growth](https://substack-post-media.s3.amazonaws.com/public/images/b99adec4-7d94-400a-be53-dd6e0dc3ec4e_1179x372.png)
 
 Please note that this doesn’t mean we should spam users. (See the section below on notifications and the golden goose.)
 
@@ -121,7 +121,7 @@ There are literally millions of mobile apps, and the biggest of them have billio
 
 This means that if you would like to use a concept that’s already widespread in the industry, your first approach should be to start with a system that closely resembles an existing successful one, but adapted to your app. A great example for Duolingo was our [leaderboards](https://www.lennysnewsletter.com/i/104096876/leaderboards-vector). Many apps, especially casual mobile games, have excellent leaderboards. They’ve spent tons of time refining them, so we rightly assumed we could find a version of these that was effective for us, too. Our current leaderboard system was our fourth iteration, but it blew away our prior attempts.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e71358a6-f2ce-4fc2-997e-10d901dbfe72_1600x858.png)
+![Image from The secret to Duolingo’s exponential growth](https://substack-post-media.s3.amazonaws.com/public/images/e71358a6-f2ce-4fc2-997e-10d901dbfe72_1600x858.png)
 
 We based it heavily on successful leaderboards in other games such as Gardenscapes, Golf Clash, Toon Blast, and more. The winning leaderboard for us (our fourth iteration) was an opt-out experience that put people in a new group of 30 each week, where a number of people get promoted or demoted to higher or lower leagues each week. The leagues automatically tuned people to be with others of a similar difficulty. Along with rewards for the top three places, this created several different interesting boundaries in the group of 30, where many users are always close to either gaining or losing something based on their position.
 
@@ -176,7 +176,7 @@ For example, some features may be encountered by every user of the app (e.g. the
 
 Here are two more examples—improving the Streak Session End screen vs. the Streak Drawer:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d70d0a2e-dc62-4d8c-8277-4a3ab11f9ba4_1530x1048.png)
+![Image from The secret to Duolingo’s exponential growth](https://substack-post-media.s3.amazonaws.com/public/images/d70d0a2e-dc62-4d8c-8277-4a3ab11f9ba4_1530x1048.png)
 
 At Duolingo, if we changed the icon that gets sent with all our notifications and increased DAUs by 0.1% on that experiment, that’s likely to be more impactful than increasing the DAUs by 30% only for users of Korean [stories](https://support.duolingo.com/hc/en-us/articles/360035934072-What-are-Duolingo-Stories) (0.007% of DAUs use stories in Korean on a given day). About 50 times as impactful, if I did the math right—and that’s assuming you ported the Korean stories experiment to all three clients (web, Android, and iOS).
 

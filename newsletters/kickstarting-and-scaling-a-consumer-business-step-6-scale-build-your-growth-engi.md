@@ -4,10 +4,10 @@ subtitle: "How products grow, how your product will grow, and the GTM motions of
 date: "2022-08-16"
 type: "newsletter"
 tags: ["growth", "startups", "b2c", "design", "strategy", "go-to-market"]
-word_count: 5348
+word_count: 5558
 ---
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/79703730-2e8c-4cc7-8e68-75ac38d2d1e0_4096x2048.png)
+![Image from Kickstarting and scaling a consumer business—Step 6: SCALE: Build your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/79703730-2e8c-4cc7-8e68-75ac38d2d1e0_4096x2048.png)
 
 Welcome to part six (!!!) of our six-part series on kickstarting and scaling a consumer business. Here’s a recap of our journey so far:
 
@@ -30,8 +30,8 @@ Let’s get those growth engines roaring.
 
 *A big thank-you to [Adam Fishman](https://www.linkedin.com/in/adamjfishman/) (Lyft, Patreon), [Casey Winters](https://www.linkedin.com/in/caseywinters/) (Grubhub), [Cem Kansu](https://www.linkedin.com/in/cemkansu/) (Duolingo), [Gagan Biyani](https://www.linkedin.com/in/gaganbiyani/) (Udemy), [Jonathan Badeen](https://www.linkedin.com/in/badeen/) (Tinder), [Kevin Tan](https://www.linkedin.com/in/kevinhuangtan/) (Snackpass), [Max Mullen](https://www.linkedin.com/in/maxmullen/) (Instacart), [Mike Evans](https://mikeevans.com/) (Fixer), [Nickey Skarstad](https://www.linkedin.com/in/nickeyskarstad/) (Etsy), [Scott Belsky](https://www.linkedin.com/in/scottbelsky/) (Behance), [Sriram Krishnan](https://www.linkedin.com/in/sriramkrishnan/) (Calm), and [Tamara Mendelsohn](https://www.linkedin.com/in/tamaramendelsohn/) (Eventbrite) for contributing to this post, and [Natalie](https://www.natalieharney.com/) for illustrations 🙏*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/00309642-b56d-4e24-9ba9-8e2539fea5ce_4096x2048.png)
-> #### “A startup is a company designed to grow fast. Being newly founded does not in itself make a company a startup. Nor is it necessary for a startup to work on technology, or take venture funding, or have some sort of ‘exit.’ The only essential thing is growth. Everything else we associate with startups follows from growth.” —[Paul Graham](http://www.paulgraham.com/growth.html)
+![Image from Kickstarting and scaling a consumer business—Step 6: SCALE: Build your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/00309642-b56d-4e24-9ba9-8e2539fea5ce_4096x2048.png)
+> #### “A startup is a company designed to grow fast. Being newly founded does not in itself make a company a startup. Nor is it necessary for a startup to work on technology, or take venture funding, or have some sort of ‘exit.’ The only essential thing is growth. Everything else we associate with startups follows from growth.” —[Paul Graham](https://www.paulgraham.com/growth.html)
 
 Growth used to be a mysterious dark art. Fortunately, as you’ve seen in this series, and as you’ll see below, it’s becoming much less so. There are shockingly few paths to lasting sustainable growth, and there’s a growing fountain of knowledge to help you understand each path. In this post, as we transition from doing things that don’t scale to scaling the things that you’re doing, we’ll explore how products grow, how *your* product is likely to grow, and how today’s biggest consumer businesses kickstarted and scaled growth. Let’s get into it.
 
@@ -39,15 +39,15 @@ Growth used to be a mysterious dark art. Fortunately, as you’ve seen in this s
 
 When you’re just starting out, as we saw in [step four of our series](https://www.lennysnewsletter.com/p/consumer-business-find-first-users), there are only seven reliable ways to kickstart your growth (i.e. get your first 1,000 users):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/79d04797-0bbb-4d77-a87c-ff90c58f4620_2048x2048.png)
+![Image from Kickstarting and scaling a consumer business—Step 6: SCALE: Build your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/79d04797-0bbb-4d77-a87c-ff90c58f4620_2048x2048.png)
 
 To scale your growth, your options are even more limited. There are only four sources of self-sustaining long-term growth, aka growth engines:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/663efefc-4bf6-4876-b5d1-594c5f145af9_2048x1456.png)
+![Image from Kickstarting and scaling a consumer business—Step 6: SCALE: Build your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/663efefc-4bf6-4876-b5d1-594c5f145af9_2048x1456.png)
 
 For consumer startups, it’s actually even simpler. There are only three feasible growth engines (since relying on sales is rarely economical):
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0840e0f2-580f-48df-b60f-b99126985533_2048x1456.png)
+![Image from Kickstarting and scaling a consumer business—Step 6: SCALE: Build your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0840e0f2-580f-48df-b60f-b99126985533_2048x1456.png)
 
 Why so few ways to grow? Think about it. How many ways do you find out about most new products? Either you see an advertisement (i.e. paid growth), you find it while searching online (i.e. SEO), someone reaches out and pitches you on it (i.e. sales), or a friend tells you about it and/or you see it shared on social media (i.e. virality).
 
@@ -69,7 +69,7 @@ Your job as a founder looking to grow your product is to (1) creatively execute 
 
 To bring it all together, here’s an overview of how today’s biggest consumer businesses kickstart their growth, and their primary growth engine.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d1c316e1-1d3a-4197-bdc6-1ad12966393c_4792x6620.png)
+![Image from Kickstarting and scaling a consumer business—Step 6: SCALE: Build your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d1c316e1-1d3a-4197-bdc6-1ad12966393c_4792x6620.png)
 
 A few stories I’ve gathered from founders and early employees describing their primary growth engines:
 
@@ -304,7 +304,7 @@ For the sake of brevity, I’ll point you to a few in-depth guides to help you d
 
 Finally, a helpful (and fun) framework for thinking about your growth strategy broadly, as I shared in [this Reforge post](https://www.reforge.com/blog/racecar-growth-framework), is the **Racecar Growth Framework**. Here’s the idea: The same components that help a car drive faster are also the things that will help your product grow:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5da44576-d0ec-4eeb-836c-5597a231d0b8_2730x1396.png)
+![Image from Kickstarting and scaling a consumer business—Step 6: SCALE: Build your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5da44576-d0ec-4eeb-836c-5597a231d0b8_2730x1396.png)
 
 1. **The (growth) engine:** Your self-sustaining growth loops that drive most of your growth. This is either virality, paid growth, SEO, or sales
 2. **Turbo boosts:** One-off events that accelerate growth temporarily but don’t last (e.g. press, influencer posts, events)
@@ -366,7 +366,7 @@ For much more on this topic, [check out the full post Dan Hockenmaier and I wrot
 
 As I said at the [beginning of this series](https://www.lennysnewsletter.com/p/kickstarting-and-scaling-a-consumer), starting a company is like being lost in the wilderness, in the dark, with only a vague sense of where you’re heading—imagine if you had a map. My hope is that this series has given you some direction.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/714e682b-949e-48ac-9f9c-45ada7ab5269_4096x2048.png)
+![Image from Kickstarting and scaling a consumer business—Step 6: SCALE: Build your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/714e682b-949e-48ac-9f9c-45ada7ab5269_4096x2048.png)
 
 This series took hundreds of hours of research, synthesis, and writing. I hope you found it valuable. Next (later in the year), I plan to do a similar series on B2B, plus explore some of the concepts even further. Please let me know if there’s anything specific you’d want me to dig into further.
 
@@ -374,7 +374,7 @@ This series took hundreds of hours of research, synthesis, and writing. I hope y
 
 For reference, here’s a summary of some of my favorite findings from this series:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d7918183-ed08-4fd1-b6c6-3c24596710ce_7144x4524.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/718b6513-c377-4466-bd23-a7b7c94c44a8_3654x3286.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c9c489a5-3e04-4983-940a-eee9e9b346f1_2374x5634.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/804f31f0-eb40-4f4a-aac6-36b109d4b06d_2374x5634.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b40c4531-24a9-4bf8-972c-982a6cd1045c_2400x1350.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5309b9d5-d2c3-4cd7-b2c5-41c7562b5b58_2400x1582.png)
+![Image from Kickstarting and scaling a consumer business—Step 6: SCALE: Build your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d7918183-ed08-4fd1-b6c6-3c24596710ce_7144x4524.png)![Image from Kickstarting and scaling a consumer business—Step 6: SCALE: Build your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/718b6513-c377-4466-bd23-a7b7c94c44a8_3654x3286.png)![Image from Kickstarting and scaling a consumer business—Step 6: SCALE: Build your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c9c489a5-3e04-4983-940a-eee9e9b346f1_2374x5634.png)![Image from Kickstarting and scaling a consumer business—Step 6: SCALE: Build your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/804f31f0-eb40-4f4a-aac6-36b109d4b06d_2374x5634.png)![Image from Kickstarting and scaling a consumer business—Step 6: SCALE: Build your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b40c4531-24a9-4bf8-972c-982a6cd1045c_2400x1350.png)![Image from Kickstarting and scaling a consumer business—Step 6: SCALE: Build your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5309b9d5-d2c3-4cd7-b2c5-41c7562b5b58_2400x1582.png)
 
 ### 📚 Further study
 
@@ -390,7 +390,7 @@ See you next week!
 
 [Join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to get bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from Kickstarting and scaling a consumer business—Step 6: SCALE: Build your growth](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join the collective to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

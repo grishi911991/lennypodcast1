@@ -1,9 +1,10 @@
 ---
 title: "A comprehensive survey of Product Management"
+subtitle: "👋 Hello, I’m Lenny and welcome to a ✨ once-a-month-free-edition✨ of my newsletter"
 date: "2020-12-22"
 type: "newsletter"
 tags: ["leadership", "design", "product-management", "engineering", "newsletter", "analytics"]
-word_count: 1485
+word_count: 1573
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a ✨ **once-a-month-free-edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*
@@ -38,17 +39,17 @@ Let’s dive in!
 
 ## Who took the survey
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/248d2fc3-c0e9-4264-92d8-2e0520a6e447_2000x1266.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/094b4bba-2f46-4c73-8adf-3e00675a1ece_2000x1749.png)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8fa457b9-db26-438d-a429-88b20e801f53_2000x1392.png)
+![Image from A comprehensive survey of Product Management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/248d2fc3-c0e9-4264-92d8-2e0520a6e447_2000x1266.png)![Image from A comprehensive survey of Product Management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/094b4bba-2f46-4c73-8adf-3e00675a1ece_2000x1749.png)![Image from A comprehensive survey of Product Management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8fa457b9-db26-438d-a429-88b20e801f53_2000x1392.png)
 
 ## Being a Product Manager
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cf1e593c-cf7e-4ec4-9dc9-b0a4988e92a2_2000x1433.png)
+![Image from A comprehensive survey of Product Management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/cf1e593c-cf7e-4ec4-9dc9-b0a4988e92a2_2000x1433.png)
 > **Takeaways**:
 >
 > 1. **Most frequently valued**: Communication, execution, product sense
 > 2. **Least frequently valued**: Design/UX, empathy, raw intelligence
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a540c078-53e6-4d0e-b893-b097c28256be_2000x2042.png)
+![Image from A comprehensive survey of Product Management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a540c078-53e6-4d0e-b893-b097c28256be_2000x2042.png)
 > **Takeaways**:
 >
 > 1. Companies who spike on Communication: **HubSpot, Salesforce**
@@ -64,14 +65,14 @@ Let’s dive in!
 
 ## Getting promoted
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/74ce70b3-5879-4081-93e0-3f210c1f8332_1996x1290.png)
+![Image from A comprehensive survey of Product Management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/74ce70b3-5879-4081-93e0-3f210c1f8332_1996x1290.png)
 > **Takeaways**:
 >
 > 1. Showing significant impact on the business — by far the most common thing to get right
 > 2. Unlike the mini-CEO label PMs often get, in reality they must keep their external stakeholders onboard to be successful
 > 3. Keeping their team and manager happy — less of a priority at most companies, but as you’ll see below, very important at some
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/80eb5c80-9e83-4195-bd3a-2376381d383d_2002x2682.png)
+![Image from A comprehensive survey of Product Management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/80eb5c80-9e83-4195-bd3a-2376381d383d_2002x2682.png)
 > **Takeaways**:
 >
 > 1. Companies who prioritize Showing significant business impact: **Atlassian, Capital One, Coinbase, Expedia, HubSpot, Netflix, Square, Wayfair, Yelp, YouTube, Zillow**
@@ -83,7 +84,7 @@ Let’s dive in!
 
 ## Influence
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f8c5c2b1-1bec-4c47-97d7-f5823ac25ca9_2000x1363.png)
+![Image from A comprehensive survey of Product Management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/f8c5c2b1-1bec-4c47-97d7-f5823ac25ca9_2000x1363.png)
 > **Takeaways**:
 >
 > 1. According to responders (mostly PMs), PMs have more influence than other functions at over 80% of companies
@@ -92,14 +93,14 @@ Let’s dive in!
 
 *Looking at this same data but excluding responses from product managers (e.g. only looking at responses from engineers, designers, CEOs, etc.), the story shifts a bit:*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4c3c9c1b-6f38-462f-bc79-484c05d3c76d_2000x1408.png)
+![Image from A comprehensive survey of Product Management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/4c3c9c1b-6f38-462f-bc79-484c05d3c76d_2000x1408.png)
 > **Takeaways**:
 >
 > 1. From this perspective, we find that PMs have more influence than other functions at only 70% of companies (vs. 80% above). Clearly, PMs believe they have more influence than their teammates think they do.
 > 2. However, most of the variance comes from the number of responders who believe PMs run the show — ~13% when looking at all responses, but only ~6% when PM responses are excluded.
 > 3. In both cases, roughly the same percentage of companies have PMs with slightly more, or a lot more, influence (~65%).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e4a2909a-426a-459c-8bc0-b9151cc9a25a_2002x1035.png)
+![Image from A comprehensive survey of Product Management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e4a2909a-426a-459c-8bc0-b9151cc9a25a_2002x1035.png)
 > **Takeaways**:
 >
 > 1. **The spectrum varies widely**: from Zynga where PMs run the show, to Apple where PMs have the least influence
@@ -110,7 +111,7 @@ Let’s dive in!
 
 It's often said that companies are defined by how they index on Heart (e.g. empathy, culture) vs. Hands (e.g. execution) vs. Head (e.g. intelligence). When describing PMs at your company, how would you stack rank the importance of Heart, Hands, and Head?
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5d347488-07b9-4504-95bb-43f2dcc8b720_2000x1103.png)
+![Image from A comprehensive survey of Product Management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5d347488-07b9-4504-95bb-43f2dcc8b720_2000x1103.png)
 > **Takeaways**:
 >
 > 1. Companies who spike on **Heart**: Asana, Spotify, WhatsApp
@@ -132,7 +133,7 @@ See you next week!
 **✨** Sponsored job of the week: **[Product Manager at UserLeap](https://boards.greenhouse.io/userleap/jobs/4279026003) ✨**
 
 1. **Product**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4124465003), [Descript](https://jobs.lever.co/descript-2/08f9b563-c3e6-49a4-be07-82fafc1868af), [KUDO](https://angel.co/company/kudo-meeting/jobs/913705-product-manager), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Prenda](https://apply.workable.com/prenda/j/63270A44BB/)
-2. **Growth**: [BasisOne](https://www.basisone.com/careers/growth-strategy-lead), [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Levels](http://levels.link/growth), [Prenda](https://apply.workable.com/prenda/j/AC98C5FDFB/)
+2. **Growth**: [BasisOne](https://www.basisone.com/careers/growth-strategy-lead), [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Levels](https://levels.link/growth), [Prenda](https://apply.workable.com/prenda/j/AC98C5FDFB/)
 3. **Design**: [Ashby](https://jobs.ashbyhq.com/ashby/145ff46b-1441-4773-bcd3-c8c90baa598a), [Cascade](https://www.cascade.io/jobs/analytical-product-designer), [Office Hours](https://docs.google.com/document/d/1_aHEl08ahc6NjOhwmi9GQlNv8CvlOwf8hL-FyCrmAes/edit), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444), [Watershed](https://www.notion.so/Designer-Watershed-7cb7bf8bd750432399d36e83e4e32391)
 4. **Engineering manager**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003)
 5. **Frontend engineer**: [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Practice](https://www.notion.so/Front-end-Developer-929e1933b9b4432a851043adbb7bff04), [Tome](https://www.linkedin.com/jobs/view/2323962506/)

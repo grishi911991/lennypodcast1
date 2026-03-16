@@ -4,20 +4,20 @@ subtitle: "Benchmarks and advice for making the most of your waitlist"
 date: "2022-03-01"
 type: "newsletter"
 tags: ["design", "leadership", "growth", "product-management", "newsletter", "startups"]
-word_count: 1638
+word_count: 1673
 ---
 
 ### A quick word on Ukraine
 
 As some of you may know, I was born in Odessa, Ukraine. Right at the southern edge, bordering the Black Sea.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/846a7e1c-b075-4287-8bd8-3a14bf77071d_1200x977.jpeg)
+![Image from What is good waitlist conversion](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/846a7e1c-b075-4287-8bd8-3a14bf77071d_1200x977.jpeg)
 
 I don’t remember much—I left when I was 6 when our family emigrated out—but it breaks my heart to watch the pointless death and destruction unfold. And worse yet, to be on the razor’s edge of something far worse. As Albert Einstein once said, “I know not with what weapons World War III will be fought, but World War IV will be fought with sticks and stones.” Let’s hope that cooler heads prevail, that the bloodshed ends quickly, and that we as a species come out stonger and wiser. I’m optimistic we will.
 
 A few pictures from my visit to Odessa a few years back:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6f6a93c9-cd46-4535-8ab6-796c3b5ee7d7_1024x768.jpeg)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/62dbd305-5091-4ba3-b701-6a26644f7d7b_1024x768.jpeg)![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/87b11d6b-44fe-4f56-844a-5e9421cd137b_1024x768.jpeg)
+![Image from What is good waitlist conversion](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6f6a93c9-cd46-4535-8ab6-796c3b5ee7d7_1024x768.jpeg)![Image from What is good waitlist conversion](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/62dbd305-5091-4ba3-b701-6a26644f7d7b_1024x768.jpeg)![Image from What is good waitlist conversion](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/87b11d6b-44fe-4f56-844a-5e9421cd137b_1024x768.jpeg)
 
 —
 
@@ -33,7 +33,7 @@ If you’re looking to help, a few suggestions:
 
 **3. Donate:** Send crypto to the official Ukrainian government wallet
 
-**4. Follow the news:** I’ve found most value in tracking [this Twitter list](https://twitter.com/i/lists/1492242776825552896) and [newsletter](http://noahpinion.substack.com/) by Noah Smith (who also happens to sit right below me in [the Substack rankings](https://substack.com/discover/category/business/paid) 😮)
+**4. Follow the news:** I’ve found most value in tracking [this Twitter list](https://twitter.com/i/lists/1492242776825552896) and [newsletter](https://noahpinion.substack.com/) by Noah Smith (who also happens to sit right below me in [the Substack rankings](https://substack.com/discover/category/business/paid) 😮)
 
 **5. A few other simple and straightforward actions you can take:**
 
@@ -49,7 +49,7 @@ To get you a concrete answer, I asked a bunch of founders (over [Twitter](https:
 
 Here’s a summary:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ea770875-7574-4e22-a9a7-ca5ad8b25b2a_3768x2512.png)
+![Image from What is good waitlist conversion](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ea770875-7574-4e22-a9a7-ca5ad8b25b2a_3768x2512.png)
 
 *If you’ve got any more data to share, especially if your conversion rates are wildly different, please leave a comment 👇👇👇*
 

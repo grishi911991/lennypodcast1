@@ -4,7 +4,7 @@ subtitle: "Issue 66"
 date: "2021-02-23"
 type: "newsletter"
 tags: ["career", "leadership", "design", "growth", "engineering", "newsletter"]
-word_count: 1228
+word_count: 1263
 ---
 
 > ## Q: I need to write a job description for the first time and I’m looking for inspiration. Every job description I read is so boring. Have you seen any that stand out?
@@ -21,7 +21,7 @@ If you’ve come across other great examples (including your own!), I’d love t
 
 ### 1. Superhuman ([link](https://superhuman.com/roles?gh_jid=2444377))
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/40786970-3144-4156-8c6b-0ab6f9d0cd7f_1530x1458.png)
+![Image from Examples of great job postings](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/40786970-3144-4156-8c6b-0ab6f9d0cd7f_1530x1458.png)
 
 **What I love about this:**
 
@@ -33,7 +33,7 @@ If you’ve come across other great examples (including your own!), I’d love t
 
 ### 2. Basecamp ([link](https://m.signalvnoise.com/basecamp-is-hiring-a-head-of-marketing/))
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/639ff792-4f26-424a-adce-b560846dab6a_1530x1414.png)
+![Image from Examples of great job postings](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/639ff792-4f26-424a-adce-b560846dab6a_1530x1414.png)
 
 **What I love about this:**
 
@@ -45,7 +45,7 @@ If you’ve come across other great examples (including your own!), I’d love t
 
 ### 3. DelightChat ([link](https://www.notion.so/Are-you-a-Senior-Backend-Engineer-04a9f65a1ae14605a8485b4acad55a4d))
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0063abfd-7ae8-4aa0-ad69-cc17da374c06_1530x1404.png)
+![Image from Examples of great job postings](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0063abfd-7ae8-4aa0-ad69-cc17da374c06_1530x1404.png)
 
 **What I love about this:**
 
@@ -57,7 +57,7 @@ If you’ve come across other great examples (including your own!), I’d love t
 
 ### 4. Mighty ([link](https://www.notion.so/Mighty-is-hiring-945d3168d3e34a37883ca4d823ed734f))
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/43fdaf4b-f4da-4f60-841a-ad4ed8b8db23_1530x1424.png)
+![Image from Examples of great job postings](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/43fdaf4b-f4da-4f60-841a-ad4ed8b8db23_1530x1424.png)
 
 **What I love about this:**
 
@@ -69,7 +69,7 @@ If you’ve come across other great examples (including your own!), I’d love t
 
 ### 5. Levels ([link](https://www.notion.so/Join-Levels-Remote-Head-of-Marketing-Growth-6e64dba240404eaea9160a48f1c5f24f))
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0b7bbbbc-a29c-4a8a-8c02-7b9fae38e00b_1584x1458.png)
+![Image from Examples of great job postings](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/0b7bbbbc-a29c-4a8a-8c02-7b9fae38e00b_1584x1458.png)
 
 **What I love about this:**
 

@@ -4,7 +4,7 @@ subtitle: "Your three paths to marketplace success"
 date: "2021-08-03"
 type: "newsletter"
 tags: ["strategy", "newsletter", "design", "leadership", "product-management", "startups"]
-word_count: 1601
+word_count: 1621
 ---
 
 > ## Q: I read your post on [why marketplaces fail](https://www.lennysnewsletter.com/p/why-marketplaces-fail), but I’m curious about the flip side—how do marketplaces *win*? What do new marketplaces need to get right in order to succeed?
@@ -19,7 +19,7 @@ Fortunately, the marketplace model provides certain advantages which provide **t
 
 Below, I’ll explore each of these routes, along with a ton of examples. Let’s get to it!
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/92a5a7c1-e503-4781-bf7d-dcc24262b2a5_2400x1350.png)
+![Image from How marketplaces win](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/92a5a7c1-e503-4781-bf7d-dcc24262b2a5_2400x1350.png)
 
 ### **Option 1: Convenience**
 
@@ -72,13 +72,13 @@ When the supply side of your marketplace is regular people, like Airbnb hosts, O
 
 If you fall in this bucket, your job as a marketplace is to make this money feels real and achievable.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1e9851e5-2e66-4409-947e-ca6c33429dbb_2154x612.png)
+![Image from How marketplaces win](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1e9851e5-2e66-4409-947e-ca6c33429dbb_2154x612.png)
 
 #### Businesses-as-supply value prop: incremental revenue
 
 When your supply is businesses, the value prop is also simple, but different: “We’ll drive (or save you) some percentage additional revenue for your existing business.” In most cases, the marketplace will bring you more demand. For example, from DoorDash:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/86f83316-4da6-4b7e-a1b3-d8384f569bb5_2164x754.png)
+![Image from How marketplaces win](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/86f83316-4da6-4b7e-a1b3-d8384f569bb5_2164x754.png)
 
 If you fall in this bucket, your job as a marketplace is to be clear about the economics and make the investment for an SMB feel worth it.
 
@@ -86,7 +86,7 @@ If you fall in this bucket, your job as a marketplace is to be clear about the e
 
 Here’s a handy chart that summarizes your three options for winning on the demand side, and the two options on the supply side:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/654b8d2b-149b-45e5-8528-7f0eee654858_2048x1180.png)
+![Image from How marketplaces win](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/654b8d2b-149b-45e5-8528-7f0eee654858_2048x1180.png)
 
 *Have a fulfilling and productive week*🙏
 

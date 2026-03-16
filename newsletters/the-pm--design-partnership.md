@@ -4,14 +4,14 @@ subtitle: "Five tips for PMs working with designers — guest post by Katie Dil
 date: "2021-03-23"
 type: "newsletter"
 tags: ["design", "leadership", "strategy", "product-management", "newsletter", "organization"]
-word_count: 2939
+word_count: 2963
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a ✨ **once-a-month-free-edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*
 
 **This week’s newsletter is brought to you by…**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7707dc53-4ae8-4de2-9156-0c498e8725b8_1600x400.png)
+![Image from The PM 🤝 Design Partnership](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7707dc53-4ae8-4de2-9156-0c498e8725b8_1600x400.png)
 
 The Browser is one of my most favorite newsletters. Why? Because every issue brings me joy. How rare is that. I even broke my rule of avoiding sponsorships because I love The Browser so much. Inside each issue, you’ll find a hand-picked selection of the most interesting, best-written, and most get-your-brain-juices-flowing articles on the Internet. Even if you just read the capsule summaries of each selection, your day will be brighter.
 
@@ -39,7 +39,7 @@ I learned a ton from Katie’s perspective, and I know you will too. Let’s div
 
 *by Katie Dill*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ab7ae3aa-1728-47ce-a85c-e5275f2e09ba_4898x3265.jpeg)
+![Image from The PM 🤝 Design Partnership](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ab7ae3aa-1728-47ce-a85c-e5275f2e09ba_4898x3265.jpeg)
 
 Ask a Product Designer what their job is and what you'll hear is likely very close to what a Product Manager (PM) would say about their job: *to know what customers need and to deliver it in the form of products that drive the business.* This overlap between PMs and designers is a benefit—it means we all want the same thing. But, we often have very different approaches to achieving these goals, which can lead to friction in our collaboration. However, when we embrace our different methods and styles, great things happen! By combining forces—like the Avengers!—we can build much better products.
 
@@ -61,7 +61,7 @@ Alas, these skills require special conditions to exist, some of which conflict w
 
 Creative work is very different from analytical work. It’s non-linear and its value is often difficult to measure. While it’s always good to discuss timelines, goals and expectations, be sure to **trust in the designer to know what it takes to do their work well.**
 
-While there are many efforts that are straightforward and do not require reinvention (e.g., industry best practices for a “contact us” page may be just fine ), creative work may surprise you with the time it takes. When something is designed well it often feels simple and obvious. However, the process to get there requires user research, exploration, and a good deal of failure to land on the right answer. Moreover, this time needs to be high quality—uninterrupted—to allow for focus and flow. As Paul Graham notes in his [post](http://www.paulgraham.com/makersschedule.html) on Maker vs Manager's schedules, “when you're operating on the maker's schedule, meetings are a disaster. A single meeting can blow a whole afternoon, by breaking it into two pieces each too small to do anything hard in.” **Designers and other makers on your team require this meeting-free time to get into a creative flow and create.** Frankly, you need more of this time, too!
+While there are many efforts that are straightforward and do not require reinvention (e.g., industry best practices for a “contact us” page may be just fine ), creative work may surprise you with the time it takes. When something is designed well it often feels simple and obvious. However, the process to get there requires user research, exploration, and a good deal of failure to land on the right answer. Moreover, this time needs to be high quality—uninterrupted—to allow for focus and flow. As Paul Graham notes in his [post](https://www.paulgraham.com/makersschedule.html) on Maker vs Manager's schedules, “when you're operating on the maker's schedule, meetings are a disaster. A single meeting can blow a whole afternoon, by breaking it into two pieces each too small to do anything hard in.” **Designers and other makers on your team require this meeting-free time to get into a creative flow and create.** Frankly, you need more of this time, too!
 
 I guarantee there will be times when you and your design partner disagree about something, and they’re not going to be able to validate their opinion (at least not right away). Prototypes and qualitative research can help de-risk decisions. But some design choices are simply a matter of taste. Assuming your company hired well and you’re working with a skilled designer who is well-informed about the user, the problem and goals, you should defer to them in their area of expertise: the user experience.
 
@@ -71,7 +71,7 @@ If you didn’t know it already, the team is looking at you (the PM) to set up t
 
 **The best way to coordinate the team and set your design partner(s) up for success is to ensure alignment on the problems to be solved, the mission, and the goals**. You have the opportunity to do this in a way that allows the various experts on the team to leverage their own superpowers. Bobby Rasmusson says this well…
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3831053a-0373-4db3-9c27-d75d16eeee82_1198x336.png)
+![Image from The PM 🤝 Design Partnership](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3831053a-0373-4db3-9c27-d75d16eeee82_1198x336.png)
 
 ### **Tip #3: Include designers early**
 
@@ -79,7 +79,7 @@ While conducting, it’s important to include folks from the beginning so that y
 
 Doug Collins, a design manager from Western Union states this well...
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/547cdbb9-81e3-461a-9c68-f29af896b5c6_1182x280.png)
+![Image from The PM 🤝 Design Partnership](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/547cdbb9-81e3-461a-9c68-f29af896b5c6_1182x280.png)
 
 There are three major reasons why including designers early can help the organization save time and money:
 

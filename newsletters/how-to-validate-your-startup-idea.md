@@ -4,7 +4,7 @@ subtitle: "Lessons learned from Flexport, Vanta, Rec Room, LaunchDarkly, Pinwhee
 date: "2022-05-10"
 type: "newsletter"
 tags: ["startups", "design", "strategy", "career", "go-to-market", "engineering"]
-word_count: 12713
+word_count: 12953
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to a ✨ **monthly free edition**✨ of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, working with humans, and anything else that’s stressing you out about work.*
@@ -23,7 +23,7 @@ To help you navigate this critical time, [Todd Jackson](https://twitter.com/tjac
 
 In his nearly 20-year career, Todd has helped build some of the biggest products in tech that hundreds of millions of people use every day, from Gmail’s UX and Facebook’s Newsfeed, to Twitter’s timeline and Dropbox’s bottom-up revenue engine. He founded his own company, Cover, in 2013 and met First Round Capital when they led his seed round. Now at First Round he helps early founders launch and grow their businesses. You can find him on [Twitter](https://twitter.com/tjack) and [LinkedIn](https://www.linkedin.com/in/toddj0/).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/025b88bd-b067-40c1-8c5d-5572fd6300ab_4096x1368.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/025b88bd-b067-40c1-8c5d-5572fd6300ab_4096x1368.png)
 
 As a seed-stage investor at [First Round Capital](https://firstround.com/), I get to meet a lot of founders who are exploring and validating their ideas. It’s an exciting time for them and, as a former founder myself, I relate to the thrill and anxiety of just getting started. You believe you’re onto something and feel ready to bring your idea to life, but there’s also a lot of wondering, *Am I crazy to pursue this?*
 
@@ -40,7 +40,7 @@ While there’s no single right way to get started or build a business—and tim
 7. [Edith Harbaugh](https://www.linkedin.com/in/edithharbaugh/), CEO and co-founder of **[LaunchDarkly](https://launchdarkly.com/)**
 8. [Kurtis Lin](https://www.linkedin.com/in/kurtislin/), CEO and co-founder of **[Pinwheel](https://www.pinwheelapi.com/)**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/41df206b-2e64-48fc-a51e-b766782c61ab_1600x634.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/41df206b-2e64-48fc-a51e-b766782c61ab_1600x634.png)
 
 Here’s what I learned.
 
@@ -54,7 +54,7 @@ Based on my research, there are three common ways to come up with an idea:
 
 These methods tend to correlate with specific categories of companies:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/81460e01-9ddf-4da8-839e-4277a11c00a0_7144x4164.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/81460e01-9ddf-4da8-839e-4277a11c00a0_7144x4164.png)
 
 Let’s look at examples of how the founders I talked to used each method to come up with an idea, validate it, and gain confidence that they were on the right track.
 
@@ -62,7 +62,7 @@ Let’s look at examples of how the founders I talked to used each method to com
 
 If you already have a particular market in mind, talk to people in that space to more deeply understand their experience and challenges. There’s no set number of conversations to have, but I’ll offer suggestions near the end of this article. You want to look for a burning pain that’s so bad, customers will literally try anything to solve it.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/04f66c7c-4053-4bbf-a93a-f882e180fda7_954x330.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/04f66c7c-4053-4bbf-a93a-f882e180fda7_954x330.png)
 
 [Christina Cacioppo](https://www.linkedin.com/in/ccacioppo/) is the CEO and co-founder of [Vanta](https://www.vanta.com/), an automated security monitoring platform that helps companies get SOC 2, HIPAA, or ISO 27001 certified quickly. Launched in 2017, Vanta has over 2,800 customers today and has raised $55M.
 
@@ -92,7 +92,7 @@ They joined Y Combinator, kept building the product, and completed their first f
 
 While raising their seed round, Christina was routinely asked, “How many startups, especially small ones, *really* need SOC 2?” At the time, they believed there were maybe 600 companies in the world that would need SOC 2. The co-founders knew that was too small of a TAM for a compelling venture-scale business, but they bet that as the technology evolved, software security would change and the need for SOC 2 would continue to grow. That prediction ended up coming true faster than they expected. Today, Vanta has thousands more customers than they even thought were in the company’s initial market.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/153eca6b-95a4-413e-8f75-6220c6b154b6_1024x768.jpeg)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/153eca6b-95a4-413e-8f75-6220c6b154b6_1024x768.jpeg)
 
 **What advice would you give a founder just starting out?**
 
@@ -109,7 +109,7 @@ While raising their seed round, Christina was routinely asked, “How many start
 
 ####
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7a54ed27-12af-4482-9304-ddc7a7f2d3f3_880x202.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/7a54ed27-12af-4482-9304-ddc7a7f2d3f3_880x202.png)
 
 [Mahima Chawla](https://www.linkedin.com/in/mahimachawla1/) is the CEO and co-founder of [Cocoon](https://www.meetcocoon.com/), an employee-leave platform designed to empower companies to better support their team members through life’s most pivotal moments. Founded in 2020, Cocoon has raised $26M and seen rapid customer growth since its initial launch.
 
@@ -135,7 +135,7 @@ The Cocoon team raised a seed round in December 2020 and started building the pr
 
 They used outreach to their networks early on to find companies interested in using Cocoon but soon had an influx of inbound leads from word of mouth and their website. That rush of interest gave them confidence that they were on the road to success (a pattern we’ve seen in both the Vanta and Cocoon examples!).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/47b8fcc6-a10c-4359-8e8f-de4b1633b52e_1390x781.jpeg)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/47b8fcc6-a10c-4359-8e8f-de4b1633b52e_1390x781.jpeg)
 
 **What advice would you give a founder just starting out?**
 
@@ -154,7 +154,7 @@ Other founders, particularly those building consumer or marketplace companies, s
 
 ####
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/55030f77-fc09-43ad-9585-0c7fc49439f8_656x176.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/55030f77-fc09-43ad-9585-0c7fc49439f8_656x176.png)
 
 [Josh Wais](https://www.linkedin.com/in/joshwais/), CEO, and [Lauren McDevitt](https://www.linkedin.com/in/laurenmcdevitt/), Chief Experience Officer, co-founded [Good Dog](https://www.gooddog.com/) to make it simple to get a dog responsibly. Started in 2018, Good Dog has now raised its Series B.
 
@@ -174,11 +174,11 @@ They then did a series of **20+ dog owner interviews**, asking people to walk th
 
 After a month of interviews, they’d learned that people struggled or even gave up trying to get a dog because it was such a time-consuming and challenging process. Pain and hassle were consistent themes across almost every conversation. Finding so many pain points around trust and convenience in an area so personally important to people gave them certainty that they were onto something big on the demand side. To confirm their hypothesis, they experimented with finding dogs manually for hopeful owners and discovered there were a lot of people who were desperate for assistance.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/493993fe-ac4f-4c87-8e2b-5bae077d2df8_1200x1600.jpeg)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/493993fe-ac4f-4c87-8e2b-5bae077d2df8_1200x1600.jpeg)
 
 They then worked on validating the supply side of the marketplace because it was critical to have trusted, quality breeders on the platform for the community to work. This part turned out to be more challenging—they worked on it nights and weekends for six months, **cold-calling** ***hundreds*** **of breeders** and trying to get them to answer questions. Josh and Lauren didn’t know exactly what the value proposition would be for breeders, but they had so much conviction on the consumer side that they were determined to crack it. “We need to figure out the specifics, but we believe in the vision of where we’re going,” they said.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/475a485e-5fb4-4693-be74-f0c150ea2d07_1600x1200.jpeg)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/475a485e-5fb4-4693-be74-f0c150ea2d07_1600x1200.jpeg)
 
 **Finding traction**
 
@@ -190,7 +190,7 @@ By the end of 2021, they had over 20K breeders live on Good Dog. Josh says, “T
 
 > **💡 Moment: On the consumer side, it was hearing about the deep pains people encountered, including giving up on their dog search altogether. On the breeder side, it was discovering that tapping into breeders’ pride in their work and passion for ethical treatment of dogs motivated them to engage with a new startup like Good Dog.**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/45f92e37-b77b-46ef-88d9-5c3876ed765f_1600x1194.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/45f92e37-b77b-46ef-88d9-5c3876ed765f_1600x1194.png)
 
 **What advice would you give a founder just starting out?**
 
@@ -204,7 +204,7 @@ By the end of 2021, they had over 20K breeders live on Good Dog. Josh says, “T
 2. Be clear-eyed about what it means to start a venture-backed company.
 3. Be self-aware about what you know and don’t know.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/860fa856-2d9c-4cf3-8d6b-1d22ed375648_766x164.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/860fa856-2d9c-4cf3-8d6b-1d22ed375648_766x164.png)
 
 [Kevin Tan](https://www.linkedin.com/in/kevinhuangtan/) is the CEO and founder of [Snackpass](https://www.snackpass.co/), a social commerce platform that focuses on mobile order pickup at local restaurants. Founded in 2016, Snackpass has raised $96.5M to date.
 
@@ -220,7 +220,7 @@ In December around finals week, Kevin printed flyers and distributed them across
 
 > #### **“It was amazing. It was the first time people signed up for a product I’d made. It was a trickle at first but kept growing and growing.” —Kevin Tan**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/002f8f42-001b-41a6-96ca-bb1c136da53f_1600x1332.jpeg)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/002f8f42-001b-41a6-96ca-bb1c136da53f_1600x1332.jpeg)
 
 **Finding traction**
 
@@ -234,7 +234,7 @@ Kevin attributes their success to focusing on three core value propositions—sa
 
 > **💡 Moment: Seeing Snackpass take off at Yale through social mechanics and supply-side hustle, then repeating that same success at Brown University.**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/72ef26f0-781d-44cc-aa4f-1db8d7b78991_600x1067.gif)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/72ef26f0-781d-44cc-aa4f-1db8d7b78991_600x1067.gif)
 
 **What advice would you give a founder just starting out?**
 
@@ -253,7 +253,7 @@ Kevin attributes their success to focusing on three core value propositions—sa
 3. Find traction in one market before expanding into others.
 4. Remain laser-focused on your core value propositions and vet new ideas against whether they deliver on those values.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3c6921f3-739d-477a-8136-da8618ea22ba_496x496.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/3c6921f3-739d-477a-8136-da8618ea22ba_496x496.png)
 
 [Nick Fajt](https://www.linkedin.com/in/nicholasfajt/) is the CEO and co-founder of [Rec Room](https://recroom.com/), an online universe that enables users to play and create games with friends. Founded in 2016, Rec Room has raised $294M.
 
@@ -273,7 +273,7 @@ The Steam VR store at that time didn’t have any free content—existing apps h
 
 People in the app could play games (paddleball, dodgeball, and disc golf), but the experience was very basic. Despite that, people were inventing other ways of interacting, such as putting on plays, hosting murder mysteries, or playing games like hide-and-seek that weren’t built in. This gave the team confidence that something was resonating—users were doing all sorts of things the team never imagined. Nick saw sparks of real love in the way people talked about the experience inside the app and in reviews.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e2f4728d-cf41-4c11-89dd-bfa334b354ea_455x256.gif)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e2f4728d-cf41-4c11-89dd-bfa334b354ea_455x256.gif)
 > **💡 Moment: Early users showed signs of true passion, despite bugs and limited functionality. People found ways to invent their own activities that the team never predicted, showing they were immersed in the product.**
 
 **Finding traction**
@@ -294,7 +294,7 @@ It took a long time for the UGC and cross-platform shift to take hold, but once 
 
 > #### “Optimize your relationships for the long term. That goes for your employees, your investors, your customers. You’re facing an existential wall, and it helps to have somebody who can just help you get through the next day or the next week. There’s all of these short-term decisions that feel like if you don’t take this sub-optimal path, you’re going to die, but it’s all about avoiding those traps.”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/857a75c4-798e-4244-bc7d-c6a32c4b90f7_512x293.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/857a75c4-798e-4244-bc7d-c6a32c4b90f7_512x293.png)
 
 **Quick tips:**
 
@@ -303,7 +303,7 @@ It took a long time for the UGC and cross-platform shift to take hold, but once 
 3. Watch how customers use your product to find inspiration for new features.
 4. Listen to audience feedback, but balance it against doing what you believe is right for your company to survive and grow.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a9759fe8-ba70-411e-aa71-8e619579e897_456x144.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a9759fe8-ba70-411e-aa71-8e619579e897_456x144.png)
 
 Cover was my own company, an Android app that launched in 2013 and reached 2 million users before being acquired by Twitter in 2014. My co-founders and I didn’t stick with it long enough to see continued traction like other founders I spoke to, but I wanted to include it to show a close-up of what it means to get scrappy and learn from your target audience.
 
@@ -317,11 +317,11 @@ Our thinking was that because of the developer capabilities available on Android
 
 To better understand Android users, we posted an ad on Craigslist saying “Seeking Android users: $20 Starbucks card for 20min research interview (computer gigs).” When people responded to the ad, we sent them an email:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8edc5675-9dfa-47b6-8a5c-2062b45c35b2_1600x612.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8edc5675-9dfa-47b6-8a5c-2062b45c35b2_1600x612.png)
 
 Then we camped out at several local Starbucks and interviewed each person who responded. We asked them why they chose their Android phone, what they liked and disliked about it, how they used it, and more. We then showed them various Play Store listings—some of which were real apps and others that I made in Photoshop (**but we acted like they were real**)**—**and asked for their feedback. Each interview was summarized into a simple dossier like this:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/376fede9-3699-43e0-8c3a-e706cc9e10d6_1240x938.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/376fede9-3699-43e0-8c3a-e706cc9e10d6_1240x938.png)
 
 It was awkward and time-consuming but absolutely worth it. We talked to 30+ users total, all of whom were complete strangers from outside our personal networks. As a result, we were able to design an experience that resonated with a broad swath of Android users—and critically, to appeal to both their functional *and* emotional needs. The secret insight? A lot of Android users at that time were insecure about their phones and wanted to feel cool and edgy for choosing Android. We’d never have learned that without taking the time to ask questions for hours at Starbucks.
 
@@ -333,7 +333,7 @@ One of the best pieces of advice I got for driving a successful launch was from 
 
 We followed that approach, made a [slick video](https://www.youtube.com/watch?v=chUtv1kWIg8), and sent it to all the big Android blogs (Android Central, Phandroid, Android Police, etc.) the night before launch. When we woke up the next day, it was on all their homepages. The response from the Android community was immediate—Cover appeared on dozens of sites, hundreds of tweets, and even a handful of teardown videos in the first week—because it was a polished app that was *only* possible on Android, addressing that emotional need we had uncovered in research. We got more than 100K waitlist signups in the first week, giving us a ton of momentum.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a2a7114f-6160-4eca-be22-2567b4cbdfb3_1600x895.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/a2a7114f-6160-4eca-be22-2567b4cbdfb3_1600x895.png)
 
 The mechanics of the waitlist turned out to be quite useful because it provided a community of users we could iteratively test on via different cohorts. On the waitlist sign-up page, we gathered information like what kind of Android phone they had, which version of the OS they were running, and what country they were from. We let in ~1k users each week with a new beta release and were able to target certain types of users based on what we were trying to test (e.g. we could release to 1,000 Samsung Galaxy users running on S3 hardware with a specific version of the Android OS).
 
@@ -361,7 +361,7 @@ You can also find a good idea by solving a problem you’re experiencing yoursel
 
 I’ve seen solutions to lived problems most often in developer tools, infrastructure, and other B2B companies. Founders who experienced a problem at one company sometimes leave to start their own business solving that problem for other companies. If you’re starting a developer or API-focused business where you’ve lived the problem before, it’s critical to have a deep belief in the usefulness of your tool but equally critical to make sure there’s enough market pull for what you’re building from other developers.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/057b35ec-da32-4da5-bc27-98b4b090fa2a_954x146.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/057b35ec-da32-4da5-bc27-98b4b090fa2a_954x146.png)
 
 [Edith Harbaugh](https://www.linkedin.com/in/edithharbaugh/) is the CEO and co-founder of [LaunchDarkly](https://launchdarkly.com/), a feature management platform that allows software development teams to deliver to their customers. Started in 2014, LaunchDarkly was valued at $3 billion as of August 2021. The company currently has 3,000 customers, including 22 of the Fortune 100.
 
@@ -371,7 +371,7 @@ Edith had been an engineer at several startups and kept seeing the same problem 
 
 She had the idea to build a system where you could stage releases and push them to different people (the “dark launch”). After launch, you could also have different functionality for different users. She felt a deep conviction around how feature flagging could unlock an entirely new way to develop software.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/21fc1d90-76c1-4b43-97b3-d07bd21c8b9d_960x950.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/21fc1d90-76c1-4b43-97b3-d07bd21c8b9d_960x950.png)
 
 **Validating the idea**
 
@@ -395,7 +395,7 @@ When LaunchDarkly was a huge success years later, her former boss remarked, “E
 
 > **💡 Moment: Strong internal conviction from seeing this problem at previous companies carried Edith a long way, before eventually getting external validation from the inbound responses to the LaunchDarkly blog, the InVision call showing high employee interest, and landing their first six-figure deal.**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/185617a2-a0cd-4a31-9d3e-453679b892a4_1554x1068.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/185617a2-a0cd-4a31-9d3e-453679b892a4_1554x1068.png)
 
 **What advice would you give a founder just starting out?**
 
@@ -409,7 +409,7 @@ When LaunchDarkly was a huge success years later, her former boss remarked, “E
 4. Understand why your potential customers might say no, and work to help them overcome those objections.
 5. Deep conviction in the value of your solution can help you weather the harder times.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d9dd2218-8d9d-40e1-bbc7-f03c869111a4_660x124.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d9dd2218-8d9d-40e1-bbc7-f03c869111a4_660x124.png)
 
 [Kurtis Lin](https://www.pinwheelapi.com/) is the CEO and co-founder of [Pinwheel](https://www.pinwheelapi.com/), the market-leading payroll data connectivity platform building the income layer to power a fairer financial system. Pinwheel has raised $77M to date, built a team of 100+, scaled its platform to 4.6M monthly transactions, and signed flagship customers like Square, Varo, Current, and many more.
 
@@ -419,7 +419,7 @@ Kurt and his co-founders, [Curtis Lee](https://www.linkedin.com/in/curtisylee/) 
 
 They started with health savings accounts (HSA), because Kurt and Curtis had both had poor experiences using them and recognized that many Americans living paycheck to paycheck lacked the cash flow to pre-fund their HSA. They considered building a way to invert the process and let consumers make health purchases on their Plaid-connected cards and then credit tax savings onto paychecks. They tested an algorithm to scan customer card transactions, flag them as medical expenses, and credit the tax savings back via employer payroll systems but ran into challenges around the volume of integrations needed because every potential customer immediately asked, “Do you support [Gusto, ADP, Workday, etc.] payroll system?”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/42130701-c7a8-4a9e-97f7-cdda32524b90_1200x1600.jpeg)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/42130701-c7a8-4a9e-97f7-cdda32524b90_1200x1600.jpeg)
 
 Instead of building their product, they were spending all of their engineering hours building integrations into payroll systems, which led Kurt to wonder, *If these integrations are this big of a problem for us, maybe they are also a big problem for other people.* They built a lead list by identifying an ideal customer profile (ICP) and checking market maps and competitive analyses to find others who would ostensibly have the same needs, and then started talking to people. The moment Kurt and Curtis mentioned how difficult it was to access income and employment data, the tone of the conversation would change and people’s eyes would start lighting up. By the 12th or 13th conversation, it was clear the problem they were experiencing was quite common.
 
@@ -443,7 +443,7 @@ The next step was validating the implementation. They were initially worried tha
 
 Pinwheel came out of stealth in June 2020 after fundraising, with no PR strategy other than asking a friend at TechCrunch to write an article. They’d hoped for 20 inbound leads from that one article and instead got 133 in the first 72 hours—not just other startups but major companies like Chase, Wells Fargo, Citibank, Bank of America, PayPal, Square, SoFi, Credit Karma, and more. The combination of prospective customer feedback around the direct deposit idea, validation from the survey results, and the strong inbound reaction led them to believe “There’s really something here.”
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/52e1d3fb-c5cf-4d61-8c4e-a49650d6ab5f_1024x768.jpeg)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/52e1d3fb-c5cf-4d61-8c4e-a49650d6ab5f_1024x768.jpeg)
 
 **What advice would you give a founder just starting out?**
 
@@ -461,7 +461,7 @@ Pinwheel came out of stealth in June 2020 after fundraising, with no PR strategy
 2. Talk to as many customers as possible until you discover some earned secret or insight.
 3. Pick a single product wedge as a starting point.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/40f263d2-27a5-4114-97c6-faccc43e421e_562x134.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/40f263d2-27a5-4114-97c6-faccc43e421e_562x134.png)
 
 [Ryan Petersen](https://www.linkedin.com/in/rpetersen/) is the CEO of [Flexport](https://www.flexport.com/), a full-service global freight forwarder and logistics platform using modern software to fix the user experience in global trade. Founded in 2013, Flexport has raised $2.2B to date.
 
@@ -531,7 +531,7 @@ In 2014, Flexport joined Y Combinator, partnered with First Round, and earned $2
 
 No matter which method you use to validate a company idea, you’ll find no shortage of challenges. Here are six common traps:
 
-**Trap #1: Asking the wrong questions.** It seems really easy to just start talking to people, but if you don’t approach customer conversations correctly, there’s a good chance you’ll come away with useless or misleading information. Humans don’t see themselves clearly and are often bad at predicting their future behavior, so instead ask people about their past and current actions and problems. This will lead you to facts versus guesses and opinions. For example, instead of “Would you want to solve XYZ problem?” ask “How have you tried to solve XYZ problem in the past?” If the person tells you they’ve never looked for a solution to that problem, chances are good you won’t be selling them one. For more on this, check out the great book *[The Mom Test](http://momtestbook.com/)*.
+**Trap #1: Asking the wrong questions.** It seems really easy to just start talking to people, but if you don’t approach customer conversations correctly, there’s a good chance you’ll come away with useless or misleading information. Humans don’t see themselves clearly and are often bad at predicting their future behavior, so instead ask people about their past and current actions and problems. This will lead you to facts versus guesses and opinions. For example, instead of “Would you want to solve XYZ problem?” ask “How have you tried to solve XYZ problem in the past?” If the person tells you they’ve never looked for a solution to that problem, chances are good you won’t be selling them one. For more on this, check out the great book *[The Mom Test](https://momtestbook.com/)*.
 
 **Trap #2: Settling for a “meh” or “nice to have” reaction from early customer discovery.** As an early-stage investor, this is the trap I see founders fall into most often. Remember that people are generally trying to be nice, so if you ask them if your new product would help them, they’ll probably say, “Sure, yeah, I’d check it out.” Successful founders didn’t settle for lukewarm reactions. They kept searching for a big problem and a solution that was literally being pulled out of their hands, even in the earliest, roughest version. Cocoon started by exploring ideas around financial planning and heard lukewarm reactions—but when they hit on parental leave, people pounced on the topic. You’re looking for that kind of energy.
 
@@ -563,7 +563,7 @@ I’d love to give you tidy answers on when to raise various rounds of funding, 
 
 Founding a company sounds glamorous and exciting, and if all goes well, it can be—eventually. But the road there is filled with a lot of steps that can feel awkward, tedious, or downright discouraging. I’m not going to lie and say I loved meeting strangers on Craigslist to ask them about their Android points. Every founder I talked to shared stories of doing hard things on the way to validating their ideas. Here’s a quick review of the steps they took:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/36b5a61c-6d44-4ceb-a2f0-3616f8b1d5dd_5888x6676.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/36b5a61c-6d44-4ceb-a2f0-3616f8b1d5dd_5888x6676.png)
 
 All of these tactics helped the founders better understand their audience and gave them the confidence they needed to keep building. I loved hearing these stories because it confirmed that all of these successful companies were started by people who were willing to put in the gritty work to develop and test their ideas over and over. I’ve noticed that after conducting all these interviews, when I hear new pitches myself recently, I’ve become *especially* mindful of learning the ways that founders discovered and validated a burning need for what they’re building.
 
@@ -585,7 +585,7 @@ There’s still a lot of timing and luck involved, but following those steps wil
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting bi-monthly drops of world-class hand-curated product and growth people who are open to new opportunities.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
+![Image from How to validate your startup idea](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fd2a86a0-dc08-4cf2-9095-e88dd7f2e5cf_1476x856.png)
 
 If you’re looking for a new gig, join to get personalized opportunities from hand-selected companies. You can join publicly or anonymously, and leave anytime.
 

@@ -4,7 +4,7 @@ subtitle: "Seven lessons from the story of Figma Slides"
 date: "2025-03-25"
 type: "newsletter"
 tags: ["design", "leadership", "go-to-market", "startups", "newsletter", "strategy"]
-word_count: 2860
+word_count: 3036
 ---
 
 [Mihika Kapoor](https://x.com/mihikapoor) is one of my all-time favorite podcast guests. Her passion, hustle, and ability to get sh\*t done have inspired so many listeners and readers to think bigger and bring more joy to their work. In fact, [her podcast episode](https://www.youtube.com/watch?v=uDq6_CPaRjM&t=583s) is the most popular episode I’ve ever done with a non-founder or non-exec.
@@ -15,17 +15,17 @@ Mihika was one of the early leads on FigJam, Figma’s first-ever new product la
 
 *Check out Mihika on [X](https://x.com/mihikapoor) and [LinkedIn](https://www.linkedin.com/in/mihikakapoor/), and, if you’re interested in more, she recently launched a live cohort-based course on Maven—[Product Storytelling: Pitch & Build 0-1 Products at Your Company](https://bit.ly/3RgoNjk)—where she goes even deeper on this topic. Her next class starts March 31st, so get on it.*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9458b655-5bcc-4334-93cb-4436c2cfe271_2912x2061.jpeg)
+![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/9458b655-5bcc-4334-93cb-4436c2cfe271_2912x2061.jpeg)
 
 We often hear about companies trying to maintain a “startup” mindset as they grow. They want to build products rather than follow processes, assemble irrationally passionate teams, and empower every employee with a great idea to ship a blockbuster. But BigCo status quo often gets in the way. Based on my experiences building Figma Slides, FigJam, and a few others in development, I’ve learned a lot about how to actually keep teams scrappy while launching products on the ground.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/32144d3b-fa9d-4f1a-a8e7-2947abb6ebcf_3840x2161.png)
+![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/32144d3b-fa9d-4f1a-a8e7-2947abb6ebcf_3840x2161.png)
 
 [Figma Slides](https://www.figma.com/slides/) was a bottom-up initiative that came to life through a mixture of prototyping, camaraderie, and optimism bordering on delusion. Evangelizing the idea at hackathons, vision pitches, and product reviews bought our team a small amount of headcount to “explore” the space. But that was all that we needed to sprint to the finish line.
 
 When Figma Slides debuted at Config 2024, Figma’s annual user conference, it proved to be a huge hit. Since the launch, we’ve seen people create millions of Figma Slides decks, and, as of last week, [it’s out of beta and available for all Figma users](https://x.com/mihikapoor/status/1902431297705804013) 🙌.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e03649d8-5be3-49ad-9347-14e6ab4cd345_1456x821.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/3602eeec-7242-44c2-9264-5acc4f115935_1600x900.png)
+![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/e03649d8-5be3-49ad-9347-14e6ab4cd345_1456x821.jpeg)![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/3602eeec-7242-44c2-9264-5acc4f115935_1600x900.png)
 
 Below are seven strategies for replacing the **BigCo status quo** with a **startup mindset**. Regardless of whether you are pushing your own idea within a larger company, fleshing out a new product space, or expanding existing initiatives, these tips will accelerate you, your team, and your company.
 
@@ -57,7 +57,7 @@ Here are some of the very first prototypes of some of Figma Slides’ core featu
 
 Use FigJam and quick wireframes to jam on ideas and explore solutions. Speed-run option spaces instead of spending weeks writing specs.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/215255e4-05a1-4f5e-9dbd-21dae98785ee_1600x579.png)
+![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/215255e4-05a1-4f5e-9dbd-21dae98785ee_1600x579.png)
 
 #### **Let design files be the source of truth.**
 
@@ -71,7 +71,7 @@ You still need to communicate *why* you’re building something, but don’t rew
 - 📌 Update a **strategy artifact** each quarter—so teams see how near-term work ladders up.
 - 📌 Invest in **visuals**—directional designs tell the story better than text ever could.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/24a283d0-193c-486a-88d0-64c252fe107e_1600x900.png)
+![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/24a283d0-193c-486a-88d0-64c252fe107e_1600x900.png)
 
 **Two prototypes from the original deck of some core features: AI tone dial and the alignment scale:**
 
@@ -91,13 +91,13 @@ At Figma, previous attempts to get buy-in for Figma Slides through traditional p
 
 1. **It was big.** Everyone expected small feature demos, not an entirely new product built in three days. One engineer even asked if we had 40 people working on it (in reality it was only eight).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/df48ae6b-c10e-4994-a0d1-89e9272c06f3_988x214.png)
+![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/df48ae6b-c10e-4994-a0d1-89e9272c06f3_988x214.png)
 2. **It was funny.** We held a live vote for the product name, with ridiculous contenders like “Feck” (Figma x Deck), “Sligma” (Slides x Figma), and my personal favorite, “Flides.” The absurdity of these suggestions made it an instant hit.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d40c10de-f850-4f72-8939-4788e9c3614f_495x536.png)
+![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/d40c10de-f850-4f72-8939-4788e9c3614f_495x536.png)
 3. **It was relatable.** To set the scene, I pretended I was a hackathon attendee late for submitting my demo video for Maker Week and used Flides to help me out. The demo mimicked a real-world scenario—being late on a presentation deadline. It resonated because it was exactly how we worked.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/270c533c-a08d-4e0c-9a70-51de6c8087ae_3024x1964.png)![](https://substack-post-media.s3.amazonaws.com/public/images/cafb31b9-ca86-4a46-aa97-3a71f77f3724_3024x1964.png)
+![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/270c533c-a08d-4e0c-9a70-51de6c8087ae_3024x1964.png)![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/cafb31b9-ca86-4a46-aa97-3a71f77f3724_3024x1964.png)
 
 #### **Share raw progress async.**
 
@@ -107,13 +107,13 @@ Don’t wait for polished releases—share raw progress. One engineer on our tea
 
 Figma Slides got the green light to launch in beta at Config after it was pressure tested in a real-world scenario—I advocated to use our minimum viable product (MVP) at the first company all-hands meeting of 2024. Though our IT team was wary of betting on unproven software, the team paused new feature development for two weeks to refine the MVP for that moment, addressing bugs as soon as they came up. The demo was the best possible showcase of progress and agility, and the team learned so much about user needs. The flawless presentation in front of the whole company sealed the deal.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8399080b-78aa-4710-a235-d1ab982834af_1600x899.png)![](https://substack-post-media.s3.amazonaws.com/public/images/1ffe7e02-cbca-4c5d-ac5c-a146cfc40938_916x514.png)![](https://substack-post-media.s3.amazonaws.com/public/images/a34dfe6d-0565-4ad8-afef-e038b6a1056a_1600x1471.png)
+![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/8399080b-78aa-4710-a235-d1ab982834af_1600x899.png)![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/1ffe7e02-cbca-4c5d-ac5c-a146cfc40938_916x514.png)![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/a34dfe6d-0565-4ad8-afef-e038b6a1056a_1600x1471.png)
 
 #### **Bonus: Share beyond your company.**
 
 We launched Figma Slides in open beta at Config so we could gather as much feedback as possible before GA. The team shared some of our early WIP vision on platforms like X (with the GTM team’s blessing, of course), which proved to be an effective way to drive hype.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5d789b70-5a8f-40db-a0af-654b50d890ec_2576x1448.png)
+![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/5d789b70-5a8f-40db-a0af-654b50d890ec_2576x1448.png)
 
 ### 3. Build a cult(ure)
 
@@ -135,7 +135,7 @@ For Figma Slides, the absurd name “Flides” became an internal meme:
 
 The more irrational the name, the stronger the inside joke—and the deeper the buy-in.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d4534ab0-a745-4c4e-a637-85ebb6a38938_1456x644.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/996b6424-3040-4ec8-88ba-45025f357e7e_4375x2024.png)![](https://substack-post-media.s3.amazonaws.com/public/images/4b553569-a4ed-43f8-930f-6cefd08995f7_5568x3712.jpeg)
+![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/d4534ab0-a745-4c4e-a637-85ebb6a38938_1456x644.jpeg)![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/996b6424-3040-4ec8-88ba-45025f357e7e_4375x2024.png)![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/4b553569-a4ed-43f8-930f-6cefd08995f7_5568x3712.jpeg)
 
 #### **Steal each other’s quirks.**
 
@@ -143,7 +143,7 @@ Shared quirks = shared identity.
 
 Our team leaned into this, hard. Everyone changed their Slack profile picture’s background to match. A Gen Z engineer always opened chats with “yoooooo”—so the whole team adopted it. Even small things, like entering a group chat, became dopamine hits.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a2308c7c-96d4-4c7c-ab07-f7b0e066d776_2000x1578.png)
+![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/a2308c7c-96d4-4c7c-ab07-f7b0e066d776_2000x1578.png)
 
 #### **Celebrate like it’s the Oscars.**
 
@@ -151,7 +151,7 @@ On launch day, we threw an award ceremony. Red carpet, custom trophies, full pro
 
 Want maximum inside jokes with minimal effort? Crowdsource superlative awards from the team. P.S. Trophies are $20 on Amazon.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/85112a0c-cfed-412a-a46e-e147ca4efa1f_1600x1200.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/68fe86cd-37e4-4912-9599-540342b2ba6b_1200x1600.jpeg)
+![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/85112a0c-cfed-412a-a46e-e147ca4efa1f_1600x1200.jpeg)![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/68fe86cd-37e4-4912-9599-540342b2ba6b_1200x1600.jpeg)
 
 ### 4. Find the believers instead of swaying the skeptics
 
@@ -202,7 +202,7 @@ At Figma, teams don’t work in silos—they *pair* on solutions. PMs and design
 
 The result? A stronger product, fewer roadblocks, and a team that feels true ownership over what they’re building.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0bc6669b-9f8c-4cec-b5aa-9ff2f6ee063d_1600x481.png)
+![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/0bc6669b-9f8c-4cec-b5aa-9ff2f6ee063d_1600x481.png)
 
 ### 6. Remove the wall between your team and your users
 
@@ -228,7 +228,7 @@ User interviews aren’t the only way to gather insights.
 
 At Figma, we often reach out directly to users on X and other community forums to get their thoughts on what we’re building.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cce30015-bc4f-4bdd-b7e6-4f9589febba0_1076x390.png)
+![Image from How to ship like a startup](https://substack-post-media.s3.amazonaws.com/public/images/cce30015-bc4f-4bdd-b7e6-4f9589febba0_1076x390.png)
 
 Once the product is public, ask a friend. Ask your mom. Ask a random person in a coffee shop. The best feedback often comes when you least expect it.
 

@@ -4,7 +4,7 @@ subtitle: "Practical advice for navigating the fundraising process by Marc McCab
 date: "2020-09-01"
 type: "newsletter"
 tags: ["startups", "design", "strategy", "growth", "career", "newsletter"]
-word_count: 4778
+word_count: 4796
 ---
 
 *Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a**free monthly edition**of my weekly newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.*
@@ -23,13 +23,13 @@ If you have any further questions, don’t hesitate to [ping Marc on Twitter](ht
 
 *P.S. You can hear this post in audio form 👇*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/024a1841-c38d-447c-8f10-f0b5f7e7ede2_1456x240.png)
+![Image from A playbook for fundraising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/024a1841-c38d-447c-8f10-f0b5f7e7ede2_1456x240.png)
 
 # A Playbook for Fundraising
 
 *By [Marc McCabe](https://twitter.com/mccabe?lang=en)*
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b73196fa-0f52-4d09-b034-0b984fbcc6e7_550x458.jpeg)
+![Image from A playbook for fundraising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b73196fa-0f52-4d09-b034-0b984fbcc6e7_550x458.jpeg)
 
 *Image: [Gilbert Garcin](https://www.designboom.com/art/gilbert-garcin-retrospective-at-espace-jacques-villegle/)*
 
@@ -102,7 +102,7 @@ An important component in building this content is a part of the process I like 
 
 Another factor to consider when you go out to raise is runway. Generally **I recommend having at least 8 months of runway when going out to raise**. The most important thing is that your business is showing the signs that you should raise Series A. If you only have 4-6 months of runway, it might make sense to raise a bridge round from inside investors to gain leverage in the fundraising process. You will want to continue to show traction during the fundraising process as often investors ask for updated numbers as you get close to the end and a downturn can shake their confidence. It’s really helpful to think about fundraising at least 12 months before you need it so you can time things well. I pulled together a quick fundraising calendar below to help you think about the overall timing of the different elements of your round.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9c45e391-60ea-4a07-949e-5e909cd28a18_1600x621.png)
+![Image from A playbook for fundraising](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9c45e391-60ea-4a07-949e-5e909cd28a18_1600x621.png)
 
 ## Step 2: Outreach
 
@@ -161,12 +161,12 @@ Once you sign the stock purchase agreement you can breathe deeply. It’s import
 
 It's important to state here that I have seen rounds closed in a lot of different ways. There is no one size fits all approach. This guide is intended to offer some structure around the fundraising process and alleviate the uncertainty and anxiety founders experience. If there's one point I hope you take from this guide, in the words of Benjamin Franklin, "By failing to prepare, you are preparing to fail."
 
-If you have questions about it, hit me up on [Twitter](https://twitter.com/mccabe). And lastly, I want to thank [Jonathan Golden](https://twitter.com/jpgg), [Delian Asparouhov](https://twitter.com/zebulgar), [Eoghan McCabe](https://twitter.com/eoghan), [Riley Newman](http://wave.capital/) and of course Lenny Rachitsky for their help reviewing and adding their thoughts to this post.
+If you have questions about it, hit me up on [Twitter](https://twitter.com/mccabe). And lastly, I want to thank [Jonathan Golden](https://twitter.com/jpgg), [Delian Asparouhov](https://twitter.com/zebulgar), [Eoghan McCabe](https://twitter.com/eoghan), [Riley Newman](https://wave.capital/) and of course Lenny Rachitsky for their help reviewing and adding their thoughts to this post.
 
 ## **🔥 Job opportunities**
 
 - **Product**: [KUDO](https://angel.co/company/kudo-meeting/jobs/913705-product-manager)
-- **Growth**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076601003), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Levels](http://levels.link/growth)
+- **Growth**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076601003), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Levels](https://levels.link/growth)
 - **Design**: [Huddle](https://dribbble.com/jobs/49411-Sr-Product-Designer), [Pachama](https://jobs.lever.co/pachama/f4f49853-9d59-4dcc-9d0b-143ca63a53d2), [Office Hours](https://docs.google.com/document/d/1_aHEl08ahc6NjOhwmi9GQlNv8CvlOwf8hL-FyCrmAes/edit), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444), [Watershed](https://www.notion.so/Designer-Watershed-7cb7bf8bd750432399d36e83e4e32391)
 - **Engineering lead**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003), [Snackpass](https://jobs.lever.co/snackpass/00505223-bc85-4c28-8e4b-31217d05c2de)
 - **Frontend engineer**: [Cascade](https://www.cascade.io/jobs/front-end-product-engineer), [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Runway](https://www.notion.so/A-Product-first-Frontend-Engineer-beae09e5ae034664a38cb26573e8d403), [Transform](https://transformdata.io/careers/)

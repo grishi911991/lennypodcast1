@@ -4,7 +4,7 @@ subtitle: "Details behind 30+ pivots, including how they knew it was time to piv
 date: "2024-05-07"
 type: "newsletter"
 tags: ["newsletter", "startups", "b2b", "career", "design", "leadership"]
-word_count: 667
+word_count: 697
 ---
 
 > ## Q: How do I know if I should pivot or stay the course?
@@ -21,7 +21,7 @@ To give the topic the time it deserves, I’m making “The art of the pivot” 
 
 Here’s a peek:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a1946b95-673b-4233-bb5c-e20119376d6d_6486x6966.png)
+![Image from The art of the pivot, part 1: The definitive list of successful pivots](https://substack-post-media.s3.amazonaws.com/public/images/a1946b95-673b-4233-bb5c-e20119376d6d_6486x6966.png)
 
 ## **→ [Check out the full document here](https://docs.google.com/spreadsheets/d/1OEJJbEF5LQS2edQNdJovoMKsbrZV_iEtpfUtU15ZwNs/edit#gid=246941585) ←**
 
@@ -45,7 +45,7 @@ As you explore [the document](https://docs.google.com/spreadsheets/d/1OEJJbEF5LQ
 
 [Leave a comment](https://www.lennysnewsletter.com/p/the-art-of-the-pivot-part-1-the-definitive/comments)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cf4287fc-6c97-446c-8616-05cca995648f_480x270.gif)
+![Image from The art of the pivot, part 1: The definitive list of successful pivots](https://substack-post-media.s3.amazonaws.com/public/images/cf4287fc-6c97-446c-8616-05cca995648f_480x270.gif)
 
 *Thank you to all of the founders and friends who helped me flesh out this document, including [Christina Cacioppo](https://twitter.com/christinacaci), [Dalton Caldwell](https://twitter.com/daltonc), [Jack Altman](https://twitter.com/jaltma), [Jason Citron](https://twitter.com/jasoncitron), [Spenser Skates](https://twitter.com/spenserskates), [Steve Chen](https://twitter.com/stevechen), and others.*
 

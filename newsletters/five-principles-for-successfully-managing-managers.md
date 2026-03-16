@@ -4,7 +4,7 @@ subtitle: "Why skip leads are the load-bearing pillars of your organization"
 date: "2025-05-20"
 type: "newsletter"
 tags: ["leadership", "design", "newsletter", "startups", "strategy", "analytics"]
-word_count: 3251
+word_count: 3323
 ---
 
 *👋 Welcome to a **✨ free monthly edition ✨** of my weekly newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lennybot](https://www.lennybot.com/) | [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[Courses](https://maven.com/lenny) | [Swag](https://lennyswag.com/)***
@@ -25,7 +25,7 @@ You can follow Saumil on [LinkedIn](https://www.linkedin.com/in/saumilmehta1/) a
 
 *P.S. If you prefer, you can listen to this post in convenient podcast form: [Spotify](https://open.spotify.com/show/0IIunA06qMtrcQLfypTooj) / [Apple](https://podcasts.apple.com/us/podcast/lennys-reads/id1810314693) / [YouTube](https://www.youtube.com/@lennysreads).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0afba8e7-e98c-40d9-89c3-b9a1c50d5730_2912x2129.jpeg)
+![Image from Five principles for successfully managing managers](https://substack-post-media.s3.amazonaws.com/public/images/0afba8e7-e98c-40d9-89c3-b9a1c50d5730_2912x2129.jpeg)
 
 Have you heard that old corporate chestnut “People don’t quit their jobs, they quit their managers”? Most of us have had the experience of hearing a friend or colleague vent about their manager’s lack of support, micromanagement, missing product sense, unfair feedback, or some other relationship problem that is as common as the day is long.
 
@@ -33,7 +33,7 @@ As I got more senior at Square—eventually leading all product, marketing, and 
 
 Over time, while the conversation stayed the same, my advice changed significantly. **Instead of focusing on the individual’s manager, I now always say, “Tell me about your manager’s manager.”** This person is also referred to as the “skip lead.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4d0446ab-6d5b-4e9d-9b29-662dce5df238_2913x2234.jpeg)
+![Image from Five principles for successfully managing managers](https://substack-post-media.s3.amazonaws.com/public/images/4d0446ab-6d5b-4e9d-9b29-662dce5df238_2913x2234.jpeg)
 
 My focused questioning on skip leads usually surprises people. But there is a reason for it, born of hard-won experience. In fact, I believe strongly that **all manager challenges are either directly or indirectly about the skip lead**.
 
@@ -45,7 +45,7 @@ Over the years, I’ve concluded that a lot of organizational leverage comes fro
 
 First, simply take a step back to recognize (and accept) that managing managers is a very **different set of skills and responsibilities than directly managing ICs**.Most people intuitively understand that the transition from IC to line manager is a role change with a steep learning curve. But the notion that the learning curve from line manager to manager of managers is just as steep—if not steeper—is highly counterintuitive. After all, they are *already* “in management.” Isn’t this just the same bag of tricks applied to a larger group?
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/14be7bf4-bfbf-4a3e-8e93-13f431b5b630_2913x1226.jpeg)
+![Image from Five principles for successfully managing managers](https://substack-post-media.s3.amazonaws.com/public/images/14be7bf4-bfbf-4a3e-8e93-13f431b5b630_2913x1226.jpeg)
 
 Nope. Not even close.
 
@@ -85,7 +85,7 @@ But in general, off-the-cuff solutions and strong opinions actually undermine yo
 
 The far better option, instead, is to listen carefully, ask lots of follow-up questions, and then actively work with your direct-report manager to do all the follow-up and actual direction-setting.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/19a3a9d4-1755-4fcd-9c9f-5cbbcc7e3a62_2913x1512.jpeg)
+![Image from Five principles for successfully managing managers](https://substack-post-media.s3.amazonaws.com/public/images/19a3a9d4-1755-4fcd-9c9f-5cbbcc7e3a62_2913x1512.jpeg)
 
 None of the above is in conflict with the recent exhortations to founder CEOs to engage in founder mode. Founder mode, done well, results in the founding CEO staying highly engaged and hands-on while also coaching and empowering the management chain. Founder mode done poorly is simply a recipe for undermining, disempowering, and creating chaos.
 
@@ -93,7 +93,7 @@ None of the above is in conflict with the recent exhortations to founder CEOs to
 
 The flip side of undermining your direct-report managers as a new skip lead is *covering* for your direct-report manager’s underperformance with your own bosses. Consider the following visual, which will feel very common to any PM who has worked in a large organization.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/57becc07-bcd1-4755-8665-e41e2531b732_2913x2428.jpeg)
+![Image from Five principles for successfully managing managers](https://substack-post-media.s3.amazonaws.com/public/images/57becc07-bcd1-4755-8665-e41e2531b732_2913x2428.jpeg)
 
 Even though the skip leader subconsciously (or even explicitly) knows that the line manager is struggling, confronting the issue head-on is hard—especially as a new skip. So the natural inclination is to quietly solve the issue themselves, pull double duty by taking on part of the line manager’s job, and then provide cover for the direct-report manager’s performance with others.
 
@@ -101,7 +101,7 @@ In fast-growing tech companies, this happens often. I’ve lost track of the num
 
 The better approach for the new skip leader is to (1) clearly report the underperformance and a plan to course correct up the management chain, (2) solicit feedback on the course correction from leaders up the management chain, and (3) set clear performance expectations with the direct-report manager.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a6f45c32-17a8-435c-8e53-f6d0c3a2947e_2913x2428.jpeg)
+![Image from Five principles for successfully managing managers](https://substack-post-media.s3.amazonaws.com/public/images/a6f45c32-17a8-435c-8e53-f6d0c3a2947e_2913x2428.jpeg)
 
 ## 5. Use task-relevant maturity (TRM) to delegate and review work
 
@@ -109,7 +109,7 @@ As we see from the principles so far, skip leads can be most successful when the
 
 But in practice, delegating well is very difficult. In most high-growth technology companies, the skip leader navigates a constantly changing landscape. Every few weeks, new projects are planned. A previously planned project that is now underway goes off the rails when engineers find unexpected problems. A large customer complains loudly to senior leadership, resulting in a fire drill. A senior IC in the midst of a critical project threatens to quit. An engineer and a designer get into a heated argument over a prototype. A sudden regulatory change threatens an upcoming country launch. As you can see, each of these projects—and the situations that surround them—varies widely in the level of effort and time required, the level of ambiguity and technical complexity, the number of teams involved, and potential impact to the company.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bf8fe209-68d8-439d-bb4c-ddf65ac91da7_2913x2106.jpeg)
+![Image from Five principles for successfully managing managers](https://substack-post-media.s3.amazonaws.com/public/images/bf8fe209-68d8-439d-bb4c-ddf65ac91da7_2913x2106.jpeg)
 
 To further complicate matters, projects and situations are only one half of the ledger. The skip lead also has to figure out which of their direct-report managers is best suited to take them on, because just as every project or situation is different, so is every line manager..
 
@@ -136,13 +136,13 @@ But delegation is only the first critical step. As Andy Grove reminds us in the 
 
 This 2-by-2 rubric can help skip leaders with post-delegation review across two key dimensions: uncertainty and impact. By clearly articulating the uncertainty of a project (e.g. a new 0-to-1 product offering, which by definition is highly uncertain) and the project’s impact (e.g. a key launch in the core product that can make or break the financial plan), skips can easily adapt their own review cadence after they initially delegate the project to a line manager.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/911008db-aac0-42e1-88b5-3f4a1e492c09_2913x2069.jpeg)
+![Image from Five principles for successfully managing managers](https://substack-post-media.s3.amazonaws.com/public/images/911008db-aac0-42e1-88b5-3f4a1e492c09_2913x2069.jpeg)
 
 For example, a project with low impact and low uncertainty can be easily delegated to a newer line manager and “forgotten” about. But a project with high impact and high uncertainty should be assigned to someone much more capable (i.e. with high TRM for the situation) *and* reviewed closely and continually.
 
 A common category of high-uncertainty, high-impact project involves multiple teams working together, cutting across line managers and maybe even across skip leads. Given the inherent difficulties of inter-team communication, competing priorities across teams as well as the number of line managers involved, it is the skip leader’s responsibility to continually review work after delegating to find problems as early as possible—and fix them.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/46e8f913-47b4-4dc8-b89d-79ce19757e01_2913x1589.jpeg)
+![Image from Five principles for successfully managing managers](https://substack-post-media.s3.amazonaws.com/public/images/46e8f913-47b4-4dc8-b89d-79ce19757e01_2913x1589.jpeg)
 
 ## In closing
 

@@ -4,12 +4,12 @@ subtitle: "A one-day in-person event for senior product leaders"
 date: "2024-07-29"
 type: "newsletter"
 tags: ["growth", "career", "design", "leadership", "ai", "newsletter"]
-word_count: 331
+word_count: 345
 ---
 
 I’m thrilled to announce that I’ll be hosting a very special one-day conference this fall in San Francisco, on Thursday, October 24. I’ve curated a speaker lineup of product and growth leaders who I deeply respect, and we’re aiming to have 1,000 senior product people in attendance. Want to be one of them? [Apply to attend now](https://lennyssummit.com/).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/88429159-a15f-4187-aeaf-ef2a000b3234_2392x5718.png)
+![Image from Announcing the Lenny & Friends Summit 🙌](https://substack-post-media.s3.amazonaws.com/public/images/88429159-a15f-4187-aeaf-ef2a000b3234_2392x5718.png)
 
 [Apply to attend](https://lennyssummit.com/)
 
@@ -33,7 +33,7 @@ If you’re just starting your career in product or growth, the content won’t 
 
 [Apply to attend](https://lennyssummit.com/)
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d41ed0fa-fc4b-430b-a1b9-44f583694e01_2276x1544.png)
+![Image from Announcing the Lenny & Friends Summit 🙌](https://substack-post-media.s3.amazonaws.com/public/images/d41ed0fa-fc4b-430b-a1b9-44f583694e01_2276x1544.png)
 
 I’m quite excited to make this a reality, and I hope to see you there.
 

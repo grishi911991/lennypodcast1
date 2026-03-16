@@ -4,7 +4,7 @@ subtitle: "Issue 76"
 date: "2021-05-04"
 type: "newsletter"
 tags: ["leadership", "design", "product-management", "strategy", "growth", "newsletter"]
-word_count: 2642
+word_count: 2723
 ---
 
 > ## Q: I’m just starting out as a PM and wondering what makes product managers *great*. What habits should I be building early on?
@@ -23,7 +23,7 @@ Don’t get overwhelmed by this list. There’s a lot here, yes, but you don’t
 
 ## 14 habits of highly effective product managers
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b394b161-ce55-4a6e-aa1f-fe2685e72c98_2048x1024.png)
+![Image from 14 habits of highly effective product managers](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b394b161-ce55-4a6e-aa1f-fe2685e72c98_2048x1024.png)
 
 #### 1. Great PMs take pride in the clarity and conciseness of their documents, emails, presentations, and meetings
 
@@ -35,7 +35,7 @@ They know that people judge the quality of their thinking by the quality of thei
 2. Leverage the [Minto Pyramid and the SCR framework](https://www.lennysnewsletter.com/p/minto-pyramid-principle-scr) when crafting an argument.
 3. Start a “[swipe file](https://www.inc.com/jessica-stillman/new-small-business-must-have-a-swipe-file.html)” where you save examples of well-executed documents, emails, presentations, etc. that you can later come back to for inspiration.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2826ed19-84ae-4ca1-909c-1d7b377bb4ad_1014x678.png)
+![Image from 14 habits of highly effective product managers](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/2826ed19-84ae-4ca1-909c-1d7b377bb4ad_1014x678.png)
 
 #### 2. Great PMs build an aura of “I’ve got this”
 
@@ -45,9 +45,9 @@ They rarely drop balls, they come prepared, and their colleagues know that when 
 
 1. Be very selective with what you take on (say *no*!), and spend more time than anyone else on the things you do take on.
 2. Prioritize *and* communicate: When you’re asked to do something new, first determine its priority (i.e. slot it into your already existing set of priorities) and then make sure to communicate that priority to the person (i.e. where it sits in your list of priorities). Both steps are essential to set accurate expectations.
-3. Keep a [Waiting For list](http://how-to-gtd.blogspot.com/2012/06/waiting-for-list.html) to avoid losing open threads.
+3. Keep a [Waiting For list](https://how-to-gtd.blogspot.com/2012/06/waiting-for-list.html) to avoid losing open threads.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c5fd2e68-1286-45ba-8faa-189e29636e61_1600x898.png)
+![Image from 14 habits of highly effective product managers](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c5fd2e68-1286-45ba-8faa-189e29636e61_1600x898.png)
 
 #### 3. Great PMs hold the bar high for the work they, and their teammates, do
 
@@ -69,7 +69,7 @@ They know that team dysfunction is often rooted in people simply having differen
 2. When you get a hint that team members are misaligned (e.g. quoting data not everyone has seen, optimizing for different goals, shifting priorities), just say, “We may be misaligned on this. What’s your understanding of X?”
 3. Create, and keep coming back to, a source-of-truth document that crystallizes the goal, the succinct problem being solved, key assumptions, and key decisions.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6021b36a-e202-4881-bc74-3efbd621b421_1172x596.png)
+![Image from 14 habits of highly effective product managers](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6021b36a-e202-4881-bc74-3efbd621b421_1172x596.png)
 
 #### 5. Great PMs always have a point of view, but loosely held
 
@@ -91,7 +91,7 @@ They know that there are always more ideas than time, and that the greatest gift
 2. Try using the phrase “ruthless prioritization” when prioritizing as a team or saying no to an ask.
 3. Align with your team and your manager on a single prioritized source-of-truth roadmap. All changes to the plan need to be updated here, which will automatically surface trade-offs and constraints.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8602c0db-65fd-42b3-bf5e-3e3625fc7f02_2504x832.png)
+![Image from 14 habits of highly effective product managers](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/8602c0db-65fd-42b3-bf5e-3e3625fc7f02_2504x832.png)
 
 #### 7. Great PMs endlessly look for blockers to unblock
 
@@ -123,7 +123,7 @@ They know that people don’t work at companies to pull levers, move metrics, or
 2. In kickoff meetings, find opportunities to remind the team how this random project enables the team/company to come closer to its mission.
 3. At the top of your roadmap documents, include your team vision or mission.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/528183ff-b94a-416c-994a-eb29e953e86c_1990x427.png)
+![Image from 14 habits of highly effective product managers](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/528183ff-b94a-416c-994a-eb29e953e86c_1990x427.png)
 
 #### 10. Great PMs speak with their customers regularly
 
@@ -135,7 +135,7 @@ They know that no matter how confident they are about what their customers want,
 2. Make an agreement that for any feature that takes more than X weeks to design and build, you first talk to five potential users/customers to validate the desirability of the feature.
 3. Build a one-on-one relationship with some of your larger customers, and use that connection to learn about their pain points, gather ideas, and get quick and raw feedback.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c3cf0081-d2d2-4bc1-b3e3-29ad9ee1fe16_4032x3024.jpeg)
+![Image from 14 habits of highly effective product managers](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c3cf0081-d2d2-4bc1-b3e3-29ad9ee1fe16_4032x3024.jpeg)
 
 #### 11. Great PMs anticipate what’s around the corner so that they can get ahead of it
 
@@ -167,7 +167,7 @@ They know that the success of a PM is measured primarily by the success of their
 2. Highlight team members’ achievements in your team meetings and email updates.
 3. Start a “#team-huzzah”-type Slack channel to celebrate wins, big and small.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fc818c17-661f-4ec4-a2b6-bf7f3d9e8c22_1272x726.png)
+![Image from 14 habits of highly effective product managers](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fc818c17-661f-4ec4-a2b6-bf7f3d9e8c22_1272x726.png)
 
 #### 14. Great PMs bring good vibes to the team
 
@@ -179,7 +179,7 @@ They know that they are the unofficial-but-de-facto leader of the team, and that
 2. Find something fun for the team to do regularly—a weekly happy hour, a monthly team-building event.
 3. Bring surprise and delight to regular events—a team band at your all-hands, goats on your Zoom calls, birthday surprises at your standup.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1aa40221-6cca-4919-bace-059b99c7d5e9_4032x3024.png)
+![Image from 14 habits of highly effective product managers](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1aa40221-6cca-4919-bace-059b99c7d5e9_4032x3024.png)
 
 Leave a comment if you’ve found any other habits to be essential for new PMs to build.
 

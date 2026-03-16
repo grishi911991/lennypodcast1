@@ -4,16 +4,16 @@ subtitle: "Biggest surprises, how to get started, what to look for when evaluati
 date: "2022-01-25"
 type: "newsletter"
 tags: ["startups", "design", "strategy", "growth", "career", "leadership"]
-word_count: 5825
+word_count: 5846
 ---
 
 > ## Q: I want to get into angel investing. How does one get started, and what’s surprised you most about it so far?
 
 Over the past five years, I’ve angel invested in over [140 companies](https://www.lennyrachitsky.com/investing). Twelve have grown into unicorns, 10 more are on track to get there this year, and I suspect many more will get there eventually.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/704355a9-40d6-41a6-a471-7ba6eb0febbb_1984x1366.png)
+![Image from Lessons from 140+ angel investments](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/704355a9-40d6-41a6-a471-7ba6eb0febbb_1984x1366.png)
 
-I’ve invested my own cash, [scout checks](https://superscout.co/programs), with the [Airbnb alumni syndicate](http://airangels.co/), and the [Airbnb alumni fund](https://www.wsj.com/articles/airbnb-alums-raise-early-stage-venture-capital-fund-11627903800). AngelList recently shared that I was in the [top 20 investors on their platform](https://www.angellist.com/blog/solo-capitalists-vs-vc-firms). All of that is not to say I’ve got it all figured out but rather that I’ve been very active, things seem to be going in the right direction, and, most importantly, I have a bunch of first-party data to learn from.
+I’ve invested my own cash, [scout checks](https://superscout.co/programs), with the [Airbnb alumni syndicate](https://airangels.co/), and the [Airbnb alumni fund](https://www.wsj.com/articles/airbnb-alums-raise-early-stage-venture-capital-fund-11627903800). AngelList recently shared that I was in the [top 20 investors on their platform](https://www.angellist.com/blog/solo-capitalists-vs-vc-firms). All of that is not to say I’ve got it all figured out but rather that I’ve been very active, things seem to be going in the right direction, and, most importantly, I have a bunch of first-party data to learn from.
 
 To answer your question, I’ve spent the past week reviewing all of my past investments, and below I’ve laid out my seven biggest surprises about angel investing so far. I’ve also included advice about getting started, a bit about how I evaluate startups, and, as a bonus, I’ve roped in a ton of my favorite angel investors to share their insights throughout.
 
@@ -55,7 +55,7 @@ Angel investing is much more about [not missing the big winners](https://www.ang
 
 Seven of my first 10 deals were in my friends’ companies. The other three came from other investors sharing a deal with me. As I’ve gotten more active, that ratio has reversed. Now the majority of investments I make come from other investors (mostly angels and solo capitalists).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/db0ab761-f578-44a0-aa17-ad4fd02039de_2114x1304.png)
+![Image from Lessons from 140+ angel investments](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/db0ab761-f578-44a0-aa17-ad4fd02039de_2114x1304.png)
 
 **Takeaway:** Increase your deal flow by building relationships with other active investors. The two best ways to build relationships are to:
 
@@ -64,11 +64,11 @@ Seven of my first 10 deals were in my friends’ companies. The other three came
 
 > #### “You can’t be a great investor if you don’t see any deals. Being a friendly collaborator with other investors is one of the best ways to see more investment opportunities. You essentially multiply the surface area of what you see. And if you share the companies you are most excited about with others, they will do the same, and you can build a good natural filter for deals.””
 >
-> #### —[Daniel Rumennik](http://linkedin.com/in/rumennik/), GP at AirAngels
+> #### —[Daniel Rumennik](https://linkedin.com/in/rumennik/), GP at AirAngels
 
 > #### “The best way to get deal access isn’t to be great with founders—it’s to have other investors think you’re great with founders. Build a high NPS with investors, since they have meaningfully more reach than an operator. But of course, fight hard to be great with founders too or else this will all crash down.”
 >
-> #### —[Aaron Schwartz](http://linkedin.com/in/aaroncharlesschwartz), investor, 3x founder
+> #### —[Aaron Schwartz](https://linkedin.com/in/aaroncharlesschwartz), investor, 3x founder
 
 Special shoutout to [Sriram](https://www.notion.so/sriramkri/Sriram-Krishnan-5a434396fb9d43bfaebce6aa5c1f5e01), [Dan](https://www.linkedin.com/in/rumennik/), [Jamie](https://twitter.com/jamiequint), [Todd](https://toddgoldberg.com/), [Siqi](https://twitter.com/blader), and [Julian](https://twitter.com/Julian) for sharing the most deals I’ve invested in 🤜🤛
 
@@ -203,7 +203,7 @@ All that being said, my single biggest winner was a low-signal investment. The n
 
 > #### “A few companies will generate most of your returns; the power law has been super-real for me. One company represents 85% of my gains, and the top 10 represent 95% of my gains (though most of my investments are early from the past 1-2 years).”
 >
-> #### —[Daniel Rumennik](http://linkedin.com/in/rumennik/), GP at AirAngels
+> #### —[Daniel Rumennik](https://linkedin.com/in/rumennik/), GP at AirAngels
 
 **Takeaway:** Optimize for not missing the 1,000x returns vs. avoiding losing bets. Which, coming back to the very first lesson, essentially means placing many bets. I’d guess you need to invest in at least 30 companies before you have a shot at getting into one rocket ship. This also means having the budget to invest in 30 companies. Plan ahead.
 
@@ -271,7 +271,7 @@ As a bonus, I asked my friends in the [First Round Angel Track](https://angeltra
 
 > #### “Don’t be afraid to start with little/no money. I started angel investing too late because I assumed I didn’t know enough, or didn’t think anyone would take small investors. My first few checks were $3K and $5K, and that’s only after I got the courage to even ask. Those investments gave me experience and courage to meet and invest in more founders. It compounds on itself over time. (AngelList makes this super-easy today.)”
 >
-> #### —[Daniel Rumennik](http://linkedin.com/in/rumennik/), GP at AirAngels
+> #### —[Daniel Rumennik](https://linkedin.com/in/rumennik/), GP at AirAngels
 
 > #### “Keep your early checks very small. Your first checks should be viewed as learning experiences. Write a detailed memo on why you invested and what you loved about the team. These will be invaluable as you start to understand what makes a great company and founder. Only then should you start to deploy larger sums of money.”
 >
@@ -279,7 +279,7 @@ As a bonus, I asked my friends in the [First Round Angel Track](https://angeltra
 
 > #### “Deal throughput is key. The more deals you see, the more you’ll be able to tune and home in on the opportunities that make sense for your investing criteria. At first you may feel the pressure to invest in a lot of what comes through (i.e. FOMO), something you’ll want to resist to balance out your portfolio, but as you see more, you’ll begin to understand the attributes that are attractive to you and become more selective. And the more you see, the more comfortable you will become when you do say yes or no.”
 >
-> #### —[Andrew Chen](http://www.linkedin.com/in/andrewfchen), investor and SVP at GlobalE
+> #### —[Andrew Chen](https://www.linkedin.com/in/andrewfchen), investor and SVP at GlobalE
 
 #### 2. Start with your network
 
@@ -311,7 +311,7 @@ As a bonus, I asked my friends in the [First Round Angel Track](https://angeltra
 >
 > #### —[Brett Berson](https://firstround.com/person/brett-berson/), Partner at First Round Capital
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/867ca546-1744-4493-b061-e3d59eb362f9_1821x1046.png)
+![Image from Lessons from 140+ angel investments](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/867ca546-1744-4493-b061-e3d59eb362f9_1821x1046.png)
 > #### “Most of the big winners in B2C are not ‘hot’ at the seed stage; there is low predictability.”
 >
 > #### —[Jeff Chang](https://www.linkedin.com/in/jeff-chang-82467459/), investor and advisor
@@ -370,7 +370,7 @@ Good luck!
 
 1. [How to Angel Invest, Part 1](https://nav.al/angel-1) by Naval
 2. [How to Angel Invest, Part 2](https://nav.al/angel-2) by Naval
-3. [How to be an angel investor](http://www.paulgraham.com/angelinvesting.html) by Paul Graham
+3. [How to be an angel investor](https://www.paulgraham.com/angelinvesting.html) by Paul Graham
 4. [Angel: How to Invest in Technology Startups](https://www.amazon.com/Angel-Invest-Technology-Startups-Timeless-Investor/dp/0062560700) by Jason Calacanis
 5. [Reading Social Proof Is an Art Form](https://spearhead.co/art) by Naval
 6. [Investing in Public: Non-Obvious Lessons from 100+ Angel Investments](https://sacerdoti.medium.com/investing-in-public-non-obvious-lessons-from-100-angel-investments-a5951985593e) by Tod Sacerdoti

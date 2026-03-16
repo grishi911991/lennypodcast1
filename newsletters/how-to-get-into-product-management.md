@@ -4,10 +4,10 @@ subtitle: "Figure out if this role is for you, how to make the move, and what sk
 date: "2019-06-14"
 type: "newsletter"
 tags: ["leadership", "product-management", "strategy", "design", "career", "startups"]
-word_count: 3841
+word_count: 3881
 ---
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ca1f772a-0fac-45d7-a303-ca0d4db7edf4_2400x1600.jpeg)
+![Image from How to get into product management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/ca1f772a-0fac-45d7-a303-ca0d4db7edf4_2400x1600.jpeg)
 
 The role of product manager (PM) is the most fascinating role within tech teams right now. PMs are closest to the center of the action, have a disproportionate amount of influence over key decisions, and often go on to start their own companies. It’s no surprise then that product management has begun to show up on lists of the [best](https://www.glassdoor.com/blog/best-jobs-in-america-2018/), [hottest](https://www.usnews.com/education/best-graduate-schools/top-business-schools/articles/hot-jobs-for-mba-graduates), and [most promising](https://blog.linkedin.com/2019/january/10/linkedins-most-promising-jobs-of-2019) careers in the U.S. (and not just in tech).
 
@@ -51,16 +51,16 @@ Based on my experience, and the many experiences [shared](https://twitter.com/l
 
 1. **Internal transition at a large company** — Generally the easiest and quickest route, but requires three things aligning — an internal transfer process of some kind, having a chance to demonstrate the skills outlined below, and most importantly an internal PM champion for your transition (generally your new manager). If two of three exist, find a way to make the third happen. Otherwise, pursue one of the other paths. More advice on how to execute this move [here](https://blog.hubspot.com/service/become-product-manager) and [here](https://www.quora.com/How-can-I-break-into-product-management-without-prior-experience-I-have-a-background-in-software-development-5+-years-and-an-MBA-from-a-Top-30-business-school-I%E2%80%99ve-been-turned-down-away-to-lack-of-experience-How-can-I-strengthen-my-candidature/answer/Ian-McAllister).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/615415d8-0559-43a4-9cbb-7d4a94c54802_1028x1152.png)
+![Image from How to get into product management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/615415d8-0559-43a4-9cbb-7d4a94c54802_1028x1152.png)
 2. **Finding a junior PM role at a large company** — Likely the most common route, but is limited to companies with [APM](https://medium.com/pminsider/product-management-digest-apm-3c2631683139) or [internship](https://www.linkedin.com/jobs/product-management-intern-jobs/) programs. This is an increasingly common route for MBA graduates (though an MBA [is not necessary](https://www.quora.com/Does-a-product-manager-need-an-MBA-Isnt-it-true-that-a-technical-guy-with-a-creative-bent-will-have-an-upper-hand-on-technical-software-products-than-a-management-guy-Isn%E2%80%99t-product-management-about-managing-the-product-not-people) to become a PM). If you don’t have an MBA, look into programs such as [Product School](https://www.productschool.com/) and [General Assembly](https://generalassemb.ly/education/product-management), and join communities like [PMHQ](https://productmanagerhq.com/join-the-community/%29). Otherwise, look for ways to practice the below skills in your current job. The key to this route is clearly demonstrating that you are smart, driven, and have raw strengths in a handful of the skills described below. More advice on how to land this [here](https://hackernoon.com/forget-the-mba-heres-the-fastest-way-to-become-a-product-manager-b3a230a7c055), [here](https://productcharles.com/how-to-get-into-product-management/), and [here](https://www.quora.com/How-do-you-get-into-a-product-management-role-with-no-prior-experience-as-a-PM).
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c1106afd-c40f-4151-8bcf-34b1b8921597_1032x1100.png)
+![Image from How to get into product management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c1106afd-c40f-4151-8bcf-34b1b8921597_1032x1100.png)
 3. **Joining a startup with a burning need** — The key to this route is having connections with startup founders, showing a lot of hustle, and delivering success when you are given the chance. Look for jobs at startups ([HN](https://news.ycombinator.com/jobs)/[AngelList](https://angel.co/jobs)), find a way to meet founders, and focus on developing the skills I lay out below. Having a very strong [growth mindset](https://fs.blog/2015/03/carol-dweck-mindset/) is key since you’ll have to learn how to do this job on the fly. In this path you can either start as a founding PM, or transition into it after doing the job for a while. The latter is how [Airbnb’s original head of product](https://www.linkedin.com/in/joebot) got into product management.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/22e78a72-ac7a-4a1d-9e5d-52f26841b25b_1056x1036.png)
+![Image from How to get into product management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/22e78a72-ac7a-4a1d-9e5d-52f26841b25b_1056x1036.png)
 4. **Starting your own company**—This is by far the most work-intensive path, and rarely planned, but hey, it works. This is how I personally got into product management. CEOs often become PMs after an acquisition since the job is very similar. Alternatively, founders can take on the PM role at their own company as the company grows. I wouldn’t actually recommend prioritizing this route to becoming a PM, but it’s something to keep in mind when starting a company.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6c6a2df2-a943-4a8b-96e8-a7a016b325bf_1046x998.png)
+![Image from How to get into product management](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6c6a2df2-a943-4a8b-96e8-a7a016b325bf_1046x998.png)
 
 Though this career transition often seems mysterious and random, it should give you comfort that every product manager working today has gone through this transition in one form or another. If you are still skeptical that you can make this happen, here are stories from PMs that came from [engineering](https://medium.com/pminsider/my-path-to-product-management-ed322881be53), [design](https://uxdesign.cc/how-i-transitioned-from-ux-to-product-management-14775167f249), [data science](https://medium.com/@treycausey/why-good-data-scientists-make-good-product-managers-and-why-theyll-be-a-little-uncomfortable-155bb9687f3), [user research](https://medium.com/@randomateo/what-it-s-like-to-switch-from-user-research-product-management-fc78649be16b), [program manager](https://medium.com/@womeninproduct/ask-wip-how-do-you-transition-from-a-program-manager-role-into-a-product-manager-f2684ad13e17), [consulting](https://medium.com/career-relaunch/transitioning-from-consulting-to-product-management-shit-is-hard-efdd87f992ae), [sales](https://product.voxmedia.com/2017/6/8/15762566/shifting-gears-from-sales-to-product-management), [marketing](https://hackernoon.com/from-marketing-to-product-management-3de21282c7ce), and [business school](https://blog.usejournal.com/how-to-get-into-product-management-esp-for-the-mba-folks-4374bab31be8).
 
@@ -74,19 +74,19 @@ The job of a product manager is to marshal the resources of their team to driv
 
 > A good strategy is a set of actions that is credible, coherent, and focused on overcoming the biggest hurdle(s) in achieving a particular objective.
 >
-> — [Richard Rumelt](http://goodbadstrategy.com/)
+> — [Richard Rumelt](https://goodbadstrategy.com/)
 
 **Some recommendations for developing your strategic thinking:**
 
 - Ask the best PMs you know to talk you through the vision and strategy they developed for a recent product initiative (they’ll be excited to share, trust me)
 - Take a problem your current company (or friend) is having and come up with a [framework](https://www.producttalk.org/2016/08/opportunity-solution-tree/) that breaks the problem into solvable chunks
-- Learn about [the difference between vision, mission and strategy](http://boz.com/articles/strategy-tactics.html)
+- Learn about [the difference between vision, mission and strategy](https://boz.com/articles/strategy-tactics.html)
 - Read [WTF is Strategy?](https://hackernoon.com/wtf-is-a-strategy-bcaa3fda9a31) by [Vince Law](https://medium.com/@vincelawco)
 - Read [How to Become a Strategic Leader](https://sloanreview.mit.edu/article/how-to-become-a-strategic-leader/) by [Julie Zhuo](https://medium.com/@joulee)
 - Read [Applying Leverage as a Product Manager](https://blackboxofpm.com/applying-leverage-as-a-product-manager-ffad4a99db24) by [Brandon Chu](https://medium.com/@brandonmchu)
 - Read [A Three-Step Framework For Solving Problems](https://uxdesign.cc/how-to-solve-problems-6bf14222e424) by me 🙃
 - Read about and practice [Amazon’s working backwards strategy](https://www.quora.com/What-is-Amazons-approach-to-product-development-and-product-management)
-- Buy and read [Good Strategy, Bad Strategy](https://www.amazon.com/dp/B004J4WKEC/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1) by [Richard Rumelt](http://www.anderson.ucla.edu/faculty-and-research/strategy/faculty/rumelt)
+- Buy and read [Good Strategy, Bad Strategy](https://www.amazon.com/dp/B004J4WKEC/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1) by [Richard Rumelt](https://www.anderson.ucla.edu/faculty-and-research/strategy/faculty/rumelt)
 
 #### 2. Executing, getting shit done ✅
 
@@ -101,14 +101,14 @@ A PM that is good at nothing else but execution is valuable to a team, while a t
 - You’ll only learn how to execute by doing. Find a friendly PM and ask to take on the “[project management](https://medium.com/paymo/product-manager-vs-project-manager-b4ac603d872a)” duties for one of their projects (pro tip: don’t ever call a *product*manager a *project* manager 😳).
 - Pay attention to people around you that are good at shipping — how do they run meetings, how do they address issues as they arise, what systems do they use to keep their team aligned?
 - Learn about OKRs and goal setting by reading [Measure What Matters](https://www.amazon.com/dp/B078FZ9SYB/ref=dp-kindle-redirect?_encoding=UTF8&btkr=1) by [John Doerr](https://medium.com/u/9ee9b0ebeddf)
-- As [Sachin Rekhi](https://medium.com/u/bb06de487a5b) [suggests](http://www.sachinrekhi.com/how-am-i-going-to-move-my-product-forward-today), regularly ask yourself “how am I going to move my product forward today?”
+- As [Sachin Rekhi](https://medium.com/u/bb06de487a5b) [suggests](https://www.sachinrekhi.com/how-am-i-going-to-move-my-product-forward-today), regularly ask yourself “how am I going to move my product forward today?”
 - Read [Building Products](https://medium.com/the-year-of-the-looking-glass/building-products-91aa93bea4bb) by [Julie Zhuo](https://medium.com/@joulee)
 - Read [A Product Manager’s Job](https://medium.com/@joshelman/a-product-managers-job-63c09a43d0ec) by [Josh Elman](https://medium.com/@joshelman)
 - Read about [Sheryl Sandberg’s Career Advice](https://www.inc.com/justin-bariso/sheryl-sandberg-just-gave-some-brilliant-career-ad.html)
 
 #### 3. **Communication** 🗣
 
-Engineers code, designers produce designs, and product managers …communicate. Everything you do as a product manager is done through writing, speaking, and meetings. As [Boz](https://en.wikipedia.org/wiki/Andrew_Bosworth) puts it, “[communication](http://boz.com/articles/communication-is-the-job.html)*[is](http://boz.com/articles/communication-is-the-job.html)*[the job](http://boz.com/articles/communication-is-the-job.html).” You can never be *too* good at this, and it’s very difficult to over-communicate.
+Engineers code, designers produce designs, and product managers …communicate. Everything you do as a product manager is done through writing, speaking, and meetings. As [Boz](https://en.wikipedia.org/wiki/Andrew_Bosworth) puts it, “[communication](https://boz.com/articles/communication-is-the-job.html)*[is](https://boz.com/articles/communication-is-the-job.html)*[the job](https://boz.com/articles/communication-is-the-job.html).” You can never be *too* good at this, and it’s very difficult to over-communicate.
 
 > The burden of communicating among teams, in between departments, and being the go-to get-it-done-guy/gal for CEOs and managers — it all tends to fall heavily on the Product Manager’s shoulders. Product Managers are the linchpins of their organizations. The fillers of “the white space” — the processes and tasks that need to happen, but for which no one is specifically responsible.
 >
@@ -135,7 +135,7 @@ Generally, PMs have all of the responsibility without any actual authority. It�
 - Watch PMs around you closely — how do they get things done when they don’t actually manage anyone on the team?
 - Find a small project that you can lead, ideally working closely with a PM mentor
 - Foster culture within whatever team you are on. Establishing fun rituals and customs, plan outings, and create a lasting identity for your team.
-- Read [The Most Underrated Product Management Skill: Influence Without Authority](http://www.sachinrekhi.com/the-most-underrated-product-management-skill-influence-without-authority) by [Sachin Rekhi](https://medium.com/@sachinrekhi)
+- Read [The Most Underrated Product Management Skill: Influence Without Authority](https://www.sachinrekhi.com/the-most-underrated-product-management-skill-influence-without-authority) by [Sachin Rekhi](https://medium.com/@sachinrekhi)
 - Read [10 Traits of Great PMs](https://medium.com/@noah_weiss/10-traits-of-great-pms-a7776cd3d9cd) by [Noah Weiss](https://medium.com/@noah_weiss)
 - Read [What Makes a Great Product Manager](https://hackernoon.com/what-makes-a-great-product-manager-3c1d03b90356) by [Lawrence Ripsher](https://medium.com/@ripsher)
 - Read [What distinguishes the Top 1% of product managers from the Top 10%?](https://www.quora.com/What-distinguishes-the-Top-1-of-product-managers-from-the-Top-10/answer/Ian-McAllister?srid=3wR&st=ns) by [Ian McAllister](https://medium.com/@ianmcall)
@@ -157,7 +157,7 @@ Teams generally look to the PM to help them reach decisions. Expect to be making
 - Always have a perspective on a decision (your own POV), but also be ready to change your mind given new information
 - Read about [Type-1 and Type-2 decisions](https://www.inc.com/jeff-haden/amazon-founder-jeff-bezos-this-is-how-successful-people-make-such-smart-decisions.html)
 - Read [Making Good Decisions as a Product Manager](https://blackboxofpm.com/making-good-decisions-as-a-product-manager-c66ddacc9e2b) by [Brandon Chu](https://medium.com/@brandonmchu)
-- Read [The Art of Decision Making as a Product Manager](http://www.sachinrekhi.com/the-art-of-decision-making-as-a-product-manager) by [Sachin Rekhi](https://medium.com/@sachinrekhi)
+- Read [The Art of Decision Making as a Product Manager](https://www.sachinrekhi.com/the-art-of-decision-making-as-a-product-manager) by [Sachin Rekhi](https://medium.com/@sachinrekhi)
 - Read [The Agony and Ecstasy of Building with Data](https://medium.com/the-year-of-the-looking-glass/the-agony-and-ecstasy-of-building-with-data-56215764d67c) by [Julie Zhuo](https://medium.com/@joulee)
 - Read [Your Job is Not to Make Every Possible Customer Happy](https://thinkgrowth.org/your-job-is-not-to-make-every-possible-customer-happy-f59a59595af) by [Steve Blank](https://medium.com/@sgblank)
 - Read [Product strategy means saying no](https://www.intercom.com/blog/product-strategy-means-saying-no/) by [Des Traynor](https://medium.com/@destraynor)

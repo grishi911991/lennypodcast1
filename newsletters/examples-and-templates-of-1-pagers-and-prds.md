@@ -1,5 +1,6 @@
 ---
 title: "Examples and templates of 1-Pagers and PRDs"
+subtitle: "I’m looking for a structure I can borrow and inspiration for what great looks like"
 date: "2021-08-31"
 type: "newsletter"
 tags: ["design", "newsletter", "leadership", "product-management", "engineering", "growth"]

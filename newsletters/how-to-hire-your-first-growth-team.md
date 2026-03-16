@@ -4,7 +4,7 @@ subtitle: "Practical advice from 12 world-class growth experts, including Lauryn
 date: "2023-08-22"
 type: "newsletter"
 tags: ["growth", "leadership", "design", "startups", "strategy", "b2b"]
-word_count: 3839
+word_count: 3884
 ---
 
 *Scheduling note: We’ll resume the “Kickstarting and scaling a B2B startup” series next week.*
@@ -15,7 +15,7 @@ This is a question that’s been asked and answered many times but, tbh, never s
 
 *Elena is a growth advisor and angel investor—you can find her on [LinkedIn](https://www.linkedin.com/in/elenaverna/) and [Twitter](https://twitter.com/ElenaVerna), and don’t miss her amazing newsletter, [Elena’s Growth Scoop](https://elenaverna.substack.com/). Andrea is a partner at General Catalyst, investing in early-stage B2B startups, who loves helping companies think about product and growth strategy—you can find her on [LinkedIn](https://www.linkedin.com/in/andreashuyuwang/) and [Twitter](https://twitter.com/AndreaShuyuWang).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0c489b8d-d512-47ac-bc63-188b91a423f9_8000x4000.png)
+![Image from How to hire your first growth team](https://substack-post-media.s3.amazonaws.com/public/images/0c489b8d-d512-47ac-bc63-188b91a423f9_8000x4000.png)
 
 Growth, as a function, is only a decade old. Many companies are establishing growth teams for the very first time, and there’s still very little practical advice for thinking through the timing and sequence of building your first growth team.
 
@@ -68,7 +68,7 @@ It is important not to hire growth team members just to “accelerate growth,”
 
 Suggestions on whom to hire depending on the problem:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/7ecb9b3e-1e46-4e21-a283-48f2f06cc4ce_1276x774.png)
+![Image from How to hire your first growth team](https://substack-post-media.s3.amazonaws.com/public/images/7ecb9b3e-1e46-4e21-a283-48f2f06cc4ce_1276x774.png)
 
 ## A growth leader should not be your first hire
 
@@ -99,7 +99,7 @@ Centralized growth teams are optimized for velocity.
 
 **Reporting structure:** Growth marketing, product, and analytics report to a Head of Growth. Dedicated engineering and design resources are embedded in the team or may even report directly to the Head of Growth. The reporting structure can be either reporting to the CEO or a Marketing/Product/Revenue leader.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ea80e9c3-f2db-4d6b-9b26-a20bdc8ac25f_1016x490.png)
+![Image from How to hire your first growth team](https://substack-post-media.s3.amazonaws.com/public/images/ea80e9c3-f2db-4d6b-9b26-a20bdc8ac25f_1016x490.png)
 
 **Superpower:** Velocity. They operate as a lean, mean, execution-hungry machine.
 
@@ -136,7 +136,7 @@ Decentralized growth teams operate as tribes and are optimized for fostering a g
 
 **Reporting structure:** Each growth marketer or PM reports to their respective function (growth product into Product and growth marketing into Marketing), coming together as a “growth tribe.”
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/540ca6ef-7b73-488d-9fe9-f7f116d034cf_1018x546.png)
+![Image from How to hire your first growth team](https://substack-post-media.s3.amazonaws.com/public/images/540ca6ef-7b73-488d-9fe9-f7f116d034cf_1018x546.png)
 
 **Superpower:** By building a decentralized growth tribe, you can cultivate a culture of growth throughout your organization, as members from various teams come together to share their expertise and insights. This collaborative approach leads to a more holistic understanding of growth opportunities. It also fosters a sense of ownership and accountability for driving growth, ultimately leading to more sustainable and scalable growth over the long term.
 
@@ -220,7 +220,7 @@ To conclude, our advice on structuring and hiring a growth team:
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people who are passively open to new opportunities. I hand-review every application, and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
+![Image from How to hire your first growth team](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

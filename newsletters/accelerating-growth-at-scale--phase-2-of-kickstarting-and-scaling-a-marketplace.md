@@ -4,7 +4,7 @@ subtitle: "Insights from today's biggest marketplaces, including Airbnb, DoorDas
 date: "2019-12-13"
 type: "newsletter"
 tags: ["growth", "strategy", "newsletter", "design", "b2b", "go-to-market"]
-word_count: 1748
+word_count: 1761
 ---
 
 > “Mike Pao, GM of Uber in Boston, was having trouble getting supply to show up at 3am when people were leaving bars. So he sent an email to all of the drivers in Boston: We will manually double your payments if you drive at night, ignore your receipts. It worked. All of the other cities started to copy it, and then eventually it was implemented in HQ. **That’s how surge pricing was invented.**”
@@ -30,7 +30,7 @@ To me, this was one of the most interesting areas to explore because I’ve neve
 
 This isn’t to say that other tactics will never have impact for *your* business — just that these eight levers were the only impactful and scalable levers for these seventeen companies. Here’s a cheatsheet:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b8c15f9c-db9f-43f5-a7a8-a686c3b69215_2136x761.png)
+![Image from Accelerating Growth at Scale 🔥 Phase 2 of Kickstarting and Scaling a](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/b8c15f9c-db9f-43f5-a7a8-a686c3b69215_2136x761.png)
 
 *Note: To simplify, I’ve merged supply and demand growth levers into a single list.*
 

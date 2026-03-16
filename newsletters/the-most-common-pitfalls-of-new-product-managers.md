@@ -4,7 +4,7 @@ subtitle: "The Coordinator, The Dictator, The Dreamer, The Feature Factory, and 
 date: "2021-12-07"
 type: "newsletter"
 tags: ["leadership", "product-management", "strategy", "design", "newsletter", "organization"]
-word_count: 1644
+word_count: 1654
 ---
 
 > ## Q: I just became a product manager. What would you say are the most common pitfalls of new PMs?
@@ -13,7 +13,7 @@ Being a new product manager is a lot like being a new President. You’re thrust
 
 The good news is that, unlike the presidency, there are only a handful of pitfalls that trip new PMs up. Also no big red button. Avoid these pitfalls and you’ll have a great shot at ~~re-election~~ keeping your job:
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c3fdfe00-4f3e-4f46-b66a-e3a3d59e7c85_2048x1024.png)
+![Image from The most common pitfalls of new product managers](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/c3fdfe00-4f3e-4f46-b66a-e3a3d59e7c85_2048x1024.png)
 
 ### Pitfall #1: The Coordinator
 
@@ -71,7 +71,7 @@ The flip side of the above is the PM who equates shipping with success. “Look 
 
 ### Pitfall #5: The Busted Umbrella
 
-And finally, there’s a reason PMs are often called “shit umbrellas.” It’s their job to shield their teams from stupid shit. Like time-sucking questions, unnecessary drama, and the whims of execs. People outside your team have no idea how much impact their ad hoc asks and “quick” questions have on the team. It’s your job to help them see this, and to protect your team from them. Help your [makers](http://www.paulgraham.com/makersschedule.html) (e.g. engineers, designers, etc.) stay focused and in flow. Unfurl your shit umbrella.
+And finally, there’s a reason PMs are often called “shit umbrellas.” It’s their job to shield their teams from stupid shit. Like time-sucking questions, unnecessary drama, and the whims of execs. People outside your team have no idea how much impact their ad hoc asks and “quick” questions have on the team. It’s your job to help them see this, and to protect your team from them. Help your [makers](https://www.paulgraham.com/makersschedule.html) (e.g. engineers, designers, etc.) stay focused and in flow. Unfurl your shit umbrella.
 
 **Signs you are pitfalling:**
 

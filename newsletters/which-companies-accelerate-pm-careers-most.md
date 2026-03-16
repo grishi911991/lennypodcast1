@@ -4,7 +4,7 @@ subtitle: "A first-ever deep dive into the impact 50+ companies have had on alum
 date: "2024-12-10"
 type: "newsletter"
 tags: ["career", "design", "startups", "product-management", "leadership", "newsletter"]
-word_count: 2075
+word_count: 2219
 ---
 
 When people ask me where they should try to go work, outside of rolling the dice on the next rocket ship, I encourage them to find the company that (1) is best at teaching them the craft of product management and (2) has a track record of creating an inflection in the careers of the PMs who’ve worked there. The problem is, I’ve never really known which companies do this. Until now.
@@ -32,11 +32,11 @@ Out of this, we triangulated a list of top 10 companies for accelerating your PM
 
 ## The raw data
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/bcf63cf8-3cea-40fc-9e77-54e94b31b9bf_1457x2339.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/c854a9b6-5d60-414a-9aa0-c2bb512deb56_1457x2213.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/1f18cacb-df5b-466b-ac72-cc53121cb782_1457x2382.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/3f4e04a4-a501-459b-bdc1-856453a5c6c5_1457x2382.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/e9d85f2b-6a93-4bf7-8afa-0be4dcd6d530_1457x2226.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/a11d0488-c500-476a-a548-cbd593d456fc_1457x1919.jpeg)![](https://substack-post-media.s3.amazonaws.com/public/images/91414096-5142-4c8e-8e76-03107b1cde4b_1457x2171.jpeg)
+![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/bcf63cf8-3cea-40fc-9e77-54e94b31b9bf_1457x2339.jpeg)![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/c854a9b6-5d60-414a-9aa0-c2bb512deb56_1457x2213.jpeg)![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/1f18cacb-df5b-466b-ac72-cc53121cb782_1457x2382.jpeg)![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/3f4e04a4-a501-459b-bdc1-856453a5c6c5_1457x2382.jpeg)![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/e9d85f2b-6a93-4bf7-8afa-0be4dcd6d530_1457x2226.jpeg)![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/a11d0488-c500-476a-a548-cbd593d456fc_1457x1919.jpeg)![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/91414096-5142-4c8e-8e76-03107b1cde4b_1457x2171.jpeg)
 
 ## Summary
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b48a89c4-4536-447a-ac26-9f3929dc0170_2912x2126.png)
+![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/b48a89c4-4536-447a-ac26-9f3929dc0170_2912x2126.png)
 
 ## **Top 10 companies that most accelerate a PM’s career**
 
@@ -48,7 +48,7 @@ Revolut, founded in 2015 and headquartered in London, is a global neobank and fi
 
 They topped the list with the most impressive all-around stats, ranking in the top 10 in six different categories.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a648f015-1433-42a2-92ae-1262be697a1f_1457x2383.jpeg)
+![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/a648f015-1433-42a2-92ae-1262be697a1f_1457x2383.jpeg)
 
 #### **2. [N26](https://n26.com/)**
 
@@ -56,7 +56,7 @@ N26, founded in 2013 and headquartered in Berlin, is a neobank that offers onlin
 
 N26 is especially strong at launching product leaders, ranking first in both CPO rate and Head of Product rate, and in the top 10 in four other categories.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/479d17ff-7e49-49d1-a74e-786a45918858_1457x2383.jpeg)
+![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/479d17ff-7e49-49d1-a74e-786a45918858_1457x2383.jpeg)
 
 #### **3. [eBay](https://www.ebay.com/)**
 
@@ -64,7 +64,7 @@ eBay, founded in 1995, is an online marketplace for buying and selling goods, wi
 
 eBay ranking this highly is one of the most surprising results from this analysis. It beat out every FAANG company and then some, ranking in the top 10 in four different categories, including first in most promotions after leaving.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/5202f851-47cb-4225-af5f-b8d91cb0fb7c_1457x1675.jpeg)
+![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/5202f851-47cb-4225-af5f-b8d91cb0fb7c_1457x1675.jpeg)
 
 #### **4. [Plaid](https://plaid.com/)**
 
@@ -72,7 +72,7 @@ Plaid, founded in 2013, makes it easy to connect your bank to apps that you use,
 
 Plaid is one of the smallest and also one of the newest companies on this list to rank highly, making it particularly impressive.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/0f32cdec-f57c-4e4b-8235-a5780c36c1b2_1457x1675.jpeg)
+![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/0f32cdec-f57c-4e4b-8235-a5780c36c1b2_1457x1675.jpeg)
 
 *Not shown, but they were also 13th at Most Promotions.*
 
@@ -82,7 +82,7 @@ Intercom, founded in 2011, is an AI-first customer service and messaging platfor
 
 Intercom is one the smallest companies on this list to rank highly, and shows strength in many attributes.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b2c6397c-fa0a-48ab-a27b-d548b975196c_1457x1675.jpeg)
+![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/b2c6397c-fa0a-48ab-a27b-d548b975196c_1457x1675.jpeg)
 
 #### **6. [Intuit](https://www.intuit.com/)**
 
@@ -90,7 +90,7 @@ Intuit, founded in 1983, builds financial software products such as TurboTax, Qu
 
 Intuit is the oldest and largest company to rank highly, and is especially good at incubating product leaders.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2744014a-9527-4275-ad58-265780bae68c_1457x1675.jpeg)
+![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/2744014a-9527-4275-ad58-265780bae68c_1457x1675.jpeg)
 
 *Not shown, but they were also 11th at Founder Rate.*
 
@@ -100,7 +100,7 @@ LinkedIn, founded in 2002, is the world’s largest online professional network,
 
 For a larger, older company, LinkedIn is notably impressive at minting founders, beating out companies like Uber, Meta, and Stripe.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/2821d10b-41d6-49cb-9197-45211cb40c05_1457x1674.jpeg)
+![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/2821d10b-41d6-49cb-9197-45211cb40c05_1457x1674.jpeg)
 
 *Not shown, but they were also 11th at CPO Rate.*
 
@@ -110,7 +110,7 @@ Palantir, founded in 2003, builds tools for government, defense, health care, an
 
 Palantir is a standout at fostering founders (ranking first by far) and first PMs at other companies.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/246873fb-1fa8-4a1d-a0cb-7a1c186f2efd_1457x1674.jpeg)
+![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/246873fb-1fa8-4a1d-a0cb-7a1c186f2efd_1457x1674.jpeg)
 
 #### **9. [Deel](https://www.deel.com/)**
 
@@ -118,7 +118,7 @@ Deel, founded in 2019, offers an HR-tech platform for global hiring, payroll, an
 
 Deel is the newest company on this list to rank highly and, alongside Discord, seems to accelerate the rate of promotions of their alumni PMs most.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a8630360-b610-4f0a-906d-cf16fcae0457_1457x967.jpeg)
+![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/a8630360-b610-4f0a-906d-cf16fcae0457_1457x967.jpeg)
 
 #### **10. [Discord](https://discord.com/)**
 
@@ -126,7 +126,7 @@ Discord, founded in 2015, is a voice, video, and text chat app, with around 600 
 
 Discord is the smallest of the companies on this list to rank highly, and is punching well above its weight.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d2bf6f95-49cd-4c70-a3df-2c2119b0961d_1457x967.jpeg)
+![Image from Which companies accelerate PM careers most](https://substack-post-media.s3.amazonaws.com/public/images/d2bf6f95-49cd-4c70-a3df-2c2119b0961d_1457x967.jpeg)
 
 #### **Notable mentions**
 

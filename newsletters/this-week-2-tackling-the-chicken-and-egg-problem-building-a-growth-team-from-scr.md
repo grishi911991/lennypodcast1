@@ -1,5 +1,6 @@
 ---
 title: "This Week #2: Tackling the chicken-and-egg problem, building a growth team from scratch, and addressing overlap with PM peers 🤔"
+subtitle: "Thank you for all of the feedback and kind words so far"
 date: "2019-09-24"
 type: "newsletter"
 tags: ["leadership", "growth", "design", "strategy", "newsletter", "product-management"]

@@ -1,9 +1,10 @@
 ---
 title: "Turning around an underperforming team - Issue 17"
+subtitle: "Hello and welcome to another edition of my weekly newsletter"
 date: "2020-03-10"
 type: "newsletter"
 tags: ["leadership", "newsletter", "strategy", "career", "growth", "design"]
-word_count: 1357
+word_count: 1366
 ---
 
 Hello and welcome to another edition of my weekly newsletter. My name is [Lenny](https://twitter.com/lennysan), and each week I tackle reader questions about product, growth, working with humans, and anything else that’s stressing you out at the office.
@@ -14,7 +15,7 @@ Send me your questions (just reply to this email or [DM me](https://twitter.com
 
 ## Q: I'm joining a new team that has a history of underperformance and lots of execution issues. What advice do you have for joining a turnaround situation like this one?
 
-[![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6f24c672-b826-4790-b010-83ade4e29cdc_1080x743.jpeg)](https://substackcdn.com/image/fetch/$s_!SGqS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F6f24c672-b826-4790-b010-83ade4e29cdc_1080x743.jpeg)
+[![Image from Turning around an underperforming team - Issue 17](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/6f24c672-b826-4790-b010-83ade4e29cdc_1080x743.jpeg)](https://substackcdn.com/image/fetch/$s_!SGqS!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F6f24c672-b826-4790-b010-83ade4e29cdc_1080x743.jpeg)
 
 Hold on for a wild ride 🎢
 

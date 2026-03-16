@@ -4,7 +4,7 @@ subtitle: "Cem Kansu on Duolingo’s unique team structure, steady planning cade
 date: "2023-03-21"
 type: "newsletter"
 tags: ["leadership", "design", "growth", "organization", "product-management", "engineering"]
-word_count: 4356
+word_count: 4446
 ---
 
 On the heels of what is now my second most popular post of all time ([How Duolingo reignited user growth](https://www.lennysnewsletter.com/p/how-duolingo-reignited-user-growth) by [Jorge Mazal](https://www.linkedin.com/in/jorgemazal/) 🔥), I’m excited to share a deep dive into the day-to-day workings of how Duolingo builds product.
@@ -19,7 +19,7 @@ A big thank-you to Cem for answering all of my questions. For more, make sure to
 
 *with Cem Kansu*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f664390a-4597-43a8-8b3e-70079149efab_2400x3600.jpeg)
+![Image from How Duolingo builds product](https://substack-post-media.s3.amazonaws.com/public/images/f664390a-4597-43a8-8b3e-70079149efab_2400x3600.jpeg)
 
 ### **1. How is your product org structured? And how has this evolved over time?**
 
@@ -38,7 +38,7 @@ Zooming out, all Product teams are part of “areas.” An area is a group of pr
 
 Here is the current list of product areas and the teams within them:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/cd97f5c8-c1e1-4807-bbb9-e06637480eb8_1600x900.png)
+![Image from How Duolingo builds product](https://substack-post-media.s3.amazonaws.com/public/images/cd97f5c8-c1e1-4807-bbb9-e06637480eb8_1600x900.png)
 
 While all of our teams are metrics-driven, we tend to structure product teams as either (1) metric-based or (2) feature-based. Metric-based teams are structured around clear metrics that impact something the company wants to improve, like revenue or DAUs. For example:
 
@@ -61,7 +61,7 @@ Obviously it’s harder to measure success with feature-based teams, but we’ve
 
 In terms of our reporting structure for product management, here’s a chart that displays what it looks like for PMs on the retention team, which is part of the growth area:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/85175ce1-1cfb-4725-84f3-9d12409f405d_1600x901.png)
+![Image from How Duolingo builds product](https://substack-post-media.s3.amazonaws.com/public/images/85175ce1-1cfb-4725-84f3-9d12409f405d_1600x901.png)
 
 In our org structure, all of Product Management, Product Ops, and UX Research are part of Duolingo’s larger Product organization, and they report up to me. I report to our CEO.
 
@@ -91,11 +91,11 @@ We follow this OKR timeline closely but not super-strictly. In reality, the team
 
 In writing OKRs, here is a summary of the best practices we follow:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/91f91439-25d2-4812-9d5a-8c19f20faf0a_1600x900.png)
+![Image from How Duolingo builds product](https://substack-post-media.s3.amazonaws.com/public/images/91f91439-25d2-4812-9d5a-8c19f20faf0a_1600x900.png)
 
 In the end, our OKRs will end up looking something like this for a product area—this would be an example of a revenue-based set of OKRs (numbers are made up):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/678b59b6-cae3-4685-9b00-c304b3550494_1600x899.png)
+![Image from How Duolingo builds product](https://substack-post-media.s3.amazonaws.com/public/images/678b59b6-cae3-4685-9b00-c304b3550494_1600x899.png)
 
 We’ve had quarterly OKRs for as long as I can remember, but as the number of product teams grew, we evolved the process to match our needs. In the earlier days, when Duolingo had only a few product teams, OKRs were simply product teams writing their OKRs down on a spreadsheet and getting feedback from senior leaders to finalize. The whole process took a few days.
 
@@ -109,7 +109,7 @@ We have two main planning cycles: quarterly OKRs for all teams/areas (described 
 
 For the yearly OKR process, around October each year the senior leadership team comes together to set the company OKRs for the next calendar year. The yearly company OKRs define our biggest strategic bets and highest-priority investments for the next year. Here is an example screenshot of what our company OKRs looked like for 2022 for DAU growth (numbers are X’ed out):
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a9a2dfae-ba81-49a5-8719-c964a4dd5848_1600x900.png)
+![Image from How Duolingo builds product](https://substack-post-media.s3.amazonaws.com/public/images/a9a2dfae-ba81-49a5-8719-c964a4dd5848_1600x900.png)
 
 Our Strategy and Biz Ops team leads the coordination for the yearly company OKR process. It takes us one to two months from the first draft to getting to finalized yearly company OKRs. During this process, we assign senior leaders to own the finalizing and reporting of these OKRs; we call them “key result facilitators.” For example, Manu (our Head of Marketing) and I are the designated key result facilitators for our User Growth OKRs. We are responsible for finalizing the Growth OKRs, tracking progress throughout the year, and helping solve roadblocks.
 
@@ -132,7 +132,7 @@ About a year ago, Product Ops stepped in to own the product review process, and 
 
 Product review meetings are open to anyone who wants to observe, meaning anyone can watch these meetings. In fact, we encourage new PMs and product designers to watch at least 10 product reviews when they join Duolingo because we believe it’s a great way to understand how Duolingo makes product decisions. Here’s a photo of a product review meeting:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/66e4d5b5-24b3-4d36-a372-860ca9cc1793_1600x657.png)
+![Image from How Duolingo builds product](https://substack-post-media.s3.amazonaws.com/public/images/66e4d5b5-24b3-4d36-a372-860ca9cc1793_1600x657.png)
 
 Product reviews can happen at different stages of the product life cycle, and we have different types of product review discussions depending on the stage of the project:
 
@@ -142,7 +142,7 @@ A one-pager describes a potential feature idea or product change at the concept 
 
 Here’s the template we use for one-pagers:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f6aceead-979d-453d-9392-b3b30eadd13a_1280x1600.png)
+![Image from How Duolingo builds product](https://substack-post-media.s3.amazonaws.com/public/images/f6aceead-979d-453d-9392-b3b30eadd13a_1280x1600.png)
 
 #### **1.5-pager: Choose a specific direction for a feature**
 
@@ -154,7 +154,7 @@ One-pagers and specs are usually enough to help drive alignment across multiple 
 
 A spec is the final product review document. In it, mocks need to be pixel-perfect and copy needs to be word-perfect. The spec should perfectly represent what users will see in the product. Here’s an example spec to show this in action:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/35c56575-528c-4d34-8cd9-f1980ffb017f_877x1600.png)
+![Image from How Duolingo builds product](https://substack-post-media.s3.amazonaws.com/public/images/35c56575-528c-4d34-8cd9-f1980ffb017f_877x1600.png)
 
 #### **Prototype: Get feedback on product experience**
 
@@ -172,7 +172,7 @@ We release a new version of our mobile apps on a weekly basis, so teams generall
 
 We also have a strong dogfooding culture that lets us keep a pulse on how large feature projects are evolving. Every change, before it rolls out to our users, goes live to all Duos for them to dogfood. For large projects, teams push regular updates to our internal builds for dogfooding, which creates awareness of how a project is progressing and gives us an opportunity to experience the UX ourselves. We even have dogfooding nudges for Duos to make sure the app flows that don’t frequently get tested as much get dogfooded, like onboarding for new users or re-onboarding for resurrected users (learners who come back to Duolingo after having been away for more than 30 days).
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/4a54c71e-244a-484b-8f68-cc47ee649318_1600x1349.png)
+![Image from How Duolingo builds product](https://substack-post-media.s3.amazonaws.com/public/images/4a54c71e-244a-484b-8f68-cc47ee649318_1600x1349.png)
 
 ### **6. What’s in your product team tool stack?**
 
@@ -199,7 +199,7 @@ For bugs, if it’s a P0 issue and affects the user experience significantly, we
 
 We have an amazing group of 37 PMs, and [we’re hiring](https://careers.duolingo.com)! Here’s some of us pictured at our annual company trip in Mexico in February:
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ede94056-bc0b-404a-932d-efc5e2636e20_1600x1200.jpeg)
+![Image from How Duolingo builds product](https://substack-post-media.s3.amazonaws.com/public/images/ede94056-bc0b-404a-932d-efc5e2636e20_1600x1200.jpeg)
 
 ### **9. What are some fun or unique traditions or rituals on your product team?**
 
@@ -210,11 +210,11 @@ The product team likes to have fun, and I would say we have a long list of tradi
 - **Kahoot trivia parties for celebrations.** [Kahoot](https://kahoot.com) is often used in classrooms for creating educational games or quizzes, but we use it for trivia parties. For example, when the Data Science function moved from the Product organization to Engineering, we did a farewell Kahoot where we had to guess fun facts about data scientists.
 - **Annual product team ski trip offsite.** Two days of skiing and hanging out every year. Here’s the product team on the 2023 ski trip.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/be1718d4-ce3e-4714-bf31-b71734379029_1600x1200.png)
+![Image from How Duolingo builds product](https://substack-post-media.s3.amazonaws.com/public/images/be1718d4-ce3e-4714-bf31-b71734379029_1600x1200.png)
 
 - **Turning Slack into Instagram with #post-PTO-Mondays.** Every Monday, anyone who was on PTO the week before is encouraged to share a photo and update from their PTO. The goal is to remind ourselves to take time off and learn about what cool things the product team has been up to.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/571694f6-b455-4051-a29f-ef31deed8e1b_979x1600.png)
+![Image from How Duolingo builds product](https://substack-post-media.s3.amazonaws.com/public/images/571694f6-b455-4051-a29f-ef31deed8e1b_979x1600.png)
 
 ### **10. What would you say is most unique or core to your product team’s philosophy for building product?**
 
@@ -226,7 +226,7 @@ Here are a few things that make the product team at Duolingo unique:
 - **We build features that are fun, not just features that get the job done.** Learning a language is hard, and reaching fluency takes thousands of hours of work. We have to build fun and gamified learning experiences in order for our products to be sticky, so learners will have fun spending time with our products and be more likely to reach their learning goals. This is why gamified features like Streak and Leaderboards are core to Duolingo. The product team studies a lot of game mechanics to see how they can be adapted to learning experiences.
 - **We use Duolingo every day.** In order for us to understand what our learners experience when they use our features, we use our own products daily. It’s pretty cool to have long streaks on Duolingo on the product team. For example: I’m certainly not the longest streak on the team, but I’m currently on a 977-day streak that I’m pretty proud of.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c1eb05d0-7f5f-4222-b0c9-6788f9fe576b_738x1600.png)
+![Image from How Duolingo builds product](https://substack-post-media.s3.amazonaws.com/public/images/c1eb05d0-7f5f-4222-b0c9-6788f9fe576b_738x1600.png)
 
 Thanks, Cem! You can follow Cem on [LinkedIn](https://www.linkedin.com/in/cemkansu/) and [Twitter](https://twitter.com/cemkansu).
 
@@ -242,7 +242,7 @@ Thanks, Cem! You can follow Cem on [LinkedIn](https://www.linkedin.com/in/cemkan
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people who are passively open to new opportunities. I hand-review every application and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/659d3de8-6cbb-4b67-9ef3-093e320f65ac_1498x1234.png)
+![Image from How Duolingo builds product](https://substack-post-media.s3.amazonaws.com/public/images/659d3de8-6cbb-4b67-9ef3-093e320f65ac_1498x1234.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

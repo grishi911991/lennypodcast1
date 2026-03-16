@@ -4,7 +4,7 @@ subtitle: "Johnny Ho, co-founder and head of product, explains how he organizes 
 date: "2024-04-30"
 type: "newsletter"
 tags: ["design", "leadership", "newsletter", "product-management", "ai", "career"]
-word_count: 3455
+word_count: 3515
 ---
 
 *👋 Hey, [Lenny](https://twitter.com/lennysan) here! Welcome to this month’s ✨ **free edition**✨ of Lenny’s Newsletter. Each week I tackle reader questions about building product, driving growth, and accelerating your career.*
@@ -34,13 +34,13 @@ I sat down with [Johnny Ho](https://www.linkedin.com/in/hjohnny/), the company�
 
 # How Perplexity builds product
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c79f69d5-7443-4c73-870c-ab2fdf76c24c_2048x1365.webp)
+![Image from How Perplexity builds product](https://substack-post-media.s3.amazonaws.com/public/images/c79f69d5-7443-4c73-870c-ab2fdf76c24c_2048x1365.webp)
 
 ### **1. How do you use AI tools within Perplexity to build Perplexity?**
 
 Honestly, at the very beginning, we didn’t know how to do all kinds of things, including product management, *project* management, finances, HR, etc. We had early access to GPT-3, and as we were figuring out how to build the company, we’d start everything by asking AI, “What is X?” and then “How do we do X properly?” For example, we asked questions like “How do you launch a product? What should be the steps in the launch process?” You get a rough step-by-step process, which for a startup was good enough. Obviously, it’s often not correct on the first try, but neither is a human, right? So we’d just iterate naturally from there.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/b9d81313-7d81-4b90-bd2a-c65a278d353d_1600x1036.png)
+![Image from How Perplexity builds product](https://substack-post-media.s3.amazonaws.com/public/images/b9d81313-7d81-4b90-bd2a-c65a278d353d_1600x1036.png)
 
 Trying to figure things out by ourselves took days, but with AI and some prompting, we could get rolling in five minutes.
 
@@ -52,11 +52,11 @@ We even tried to use it at times to build our product, but we found AI tooling w
 
 We have only two full-time PMs, in an organization of 50.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1695cb77-8c3c-4ee9-81bd-aca112fd9f5a_1600x1125.png)
+![Image from How Perplexity builds product](https://substack-post-media.s3.amazonaws.com/public/images/1695cb77-8c3c-4ee9-81bd-aca112fd9f5a_1600x1125.png)
 
 Typical projects we work on only have one or two people on it. The hardest projects have three or four people, max. For example, [our podcast](https://www.perplexity.ai/podcast) is built by one person end to end. He’s a brand designer, but he does audio engineering and he’s doing all kinds of research to figure out how to build the most interactive and interesting podcast. I don’t think a PM has stepped into that process at any point.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/06c9380c-cddb-4063-8773-e3f23499152a_1600x1036.png)
+![Image from How Perplexity builds product](https://substack-post-media.s3.amazonaws.com/public/images/06c9380c-cddb-4063-8773-e3f23499152a_1600x1036.png)
 
 We leverage product management most when there’s a really difficult decision that branches into many directions, and for more involved projects.
 
@@ -84,7 +84,7 @@ Instead, what you want to do is keep the overall goals aligned, and parallelize 
 
 But even more importantly, with AI, you don’t have to reach out to people as often. Sometimes before asking the question you were going to ask someone else, you could first try spending one minute asking AI to reduce coordination costs and give everyone a reasonable jumping-off point to do it themselves.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/6612e4f4-673a-4570-8b67-7800f978b6ff_1600x1036.png)
+![Image from How Perplexity builds product](https://substack-post-media.s3.amazonaws.com/public/images/6612e4f4-673a-4570-8b67-7800f978b6ff_1600x1036.png)
 
 ### **5. How far out do you plan in detail, and how has that evolved over the years?**
 
@@ -94,7 +94,7 @@ The projects in the product roadmap also need to be flexible because new product
 
 Within a given week, though, plans are fairly stable. Each week we have a kickoff meeting where everyone sets high-level expectations for their week. We have a culture of setting 75% weekly goals: everyone identifies their top priority for the week and tries to hit 75% of that by the end of the week. Just a few bullet points to make sure priorities are clear during the week.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/a667091e-df3b-4ca8-908a-ab332c02bbca_1600x1104.png)
+![Image from How Perplexity builds product](https://substack-post-media.s3.amazonaws.com/public/images/a667091e-df3b-4ca8-908a-ab332c02bbca_1600x1104.png)
 
 Taking a moment at the beginning of the week to reflect on meta tasks brings clarity and prevents overly reactive or hectic decision-making. Over time, our ability to estimate size and prioritize based on return on investment has also improved.
 
@@ -102,7 +102,7 @@ Taking a moment at the beginning of the week to reflect on meta tasks brings cla
 
 We try to be as rigorous and data-driven as possible in quarterly planning. All objectives are measurable, either in terms of quantifiable thresholds or Boolean “was X completed or not.” Our objectives are very aggressive, and often at the end of the quarter we only end up completing 70% in one direction or another. The remaining 30% helps identify gaps in prioritization and staffing. Underinvestments, for example, in hiring infra engineers become quickly apparent when infrastructural goals aren’t met.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/ce3f301a-c3a9-44a5-b140-e094db25d771_1600x1000.png)
+![Image from How Perplexity builds product](https://substack-post-media.s3.amazonaws.com/public/images/ce3f301a-c3a9-44a5-b140-e094db25d771_1600x1000.png)
 
 ### **7. How do your product/design review meetings work?**
 
@@ -110,11 +110,11 @@ After the central objectives and high-level designs are determined, we try to be
 
 The first step for any project is to break it down into parallel tasks as much as possible to reduce coordination issues. We do this in Linear, and I lead this work along with the PM on the team (or whoever is handling the PM duties). We strive for each task to be self-contained—you should be able to execute on it without blockers. And you will likely have to make some controversial decisions, but you can just work through the controversy later.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/9e714a3f-cc26-454c-86eb-76a795100adc_1600x1036.png)
+![Image from How Perplexity builds product](https://substack-post-media.s3.amazonaws.com/public/images/9e714a3f-cc26-454c-86eb-76a795100adc_1600x1036.png)
 
 At the beginning of each project, there is a quick kickoff for alignment, and afterward, iteration occurs in an asynchronous fashion, without constraints or review processes. When individuals feel ready for feedback on designs, implementation, or final product, they share it in Slack, and other members of the team give honest and constructive feedback. Iteration happens organically as needed, and the product doesn’t get launched until it gains internal traction via dogfooding.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/d564f868-872f-4d01-b9de-37ce38519c3b_820x292.png)
+![Image from How Perplexity builds product](https://substack-post-media.s3.amazonaws.com/public/images/d564f868-872f-4d01-b9de-37ce38519c3b_820x292.png)
 
 I encourage people to try to work in parallel as much as they can. They should not be waiting for everyone to unblock them. Ideally, you have design, front end, and back end all working at the same time on the same project. And now that we have a business team, all four people could work in parallel, whereas conventionally you might wait for designs or mock-ups to show up first.
 
@@ -150,7 +150,7 @@ Big challenges today revolve around scaling from our current size to the next le
 
 A lot of features and products at Perplexity were built during one-week (or less) hackathons. Focused sprints to build new features have proved to be the most exciting and memorable times. Our first interactive search prototype, Pro Search (formerly Copilot), was built in a few days, but it has improved over many iterations of polish and fine-tuning.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/f182487a-8046-41b5-af35-b0e30a0435f3_1024x768.jpeg)
+![Image from How Perplexity builds product](https://substack-post-media.s3.amazonaws.com/public/images/f182487a-8046-41b5-af35-b0e30a0435f3_1024x768.jpeg)
 
 *Thank you, [Johnny](https://www.linkedin.com/in/hjohnny/)! Also, a big thank-you to [Phi Hoang](https://www.linkedin.com/in/phi-hoang-a8689741/) for helping with visuals.*
 

@@ -4,12 +4,12 @@ subtitle: "Tips for taking full advantage of the 17+ free premium products you h
 date: "2025-11-04"
 type: "newsletter"
 tags: ["design", "ai", "leadership", "newsletter", "startups", "engineering"]
-word_count: 2526
+word_count: 2580
 ---
 
 *👋 Hey there, I’m Lenny. Each week, I tackle reader questions about building product, driving growth, and accelerating your career. For more: **[Lennybot](https://www.lennybot.com/) | [Lenny’s Podcast](https://www.lennysnewsletter.com/podcast) |** **[How I AI](https://www.youtube.com/@howiaipodcast)** **| [Lenny’s Reads](https://www.lennysnewsletter.com/s/lennys-reads)** | **[AI/PM courses](https://maven.com/lenny) | [Public speaking course](https://ultraspeaking.com/lennyslist?via=lenny)***
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1585f86b-cd3d-45c9-b983-9008312a87f0_1457x971.png)
+![Image from Part 2 of how to get the most out of your product pass—and welcome, Stripe](https://substack-post-media.s3.amazonaws.com/public/images/1585f86b-cd3d-45c9-b983-9008312a87f0_1457x971.png)
 
 First of all, some exciting news: **Starting today, [Insider subscribers](https://www.lennysnewsletter.com/subscribe?plan=founding) get 40% off [Stripe Atlas](https://stripe.com/atlas).**
 
@@ -21,7 +21,7 @@ This brings the total value of the [Lenny’s Newsletter product pass](https://l
 
 **With this additional puzzle piece, more and more your newsletter subscription becomes your product builder’s starter pack: all the guidance, community, and products you need to build and grow a world-class product (and career). For just $200-$350/year.**
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8ff85855-5718-414d-b5df-ea3bae4f8691_2912x1880.png)
+![Image from Part 2 of how to get the most out of your product pass—and welcome, Stripe](https://substack-post-media.s3.amazonaws.com/public/images/8ff85855-5718-414d-b5df-ea3bae4f8691_2912x1880.png)
 
 And this will only get better. Over the next few months, we’ll be adding several more premium products that’ll be available to all annual subscribers (not just Insiders).
 
@@ -176,7 +176,7 @@ Similar to Granola, it’s one of these obvious-tools-to-use. If you ever use Sp
 
 I mostly use it to quickly launch (and switch between) apps, do math, and find random system settings, but I’m also uncovering all the other wild stuff Raycast can do: position windows on my screen, set timers, create snippets of text I use often, extract colors from any image, talk to ChatGPT, and smartly search emojis.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/1d81c0d7-7af6-4e15-b39d-c529a55b43be_1548x1008.png)
+![Image from Part 2 of how to get the most out of your product pass—and welcome, Stripe](https://substack-post-media.s3.amazonaws.com/public/images/1d81c0d7-7af6-4e15-b39d-c529a55b43be_1548x1008.png)
 
 #### **How other people are using it**
 

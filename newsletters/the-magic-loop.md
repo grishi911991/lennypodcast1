@@ -4,7 +4,7 @@ subtitle: "A framework for rapid career growth"
 date: "2023-09-19"
 type: "newsletter"
 tags: ["leadership", "career", "design", "growth", "engineering", "newsletter"]
-word_count: 5112
+word_count: 5137
 ---
 
 I’m thrilled to bring you an important guest post by [Ethan Evans](https://www.linkedin.com/in/ethanevansvp/). During his 15 years at Amazon, Ethan helped invent Prime Video, Amazon Video, the Amazon Appstore, Prime Gaming (formerly Twitch Prime), and Twitch Commerce. He led global teams of over 800, holds more than 70 patents, and helped draft one of Amazon’s 14 core Leadership Principles, “Ownership.”
@@ -13,7 +13,7 @@ Below, for the first time publicly, Ethan shares one of his most important caree
 
 *Ethan is now working as a writer, career coach, and course instructor. He writes a newsletter, [Level Up](https://levelupwithethanevans.substack.com/), which publishes candid career advice twice a week, and offers a range of Leadership Development Courses ([live online](https://maven.com/ethan-evans) and [on-demand](https://ethan-evans.mykajabi.com/)) that go in-depth on topics like “Breaking Through to Executive,” “Managing Up Successfully,” “Leadership Networking,” and more. If you’d like to connect, you can find Ethan on [LinkedIn](https://www.linkedin.com/in/ethanevansvp/).*
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/67343f74-eb31-42ce-85cd-0621d39cbff3_8000x4000.png)
+![Image from The Magic Loop](https://substack-post-media.s3.amazonaws.com/public/images/67343f74-eb31-42ce-85cd-0621d39cbff3_8000x4000.png)
 
 The Magic Loop is a process through which any employee may systematically grow at a company. It is reliable in its results, with a simple core of five basic steps. In this post, we first present the Loop in its most straightforward model. We then follow up with variations, optimizations, and special circumstances that users will find over time.
 
@@ -33,7 +33,7 @@ The steps:
 4. Ask your manager if you could help in a way that also grows your skills toward a particular goal
 5. Do as they suggest, and repeat in a loop from step 4
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/85848a68-46b2-4680-93f6-ed5a99869299_7494x6000.png)
+![Image from The Magic Loop](https://substack-post-media.s3.amazonaws.com/public/images/85848a68-46b2-4680-93f6-ed5a99869299_7494x6000.png)
 
 ### Why the magic works
 
@@ -101,7 +101,7 @@ To suggest an idea, use language with your manager like, “I noticed that we ar
 
 Note that the ending question is very important. It both asks if this would be helpful and it implies the offer to do something else that the manager prefers if they have other priorities. This kind of response makes managers feel comfortable that they have the choice, but avoids the need for them to come up with the ideas. Managers will start seeing you as more than just helpful; they will see you as innovative and proactive as well.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/e3d5f4a3-b442-4fad-a03b-70b4ef6cac97_4996x4000.png)
+![Image from The Magic Loop](https://substack-post-media.s3.amazonaws.com/public/images/e3d5f4a3-b442-4fad-a03b-70b4ef6cac97_4996x4000.png)
 
 ### 2. Just do it
 
@@ -111,7 +111,7 @@ As my career progressed, I changed almost entirely to this final style. I would 
 
 Occasionally it is good to ask your manager what they need, because they may have needs based on information outside of your purview. It is also good to get their input on your biggest suggestions so that they can help make them better and feel part of the result. Finally, it is fastest to simply see what is needed and get it done. A blend of approaches, a collaborative team effort between you and your manager, is the end goal. You know you have succeeded when your relationship with your manager is less of a boss/employee structure and more of a partnership.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/c5929f2f-94ca-4871-aafb-f7e748a491e0_9371x3678.png)
+![Image from The Magic Loop](https://substack-post-media.s3.amazonaws.com/public/images/c5929f2f-94ca-4871-aafb-f7e748a491e0_9371x3678.png)
 
 ## Manager problems and how to handle them
 
@@ -198,7 +198,7 @@ The Magic Loop is simple and effective. I used it throughout my career to climb 
 
 If you’re hiring, [join Lenny’s Talent Collective](https://www.lennysjobs.com/talent/welcome) to start getting weekly drops of world-class product and growth people who are passively open to new opportunities. I hand-review every application, and accept less than 10% of candidates who apply.
 
-![](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
+![Image from The Magic Loop](https://substack-post-media.s3.amazonaws.com/public/images/8638d278-ac01-4f28-b2c9-39f1dd6e4724_1492x1194.png)
 
 If you’re looking for a new gig, apply to join! You’ll get personalized opportunities from hand-selected companies. You can join anonymously, hide yourself from companies, and leave anytime.
 

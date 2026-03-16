@@ -4,7 +4,7 @@ subtitle: "By Patrick Campbell, CEO of ProfitWell"
 date: "2020-10-27"
 type: "newsletter"
 tags: ["pricing", "b2b", "strategy", "analytics", "growth", "leadership"]
-word_count: 4035
+word_count: 4137
 ---
 
 *👋 Hello, I’m [Lenny](https://twitter.com/lennysan) and welcome to a ✨ **once-a-month-free-edition**✨ of my newsletter. Each week I humbly tackle reader questions about product, growth, working with humans, and anything else that’s stressing them out at the office.*
@@ -21,7 +21,7 @@ When this question came in, I took to Twitter to find the smartest person in the
 
 Many suggestions came though but one name came up again and again: [@Patticus](https://twitter.com/Patticus), aka Patrick Campbell.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/225c2988-0cd8-431b-b69b-a8e7dd1de832_2400x1350.png)
+![Image from Pricing your SaaS product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/225c2988-0cd8-431b-b69b-a8e7dd1de832_2400x1350.png)
 
 I cold DM’d Patrick and asked him if he’d be up for writing a guest post. He instantly agreed 🙌🙌🙌
 
@@ -49,7 +49,7 @@ But price doesn’t live in a vacuum. Everything in your business — from sales
 2. **Your product, positioning, and packaging**: You can come out with new features, move features to different tiers, pull features out and make them add-ons, change up your value propositions, etc.
 3. **Your price**: You can move your price up or down, which will impact conversion obviously, but will also impact the perception of your brand.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/637dba83-56b6-434f-906e-330f363cbde7_1600x900.png)
+![Image from Pricing your SaaS product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/637dba83-56b6-434f-906e-330f363cbde7_1600x900.png)
 
 These are not the only axes when it comes to pricing, but the point is anything that influences the value of your product is involved in pricing and monetization. Cool – I've now given you a college lecture worthy of a tweed blazer, so let's dig into where you should start.
 
@@ -72,15 +72,15 @@ Pricing based on a value metric (vs. a tiered monthly fee) is important because 
 
 If you remember back to your high school or college economics class, the professor put a point on a demand curve for the perfect price and said “the revenue a firm gets is the area under that point.” The problem here is — what about all that other area under the curve? **You’re missing out on that revenue by charging a flat monthly fee.**
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/971baee8-62bc-4007-8a62-b2179faef927_1600x900.png)
+![Image from Pricing your SaaS product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/971baee8-62bc-4007-8a62-b2179faef927_1600x900.png)
 
 “Good, better, best” pricing is a bit more advantageous, because you end up with three points on our trusty demand curve, and thus more revenue potential. You see this in a lot of retail products who are constrained by being physical goods — the car with the basic package vs. the car with the stereo and sunroof vs. the car with everything. In software, it’s thankfully dying out, but you’ll still see it with mass-market products:  Netflix, Adobe Creative Cloud, etc.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/24c3c7aa-aab8-40d1-9d5b-147b44cc2669_1600x900.png)
+![Image from Pricing your SaaS product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/24c3c7aa-aab8-40d1-9d5b-147b44cc2669_1600x900.png)
 
 A value metric however allows you to have essentially infinite price points — maximizing your revenue potential. In practice, you’ll never show infinite price points on your pricing page, sales deck, or mobile conversion page, but you may have a customer come in at a certain level and then grow.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e6d0315d-e46a-4f3e-b03e-3bc46c2609d5_1600x900.png)
+![Image from Pricing your SaaS product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/e6d0315d-e46a-4f3e-b03e-3bc46c2609d5_1600x900.png)
 
 Value metrics also bake growth directly into how you charge because as usage or the amount of value received goes up (and those are not the same thing), the customer pays more. If they end up using or consuming less, they pay less (and thus avoid churning). This is why companies using value metrics are typically growing at [double the rate with half the churn and 2x the expansion revenue](https://www.profitwell.com/recur/all/outcome-based-value-metrics-for-growth) when compared to companies that charge a flat fee or where the only difference between their pricing tiers are features.
 
@@ -119,7 +119,7 @@ The second key component of your pricing strategy is determining your target seg
 
 To get quantified personas, you need to pull out a spreadsheet. [Here’s a template](https://docs.google.com/spreadsheets/d/1QZ8sNT7aP3TWHDsrK8k1vN_HDohxQUQaPok1BfVh0Uo/edit#gid=0) you can use.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9685a87c-cf8f-4e93-87b4-01428b57641a_2160x966.png)
+![Image from Pricing your SaaS product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9685a87c-cf8f-4e93-87b4-01428b57641a_2160x966.png)
 
 **1. Columns: Customer profiles you're targeting**
 
@@ -140,7 +140,7 @@ The point is you can’t be everything to all people and you need to understand 
 5. Customer acquisition costs (CAC)
 6. …and any other metric or category you think could be useful
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/18f00e45-6136-43d9-935b-5f4edab7c10d_1600x900.png)
+![Image from Pricing your SaaS product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/18f00e45-6136-43d9-935b-5f4edab7c10d_1600x900.png)
 
 If you're just starting out or you don't have some of this data, it’s fine. Still fill it out though with your hypotheses. You know *something* about your customers.
 
@@ -204,7 +204,7 @@ Well, this is already longer than Lenny wanted, so I’m going to lean into the 
 - Revenue per customer is 30% higher when you just use the proper currency symbol
 - Having different price points in different regions increases revenue per customer further, and is justified based on different demand environments in different regions
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fdec0d12-32d2-4989-ab3f-f32c25b5b6f3_1600x900.png)
+![Image from Pricing your SaaS product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fdec0d12-32d2-4989-ab3f-f32c25b5b6f3_1600x900.png)
 
 #### **2. Freemium is an acquisition model, not a part of pricing**
 
@@ -213,55 +213,55 @@ Well, this is already longer than Lenny wanted, so I’m going to lean into the 
 - To be clear, I'm not saying DON’T do freemium. I'm saying it's a scalpel, not a sledgehammer that requires thought. A lot of people end up reading our articles on freemium and end up going, “cool, let’s do freemium and we’ll be a unicorn.” I’m being pragmatic in that you need to realize freemium is fantastic, but doing freemium properly takes a lot of effort and nuance.
 - Paid users who convert from free tend to have higher NPS, better retention, and much lower CAC.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d81a5edc-39c1-4a90-a6b9-aee68a7196ac_1600x900.png)
+![Image from Pricing your SaaS product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/d81a5edc-39c1-4a90-a6b9-aee68a7196ac_1600x900.png)
 
 #### **3. Value propositions matter oh so much**
 
 In B2B value propositions can swing willingness to pay ±20%, in DTC it's ±15%
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9970ed19-215b-4020-ba7e-a63d7ba24336_1600x900.png)
+![Image from Pricing your SaaS product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/9970ed19-215b-4020-ba7e-a63d7ba24336_1600x900.png)
 
 #### **4. Don't discount over 20%**
 
 In some verticals discounting over 20% may be fine, but you're likely not in one of them (although you may think you are), but the size of the discount almost perfectly correlates with higher churn. Large discounts get people to convert, but they don't stick around.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/998486db-4588-4ee1-87b4-95891aa9d9c5_1600x900.png)
+![Image from Pricing your SaaS product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/998486db-4588-4ee1-87b4-95891aa9d9c5_1600x900.png)
 
 #### **5. For upgrades to annual discounts don't use percentages and try offers**
 
 Percentages don't work as well as whole dollar amounts for discounts (ie. "1 month" will work better than "X percent off"). Annuals see much lower churn rates.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5d0bce4b-c86f-4462-ab3a-8c2252579a72_1600x900.png)
+![Image from Pricing your SaaS product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5d0bce4b-c86f-4462-ab3a-8c2252579a72_1600x900.png)
 
 #### **6. Should you end your price in 9s or 0s? Depends on your price point**
 
 Ending your prices in 9s evokes a discount brand, making the customer feel like they're getting something. Ending in 0 evokes luxury or premium. Studies on this for technology products is inconclusive. We have seen it increase conversion in lower priced products, but retention isn't as good with those customers.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/db2d770b-f7a2-452e-bed3-c14767155c74_1200x675.png)
+![Image from Pricing your SaaS product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/db2d770b-f7a2-452e-bed3-c14767155c74_1200x675.png)
 
 #### **7. You should experiment with your pricing in some manner every quarter**
 
 This doesn't mean change the price point each quarter, but experiment with something. More changes correlates with increasing revenue per customer. Like all things, focusing on something makes you improve it.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1477c023-7e0e-4ba4-9616-ac6ec421c0ed_1600x900.png)
+![Image from Pricing your SaaS product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/1477c023-7e0e-4ba4-9616-ac6ec421c0ed_1600x900.png)
 
 #### **8. Case studies boost willingness to pay quite a bit**
 
 Social proof is important. Case studies can boost willingness to pay by 10-15% in both B2B and in DTC
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5da2c289-d53e-4b35-9240-e9780ea84b45_1600x900.png)
+![Image from Pricing your SaaS product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/5da2c289-d53e-4b35-9240-e9780ea84b45_1600x900.png)
 
 #### **9. Design helps boost willingness to pay by 20%**
 
 This graph didn't look this way 10 years ago when design didn't do much for willingness to pay. Today, affinity for a company's design can boost willingness to pay considerably.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/774dcd81-48c5-4cdd-b0d4-e271e947a708_1600x900.png)
+![Image from Pricing your SaaS product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/774dcd81-48c5-4cdd-b0d4-e271e947a708_1600x900.png)
 
 #### **10. Integrations boost retention and willingness to pay**
 
 The more integrations a customer is using, typically the higher their willingness to pay and the better their retention. I wouldn't charge for the integrations, but I'd use this as a tool to get people hooked in and paying more or buying different add-ons.
 
-![](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fa803e92-2484-4b4a-a993-f30a9e62c847_1600x900.png)
+![Image from Pricing your SaaS product](https://bucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com/public/images/fa803e92-2484-4b4a-a993-f30a9e62c847_1600x900.png)
 
 Still here? Ok, I think I've overstayed my welcome at this point. If you ever have any questions about pricing, retention, or subscription benchmarks, [hit me up on Twitter](https://twitter.com/Patticus).
 
@@ -278,7 +278,7 @@ If you have any questions or further suggestions, leave a comment!
 ## **🔥 Job opportunities**
 
 1. **Product**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4124465003), [ClassDojo](https://boards.greenhouse.io/classdojo/jobs/2075731), [KUDO](https://angel.co/company/kudo-meeting/jobs/913705-product-manager), [Hipcamp](https://jobs.lever.co/hipcamp/d04821c3-fb9a-4d3f-9a7a-1b75deacc09f), [Product Hunt](https://www.notion.so/Head-of-Product-Product-Hunt-9d11d30d491a475c970accdb94eadc71)
-2. **Growth**: [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](http://levels.link/growth), [Shef](https://angel.co/company/shef-1/jobs/883288-head-of-marketplace-expansion), [Wren](https://projectwren.com/careers/marketing-generalist)
+2. **Growth**: [Coda](https://boards.greenhouse.io/coda/jobs/4794809002), [Instrumentl](https://angel.co/company/instrumentl/jobs/975735-head-of-growth), [Levels](https://levels.link/growth), [Shef](https://angel.co/company/shef-1/jobs/883288-head-of-marketplace-expansion), [Wren](https://projectwren.com/careers/marketing-generalist)
 3. **Design**: [Pachama](https://jobs.lever.co/pachama/f4f49853-9d59-4dcc-9d0b-143ca63a53d2), [Office Hours](https://docs.google.com/document/d/1_aHEl08ahc6NjOhwmi9GQlNv8CvlOwf8hL-FyCrmAes/edit), [Runway](https://www.notion.so/A-Product-Designer-baa24543701f472bb291d4429812064a), [Stytch](https://jobs.lever.co/stytch/675e6a11-5a33-41bc-9315-5a3ca141d444), [Watershed](https://www.notion.so/Designer-Watershed-7cb7bf8bd750432399d36e83e4e32391)
 4. **Engineering manager**: [Cerebral](https://boards.greenhouse.io/cerebral/jobs/4076598003)
 5. **Frontend engineer**: [Cascade](https://www.cascade.io/jobs/front-end-product-engineer), [Levels](https://www.notion.so/levelshealth/Join-Levels-Remote-Developer-58454f0db7e3466692f7b75db6237ddf), [Transform](https://transformdata.io/careers/)

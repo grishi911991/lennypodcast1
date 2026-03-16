@@ -1,5 +1,6 @@
 ---
 title: "This Week #3: Finding product/market fit, interviewing for a Director of PM role, and structuring discussions with senior leaders"
+subtitle: "I’ll answer three questions each week (keeping your name and company anonymous) until you stop sending me questions"
 date: "2019-10-01"
 type: "newsletter"
 tags: ["leadership", "design", "career", "strategy", "startups", "newsletter"]
