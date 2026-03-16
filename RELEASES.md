@@ -1,5 +1,11 @@
 # Dataset Releases
 
+## 2026-03-16 17:03 UTC
+- Source commit: `1d31d03`
+- Full archive: 356 newsletter posts and 290 podcast transcripts
+- Updated in this release: 0 newsletters, 0 podcasts, 1 metadata files
+- Refreshed artifacts: paid ZIP, starter ZIP, public starter repo
+- Workflow run: https://github.com/LennysNewsletter/lennys-newsletterpodcastdata-all/actions/runs/23155941004
 ## 2026-03-16 16:58 UTC
 - Source commit: `c66a2f5`
 - Full archive: 356 newsletter posts and 290 podcast transcripts
