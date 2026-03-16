@@ -6,8 +6,9 @@ This repo is the full private archive for paid subscribers.
 
 ## What is included
 
-- Full archive: **356 newsletter posts** and **290 podcast transcripts** in this private repo
+- Full archive: **349 newsletter posts** and **290 podcast transcripts** in this private repo
 - Paid subscribers can also download the full archive as a ZIP and connect to the MCP at [lennysdata.com](https://www.lennysdata.com)
+- Newsletter posts published within the last 3 months stay newsletter-only and are intentionally excluded from this archive
 - All files are plain markdown and easy to use with Claude Code, Cursor, and other AI tools
 - `index.json` includes titles, dates when available, tags, and word counts, plus newsletter subtitles when available and podcast guests and descriptions. Episodes without a reliable source date are marked as `undated: true`.
 
