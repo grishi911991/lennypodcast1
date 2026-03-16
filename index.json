@@ -1,6 +1,6 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-03-16T19:03:51.271158+00:00",
+  "generated_at": "2026-03-16T19:27:48.152389+00:00",
   "podcasts": [
     {
       "title": "Jenny Wen",
@@ -4616,22 +4616,6 @@
       "date": "2022-06-07",
       "description": "Julie Zhuo is the co-founder of Sundial, a company that helps builders make meaningful use of data to fulfill their mission. With over 400K followers across social media, she is one of the most influential leaders in product design, and product thinking broadly.",
       "guest": "Julie Zhuo"
-    },
-    {
-      "title": "Teaser 2021",
-      "filename": "podcasts/teaser-2021.md",
-      "tags": [
-        "b2c",
-        "design",
-        "career",
-        "startups",
-        "leadership",
-        "podcast"
-      ],
-      "word_count": 1659,
-      "undated": true,
-      "description": "So how are we going to ensure this is different than everything else out there, covering consumer products, product design, and career development.",
-      "guest": "Teaser 2021"
     }
   ],
   "newsletters": [
