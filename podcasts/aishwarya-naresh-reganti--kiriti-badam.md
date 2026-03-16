@@ -1,6 +1,6 @@
 ---
 title: "Aishwarya Naresh Reganti + Kiriti Badam"
-undated: true
+date: "2026-01-11"
 type: "podcast"
 guest: "Aishwarya Naresh Reganti + Kiriti Badam"
 channel: "Lenny's Podcast"

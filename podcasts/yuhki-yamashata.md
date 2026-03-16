@@ -1,6 +1,6 @@
 ---
 title: "Yuhki Yamashata"
-undated: true
+date: "2023-01-08"
 type: "podcast"
 guest: "Yuhki Yamashata"
 channel: "Lenny's Podcast"

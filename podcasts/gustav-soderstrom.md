@@ -1,6 +1,6 @@
 ---
 title: "Gustav Söderström"
-undated: true
+date: "2023-05-21"
 type: "podcast"
 guest: "Gustav Söderström"
 channel: "Lenny's Podcast"

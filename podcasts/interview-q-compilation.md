@@ -1,6 +1,6 @@
 ---
 title: "Interview Q Compilation"
-undated: true
+date: "2023-11-29"
 type: "podcast"
 guest: "Interview Q Compilation"
 channel: "Lenny's Podcast"

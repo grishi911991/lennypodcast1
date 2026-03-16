@@ -1,6 +1,6 @@
 ---
 title: "Gustaf Alstromer"
-undated: true
+date: "2023-03-02"
 type: "podcast"
 guest: "Gustaf Alstromer"
 channel: "Lenny's Podcast"

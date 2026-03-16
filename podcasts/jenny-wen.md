@@ -1,6 +1,6 @@
 ---
 title: "Jenny Wen"
-undated: true
+date: "2026-03-01"
 type: "podcast"
 guest: "Jenny Wen"
 channel: "Lenny's Podcast"

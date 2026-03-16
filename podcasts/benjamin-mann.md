@@ -1,6 +1,6 @@
 ---
 title: "Benjamin Mann"
-undated: true
+date: "2025-07-20"
 type: "podcast"
 guest: "Benjamin Mann"
 channel: "Lenny's Podcast"

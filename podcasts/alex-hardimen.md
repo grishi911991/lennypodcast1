@@ -1,6 +1,6 @@
 ---
 title: "Alex Hardimen"
-undated: true
+date: "2022-11-13"
 type: "podcast"
 guest: "Alex Hardimen"
 channel: "Lenny's Podcast"

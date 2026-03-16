@@ -1,6 +1,6 @@
 ---
 title: "Elena Verna 4.0"
-undated: true
+date: "2025-12-18"
 type: "podcast"
 guest: "Elena Verna 4.0"
 channel: "Lenny's Podcast"

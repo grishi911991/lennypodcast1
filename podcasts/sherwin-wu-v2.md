@@ -1,6 +1,6 @@
 ---
 title: "Sherwin Wu V2"
-undated: true
+date: "2026-02-12"
 type: "podcast"
 guest: "Sherwin Wu V2"
 channel: "Lenny's Podcast"

@@ -1,6 +1,6 @@
 ---
 title: "Jeetu Patel"
-undated: true
+date: "2026-02-26"
 type: "podcast"
 guest: "Jeetu Patel"
 channel: "Lenny's Podcast"

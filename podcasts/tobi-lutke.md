@@ -1,6 +1,6 @@
 ---
 title: "Tobi Lutke"
-undated: true
+date: "2025-02-02"
 type: "podcast"
 guest: "Tobi Lutke"
 channel: "Lenny's Podcast"

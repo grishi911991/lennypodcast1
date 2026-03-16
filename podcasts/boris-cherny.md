@@ -1,6 +1,6 @@
 ---
 title: "Boris Cherny"
-undated: true
+date: "2026-02-19"
 type: "podcast"
 guest: "Boris Cherny"
 channel: "Lenny's Podcast"

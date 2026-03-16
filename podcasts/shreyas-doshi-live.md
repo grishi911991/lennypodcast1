@@ -1,6 +1,6 @@
 ---
 title: "Shreyas Doshi Live"
-undated: true
+date: "2024-10-31"
 type: "podcast"
 guest: "Shreyas Doshi Live"
 channel: "Lenny's Podcast"

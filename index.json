@@ -1,7 +1,55 @@
 {
   "schema_version": "2.0",
-  "generated_at": "2026-03-16T18:37:28.890164+00:00",
+  "generated_at": "2026-03-16T19:03:51.271158+00:00",
   "podcasts": [
+    {
+      "title": "Jenny Wen",
+      "filename": "podcasts/jenny-wen.md",
+      "tags": [
+        "design",
+        "ai",
+        "engineering",
+        "leadership",
+        "strategy",
+        "b2b"
+      ],
+      "word_count": 15002,
+      "date": "2026-03-01",
+      "description": "It's not just designers who are feeling like, \"Oh yeah, we have to keep up with engineers.\" I think even engineers are like, \"How do we keep up with ourselves?\", covering product design, AI product work, and engineering tradeoffs.",
+      "guest": "Jenny Wen"
+    },
+    {
+      "title": "Jeetu Patel",
+      "filename": "podcasts/jeetu-patel.md",
+      "tags": [
+        "ai",
+        "leadership",
+        "design",
+        "engineering",
+        "b2b",
+        "analytics"
+      ],
+      "word_count": 16199,
+      "date": "2026-02-26",
+      "description": "And the reason we pulled this thing together, the goal was, what is happening in the industry and how can we help customers make sure that they can make the most of it, covering AI product work, team leadership, and product design.",
+      "guest": "Jeetu Patel"
+    },
+    {
+      "title": "Boris Cherny",
+      "filename": "podcasts/boris-cherny.md",
+      "tags": [
+        "engineering",
+        "design",
+        "ai",
+        "leadership",
+        "go-to-market",
+        "growth"
+      ],
+      "word_count": 19327,
+      "date": "2026-02-19",
+      "description": "This is the world now.\" What's the next big shift to how software is written that either your team is already operating in or you think will head towards, covering engineering tradeoffs, product design, and AI product work.",
+      "guest": "Boris Cherny"
+    },
     {
       "title": "Sequoia CEO coach: Why it’s never been easier to start a company, and never been harder to scale one | Brian Halligan (co-founder, HubSpot)",
       "filename": "podcasts/brian-halligan.md",
@@ -17,6 +65,22 @@
       "date": "2026-02-15",
       "description": "Brian Halligan co-founded HubSpot, ran it as CEO for about 15 years, and now coaches Sequoia’s fastest-growing founders as their in-house CEO coach.",
       "guest": "Brian Halligan"
+    },
+    {
+      "title": "Sherwin Wu V2",
+      "filename": "podcasts/sherwin-wu-v2.md",
+      "tags": [
+        "engineering",
+        "ai",
+        "leadership",
+        "design",
+        "startups",
+        "analytics"
+      ],
+      "word_count": 15667,
+      "date": "2026-02-12",
+      "description": "If you talk to a lot of engineers, the thing that annoys them the most is after you've written your beautiful code, how do you get it into production, covering engineering tradeoffs, AI product work, and team leadership.",
+      "guest": "Sherwin Wu V2"
     },
     {
       "title": "The rise of the professional vibe coder (a new AI-era job) | Lazar Jovanovic (Professional Vibe Coder)",
@@ -130,6 +194,22 @@
       "guest": "Alexander Embiricos"
     },
     {
+      "title": "Aishwarya Naresh Reganti + Kiriti Badam",
+      "filename": "podcasts/aishwarya-naresh-reganti--kiriti-badam.md",
+      "tags": [
+        "ai",
+        "design",
+        "leadership",
+        "podcast",
+        "engineering",
+        "go-to-market"
+      ],
+      "word_count": 16386,
+      "date": "2026-01-11",
+      "description": "But if you make a bunch of practitioners sit together and ask them, \"Is it important to build an actionable feedback loop for AI products?\" I think all of them will agree, covering AI product work, product design, and team leadership.",
+      "guest": "Aishwarya Naresh Reganti + Kiriti Badam"
+    },
+    {
       "title": "The high-growth handbook: Molly Graham’s frameworks for leading through chaos, change, and scale",
       "filename": "podcasts/molly-graham.md",
       "tags": [
@@ -176,6 +256,22 @@
       "date": "2025-12-28",
       "description": "Matt MacInnis is the chief product officer and former longtime COO at Rippling, a unified workforce management platform valued at over $16 billion.",
       "guest": "Matt MacInnis"
+    },
+    {
+      "title": "Elena Verna 4.0",
+      "filename": "podcasts/elena-verna-40.md",
+      "tags": [
+        "growth",
+        "design",
+        "pricing",
+        "strategy",
+        "b2b",
+        "b2c"
+      ],
+      "word_count": 17458,
+      "date": "2025-12-18",
+      "description": "Who would've thought that a head of growth, who is traditionally seen as data, metrics, spreadsheets, drive KPIs is like, \"Okay, how do we make this more lovable, covering growth systems, product design, and pricing decisions.",
+      "guest": "Elena Verna 4.0"
     },
     {
       "title": "The 100-person AI lab that became Anthropic and Google's secret weapon | Edwin Chen (Surge AI)",
@@ -658,6 +754,22 @@
       "guest": "Madhavan Ramanujam"
     },
     {
+      "title": "Benjamin Mann",
+      "filename": "podcasts/benjamin-mann.md",
+      "tags": [
+        "ai",
+        "design",
+        "engineering",
+        "leadership",
+        "strategy",
+        "newsletter"
+      ],
+      "word_count": 13064,
+      "date": "2025-07-20",
+      "description": "Ultimately, people think about this as probably going to hit a wall because if the model isn't good enough to see its own mistakes, then how could it improve, covering AI product work, product design, and engineering tradeoffs.",
+      "guest": "Benjamin Mann"
+    },
+    {
       "title": "The AI-native startup: 5 products, 7-figure revenue, 100% AI-written code | Dan Shipper (co-founder/CEO of Every)",
       "filename": "podcasts/dan-shipper.md",
       "tags": [
@@ -1122,6 +1234,22 @@
       "guest": "Karina Nguyen"
     },
     {
+      "title": "Tobi Lutke",
+      "filename": "podcasts/tobi-lutke.md",
+      "tags": [
+        "design",
+        "career",
+        "growth",
+        "leadership",
+        "startups",
+        "analytics"
+      ],
+      "word_count": 16041,
+      "date": "2025-02-02",
+      "description": "Yeah, again, I only lived one life, so I can't Monte Carlo all the decisions I make and just figure out which ones ended up being load baring, right, covering product design, career development, and growth systems.",
+      "guest": "Tobi Lutke"
+    },
+    {
       "title": "Linear’s secret to building beloved B2B products | Nan Yu (Head of Product)",
       "filename": "podcasts/nan-yu.md",
       "tags": [
@@ -1344,6 +1472,22 @@
       "date": "2024-11-07",
       "description": "Why Shopify bans KPIs, optimizes for churn, prioritizes intuition, and builds toward a 100-year vision, covering measurement and analysis, growth systems, and product design.",
       "guest": "Archie Abrams"
+    },
+    {
+      "title": "Shreyas Doshi Live",
+      "filename": "podcasts/shreyas-doshi-live.md",
+      "tags": [
+        "organization",
+        "design",
+        "product-management",
+        "b2b",
+        "career",
+        "leadership"
+      ],
+      "word_count": 7124,
+      "date": "2024-10-31",
+      "description": "How is it doing?\" And you want to be able to say, you are the PM leader, you want to be able to say something smart, and something that makes you look competent, covering cross-functional alignment, product design, and product strategy and execution.",
+      "guest": "Shreyas Doshi Live"
     },
     {
       "title": "4 questions Shreyas Doshi wishes he’d asked himself sooner | Former PM leader at Stripe, Twitter, Google",
@@ -2506,6 +2650,22 @@
       "guest": "Inbal S"
     },
     {
+      "title": "Interview Q Compilation",
+      "filename": "podcasts/interview-q-compilation.md",
+      "tags": [
+        "career",
+        "analytics",
+        "design",
+        "growth",
+        "leadership",
+        "podcast"
+      ],
+      "word_count": 3806,
+      "date": "2023-11-29",
+      "description": "Because I think humble people will always say \"luck\" in some way, and I always kind of want to know, how self-aware are you, basically, and how curious are you, covering career development, measurement and analysis, and product design.",
+      "guest": "Interview Q Compilation"
+    },
+    {
       "title": "Billion dollar failures, and billion dollar success | Tom Conrad (Quibi, Pandora, Pets.com, Snap, Zero)",
       "filename": "podcasts/tom-conrad.md",
       "tags": [
@@ -3146,6 +3306,22 @@
       "guest": "Andy Raskin"
     },
     {
+      "title": "Gustav Söderström",
+      "filename": "podcasts/gustav-soderstrom.md",
+      "tags": [
+        "design",
+        "leadership",
+        "strategy",
+        "ai",
+        "career",
+        "podcast"
+      ],
+      "word_count": 15424,
+      "date": "2023-05-21",
+      "description": "Next question, what's something relatively minor you've changed in your product development process that's had a tremendous impact on your team's ability to execute, covering product design, team leadership, and strategic decision-making.",
+      "guest": "Gustav Söderström"
+    },
+    {
       "title": "Lessons on building product sense, navigating AI, optimizing the first mile, and making it through the messy middle | Scott Belsky (Adobe, Behance)",
       "filename": "podcasts/scott-belsky.md",
       "tags": [
@@ -3434,6 +3610,22 @@
       "guest": "Claire Hughes Johnson"
     },
     {
+      "title": "Gustaf Alstromer",
+      "filename": "podcasts/gustaf-alstromer.md",
+      "tags": [
+        "startups",
+        "career",
+        "design",
+        "leadership",
+        "strategy",
+        "growth"
+      ],
+      "word_count": 16936,
+      "date": "2023-03-02",
+      "description": "It's sort of like when you ask a founder the question, \"How are things going?\", it's so emotional for them to answer that question because it's never going well, right, covering startup building, career development, and product design.",
+      "guest": "Gustaf Alstromer"
+    },
+    {
       "title": "Behind the scenes of Calendly’s rapid growth | Annie Pearl (CPO)",
       "filename": "podcasts/annie-pearl.md",
       "tags": [
@@ -3626,6 +3818,22 @@
       "guest": "Naomi Ionita"
     },
     {
+      "title": "Yuhki Yamashata",
+      "filename": "podcasts/yuhki-yamashata.md",
+      "tags": [
+        "design",
+        "leadership",
+        "product-management",
+        "career",
+        "strategy",
+        "growth"
+      ],
+      "word_count": 12925,
+      "date": "2023-01-08",
+      "description": "And so it's our quick way of being like, we're doing a product review, we on a pulse check, we drop it in and we're like, how are people feeling aligned, not aligned, covering product design, team leadership, and product strategy and execution.",
+      "guest": "Yuhki Yamashata"
+    },
+    {
       "title": "Leveraging mentors to uplevel your career | Jules Walter (YouTube, Slack)",
       "filename": "podcasts/jules-walter.md",
       "tags": [
@@ -3640,6 +3848,22 @@
       "date": "2023-01-05",
       "description": "Leveraging mentors to uplevel your career, covering career development, product strategy and execution, and growth systems.",
       "guest": "Jules Walter"
+    },
+    {
+      "title": "EOY Review",
+      "filename": "podcasts/eoy-review.md",
+      "tags": [
+        "design",
+        "go-to-market",
+        "strategy",
+        "analytics",
+        "podcast",
+        "b2b"
+      ],
+      "word_count": 10843,
+      "date": "2022-12-29",
+      "description": "I'd love to hear your broad overview of why do most analytics efforts fail and then how do teams avoid this, maybe what are two to three things they can do, covering product design, go-to-market execution, and strategic decision-making.",
+      "guest": "EOY Review"
     },
     {
       "title": "Launching and growing a podcast | Chris Hutchins (All the Hacks, Wealthfront, Google)",
@@ -3752,6 +3976,22 @@
       "date": "2022-11-17",
       "description": "Leaving big tech to build the #1 technology newsletter, covering practical product lessons, product design, and team leadership.",
       "guest": "Gergely"
+    },
+    {
+      "title": "Alex Hardimen",
+      "filename": "podcasts/alex-hardimen.md",
+      "tags": [
+        "design",
+        "career",
+        "leadership",
+        "b2c",
+        "product-management",
+        "go-to-market"
+      ],
+      "word_count": 13211,
+      "date": "2022-11-13",
+      "description": "Is it our homes?\" You have to help people understand, \"Okay, when we talk product, we mean the website and app.\" What do you think of the product at The New York Times, covering product design, career development, and team leadership.",
+      "guest": "Alex Hardimen"
     },
     {
       "title": "How to fire people with grace, work through fear, and nurture innovation | Matt Mochary (CEO coach)",
@@ -4378,38 +4618,6 @@
       "guest": "Julie Zhuo"
     },
     {
-      "title": "Yuhki Yamashata",
-      "filename": "podcasts/yuhki-yamashata.md",
-      "tags": [
-        "design",
-        "leadership",
-        "product-management",
-        "career",
-        "strategy",
-        "growth"
-      ],
-      "word_count": 12925,
-      "undated": true,
-      "description": "And so it's our quick way of being like, we're doing a product review, we on a pulse check, we drop it in and we're like, how are people feeling aligned, not aligned, covering product design, team leadership, and product strategy and execution.",
-      "guest": "Yuhki Yamashata"
-    },
-    {
-      "title": "Tobi Lutke",
-      "filename": "podcasts/tobi-lutke.md",
-      "tags": [
-        "design",
-        "career",
-        "growth",
-        "leadership",
-        "startups",
-        "analytics"
-      ],
-      "word_count": 16041,
-      "undated": true,
-      "description": "Yeah, again, I only lived one life, so I can't Monte Carlo all the decisions I make and just figure out which ones ended up being load baring, right, covering product design, career development, and growth systems.",
-      "guest": "Tobi Lutke"
-    },
-    {
       "title": "Teaser 2021",
       "filename": "podcasts/teaser-2021.md",
       "tags": [
@@ -4424,214 +4632,6 @@
       "undated": true,
       "description": "So how are we going to ensure this is different than everything else out there, covering consumer products, product design, and career development.",
       "guest": "Teaser 2021"
-    },
-    {
-      "title": "Shreyas Doshi Live",
-      "filename": "podcasts/shreyas-doshi-live.md",
-      "tags": [
-        "organization",
-        "design",
-        "product-management",
-        "b2b",
-        "career",
-        "leadership"
-      ],
-      "word_count": 7124,
-      "undated": true,
-      "description": "How is it doing?\" And you want to be able to say, you are the PM leader, you want to be able to say something smart, and something that makes you look competent, covering cross-functional alignment, product design, and product strategy and execution.",
-      "guest": "Shreyas Doshi Live"
-    },
-    {
-      "title": "Sherwin Wu V2",
-      "filename": "podcasts/sherwin-wu-v2.md",
-      "tags": [
-        "engineering",
-        "ai",
-        "leadership",
-        "design",
-        "startups",
-        "analytics"
-      ],
-      "word_count": 15667,
-      "undated": true,
-      "description": "If you talk to a lot of engineers, the thing that annoys them the most is after you've written your beautiful code, how do you get it into production, covering engineering tradeoffs, AI product work, and team leadership.",
-      "guest": "Sherwin Wu V2"
-    },
-    {
-      "title": "Jenny Wen",
-      "filename": "podcasts/jenny-wen.md",
-      "tags": [
-        "design",
-        "ai",
-        "engineering",
-        "leadership",
-        "strategy",
-        "b2b"
-      ],
-      "word_count": 15002,
-      "undated": true,
-      "description": "It's not just designers who are feeling like, \"Oh yeah, we have to keep up with engineers.\" I think even engineers are like, \"How do we keep up with ourselves?\", covering product design, AI product work, and engineering tradeoffs.",
-      "guest": "Jenny Wen"
-    },
-    {
-      "title": "Jeetu Patel",
-      "filename": "podcasts/jeetu-patel.md",
-      "tags": [
-        "ai",
-        "leadership",
-        "design",
-        "engineering",
-        "b2b",
-        "analytics"
-      ],
-      "word_count": 16199,
-      "undated": true,
-      "description": "And the reason we pulled this thing together, the goal was, what is happening in the industry and how can we help customers make sure that they can make the most of it, covering AI product work, team leadership, and product design.",
-      "guest": "Jeetu Patel"
-    },
-    {
-      "title": "Interview Q Compilation",
-      "filename": "podcasts/interview-q-compilation.md",
-      "tags": [
-        "career",
-        "analytics",
-        "design",
-        "growth",
-        "leadership",
-        "podcast"
-      ],
-      "word_count": 3806,
-      "undated": true,
-      "description": "Because I think humble people will always say \"luck\" in some way, and I always kind of want to know, how self-aware are you, basically, and how curious are you, covering career development, measurement and analysis, and product design.",
-      "guest": "Interview Q Compilation"
-    },
-    {
-      "title": "Gustav Söderström",
-      "filename": "podcasts/gustav-soderstrom.md",
-      "tags": [
-        "design",
-        "leadership",
-        "strategy",
-        "ai",
-        "career",
-        "podcast"
-      ],
-      "word_count": 15424,
-      "undated": true,
-      "description": "Next question, what's something relatively minor you've changed in your product development process that's had a tremendous impact on your team's ability to execute, covering product design, team leadership, and strategic decision-making.",
-      "guest": "Gustav Söderström"
-    },
-    {
-      "title": "Gustaf Alstromer",
-      "filename": "podcasts/gustaf-alstromer.md",
-      "tags": [
-        "startups",
-        "career",
-        "design",
-        "leadership",
-        "strategy",
-        "growth"
-      ],
-      "word_count": 16936,
-      "undated": true,
-      "description": "It's sort of like when you ask a founder the question, \"How are things going?\", it's so emotional for them to answer that question because it's never going well, right, covering startup building, career development, and product design.",
-      "guest": "Gustaf Alstromer"
-    },
-    {
-      "title": "Elena Verna 4.0",
-      "filename": "podcasts/elena-verna-40.md",
-      "tags": [
-        "growth",
-        "design",
-        "pricing",
-        "strategy",
-        "b2b",
-        "b2c"
-      ],
-      "word_count": 17458,
-      "undated": true,
-      "description": "Who would've thought that a head of growth, who is traditionally seen as data, metrics, spreadsheets, drive KPIs is like, \"Okay, how do we make this more lovable, covering growth systems, product design, and pricing decisions.",
-      "guest": "Elena Verna 4.0"
-    },
-    {
-      "title": "EOY Review",
-      "filename": "podcasts/eoy-review.md",
-      "tags": [
-        "design",
-        "go-to-market",
-        "strategy",
-        "analytics",
-        "podcast",
-        "b2b"
-      ],
-      "word_count": 10843,
-      "undated": true,
-      "description": "I'd love to hear your broad overview of why do most analytics efforts fail and then how do teams avoid this, maybe what are two to three things they can do, covering product design, go-to-market execution, and strategic decision-making.",
-      "guest": "EOY Review"
-    },
-    {
-      "title": "Boris Cherny",
-      "filename": "podcasts/boris-cherny.md",
-      "tags": [
-        "engineering",
-        "design",
-        "ai",
-        "leadership",
-        "go-to-market",
-        "growth"
-      ],
-      "word_count": 19327,
-      "undated": true,
-      "description": "This is the world now.\" What's the next big shift to how software is written that either your team is already operating in or you think will head towards, covering engineering tradeoffs, product design, and AI product work.",
-      "guest": "Boris Cherny"
-    },
-    {
-      "title": "Benjamin Mann",
-      "filename": "podcasts/benjamin-mann.md",
-      "tags": [
-        "ai",
-        "design",
-        "engineering",
-        "leadership",
-        "strategy",
-        "newsletter"
-      ],
-      "word_count": 13064,
-      "undated": true,
-      "description": "Ultimately, people think about this as probably going to hit a wall because if the model isn't good enough to see its own mistakes, then how could it improve, covering AI product work, product design, and engineering tradeoffs.",
-      "guest": "Benjamin Mann"
-    },
-    {
-      "title": "Alex Hardimen",
-      "filename": "podcasts/alex-hardimen.md",
-      "tags": [
-        "design",
-        "career",
-        "leadership",
-        "b2c",
-        "product-management",
-        "go-to-market"
-      ],
-      "word_count": 13211,
-      "undated": true,
-      "description": "Is it our homes?\" You have to help people understand, \"Okay, when we talk product, we mean the website and app.\" What do you think of the product at The New York Times, covering product design, career development, and team leadership.",
-      "guest": "Alex Hardimen"
-    },
-    {
-      "title": "Aishwarya Naresh Reganti + Kiriti Badam",
-      "filename": "podcasts/aishwarya-naresh-reganti--kiriti-badam.md",
-      "tags": [
-        "ai",
-        "design",
-        "leadership",
-        "podcast",
-        "engineering",
-        "go-to-market"
-      ],
-      "word_count": 16386,
-      "undated": true,
-      "description": "But if you make a bunch of practitioners sit together and ask them, \"Is it important to build an actionable feedback loop for AI products?\" I think all of them will agree, covering AI product work, product design, and team leadership.",
-      "guest": "Aishwarya Naresh Reganti + Kiriti Badam"
     }
   ],
   "newsletters": [

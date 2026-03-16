@@ -1,6 +1,6 @@
 ---
 title: "EOY Review"
-undated: true
+date: "2022-12-29"
 type: "podcast"
 guest: "EOY Review"
 channel: "Lenny's Podcast"
