@@ -8,6 +8,8 @@ Copyright (c) 2019–2026 Lenny Rachitsky. All rights reserved.
 
 This archive is provided exclusively for the personal use of paid subscribers to Lenny's Newsletter. By accessing or using this archive, you agree to the following terms.
 
+These paid full-archive terms are intentionally more restrictive than the public starter repo license.
+
 ### What you CAN do
 
 - **Use with AI tools** — Load this content into AI assistants (Claude, ChatGPT, etc.), RAG pipelines, or any other AI tools for your own personal or hobby use
