@@ -103,8 +103,10 @@ jobs:
         working-directory: tools
         run: npm ci
 
-      - name: Install MCP server test dependencies
-        run: python3 -m pip install -r tools/mcp-server/requirements.txt
+      - name: Install Python test dependencies
+        run: |
+          python3 -m pip install -r tools/requirements.txt
+          python3 -m pip install -r tools/mcp-server/requirements.txt
 
       - name: Run tools test suite
         working-directory: tools
