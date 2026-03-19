@@ -2368,7 +2368,8 @@ Thank you so much for having me.
 Bye everyone.
 
 **LENNY RACHITSKY** (01:18:32):
-78:34Thank you so much for listening.
+**78**:
+34Thank you so much for listening.
 
 **LENNY RACHITSKY** (01:18:35):
 If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app.

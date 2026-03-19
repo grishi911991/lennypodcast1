@@ -11,31 +11,31 @@ tags: ["b2b", "design", "leadership", "ai", "strategy", "podcast"]
 word_count: 10741
 ---
 
-Lenny Rachitsky (00:00):
+**Lenny Rachitsky** (00:00:00):
 I want to zoom back to the beginning of Salesforce. One of the most legendary launch events in startup history. Just looking back at that, any lessons from what you did right to get people to pay attention?
 
-Marc Benioff (00:09):
+**Marc Benioff** (00:00:09):
 I'm throwing everything against the wall. I'm looking at what's going to stick. I am looking to try to find the winning tactic and turn it into a winning strategy.
 
-Lenny Rachitsky (00:17):
+**Lenny Rachitsky** (00:00:17):
 Your stock is at an all-time high. I'm curious just what you believe is most contributed to you being able to stay on top and continue to grow.
 
-Marc Benioff (00:24):
+**Marc Benioff** (00:00:24):
 I actually never look at the stock. I find the stock to be very distracting. The stock isn't the goal. That's not why we're doing this.
 
-Lenny Rachitsky (00:30):
+**Lenny Rachitsky** (00:00:30):
 AI is the defining technology of our lifetime and probably any lifetime. When was the moment for you where you started to realize this?
 
-Marc Benioff (00:38):
+**Marc Benioff** (00:00:38):
 I keep having these existential freakout moments about AI. This is really moving fast.
 
-Lenny Rachitsky (00:44):
+**Lenny Rachitsky** (00:00:44):
 As a founder, you're just like, "Goddamn, I just got used to AI, and everyone is wanting to work on AI in my company. Now, we got to freaking figure out agents?"
 
-Marc Benioff (00:50):
+**Marc Benioff** (00:00:50):
 No, no, no, no, no. That's a mistake. You want the mindset of, "Oh, the next thing is coming. I can't wait for the next thing."
 
-Lenny Rachitsky (01:01):
+**Lenny Rachitsky** (00:01:01):
 Today, my guest is Marc Benioff. He's co-founder and CEO of Salesforce, which is the second largest B2B SaaS company in the world worth around $350 billion at the time of this recording, making $35 billion a year in revenue, and 25 years later, is still growing like crazy and dominating the market. In our conversation, we talk about leadership, AI, domain names, beginner's mind, marketing, product, sales, the hardest moment in Marc's journey of building Salesforce. Also, what exactly is an agent and so much more. If you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. It's the best way to avoid missing future episodes, and it helps the podcast tremendously. With that, I bring you Marc Benioff.
 
 (01:49):
@@ -53,40 +53,40 @@ What makes Enterpret special is its ability to build and update customer-specifi
 (03:57):
 Marc, thank you so much for being here. Welcome to the podcast.
 
-Marc Benioff (04:00):
+**Marc Benioff** (00:04:00):
 Excited to finally get connected with you and excited to do this podcast with you too.
 
-Lenny Rachitsky (04:04):
+**Lenny Rachitsky** (00:04:04):
 I'm even more excited, and I actually want to start with something that I think most people don't know about you, but to me, it's almost like a microcosm of how far ahead you look and almost how... basically, how visionary you are, and that's that you've owned a number of epic domain names. For example, bill.com, you.com-
 
-Marc Benioff (04:26):
+**Marc Benioff** (00:04:26):
 You.
 
-Lenny Rachitsky (04:26):
+**Lenny Rachitsky** (00:04:26):
 ... code.com, appstore.com. First of all, are there others I don't know about?
 
-Marc Benioff (04:28):
+**Marc Benioff** (00:04:28):
 There's a lot.
 
-Lenny Rachitsky (04:29):
+**Lenny Rachitsky** (00:04:29):
 Okay.
 
-Marc Benioff (04:30):
+**Marc Benioff** (00:04:30):
 Salesforce.com.
 
-Lenny Rachitsky (04:30):
+**Lenny Rachitsky** (00:04:30):
 Salesforce.com.
 
-Marc Benioff (04:32):
+**Marc Benioff** (00:04:32):
 That all came from... I'll tell you. It's a good story actually because what happened was I was working at Oracle for 10 years from 1986, and 1996 rolled around like it was a snap of the fingers. All of a sudden, I realized, "Whoa, what has just happened to the last decade?" The decade just flew by. It was crazy. It was a big moment for me in my career, and I had a... It was a huge acceleration. I went from being a kid right out of college to working for Larry Ellison. But after 10 years, I was pretty trashed, and so I said to Larry, "Hey, I need to go and take some time off."
 
 (05:13):
 So I went to Hawaii and rented a little house on the beach. I had done some angel investing, and it was a cool moment where some of my companies started to go public, including Siebel Systems and others, and Saba Software, and people I had met at Oracle like Tom Siebel and Bobby Yazdani. Then, I was just fascinated at that point with the internet. I had been working on it at Oracle for a couple years, so I started buying a bunch of domain names of companies that I thought companies. They weren't companies yet. Now, they are companies. But ideas that I thought the names would be great companies one day and reflected where I thought things were going. Yeah. It's a long time ago now. It's a really long, long time ago. I think almost 30 years.
 
-Lenny Rachitsky (06:00):
+**Lenny Rachitsky** (00:06:00):
 So one of the domain names you owned was appstore.com, which I know you gifted to Steve Jobs, I read in your book. Is there a story there that you could share because that's an epic domain just to gift?
 
-Marc Benioff (06:09):
+**Marc Benioff** (00:06:09):
 It's a great story, but it's really a story about my relationship with Steve Jobs. When I was in college in 1984, I had the opportunity to be an intern at Apple. I wrote the first native assembly language on the Macintosh. It's a crazy thing to be able to say, but it's true that I was writing these example programs for this Macintosh 68000 Development System on these Apple headquarter buildings in Bandley, Bandley Road in Cupertino and started to have a relationship with Steve Jobs in that... Not that I was actually talking to him. I was like this snot-nosed 19-year-old kid, but he's running around the building. We have this refrigerator over here with all these fruit juices. There's a masseuse over here doing shots and massages. There's a motorcycle in the lobby. There's a pirate flag on the roof, and there's Steve Jobs running around, yelling at everybody, and it was freaking cool.
 
 (07:10):
@@ -113,88 +113,88 @@ I get down there, and I have some team members with me. They'd heard this story 
 (11:51):
 Then, at the end of it... It's all over. Everyone leaves the auditorium. They're all going out to play with the App Store and all these things. I walked down. He's sitting down there by himself working on something. He's in the corner of the stage. I go, "Hey, Steve. Can I talk to you for a second?" He goes, "Of course." Very generous with me. Very kind with me. I go, "Steve, I'm going to give you a gift." "Wow, but Marc, what are you are going to give me?" "Steve, I'm going to give you something you don't have, but maybe you'll need, which is the appstore.com URL, appstore.com, and the trademark for App Store because after that meeting we had six years ago, I ended up trademarking these things and buying this URL." He's like, "Oh, it's very nice, but you know this App Store thing isn't going to be very big. Whatever, but thank you very much." That was the story of App Store. It's amazing. It was a very amazing relationship that I had with him. Very grateful to have that relationship and dramatically influenced me in my career and my whole life.
 
-Lenny Rachitsky (12:59):
+**Lenny Rachitsky** (00:12:59):
 There's one thread that I love about everything you shared. Here is how generosity was at the center of so much of this, him helping you, you helping him, just wanting to help each other.
 
-Marc Benioff (13:08):
+**Marc Benioff** (00:13:08):
 He is a very generous person, and I'll tell you that he never turned down anything that I asked him to do. I have so many stories, but one story was I was thinking about buying this house, and I wasn't sure should I buy this house, Should I not buy this house, whatever, and so he went... He said, "I'll go look at it for you." So he went, he is looking at this house, and then he calls me, and he goes, "Well, I don't know if you should do this or that, but this might be good. Maybe it is good. Maybe it is a good idea."
 
 (13:41):
 Then, I'm emailing with him after that, and he's very sick, and it's all very sad. Then, he sends me an email, and the last email he sent to me was he said... I said, "Wow. Well, this has worked out better than I thought." He goes, "Marc, everything has worked out so much better than we could have ever imagined." It was just a beautiful thought and incredibly sad all at the same moment, and that was my last correspondence with him.
 
-Lenny Rachitsky (14:14):
+**Lenny Rachitsky** (00:14:14):
 I feel like we could do Steve Jobs stories all day.
 
-Marc Benioff (14:16):
+**Marc Benioff** (00:14:16):
 Yeah. Oh, no, I have hours.
 
-Lenny Rachitsky (14:19):
+**Lenny Rachitsky** (00:14:19):
 Yes, you can.
 
-Marc Benioff (14:20):
+**Marc Benioff** (00:14:20):
 I have a lot of Steve Jobs stories, but-
 
-Lenny Rachitsky (14:21):
+**Lenny Rachitsky** (00:14:21):
 Oh, man.
 
-Marc Benioff (14:22):
+**Marc Benioff** (00:14:22):
 Yeah. Anyway, those are a couple of them.
 
-Lenny Rachitsky (14:24):
+**Lenny Rachitsky** (00:14:24):
 By the way, I also love that he had B2B SaaS advice here like, "You need a big customer. You need to hire ACVs, build the marketplace."
 
-Marc Benioff (14:30):
+**Marc Benioff** (00:14:30):
 Oh, he hated those. He hated SaaS, and he hated that I was doing enterprise software.
 
-Lenny Rachitsky (14:31):
+**Lenny Rachitsky** (00:14:31):
 Yeah, he did.
 
-Marc Benioff (14:35):
+**Marc Benioff** (00:14:35):
 He's trying to talk me out of being an enterprise software executive. He's like, "Now, Marc, what are you going to do? You're going to go home and tell your kids that you're working on enterprise software? Who do you sell to, CIOs? Have you had met them? How can you be doing this? I can't imagine a more horrible career." I'm like, "I love it, Steve." "No, Marc, you cannot love this. This is not great." It was really a funny thing. He really disliked that, but yet, he was incredibly supportive of me. He would call me all the time. It was really amazing, actually.
 
-Lenny Rachitsky (15:06):
+**Lenny Rachitsky** (00:15:06):
 Yeah. It feels like a place he was wrong in the end here, which is cool, cool to know. I want to go in a different direction.
 
-Marc Benioff (15:12):
+**Marc Benioff** (00:15:12):
 He was rarely wrong, by the way, so.
 
-Lenny Rachitsky (15:14):
+**Lenny Rachitsky** (00:15:14):
 He was rarely wrong with B2B SaaS. $350 billion of value. Who would've known it existed? Speaking of that, so I want to zoom back to the beginning of Salesforce and when you launched Salesforce. It's crazy to think back to that when basically, you were trying to convince people the future of software was not desktop software, it was going to be in the cloud, it was SaaS. You had all these end of software logos. You had mascots walking around with this no software thing. You hired fake protesters at... I think it was Siebel's conference. It was very hard.
 
-Marc Benioff (15:44):
+**Marc Benioff** (00:15:44):
 I think you read one of my books, Lenny.
 
-Lenny Rachitsky (15:46):
+**Lenny Rachitsky** (00:15:46):
 I know the history of a lot of these things.
 
-Marc Benioff (15:48):
+**Marc Benioff** (00:15:48):
 Oh, okay.
 
-Lenny Rachitsky (15:49):
+**Lenny Rachitsky** (00:15:49):
 It's one of the most legendary launch events in startup history, so I've heard of it many times at this point.
 
-Marc Benioff (15:54):
+**Marc Benioff** (00:15:54):
 It was a crazy moment. I mean, Siebel, who was really the enterprise software company doing CRM, was doing a user conference. I was looking for an opportunity to launch our product, so we hired a bunch of actors. They were doing this event in San Francisco, and San Francisco is very woke, so people expect a good protest. So we got some picket signs at Home Depot and made some signs that said, "The end of software is near," and all kinds of other... "No software," and all these things. We had a lot of funny things on signs. We were running a protest outside of Siebel that they were in the software business, but we were like, "Oh, no, we've got to get out of software. We've got to create the end of software." So we have picketers outside of the streets.
 
 (16:50):
 Anyway, he comes out himself out of the building and really gets super upset. Right then, we hit a button, and we have other actors in a van who come out, and they are staging themselves as news crew. So they are like KNMS, K No More Software, and we're like... They're interviewing the protesters. So now he thinks that it's a media thing. He calls the police. He got very upset. He's a great guy. By the way, I love Tom Siebel. I think he's also one of the great entrepreneurs of our generation. He's just fuming, and he doesn't know what's going on. He doesn't exactly know it's us, and we're just having the best time. That night, we had our huge launch event at one of the top theaters in San Francisco. We hired a great band, and it was really... We just had so much fun. It was just a really great time. That was all happened. I remember very well. It was February 22nd of 2001 or 2000, 2000, February 22nd, 2000.
 
-Lenny Rachitsky (18:06):
+**Lenny Rachitsky** (00:18:06):
 I love this. I haven't heard that interview, the reporter part of that story before.
 
-Marc Benioff (18:10):
+**Marc Benioff** (00:18:10):
 It was crazy.
 
-Lenny Rachitsky (18:12):
+**Lenny Rachitsky** (00:18:12):
 I love it, and it sounds frivolous potentially, but I think the genius of this that I want to touch on is-
 
-Marc Benioff (18:18):
+**Marc Benioff** (00:18:18):
 "Frivolous" is a good word. It probably was frivolous.
 
-Lenny Rachitsky (18:21):
+**Lenny Rachitsky** (00:18:21):
 So what I imagine is you're trying to get people to even know Salesforce exists, to differentiate, to get the name out, and I feel like that's something a lot of founders struggle with. They don't really know how to get their name out, how to get people to pay attention. Just looking back at that success, I guess, just any lessons from what you did right to get the word "Salesforce" out to get people to pay attention at all to what you were doing?
 
-Marc Benioff (18:42):
+**Marc Benioff** (00:18:42):
 Well, it's a noisy world, Lenny, and you can see that. You can get on Twitter. It's like... I mean, there's a lot of noise, and how do you break through? We have that challenge today. We're introducing a huge new product called Agentforce. I've only been working on it for a couple months now. I introduced it at our Dreamforce Conference, and that was one way to break through, which was I took our conference and said, "It's just going to be about Agentforce." I'm trying to think about, "What are all the things I need to do to get my company 100% on Agentforce, my customers, everyone?" because I know I have a window of opportunity here.
 
 (19:25):
@@ -212,10 +212,10 @@ I'm trying lots of things, and what I'm trying to do, Lenny, is what I recommend
 (21:33):
 I'm even expanding my distribution organization. I'm trying to hire an additional one to 2,000 account executives just to focus on Agentforce. So I'm trying to do everything I can to get that light switch to go on where I can show customers this is an incredible opportunity to lower your cost, to make things better, and to show that for the first time, we can have digital labor, that Salesforce isn't just managing your data, but we're a digital labor provider. So this is that moment.
 
-Lenny Rachitsky (22:03):
+**Lenny Rachitsky** (00:22:03):
 There's so much there that I love, this idea of trying a bunch of things, looking for the tactic that becomes your strategy. It feels like also there's this focus of just go all in and focus on this one thing, and then try a bunch of different ways for this one thing that you're focused on to win. There's also an element of... I just had Seth Godin on the podcast, and one of his big lessons is be remarkable. Create something people remark about. So this celeb-oriented ad that you're working on, I think, is a really good example of that.
 
-Marc Benioff (22:31):
+**Marc Benioff** (00:22:31):
 Well, that is a key thought though that he's saying, which is you got to find it, but finding that is the hard part, so you got to be like... One of my friends is Chris Rock, the comedian. So what he'll do is he just doesn't go out and do a Netflix special with all of his jokes. He's out there testing his jokes in clubs and doing all kinds of crazy things. I won't go through all the crazy stuff he does to test his jokes, but by the time it gets to the big Netflix special, he knows what works and what doesn't work. So that is something that we all have to do as entrepreneurs. We need to be testing lots of things. We need a lot of experimentation, and we can't be too arrogant.
 
 (23:15):
@@ -230,7 +230,7 @@ Number four is I need to be telling lots of customer stories. So, number one, cu
 (25:23):
 The last thing is I just shipped the product into all 135,000 Salesforce customers. So it's their nascent, and they need to flick it on. I need to motivate them to turn it on. These are the six things I'm thinking about all the time. So it's not just one thing. I'm trying to figure out what it is, and I need a beginner's mind to assess how do I move forward, how do I evolve, how do I inspire, how do I motivate, how do I energize.
 
-Lenny Rachitsky (25:51):
+**Lenny Rachitsky** (00:25:51):
 This episode is brought to you by Coda. I use Coda every day to coordinate my podcasting and newsletter workflows from collecting questions for guests to storing all my research to managing my newsletter content calendar. Coda is my go-to app and has been for years. Coda combines the best of documents, spreadsheets, and apps to help me get more done, and Coda can help your team to stay aligned and ship faster by managing your planning cycle in just one location, set and measure OKRs with full visibility across teams and stakeholders, map dependencies, create progress visualizations, and identify risk areas.
 
 (26:26):
@@ -239,7 +239,7 @@ You can also access hundreds of pressure test templates for everything from road
 (26:57):
 I love this idea of beginner's mind. I imagine it's very difficult to operationalize, especially for a company at 25 years old at this point. Obviously, you meditate. You put a lot of effort and focus into building this. It's hard to do that within a company. Is there anything you do with meetings, with leadership, with the way you operate that spreads this way of thinking within the org?
 
-Marc Benioff (27:18):
+**Marc Benioff** (00:27:18):
 Well, Salesforce is now the second largest software company in the world, but also the second largest software company in Japan, and that's a country where I put a lot of time and energy into. I love going there. I love going to Kyoto. When I go to Kyoto, I like to go to some of these amazing Zen temples. By the way, that's one of the things that Steve Jobs love to do, and he used to go to these great sushi restaurants. There's a great one in Kyoto named Sushiiwa. If you go in there, you'll see he's signed something for them. It says, "All good things. Steve Jobs." I said, "What did he do over here?" He would go to this great sushi restaurant, and then he would go to Ryōan-ji, the Rock Garden Temple. Incredible metaphysical temple.
 
 (28:04):
@@ -251,49 +251,49 @@ Anyway, it turned out he had written a whole album while we were there in his he
 (29:06):
 That music could be your business plan, your product plan, your product launch plan like we're talking about for my Agentforce product. That's what we're all trying to do, and I use a place like Kyoto as a place to do that also because geography is important. Where you are matters. I know you're in Marin, so Marin County. Maybe you can go out to the top of Mount Tam. Maybe you go to Spirit Rock with Jack Kornfield and go clear your mind there, but you got to find the place to do that and create the location. It may not be in the office. It may be somewhere else.
 
-Lenny Rachitsky (29:41):
+**Lenny Rachitsky** (00:29:41):
 By the way, you have the most amazing friends list. All these folks you mentioned, I've met.
 
-Marc Benioff (29:41):
+**Marc Benioff** (00:29:41):
 Okay.
 
-Lenny Rachitsky (29:49):
+**Lenny Rachitsky** (00:29:49):
 I don't know how long this goes. [inaudible 00:29:49].
 
-Marc Benioff (29:48):
+**Marc Benioff** (00:29:48):
 They are cool. I am lucky that I've met a lot of cool people. Yeah. I don't know how I got so lucky to meet some of these people.
 
-Lenny Rachitsky (29:53):
+**Lenny Rachitsky** (00:29:53):
 I want to zoom out a little bit and talk about... Every month or so, I hear about a startup, I do a bunch of angel investing, that's trying to basically disrupt Salesforce, come after Salesforce. They bash your... don't kill me for saying this, your user experience. They're like, "Oh, so complicated. It's been around three to five years."
 
-Marc Benioff (30:11):
+**Marc Benioff** (00:30:11):
 We are too complicated. I agree.
 
-Lenny Rachitsky (30:12):
+**Lenny Rachitsky** (00:30:12):
 Okay. I'm curious just what you believe is most contributed to you being able to stay on top and continue to grow. We're recording this today, and your stock is at an all-time high basically even now.
 
-Marc Benioff (30:25):
+**Marc Benioff** (00:30:25):
 Wow, I didn't even know that.
 
-Lenny Rachitsky (30:27):
+**Lenny Rachitsky** (00:30:27):
 Roughly.
 
-Marc Benioff (30:29):
+**Marc Benioff** (00:30:29):
 I actually never look at the stock.
 
-Lenny Rachitsky (30:29):
+**Lenny Rachitsky** (00:30:29):
 Okay.
 
-Marc Benioff (30:31):
+**Marc Benioff** (00:30:31):
 I find the stock to be very distracting, and I encourage my employees also don't look at the stock because the stock is just a reflection. Money isn't the goal, right? The stock isn't the goal. It's coming at the end of the journey. It's like that's not why we're doing this. The journey is the reward. That's also something Steve Jobs would say all the time. Another bow to Steve Jobs here. I think that this is really important, and I look at myself as a startup.
 
 (31:05):
 I am a startup CEO. I'm a startup entrepreneur. I'm still at the beginning of Salesforce. No matter what I'm doing at Salesforce, whether I'm the CEO, I'm sometimes the chair of the board. Like, last week, we had a board meeting. Sometimes I'm a product manager. This is a startup, and we're a 25-year-old, 75,000-person, $38 billion, $300 something billion market cap startup, but we're a startup nonetheless. We have some great products, but we are just starting. As an example, Lenny, we are just starting the digital labor industry, and we have a product called Agentforce, and we are just starting. We are just at the beginning.
 
-Lenny Rachitsky (31:47):
+**Lenny Rachitsky** (00:31:47):
 I want to bounce around a little bit, but let's talk about Agentforce. I know this is, as you've said, the thing you're most focused on right now. It's a big bet you all are taking. When people hear this word "agent," I think a lot of people are embarrassed to even ask like, "What does that even look like? What is an agent beyond what LLMs are today?" Is there an example you could give of something you've seen that maybe blew your mind of what an agent can do?
 
-Marc Benioff (32:09):
+**Marc Benioff** (00:32:09):
 Yeah. I saw it in the movies. I saw it in Minority Report, which was a movie that was co-written by our futurist, Peter Schwartz. Tom Cruise runs into the Gap store, and all of a sudden, it says, "Hey. Hey, Tom. Have you thought about this new shirt? Look at these jeans. You bought this last time. Now, you could try this. You could try that. What about this? What about that?" It knew his history. It understood him. It knew what was going on. This is 20 years ago. This whole store changes digitally to reflect his interest, his ideas, and it's starting to talk to him and work with him.
 
 (32:51):
@@ -308,16 +308,16 @@ Then, when I talk to my doctors and nurses at UCSF, they're all burnt out post-p
 (34:45):
 That is an agent or the agent is like... Here's an example. I had a CT scan, and you have to drink this contrast, and then all of a sudden, the... drink it, but they give it to you through an IV, and then they're taking better pictures. But then, you have to drink water to flush the contrast out of your body. Do you think anyone called me and said, "Hey, did you drink the water?" No, nobody calls me to drink the water. You have to remember. You're on your own in healthcare in the US. So the agent is going to call you and say, "Hey, did you drink the water? Did you take your meds? Do you need to have a repeat lab? Do you need to go see your doctor again?" So the agent is going to be there by your side. So that's an healthcare example. There's a lot of examples that we can probably have.
 
-Lenny Rachitsky (35:25):
+**Lenny Rachitsky** (00:35:25):
 There's just a story in The New York Times which isn't about agents specifically. It was about comparing ChatGPT to a doctor where they tested a doctor's ability to diagnose versus a ChatGPT directly or a doctor plus ChatGPT. By far, the best was just ChatGPT, removing the doctor from the equation.
 
-Marc Benioff (35:43):
+**Marc Benioff** (00:35:43):
 Yeah. They wrote up a clinical study where they actually did look at, in a semi-peer-reviewed way, that ChatGPT, in many cases, was giving more accurate diagnoses than a doctor because the doctor had a more bias coming in working with the patient. So that's super interesting and I think something that we should probably all look at that study and think about that.
 
-Lenny Rachitsky (36:09):
+**Lenny Rachitsky** (00:36:09):
 Speaking of The New York Times, there's actually this quote I found. You did this op-ed talking about AI. So the quote is, "Throughout my career in Silicon Valley, I've witnessed numerous waves of innovation, but none compared to the profound impact of AI. AI is the defining technology of our lifetime and probably any lifetime." When was the moment for you where you started to realize this where it's like, "Oh shit, this is not just another cool toy?"
 
-Marc Benioff (36:33):
+**Marc Benioff** (00:36:33):
 Well, I keep having these existential freakout moments about AI, and it's happened over a series of decades. But for those of us who grew up with these movies like WarGames and Minority Report or Her or... across the board or read some of these books. One of my favorite books on AI is Ghost Fleet. You think about, "Where are we going with AI? Where are we going with AI?" With Salesforce, I think about our journey, and I've been waiting for this to happen and trying to bring us along, especially in the last decade with the development of our Einstein platform, and now the development of our Agentforce platform.
 
 (37:18):
@@ -329,52 +329,52 @@ So that's what we've loved doing, automating all these customer touch points: sa
 (38:29):
 When you think about what's happening now that you can go to help.salesforce.com and have your issues resolved with that on the agentic layer, that's amazing. Then, the fourth layer that will come will be the robotic drone layer where those robots and drones will then feed off of the platform and all of these capabilities. That vision of the future is something that we've all had in the industry for years. It's not my magic vision. This is a vision that's been around. It's been the fundamentals of computer science that we would move from having... We'd go from data to automation, and that is what we're all driving, and we're driving that industry. We're going lower cost, easier to use, and more automated constantly. That's powerful. This is really moving fast.
 
-Lenny Rachitsky (39:21):
+**Lenny Rachitsky** (00:39:21):
 You mentioned Einstein briefly. I'll also mention my dog is named Einstein, and I got Einstein swag once with the socks, and I love them, so. Also, that's also an example of you bought einstein.com very early.
 
-Marc Benioff (39:33):
+**Marc Benioff** (00:39:33):
 Yeah.
 
-Lenny Rachitsky (39:34):
+**Lenny Rachitsky** (00:39:34):
 That was another domain name that you owned.
 
-Marc Benioff (39:36):
+**Marc Benioff** (00:39:36):
 Well, I just thought Einstein would be a great name to talk about artificial intelligence, and it really has been. There. You can see him behind me right on my shelf, on my bookshelf. I keep him back there. You see Einstein? I think they were [inaudible 00:39:50].
 
-Lenny Rachitsky (39:36):
+**Lenny Rachitsky** (00:39:36):
 My view is blocked.
 
-Marc Benioff (39:36):
+**Marc Benioff** (00:39:36):
 Oh, I'll go grab him.
 
-Lenny Rachitsky (39:52):
+**Lenny Rachitsky** (00:39:52):
 Totally. Okay. Let's check it out.
 
-Marc Benioff (39:54):
+**Marc Benioff** (00:39:54):
 There he is. Ugh.
 
-Lenny Rachitsky (39:55):
+**Lenny Rachitsky** (00:39:55):
 Show and tell Segment in the podcast.
 
-Marc Benioff (39:55):
+**Marc Benioff** (00:39:55):
 Oh, yeah.
 
-Lenny Rachitsky (39:59):
+**Lenny Rachitsky** (00:39:59):
 Oh, cute.
 
-Marc Benioff (40:00):
+**Marc Benioff** (00:40:00):
 Yeah.
 
-Lenny Rachitsky (40:00):
+**Lenny Rachitsky** (00:40:00):
 That's a big old Einstein.
 
-Marc Benioff (40:02):
+**Marc Benioff** (00:40:02):
 That's a key part of our vision for Salesforce, our Einstein platform was everything we're doing. We wouldn't get to Agentforce without getting to good old Einstein here.
 
-Lenny Rachitsky (40:12):
+**Lenny Rachitsky** (00:40:12):
 Very cute. As you talk about all this, I imagine many people are thinking, "Oh shit, we're not going to have as many people working. What are we going to do with our jobs? AI as agents." I know anything you say could be taken way out of context and just like, "Marc Benioff says everyone is not working," but I guess just... I know you've said you're not going to be hiring as many engineers next year. I guess anything there to help people understand how the workforce will change in the future?
 
-Marc Benioff (40:35):
+**Marc Benioff** (00:40:35):
 Well, I can tell you about my own company and what I'm telling my own employees, which is that, yeah, we're going to have to rebalance some of our workforce because you can see it in the numbers I just gave you which is we need less support engineers because we have a robotic support layer with Agentforce. So that is very real, and we all need to adapt. At the same time, I'm hiring a lot more account executives and folks to grow the company. So I just encouraged everybody on the all-hands call to think about that.
 
 (41:06):
@@ -383,22 +383,22 @@ Then, I just gave you the idea of healthcare. The interesting thing about health
 (41:56):
 Look, it's going to be a long time before, I think, jobs in the small town where I have a home will ever get impacted. But in the large town where I have a home, San Francisco, well, then I just gave you an example where I think that jobs will get impacted. So it'll be a tale of two cities, literally, and I think you will see different impacts in different places.
 
-Lenny Rachitsky (42:21):
+**Lenny Rachitsky** (00:42:21):
 So what I'm hearing there is support people trending down, account executive sales trending up?
 
-Marc Benioff (42:27):
+**Marc Benioff** (00:42:27):
 Right now, that is Salesforce in a nutshell.
 
-Lenny Rachitsky (42:31):
+**Lenny Rachitsky** (00:42:31):
 That touches on something I wanted to touch on also which is that you're... A lot of founders today are very product-minded, very product-oriented founders, and they want to build product-first companies, grow product-led, all these things. Salesforce, I think, very publicly, is very sales-led, very marketing-led, not product-led. Obviously, product is a core part of it, and it all works together, and all these things. But I guess just any advice for founders that are very product-oriented and maybe are hesitant to lean into sales, into cust-
 
-Marc Benioff (42:57):
+**Marc Benioff** (00:42:57):
 Yeah. I would say we're not sales-led. Well, I think let's just use Agentforce as an example, right?
 
-Lenny Rachitsky (43:01):
+**Lenny Rachitsky** (00:43:01):
 Mm.
 
-Marc Benioff (43:01):
+**Marc Benioff** (00:43:01):
 So we're running the year, we're running this year. This is our fiscal year 25. Okay? It ends in the end of January next year. Lenny, this is the year of data cloud. This was not supposed to be the year of Agentforce. So it's the year of data cloud. I just gave you the pitch. We've automated all the customer touch points. Now, we're adding the data cloud to all of our customer implementations. We have 135,000 customers. We've implemented data cloud into all of them. They all need to turn it on. Our teams need to show our customers how to build data cloud and how it's going to help our customers have a better data structure. I almost combined "beta" and "data" together. So they need a better data structure, data architectures, data cultures.
 
 (43:51):
@@ -413,10 +413,10 @@ I think it's very important, if you're an entrepreneur, to realize it's not just
 (45:20):
 I think that's what you're getting to, which is that there's entrepreneurs who are like, "I'm just going to play the clarinet." For those, I don't think they're going to go as far as they could go. You want to be playing the whole symphony, and you want to get everyone running. That symphony is sales, service, marketing, product. Every part of your shareholders, your stakeholders, your customers. You have to be constantly playing the whole symphony, and you have to have a big mind to think about, "Whoa, I have a lot of stakeholders in my company, not just one stakeholder." It's not just about product and technology. If you're going to narrowcast yourself, you're doing a disservice not just to yourself, but to everybody else as well.
 
-Lenny Rachitsky (46:02):
+**Lenny Rachitsky** (00:46:02):
 Speaking of big mind and beginner's mind, we have a recurring segment on this podcast that I call Fail Corner. Where it comes from is people come on this podcast, they share all these stories of, "Everything is going great. We're killing it. I've had all these successes," and people get discouraged because they hear just people only succeeding when they often fail. So I try to ask guests to share a story, and let me ask you this. Is there a story you could share when it was a big struggle for you when you're struggling when something went super wrong that you worked through and learned something from?
 
-Marc Benioff (46:35):
+**Marc Benioff** (00:46:35):
 Sure. Well, I'll just give this example. About two years ago, we went through this huge transformation in our company, and there were a lot of crazy things that were happening, but it was a little bit like we're all on this Airplane, and everything is going really well. Then, something seems to be going really wrong, and we look up front, and the two pilots seemed to be missing. Then, the one guy with the parachute jumped out of the plane, and then we're all like, "Whoa, what are we going to do?" We had to do some really crazy and somewhat destructive things at the moment to basically get the regeneration of the company.
 
 (47:12):
@@ -437,10 +437,10 @@ I was in shock that I was going through this two years ago because I had already
 (49:39):
 My friend, Michael Bell, is probably the best entrepreneur I know. He says, "There is no linear success." So what that means is that stock chart that you just referred to, there's no up-and-to-the-right perfect chart where it's just one line. I don't care who you are. Apple doesn't have one. No one has one. Okay? There's going to be changes. It could be economic changes. It could be societal changes. It could be the pandemic. There's no up-and-to-the-right. If you think it's only going to be about up and to the right, you're in the wrong business or you have the wrong life. Right? Hey, the monastic life is maybe more for you where you're just out living in that more of that steady state. Right? But if you want more variation where it's not steady state, the entrepreneurial life is a rock-and-roll roller coaster, and you get ready because it's going to be pounding you all the time.
 
-Lenny Rachitsky (50:33):
+**Lenny Rachitsky** (00:50:33):
 One of these people that you described that jumped out of the airplane speaking on the roller coaster ride is your co-CEO, Bret Taylor. What's interesting to me is he's also all-in on agents, and what it makes me think about is there's this meme of what did Ilya see when he left and tried to kick out Sam Altman. I'm curious just like what did you guys see about agents being the future that you're both so committed to this? So interesting.
 
-Marc Benioff (50:54):
+**Marc Benioff** (00:50:54):
 Well, I just think that this idea that agents are one of the most important things that we're all going to work on, and I think everyone is going to go to agents. Look, I just heard about Google today has Agentspace. At first, I was like, "Well, I guess they like the Agentforce name." I love Sundar. He's one of my favorite people in the world. We heard Microsoft now has agents. I read Oracle has agents now. SAP has agents. Everybody's got agents, and good. That's what we want. We don't want to be the only one.
 
 (51:30):
@@ -449,67 +449,67 @@ If you're the only one and no one else is working on it, you've got a problem, a
 (52:10):
 So we talked about Japanese Shoshin, which means beginner's mind. Now, we're learning another Japanese word here, Kaizen. Kaizen is continuous improvement, and you need to be doing continuous improvement. With where we are right now with agents, every software industry is going to move to agents. We have to just like every software industry... Well, at least in CRM or automating customer touchpoints, data and managing data, and building that data infrastructure, agents. It's all related. We're all moving in the same direction.
 
-Lenny Rachitsky (52:47):
+**Lenny Rachitsky** (00:52:47):
 I'm just thinking as a founder, you're just like, "Goddamn, I just got used to AI, and everyone is wanting to work on AI in my company. Now, we got to freaking figure out agents?"
 
-Marc Benioff (52:54):
+**Marc Benioff** (00:52:54):
 No, no, no, no, no. That's a mistake. That is the mindset you want. You want that mindset. You want the mindset of, "Oh, the next thing is coming. I can't wait for the next thing." In some ways, you have to be saying, "I can't wait for the next failure. I can't wait for the next success. I can't wait for the next innovation." Oh, well, that's innovation overall, right?
 
 (53:18):
 See, we're in an industry where technology is constantly getting lower cost, easier to use, and more automated. So if you're doing for two and a half decades, or four decades, or four and a half decades now that I've been doing it... When I started in this industry, I started on a computer called the TRS-80 Model I with 4K of RAM. I was doing a podcast recently, and they're like, "Well, who did you sell your first piece of software to?" I said, "Well, I sold it to CLOAD Magazine in Goleta, California and-
 
-Lenny Rachitsky (53:54):
+**Lenny Rachitsky** (00:53:54):
 For $75.
 
-Marc Benioff (53:54):
+**Marc Benioff** (00:53:54):
 For $75, and they said, "Thank you for..." and then they said, "Oh, that's great, and did you send them the disk?" I'm like, "No, no. There was no disk. CLOAD standard for Cassette Load in BASIC. That was the command in BASIC, C-L-O-A-D, Cassette Load, CLOAD. That was the command. So that was the name of their magazine, and then you would get the cassette every month with five or six things that they had bought from people like me." I mean, they didn't know they were buying it from a 15-year-old kid in high school in Burlingame High School California. But I had written the How to Juggle thing, and they bought it for $75. They sent me the one-page agreement, and I signed it. Then, I told my parents, and they're like, "What? Huh? You're doing what? Oh, okay. That's nice, honey. Great job."
 
 (54:45):
 So they didn't understand. Nobody knew. It was crazy. It was like 1979 or 1978, so nobody knew I was selling software. I was in high school. It was just a moment in time, but I need to have that mindset all the way along which is, "What is the next great thing? What is the next great success? What is the next great failure?" You're growing. You're evolving. You're learning from that. That's what you want. You want to have that growth mindset. Right? You want to embrace that. Does it make sense what I said?
 
-Lenny Rachitsky (55:21):
+**Lenny Rachitsky** (00:55:21):
 Absolutely.
 
-Marc Benioff (55:22):
+**Marc Benioff** (00:55:22):
 I jumped on that one little thought. "Oh, gee, yeah. I've got this now under control, but now I've got agents, so now, what am I going to..." It's like, "No, that's what you want." By the way, I want what's after that too, and what's after that, and what's after that. That's what's really exciting about the future. It's coming.
 
-Lenny Rachitsky (55:43):
+**Lenny Rachitsky** (00:55:43):
 Why?
 
-Marc Benioff (55:43):
+**Marc Benioff** (00:55:43):
 I want to be... One of our customers said this, and people think I said it. It wasn't me. I want to get to the future first and welcome our customers there. That's what I think is... By the way, that's what I think Elon Musk does so well. He is like... I don't know all the crazy things he's doing to see the future. He's clearly doing some unusual things, but then he's like, "Yeah, we're going to have robots in the future, and brain machine interfaces, and driving electric cars. All of these things are going to be happening in the future, and I'm going to have 10 companies that are going to do all of them." Wow.
 
-Lenny Rachitsky (56:23):
+**Lenny Rachitsky** (00:56:23):
 He's not only thinking about it, he's doing them each.
 
-Marc Benioff (56:26):
+**Marc Benioff** (00:56:26):
 Amazing,
 
-Lenny Rachitsky (56:27):
+**Lenny Rachitsky** (00:56:27):
 Amazing.
 
-Marc Benioff (56:27):
+**Marc Benioff** (00:56:27):
 No one like this.
 
-Lenny Rachitsky (56:29):
+**Lenny Rachitsky** (00:56:29):
 Yeah.
 
-Marc Benioff (56:29):
+**Marc Benioff** (00:56:29):
 Never seen anything like it. I don't understand how it is even possible.
 
-Lenny Rachitsky (56:34):
+**Lenny Rachitsky** (00:56:34):
 Same. Marc, I know you have to run. This was incredible. I think this is a beautiful place to end it.
 
-Marc Benioff (56:40):
+**Marc Benioff** (00:56:40):
 Oh, Lenny, you're so much fun. I've been looking forward to being on your podcast and talk about entrepreneurship, and thanks for everything you're doing for the industry and for entrepreneurs everywhere.
 
-Lenny Rachitsky (56:49):
+**Lenny Rachitsky** (00:56:49):
 Same, Marc Benioff.
 
-Marc Benioff (56:50):
+**Marc Benioff** (00:56:50):
 We're all so grateful to you. Goodbye now, and welcome.
 
-Lenny Rachitsky (56:53):
+**Lenny Rachitsky** (00:56:53):
 I feel the same. Thank you. Bye. Bye, everyone.
 
 (56:56):

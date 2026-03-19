@@ -11,28 +11,28 @@ tags: ["b2b", "design", "leadership", "podcast", "strategy", "go-to-market"]
 word_count: 12272
 ---
 
-Matt Dixon (00:00):
+**Matt Dixon** (00:00:00):
 We collected two and a half million sales calls and studied them with a machine learning platform at scale.
 
-Lenny Rachitsky (00:05):
+**Lenny Rachitsky** (00:00:05):
 The big insight is that you're losing most of your sales deals, not to competition, but to indecision.
 
-Matt Dixon (00:12):
+**Matt Dixon** (00:00:12):
 And that indecision stems from their fear of failure. Dialing up the FOMO backfires 87% of the time. They're not afraid of missing out, they're afraid of messing up.
 
-Lenny Rachitsky (00:20):
+**Lenny Rachitsky** (00:00:20):
 You just talk about how to actually leverage these insights to improve your sales process. You have something, I think you call it the JOLT method?
 
-Matt Dixon (00:25):
+**Matt Dixon** (00:00:25):
 Yeah, JOLT them forward. The first thing is we've got to judge their level of indecision. The second thing is we've got to offer a recommendation. The third thing is we've got to get them to start trusting us and we call it limit the exploration, and the T is we've got to de-risk the deal. We've got to take some risk off the table. 
 
-Lenny Rachitsky (00:38):
+**Lenny Rachitsky** (00:00:38):
 Great segue to The Challenger Sale, which is basically this on steroids. 
 
-Matt Dixon (00:41):
+**Matt Dixon** (00:00:41):
 Most salespeople are trying to figure out what's keeping the customer up at night. The challenger approach is about showing the customer what should be keeping them up at night. What's a risk that they don't know about but you do. 
 
-Lenny Rachitsky (00:51):
+**Lenny Rachitsky** (00:00:51):
 Holy moly, this is going to be the most action-packed, high-density podcast episode we've done. Today, my guest is Matt Dixon. Matt is one of the world's foremost experts in sales, known for his groundbreaking research into what makes the best salespeople different from everyone else. His first book, The Challenger Sale, was a number one Wall Street Journal bestseller and has sold over a million copies worldwide. His most recent book, The JOLT Effect, builds on his lessons and insights and will change how you do sales. 
 
 (01:23):
@@ -41,22 +41,22 @@ In our conversation, Matt breaks down what you're probably doing wrong in your s
 (01:40):
 With that, I bring you Matt Dixon and if you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. It's the best way to avoid missing future episodes and it helps the podcast tremendously. Matt, thank you so much for being here. Welcome to the podcast.
 
-Matt Dixon (01:59):
+**Matt Dixon** (00:01:59):
 It's great to be here. Thank you for the invitation, Lenny.
 
-Lenny Rachitsky (02:01):
+**Lenny Rachitsky** (00:02:01):
 It's great to have you here. First of all, a huge thank you to April Dunford for connecting us. She's a huge fan of your work. She mentioned you a number of times on the podcast episode that she did. She's great. 
 
-Matt Dixon (02:11):
+**Matt Dixon** (00:02:11):
 Yeah, she's very nice. 
 
-Lenny Rachitsky (02:12):
+**Lenny Rachitsky** (00:02:12):
 She's amazing. You basically spend your time researching salespeople and digging into what makes the best salespeople different from all the rest, and then synthesizing these lessons into these really actionable pieces of advice so that anyone can become better at sales, which to me feels like a dream come true even if I'm not a salesperson, even though many of us do sales part-time, but especially if you're a salesperson. 
 
 (02:40):
 First of all, just to give people a sense of the work that you do, could you just talk a bit about the research that went into the books that we're going to talk about, we're going to be focusing on The Challenger Sale and The JOLT Effect. What is the research they did?
 
-Matt Dixon (02:53):
+**Matt Dixon** (00:02:53):
 Yeah, sure. Just start with The Challenger, because that chronologically came first. We actually started that research study in, I think it was in late 2008 actually, and we published the initial results to, at the time I was working for a company called CEB, which was acquired by Gartner Group in 2017, a research organization, and then I was running the group that served heads of sales, business, business heads of sales around the world. We had five or 600 clients around the world, and we launched that study in '08. 
 
 (03:24):
@@ -77,13 +77,13 @@ The problem with that is it's really hard to get people to pay for that kind of 
 (05:34):
 We recruited several dozen companies across industry and around the world into a large global study, and we collected two and a half million sales calls and studied them with a machine learning platform at scale. That was a very different kind of research project and honestly, it's fun just as a researcher to look back on Challenger and the manual survey-based approach and the interviews and all this stuff to fast forward to today, being able to take advantage of large data sets and advance technology to study millions of sales conversations is pretty cool.
 
-Lenny Rachitsky (06:07):
+**Lenny Rachitsky** (00:06:07):
 Amazing. Okay, so the second book, the most recent book, The JOLT Effect is based on these two and a half million sales conversations. 
 
-Matt Dixon (06:13):
+**Matt Dixon** (00:06:13):
 Mm-hmm. That's right.
 
-Lenny Rachitsky (06:14):
+**Lenny Rachitsky** (00:06:14):
 I love insights that come from tons of data, so this is most excellent. This episode is brought to you by Enterpret. Enterpret unifies all of your customer interactions from Gong calls, to Zendesk tickets, to Twitter threads, to app store reviews, and makes it available for your product team. It's used by leading product orgs like Canva, Notion, Loom, Linear, and Descript, to accurately integrate the voice of the customer into your product development process, helping you build best in class products. 
 
 (06:43):
@@ -98,7 +98,7 @@ That's where Webflow comes in. Their visual first platform allows you to build, 
 (08:05):
 Let's dive into the insights from The JOLT Effect. The way that I understand is the big insight is that you're losing most of your sales deals not to competition, but to indecision. Basically, customers preferring to do nothing versus choosing something because they are afraid of making a mistake.
 
-Matt Dixon (08:24):
+**Matt Dixon** (00:08:24):
 Good summary. Yeah, [inaudible 00:08:25], if you're busy, you said it more succinctly. I've been doing this for a while now and you said it way more succinctly than I can. Just to back up for a little bit, I think one of the data points I always start with when I present the research on The JOLT Effect is that our analysis showed that anywhere between 40 and 60% of the average salesperson's qualified pipelines, these aren't just leads, sometimes bad leads that are thrown over to us by marketing, these are qualified opportunities. 
 
 (08:53):
@@ -113,10 +113,10 @@ We decided to take this two and a half million sales call dataset, which you cou
 (10:02):
 Why would they waste their own time evaluating a solution than doing nothing? Then, the more important question is probably what are the very best salespeople do differently? What have they figured out to avoid that outcome? 
 
-Lenny Rachitsky (10:13):
+**Lenny Rachitsky** (00:10:13):
 Cool, and we're going to talk about that latter part to help people understand why, because it sounds like, okay, I guess this happens, but help people understand why this happens. Why are people nervous to make a mistake and not make a decision at all?
 
-Matt Dixon (10:24):
+**Matt Dixon** (00:10:24):
 Let me maybe take us a step back, Lenny. There was a reason we actually even asked that question that you just asked, and the reason was this, when we looked at sales calls, if you think of the typical sales process or buying journey, it kind of moves through three phases. Phase number one, is the customer in their status quo. It's what they do today. They use your competitor's product. Maybe they do use a homegrown solution, maybe they never saw a need for a solution like yours, but that's their current state. 
 
 (10:51):
@@ -179,13 +179,13 @@ We've got to address that as salespeople. We've got to help instill the confiden
 (17:55):
 You got to break status quo bias. If you don't do that, you're never going to have an indecision problem, but even once you overcome the customer's indifference and their status quo bias, you got to second battle you've got to fight, which is you've got to instill the confidence and make them feel good about this. Frankly, leap of faith they're about to take and their fear, you got to deal with the fear that if something goes wrong, they're worried that they're going to be blamed for it.
 
-Lenny Rachitsky (18:16):
+**Lenny Rachitsky** (00:18:16):
 We're going to talk about this method you developed for how to actually do all the things you're talking about, but first, to make this even more real, what I'm thinking about is an example. Is a good example, maybe a CRM, like a better CRM product, say someone has Salesforce installed and now they're like, maybe there's probably something better out there we should probably evaluate. 
 
 (18:34):
 Then, I'm thinking from the perspective of a startup trying to build a better CRM. There's always this advice, you have to be 10 times better for anyone to pay any attention. I think that feeds into exactly what you're showing is it needs to be so much better that this fear is reduced. Can you just talk about maybe an example, whether it's that one or a different one to make this more concrete?
 
-Matt Dixon (18:52):
+**Matt Dixon** (00:18:52):
 We encountered a ton of examples. It's so interesting you mentioned startups and I think sometimes, I was actually with a big enterprise software company and I think when, and I presented this research to some of their sales leaders and one of the folks in the room said, "I'm really glad we are who we are, that we are the 800-pound gorilla, especially in a market like we're in right now," because as the old adage goes, it wasn't IBM, but the old adage is that nobody ever got fired for buying from IBM, right? 
 
 (19:21):
@@ -224,16 +224,16 @@ Then, lastly, it turns out you guys are a lot more expensive because you're tryi
 (23:36):
 You, in many respects, are getting whipsawed by these factors in a way that the startups are not because they don't have as many choices. There's not as much coverage about that. The investment is lower, and so there's a little bit less risk for the customer. You guys aren't immune just because you're the big brand."
 
-Lenny Rachitsky (23:53):
+**Lenny Rachitsky** (00:23:53):
 You're doing a great job making it clear why it's so nerve-racking to buying new software. There's just so many things that could hurt you as a person at a company. April Dunford, I think this is barred from your language that she talks about how it's actually more stressful these days to buy software than to sell software because of all these things you've talked about.
 
-Matt Dixon (24:13):
+**Matt Dixon** (00:24:13):
 Yeah, I think she's on point on that one. I mean, your customers are, yeah, they're really, really afraid of this not panning out. It was so interesting, and salespeople can think of so many different occasions where the purchase buying your product, just made all the sense in the world for the customer, it would make things so much better. It would solve such big problems for them. 
 
 (24:37):
 They're so dissatisfied with their current approach. It's just a no-brainer, and the customer will look at that and they will agree with you and they still won't make a decision because of the what-ifs, right?
 
-Lenny Rachitsky (24:47):
+**Lenny Rachitsky** (00:24:47):
 Yeah. This is got to be very frustrating for founders to listen to and be like, "Come on, our product is so much better. What are you doing?" But I think this explains a lot of the challenges they're probably having. 
 
 (24:58):
@@ -245,19 +245,19 @@ Want to know how your users behave across platforms, what keeps them coming back
 (26:02):
 It's a great segue to talking about how to actually leverage these insights to improve your sales process. You have something, I think you call it the JOLT method?
 
-Matt Dixon (26:10):
+**Matt Dixon** (00:26:10):
 Yes. Yeah.
 
-Lenny Rachitsky (26:11):
+**Lenny Rachitsky** (00:26:11):
 Awesome. Let's get into it.
 
-Matt Dixon (26:12):
+**Matt Dixon** (00:26:12):
 The JOLT, it's an acronym. It just so happened it worked out that way, but I like it because it's memorable, but it also speaks to what's happening. Our customers' stuck in their indecisive state. They want to buy from us, but they just can't because worried about what might go wrong. You got to JOLT them forward. We got to JOLT them into action.
 
-Lenny Rachitsky (26:12):
+**Lenny Rachitsky** (00:26:12):
 Beautiful. 
 
-Matt Dixon (26:30):
+**Matt Dixon** (00:26:30):
 How do we do it? The first thing is we've got to judge their level of indecision, we've got to figure out what we're dealing with. The second thing is we've got to offer a recommendation. The third thing is we've got to get them to stop doing endless research and start trusting us and limiting, we call limit the exploration, and the T is we've got to the derisk the deal. We've got to take some risk off the table, and we establish that safety net for the customer so they feel like we've got their back. 
 
 (26:49):
@@ -305,10 +305,10 @@ Again, it's not designed to embarrass the customer, it's designed to get this on
 (32:42):
 That's the first thing that we point to and that's going to tell us, okay, is it a choice problem? They're overwhelmed. They don't know what to choose, like that example we just used. Is it that they're just doing endless research and they feel like they haven't really come down the learning curve yet around this purchase or is it, no, I don't actually know that we're going to get what we're paying for here and we screw this stuff up every day of the week at twice a Sunday and I don't think it's going to be any different and then I'm going to get blamed, so help me manage the downside risk, but it tells us kind of where to go next on that journey, if that makes sense.
 
-Lenny Rachitsky (33:12):
+**Lenny Rachitsky** (00:33:12):
 Yeah. Awesome. The advice there is basically get a sense of how clear they are internally on knowing exactly what they want that'll help them make a decision. There's kind of this moment of, okay, let's just help me understand the question, the way you phrased it, are you and your team clear on what would be in or out of this proposal?
 
-Matt Dixon (33:31):
+**Matt Dixon** (00:33:31):
 Yeah. That's just a one example. That's if I hypothesize that you're really struggling with what to choose. Now, my hypothesis might be, you know what you want. You've done plenty of research, but you're really worried about the ROI and you're just worried you just aren't going to be able to accomplish that. 
 
 (33:47):
@@ -317,22 +317,22 @@ That ping might sound very different. It might be we've been having a discussion
 (34:15):
 Let's have a conversation about that so I can set the proper expectations so you feel really confident going to the CFO and lobbying for investment here. That ping could go in, but it's based on what I think is holding you up.
 
-Lenny Rachitsky (34:28):
+**Lenny Rachitsky** (00:34:28):
 Got it. It's just like at this point, many customers have this question... 
 
-Matt Dixon (34:32):
+**Matt Dixon** (00:34:32):
 Yes. Yeah.
 
-Lenny Rachitsky (34:33):
+**Lenny Rachitsky** (00:34:33):
 ... and that maybe comes from the thing that you think is probably blocking them. 
 
-Matt Dixon (34:36):
+**Matt Dixon** (00:34:36):
 Yeah, I think that's perfect language. At this point, most customers like you, are thinking about this or they're worried about that, or they're getting a little anxious about this. Let's have a conversation about it.
 
-Lenny Rachitsky (34:46):
+**Lenny Rachitsky** (00:34:46):
 Awesome. Okay, cool. Let's go to step two, offering your recommendation.
 
-Matt Dixon (34:50):
+**Matt Dixon** (00:34:50):
 Sure. Oh yeah. This was right with that example we talked about before. Options are really a double-edged sword. What we know from the research is that options are great early on. If you're meeting at the trade show and the customer's swinging by your booth or you're doing a first demo or first, let a thousand flowers bloom, but if you want the customer to actually make a decision, you've got to get the weed whacker out and call it down to a manageable set of choices. 
 
 (35:17):
@@ -359,10 +359,10 @@ Now, what happens in that moment is what psychologists call the delegation effec
 (38:07):
 You feel like there's some safety in getting that recommendation, that endorsement. It's a really simple example, but it works in complex sales as well. Customers are looking for somebody to share in the risk and the burden of making a bad decision and having that partner who's guiding them toward what they should care about and what they shouldn't care about, what they should consider and what they should take out of the proposal, is actually very reassuring and comforting them and it increases the odds of getting some kind of decision from them.
 
-Lenny Rachitsky (38:35):
+**Lenny Rachitsky** (00:38:35):
 Amazing. This is a great segue to The Challenger Sale, which we're going to talk about, but let's get through the last two steps and then we'll talk about The Challenger Sale, which is basically this on steroids, this idea on steroids.
 
-Matt Dixon (38:45):
+**Matt Dixon** (00:38:45):
 The last two, so L is about this customer who's doing endless amounts of research. Every salesperson has seen this customer, they're never happy with the number of reference calls or the amount of research they've done. They want to talk to more and more people. They're just in information overload mode and/or what we might call analysis paralysis mode because at some point, they're never satisfied with, they always feel like all the answers will be in the next white paper they read or the next reference call they do, or the next person on LinkedIn they talk to. 
 
 (39:15):
@@ -410,34 +410,34 @@ They usually position it as an insurance policy. "Hey, I know you guys want to D
 (44:44):
 There's lots of different ways we can create those opt out clauses in some industries are an option. Not very common in B2B, but in some cases, you can offer those or specialized contract carve outs for instance. There's lots of different things we can do to create that safety net where the customer doesn't feel like they're jumping out of an airplane by themselves, but you are the tandem skydiving instructor that's going to guide them safely to the ground.
 
-Lenny Rachitsky (45:05):
+**Lenny Rachitsky** (00:45:05):
 Amazing. All of this, especially this last step, is coming from, they're probably not going to decide on anything that that's what you're fighting is help them...
 
-Matt Dixon (45:13):
+**Matt Dixon** (00:45:13):
 That's right. That's right. 
 
-Lenny Rachitsky (45:13):
+**Lenny Rachitsky** (00:45:13):
 ... be less worried about messing up.
 
-Matt Dixon (45:15):
+**Matt Dixon** (00:45:15):
 Yeah, that's right. 
 
-Lenny Rachitsky (45:16):
+**Lenny Rachitsky** (00:45:16):
 I especially love this point about under promising and over delivering because so much of, and most of this is B2B SaaS software that you're working with, right? Like B2B SaaS companies?
 
-Matt Dixon (45:26):
+**Matt Dixon** (00:45:26):
 Our dataset cut across, I think that it might just be that SaaS is the place where we're seeing the most indecision these days, but it's not suggest it's kind of an easy target, but it is rife within indecision these days, and unfortunately I think it's also rife with a lot of these missteps that salespeople make that actually make things worse, but we had data from manufacturing firms, services businesses that cut across. This was prevalent and consistent across industries.
 
-Lenny Rachitsky (45:57):
+**Lenny Rachitsky** (00:45:57):
 With the under promising and over delivering, I think that's especially powerful for where most companies want to get to is net revenue retention being higher than 100% where you can expand larger within the org and it makes sense to help them set up base, feel like, wow, this is so much better than we even thought it was going to be, versus...
 
-Matt Dixon (45:57):
+**Matt Dixon** (00:45:57):
 Absolutely. Yeah.
 
-Lenny Rachitsky (46:15):
+**Lenny Rachitsky** (00:46:15):
 ... it's not delivering what we thought. Amazing. Okay. Any last piece of wisdom to leave listeners with around The JOLT Effect before we move on to The Challenger Sale?
 
-Matt Dixon (46:25):
+**Matt Dixon** (00:46:25):
 The only thing I would suggest is that for anybody, I mean, I think just do it is this, is that you should hit the pause button when the customer, because the customers, we all know, are going to get cold feet, often late stage, and it can be very frustrating. The knee jerk reaction for almost every salesperson out there, this happened in our analysis, 75% of salespeople we studied, would immediately go out to dialing up the FOMO. 
 
 (46:47):
@@ -446,34 +446,34 @@ Go back to doing that. You're not going to get these benefits. You're going to b
 (47:17):
 Hitting the pause button and just reflecting a little bit on what's really going on here. Is it that they're indifferent or is it that they're indecisive? Those are actually two very different things.
 
-Lenny Rachitsky (47:26):
+**Lenny Rachitsky** (00:47:26):
 Amazing. I know you have a meeting in 10 minutes, so this is going to be the most action-packed, high-density podcast episode we've done. We've got 10 minutes talk about Challenger Sale. 
 
-Matt Dixon (47:33):
+**Matt Dixon** (00:47:33):
 Sure.
 
-Lenny Rachitsky (47:33):
+**Lenny Rachitsky** (00:47:33):
 First of all, how many copies of this book have you sold at this point?
 
-Matt Dixon (47:37):
+**Matt Dixon** (00:47:37):
 I think it's about a million. 
 
-Lenny Rachitsky (47:39):
+**Lenny Rachitsky** (00:47:39):
 Holy moly. 
 
-Matt Dixon (47:39):
+**Matt Dixon** (00:47:39):
 Yeah. 
 
-Lenny Rachitsky (47:39):
+**Lenny Rachitsky** (00:47:39):
 That's insane.
 
-Matt Dixon (47:39):
+**Matt Dixon** (00:47:39):
 That's a lot, yeah.
 
-Lenny Rachitsky (47:42):
+**Lenny Rachitsky** (00:47:42):
 Okay, so it's a legendary book in the world of sales. I imagine many people have heard of it, at least some people know the teachings. Let's spend a little time there. If I were to summarize the big insight of the book, basically it's the best salespeople challenge their prospects thinking and teach them about the market and what they should be doing versus just helping them get what they want.
 
-Matt Dixon (47:59):
+**Matt Dixon** (00:47:59):
 Yeah, very well said. I think one of, just like the FOMO, FOMU kind of shorthand, here's a shorthand I'd give to salespeople is most salespeople are trying to figure out what's keeping the customer up at night, right? It's classic solution selling needs, diagnosis, et cetera. 
 
 (48:15):
@@ -482,10 +482,10 @@ The Challenger approach is about showing the customer what should be keeping the
 (48:42):
 You are a window into the outside world for them, and that's what challengers really understand. It's not free consulting though, because if you remember from the Challenger Sale, it's not just about bringing these provocative ideas that reframe the customer's understanding of the world. It's about leading to your unique benefits. What you're really trying to do is create a fire and then be the only person in town who sells the fire extinguisher that'll put it out.
 
-Lenny Rachitsky (49:05):
+**Lenny Rachitsky** (00:49:05):
 Is there an example you could share of a Challenger sale type of sale?
 
-Matt Dixon (49:08):
+**Matt Dixon** (00:49:08):
 Yeah, we wrote a sequel to The Challenger Sale called The Challenger Customer. In that book, we talk about a case from a company called Dentsply. Dentsply, as the name would suggest, manufactures or produces dental supplies, right? They sell equipment and product into dental practices and dental offices. 
 
 (49:27):
@@ -497,10 +497,10 @@ Dentsply had developed the world's first lightweight, ergonomic, cordless wand t
 (50:19):
 I can't remember what it's called. Let's call it the XP-9000 Wand, but it had one demo wand in there and they would go around to dental offices and be like, "Ah." It was lit, literally, it had blue lighting inside... 
 
-Lenny Rachitsky (50:30):
+**Lenny Rachitsky** (00:50:30):
 Wow.
 
-Matt Dixon (50:30):
+**Matt Dixon** (00:50:30):
 ... and it was really cool, the reveal and they'd take it out and they give it to the dentist or the head of the dental office and they would hold it and be like, "What? It's so much lighter and it's ergonomic and this thing is cordless? It's amazing. It's a revolution." Then, the first thing they would ask is, "How much is it?"
 
 (50:47):
@@ -527,29 +527,29 @@ The dentist says, "Well, how would you solve for that? There's no other technolo
 (53:58):
 It's just a simple example, but you see, again, they're still selling a fancy wand, but before, they were leading with it. Let me show you this and talk about the features, benefits, and that led to how much does it cost. Now, they're leading to it. They're starting with an insight and giving the customer a reason to care about solving this business problem, and it turns out the only way to solve it is buying this XP-9000 drill from Dentsply.
 
-Lenny Rachitsky (54:22):
+**Lenny Rachitsky** (00:54:22):
 The key lesson from this book, and I know we don't have a ton of time to dig into it, is start with an insight they may not be aware of. Give them a sense of where the things are going. Help them learn something about the future and the problems that they need to know about that they may not be aware of, and then transition to here is how we can solve that for you.
 
-Matt Dixon (54:40):
+**Matt Dixon** (00:54:40):
 Yeah, that's exactly right. Make sure those connections are really tight, right? Getting this right starts with answering the question, why should the customer buy from you instead of your competitor? It's not because you're more customer-centric or more innovative and possible to prove your competitors claim the same thing. It's not that you're the leading global solution provider of whatever you sell. 
 
 (54:59):
 It starts with the product or the way you deliver the product or something about your service delivery that only your company does you are only capable of. Nobody else can touch with the barge pole. Then, the second question is, what would have to be true for the customer to want to pay us for that, to pay a premium ideally? That's the core components, if you will, of a challenge or a conversation.
 
-Lenny Rachitsky (55:21):
+**Lenny Rachitsky** (00:55:21):
 Amazing. Matt, I promised I let you out here in time. Final questions, where can folks find your books if they want to dig in further and how can listeners be useful to you?
 
-Matt Dixon (55:32):
+**Matt Dixon** (00:55:32):
 Well, thank you for the offer. I love being connected with folks who heard me on shows like this one. If you heard me on the podcast, "Hey, I heard you on Lenny's Show," shoot me a LinkedIn invite. I'm pretty active there, love being connected with folks, so please reach out to me. 
 
 (55:45):
 If you want to learn more about JOLT Effect, so we do a lot of workshops and training around that methodology, visit jolteffect.com. There's a ton of, there's also a lot of free tools on there that you can download that help you put some of these concepts into practice with your sales teams or if you're an individual seller. Then, of course, the books are available everywhere. Good books are sold, which I think is on the internet these days. 
 
-Lenny Rachitsky (56:10):
+**Lenny Rachitsky** (00:56:10):
 Amazing. Matt, thank you so much for being here.
 
-Matt Dixon (56:11):
+**Matt Dixon** (00:56:11):
 Thanks, Lenny. It was a blast. Thank you.
 
-Lenny Rachitsky (56:14):
+**Lenny Rachitsky** (00:56:14):
 Bye everyone. Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.
