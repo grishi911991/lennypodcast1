@@ -124,6 +124,12 @@ jobs:
             --public-repo-dir starter \
             --only-public-repo
 
+      - name: Audit transcript formatting in full and starter archives
+        run: |
+          python3 tools/scripts/audit_transcript_formats.py \
+            --full-archive-dir archive \
+            --starter-dir starter
+
       - name: Upload ZIP bundles to Railway Storage
         working-directory: tools
         env:
