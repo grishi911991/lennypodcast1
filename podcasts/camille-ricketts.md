@@ -17,7 +17,6 @@ The way that you think about product market fit, you have to think about content
 **Lenny** (00:00:38):
 Welcome to Lenny's podcast. I'm Lenny and my goal here is to help you get better at the craft of building and growing products. I interview world class product leaders and growth experts to learn from their hard won experiences building and growing today's most successful companies. Today my guest is Camille Ricketts. Camille was the first marketing hire at Notion and longtime head of marketing at Notion. Prior to that, she was head of content and marketing at First Round Capital, where amongst many other things, she launched the First Round Review, which holds a very special place in my heart because a guest post in the First Round Review essentially helped me launch my now career of newsletter and now podcast. Camille also did content marketing at Kiva and also comms and PR at early Tesla where she sat right next to Elon Musk for about a year and she shares some really fun stories about that.
 
-(00:01:26):
 **Ashley** (00:03:21):
 At least 40%.
 
@@ -36,7 +35,7 @@ Totally. It's incredible to see how our customers like Square, Spotify and Zuora
 **Lenny** (00:04:17):
 If you'd like to learn more or get started, check out Flatfile and flatfile.com/lenny.
 
-(00:04:27):
+**Lenny** (00:04:27):
 Camille, welcome to the podcast.
 
 **Camille Ricketts** (00:04:29):
@@ -96,7 +95,7 @@ Amazing. And I think they're worth ... I don't know. Last valuation was like $10
 **Camille Ricketts** (00:08:15):
 I think a lot about just what the environment felt like. This was the first very small startup that I had worked for. When I left First Round, I really wanted that experience. And the first office that I worked in was really just like a home. It literally had an apartment on top of this loft space and it just felt like we were a group of people who lived there together during the day, but it had that kind of home spun really warm quality. So we all took our shoes off. There was beautiful furnishings and rugs and we would all just sit around and drink tea and work together on these couches. So it really had that feeling to it. And then there were little quirks. I like to reminisce with my colleagues who were there at the time that we didn't have a great HVAC system.
 
-(00:08:58):
+**Camille Ricketts** (00:08:58):
 So during the summer it was really hot and then in the winter it was really cold and we would have these big industrial fans and at the time we were like, "Oh, this is really bizarre." But now it's one of our favorite memories to talk about. Or for a while we didn't have overhead lighting, so me and my colleagues who were there working really late at night, it would just get darker and darker and darker. And one of my favorite folks there actually had a headlamp that she would switch on at a certain point in the evening. So that's the stuff that really comes up for me. We were all working really hard and in this thing together, but it's that team familial quality that stands out to me.
 
 **Lenny** (00:09:35):
@@ -111,7 +110,7 @@ On that note, and when you're talking about stress working with Elon, you talked
 **Camille Ricketts** (00:10:14):
 This is something that has long since been rectified, but the first day that we came back from break in 2021 ... We had all been sort of away for the holidays. We reassemble. I think it's January 3rd, 2021 perhaps. Had a massive outage that day that took down, not just us but also a lot of our peer companies. And so it was literally all hands on deck. We're suddenly seeing all of these people on Twitter pop up, on the Reddit pop up being like, "Oh my gosh. What am I going to do?" And it really reinforced for us how central Notion had become to so many people. So on one hand it was kind of this amazing moment of realization of how vital this thing we were building was all the time, which adds to the stress in the moment, but also your motivation overall.
 
-(00:11:01):
+**Camille Ricketts** (00:11:01):
 And then we also saw on Twitter, and this is part of why community is such a core focus of mine, but people being like, "They're trying really hard to get it back up. Give them a break." Or like, "Sending hugs to the Notion team. We know you've got this." And we really appreciated that and that was just a very heartwarming aspect of it. But that day was definitely a scramble and we wanted to be as communicative as possible. So my team was really central to making sure that everybody knew what was going on, what the efforts were being made to fix it, time horizon, all of that. So they've long since hired the best infrastructure people I think in the industry and refactored the database and everything. So it's not an issue anymore, but certainly that was a moment of stress at the time.
 
 **Lenny** (00:11:50):
@@ -150,7 +149,7 @@ So you may be already answering this question, but I'm curious what efforts had 
 **Camille Ricketts** (00:16:48):
 So I'd say that the community efforts that were very big for us we're the ambassadors. Also making sure that people were hosting in-person events. This really took off in 2019. Obviously we paused for 2020, 2021, but now I just spent time with Notion's head of community, Ben Lang, who truly is the mastermind and genius behind so much of this and he says that they're back up to 30 in-person events a month around the world. So that really helped on the international scale of spreading ubiquity and ended up lending itself to relationships with Station F in France, which is the biggest startup campus in Paris. So really helping us work our way into those types of networks and then supporting those people to also start their own businesses and derive whatever reward they were looking for themselves. So we really wanted to align our goals with theirs.
 
-(00:17:38):
+**Camille Ricketts** (00:17:38):
 A lot of those folks actually started revenue generating businesses as consultants or course makers or influencers. Some of them just wanted to build their own platforms online. So all of our efforts there are around building guides or counseling people one-on-one or making it easier for them to actually achieve those goals for themselves was also a big part of this growth. And then like I said, influencers. This was something that Ben started exploring in 2019 and we were so pleasantly overwhelmed with the amount of traction and traffic that was driven by working with some of these influencers. And now that program has exploded into a multi-channel effort that's huge for Notion.
 
 **Lenny** (00:18:24):
@@ -211,7 +210,7 @@ Yeah. Or I think if organic growth is something that you see being really benefi
 **Camille Ricketts** (00:31:14):
 I've mentioned Figma a couple times here so I don't want to beleaguer the point, but they're certainly a team that I've looked up to through my entire experience at Notion. We were kind of sibling companies in a way. Huge kudos to Claire Butler over there who I knew led all of those efforts and we would trade a lot of knowledge back and forth, which was so lovely to have that relationship. But they did an amazing job I think in a similar vein to Notion of saying, okay, people are really excited to create these things and then put them out there on the internet. So how can we just fuel that particular motion out there? The other example I'll give, which is a little bit of a different tack is Stripe. And when Stripe launched Stripe Atlas, not necessarily core to the initial product line that Stripe was known for and what had been foundational for them, but allowed them to build this community among probably their core demographic at the time, which was founders and startups that were growing through the stages to mid-market, they were able to cultivate this huge audience of founders around giving advice and providing them with resources to actually get started and do that zero to one journey.
 
-(00:32:22):
+**Camille Ricketts** (00:32:22):
 So while it was adjacent to maybe what the company's core mission was, it allowed them to actually create community among their customer base because they were like, "We're knowledgeable. We can share these things with you that we know are core to your journey." So I would encourage anyone who's thinking about community that way to be like, "Oh, maybe it doesn't have to be around our product. So specifically. What other knowledge or resourcing can we offer to the people who we do want using our product that's going to be really instrumental for them and can we convene them around that idea?"
 
 **Lenny** (00:32:54):
@@ -226,7 +225,7 @@ To pull on a thread there, what are maybe thoughts for when it probably doesn't 
 **Camille Ricketts** (00:33:34):
 Like I said, if it's more of a sales led culture that you have, which is definitely true of products that are a little bit pricier or that require longer contracts, so understanding that. But I do think the community takes on different forms and I think when you hear the word community, you think of a big forum of some type, whether it's a Slack instance or something else where people are chatting away all day long. And I don't think it has to be that. That's not the only representation of it. So if you think about what is going to be right for you at any given time, I actually created this two by two matrix, which maybe I'll share with you after this. And on the axis you have, whether you have hit product market fit or if you're still exploring product market set and then whether you're strongly enterprise or strongly consumer. And based on where you land in that two by two matrix, there's a form of community or a community related initiative that could be right for you.
 
-(00:34:31):
+**Camille Ricketts** (00:34:31):
 So just to give you an example of maybe an extremely different form factor from Notion, let's say that you're still on your way to product market fit and you're a strongly enterprise oriented product. I think that you have the opportunity to do customer advisory boards, which is really convening even smaller circles of ideal fit users and making sure that they are connected to each other as well as you, and then incentivize to provide you with feedback. Understanding that they're really on the ground floor of this journey with you and that they're going to be able to have influence over whatever you do in the future. Those folks can end up growing into your biggest evangelists and I've seen that happen a number of times and I would still consider that community even though maybe that is not what comes to mind for folks.
 
 **Lenny** (00:35:20):
@@ -259,7 +258,7 @@ And then what do you do for them?
 **Camille Ricketts** (00:39:13):
 Definitely making sure that there's enough incentive built in, right? Because like we said, it's not meant to be a transactional relationship, but we want them to feel like they are having a special experience, that they are connected with the company in a unique way. And it was so interesting to us how giving them the preview of features was so motivating to them and being able to use them and then give us feedback and feel really heard by the product team. So that was a big area of focus and I know that that still is and it's become even more of a robust conversation between the community and the team at Notion itself.
 
-(00:39:52):
+**Camille Ricketts** (00:39:52):
 And then also we would do these very special experiences where Ivan or Akshay or Simon or MLM who's the head of engineering there would be available for these conversations where they would answer questions and it would feel like a very proprietary space. I think that that was really interesting to people. And then of course the things that you would suspect around subsidizing events. Making sure that people felt that they were actually supported by us to throw these events. And then also promoting their work. So if you look back at the social media channels, so much of the focus is on putting the creations of the people we were working with front and center as opposed to talking about just what the company was up to.
 
 **Lenny** (00:40:36):
@@ -286,7 +285,7 @@ Ooh. Absolutely.
 **Camille Ricketts** (00:41:51):
 Some alliteration. So the thing that I think were very defining for us early on, I already mentioned something about this, but not trying to hit a number early on. So don't dilute the impact of what it is that you're trying to do in order to show growth. I think that that's very important to protect yourself early on. So making sure that you are learning what individuals really want out of this and making them feel like they're very seen and very heard. That was a big area of focus and I think it's what kept people really engaged and coming back and feeling like this was a secondary family for them. And then one of the things that was most interesting to us that once we started sharing what was going on in the community with folks at Notion. So we would do this during all Hands meetings or on Slack, Ben would post these really incredible updates of just all of the activities of people in the community and what they were up to every month.
 
-(00:42:46):
+**Camille Ricketts** (00:42:46):
 And it was just so inspiring for everybody inside the company that I think it all rallied us to do even more, I guess, day to day and really understand who it was we were building for.
 
 **Lenny** (00:43:00):
@@ -385,7 +384,7 @@ So kind of zooming out, content marketing, maybe just to give some examples of j
 **Camille Ricketts** (00:49:11):
 Yeah, I'll give a few examples. Obviously First Round is a huge example and so I'd be remiss in not going into some detail there. And truly that was a team effort from the very beginning. I joined in 2013 and again, I was just so fortunate to work with a leader who believed in it from the very beginning. Josh Kopelman, who's the partner there who was just a massive supporter of mine. Phin Barnes on the partnership team. But then particularly Brett Burson who was running the platform team, which is where all of these value added services lived.
 
-(00:49:40):
+**Camille Ricketts** (00:49:40):
 So it was me and an events person and the talent person and Brett just gave us all of the runway and all of the belief and support that we needed. And he was really bullish on content and really helped from the beginning, connecting me with incredible interview subjects. Because this whole thing, the only reason I think it survived and did as well as it did is that we were able to land a few really big names at the very beginning. And then of course that helps you down the road whenever you're trying to convince anyone else to do it because you say so and so and so and so have already been featured. So that was I think just a big point of confidence and also tactically, for anyone out there thinking about it, if they can leverage whatever connections they have in that vein.
 
 **Lenny** (00:50:27):
@@ -406,7 +405,7 @@ What would you say is key to content being valuable? So you're talking about the
 **Camille Ricketts** (00:51:54):
 This is something that I think we chatted about briefly, but the way that you think about product market fit, you have to think about content market fit. So even though content feels like it's running adjacent to the actual product that you're putting out there, you still have to think about who is my audience? Who is the audience that I really want to have? Who is the audience that is going to be drawn to this most? Who are they? What is it that they really need in their lives? Even abstracting content from it at all. What is it that they need to get promoted? What is it that they need to avoid failure? What is it that causes them a great deal of anxiety in the day-to-day of their lives or their work? And can you create some type of content product that is going to address this for them and is actually going to have that value?
 
-(00:52:36):
+**Camille Ricketts** (00:52:36):
 So I think approaching content the way that you would a product in a lot of ways is very instructive way to sort of start hashing out your strategy. Starting with your audience, understanding their big needs. You've heard this, I'm sure, and most of your audience has, but there's the vitamin versus painkiller dichotomy. And painkillers always win. So can your content be a painkiller? Can it help people out of situations that are causing them a lot of pain? Can it help people stop being so confused or can it make them even feel less alone in their experience? That was a big one for First Round Review is helping operators share failures or suboptimal situations in the spirit of helping many other people feel like that was normalized and that the experiences they were having weren't as dire as maybe they had thought.
 
 **Lenny** (00:53:27):
@@ -463,7 +462,7 @@ Which is basically what job will you do for them, like you said. And so that mak
 **Camille Ricketts** (00:57:36):
 That's a great question because I think that there's been just a lot of change in this space over the last five years and certainly very strong opinions from all over the ecosystem. I'm a big believer in comms. And I don't just say that because I used to be a journalist or I used to work in comms. But I think that there are very few and far between incredible megaphones for what it is that you or your company is doing where you get to reach such a breadth of people with that stamp of credibility and notice. How do you get somebody to say, "Hey, this is really something you should pay attention to."? Obviously I support all of the owned media efforts that are really working and bubbling up. And like I said, influencer I think is going to be a massive shift in how we discover things, but maintaining a wonderful relationship with the press, being straightforward, being that brand that is going to be accessible, I really think that that pays off.
 
-(00:58:37):
+**Camille Ricketts** (00:58:37):
 And just to give you one example, David Pierce, who I think is one of the best working journalists in tech today, he's at The Verge now. He was covering personal tech for the Wall Street Journal early on at Notion and published a story that said this is the one work-life productivity app that you'll ever need. And that was Notion's big break. Truly, if you look back at the graphs, that made a demonstrable difference. And I've seen that happen time and time again. And one of my other efforts at First Round was helping companies in the portfolio figure out how to DIY comm strategies. And I saw this again and again that the companies that did get stories that really told their mission, it made a big difference for just discovery awareness. The number of people who wanted to be involved with them as candidates, as investors, as customers.
 
 **Lenny** (00:59:29):

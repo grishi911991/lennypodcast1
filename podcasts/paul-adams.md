@@ -17,7 +17,6 @@ This is a meteor coming towards you. This is going to radically transform societ
 **Lenny** (00:00:52):
 Today my guest is Paul Adams. Paul is chief product officer at Intercom, a role that he's held for over 10 years. Prior to this role, he was global head of brand design at Facebook, a user researcher at Google, a product designer at Dyson, and his first job was an automotive interior designer. In our conversation, Paul shares some amazing stories of failure, including the story of him giving a huge presentation where he froze on stage and had to walk off. And what he learned from these experiences of failure. We then get deep into how to think about AI as a part of your product strategy, including a ton of great examples from Intercom's experience going all in on AI. Paul also shares some of his favorite frameworks, and product lessons, and so much more.
 
-(00:01:34):
 **Paul Adams** (00:04:14):
 Thanks, Lenny. Nice to be here.
 
@@ -33,10 +32,10 @@ I wanted to start with a couple stories. So the first is your story of giving a 
 **Paul Adams** (00:04:38):
 Yeah, some things that happened in work are very memorable at the time and they don't really scar you. This goes in the book that have scarred for life. Yeah, it's good. Long story short, I was at Facebook just over a decade ago. Loved it at the time. I think it was a great place to be at the time. And, basically San Francisco, I did a lot of talks for Facebook internally and externally. Facebook had a keynote slot, always had a keynote slot at Cannes, the world's biggest advertising festival. And, the year prior, Zuck had been interviewed. He was the speaker, he'd been interviewed. He'd gotten a hard time on privacy. It didn't go well as well as they'd hoped.
 
-(00:05:14):
+**Paul Adams** (00:05:14):
 So, the next year they asked me to do it. Maybe it was the Irish accent that made the offer come my way. And, yeah, I got out and spun a stage, the world's biggest advertising stage. And, I'd say, I was three, four minutes into the talk, a very similar talk when I'd given lots of times. And, I just froze. I couldn't remember what I was supposed to say. It was the first ever time in my life I'd rehearsed the talk word for word. Usually, I have talking points, and things get mixed around, and it's informal. This was media trained, "Do not say the wrong thing." Kind of talk. And I just could not remember what to say. I had some version of a panic attack, walked off-stage, I was still mic'd up, cursed. Everyone started laughing. I was like, "Geez, are they laughing at me? Oh my God, this is..."
 
-(00:06:06):
+**Paul Adams** (00:06:06):
 But, I managed to turn it around, I walked back out. I'd been disarmed internally in my head. And, the most of it went well. And I was famous that night. Out in Cannes afterwards on whatever the sea front, it's just like rose everywhere. And yeah, I was famous and infamous for my performance.
 
 **Lenny** (00:06:26):
@@ -57,16 +56,16 @@ A second area I wanted to hear from is your time at Google. And, there's a coupl
 **Paul Adams** (00:07:45):
 Yeah. Similar to the walking on stage thing, you live and learn. And, I was at Google for four years now and I was at Facebook for two and a half years or so. And, in both of those companies, this is at the height of... The social tech wave was at its peak. Google were very afraid of the existential threat posed by Facebook. Facebook were very confident they could pull off some new social advertising unit that would be an AdWords or something like that, that would destroy Google's revenue, eat them from the inside out. And so, being there at the time was fascinating and moving to the new companies. At Google, I worked on a lot of failed social projects, like you mentioned. Google Buzz, Google Ventilator, Google Plus. I think, a lot of the motivation for those projects came from a place of fear. It didn't come from a place of, "Let's make a great product for people. Let's really understand the things people struggle with when communicating with family and friends. Let's really, really try and create something wonderful." It came from a place of fear.
 
-(00:08:47):
+**Paul Adams** (00:08:47):
 And so, during those times, I learned I think how not to lead in places. And by the way, I should say, at the time in Google, there was other things happening that were amazing, like Google were building Google Maps, an incredible product. One of my favorite products. I think one of the best products ever made. They were building Android. I was in the mobile team and the mobile apps team at the time, the Android came out. So, they can make an incredibly good product. So, I just happened to be in the social side, which wasn't as good. And, yeah, Google Buzz is a privacy disaster, and Google Plus is similar.
 
-(00:09:24):
+**Paul Adams** (00:09:24):
 And so, halfway through I'd published research about groups and I'd done a ton of research. An interesting side note there is, at the time, I was working in the UX team as a researcher, I was been asked to do a lot of tactical research, like usability study type stuff, like can people use these products? And, I ended up doing a lot of formative research as well in the same session. So, I'd say to the team, "Hey, I'll do the research. I'll answer your questions. But also, I'm going to do this other thing, and I'm going to take 20 minutes doing that." And so, what we used to do is, what I used to do with people was map out their social network, all the people in it, their family, their friends, how they communicate. We'd map on all the channels, we'd talk about what worked well, what didn't. And, we did this with dozens and dozens of people over the course of maybe 18 months. And the same pattern emerged every single time, which was, people need way better ways to communicate with small groups of family and friends.
 
-(00:10:17):
+**Paul Adams** (00:10:17):
 And I look back now and go like, "WhatsApp." Or it may be iMessage if everyone's on Apple. But, really obvious in hindsight. But at the time, not obvious. And so, we tried to build a product around that called Google Plus. But, again, it came from the wrong place. And so, halfway through, the research that I've done, all this research had been made public through a conference talk. And, Facebook noticed, got in touch, one thing led to another, and I left and joined Facebook, which was an amazing thing for me, personally.
 
-(00:10:51):
+**Paul Adams** (00:10:51):
 Facebook was an amazing place at the time and exciting. And they were trying to do things for the other reasons, the good reasons. "Okay, let's build an amazing product for people."
 
 **Lenny** (00:11:01):
@@ -87,10 +86,10 @@ So one of the themes through the stories you just shared is, let's say, failure 
 **Paul Adams** (00:12:58):
 Very, very. It still is. It still is. I've personally failed so many times. There are two stories and the Google one is long deep tentacles. They're two stories. I failed a ton of times. I remember, when I was at Facebook I was very happy. And, I knew Eoghan and Des, the co-founders of Intercom. And, they were trying to persuade me to join Intercom. We were like, it was a 10-person company at the time. But, Eoghan said something to me at that time which has stuck with me ever since. He said, "At Facebook, you can design the product. But at Intercom, you can design the company." And, that was extremely appealing to me, a great pitch. He's like, "Just design the company with us that you want to work in."
 
-(00:13:41):
+**Paul Adams** (00:13:41):
 And so, part of that was a company that embraces failure, that says it's okay to try things. I'm a big believer in big bets, high risk, high reward. I don't get as excited about incremental things. No, I haven't said that. There's of course a place for that too, especially as companies get bigger. But, I get excited about big bets. And if you make big bets, you're going to get a lot of it wrong. So a lot of the principles that we built here at Intercom are in building software.
 
-(00:14:09):
+**Paul Adams** (00:14:09):
 We have a principle called Ship to Learn. And, we've actually changed it since. It's over on the wall here. Ship fast, ship early, ship often is what it says now. You say Ship to Learn. Ship fast, ship early, ship often. So, in that idea is the idea of failure. It's not going to go right. And, it's going to go wrong more often than not. But if you ship early, and fast, and learn fast, you can change fast, and you can improve fast. And, that's the culture that we, as much as possible, try to embrace and teach people. But it's much easier said than done.
 
 **Lenny** (00:14:43):
@@ -105,7 +104,7 @@ Speaking of taking big bets and going all in, I know there's been a huge shift a
 **Paul Adams** (00:15:39):
 What day that ChatGPT launch? November 29th, I think, last year. Ever since that day, I literally wake up every day thinking about AI pretty much. And, I read as much as possible and still feel like I'm way behind in it. I think, for me, when I talk to you about AI, people typically fall into one of two camps. You're either all in, really truly all in. This is a meteor coming towards you. This is bigger than mobile as a technology shift, as big as the internet. Maybe it's bigger than the internet itself as a technology shift, the way it'll shape society. So I'm all in. I've gone over the hill or whatever. I'm over the other side. And so, there's people in that camp.
 
-(00:16:23):
+**Paul Adams** (00:16:23):
 And then, I think there's people in another camp, which is, "I've heard this before. It's hype. Last year was crypto. It was Web3. None of those things worked out. There was the metaverse." So, there's definitely I think a lot of skepticism or maybe cynicism around it. And I don't understand why. The other things didn't really pan out. The metaverse is coming back. And, I'm trying to remember, there's the law where you have the hype, and then the trough of disillusionment, and then you come out the other side.
 
 **Lenny** (00:16:54):
@@ -120,7 +119,7 @@ Awesome. I want to unpack that. But, I think there's also this camp of people th
 **Paul Adams** (00:17:53):
 The advice I have for people, and the advice I have for myself, I'm in that too, I wake up every day to too many emails, and Slack chats, and people knocking on my door, and my desk, and all things. So, this is a challenge for me too. You just have to take the time. There's just no other way for me. And that to me doesn't mean... It's about priorities. It doesn't mean that you need to work crazy hours. I don't believe in working crazy hours. I don't know what hours I work. I don't know, 50 hours a week maybe. I think, beyond that, you start to make bad decisions and things like that. You get tired. And you need to live the rest of your life. You got to put it into your day. Whether that's setting aside dedicated time to read.
 
-(00:18:33):
+**Paul Adams** (00:18:33):
 Reading is the thing. You got to read. You got to stay up to date, and you got to play with things, and try things. If you don't have ChatGPT... If you don't have a... I can't remember if it's a pro licenser, whatever, but if you haven't upgraded to get access to things like GPT for Vision, where you can take photos and you have the mobile app. And I was going out for dinner last Friday night with my wife. I try not to take work to dinner with my wife. But, I wanted to try it. And, I took some photos of her food. And, you can do all sorts of crazy stuff, like tell you how healthy the meal is or whatever.
 
 **Lenny** (00:19:07):
@@ -147,7 +146,7 @@ You don't want to force it.
 **Paul Adams** (00:20:09):
 ... Yeah, a lot of the tech is invisible. We have a machine learning team we've had on here for a long time, so we've been working in this space for quite some time. But, it's funny, even if you go back 18 months, I think if I was on your podcast 18 months ago and you said to me like, "Hey, what do you think about AI?" I would've said something like, "It's not real. Machine learning's real, let's talk about that." So, things change, and my perception of it's changed. But a lot of the improvements are behind the scenes. They're with large language models or different types of things people are building in the background of infrastructure.
 
-(00:20:43):
+**Paul Adams** (00:20:43):
 So I don't know what it looks like to design mobile mock-ups that are AI mock-ups. But I do think that people need to start really thinking strategically. Maybe it's just not a mock-up stage, but start to think really strategically about their product and whether it's in the line of the media, or it's coming or not. It's not everything is. And if so, for some I think they require a foundational strategic change. Others, it might be less so. But, I think that's actually the head space that I think people need to be in.
 
 **Lenny** (00:21:17):
@@ -156,10 +155,10 @@ Can you impact that further? What does that look like to really think deeply abo
 **Paul Adams** (00:21:25):
 You can get sidetracked by the technology, for sure. And I do. I just mentioned, hey, going out for dinner and taking a photo of my food. You can get sidetracked by the tech and some of it's really cool. I wouldn't start there. I'd start with the thing your product does. What's the core premise behind it? Why do people use it? What problem does it solve for them? That kind of thing. And then, ask the question. So go back to basics. "Okay, what is my product for? And why do people love it?' And then ask, "Can AI do that?" And for a lot the answer's going to be, "Yes, it can." For some, it might be, "It can partially do it." And then, maybe for others, "It can't do that, at least not yet."
 
-(00:22:07):
+**Paul Adams** (00:22:07):
 So you're going to need to map what your product does against what AI can do. And AI can do a lot. It can write. I'll give you a list. It can write, it can summarize, it can summarize text, it can write text, it can answer queries, it can find facts, it can scan text, it can scan images. It can listen to your voice and repeat it. It can take actions. That's the next big thing coming. It can take actions, actually do things. It could like, I mean, "Hey AI. Whatever the AI is called. "Change my flight to Tuesday." Right? It can do things like that.
 
-(00:22:46):
+**Paul Adams** (00:22:46):
 And so, it can do a lot of things. It can build rules. So, I think any product that has any workflow in it, which is almost all B2B SaaS products, any product that has multimedia in it, they're in the media line or whatever. I don't don't know if this metaphor is working. But, the media is coming and they're in its path. And so, for a lot of these products that you just need to look at what AI can do. And then, for some of it'll be replacement. AI would replace, it'll just do it. And, in other places it'll be augmentation. It'll augment. It'll help people as the copilot ideas that are going around. But yeah, I think that you've got to map your product, and what AI can do, and what it will be able to do, and then ask yourself, "Okay, what are we going to do?"
 
 **Lenny** (00:23:33):
@@ -168,7 +167,7 @@ Is there an example of that at Intercom or a different company of, "Here's a pro
 **Paul Adams** (00:23:40):
 Oh, yeah. I'll give you Intercom first. Again, this date, I think it was November 29th, etched in our head. We have Fergal who was our head of machine learning. And, Fergal just turns around that day and he's like... Okay, I think he tweeted something actually. He had a tweet that day that was like, "This is it. This is the time. This is the moment. This is the before after." I actually often talk about people... because this is a framework I have, before, after moments. This is a before after moment. That was before. And that is after. And everything has changed. So, we literally ripped up our strategy almost entirely, and started again, from first principles and said, "Okay, why do people use Intercom?" Intercom is a customer support product. And then, very soon after that, Sam Altman, who's the founder and head of OpenAI, said, "Hey, one of the first industries that's going to be disrupted is customer service." We're like, "Yep."
 
-(00:24:35):
+**Paul Adams** (00:24:35):
 So we did. We totally changed how we think, how we work, and we just went heads down and built a product called Fin. We built other things first actually. Fin came later, now that I think about it. But we went all in on it. It was a little bit of a bet the farm mindset. So we've done it. I think other companies like Google and Bard have to do it, and maybe they're a little bit slow, but it's so early in this tech cycle that, I think, they're fine. So yeah, we did. It was hard, but we had to do it.
 
 **Lenny** (00:25:13):
@@ -177,7 +176,7 @@ Can you share briefly what Finn is just for folks that aren't familiar?
 **Paul Adams** (00:25:16):
 Fin, first and foremost, is an AI chatbot. So, if you think about customer service, people have questions for a business, and historically, that was mostly email, and phone, and mostly ticketing based. You'd file a ticket, a lot of do not reply email, and so on. And then, came along conversational customer support, which is just basic messaging, like WhatsApp or iMessage, like I mentioned earlier. Now, there's bot first experiences and Fin is an AI chatbot, AI first, chatbot first. So the first line of defense for a customer support team is Finn, not a person. And so, it fundamentally changes. The results we've seen with Fin are mind blowing. Our biggest challenge is actually trying to help customer support teams think about organizational change.
 
-(00:26:05):
+**Paul Adams** (00:26:05):
 The tech is way ahead. It's actually people wrapping their heads around what this means for the role, the teams, loads of cool stuff, like new types of jobs for people, like conversation designers, a job we have where you design the conversations that Fin does or managers. So anyway, that's what Fin is. Fin has expanded. So, Fin is now also in our Intercom inbox. They've placed a people answer queries, customers support queries, and now Fin's in there too, helping the support reps. Suggesting answers for them to use, or helping them rephrase things. So, it's now augmenting people as well as answering questions by itself.
 
 **Lenny** (00:26:46):
@@ -186,7 +185,7 @@ I think you're one of the few companies that has pivoted fully into AI. And, I t
 **Paul Adams** (00:27:05):
 It's very early, honestly, to be able to answer that properly. And it depends what you measure as success. So, again, there's a lot of hype and buzz with AI. So, if you're measuring it by interest, it's a huge success. Our target customer is customer support. Our customer support manager leader. And so, they're very curious. They're like, "Does it actually work?" Again, back to the earlier thing of there's so much hype, there's a bit of skepticism around it. "Does it actually work? Is it as good as a person?" And in customer support, people who tend to work in that role are typically very high empathy, care a lot about people. And so, they're like, "But is it as good as a person? Is it nice, friendly? Does it understand humanity?" And so, a lot of curiosity, and a lot of interests, and a lot of people trying it.
 
-(00:27:57):
+**Paul Adams** (00:27:57):
 We have some customers who are hugely successful with it. They can answer up to 50, 60, 70% of their inbound questions with Fin. So we've some customers who see huge success. But it's early. And so, has it transformed our business financially? Not yet. I think, all fast-growing startups... If you think of AI Intercom as, I guess, a new startup, even though we're 900 people, the growth curve, you're looking for this exponential curve, as opposed to big public company linear growth curve. With the exponential one, it takes a while. The first year or two years is the bottom of that. And so, I think we're still in the trying to figure out exactly what's going on, trying to talk to educate people. But, we have enough evidence to believe it's the future for sure.
 
 **Lenny** (00:28:53):
@@ -195,13 +194,12 @@ Are there any examples of either this product or other instances of AI just blow
 **Paul Adams** (00:29:02):
 I go back to that before after thing. So, the first version of ChatGPT was a before, after, where we we've been working, like I said, in this space, we've had a machine learning team for a long time. The way our machine learning thing worked before ChatGPT was that there was not a manual setup. A customer support manager would have to orchestrate the bot, and teach it what to say, and just a lot of orchestration, a lot of teaching it. And then, ChatGPT showed up and it's like, "Oh, it can do it by itself." It gets it wrong sometimes. So, do people get the question wrong too? It's as good as a person nearly for a lot of these basic things. So that blew my mind. And then, that was, "Oh, it can answer questions." But then, you're like, it can reason.
 
-(00:29:45):
+**Paul Adams** (00:29:45):
 There's actually a debate about whether is this reasoning or deduction. But, it can work things out. And, I'm not one for going down into these really philosophical things. I'm like, "We just need to build. Let's go back, build the product." Or whatever. But it can work things out. And that blew my mind. And, we fed ChatGPT and other companies too, we played with other LLMs, like Entropik and so on, it can work things out. And that was mind-blowing. Then you can see it doing things, like writing code. And I was like, "Wow, it's really good at writing code. What does that mean?" And then, you start thinking, here at Intercom we have a one to five ratio. So a PM has about five engineers on a team. And you're looking at this thing writing code and you're like, "What happens next? Do we need as many engineers or will their role change? And they'll start doing different types of things like reviewing code instead of writing code?"
 
-(00:30:41):
+**Paul Adams** (00:30:41):
 So that blew my mind. And then, the visual stuff, like I mentioned earlier, I think the visual thing was bigger than the original one. It can parse imagery, and it can help you see the world. You take a photo of your bike and say, "Hey, what's wrong?" And It'll tell you what's wrong, how to fix it. You can be traveling, take photos of stuff. It's in a different language. It's etched in stone on a 12th century cathedral. You're like, "What does that say?" And it'll tell you what it says. It's just like how to do that. This is what I'm actually repeating most to people these days, here in Ireland, if you want to be a radiologist, so study X-rays and tell people what's wrong, and so on, and forth, it's seven years training to learn that skill. So, seven years to be a radiologist, and then you're just into the job. AI, it seems it's already better at it. So, it's already better at it, and it can ingest every X-ray ever made. No human can ever read, and think about, and synthesize every X-ray ever made.
 
-(00:31:45):
 So, of course it's better. And then, you're like, "Okay, what happens now?" I guess, the whole job changes. Radiologists will not take x-ray. Well, I guess they might take them. But, they won't analyze them, for sure. They'll look at what AI says, check that it's right, and then it's bedside manner time. Tell the patient, maybe tell them what course. So the job just fundamentally changes. And by the way, that could be amazing. Here in Ireland, we have long queues for hospitals, epic waiting lists for people getting X-rays. So, this is a really good thing possibly for people. Here's the craziest one I have. AI can listen to your voice and copy it, so it can say things and it sounds exactly like you and it's really, really good. Almost in distinguishable. You're like, "That sounds like Paul." And so, I mentioned the Metaverse earlier. I don't know if you saw Zuck talks to Lex [inaudible 00:32:35]. See that?
 
 **Lenny** (00:32:35):
@@ -246,13 +244,13 @@ You mentioned that your ENG team might change your thinking, because AI can make
 **Paul Adams** (00:34:52):
 Ultimately, you need really great machine learning engineers. That's where it starts. And if you don't have that, then you're going to find it hard to build truly, really, truly great things. So, what OpenAI provide, and what Entropik provide, and Claude, they provide an amazing technology, but you got to build on top of it. If you really want something brilliant, you got to build on top of it. So, we adapted what they build for customer support. Maybe someday we need to go build our own LLM that's just for customer support. Maybe. I don't know where that will all go. And maybe everyone will have their own LLM for every single business. I don't really know, to be honest. Maybe these companies will provide specialized LLMs. But anyway, that's the first thing. And, of course, these people are in high demand. So, you need to invest in building out that function, I think. Really invest in building out the function.
 
-(00:35:46):
+**Paul Adams** (00:35:46):
 So that's what we've been doing. Our ML team's way bigger than it was and way bigger than it ever has been at Intercom. And then, it forks. So, some projects are very heavy on that ML team and it needs them. But other projects are more front end, like the inbox stuff I mentioned earlier, where we have Fin and Fin is working, we've built the underlying technology. Now it's a question of if you have a human support person answering questions in the inbox, that's a natural chat conversational interface, pretty straightforward. What happens when there's now an AI assistant in there? How do they talk? And what do they do? And when do they interject? And how do you represent that in the user experience that feels natural? So that's a really hard design problem.
 
-(00:36:32):
+**Paul Adams** (00:36:32):
 So, saying back into like, okay, we've a product team that's a product manager, a product designer, maybe three, four, maybe five engineers, and they're getting help from the machine learning team. So, we now have both setups. And increasingly, we can do more with the latter, more teams who can build on the foundational technology that we've been building over the last 12 months or so. So that's one thing. I think a second thing that comes to mind is not to think about it as bolted on. I think some people are still in that camp.
 
-(00:37:08):
+**Paul Adams** (00:37:08):
 Again, I'll go back to the mobile thing. There's just so many direct parallels with it. Like I said earlier, at Google, I worked in the mobile apps team. I worked on mobile Gmail, mobile docs, and it was the mobile team. And we were in London. We're like, "Hey, we're the mobile team in London." And meanwhile, over in Mountainview in California, no one cared. It's was like, "You're 20 people. We're 200. No one uses this stuff on a phone." And again, a lot of skepticism. "No one's going to write docs on the phone. Seriously? They're going to write a full document on a phone, are you crazy?" So, don't do that. We're trying not to do that. Don't bolt it on. Don't be like, "Oh, we'll have a bunch of AI people..." And we do have some specialists. But generally speaking, we're trying to have everyone learn about it.
 
 **Lenny** (00:37:57):
@@ -295,10 +293,10 @@ I'll try other things like Bard. For example, Bard is Google's AI search engine.
 **Paul Adams** (00:43:00):
 Yeah, Intercom is full of diverse opinions about things. And, I think with AI, I'm all in. I'm leaning forward. The media is coming. I'm sold. I'm way past that point. Also, no one knows. No one knows. And so, a lot of the time, when we talk internally, the strong buy-in from Eoghan, our co-founder and CEO, Des co-founder, like me, like a lot of the senior leadership team we're in all in camp. And so, that helps a lot. Of course, if you're senior leadership team in the company are all in, of course, then it trickles down. But equally, some of the hurdles have been like, "Why are you all in?" And I'm like, "An educated guess. A hunch."
 
-(00:43:51):
+**Paul Adams** (00:43:51):
 The part of business strategy and product strategy that, it's just hard. It's like taste. People talk about product taste, "Who has product taste?" And a lot of it is, it's judgment based on experience. That's all I can say. I don't know. For me, personally, I don't know, I lived through the mobile thing pretty closely, having worked at Google on mobile. I lived through that phase. So, I can see the same type of thing happening now with bigger. So I'm using that experience to go all in.
 
-(00:44:23):
+**Paul Adams** (00:44:23):
 But it's a challenge for some people, because they don't have that context, or they disagree with it. We have a lot of debate here about the future. Fergal, I mentioned earlier, gave myself and a few other product leaders and Des he gave us a... I don't know, is it a pitch or what? A play? I don't know, about how maybe all of our roadmap with AI is wrong. I don't know if you are familiar with the Horizons framework of Horizon 1, 2, and 3.
 
 **Lenny** (00:44:54):
@@ -313,7 +311,7 @@ What does help people get that conviction? Is it just showing them examples of, 
 **Paul Adams** (00:46:09):
 Yeah, that's true. For sure. That's true. Yeah, showing people is definitely the easiest way. I think customer support is definitely... Like I said, [inaudible 00:46:20], number one, customer support. So you're like, "Okay, I guess we should adapt." Adapt or die is our mantra. Adapt or die. I think that there are other industries where they're on the same journey, it's just not as obvious. So for example, reporting software, Tableau or any reporting product, how do they work? Well, they're the typical read, write app, build dashboards, filtering, querying, hardcore querying, query database, get some numbers, show it in a UI. A lot of thought and care goes into how you present that data to people. The different types of charts that are appropriate help people make good decisions ultimately.
 
-(00:47:04):
+**Paul Adams** (00:47:04):
 I think, again, this is hand wave, who knows. Maybe that's all done dead now. And, the reporting product of the future is just a box, and the box just goes to the database, and the box is just, "Who was our best salesman last year January? Okay. Who was our top performing representative in January? Lenny." The report product to the future might look like that. And so, project management tools is another one. There's a bunch of products that I think are just outside the most obvious customer support one. And yet, equally ripe for a newcomer to come with a completely different paradigm and potentially take over.
 
 **Lenny** (00:47:45):
@@ -352,7 +350,7 @@ Can you talk more about this pricing learning/mistake you shared? What do you th
 **Paul Adams** (00:52:00):
 We had a principle called align price to value. By the way, I think, pricing is incredibly difficult. A lot of the design team who work in pricing here, I say to them, it's one of the hardest design problems I know. I think onboarding is another one. Onboarding people into a product is also. People are like, "Oh hey, you just design a few steps and it's pretty easy. People will follow the steps." Again, deceptively difficult to design great onboarding.
 
-(00:52:30):
+**Paul Adams** (00:52:30):
 So, I think pricing is deceptively difficult. But we had a principle around allowing price to value. People should pay based on the amount of value they get in the product, easy to say and incredibly hard to do. Value is subjective. The price, for some person they get 10 units of value. I think that's about $5. Someone else is like, "I'd pay $5,000 for those 10 units of value." So, the biggest mistake was a lot of mistakes compounded. And, this is an area where I think we were risk averse. We've ended up with too many pricing models. We've built on top of old competitive mistakes. And, it took a brave decision to say, "We're going to start again."
 
 **Lenny** (00:53:18):
@@ -373,16 +371,16 @@ All right. Let's keep talking about some frameworks. Another that I found that I
 **Paul Adams** (00:55:03):
 It's like the Kano model, if you're familiar with that. But, it's very simple. I guess, we took the Kano model and just tried to make this really crazy simple version of it. Again, I'm a little bit allergic to things like this. I even hate myself for bringing up the Kano model. I'm allergic to people over intellectualizing frameworks. And like, "Oh, well if you've seen the new different law..." Of whatever. I'm like, "Keep things simple, practical, and pragmatic. And then, let's all, again, go back to work and start building the product, so that customers can benefit, because that's actually all that matters." And so, difference versus table stakes, very simple. I think people who adopt a product, or buy a product, or switch to a product, there's two driving forces. One is the attraction of the new solution, and that's basically differentiation. So what's different and better? But critically, what's different and better in ways that customers care about?
 
-(00:56:00):
+**Paul Adams** (00:56:00):
 Again, back to all the failed projects, my lesson for a lot of these was, we were different and better in these Google projects in ways people didn't care about. All sorts of Google projects, like Google Wave was an amazingly innovative product that no one really cared about. So, be different and better in ways people care about. So that's the attraction that's like, "Oh, I want to check out that. That looks cool. I want to check that out. That looks better than what I have today." But, on the other side, there's a entry requirement or table stakes. To play the game, you got to have a certain amount of things. And so, they're table stake features. They're often very boring. They're real basic stuff, boring stuff, and easy to ignore, and easy to not build.
 
-(00:56:44):
+**Paul Adams** (00:56:44):
 And again, a mistake with Intercom maybe over the years is that we were much more attracted to the differentiation and built a lot of that. So we went through different iterations of our roadmap, sometimes changing over the course of a year or two, where we were all the differentiation to realize that everyone loved it and really wanted to buy, but they couldn't, because we didn't have the basic report that they needed or we didn't have the basic permission feature that they needed. And then, the robot is built based on those... Trading off why do we need more differentiation or trading off why do we need to invest more table stakes? And so, these days, the basic Intercom today is we're 50/50 probably in terms of resources, but it has swung 70/30 in both directions at times.
 
-(00:57:26):
+**Paul Adams** (00:57:26):
 The last piece about it is, I think it's really powerful to look at a roadmap or look at a proposed roadmap and ask yourself, which of these do things matters more to us, not to us actually to our customers right now? The other thing that we've talked a lot about here internally is if you're a startup and you're entering any established category, customer support for us, big established category, massive, a lot of table stakes, built up over years, decades. ServiceNow, Service Cloud, Salesforce, Zendesk, decades of table stake feature building. So to play the game, you need a lot of the table stakes, unless you have incredible differentiation. So from the early years of Intercom, people just buy us alongside Service Cloud or Zendesk. They just buy us alongside. They're like, "This Intercom thing..." We were like first modern messaging and modern UX. They were like, "We want that for our customers, alongside the big giant bag of table stakes." Because Intercom doesn't have any of those.
 
-(00:58:26):
+**Paul Adams** (00:58:26):
 Then over the years, we've built the table stakes to a point where, okay, now we can fully play the game and people can switch, so they can swap Zendesk for Intercom. But it took us years to get there. And then hence, if you're a startup, you need to invest a lot more in differentiation. And then, over the years, I think you start to balance the books a bit.
 
 **Lenny** (00:58:47):
@@ -397,13 +395,13 @@ Yeah. Awesome. Okay. The next framework is something that you call swinging the 
 **Paul Adams** (00:59:28):
 I actually mentioned an example a bit earlier. Differentiation in table stakes was swinging the pendulum. So, swinging the pendulum means, you take a step back from everyday work life, and you make the observation that something's in an undesirable state. So, maybe it's, "Whoa, we've all the differentiation in the world, but people can't adopt the product, because we've never built any of these table stakes. It's undesirable." Or, "Oh, we've now built all these table stakes and we've not been investing in differentiation. And actually, we're not that attractive to people, because switching product is a pain. And we're not just attractive to people. Okay, so this undesirable state."
 
-(01:00:08):
+**Paul Adams** (01:00:08):
 And then, so you go and fix it, but the temptation is that you over-correct. And we've done this so many times in so many domains, everything from, "Okay, we don't have enough differentiation." A year later, "Oh, wait a minute, we're missing all the table stakes. Okay, we're over there." So, product building is one, people is another one. Building out teams and people. Another big one was, I don't know, maybe five years into Intercom, we were on this high growth trajectory, really good classic startup before our pricing problems. And, we looked around and said, "None of us have done this before. I don't think that's good. Undesirable state. Do we even know what we're doing? We're just a bunch of random people. Do we know what we're doing? We need to hire some experts. We need to hire some experts. If we're going to go up market, we need market people who've done it before."
 
-(01:01:07):
+**Paul Adams** (01:01:07):
 So, that was undesirable state, fix it by hiring people who've done it before. And then, we hired loads of people who've done it before, and what they did was brought the culture and ways of working of their prior company to Intercom. And so, we totally over-corrected, didn't work out in a lot of cases. In most cases, it didn't work out. Because, we weren't trying to be a bigger company, that already exists. We're trying to be us. So, I think, hiring and building teams is another where we really over-corrected to find out, "Okay, it's a balance here."
 
-(01:01:43):
+**Paul Adams** (01:01:43):
 Related to hiring, one is generalists and specialists, similar theme. People who've done it before, or people who are specialized. And, we hired a bunch of specialists only to realize that they're not adaptable. And, in Intercom, we have a lot of ambiguity, and we lean into the ambiguity, and people who are highly specialized can thrive in big companies, really thrive. They're invaluable employees. But in a fluid startup-y culture with a lot of ambiguity, they can really drown, really struggle. Maybe the middle of this pendulum, landing in the middle is, "Let's hire someone who has done a bit of it and have a bit of specialism, not much, but enough to try and figure it out." So, we hire a lot of those people today.
 
 **Lenny** (01:02:34):
@@ -412,10 +410,10 @@ First of all, I love all these stories of things that don't work out, because a 
 **Paul Adams** (01:03:04):
 In talking to people about this before, sometimes the conclusion of the conversation is something like, it's the only way to do it. You actually can't do it a different way." And so, maybe the question is really, how high does the pendulum go? Versus, you got to swing it, and then it's like, how far do you swing it? And for sure, you're right. With AI, we are swinging it pretty high. Maybe I overestimated earlier, if AI is in the differentiation camp to mix the frameworks, we're still building a lot of table stakes features too, building depth into the product. And that's 50/50, I think I mentioned 50/50 earlier, so that's 50/50. So, we're not totally swinging it. It's swung, but we're also doing the other thing and balancing things out. So, I think you probably have to swing it. It reminds me to know where the boundary is, is what I was going to say.
 
-(01:04:01):
+**Paul Adams** (01:04:01):
 It reminds me back to the olden days stories. I remember, at Google, privacy was really top of mind, to the point that it would block decisions, block product progress, just privacy circular conversations, so many circular conversations, and nothing ever got built or shipped. I worked on a project for a year at Google and we shipped nothing in the year, just circular conversations, which killed me at the time. So, when I went to Facebook, I realized they have a different approach to privacy. And again, I'm not advocating it's necessarily good, it certainly didn't help their brand. But, there was an idea that to know where the boundary is, you got to across it. And crossing it is painful. But, if you don't cross it, you'll never know. So if you think you're going up to the boundary and you stop before it, turns out it's actually miles over there.
 
-(01:04:54):
+**Paul Adams** (01:04:54):
 So I think with a lot of this stuff, you don't really have a choice. You got to cross the boundary, feel the pain, be humble enough to realize you didn't get it right, and go again or whatever the corrective course is.
 
 **Lenny** (01:05:12):
@@ -436,7 +434,7 @@ What is that?
 **Paul Adams** (01:05:33):
 So yeah, with product market fit, pretty basic, well understood, very important. The way I describe product market fit is, you've got to build the right product for the right market. I think, by the way, as an aside, not enough people think about the market side of that equation. A lot of product people don't think about the market side. But for me, it's very simple. The market is the people, the problems they have, and how important the problems are to them. To have a good market, you need a lot of people with the same problem, and they need to care a lot about it. Going back to the Google social stuff, we found a lot of people with the same problem, but they didn't really care. They didn't really care. What they had was fine. So a lot of people with the same problem and a lot of energy around the problem and the product is the solution to that. The market's the who, the product's the what.
 
-(01:06:21):
+**Paul Adams** (01:06:21):
 And, I don't know, in my career again, so a bunch of products that were built, there were good products in good markets, and they failed and I couldn't work it out. And eventually, I came back to this idea that... And maybe someone might say, "Paul, it's marketing. You're talking about marketing." But story, the story's wrong or the story's missing. And so, sometimes, it would be a great product in a great market explained in a convoluted way. I see that a lot. I used to see that a lot at Google again, just explained in a very complicated way over intellectualized. And, as a result, people are like, "What? What are you talking about?" You don't get their attention. And so, the story is really important, as important. And actually, sometimes you'll see not great products, certainly worse on paper... I'm trying to remember the Spotify competitor back in the day, people were like... What was the name of it?
 
 **Lenny** (01:07:19):
@@ -469,13 +467,13 @@ That's such an important point. A final area I wanted to touch on is jobs to be 
 **Paul Adams** (01:08:47):
 Yeah. I'll be totally honest, at the risk of finding people do this, we worked with Bob West years ago. I think Bob's a great guy. And we followed that model of Jobs to be Done more than the ODI, I think, is the other skill of thought. Anyway. I'll try say this in a simple way. We found Jobs to be Done really good. Very, very useful. But, in a very simple way... Again, back to this idea of simple frameworks, in a simple way, separately, there's so many people who spend so much of their energy debating the nuances and peculiarities of one version. Who cares? No one cares. Oh well, I don't care. They care obviously. But your customers don't care. People you're trying to build a product for don't care,. No one cares. That's a cool intellectual debate. But, for me, maybe this is too extreme. It doesn't really have any place in the work we do. We're just trying to build a great product.
 
-(01:09:50):
+**Paul Adams** (01:09:50):
 And so, for us with Jobs to be Done, it was a really good way of us centering on the customer problem, focusing on not getting distracted, basing it in good solid research informed insight, that told us the thing people are trying to do. What is the thing people are trying to do? Again, energy. Do they have a lot of energy around it? Maybe the energy thing might've come from talking to Bob actually, now that I think about it. I think it did actually. I think, the idea of this idea that you need people who have a lot of energy around the problem. And you have to interview them for that most of the time to feel the energy they have. It's very easy to see if someone's apathetic versus into it.
 
-(01:10:30):
+**Paul Adams** (01:10:30):
 So, we've had it pretty good. And, we invented this job stories thing by accident. I can't remember exactly what happened. But, I wrote out this way of writing a job story basically. Well, we didn't call it job stories, someone else called it that. We just, at the time, were like... I can't even remember. It was a trigger. And, anyway, we didn't even give it the thing a name, someone else named it, I think. And, I'm just like, "We're just trying to build a great product." So, we've had it really good in that way, really simple. And then, the other one that we use a lot still here is the four forces, which is this framework of Jobs to be Done. The four forces being... There's different forces when people try and switch product. And some of it's the differentiation, table stake stuff, like the attraction of the new solution, the reasons that you might not adopt it. Habits. People have anxieties.
 
-(01:11:26):
+**Paul Adams** (01:11:26):
 Here's another funny story to tell you how much... The four forces is really good. Here's a funny story, I was saying earlier that Eoghan and Des were trying to convince me to leave Facebook, which I loved at the time, join and to come. They wrote out the four forces for me to join. And then, secretly, over a few beers, talked to me and fed me my anxieties. And basically worked me on the four forces. And I was like, "That is genius. That is ingenious. Maybe it's a bit... But it's ingenious." And so, the four forces is incredibly good at helping understand why people make decisions.
 
 **Lenny** (01:12:07):

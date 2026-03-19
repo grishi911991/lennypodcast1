@@ -15,7 +15,6 @@ I felt like it was a problem that was very solvable. And we ended up renting a s
 **Lenny** (00:00:29):
 Crystal Widjaja has been leading product and growth teams at some of the largest consumer businesses in Southeast Asia, including Kumu, where she's currently the chief product officer, and Gojek where she built and led the growth team through the early years of what is now the largest super app in Southeast Asia. To put this in context, Gojek completes more rights per day than Lyft and more food deliveries than GrubHub, Uber Eats and DoorDash combined, and it's the number one mobile wallet in Indonesia and Southeast Asia. In my opinion, American startups have a lot to learn from startups in Asia and Crystal has been at the ground floor of some of the biggest successes there.
 
-(00:01:06):
 **Ashley** (00:02:40):
 At least 40%?
 
@@ -55,10 +54,10 @@ Oh man. Okay. Maybe we'll get to that. And we're going to be chatting a lot abou
 **Crystal Widjaja** (00:04:45):
 Yeah. I think my path was certainly a nonstandard one. While I grew up in San Jose, the Bay Area, you could see companies like Lyft emerging around the year that I was graduating college. But really it was how do I graduate college as quickly as possible because this is very boring. So I took a Poli Sci major. I am not a math or a computer science major. I didn't know what a consultant was because I was just trying to get out of college. I didn't realize people start looking for jobs before they'd graduate. So the last two weeks of school I was looking on Craigslist, because I was like, "Craigslist is how everyone gets a job." I'm a first generation American student, so my parents could not help me at all with like, "You should look into this company called McKinsey," or, "Here are all of the life paths that you have ahead of you." So I ended up taking an investment banking research job.
 
-(00:05:46):
+**Crystal Widjaja** (00:05:46):
 And my job there was to figure out how to call startups and analyze their potential for VC financing or M&A advisory. And I barely knew what those words meant at the time. I ended up owning a huge Excel database of 130,000 rows, 60 plus columns. And because again, I am very impatient, I was like, "This is a terrible experience. How would I create a customer database?" And so I ended up Google fooling all of the work needed to build a MySQL database, I presented a plan, and investment banking, surprise, surprise, is not very tech forward. So they looked at my plans and they're like, "What is this MySQL thing? Isn't that super expensive? What is open source?" So I ended up leaving that job because I realized that if I wanted to get into something more tech, it would probably not be at a investment bank. So I did took the investment banking strategies that I had learned there and applied the same pattern matching to companies in Southeast Asia.
 
-(00:06:55):
+**Crystal Widjaja** (00:06:55):
 So my family originally is from Indonesia. I thought I have a kind of safety net, I must speak Indonesian really well just by birth, so maybe that's a great country for me to look at. So I took the approach of let's find a company that makes a lot of sense, that I feel I resonate with. And I literally cold called emails some companies. So Gojek being on that list. I literally emailed someone after Googling HR at Gojek and said, "I'm willing to move to Indonesia, take a bet on me." And they actually did. So I got extremely lucky. Five years fly by insanely fast. I went through building out the data team from scratch. When you have all of the data, you know how much fraud you have in the system. So then I ended up building out the fraud and risk team, picked up performance marketing, and then it was like, okay, now we're ready to grow. So you have all of this data now take on growth.
 
 **Lenny** (00:07:55):
@@ -67,7 +66,7 @@ Got it. You were very modest about Gojek and the success of that company, and al
 **Crystal Widjaja** (00:08:11):
 Yeah. They are pretty massive. So Gojek is now called GoTo, they just merged with the largest eCommerce platform in Indonesia. So across Southeast Asia, we had about 170 million users. Southeast Asia has scale. If you ever wanted to work at scale, you would go to Southeast Asia. We had 20 plus different services from transportation to food, shopping, medicine delivery, bill pay, movie tickets. So it was like all of the startups in America in one app, all being built at the same time with the same user base. And so everything was tremendously layered, because you could fill all of these opportunity gaps in the market where a single app would probably not be as sustainable.
 
-(00:09:00):
+**Crystal Widjaja** (00:09:00):
 So Gojek is massive across Indonesia, Singapore, Thailand, Vietnam. And then Kumu is kind of a super app for social. So Gojek was very transactional. It was like, "Here's a job to be done. I want to pay for something and someone delivers it to me." And with Kumu, it's more so of a, "I want to do clubhouse, Zoom, Google Hangouts gather around all in one app." So we cover social feeds, audio, video, multi seats. There's a ton of different use cases that we serve on Kumu. And Kumu is primarily in the Philippines, but ranks top 10 and a bunch of countries as a top grossing mobile app.
 
 **Lenny** (00:09:40):
@@ -76,7 +75,7 @@ So with Kumu you joined when they're already doing fairly well. But Gojek, as yo
 **Crystal Widjaja** (00:09:58):
 Honestly, it's probably a lot of luck. But also at that age I realized I have very little to lose. So with Gojek I think I felt like it was the right company because I was able to really clearly understand the value prop. Traffic in Indonesia is crazy. It takes you two hours to go 20 kilometers. So of course you want to take a motorcycle taxi to beat that traffic. Of course, you don't want to go out and get food and then have to come back this long pathway of two hours. So I think taking that Warren Buffet approach, I knew that the product made sense. The market made sense as well. So drivers, there were already a thing, but it was very hard to connect them to the consumer.
 
-(00:10:42):
+**Crystal Widjaja** (00:10:42):
 It was painful to haggle prices. There were lots of restaurants scattered across Indonesia. So the value prop and the market made sense and the channel by which you would do it through this mobile app made a little bit less sense at the time because most drivers didn't have a mobile app, but I felt like it was a problem that was very solvable. And we ended up renting a stadium to just hire 60,000 drivers in a couple of weeks. So I think looking back, it was certainly a risk when I got there, it was in a house and I realized I've probably made a huge mistake. But we were growing very quickly already, even at that small scale of 4,000 orders per day.
 
 **Lenny** (00:11:26):
@@ -103,13 +102,13 @@ Amazing. Okay. That's super interesting. Okay. So transitioning a bit to growth 
 **Crystal Widjaja** (00:13:22):
 Yeah, so we did crazy things. If someone told you, in the US, that they were going to rent out a stadium, pre-load a bunch of mobile devices, market that drivers should come here in mass for a job fair. They're going to give them a phone and send them on their way, some people would say, "No. That's crazy. Won't we get in trouble." And to an extent, maybe that's true. So maybe there are some limitations there, but this concept of doing things that are somewhat crazy, but validate a point, doing stuff that don't scale, especially I think is really the bread and butter of what we did at Gojek. We were insanely scrappy.
 
-(00:14:02):
+**Crystal Widjaja** (00:14:02):
 We would do things as simple as wanting to test a subscription feature, which was just released in Singapore a couple weeks ago. We ended up saying, "We have this voucher system that we can distribute vouchers in the back end. We obviously know our driver's phone numbers. Why don't we just add them to a WhatsApp group?" We'll add a hundred drivers randomly to a WhatsApp group. We'll tell them, "Every time you are on a ride with a customer, try to sell them this pitch. You are the only driver who can sell a subscription package. Have the customer give you $10. Text us when they say yes. Someone will be sitting by this phone all day, every day.
 
-(00:14:46):
+**Crystal Widjaja** (00:14:46):
 We'll look up the customer that you were on a ride with in the backend, we'll give them the vouchers in the back end, and then we'll deduct $10 from your balance." It works. It's really this Wizard of Oz experience. We don't have to build anything. I coordinated with a bunch of interns and we were able to validate some of the value prop and conversion rates that we would expect in a subscription service. When we wanted to do a new onboarding screen, but turns out we have lots of engineering work to do, we took a screenshot of the screen as is, and we just had our designer put what the onboarding flow might look like if we had to overlay it on top of the screen.
 
-(00:15:27):
+**Crystal Widjaja** (00:15:27):
 And we just sent that as an in-app message. And then eventually I think finding stuff that does scale intuitively. We knew that we were sending out lots of fake features through things like Typeform surveys. Things like a personality quiz can be very easily done through Typeform. And we realized that if we built in the in-app webpage and we made it easier for us to do a website deployment on our backend side, we wouldn't have to wait for a mobile app release to test some of these new features out that could be done on web. So it's really just like, what is the user experience that we want to create? How do we manifest that as quickly as possible? Let's just try that first.
 
 **Lenny** (00:16:13):
@@ -142,7 +141,7 @@ Just to pull on that a little bit, when you're running an experiment with 30 peo
 **Crystal Widjaja** (00:18:39):
 So everyone wants to go on retention. They want to see that users are doing this thing, and they want to get from step zero to 100 really quickly, but they don't realize that users make decisions based on succeeding events. So what's one step before the user makes that decision? What are the things that they have to do, the things that have to be done? So we're always looking for what is a specific reason that this user might have converted? For things like GoFood it would be things like when does a user try a new merchant if what people are ordering right now or just food that they already trust and know. If you need to have trust in order to purchase food from a merchant, how do we generate that trust? So we actually hacked it by connecting people's Facebook connect login.
 
-(00:19:33):
+**Crystal Widjaja** (00:19:33):
 So we had already had permission to look at who they had connected with on Facebook. We actually looked at the food that their friends had purchased and used that as a data set of, "Hey, here's food that Lenny purchased and liked. Maybe you would like it too." And so that was one way to hack the trust factor. And we did find that when we told people, "This friend purchased from this merchant," you would be twice as likely to purchase from a brand new restaurant then users who did not have this feature. And that increases GMV, that eventually gets you to the conversion rate that you wanted, but it solved a different problem. Before how do I convert, it was how do I solve for trust? How do I break the barrier of facilitating that decision making process, that aha moment, by fixing the setup moment, which was trust?
 
 **Lenny** (00:20:31):
@@ -163,10 +162,10 @@ Going even deeper there. So the companies you've worked at, the companies you've
 **Crystal Widjaja** (00:22:44):
 Yeah. I think I see a lot of founders grasping at straws. So there'll be this brand new feature that does something different from what people are already doing on our app, like this will make things work. But they don't have any Wizard of Oz test, they haven't proven that people want to do that, they don't have any data of users currently trying to do that. And that's a sign of why this, instead of literally anything else that you could be doing. I do find if you have a lot of people landing on a webpage or an app and then not doing anything, then it's probably copy.
 
-(00:23:25):
+**Crystal Widjaja** (00:23:25):
 They haven't even experienced the product, it's clearly not the product that's wrong. So how can you change the copy and resonate with the pain point rather than the solution you are offering so that users understand how to fit themselves into the use case? So copy is a big one if I see conversion rates aren't landing between app launch to some first action. But if there is conversion and they're just not as frequent, I try to look at what the most painfully long conversion events are. So users who eventually check out or eventually completed the aha moment, what are the user paths, and what is the longest one that seems like it's the most painful? Are there enough people trying to do that?
 
-(00:24:13):
+**Crystal Widjaja** (00:24:13):
 And how do we shorten that cycle? So for Kumu things like users wanted to sign up and find their friends on Kumu. And so they were using search frequently, search was underutilized API, it was slow. We sped that up. Conversion rates go from 60% to 90% over the course of a few weeks of just optimizing that and putting more content there. So looking at where are people doing things and then failing, you already know this percent of people would convert if you fixed this, that's a definite potential win. So we try to layer these definite wins with crazy bets of brand new feature with no data. At least run an experiment if you can. But I always try to layer in these sure wins.
 
 **Lenny** (00:25:01):
@@ -223,17 +222,17 @@ Go Reforge.
 **Crystal Widjaja** (00:28:35):
 I basically talked with the Reforge folks about here's what I would do in all of these scenarios. And they're like, "Oh, so you mean you're doing this step one, step two?" And I was like, "Yes, actually. How did you figure that out?" So I don't really think in-frame works, this is just a logical process to me. But I think what I've figured out is, it's step one, you have constraints. Similar to our sandbox example of everything in the world that's orange versus everything in a construction site, you have to think about the physics of the current market, the product, the model and the channels that you're using. So to use Gojek as an example, it would be market of Indonesia.
 
-(00:29:16):
+**Crystal Widjaja** (00:29:16):
 Here are the consumers in this market, the driver's side supply side in this market. Here is the product, mobile app. We're able to connect drivers and consumers. There is a allocation that we create model. We charge per order, channel. We are able to do this through push notifications or in acquiring new users. It might be through Facebook ads, or, and this was a really big insight for us, it's the real world. There was a physical conception of a driver in a jacket driving around the city who was marketing Gojek for us. And word of mouth actually was primarily driven by, "I saw a driver on the street, so I knew Gojek was here."
 
-(00:29:58):
+**Crystal Widjaja** (00:29:58):
 And that actually was a huge driver of all of Gojek's growth as it expanded to new cities. So step one is, what are the physics? Step two is when you think about loops and growth funnels and the quantitative inputs to each loop, does that fit into these physics or do you have to change four or five different things? So we were very careful about changing too many parameters and making too many bets on too many variables going our way. So we would always change one small thing at a time and make sure that it fit into the model.
 
 **Lenny** (00:30:38):
 **Crystal Widjaja** (00:31:58):
 I think it's both figure out how you're growing and also the elements that you have at your disposal. What are the levers that you have that maybe you've never tried using? When we looked at our model this way, we actually realized we had underutilized the driver's capacity to drive our growth. Pun definitely intended. So in looking at the model this way, we had thought through what is our goal. We want GoPay to be much bigger than it really is. It's a E-wallet service, users are able to get access to this digital balance. How do we drive adoption? And so when we looked at the lever of we have a driver, we actually created an incentive model. So we built a very small service that would check when a driver got allocated to a customer, again, the product and the model, we would then check in the database, has this customer ever used our GoPay product before?
 
-(00:32:59):
+**Crystal Widjaja** (00:32:59):
 Did they have a digital balance? And if the answer was no, we would message the driver immediately, "Hey, this customer hasn't done a GoPay top up before. If you get them to give you cash and we deposit it into their virtual wallet, we'll give you extra money." So using them as the salesperson. You wouldn't believe how great of a salesperson someone can be when you were literally trapped in a car with them going somewhere. And so you have this captive audience, captive attention, you have someone who has the incentive to cross pay or cross sell someone into GoPay. And customers were able to feel the benefit because the driver was explaining it to them directly. There was no change to the physics, it was a lever usage.
 
 **Lenny** (00:33:49):
@@ -260,7 +259,7 @@ Love that. Maybe as another example, if something comes to mind, with Kumu, how 
 **Crystal Widjaja** (00:35:08):
 Yeah. I'm always very hesitant to talk about Kumu, because there's so much competition right now and we are on the cusp of some very interesting things. But I think for Kumu, it's actually very complex because there's a lot of human emotion that is involved. With Gojek you knew if you got the job done. You made a transaction. With Kumu, how do you know if a consumer made a friend, felt like they had a genuine friendship? So you almost have to create more friction to identify users who really got past that barrier and aren't explicit with the activity that they did. So we have features that tell us if a user is really searching for this job to be done, if they really want to be part of a community, how do they fill out this?
 
-(00:35:57):
+**Crystal Widjaja** (00:35:57):
 Do they fill out the form? Do they fill out a questionnaire of many questions? Do they go through this friction just to get access to a community? So we almost create this artificial friction to help differentiate how deeply a user wants something or needs something. And if the user doesn't fill out that questionnaire, maybe they're actually looking for something else. They were looking for entertainment. They were looking for content or short form content. And so creating almost like hand razor approaches for a user to say, "I wanted this thing." We leave a lot of breadcrumbs in the app to be able to identify those paths.
 
 **Lenny** (00:36:38):
@@ -269,7 +268,7 @@ Awesome. While we're on the topic of these two companies, just maybe for inspira
 **Crystal Widjaja** (00:36:52):
 Yeah. Definitely, in the early days it was copy. So I think if your product does something that's not super familiar, you have to tie it to something that is. So I talked about using drivers to sell GoPay. Before that, one thing that we did was to actually take someone's virtual account number and put it onto a picture of a credit card. You know what a credit card is, that's familiar to you. A lot of people didn't know what a digital wallet was. And so when they looked at this like, "Oh, okay. I have this virtual thing that acts like a credit card. It works like my debit account." Then they understood the concept a lot better.
 
-(00:37:33):
+**Crystal Widjaja** (00:37:33):
 And we actually saw top ups increase based on us, literally just sending that picture with someone's virtual account number there. So they could go to an ATM and they would just type in the card number as they would a regular debit account. And they realized that they could top up through that channel. Because that was something that was pretty interesting to us, with just how do we tie the familiarity loop back into the consumer mental model of the product and drive acquisition that way?
 
 **Lenny** (00:38:02):
@@ -284,7 +283,7 @@ Is there anything else maybe, since you don't want to talk too much about Kumu, 
 **Crystal Widjaja** (00:38:14):
 Things that have worked really well. So for one of the companies I work with, AB&B, they run a lot of their D2C brands in South America and globally. So one of the features that we were looking at was how do we ensure that subscriptions don't actually become a canceling point for a user. So in the app you could cancel or you could resume your subscription, but you couldn't pause it. So when we looked at the cancellation reasons and we saw that their number one reason was, I still have too much fear, we actually decided, well, let's just add a pause button then.
 
-(00:38:58):
+**Crystal Widjaja** (00:38:58):
 Because canceling the subscription is a permanent solution to having too much fear. How do you make a temporary solution that solves the actual problem? Adding in a pause button actually helped alleviate a lot of the churn that was becoming very hard to reacquire back. So that was one fix where we looked at the, again, physics of the model. We're not going to create new changes to the product or create one time buys or reactivation emails. We'll just solve the problem at that small constraint where everyone drops off.
 
 **Lenny** (00:39:35):
@@ -299,13 +298,13 @@ Cool. Okay. This also reminds me, at Airbnb, this was actually one of the bigges
 **Crystal Widjaja** (00:40:18):
 Yeah, I'm actually pretty surprised at how much noise that has generated because I guess it came from a place of frustration where I kept telling people like, "You are doing this wrong. Here's how you should probably be doing it." But I think it resonated a lot with folks because they recognize all of those symptoms, but they weren't sure why it was happening. So to say, oh, this is the thing, instrumentation is what's wrong, I think it's a very actionable thing. It's probably one of the most solvable problems out there. It just takes some time and mental model shifts to do it well. So a lot of people look at tracking data as how do I track my OKR? How do I know if I'm going up or down? But they don't use it to track or identify insights. So I will use the example of using Twitter for "news" when in reality they're actually using Twitter for entertainment.
 
-(00:41:17):
+**Crystal Widjaja** (00:41:17):
 Do not treat metric gathering as entertainment. It's not there for you to be like, "Oh, that's interesting, how novel," and then not act on it. So real news is information that changes what you do in the real world. And if you don't change what you're doing, what you are doing is just getting entertainment. So let's use that as the premise. The next step in instrumentation is to look at the fact that measurements do not equate to insights. A measurement would be an observation. It's a data point in your database. So the example being power users do four times more bookings, is an all observed fact because your transactional database obviously says that is the case, but it's on an insight because it doesn't have context. It doesn't give you information that lets you act on it and better understand the problem.
 
-(00:42:11):
+**Crystal Widjaja** (00:42:11):
 So another example would be if I see my girlfriend hanging out with a guy I don't know, that is an observed fact that you see in the real world. Your hypothesis could be that your girlfriend is cheating on you, but the insight, the actual fact might be that she's not cheating on you, it's her cousin. And now your insight is, I am paranoid and I need to change my behavior to be less crazy. So the insight will provide value when you have this, why answered? Why is this person doing this thing? Here's why. And then you are going to act differently. So for our purposes, if we look at a GoFood user will transact and is more likely to use a voucher, that's a fact, that's an observation, but it's not an insight. An insight would be something like GoFood users who are power users are more likely to use a free shipping discount on a high GMV basket versus non-power users.
 
-(00:43:22):
+**Crystal Widjaja** (00:43:22):
 And that actually tells you how to change your marketing approach. It tells you in what circumstances does someone do this. When it's a high GMV basket, give power users the ability to get a free discount, but do not do this for non-powered users because they won't convert any better than they normally would. So, that helps you change your marketing spend. It helps you understand the decision points of power users versus non-power users. The insight is instrumenting properties into an event so that you can segment who is doing what behavior and make some hypotheses on that observation. Test that hypothesis, and then you get some causal representation of whether or not that hypothesis was right.
 
 **Lenny** (00:44:10):
@@ -320,7 +319,7 @@ What are signs that you're doing this? Say someone's going to go load up their d
 **Crystal Widjaja** (00:44:33):
 So I already know if a team is good at instrumentation or not just by looking at the instrumentation spec. The symptom of a bad data tracking approach is you have a ton of rows with a ton of events, but every event has one property or no property being tracked. So an example with Gojek would be when a user lands on the map to select a drop off point, the event would be drop off or map loaded, let's say. And the properties there should be things like how many drivers do they see on the screen? What is the pickup location? What city is it in? What latitude and longitude is it? Is there surge pricing? What is the current minimum fare? Do they have a voucher code?
 
-(00:45:28):
+**Crystal Widjaja** (00:45:28):
 All of these characteristics of the experience and the context that can help you look at hey, when a user only sees two drivers on the screen, they're much less likely to convert than a user who sees five drivers on a screen. Now we can look at in what cities and in what latitude and longitudes do we mostly only see two drivers versus five drivers. Being able to do the second layer approach of the why and not just stop at, "That's weird. When you have two drivers you are less likely to book." But then you never ask why. That drives me crazy. Or the inability to even know that there were only two drivers on the screen. You're missing so much context of the user's experience that you're unable to make assumptions about why the user didn't convert.
 
 **Lenny** (00:46:15):
@@ -335,7 +334,7 @@ Speaking of Amplitude and other data tools, do you have a default recommended me
 **Crystal Widjaja** (00:47:14):
 That really depends on how early they are. So if they have a single data warehouse with all of their transactional data, usually I say, you can probably get by with Google Data Studio. It's free usually with whatever you're using. If not Metabase has a great open source free tool. If you have someone who can write SQL or if you have multiple databases, then Metabase is great. If you need in app mobile device event tracking, I usually recommend CleverTap because Mixpanel has unfortunately failed me a lot. And Amplitude doesn't have the CRM components that I would need all in one space.
 
-(00:47:51):
+**Crystal Widjaja** (00:47:51):
 If I am much bigger and I need more analytics juice, maybe Amplitude makes sense on top of this, or something that helps me pipe data into more dashboards and do less ETL for me. Then I would get into Segment. And then once you get into experimentation, obviously I have to shout out to Eppo. I think they've really instrumented a lot of the dashboards that I would've normally had to do in experimentation projects. So I usually look at something like Eppo to just automate the decision making flow.
 
 **Lenny** (00:48:21):
@@ -344,10 +343,10 @@ Awesome. I think we're both small investors in Eppo, big fans, a little bit of b
 **Crystal Widjaja** (00:48:44):
 Yeah. So I can talk about how growth was set up at Gojek as an example, which I think is probably the best practice. So we didn't really know what growth was at that time, but we knew there were obvious gaps to fill. So because we had grown so quickly, the core product team was still making the core product features. As simple as phone number masking. That wasn't a thing yet. You had access to your driver's phone number. It's probably not a great thing. It's probably part of the core functionality and we need to fill that gap. At the same time, growth was still necessary because you had all of these users trying to use a product that aren't quite getting there.
 
-(00:49:25):
+**Crystal Widjaja** (00:49:25):
 So things like figuring out what SMS provider we should use to send the OTP to this user who is signing up from this telco provider. That was a growth objective that isn't necessarily core feature work, but was a gap to fill given the onboarding and SMS success delivery rates. Things like telling the driver if this was a brand new customer, because at this point in time, drivers had taken thousands of rides and they assumed every single customer knew how Gojek worked, when maybe they didn't. And so we knew that the protocol was that a power user would know they would make an order and they would just wait. They would wait somewhere, they would keep an eye out for a driver and then they would get on the motorcycle and go.
 
-(00:50:13):
+**Crystal Widjaja** (00:50:13):
 But for a brand new user, are you supposed to walk to the driver? Are you supposed to find them? It's unclear to this brand new, uneducated new user how to use the product. And so first time user experience could have been a terrible one where they went and walked off and then the driver came to the pickup point and they couldn't find them. So it was all of these small acquisition, adoption and engagement use cases that growth was filling the gap on. And eventually we embedded our growth, I would say product managers at the time, into these teams and they ended up synthesizing what growth was as a full-time role. Eventually becoming PMs who own specific parts of the product stack.
 
 **Lenny** (00:50:58):
@@ -380,7 +379,7 @@ Got it. And then what do you do in a hiring process for someone like this? What 
 **Crystal Widjaja** (00:54:01):
 Yeah. I actually look for that first principle bias. So I'll give people case studies of here's what we see, how do you know that this is true? And then I have them set up an experiment design. I want to see that they are sampling randomly. Not that they're like, "I'm going to build this feature and launch it, and of course it's going to work." I want to see that they're taking a measured deliberate approach to considering why someone might do this or what tools are available. A growth team can go terribly wrong when they just try to onboard a bunch of brand new tools that don't integrate well and it takes six months to integrate fully, and then they get nothing done for six months. Everything in growth is an opportunity cost of time, trade off with what you could have been doing to the product in that time.
 
-(00:54:50):
+**Crystal Widjaja** (00:54:50):
 So we biased towards really quick hacky things. Like in the early days of Gojek growth, I think our first real growth experiment, we were actually still the data team at this time, was to connect a quick Python script to the Twilio API that we had access to. And we SMSd a bunch of drivers through a CSV that we uploaded that said like, "Hey, your acceptance rate is really low. You're not supposed to do that. Please accept all the rides that you are getting." And that actually increased acceptance rates by 2% across the board. And when we looked deeper into that data, it did even more so for brand new drivers. And so we then worked with the data driver onboarding team so that they could better facilitate the onboarding experience for their drivers.
 
 **Lenny** (00:55:38):
@@ -401,7 +400,7 @@ Amazing. We'll include that in the show notes. Easy peasy. Amazing. Okay. A last
 **Crystal Widjaja** (00:57:15):
 Absolutely. Yes. Generation Girl is very near and dear to my heart. So I co-founded this with a couple of amazing women who were also at Gojek, but are now full-time at Generation Girl. So this really stemmed from us repeatedly getting annoying comments about working in STEM. So things like, "You can't possibly be the engineer on this project. You look like you like makeup and stuff." And we were like, "Yes, I absolutely love makeup, but I also am badass at writing SWIFT code, so step aside." So having experienced a lot of the misrepresentation of what an engineer should look like or should like, I think we really look to Legally Blonde, is one of my favorite movies that represents you can take the powers that you have, whether you like engineering or design or data, and you can be whoever you want and still kick ass at it.
 
-(00:58:14):
+**Crystal Widjaja** (00:58:14):
 So a lot of the women that we support, we're actually happy if they go into one of our classes and they say, "Actually, I don't like engineering." That's great. That's agency and empowerment that they got to make that decision for themselves without any cultural biases or social pressure telling them that they should feel this way. And so we offer free classes for girls 12 to 17. We have college classes. We partner with teachers about how to teach STEM topics, especially in areas where they don't have laptops for every student. How do you teach how to use Figma and things like that? So people can definitely support us and reach out to us. We have a PayPal on our website, take a look.
 
 **Lenny** (00:58:59):
@@ -410,7 +409,7 @@ Can you share some of the impact that you've seen from this? Are there numbers y
 **Crystal Widjaja** (00:59:05):
 So we've already had several thousand students go through Generation Girl, summer clubs and programs and classes. So we have an event every week. We have a full summer club that's every single day for two weeks, every summer and every winter. We have partnerships with some of the biggest tech companies in Indonesia, where we partner students with engineers and they work on projects together. And most recently we're part of the MIT solve program with our new initiative Class. So Class, we're creating a free to use site for teachers.
 
-(00:59:40):
+**Crystal Widjaja** (00:59:40):
 So right now we have partnered with a handful of universities in Indonesia, both in rural and city of Jakarta where teachers can now have the knowledge and material to explain newer concepts that maybe they're less familiar with, because startup world changes rapidly, how you develop changes rapidly. So this is one thing that we are most excited about because every teacher impacts thousands of students a year. And being able to teach the teachers and give them the resources that they need is something that's really important.
 
 **Lenny** (01:00:11):

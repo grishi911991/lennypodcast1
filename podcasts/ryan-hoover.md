@@ -25,6 +25,7 @@ Cut- cut that and put it on Twitter. There you go. Yeah. [laughs]
 Yeah. Done, over. [laughs]
 **Lenny** (00:01:14):
 [laughs] This episode's brought to you by RevenueCat. RevenueCat makes it easy to build, analyze, and grow in-app subscriptions on iOS, Android, and the web. Their platform lets you focus on growth rather than getting bogged down in subscription infrastructure. RevenueCat provides a backend and wrapper around Apple StoreKit and Google Play billing to handle the implementation and upkeep of in app purchases. RevenueCat is your source of truth for customer status across platforms and provides out of the box analytics for key subscription metrics like monthly recurring revenue, lifetime value, retention, and more. With RevenueCat, you also get pre-built integrations with best-in-class tools like Amplitude, AppsFlyer and Firebase. That means reliable, consistent data synced to your entire product and growth stack in minutes. UA companies like Notion, VSCO, and Life360 use RevenueCat to power in-app subscriptions. Learn more at revenuecat.com.
+**Lenny** (00:02:12):
 Hey Ashley, head of marketing and Flatfile, how many B2B SaaS companies would you estimate need to import CSB files from their customers?
 **Ashley** (00:02:22):
 At least 40%.

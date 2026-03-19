@@ -32,16 +32,15 @@ We always have this mentality we are a startup, we're a young company, we're alw
 **Lenny** (00:00:49):
 Today my guest is Ray Cao. Ray is the global Head of Monetization Product Strategy & Operations at the Global at TikTok where he has been for over four years. Prior to TikTok, Ray spent six years at Google helping scale Google shopping globally.
 
-(00:01:05):
+**Lenny** (00:01:05):
 TikTok is interesting for two big reasons. One, it's one of the most successful businesses in history, last valued at over $80 billion. And its parent company is the most valuable private company in the world, last valued at over $200 billion.
 
-(00:01:19):
+**Lenny** (00:01:19):
 Two, TikTok is quickly becoming one of the biggest advertising platforms alongside Meta and Google, and generated nearly $10 billion in advertising revenue just a couple of years ago. So for both these reasons, TikTok is a really interesting business and team to learn from. And I've seen very few podcasts and even media get a peek inside how TikTok operates.
 
-(00:01:39):
+**Lenny** (00:01:39):
 In our conversation, we discuss TikTok's culture, their core principles and values, how they hire, how they move so fast, their emphasis on working hard, how they do OKRs and planning. We also get into how to succeed on TikTok's ad network, why you want to be testing at least 10 videos a week, how it's different from running ads on Instagram, how to make content that does well on TikTok, and so much more. This episode has a lot of interesting lessons and insights. Obviously TikTok is at the center of a lot of debate globally. Some people love it, some people hate it. But no matter your opinion of TikTok, there's a lot that we can learn from their success.
 
-(00:02:14):
 **Ray Cao** (00:05:00):
 Thank you Lenny for having me. It's a pleasure.
 
@@ -51,10 +50,9 @@ It's my pleasure. I am really excited to have you here because it feels like we 
 **Ray Cao** (00:05:37):
 Three major things, I would say. Number one is really how these two company thinking about innovation. So, I think Google has a very strong philosophy of we're engineering lab and that there's a lot of technology-driven, and a lot of pieces. They are not necessarily always trying to, I would say, cope with the market even, right? However, I think at the TikTok, I think besides the technology part, we do have a very keen, I would say, appetite to really understand what the markets really want and also how can we really service our clients in a better way and the clients here is not necessarily only for advertisers including our user and also creator altogether. So that's one of the things I think it's very different in terms of TikTok way of work. It's very customer-centric in a way, and again, the customer here is not necessarily only for the business partner but also for our regular user and creators on the platform.
 
-(00:06:39):
 And the second one is really thinking about how we take approach on product development. So a lot of times that we take a very rigid approach in terms of product development and oftentimes you see us that experimenting a lot of different things all the same time. And also we do have a lot of engineering and [inaudible 00:07:04] project in the backend to really understand how can we optimize better for the platform. So a lot of time, these are the things that I think TikTok is doing really, really well.
 
-(00:07:14):
+**Ray Cao** (00:07:14):
 The last piece I have to say is the approach for global prioritization. A lot of times that you see a US-born company go global and oftentimes still they are really rooted with the US market and there's nothing wrong with it to be honest, because this is the biggest market for them as I would say for East-born company. I think a lot of times that we can take approach with truly how do we think about globalization and for example, we launched a lot of product not necessarily first in North America. We launched it in South Asia for example, for our shopping, really very big initiative internally for shopping and we launched our really creator fund here in North America. We launched our gaming approach, really serviced our EUI gaming advertisers. Really, really strong over there. So there are a lot of different approach in terms of how do we prioritize our go-to-market and also product development. So that's the part I feel like we're very unique in the market or unique to some of that was the tech company born in the US.
 
 **Lenny** (00:08:24):
@@ -63,13 +61,13 @@ It reminds me there's this piece by this smart guy, Eugene Wei who wrote a few t
 **Ray Cao** (00:08:51):
 The algorithm is definitely helping because it is basically the machine is doing a lot of heavy lifting. That's actually I think across the board on a technology company today. The difference is actually how much you are willing to take the heavy lifting over there in the market. By that I mean really sending your troops into the market, hiring your local talent, understanding the culture and really understanding the behavior from those users. I understand the machine can do things, but also at the same time that we need to actually get local talent to fine tune the machine. So there are a lot of conversations about how I would say technology is able to change our life, but I do think that at the end of the day, I do believe technology is a tool.
 
-(00:09:34):
+**Ray Cao** (00:09:34):
 So if we do have a ambition to go global, you have to do one more thing is actually take your step into global. Rather than having the machine do the heavy lifting, you have to really understand in local culture. I had a fun background for my first job is to really doing go-to market research in the Southeast Asia area. I think there was only one thing opened my eyes after a year and a half in this career path is different market have totally different, I would say, culture and these market behaviors are actually coming out of this culture. One of the fun example I always been using was I was doing market research for one of the suppliers for toner and also these ink cartridges for Thailand as a go-to market research. One of the things is always concern to my, at that point, the client was they cannot figure out why their premium product cannot sell in Thailand and then we just figure out because the quality of their printing machine and also their ink cartridges are premium and the quality of the paper and everything is very good.
 
-(00:10:51):
+**Ray Cao** (00:10:51):
 But when you actually do talk to those consumers in those market, the answer is very eye-opening. They literally told me at that time is I don't care. I don't care if your ink cartridges or your printer is at the premium quality, maybe the printer I can use, but I can use compatible ink cartridges or toner for that because my consumer won't care about your printing quality or the majority of my consumer won't care. So in that case you should not necessarily worried about if you are a premium product, it's actually more about how durable, how reliable you're able to print things and people can read.
 
-(00:11:30):
+**Ray Cao** (00:11:30):
 So I think these are the insights I think a lot of times it will be neglected from some of clients or the manufacturers or even the owner of the business because they think that we want to serve this segmentation, but, however, this segmentation is that big in this area. So that's reason why the culture is really the key part from the market. If you don't understand the culture, you won't be able to understand the behavior over there. It's more about that, I think, when we say about globalization or take the product go to market in a global scheme or even build it apart, you have to get your hands dirty and to really understand the local culture so that you can understand local behavior.
 
 **Lenny** (00:12:16):
@@ -78,7 +76,7 @@ I love that advice, the way you described it, which I love also is that you kind
 **Ray Cao** (00:12:32):
 Yeah. I think we did a lot of fine-tuning on our user product side to really think about content. So that's the number one thing going to be super different coming from each of the market and also from each of the culture. For example in Japan, how do you actually get more content that relevant for the culture? A lot of people may think, okay, are you guys only doing dancing or doing singing for Japan? The answer is not. It is actually more food on the TikTok side, like how do you actually introducing new food restaurant or new recipes and also sometimes that you're introducing a new technology. I would say 3C like consumer electronics product over there. So these are the content get really popular sometimes in Southeast Asia or even Japan area and versus in the US as everybody knows that we're starting from really lip-syncing at a very early stage but now really we're expanding to shopping behaviors and also a lot of people using us as a main platform to acquire new discovery for the product.
 
-(00:13:40):
+**Ray Cao** (00:13:40):
 So these are the things I think different market definitely deserves and demand different kind of treatment and if you are able to do this a lot, you're able to find success over there.
 
 **Lenny** (00:13:53):
@@ -93,13 +91,13 @@ Awesome. Okay, so there's a few threads I'm going to follow later. You talked ab
 **Ray Cao** (00:15:43):
 The number one thing resonating really, really well with me is context, no control. Oftentimes when we are looking around companies different sizes, we're looking at how to collaborate. Oftentimes we see the behavior that a lot of people just working on a smaller piece based off their job description. So hey, you're working on go-to-market and you're working on data analytics, and you're working on this book of business and commerce, and you're working on auto industry for example. A lot of times that these human-made silos is actually slowing things down because humans are not, or our talent, they're not supposed to be categorized into different basket. They may have their own majority responsibility for sure, but we don't want to cap them into this kind of a box we created. That's really why we're always encouraging people to think out of the box and think more and think themselves as a business owner rather than a piece of machine that keep the machine running.
 
-(00:16:49):
+**Ray Cao** (00:16:49):
 Oftentimes that will say context, no control. That means you actually can go above and beyond to really think about your whole business problem as your own problem and your piece is maybe one part of it to solve the puzzle, but how do you actually solve the puzzle by connecting all the dots together, we're encouraging all the people to think like that way and by that I think we kind of mentally break out those walls. So encouraging our team members to do a little bit more thinking is very important. It's a little bit more thinking because the think part is very important.
 
-(00:17:23):
+**Ray Cao** (00:17:23):
 And then, now in terms of getting things into behavior or changes or getting to action, then you need to really collaborate with other teams because we don't want to necessarily creating, hey, you're on other people's working group now you're actually stepping on other people's toes now. It is not the situation we're trying to encourage in, but where it's encouraging more is context, no control, think more about how you can change it and then we you do really actually take some actions, be active. You reach out to who's supposed to be the owner of that and then have a discussion so then you you're able to connecting the dots altogether.
 
-(00:18:00):
+**Ray Cao** (00:18:00):
 So that's one thing I think it's very unique to our culture. I think it's very, very important for us to continue to grow at this speed because everybody have a, I would say, full visibility towards our full ownership to their mindset, how they can contribute.
 
 **Lenny** (00:18:16):
@@ -114,7 +112,7 @@ I love this, and this has come up actually a few times recently when I was talki
 **Ray Cao** (00:20:05):
 I agree with you. So the caliber of these people is actually pretty important to support the structure I just talked about, and oftentimes I can see some people that with the quality of always curious. Curiosity is a very important quality when I'm actually talking to my interviewers because I want to see that they are naturally curious to new things. They want to learn more about the new things and don't really get stuck with their own things. That's one thing. And the other thing is the discipline because like I said, it is actually a double-edged sword in this case. So it could potentially introducing some of the chaotic situation in a company because everybody is thinking everything. The discipline here is actually how you are really following the guidance on reactive doing, be always thinking about how to collaborating, and the discipline here and also the rigorous approach here is also going to be very important.
 
-(00:21:07):
+**Ray Cao** (00:21:07):
 One of the good example that is the ability to prioritize because I don't believe one thing is everybody can do everything. You have to prioritize properly so that you're able to push the right agenda. So I think that's more of the quality of the people we're looking for is... it is hard, don't get me wrong. It is really hard to say that we can find everyone like that, but we would love to believe that we can train our employees like that so that they're able to even do better in their longer-term career.
 
 **Lenny** (00:21:38):
@@ -123,16 +121,16 @@ Essentially what you look for when you're hiring people is making sure they're a
 **Ray Cao** (00:22:04):
 Yeah, another internal thing that we always say is always day one, we want to make sure that we always have this mentality we are a startup. We are a young company. We're always hungry for growth. We don't want to fall into the trap that people may think, "Oh, you guys are very successful in the market and then you are not necessarily need to worry about your existence anymore." I think it is actually something we're trying to avoid. We always want to make sure that in our team members always think like, "Okay, if this is actually a new day for you, I know what other things that you always want to keep in your mind you want to do." And also to keep that spirit is very important.
 
-(00:22:42):
+**Ray Cao** (00:22:42):
 A lot of times that I can see some of the mature company, they're not necessarily losing the edge of, I would say this competition or losing the edge of being innovative. I think it's more about some of the culture has been shifted because you have a lot of new employees that live in your culture. So not necessarily it's not going to be like the old days that the co-founder is sitting among you, but I do think this company has a very interesting behavior. I see there is I can talk to anyone at any time via our internal communication system. I can ping Shuo right now. I can ping the co-founder if I want to tomorrow.
 
-(00:23:24):
+**Ray Cao** (00:23:24):
 We always keep this kind of mentality internal is that we're still a young company, we want to grow and you can feel free to talk to anyone. We don't have a limitation for that as long as you have a good opinion, I would love to hear from you. Is that creating some of the, I would say chaotic situation? It might be, but I do think that this keeps the company very energetic. People are willing to share, people are willing to engage. That's very important.
 
-(00:23:50):
+**Ray Cao** (00:23:50):
 I want add one more thing. We just talked about, you asked me what is actually the uniqueness of TikTok versus the other company. It's very tied up to that is I have never seen a company, the engineering team and the product team and the sales team are so close. That's definitely one of aha moments I had because if you're thinking about if your engineer does not really know what the market wants and if your PM doesn't really know what is actually the client's feedback, they won't be able to get a right product in the market. They just won't be. And they won't even tell a good go-to-market story to advertisers or even to our users because they just don't know what the end users are thinking.
 
-(00:24:39):
+**Ray Cao** (00:24:39):
 So I think it's a very secret sauce for us is that our sellers and our engineering team and our product team and also data scientist team, we're all collaborating really, really closely and that's very much, I would say a such big advantage for us compared to when a company becomes too big and nobody talks to each other. So I do hope that it is the thing that we're going to continue reinforce along the years where we'll continue to grow the company.
 
 **Lenny** (00:25:09):
@@ -141,13 +139,13 @@ What does that actually look like? I imagine people hearing this are like, "Yeah
 **Ray Cao** (00:25:28):
 Yeah, I think a couple of things. Number one is a structure. Everything has to go at a structure. So we do have a meeting structure that we called it... it used to be by month and now it's actually a quarterly level. We get everybody together, engineering leader, product leader, and also not necessarily only the leader level. Some of the team members, we're joining the force together to have a big meeting. That meeting is 180 people-ish. It's crazy to have a meeting at that size, especially that there are different kind of functionality there. But one thing we keep really well is actually we are using a reading format of meeting. So it's a doc reading. We just read in comments and understanding the context again. It is the doc, bring everybody together, and then we discuss the things that we want to make a decision with or the things that we feel is a blocker or things that we need to celebrate.
 
-(00:26:24):
+**Ray Cao** (00:26:24):
 So that meeting structure keep everybody together and consensus, again, not necessarily only for the top leaders. It's normal for the engineering leader and product leader and sales leader at the company level, they talk to each other, but we made that happen for their core team members. And the very beginning of my time here, that was literally getting to the IC level. So it is pretty eye-opening for me to join that meeting first time because I was get so used to their level of different meetings at Google, but here it's like, okay, everybody read one documentation and then you just understand what are people talking about or thinking about. It is intentional. But I do think that that structure is a very big secret sauce, I would say, not necessarily we invented it, right? We also learned from the other companies. So it is actually one of the things that we actually deployed pretty well today here to keep that structure running.
 
-(00:27:22):
+**Ray Cao** (00:27:22):
 And the other thing is really feed those, I would say, first-hand market information to our PMs and RDs. That means we took them out with us. We're just inviting them together to join the force together to meet the clients and a lot of the company, if you want to meet APMs, if you want to meet the engineering leaders, it's literally once a year maybe, and also if you're investing a ton with some of the platforms. For us, I think it's always on to junior PMs, senior PMs and engineering leaders. We invited them together to these immersion trips recorded to really get face time with our clients, to really feel the heat. They are actually really facing a challenge by using our own product.
 
-(00:28:07):
+**Ray Cao** (00:28:07):
 So that kind of, I would say, the aha moment is bringing a lot of, I would say, insights to them and also get them to feel the heat of the pains the sellers may feel. So that worked really well, too. I think oftentimes it is a battle. It is not necessarily the general, you have to stay in the back, you sometimes have to go to the front, but we just make sure that the general go to the front quite often in our company to do that.
 
 **Lenny** (00:28:36):
@@ -156,7 +154,7 @@ I love that concept of having them feel the heat. An interesting trend I've noti
 **Ray Cao** (00:29:04):
 I think we have the benefits to standing on the shoulder of all the giants. So we learned definitely always there when the culture that Amazon was always championing, I think we learned from them. So this is something that we, I would say, always trying to listen and trying to learn from industry. The dark fashion is also learned from Amazon, so we kind of studied, oh, this is maybe one of the best practices we can employ here, how we deploy here. So we tried it, not even mentioned we have the OKR system, so it is actually a very good learning from our early stage from Google. So all these, I think definitely we do have some of the, I would say, benefits being the newcomer to the market and then learn a lot of the best practices coming from our industry peers and really deployed here hopefully successfully.
 
-(00:29:53):
+**Ray Cao** (00:29:53):
 And some of the things that we just tweaked. So for example our culture always day one is definitely very similar to Amazon, but the implementation of that could be different. And also the context, no control piece is, I believe other companies may have the similar idea, but for us I think we just really need to implement it in a way that's going to be fitting to us. I happened to listen to your podcast with the Airbnb co-founder the other day. He also mentioned that how he break out the IOs. I think it is very similar approach among industry right now trying to really make sure the team is able to talk to each other because I think a quote from him, "If your PM doesn't know how to sell the product they're creating, you won't be able to do your job better." So this is literally how we're thinking about it, too, in a lot of way.
 
 **Lenny** (00:30:40):
@@ -171,10 +169,10 @@ Wow, that sounds very hard and painful, but I like that metaphor. Okay, so let's
 **Ray Cao** (00:31:34):
 Our product teams are setting, I would say, very importantly is global. So we want to actually, like I said, the number one step is if we really want to do global business, we have to go global. So we set up teams really across the board in the global locations to really acquire global talent who knows the market and who knows the competition, too. So we're able to really getting the, let's say jumpstart, in the local market. So for example, we have the majority of the engineer and also PMs currently located in the west coast of North America, so Los Angeles and also San Jose. These are the key hubs we have for our tech folks and also for North America wise we do have our majority of the go-to-market leads sitting in New York to get closer with our seller and also with our clients at the same time.
 
-(00:32:27):
+**Ray Cao** (00:32:27):
 Also, it is not necessarily only for North America. Like I said, we heavily invested in Southeast Asia, so you can see that a lot of our engineering and also PM resources are deployed over there in Singapore to enable them to get closer to our clients over there as well. So really deploy your resources globally and also focusing on the key markets you want to penetrate. That's the commitment. I think we're doing pretty good in this case. And the second one is to really, again, I think the PMs and the product team of settings are oftentimes I would say because we're growing so fast, oftentimes we have to do a lot of minor team adjustment to catering for that. So it is very usual or common for teams to do a little bit of work on an annual basis or even on a two years or three year cycle. The stability is important, don't get me wrong, but I do think that as a faster growing company, we need to consistently to reiterate not only the product but also our teams.
 
-(00:33:33):
+**Ray Cao** (00:33:33):
 So how can we do reiteration on the PM side, on the go-to-market side, it is actually something that I have seen this company doing really, really well. Not necessarily we're bonding to one team structure. We're actually bonding to the market need and we're bounding to the growth we're looking for. So we're not afraid to break our seams. And actually I literally break out my team last year to make sure that my team having more go-to-market mindset to actually embedded them with seller directly. So these are the things that very, I would say conventional to a size of this company, but I do think that's necessary and also that's a good mentality for the team to really run faster with this kind of a rigid approach. So yeah, these are the two things I think very unique to us, I think could also be continuously helping us in the next phase of the growth.
 
 **Lenny** (00:34:33):
@@ -187,16 +185,16 @@ For the advertising business.
 **Ray Cao** (00:36:00):
 There are only two people and by that time the US and plus, I would say, Europe business together, we're having less than 80 people, but the business needs to grow and we need to hire really fast. The first mistake I made was... By the way, the goal is to hiring 100 people in a six month to support the go-to-market. That is the speed we're into. So that is early 2020 to middle of 2020. So within six months I need to hire, I would say, 100 people to supporting the global go-to-market structure and build everything. Then the first mistake I made just at the right point because we're trying to grow too fast and sometimes as a hiring manager I have to compromise the standard we're trying to hire. So that's the mistakes I think I made first and I think nobody should repeat that mistake is you need to always run for the quality rather than the quantity. So it's a easy mistake. You can fall into the trap because the business demands you to go faster. If you don't have the manpower, you won't be able to.
 
-(00:37:11):
+**Ray Cao** (00:37:11):
 But I would say, believe me when I say this, this is a pain, right, when you have the wrong people on the team, it's not necessarily going to make you move faster, it's going to actually slow you down. So that's one of the biggest mistake I made for my first year when I created the team and not necessarily myself only. So also the managers reporting to me, they're facing the same pressure and then it's cascading down. So it's definitely the mistakes we made at early stage.
 
-(00:37:43):
+**Ray Cao** (00:37:43):
 The second thing I can think about is really on the context, no control. It is not necessarily I'm born into, to be honest, because I was trained really like, "Hey, this is your box, finish your work here and then you're good." But the reason why I value that really the attitude more today is literally I failed at the very early stage of my time here because I was trying to creating that kind of a very black and white discipline for my team, "You can do this, you cannot do that." But technically speaking, that's literally slowing things down because a lot of times you can see that, "Hey, we're delivering our go-to-market strategy and we're good." But literally what you don't know is your goal is not to deliver the go-to-market strategy. Your goal is to land your go-to-market strategy with sales together. So if your job only is delivering, no, you're failed oftentimes because you're not really getting the market context, you're not even talking to your clients. So that was literally another mistake I think taught me how to really embrace the culture. Here is context, no control.
 
-(00:38:52):
+**Ray Cao** (00:38:52):
 And the third piece, I think, it's also a mistake, really a hard moment for me as well is, for the past couple of years now, I've been managing a such big global organization, oftentimes even not myself, my managers, they don't have time to go detail and to go talk to the clients, which is very scary because again, if you don't know, you don't hear what is happening in the market, you won't know the details in the market, you won't be able to take the right movement or take the right approach to go to market or even give the feedback to the engineering team.
 
-(00:39:32):
+**Ray Cao** (00:39:32):
 So it's very important that the leader at any level needs to be situational. You cannot always down to the wheat and you cannot really distance yourself from the reality. So you need to find the balance to really get engaged and also see yourself out there to getting, I would say, getting deeper into the problems, to identify the problems, and then you're able to perform even better. Because I don't believe one thing is you are the pure, I was the people manager. You cannot do that because when you do that, you're very, very at the very, I would say, position to really thinking about your career because you're losing your competitive edge from the other, I would say equivalent talents in the market.
 
 **Lenny** (00:40:18):
@@ -205,13 +203,13 @@ I love these stories. I love stories of things not working out, so I appreciate 
 **Ray Cao** (00:40:36):
 Yeah, I would try to really thinking about this in a different way. I can tell how people can be more successful here. So I definitely can see we're just talking about people being very curious and people are very, being nimble. They can be more successful here. At the same time, I think we have to admit one thing, join a start-up and join a rocket ship is a lifestyle. It is not necessarily a job you are working on from 9 to 5. So it is a different lifestyle and it is not built for everyone. So if you are not able to adjust your mentality towards some of the work that we are here to do and it's maybe not right fit for you. I'm not saying that that candidates is incapable. I think they could be capable in the other scenario for sure, but is the right fit? I think that is, I would say very much towards the situation or the company status in the market.
 
-(00:41:33):
+**Ray Cao** (00:41:33):
 I can see a lot of people that they left and become very successful, too. So it is not necessarily that, "Oh, we think you're not good and then you're going to be not good for every single other company." That's not the case.
 
-(00:41:46):
+**Ray Cao** (00:41:46):
 And one thing, and also this is my team culture I try to create is, I'm happy to say that when an employee reach out to me, say, "Hey Ray, I'm actually leaving the company," as long as they're telling me that they're going to a better place or a place that they can continue to grow their career, I'm happy for them because oftentimes my last question during my interview is, "What is actually your goal in the next three to five years?" And also I'd be really honest with them, say, "Hey, I don't think this is the job for you forever. Nobody going to work in this forever. If you can, great. But what is really your North Star?" I think that's the part that I would love to co-partner with you because I always believe one thing is it is not only about achieving the company goal, it's also achieving really the career goal or your employee's career goal together.
 
-(00:42:41):
+**Ray Cao** (00:42:41):
 So I want to creating that culture here as well. So yeah, I think I'm doing so far so good. Most of my team members when they actually are moving on internally or externally, I'm able to say that, "Okay, that's a good choice. If I were you, I may probably do the same thing." It is actually a very good culture, I think, I would love to champion across.
 
 **Lenny** (00:43:03):
@@ -238,7 +236,7 @@ One last question here. You do planning, you have OKRs. Just briefly, how often 
 **Ray Cao** (00:47:16):
 Yeah, we do have annual planning cycle, but I have to say that our annual planning cycle is the baseline. We often do a lot of iterations in the middle of the year and also on a quarterly basis that we're able to pivoting really nimbly to really catering to the things that we see in the market. Some of the longer term strategy won't change, just like the platform we want to always creating, inspiring and also frictionless and immersive experiences for users. This won't change, but anything into the core of how do we realizing that you're always a consistent experiment over there. I cannot speak for the user product side, but at least from advertising product side that this is always the approach we're taking. And for the go-to-market part, that's also creating a very different behavior for us because oftentimes if we have a solid and kind of a static product roadmap, you can do go-to-market relatively easy, I would say, because everything is planned. But with a environment like that that basically make the go-to-market and also the product feedback loop much more short and faster.
 
-(00:48:23):
+**Ray Cao** (00:48:23):
 So there's a lot of, I would say, pressure or actually put it nicely, there was a lot of innovative things that on the go-to-market side. Also on the sales side, the company or the teams need to actually do to make sure that we're able to catering for that. But again, this is a teamwork rather than only one side of the work. So far so good, I would say. A lot of things that we've been able to achieve within the past couple of years has been already proven that this approach has been working for us, but not necessarily they're always is perfect already, always room to improve, to make sure that we have more structural approach as well so that the market able to keep the pacing with us. We don't want to overwhelm our advertisers or our users either. So that's also the other part that we need to continue optimizing, too.
 
 **Lenny** (00:49:12):
@@ -247,13 +245,13 @@ Okay. Let's talk about a different topic which is being successful on TikTok. So
 **Ray Cao** (00:49:47):
 I think if I know that I definitely will already become a very successful creator, I have to say. Our system is very much smarter than I am. I cannot trick the system, but I have seen a couple of good cases. So number one thing is that you have to really be unfiltered. I mean, you don't really need to be perfect on this platform. I mean that's the beauty of it. You can be yourself, you can really share the things that you like. And if you're really master at one thing that you're really, really good at and you want to showcase, this is the platform for you to shine because not necessarily that we are fully saturated and also all algorithm distributing the content in a very different way. Some of the other platforms they are, I would say like a people-based or friend-based.
 
-(00:50:32):
+**Ray Cao** (00:50:32):
 I think for us it's purely based on actually you're creating something that everybody want to see. So let's see if we can distribute it more. So I think continuously to bring new content to this platform and testing and finding your own competitive edge going to be very important as a successful creator. And most of our creators have been doing that. And I can see some of our biggest TikTok stars, they're literally practicing this every single day. And I do think that creativity and that part of, I would say, getting the nuances is the key part that to be more successful on the T TikTok community.
 
-(00:51:11):
+**Ray Cao** (00:51:11):
 And the second thing is it's including also for brands as well, because I consider brands as our creator as well. They really need to embrace the culture and the community here to really listen and understand what are the user behaviors on the platform to understand what do they like to see. And also the messages or the presence could be very different from your other media channels, or as a creator, it could be very different from your other, I would say, platforms.
 
-(00:51:40):
+**Ray Cao** (00:51:40):
 So that's the other thing that it's going to be challenging because for them to shift in the mindset. But I do think that definitely was trial. Some of the, I would say, our early adopters has already been proven that when you do embrace the culture here, you're able to acquire a ton of different kind of a user or the audience to your channel and you can show a different side of yourself as well. So yeah, I've been trying to do that. I have not really finding my competitive edge I have to say, but I'll keep trying.
 
 **Lenny** (00:52:14):
@@ -262,7 +260,7 @@ Is there an example you could share of someone that has done that really well, e
 **Ray Cao** (00:52:25):
 There was one creator I remember called Sheba. She's a singer and she is able to caught my eyes because she was able to basically rap and also during some of the songs cover in a very different way because she's a minority and she was able to basically using her minority identity as actually everybody was thinking, "I'm supposed to be doing Bollywood music, but actually, you know what I'm not. I'm doing a lot of very just hip hop and also the music that people may think like I'm not good at."
 
-(00:52:59):
+**Ray Cao** (00:52:59):
 So it is pretty fun to watch that kind of a comparison or the contrast between a creator and also she's able to put a lot of original music on the platform to really inspire more people to do the same thing. There's another music, I would say TikTok creator. So he was pretty big on the other platforms, but the total approach from him is he's basically changing the lyrics, make it very relatable as a personal life. Because for example, he can totally change the lyrics from a old Backstreet Boys song or Nsync song to make it related with his daily communication with his wife. Make it really relatable and fun. So these are the things I think is very unique to us. If you are able to test and find something new like that, you're able to find a new batch of audience and even go viral on the platform.
 
 **Lenny** (00:53:49):
@@ -271,10 +269,10 @@ So then switching to the advertising network, a lot of listeners here are thinki
 **Ray Cao** (00:54:37):
 Yeah, I see a lot of really different type of advertisers already find their success on the platform. One thing that they actually can do that is really due to a couple of things that they're doing. Number one is, like I said, they're embracing this platform. They actually do a lot of things is TikTok first. I have a couple of advertisers. They have actually creating their own internal creative team just dedicated for TikTok. So they actually produce a ton of creative every single day to actually test and learn to understand the platform and understand the community they are engaging with. So I would say leaning in is the first part. It's harder, but it is not that hard. As long as you try it, you'll feel that every single day is getting easier. And also we make a lot of tools to make things easier for them as well. Like creative, we have also a lot of resources on the platform, the creative hub and also we have creative analytics to help you. So these are the things that we're able to basically help the advertiser to leaning in more.
 
-(00:55:42):
+**Ray Cao** (00:55:42):
 The other angle to leaning in more is test and learn. A lot of times that people don't know how to really run ads on this platform. Google is very much search, like search fronts. They are really leading on the intent graph. And Meta is really on the people graph they're making. I mean TikTok is the content graph. It's very different, I would say machine compared to the other two. And it requires different way to optimizing and to leveraging the tools we have. So if you're applying the same logic from Meta or Google into TikTok, not necessarily you'll be able to see a great success, I have to say.
 
-(00:56:27):
+**Ray Cao** (00:56:27):
 So you have to really get to the detail and to learn how you're operating this platform at the very beginning. Of course, like I said, we're trying to make things as simple as possible because we strongly believe that an advertiser's job is to taking care of their own business and our job is to service them. So we definitely make things a bit easier and along the way, but still it's a little bit learning for advertisers to change their mindset when they engage with us the first time. And I can see that again, for example, last Q4, I can see a lot of advertisers taking this approach to really listen to us and understanding what is our best practices. They actually see a very successful Q4 on the platform. So I do think that if you want to do more, just do more test and learn with us and to really understand the impact from TikTok.
 
 **Lenny** (00:57:17):
@@ -283,7 +281,7 @@ Just to understand this point about versus Instagram, I think a lot of people pr
 **Ray Cao** (00:57:44):
 I think the TikTok video, it's more about the backend settings, right? So how often do you actually changing creatives? I think for us it is actually pretty... you want to actually test more creatives on this platform and see which one is actually working. And then we also have really detailed guidance on how do you set up your campaign structure to make sure that you're able to be more successful on the platform. So these are, I would say, the basic hydrangeas we talked about. You can see these guidance are very different from what Meta has today or even Google has today because we're just basically different platforms. And oftentimes you can also hear that we requires a bit more real time react on the platform due to some of the trends we have seen.
 
-(00:58:30):
+**Ray Cao** (00:58:30):
 So that is the part I feel like if advertiser wants to engage more with really the sales team and they're able to provide more guidance to you and you're able to see more success there. But a lot of things will be counterintuitive I would say, because the intuitive you have learned is coming from the other platforms, but technically we're not. So a lot of things that, "Oh, this doesn't make sense to me, but why don't you try it?" And we make actually that really easy because we are sharing a lot of, I would say added credit to intensify incentivizing our advertisers to try it at the end of the day that hopefully they can see the result is proven itself.
 
 **Lenny** (00:59:11):
@@ -292,7 +290,7 @@ Got it. I think that's such an interesting point, this idea of testing more, whi
 **Ray Cao** (00:59:33):
 Yeah, I think exactly like that 100%. I think a lot of times that I think advertising, especially when digital advertising becomes a thing, so we kind of think everything can be calculated because you have the data, but the beauty of advertising is never like that. The core value advertising is to tell people don't know you exist and tell them that what you're doing for them and then creating these demand, right? Discovery is the core of advertising to me because I was never expecting my wife telling me that what she going to buy when she walk into a shopping mall, if I know that I'll stop her already. She oftentimes that get out something different. So this is not planned. I think that's literally one of the behavior I would love to emphasize more is you want to be open up your door to more consumer.
 
-(01:00:26):
+**Ray Cao** (01:00:26):
 Because we are a digital version of word-of-mouth, I always compare us to that because it is the way that how the digital era becomes more human because it is actually helping user to discover new things, just like what they used to do. There's a new place in a certain area, you just go explore. It is just like that. So I think that's the reason why I think at the very beginning, continue doing this kind of open-minded testing with us will be a very good approach to get some early learning and eventually that you can refine your approach. But at the beginning I would highly recommend that just be open up and also take some risks with us together and we're able to show you how much we can actually benefit in the business.
 
 **Lenny** (01:01:15):
@@ -337,7 +335,7 @@ Just to close the thread on this, so you're talking about one of the benefits of
 **Ray Cao** (01:02:35):
 Yeah, I think the beauty of word-of-mouth is actually that word-of-mouth leads to actions. So I think TikTok, we oftentimes people are thinking that, oh, TikTok is really good for building awareness, building upper funnel or some of the discovery funnel. But I really want to say that we want to prove, and also we already proved that from the studies we have seen from third parties that we're driving actions at the same time, and this is literally the ambition we're trying to really talk to out of the advertisers, especially on the commerce front, that shopping and TikTok shop and shop ads. It is actually the proven points that we see. And also, this is not necessarily coming off of our illusion, right, because we see there was a biggest trend on TikTok is "TikTok made me buy it." We have billion level views on that.
 
-(01:03:27):
+**Ray Cao** (01:03:27):
 It's continue growing and this literally inspire us to do this product. Like I said, one of the very important things here is we drive our product by listening to our user and see the behavior from them and we see the behavior and now we're trying to capture that and provide the best service to our user and also help advertisers to reshaping their product. So I do think that this year people will see us more as a full funnel solution platform rather than only building the brands because we want actually impacting on full funnel for our advertisers. Again, driving their business result is more important to us.
 
 **Lenny** (01:04:03):
@@ -352,10 +350,10 @@ And the idea there is just an organic account you create, let's say Lenny's Podc
 **Ray Cao** (01:05:15):
 Yeah. Just see how it feels, right? So maybe some of the videos you don't get any views and some of the videos, you get more views. At the end of the day you can test some of the advertising products, drive those awareness and see if it's actually driving impact for you. And then you have to do more maybe testing with us or AB testing or geo-splitting testing eventually, depends on how big the investment is. You can see there is actually a directional impact on your business and also we are giving you reporting and insights on how you're doing on the platform, so you can optimize in towards that.
 
-(01:05:50):
+**Ray Cao** (01:05:50):
 But obviously very important part is trying to get a feeling of the platform by creating your organic presence and then try to launch the ads account to make sure that you're able to drive more traffic to your desired destination or to a desired actions that you want user to take and continue refining that. Along the way, there are a lot of things that you're going to learn. For example, how can you leverage in automation solutions on the platform and how can leveraging some of the, I would say, creator trends you detected on the platform and also some of the tools that we're creating to help you to generating those scripts.
 
-(01:06:24):
+**Ray Cao** (01:06:24):
 So these are all the things that you can learn from the platform. In terms of time investment, I think at the beginning of the month, definitely it's going to be, I hope it'll be a little bit more intense of learning so that you're able to get a rhythm in there and along the way that as long as gets become more automated and also get more understanding towards the business, you're able to actually creating, I would say, more relevant content for the platforms by leveraging our creators or by leveraging some of your own, I would say, resources from their third party, for example. So I think, yeah, it takes a little bit a learning curve, but I do think that the result will surprise you.
 
 **Lenny** (01:07:02):

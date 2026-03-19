@@ -14,13 +14,13 @@ word_count: 8507
 **Lenny Rachitsky** (00:00:02):
 Today I am excited to bring you a very special episode, which was recorded live at Figma Config with Figma CEO and co-founder, Dylan Field, in front of a live audience at the Moscone Center in San Francisco. This is the first ever live recording of this podcast and it was so much fun. If you watch this on YouTube, you can see the epic stage that they built specifically for us to recreate my podcast studio. I could not be more thankful to the Config team for making this happen.
 
-(00:28):
+**Lenny Rachitsky** (00:00:28):
 In my conversation with Dylan, we dig into how he builds and refines his product taste and intuition, how intuition is a hypothesis generator, the future of product management. How Dylan attempts to operationalize keeping Figma simple and to continue simplifying the experience. A bunch of stories from the early days of Figma that I've never heard before. Also, he shares his favorite AI tool called websim, which is wild. And if you wait till the very end, you can see a very young child actor Dylan Field in a clip that I found online that was hilarious.
 
-(01:00):
+**Lenny Rachitsky** (00:01:00):
 If you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube. It's the best way to avoid missing future episodes and it helps the podcast tremendously. With that, I bring you Dylan Field.
 
-(01:12):
+**Lenny Rachitsky** (00:01:12):
 Dylan, thank you so much for joining me and welcome to the podcast.
 
 **Dylan Field** (00:01:16):
@@ -56,19 +56,19 @@ Any surprises from the past couple of days? Anything that's like, "Oh wow, that 
 **Dylan Field** (00:02:44):
 Demo, definitely things I would've improved. But also Emil and Mihika were phenomenal, and it was just so awesome to see them do their demos and present materials. I was just really pleased with the conversation, I think, that's getting started at Config around AI. I was looking online on social media and I think people are already zeroing in the right conversation, which is, okay, in a world of more software being created by AI, what does that mean and the impact on craft and the impact on quality and the need to have more unique design and how design is a differentiator.
 
-(03:37):
+**Dylan Field** (00:03:37):
 And I think some people are saying, "I agree with that." Some people are saying, "That I disagree with that", and that's exactly the bounds of what the conversation I imagined would emerge from yesterday. It was funny, the make design feature, I think that I said on the keynote, I was like, "This is going to give you the most obvious thing in the most obvious form possible." And then people online are like, "It's just going to give you some obvious thing." I agree.
 
 **Lenny Rachitsky** (00:04:10):
 This episode is brought to you by WorkOS. If you're building a SaaS app, at some point your customers will start asking for enterprise features like SAML authentication and skim provisioning. That's where WorkOS comes in, making it fast and painless to add enterprise features to your app. Their APIs are easy to understand so that you can ship quickly and get back to building other features. Today, hundreds of companies are already powered by WorkOS, including ones you probably know like Versal, Webflow and Loom. WorkOS also recently acquired Warrant, the fine-grained authorization service. Warrant's product is based on a groundbreaking authorization system called Zanzibar, which was originally designed for Google to power Google Docs and YouTube. This enables fast authorization checks at enormous scale while maintaining a flexible model that can be adapted to even the most complex use cases. If you're currently looking to build role-based access control or other enterprise features like single sign-on, skim or user management, you should consider WorkOS. It's a drop-in replacement for Auth0 and supports up to one million monthly active users for free. Check it out at workos.com to learn more. That's workos.com.
 
-(05:28):
+**Lenny Rachitsky** (00:05:28):
 This episode is brought to you by Anvil. Their Document SDK helps product teams build and launch software for documents fast. Companies like Carta and Vouch Insurance use Anvil to accelerate the development of their document workflows. Getting to market fast is a top priority for product teams and the last thing that you or your developers want is to build document workflows from scratch. It's time-consuming, expensive and distracts from core work. You could stitch together multiple tools and manage those integrations or you can use an all-in-one Document SDK.
 
-(06:03):
+**Lenny Rachitsky** (00:06:03):
 Most product managers will tell you paperwork sucks. Anvil's Document SDK helps teams get to market fast, incorporate your brand style and give you back time to focus on your company's core differentiated features. For your users, paperwork often starts with an AI powered Webform styled and embedded in your application. From there, you can route data to your backend systems and to the correct fields in your PDFs via API. Complete the process with a white labeled e-signature. The best part about Anvil is the level of customization their SDK provides. Non-technical folks love Anvil's Drag and Drop builder and developers love their flexible APIs and easy to understand documentation. Build documents software fast with Anvil. That's useanvil.com/lenny to learn more or start a free trial. That's use-A-N-V-I-L.com/lenny.
 
-(06:58):
+**Lenny Rachitsky** (00:06:58):
 Let's keep talking about design. You once said that the definition of design is art applied to problem solving. Can you just add a bit more to that? What do you mean by that? Because that's an amazing line.
 
 **Dylan Field** (00:07:09):
@@ -185,7 +185,7 @@ Is there something you've changed your mind about, building on that, either base
 **Dylan Field** (00:13:09):
 For when we started out Flides. I have not. It's Figma Slides. Well, it's not recent, but one good example of me changing my mind is that you all have Pages in Figma, you're welcome. But I think I have deep skepticism of Pages still. I'm not sure they're... If you could freeze time and I could just go in with my team, work on Figma for a very long time, I'm not sure we'd come to the same implementation of Pages that we are at today. I just don't think it's the most elegant solution in the context of the entire system of product design that you could create. The world told me and our team that that did not matter and they needed Pages. And don't worry, we're not shipping Pages. But I am still very skeptical of them and I think that in general, probably my team would tell you that I don't always change my mind, but I also build trust with people in deep ways.
 
-(14:22):
+**Dylan Field** (00:14:22):
 And I think across our organization, if things are not going to be fatal, then if I hear from someone, "Hey, I really think we should do X", then I'll say, "Okay, just go with it. And here's my feedback, here's what I'm skeptical of, let's see what happens." And then sometimes they come back to me and they're like, "See I was right." But usually they're pretty polite about it.
 
 **Lenny Rachitsky** (00:14:49):
@@ -212,13 +212,13 @@ We're still here. We're still here. I want to get your take on product managemen
 **Dylan Field** (00:17:00):
 It was really funny last year after that interview, so Yuhki, our chief product officer, had invited me to a dinner for our PM team. And it took a while to get out of Config at the end of the day, and I eventually made the dinner but I was 40 minutes late. And I walk in and Mihika who was on stage yesterday, presenting Figma Slides, Flides, she was standing up and doing a mock Brian Chesky impersonation. And she's standing up in front of the entire product team and she goes, "And then Brian Chesky's like, 'There don't need to be any PMs.' And Dylan's like... Ooh." And I'm like, "Hi, Mihika." And I'd never seen her so red. And then I gave a quick, "Hey PM team, I believe in you. Thank you for your hard work."
 
-(18:08):
+**Dylan Field** (00:18:08):
 Seriously, I think that if you zoom out, it's always tricky whenever you're asked to formally define, what is the separation between a product manager, a designer, and an engineer? It's always hard to actually create those clear lines. And I think in many organizations they're blurry. But at the end of the day, a PM and designer, they need to have some technical expertise or at least understand how some systems work to probably create the best things they can possibly make. A designer, engineer, they should probably have some sense of the business objectives. They should have some sense of what users want. An engineer and a product manager, they should have taste and craft and some sense of the option space, and some desire to care about the visual implementation.
 
-(19:08):
+**Dylan Field** (00:19:08):
 And I think you can include research in there too, if you want to make it four legs of the stool rather than the trio. And you can talk about all three probably should have exposure to users and be talking in dialogue with users. So I think that if you think about that group holistically, each is important. If you think about a team, there's all these qualities that you have to have to make a great product. And that said, I think for product managers and the product function... I think sometimes when you see people that fall down in that function is because they treat it too much like process. Which is very important too, don't me wrong. Good process can help support good outcomes. But I think that you can't lose sight of the problems that you're solving. You have to go talk to users and you have to actually have a strategy. And if you're really good, you should have a point of view. And some point of views are going to lead to good outcomes and some point of views aren't. And there's some tense sense of taste.
 
-(20:16):
+**Dylan Field** (00:20:16):
 And you also have to bring everyone together and make sure that they get to the objective, that it's celebrated, and that at the end of the project or when you complete a milestone, everyone's stoked. Otherwise, it's not going to be a team that gels, you're not going to get to the next outcome. Even if you get to an outcome and it's a milestone, but if everyone's unhappy, you failed. And so somehow good product people are able to do all this and they're able to create great frameworks that bring everyone along with them. And so everyone's able to have a shared head space around what it is they're trying to get to.
 
 **Lenny Rachitsky** (00:20:54):
@@ -239,13 +239,13 @@ So along these lines, something I've heard you're really big on is simplificatio
 **Dylan Field** (00:22:41):
 Oh, gosh. Well, I think probably anyone here who's worked on product knows how hard it is. I think the more that you add, the harder it is to create something that's coherent. One essay that Evan, my co-founder, introduced me to early on in famous history, I think from Stevie's [inaudible 00:23:06] grants or something like that, contains the term irreducible complexity. And it's basically this idea that one plus one does not equal three, it sometimes equals one and a half. And the more that you add and the more that you continue to put in something, the more complex it gets and the worse it gets. And I think this is definitely true for tools.
 
-(23:28):
+**Dylan Field** (00:23:28):
 So in the context of Figma, we can make it more powerful, but to do that in a way that's not making it more complex at the same time is extremely hard. And we have to always be paying attention to how complex or how simple things are because if we don't, it just becomes a monstrosity really fast. And there's parts of our product that, I don't want to dive into that part of the conversation, the self-critique, but definitely as I'm in conversation with a bunch of our product leaders at Figma, there's parts where it's like, "Okay, this thing is too complex as a system and we made all the right local decisions and yet together they're too complex and they're not working anymore. And let's go revisit the system now."
 
 **Lenny Rachitsky** (00:24:14):
 This episode is brought to you by UserTesting. Transform how you build products and experiences with UserTesting. Get fast feedback throughout the development process so that you can build the right thing the first time. Make better decisions that lead to better business outcomes. Companies are being asked to do more with less. They need to move quickly to build experiences that meet changing customer expectations and do so faster than ever, all while minimizing risk and costly rework. With UserTesting, you have a trusted partner in experience research. They empower user research product and design teams to make higher confidence decisions with human insights. Learn more today at usertesting.com/lenny.
 
-(24:59):
+**Lenny Rachitsky** (00:24:59):
 I know you just redesigned Figma. I imagine part of that came from things are just getting too complicated, not as simple as we want. Is there anything that's been bugging you in the old Figma but like, "Oh, this is way too complicated, I really want to simplify this thing"?
 
 **Dylan Field** (00:25:09):
@@ -287,7 +287,7 @@ You already said that you wish you shipped earlier. Is there any advice there fo
 **Dylan Field** (00:27:49):
 Get it out as fast as you possibly can. Everything they tell you about making sure that you get a product out really quickly is totally true. The faster you get it out, the more feedback you get. That is a positive thing. And now I index on that when we try to build. And FigJam's a great example of that, we shipped it incredibly fast and it helped us get to market and get feedback faster. Figma Slides, great example of that too. Dev Mode, for what it's worth, it took us longer. We just had to keep iterating and building it and building it again. Certain directions we tried didn't work out and we really had to get to a place where we were able to really believe that we were adding value and really understood the developer's user, and it just didn't happen for a long time. So it's interesting because I think people look at Dev Mode and sometimes they go, "Oh, this is quite simple", to the point about simplicity.
 
-(28:53):
+**Dylan Field** (00:28:53):
 Figma, is this simpler than FigJam? And the reality was it took at least three times as long.
 
 **Lenny Rachitsky** (00:29:04):
@@ -302,7 +302,7 @@ That's the question I have, is there's also a lot of talk of just the bar has ri
 **Dylan Field** (00:29:32):
 Well, another thing that Evan taught me was that for a new launch, you got quality, features, deadline, choose two. And I think that the beautiful thing about software is you can keep iterating on it. So it's not like a physical product where you have to always have quality in there, otherwise it's never going to have quality. You can ship it with features and deadline and then improve it iteratively over time. I'm not saying you should always do that. Sometimes you need to at least have a minimum bar of quality for the things you have and you're going to ship less features maybe.
 
-(30:04):
+**Dylan Field** (00:30:04):
 So you choose quality and deadline and sometimes you say, "Actually here's the minimum feature set and we're going to have this quality bar and you're willing to push it out." But I think you have to know when you're introducing a new thing, what it's going to take and then to make that minimally awesome product. But also I think that when you're iteratively improving it, you shouldn't just be focused on the features, you have to focus on the quality too.
 
 **Lenny Rachitsky** (00:30:33):
@@ -311,13 +311,12 @@ I like this term you use, 'minimally awesome product'. Love it. So the way you g
 **Dylan Field** (00:31:01):
 You can't do this anymore, first of all, because the Twitter API doesn't exist anymore. Rest in peace, Twitter API. But look, I was an intern at LinkedIn and when I was there I saw some really cool work people had done with Gephi, which was a network visualization tool. And based on that I thought it'd be interesting to try to, like you said, look at who the design network was, who the central nodes were, which you can just run [inaudible 00:31:31] on and see. And you could do that for other communities too, which I have done in the past just because I'm curious about social network dynamics and social network analysis.
 
-(31:42):
+**Dylan Field** (00:31:42):
 And you could just do those things back in 2012, 2013 when Figma started. So I constructed this list of, "Here are the most central designers in the graph", but also then I looked at their work. And the ones that I was really inspired by as a total fanboy, and someone who wanted to learn as much as I could about design, was inspired by these folks, the ones I was inspired by I reached out to and said, "Hey, can I buy you a coffee?" And most of them are really kind. The design community is amazing. And they said yes and then from there was able to learn from them, show them Figma, get their feedback. And I think it started honestly more as me fanboy and me getting feedback.
 
-(32:29):
 One example is Tim Van Damme. I saw him on Dribble. Max [inaudible 00:32:35], I'm like, "Oh, my God, this guy is just genius. These icons are incredible." I think the first time I met Tim was at Dropbox and think I had this total fanboy moment. I'm like, "I've been tracing your icons." He's like, "Hi."
 
-(32:54):
+**Dylan Field** (00:32:54):
 And I had been working on vector networks with a team, and my test cases were a lot of his icons. Because they were just beautiful and I liked looking at them and studying them. And to now have Tim on the team and have him doing the icons for UI 3 is such an honor, and privileged to work with someone of that craft. So reaching out to your hero sometimes works.
 
 **Lenny Rachitsky** (00:33:24):
@@ -338,7 +337,7 @@ That's what I heard.
 **Dylan Field** (00:34:56):
 ... we were halfway home and somehow I saw... I'm sure I was not looking at my email while driving, definitely is not something anyone here should do. But somehow found out that they had an issue and we turned the car around. Shishir is amazing by the way, and has been a mentor for a long time to me and many people on our team. And he, I think, at the time did not know he was the first customer.
 
-(35:27):
+**Dylan Field** (00:35:27):
 And later on he came over to Figma's office and I introduced him without really thinking about that. And I was like, "This is Shishir, he's team was really the first user of Figma as a team." And he goes, "Wait a second, I am?"
 
 **Lenny Rachitsky** (00:35:48):
@@ -359,7 +358,7 @@ Maybe explain what websim is for folks.
 **Dylan Field** (00:36:41):
 Websim is a hallucinated internet basically. If you go to websim.ai, you can use different models like Claude or GPT-4o, and you can do that either through their defaults or you can use open router to get a bigger context window. And the more that you use it, the more you construct this context window of this almost universe that you're building up in websim. And as you do it, it's almost like you're world building. And I just have gone deep and geeked out on this when I've had time, and they've evolved the platform a lot.
 
-(37:21):
+**Dylan Field** (00:37:21):
 So we were back there and they were showing me some new functionality that's really cool too. But I think it's so interesting to see it as this almost lean forward entertainment tool using the internet.
 
 **Lenny Rachitsky** (00:37:36):
@@ -398,7 +397,7 @@ It's awesome. So I think they're going to get a lot of traffic right now.
 **Dylan Field** (00:38:32):
 One time someone posted in our random channel on Slack, they said, "I had a dream last night." It's always a good start for the random channel. "I had a dream last night that I was working on FigJam, but it wasn't FigJam, it was Frog Jam.
 
-(38:52):
+**Dylan Field** (00:38:52):
 And websim was like figma.com/frogjam and it came up with a whole marketing website complete with toad puns for Frog Jam. The sticky notes were lily pads and you were supposed to... It had this whole metaphor of hopping from lily pad to lily pad to generate new ideas.
 
 **Lenny Rachitsky** (00:39:17):
@@ -407,7 +406,7 @@ This is genius. Interestingly, before Figma, your only other job was an intern a
 **Dylan Field** (00:39:51):
 I think all the above. And also just having a mindset of, you have to constantly adapt and grow and change and adapt. But I would say that mentors can come from anywhere. It can come from the community, all of you. Mentorship can come from the people you hire. It can come from folks that you actively seek out as investors or explicit mentorship and mentors. It can come from people that call themselves coaches. And what's interesting too is it can come from people you mentor as well. There have been plenty of people where they ask me a question at some point and I give them an answer and they think it's insightful for whatever reason. And then years later where we're talking again and I ask them a question and they're like, "Well, years ago you told me..." And they repeat back what I told them like, "That's a really good point."
 
-(40:45):
+**Dylan Field** (00:40:45):
 Or they've grown and they've changed and they've learned and they tell me something completely different. They give me a new framework. And so I think that when you're... A lot of times when I talk with new founders, they teach me things that are totally things that I've just never thought about. Or interns at Figma have been mentors to me, in many ways. So you really have to have a ready mindset and just always be ready to absorb new information, I think.
 
 **Lenny Rachitsky** (00:41:09):
@@ -500,5 +499,5 @@ One comment before we end. That commercial made that company go bankrupt. Thank 
 **Lenny Rachitsky** (00:47:40):
 Good luck. Thanks Dylan. Bye everyone.
 
-(47:44):
+**Lenny Rachitsky** (00:47:44):
 Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.

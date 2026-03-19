@@ -17,7 +17,6 @@ When people say, "I want someone that's strategic," what they're really saying i
 **Lenny Rachitsky** (00:00:40):
 Today my guest is Anneka Gupta. Anneka is Chief Product Officer at Rubrik, a lecturer on product management at Stanford University's Graduate School of Business and on the board of Tinuiti. Previously, she was President, GM, and head of product at LiveRamp, where she spent 11 years and joined as one of their earliest employees. A bunch of former guests recommended Anneka Come on this podcast and you'll soon see why.
 
-(00:01:03):
 **Anneka Gupta** (00:01:51):
 Thanks for having me.
 
@@ -27,7 +26,7 @@ So, I want to start with a question that I've started to ask guests that come on
 **Anneka Gupta** (00:02:18):
 So it's funny, before we kicked this off, you talked about the post-it that you have on your computer that says have fun. My one mindset that I really have leaned into after someone actually gave me advice on this is to figure out how to have fun in my job, even in the most difficult of times. The reason why I say that is because when you're hit with really hard times, it's easy to operate from a mindset of scarcity and to look at everything as an unachievable hurdle to overcome. And when I was able to switch my mindset and say, "Well, I'm actually going to figure out a way to have fun with this," it actually changed my entire for how to deal with super difficult situations.
 
-(00:03:03):
+**Anneka Gupta** (00:03:03):
 This advice specifically came up to me when I had a scenario where I had to essentially change out all of my direct reports in very short order, and I figured that out. It was a super daunting situation. I didn't know how I was going to manage and at first I felt so scared by what was ahead of me and how much change I was going to have to go through in a very short period of time. But when I got this advice, I started to try to reframe my thinking and it actually really made it so that I was able to get through that hard time and opened my mind up to so many more opportunities. So, now I try to embody that in every situation that I come across where I'm faced with something super, super challenging.
 
 **Lenny Rachitsky** (00:03:45):
@@ -42,7 +41,6 @@ Got it. So part of it is just like, "How do I add a little humor?" Part of it is
 **Anneka Gupta** (00:05:28):
 Yeah, definitely I think that helps. Reflecting on this too, I feel like a lot of it comes down to the amount of emotional and mental energy I can bring to solving a problem. And there's always so much going on in life, like personal life as well as professional life, trying to figure out how can I architect my day and time to maximize my energy and be able to bring my full self to work and to these difficult so that I can have that mindset to look at things more broadly versus operating from a place of scarcity. That may come down to simple things like making sure that I have lunch. Sometimes when things get so busy you're like, "Oh, I'm just going to grab a protein bar and I'm going to skip lunch." But I found that that really decreases my energy.
 
-(00:06:15):
 Or, trying to do things that are really difficult late in the day. Five to 6:00 PM is my worst time of day and I know that about myself, so I'm not going to schedule in my most difficult meeting or writing up a strategy deck or something for that period of time because I know that that's not going to be my best and it's actually going to make it more difficult for me to get the work done. Being able to manage my energy levels and figuring out how to schedule my time for my energy has really allowed me also to figure out how to have that abundant mindset in all situations.
 
 **Lenny Rachitsky** (00:06:50):
@@ -55,13 +53,13 @@ Okay, so I'm going to ask two questions around this. One is from the perspective
 **Anneka Gupta** (00:10:30):
 So, I think when a founder's in founder mode and if they're doing it well, what they're doing is really deeply understanding the business and then figuring out when to use their power as a founder to either tweak things and send something in a slightly different direction or fundamentally innovate and completely change directions or completely innovate in a totally new area. Now I think the way to use that effectively as a head of product is to recognize that they have that power to figure out how to use that power to get the things done that you know are best for the company. So, I always think about I have all the people around me. Whether they're people on my team, my peers, or my CEO, these are different resources I have to go get a initiative done or get work done in the company.
 
-(00:11:23):
+**Anneka Gupta** (00:11:23):
 And as having a founder that can effectively operate in founder mode means that I can go and have a conversation with the CEO and say, "Hey, look, we have this huge opportunity and these are the things that aren't working, and I need your help to help figure out how we can move the needle more substantially in the direction that we need to go." And so activating that founder, that CEO to really be able to push the initiative that I think is best by making them an ally in doing so. I think one aspect. The second aspect is, which often happens, it's very difficult for many people and I've had this happen to me many times, is when a founder is like, "Well, I have this idea," and then you may or may not agree that that's the best direction to go in and how do you navigate that kind of situation?
 
-(00:12:10):
+**Anneka Gupta** (00:12:10):
 So, one is actually taking a step back and objectively saying, "Well, why are they pushing this?" Maybe it's the wrong mechanism to go actually get done a strategy that's quite important for the company. So having a really deep understanding about why are they asking this, what are they ultimately trying to get at and what is the objective that they're trying to get at and is this the right way to get at it? If the answer is no to that, then you can go have a conversation. If you know what the objective is, you can go have a conversation with that founder and say, "Hey, look, I know this is what you're trying to do, but maybe instead of looking at option A here of how we go about tackling this, we should have explored these three other options instead." And that can help you and help navigate that conversation.
 
-(00:12:53):
+**Anneka Gupta** (00:12:53):
 Now sometimes it's difficult to even get to that kind of understanding of the objective because someone might be just super set in their ways of, "Hey, I really want to go after this opportunity. It's my pet project." Then you have to decide as a head of product, do I really want to fight this or do I just give in on this, let it go? And also make sure that we get the stuff done that's most important to the company. You have to make that judgment call as a head of product and decide what is really going to make or break the company. What's the hill that I'm going to die on and is this something that I can shift or is this something that is not worth shifting? Of course it comes down to the personality. I've been very fortunate that I've actually had very few of those situations where the founder has been like, "Hey, I really want to go in this direction and I haven't agreed, at least with what we're trying to go after, regardless of the mechanism behind it."
 
 **Lenny Rachitsky** (00:13:47):
@@ -70,13 +68,13 @@ I really love the point you made, especially about how the founder could be this
 **Anneka Gupta** (00:14:32):
 Yeah, I think it's often easy as a leader to say, "I'm not going to roll up my sleeves and get into the details of the business or ask a lot of detailed questions about the business because you want to empower people and make them successful." What I've found is that understanding the details of the business and asking questions and understanding to the utmost extent you can, what's working, what's not, what are the financial goals of the business? Are we on track to get there? How are we making decisions? Getting into that level of depth is super important, and then you can decide as a leader, what do you want to do with that information? So there's a lot of information that I collect about what's happening in the organization, the decisions that we're making that I don't do anything with at a point in time.
 
-(00:15:20):
+**Anneka Gupta** (00:15:20):
 That's my choice to make, but I want the information because in understanding the depth and what is happening, I can decide where I actually think I need to go in deep and make either very significant course correction or a small course correction. Then the way that I think about how do I bring my team along for that so they don't feel like I'm coming in and stomping all over the work that they're doing or trying to re-adjudicate a decision, one, is how do I get in there early?
 
-(00:15:51):
+**Anneka Gupta** (00:15:51):
 One of the tactics I use is I ask people to present their strategies for things that I think we may need to do a course correction on, and I have them come in and then I ask them questions and then I make suggestion. And I'm able to do that in a forum where it doesn't feel like I'm coming in and rewriting the entire strategy, but I'm giving them there an opportunity to present their best thinking and then trying to figure out how do I take that and make that better and make them feel like I'm making it better versus stomping all over and dismissing the work that they've done.
 
-(00:16:23):
+**Anneka Gupta** (00:16:23):
 I pick a strategic set of areas. So I think about what is most important for the business? What's going to kill the business if we don't get right and what are the biggest opportunities for the business that we need to go after regardless of how difficult it is for us to actually execute on that? By doing that, then at least I have clarity in my mind and I can provide clarity to the team about what is most important and rally the troops around making that stuff happen if that is what is essentially right. And I'll have all the context because I've asked all the questions of why this is right for the business, why is this going to help us with increased margins or get better growth or get into a new persona if that's what we're trying to do as an overall organization.
 
 **Lenny Rachitsky** (00:17:04):
@@ -85,7 +83,7 @@ So in that example, and I love this tactic, you have your team come in, you ask 
 **Anneka Gupta** (00:17:24):
 Yeah, it's ask questions, but you can't always lead someone somewhere with asking questions. It's also sharing a hypothesis. So I might have a particular hypothesis about the business where I might see something like, "Well, I was talking to security leaders in our customer advisory board recently and I heard this piece of feedback and this is what it made me think about our strategy, what do you think about that?" And then let them say like, "Okay, yeah, actually I see this or maybe I have some follow up questions."
 
-(00:17:54):
+**Anneka Gupta** (00:17:54):
 It actually opens a whole discussion where I'm still able to provide my perspective and point of view but not completely shut down the discussion. Because what I always worry about is a leader is I'm going to come in and say something, and because I'm one of the more senior people in the room, no one is going to say if they have a concern. And the reality is I'm not always right far from it, but I want to be able to seed an assumption and then have a discussion based on that and then figure out what the right outcome is about what we should do next based on that discussion.
 
 **Lenny Rachitsky** (00:18:27):
@@ -94,7 +92,7 @@ Speaking of strategy, you shared with me that at one point in your career you go
 **Anneka Gupta** (00:18:57):
 I got this feedback once in a performance review and then I actually got it as well a few years ago when I was interviewing for head of product roles and I thought I had made a lot of progress on it, but when I reflected back, I think it actually all came back to the same themes. Which was I think when people say "I want someone that's strategic," what they're really saying is "I want someone that can come up with and articulate a compelling and simple why behind the decisions and the direction of the company and product." So that's number one. The second piece is, "I want someone that's going to champion and be a change agent to do things that may be hard but actually best for the long-term interest of the product or company, even though those things are not going to be easy to execute on."
 
-(00:19:45):
+**Anneka Gupta** (00:19:45):
 And I think if you have one without the other, ultimately people are not going to see you as strategic. If you're really good at articulating the why, but you're only bringing small ideas to the table, then that's not strategic. If you're championing big ideas but you can't articulate the why behind them in a compelling and simple way, then you're not going to be seen as strategic either. So, that's the formula that I've come up with. This is what it means. And so I focused a lot on how do I make sure I do both of these things? How do I champion a few things that a really big ideas that are going to help change the direction of the company, and then how do I articulate that in a simple and compelling why?
 
 **Lenny Rachitsky** (00:20:26):
@@ -103,10 +101,10 @@ That's such a cool simple way of thinking about this. Is there an example from y
 **Anneka Gupta** (00:20:35):
 I can take some recent examples. We've been doing a lot of strategic planning for where do we want to be as a company over the next three years, and Rubrik operates in the cybersecurity space. It's a very fast moving landscape. There's a lot of places that we could go as a business, and one of the ways that I've exhibited this, and this is what I recommend to other people too, is sometimes it's really hard to come up with the compelling and simple why behind something and sometimes it's also really hard to come up with a really big idea out of thin air. So these things can be very challenging. The first step that I found as very useful, and I use this tactic every single day in meetings, is just summarization. So, bringing people together, lots of different voices into a room and hearing what they have to say and at various times in the conversation summarizing what people are saying and summarizing what that means in terms of the direction that we could go in.
 
-(00:21:34):
+**Anneka Gupta** (00:21:34):
 And then that's a checkpoint of saying, "Okay, this is how I've synthesized what is happening. Is this correct or do we actually need to do another turn because we don't all agree with where we're landing here?" That summarization, even though I may not be adding a new idea into that, I found people actually view that as strategy. They view the effective summarization as strategy. So I think that's one element. Then what I've also found is that when I summarize what other people are saying and especially multiple different stakeholders, then I can think about offline and not in the context of right in the meeting, sometimes in the meeting too I guess, is how do I make this idea one click better? It's not about how do you do something radically, radically different, but taking ideas and then making it slightly better, slightly better.
 
-(00:22:25):
+**Anneka Gupta** (00:22:25):
 When you think about that, especially from an outside-in perspective of what are the customer problems we're trying to solve and how are we going to take this to market, and don't worry about how difficult the technical implementation is going to be, then you start to get to these big ideas that can really be the change agent ideas. So, I've started doing this more and more and I think especially in the past three to six months, and I'm seeing a material difference in terms of the number of big ideas that we're going and pursuing overall as a company and also the quality of the strategic thinking that I can bring to the table, and it's been really exciting and rewarding.
 
 **Lenny Rachitsky** (00:23:02):
@@ -127,7 +125,7 @@ If someone wants to work on this skill of summarizing as kind of a tactic, can y
 **Anneka Gupta** (00:25:10):
 Yeah. So, often if there's a lot of discussion going on, sometimes it can be a little hard to insert yourself. I still may insert myself and say, "Hey, let me pause here for a second and try to capture what has been said." This is what I've heard. I've heard that our customers are having these kinds of challenges. We feel like this is the way that we want to solve these challenges. We have a right to win in this way and therefore we're going to take this action.
 
-(00:25:36):
+**Anneka Gupta** (00:25:36):
 Is everyone in agreement with that or is there some dissent about whether that's an accurate portrayal of where we've landed with this conversation? That's the way I'll frame it up and again, ending it on a question so that you're not coming in and just being like, "Hey, this is where we're at." But then inviting people to discuss and say "Yes," or "No, I agree with 90% of that or 10% off." And that helps move the conversation forward because sometimes you'll get stuck in these circular discussions that aren't moving forward and you need to figure out a way to move it forward.
 
 **Lenny Rachitsky** (00:26:11):
@@ -166,7 +164,7 @@ Awesome. Okay. I want to talk about decision-making. You have a really interesti
 **Anneka Gupta** (00:28:07):
 Yeah, so I was at my previous company for 11 years, so I kind of ended up becoming the historian. And when I joined Rubrik about three years ago, I came into an organization that had a lot of history that I just didn't know about. So one of the things that I decided to do when I joined the company was to really understand what happened in the past. What were the products that we launched that weren't successful? Why weren't they successful? What was the perspective on the history of how we've decided to develop the things that we did and why? What was the perception of different people in the organization? I tried to construct this past knowledge of what had happened and what were the decisions that were made and why were those decisions made, whether they were good or bad it didn't matter, so that I could better understand how to make decisions going forward and to learn from the mistakes that I didn't personally live through.
 
-(00:29:07):
+**Anneka Gupta** (00:29:07):
 I think that's the part that's really important about being a historian. You can always be a historian. It doesn't have to be just when you join a company, but even today I'll hear about projects from many years ago that people will bring up and I'll be like, "Tell me about this project. What happened with it? How did we decide to do this?" And just really learn and be curious about it because that gives me more context into, well, what is it that we did poorly and how can we do that better? And also, what is the baggage that people have around trying to do something similar again? Because people always come with their baggage of, oh, this hasn't worked before, so why is it going to work now? And as a product leader, you're obviously putting in place a lot of thoughts and ideas around this is what I want to go achieve and these are the initiatives. And some people are going to come and say, "Well, we've tried that before." Especially you've been at an organization that's been around for a while.
 
 **Lenny Rachitsky** (00:29:56):
@@ -175,7 +173,7 @@ I've been that guy. We've done this so many times. It didn't work. Why are we th
 **Anneka Gupta** (00:30:42):
 Very easy to get into analysis paralysis before making a decision and say, "Well, if I just had this one more data point, if I just knew this, then I could make a decision." But the reality is that you were always operating off of imprecise information as a product leader. What I've found is that once you commit to a decision, you actually learn more post committing to that decision about what's going to work and not going to work, and you move out of the hypothetical. And as long as your decision is like 70% right, you can iterate on that 20, 30% in either direction, but if you don't commit, then you don't actually get any new information that is high fidelity and high quality. So, I'm a big believer in making decisions...
 
-(00:31:28):
+**Anneka Gupta** (00:31:28):
 I know you've had a few guests talk about speed is super important in organizations. Well, I think making decisions quickly and then being able to iterate on them is a form of that. Just make a decision. Don't make it uninformed, but have a strong hypothesis and then just keep testing whether that hypothesis is accurate or not and you'll shift here and there. You might build something that you have to throw away 20% of the work on, but that's okay. It's better than making no decision at all because you won't get any new information if you don't make any decision at all.
 
 **Lenny Rachitsky** (00:31:56):
@@ -184,7 +182,7 @@ As a PM that might be listening to this, feeling like, "Okay, yeah, that sounds 
 **Anneka Gupta** (00:32:19):
 I think part of it comes down to making sure there's a strong hypothesis that everyone understands when you're making the decision. Or it might not just be one hypothesis, it might be a series of hypotheses and assumptions that we're making that are informing the decision. So it might be a hypothesis that this segment of customers is going to be willing to pay for this product because it's solving an urgent and important enough need for them that they're going to go do it and this is the evidence we have to find it, but this is also the stuff we don't know.
 
-(00:32:52):
+**Anneka Gupta** (00:32:52):
 Then along the way, we learn whether that hypothesis is true or not. And so at the end of the day, if something didn't work out, we can go back to the original hypothesis and say, "Well, this is what we learned in this process that our hypothesis was actually not true, and we learned all of this after the fact." I think the way to make a culture of risk taking and people willing to make these bets and go out on a limb is to reward the learning versus the outcome. That's what I try to focus on is if we're constantly learning, it is okay if we make bad decisions, but we learn from them and we get better for next time. Even in making this bad decision, we learn something about our customers or our business that we otherwise wouldn't have learned that we can use in another context.
 
 **Lenny Rachitsky** (00:33:40):
@@ -193,14 +191,14 @@ First of all, I love that this comes back to your strategic lesson of just if yo
 **Anneka Gupta** (00:34:26):
 Yeah, I mean, I think there's a lot because anytime you're shipping products, there's so many different things that could go right and wrong. There's a situation where we created a really amazing high value product and we decided not to monetize it, and then we realized after the fact, "Wait, we should have monetized it. So, we're trying to figure out how to package some new capabilities to monetize this thing that we know has a lot of value without taking away what we've already given to existing customers." So that was something we learned along the way that we originally didn't think, oh, we should monetize this, but then we realized that there's actually an avenue to do that after the fact. There's been other things where we've developed a set of capabilities thinking that it will solve for this new persona's problems, but then we misunderstood how easy it was going to be to go sell to that new persona within our own organization. I've made that mistake many times actually.
 
-(00:35:26):
+**Anneka Gupta** (00:35:26):
 And so now I think now what I've taken from that is really know how you're going to sell something and who's going to do the selling before you actually go build out the product. Because if you don't have that right focus, you may build out the best product and yet it's going to get zero adoption because no one in your organization is ready to sell it. So there's tons of stuff like that where it's like been okay, yeah, we've learned something from this, and it's not all throwaway, it just means that we've got to do something differently for this product and we need to do something differently for our organization going forward.
 
 **Lenny Rachitsky** (00:36:01):
 **Anneka Gupta** (00:38:06):
 I try to embody the mindset of feeling like and believing that I can work with anyone. I think what I do when I hit a difficult personality and difficult personalities come in all shapes and sizes and forms is I really try to understand what drives that person. What is it that they really care about? Hopefully they care about something deeply about the company and making the company successful. Sometimes they care about their own personal career, how they're showing up, what people view of them. That's fine. I just need to understand what it is that they really care about, and then if I need something from them, what is it that I can do to motivate them to find what I need from them important? And trying to make that match of they have this desire kind of like building a product, they have this desire and how am I going to get them to care about the thing that I want to care about?
 
-(00:39:08):
+**Anneka Gupta** (00:39:08):
 The other thing I do is instead of feeling like anger or frustration with the person and instead trying to shift that to a mindset of feeling gratitude and a positive emotion about them is I look at them and I ask myself what can I learn? Maybe I don't want to adopt their personality or operate the way that they are operating, but everyone has something that they can teach you, whether it's their communication style or the way they're able to marshal people together, the way they come up with visionary ideas, whatever it may be, trying to study that person and be curious about them, learn from them and then thank them for that and feel the generosity genuinely about what I got from this situation. It's easier to do sometimes than others, but I think it comes back to that abundant mindset. If you can approach it with an abundant mindset, then you can really consciously do this and when you actually learn something, you will feel the gratitude when you recognize that you are able to get something from that.
 
 **Lenny Rachitsky** (00:40:13):
@@ -215,7 +213,7 @@ I love that. Yeah, they don't have to be involved in that. You just ask other pe
 **Anneka Gupta** (00:42:07):
 The answer is so much, I've learned so much from it. So maybe I'll start with receiving feedback. So, on the receiving feedback side, I think it's very natural to feel upset, defensive, all the negative emotions when you first see a piece of negative feedback, whether it's you're reading it in a employee survey or you're receiving it in a one-on-one from a direct report or from a manager or from a peer. And I try to let myself just feel the things that I'm going to feel. Sometimes that's an emotional feeling, sometimes that means I want to step out of the room or it depends on who I'm talking to, but let myself feel the things that I'm going to feel. Then once that's passed, whether that's a few hours or a few days, don't react. Don't try to say, "Oh, I don't believe this." Listen. And then ask myself, okay, well where is this feedback coming from? Why am I getting this feedback?
 
-(00:43:07):
+**Anneka Gupta** (00:43:07):
 And try to be super curious about it. And that might be going back to the person that gave me the feedback and maybe asking someone that's a peer somewhere in the organization that might have more context and flavor to what the feedback really is, just trying to learn. Then I can decide, do I think this is valid or not? Is this something I should do something about or not? Actually, all feedback I think is valid. People's feelings are valid, but it doesn't mean that you need to do something about all of those things. Going through that process and letting myself ride the emotional wave and not judging myself for that, but then not reacting and letting myself then figure out and come back curious. I think when you come back curious, people then want to give you more feedback because they know that you're listening and that you're hearing what they say.
 
 **Lenny Rachitsky** (00:43:55):
@@ -242,7 +240,7 @@ Awesome. Okay, and then we were going to shift to what you've learned about givi
 **Anneka Gupta** (00:47:10):
 So I think in giving feedback, you can never fully control how someone else is going to respond to that feedback. All you can control is what you do, your body language and what you say. What I have found is that if I can convey, and I will say this very directly to people, I care so much about you and I'm giving you this feedback because I want you to be successful and I want you to be able to reach the pinnacle of what I know you can accomplish. And you do all of that setup and you don't just hope that they understand that, you actually explicitly say that and you show that in your body language, then it makes the other person much more receptive to hearing whatever you have to say. Then I think the other piece is that you've got to be direct.
 
-(00:47:57):
+**Anneka Gupta** (00:47:57):
 The worst feedback is the kind of passive-aggressive feedback versus saying directly this is what you are doing or this is how you are being perceived in the organization, and here are the three things that you can do to change the way you're being perceived or to change the outcomes of what you're driving or become more strategic or whatever it is that I'm trying to give feedback on. I do a lot of prep before I give someone a lot of feedback. I really think about how can I frame this in a way that's going to resonate with them that doesn't come across as attacking them, but helps them understand why what they're doing isn't working or is being perceived poorly? And try to give them examples and even examples that I've personally had to go through myself of how I've approached those situations. And let them ask questions and brainstorm with them, be part of the solution versus saying like, "Here's all this feedback, now you go figure out what to do with it."
 
 **Lenny Rachitsky** (00:48:56):
@@ -251,7 +249,7 @@ This reminds me of Radical Candor. Basically make people feel like you care deep
 **Anneka Gupta** (00:49:21):
 Yeah, I think what I started with is like, "I care a lot about you. You have a lot of potential. I can see you doing these kinds of things. I can see you getting to where you want to go in your career." Sometimes I even start the conversation by asking them, "What do you want to do? Where do you want to go in your career?" And that will help me frame up which of these things are important. Because honestly, if someone wants to be eventually like a CPO, the feedback I'm going to give to them is very different than if they're like, "Hey, I don't really want to manage people ever. I just want to be the best I see I can ever be." I'm not going to give them the same feedback. And so having that conversation up front also allows them even before I jump into the feedback to give them their perspective of what they want and then I can tailor the conversation more to what they're looking for.
 
-(00:50:04):
+**Anneka Gupta** (00:50:04):
 I think that has really helped as well make sure that I focus on the things that are going to really matter. During the feedback conversations, I also try to frame things as this is how you're being perceived than you are doing X. Because I think even though it's hard to hear, "Oh, hey, this person doesn't perceive you in the way that you may think," then we can talk about, "Well, what are ways that we can change the perception?" I also think it's important because sometimes people are like if you say, "Hey, I don't think you're X," and then they're like, "Well, yes I am." And if you're saying, "Hey, well this is how other people perceive you including me, but maybe this is not what you are intending," and you actually say that, you're giving them the benefit of the doubt of actually how they're trying to show up is different than how people are perceiving them. You can have a better conversation then around, "Well, what can you do to change that perception?"
 
 **Lenny Rachitsky** (00:51:01):
@@ -260,7 +258,7 @@ You mentioned I see product managers, and this is a good segue too. You're a big
 **Anneka Gupta** (00:51:41):
 I definitely think doing it within the same company is a lot easier than trying to switch companies and switch jobs at the same time because when you're within a company, you've already built credibility, hopefully. And if you haven't, then go crush it at your job so you build the credibility. Then you can start to raise your hand, interact with the product team, take on projects and do things that allow you to get some experience and build a relationship with a leader on the product team who then may be willing to take a chance on you to put you into a product role even if you don't have the experience. Especially when you're within the same company, you bring other things to the table. Let's say you're working in customer support, well, you have a huge amount of knowledge about what are the big problems that people are calling up the support team or opening tickets on the support team for, and that is valuable knowledge for being a product manager.
 
-(00:52:33):
+**Anneka Gupta** (00:52:33):
 You're coming from the sales side, you're coming with a knowledge of how to sell the product, what really resonates, how do you do the objection handling, and that can be a valuable perspective. If you come from the engineering side, but you understand how the product is built and you understand that technical nuances of that well, that can also be a valuable way to enter into the product team. That way, even though you don't have the direct product experience, you're still bringing something to the table where you are going to have to get trained on core product management, but you're not going to have to be totally trained on the business or the technology.
 
 **Lenny Rachitsky** (00:53:06):
@@ -275,7 +273,7 @@ Ideally there's something within the company, there's some program I imagine tha
 **Anneka Gupta** (00:53:52):
 Well, I think it depends. For instance, when I joined LiveRamp, which was my previous company as a software engineer, I actually did say in the interview process I want to become a product manager I think. At that point I was still early in my career, I didn't know for sure, but I said that. Now that was a 20-person startup, so it was worth saying it because they didn't really have a product team and I wanted to put it out there that that was something I was interested in growing into.
 
-(00:54:17):
+**Anneka Gupta** (00:54:17):
 If you're joining a 5000-person company, you're hiring manager is probably not going to receive it well if you're like, "Hey, I'm interviewing for product marketing, but really what I want to do is go into product." So, it just kind of depends on the company and the stage. You have to play that wisely. But I think once you're in a company, then finding a way to make a relationship with the product leader, or if you're in a startup that is really small and they don't have product management, well then you have the opportunity to take on projects for sure that are product management related because no one is doing that work. Really taking initiative to do that so that you can find an inroad into product management.
 
 **Lenny Rachitsky** (00:54:57):
@@ -284,7 +282,7 @@ Kind of along these lines, you have a really unique perspective on new PMs becau
 **Anneka Gupta** (00:55:23):
 When we interviewed students as we were designing the class about what they wanted to learn, what was most surprising to me was that students would say, "Well, can you teach me how to use Figma? Can you teach me the tools that product managers are going to have to use?" What was surprising me about that was I don't think it's the tools that you need to learn to be successful. I think what you need to learn to be successful is how to take very ambiguous situations and consistently drive more and more clarity over time. So, it was interesting to see this mismatch between what people said they wanted to learn and what I felt they actually needed to learn.
 
-(00:56:03):
+**Anneka Gupta** (00:56:03):
 Now, having taught this class for a few years now, I think talking to students who have then left and become product managers, they've seen a lot of this in practice now and I think they understand that, but there is this mismatch of people who haven't been in product management saying they want to go and thinking that they need to learn some tools or process versus the mindset and the skills required to clarify ambiguity.
 
 **Lenny Rachitsky** (00:56:29):
@@ -293,7 +291,7 @@ Along those lines, I actually saw you somewhere in a talk or maybe something you
 **Anneka Gupta** (00:56:51):
 Yeah, I know anytime you're teaching something, you have to figure out a way to synthesize it for another audience, and so many of us have learned product management just figuring it out on the job. I don't know if there's a particular framework that I would say came out of that, but what I found very interesting was seeing the questions that people asked in the class and then feeling like, "Oh, I understand how to answer this question. I can provide an example for it." That was super interesting to me because I didn't expect that coming out of the conversation. Yes, there's frameworks we developed to talk about ideation and product discovery and all of that, but I think those are fairly flexible frameworks.
 
-(00:57:33):
+**Anneka Gupta** (00:57:33):
 What was most enlightening was being able to crystallize the answers to some of these questions, whether it was about how do you interact as a PM effectively with engineering or what happens if the data shows you that it doesn't matter which direction you pick, like there's merits to both ways. How do you actually go about making those decisions? It was very interesting being able to then have those conversations with students and bring in the real life examples. And I found in some situations that actually go back to my own team and share the same answer that I came up with in class, I was like, "Oh, this is actually a valuable thing to share with my team back at my company."
 
 **Lenny Rachitsky** (00:58:15):
@@ -326,7 +324,7 @@ I'm going to pull on this thread because this is such a powerful point and I thi
 **Anneka Gupta** (01:02:20):
 Journaling is very powerful. So actually growing up I journaled every single day of my life from when I was 13 to when I was 23. And while I cringe to go back to read any of those, I think what it helped me do and build a practice around that I still do today is when I have a lot of thoughts going through my head, especially negative thoughts, just putting them all down on a piece of paper, writing them on my phone and trying to explore why am I feeling this way? Why am I getting triggered? What is it about the situation that's making me feel so strongly?
 
-(01:02:56):
+**Anneka Gupta** (01:02:56):
 And when I put it down on paper, then it takes this thing that's abstract and things that I'm ruminating on and actually makes it possible for me to break it down and understand, "Well, okay, this is something I may feel, but the why behind it is a little irrational, so let me let this go." I realize that this isn't rational way to think about this. Whereas other things I start to uncover, well, what is it about the situation and what is it that I need to do differently? What's within my control and what is it maybe that I need to go talk to someone about and say, "Hey, I need you to do this differently to be able to make myself feel better and make the situation better."
 
 **Lenny Rachitsky** (01:03:34):
@@ -434,5 +432,5 @@ Thanks for having me.
 **Lenny Rachitsky** (01:08:09):
 Absolutely. My pleasure. Bye everyone.
 
-(01:08:13):
+**Lenny Rachitsky** (01:08:13):
 Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.

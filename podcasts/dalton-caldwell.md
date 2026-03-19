@@ -47,7 +47,6 @@ There's a lot of founders that come this close to it, all being over and through
 **Lenny Rachitsky** (00:00:54):
 Today my guest is Dalton Caldwell. Dalton is managing director and group partner at Y Combinator where he's worked for over 10 years across 21 different YC batches, including working closely in the earliest days of Instacart, Retool, Brex, Deal, DoorDash, Webflow, Replit, Amplitude, Whatnot, Razorpay and 20 other Unicorns. Prior to Y Combinator, Dalton was the co-founder and CEO of imeem, which was acquired by Myspace, and Co-founder and CEO of App.net, which was an early ads-free competitor to Twitter. Dalton has seen and worked with more startups than nearly any human alive and in our conversation we get incredibly tactical and deep on the startup journey. Why it all comes down to simply not losing hope and not letting your startup die. What to do when your startup is struggling and how to know when it is time to give up. What makes a great pivot and signs it's time to pivot. How to actually talk to customers.
 
-(00:01:50):
 **Dalton Caldwell** (00:04:45):
 Yeah. Thanks so much, Lenny. I'm really excited to talk to you today. It's been great.
 
@@ -57,7 +56,7 @@ So to prep for this podcast interview, I asked a bunch of founders that worked w
 **Dalton Caldwell** (00:05:22):
 Have you ever seen in NBA basketball or college basketball where they have the coach mic'd up and it shows what they're actually saying in the huddle? You ever listen to what they actually are saying? They're like, "Okay, we need to really focus and get the ball and win this game." If you actually listen to what the greatest, smartest, most successful athletes are talking about, if you listen to what Tiger Woods is saying to his caddy, it all sounds like pretty mundane stuff. It's not like what Tiger Woods is talking about with his caddy is some impossible to decipher jargon. It's like, "Yeah, you really need to keep your head down on this one." It's things like that. And I think the reason this is true is that even if you're in the best in the world, being coached and being reminded of the fundamentals and basics is what puts you in the right mindset and that you already know everything, right? You're at the top of your game if you make it to the elite levels of being a startup founder or basically doing anything that's really hard psychologically.
 
-(00:06:33):
+**Dalton Caldwell** (00:06:33):
 And so yeah, one of my mantras is just don't die. Just keep your startup going. Just keep going. And I say that over and over again and honestly, that is often what people tell me is the most impactful thing I said. It's not that I said some Ninja 5D chess mood that they never would've thought of before. It's just the constant affirmation that continuing to keep going and doing high quality reps is the game.
 
 **Lenny Rachitsky** (00:07:04):
@@ -66,7 +65,7 @@ I know that you'd give a talk that's exactly called that, How Not To Die. Just t
 **Dalton Caldwell** (00:07:14):
 The way to summarize that is if you look at all the startup stories that we have at YC and all the companies we funded over all the years, the underlying theme is that rationally the founder should have given up at some point. And so again, let's talk about Airbnb, obviously something you know a lot about. They probably should have shut down three or four times before they got into YC. It objectively wasn't working. They were basically ruining their lives, they were disappointing their parents, everything was wrong and it was a purely irrational act for the founders of Airbnb to keep working on their goofy startup. And again, that's just one story. If you look across the portfolio of YC and non-YC companies, there has to be this irrational intention to keep going even when the world tells you it's not working and you feel completely defeated. And you likely have to go through this many times and have these near-death experiences. And then you get lucky and then you look like an overnight success. Right?
 
-(00:08:26):
+**Dalton Caldwell** (00:08:26):
 And so that is the theme that is a summary and I provide lots of data and lots of stories there, but this is one of those things that the longer I have this job, the more I really, really believe this is true.
 
 **Lenny Rachitsky** (00:08:39):
@@ -75,7 +74,7 @@ What's your advice on the flip side of that where there's a lot of startups, esp
 **Dalton Caldwell** (00:09:01):
 I think this is a nuanced question and it's hard for me to say something on a podcast that'll actually be useful to people, but here's a couple of thoughts. One, are you still having fun? Do you still enjoy doing what you're doing? Do you enjoy spending time with your co-founders? Is this actually a fun thing you're doing? And if the answer there is yes, I would tend to lean on the keep going. And then if it's more of, wow, this is actually profoundly affecting me a negative way and my relationships with people in my life and I don't really want to work with my co-founder anymore and things like that, then I would lean on the probably don't do it anymore. Something that a lot of the folks that turn it around have in common is they actually do love their customers and they love their product.
 
-(00:09:51):
+**Dalton Caldwell** (00:09:51):
 And again, in the Airbnb story, again, you know it really well, but they really liked Airbnb and they liked working with each other and they liked the first host that they met and they knew all their names. You know what I'm saying? They loved their startup even though it was going bad. And so that's to me a signal to keep going is that you really, really love what you're doing and the people you're doing it with and you love your customers and you love the problem. Versus where you're just like, "Yeah, I could care less about any of those things. I'm just having a bad time." Harder to be encouraging in that situation. And this is a fixable situation. You can make it more like the thing you love, can't you?
 
 **Lenny Rachitsky** (00:10:34):
@@ -90,7 +89,7 @@ Yeah, that's exactly what I tell founders all the time. Life is short. There's n
 **Dalton Caldwell** (00:12:08):
 That definitely happened and I think the story is the story of the Winter-17 batch. And in the Winter-17 batch, I funded something like, I don't know, 35, 40 companies in my group. So we subset them into groups. So it wasn't a lot of companies and I knew all of them really well. And founders can't help but compare themselves with other founders all the time about who's doing well and who's not doing well. And there was this one company in my group, this batch, it was called Vyond, that was their name at the time and it was a VR headset thing from these Stanford dropouts. And they basically showed up to group office hours and were just ashamed and they're like, "Our idea is horrible. We might want to shut our company down. This is really embarrassing." I had to beg them to not give up basically. And if you would've asked people in the batch what the worst company was, I think they would've said this one. Again, not because they were bad people but the founders themselves seemed despondent about how it was going.
 
-(00:13:13):
+**Dalton Caldwell** (00:13:13):
 And then funnily enough, this is in the story too, there was another startup also in my group called Cashew, which was this P2P Venmo, excuse me, in the UK and it was going really poorly also and not growing. And so if you just took this snapshot in time in the middle of the batch of who is definitely not doing well, it would clearly have been this Vyond company and this Cashew company. And so to cut to the chase, Vyond changed their idea and got really excited about it and renamed to Brex and this was Brex, which is like a decacorn. And Cashew changed their idea and renamed to something called Retool. And so out of my 35 companies, the ones that objectively seemed the worst in terms of everything is going bad, were by far, in retrospect, the most successful companies in that group.
 
 **Lenny Rachitsky** (00:14:08):
@@ -105,7 +104,7 @@ Wow, that's an amazing story. It's a great segue to just another theme that emer
 **Dalton Caldwell** (00:14:45):
 Usually a successful pivot gets warmer instead of colder from what you're an expert at and somehow builds on what you learned on the prior idea. Right? And so in the case of Brex, it was they had worked on a FinTech company in Brazil when they were younger, and so I'm like, "You need to work more on the thing all about and not the thing nothing about." And that was what worked for them. In the case of Retool, it was the same thing. They had built similar internal tools both at their internships as well as for Cashew. They had all these dashboards they built to operate their Venmo competitor. And so they knew a lot about what to build in the case of postprod, pivoting and through idea, they knew a lot about analytics and had strong opinions about it. And so it was much closer than what the original idea is.
 
-(00:15:41):
+**Dalton Caldwell** (00:15:41):
 In the case of Zip, Rujul knows a lot about a lot of things and he knew a lot about the crazy picture and process at Airbnb because he worked there. A good pivot is like going home. It's warmer, it's closer to something that you... And it never occurred to you that this thing you know all about would be a good idea or maybe you consciously are like, "I don't want to work on this because burnt out on it." Sometimes someone has to get over this barrier they have on why they don't want to work on a certain idea.
 
 **Lenny Rachitsky** (00:16:18):
@@ -114,7 +113,7 @@ These are amazing. I like how modest you are. I'm like, "Oh, here's a big idea."
 **Dalton Caldwell** (00:16:38):
 In the example of Segment, which is obviously a really big successful company, they started with something to tell your professor you were confused in class. It was software that they sold to universities. And then they ended up pivoting to something like a mixed panel competitor after two years and it's because they learned about how analytics works running their first idea, okay? And then no one wanted to adopt their mixed panel competitor. And so they were like, "We should make this JavaScript thing that you embed on your website that can send events to multiple endpoints at the same time so that way people would be willing to try our mixed panel competitor side by side with mixed panels to show that it's better." And then they were like, "Oh yeah, no one actually wants that. They just want this JavaScript to send events to different locations." And so there's no way those founders could have started with the final idea. You get what I mean?
 
-(00:17:30):
+**Dalton Caldwell** (00:17:30):
 There was no universe where they would've made up the idea for Segment because they didn't know anything about how analytics worked, but because they were grinding for multiple years and became experts on these things is a side effect of their earlier ideas. They ended up with really good unique insights.
 
 **Lenny Rachitsky** (00:17:45):
@@ -135,7 +134,7 @@ That is incredibly helpful. Coming back to Zip real quick, they went through I t
 **Dalton Caldwell** (00:19:18):
 Yeah. I think in the example of the Zip founders, they were both such great experts and I knew Rujul really well. He actually worked with me at YC as a visiting partner. And so I was really close to Rujul and he had done this marketplace called FlightCar when he was younger, which was raised a series B, it didn't work out, but it was a really cool company. And I had a lot of confidence in his competence on running a business and executing fast and just having great instincts. He really knows the fundamentals and the problem was they weren't as clear on what market to go into, is still with me. And so I actually suggested to do something in their case, again, this is very bespoke, but my suggestion was to start by looking at what companies are publicly traded and/or owned by private equity that are large and that also are hated by their customers, and to try to intentionally find where there's a knowable big market within incumbent combined with the software is horrible.
 
-(00:20:29):
+**Dalton Caldwell** (00:20:29):
 And they did that. They basically found out about all this procurement software and what the state of the art was and that was the prompt. Again, maybe he told you this, that was basically the process.
 
 **Lenny Rachitsky** (00:20:41):
@@ -156,10 +155,10 @@ I was watching your chat with Michael Seibel talking about pivots and either you
 **Dalton Caldwell** (00:21:41):
 Yeah, I think maybe this pertains into what we see from applications and interviews, which is from where I sit seeing everything people apply to YC with and what they interview with and whatnot. People all have the same idea. Basically imagine this, imagine your information consumption where you're listening to the same podcast, wink, wink, you're reading the same people on Twitter, you're reading the same blog post. Basically you have the same information diet of all these other founders and you're friends with all the same people. Does it seem surprising then that you would all end up with similar startup ideas or similar philosophies on what makes a good startup idea? Of course you are. So this is the metaphor on cities is that if you just are following the same principles and have the same information flow into your brain, you're going to come up with the same ideas with everybody else.
 
-(00:22:37):
+**Dalton Caldwell** (00:22:37):
 And so the prompt here is to try to go more off the beaten path either from your personal experience, like in the case of Brex and Retool or Whatnot. There was no one else trying to build marketplaces for Funko Pops. Go deeper in your own personal interests or experience to find something that just your exact peer wouldn't come up with in exactly the same way. And again, the Zip example, I don't think other people were trying to build wonky procurement software. That was not an idea that we saw much of. And so again, the prompt to people is try to mix up what your information diet is or what areas of expertise you have and mine that well, versus just having all the same thoughts as everybody else. And so again, let me give you one more example.
 
-(00:23:24):
+**Dalton Caldwell** (00:23:24):
 A few years ago, startups around trucking were super new and fresh because no one was doing them and they worked really well and then it became completely conventional wisdom to do trucking related startups. I'm not trying to diss anyone, but you'll see things that become fashionable really quickly because someone found success in this unfashionable space and then it becomes fashionable.
 
 **Lenny Rachitsky** (00:23:45):
@@ -168,7 +167,7 @@ This is a good segue to something I definitely want to spend time on, which is y
 **Dalton Caldwell** (00:24:10):
 For people that are familiar with this terminology from us, sometimes they get defensive and don't get what we were saying. By definition it is only a tarpit if it seems like it's not. If it's just a regular idea that is hard, that is not a tarpit. The weird aspect of what we call a tarpit idea is an idea that a lot of people come up with and then it seems like an unsolved problem and you get lots of positive feedback for. Right? And you have a really good set of arguments that it's a really good startup idea. And that's different than a bad startup idea. Do you get what I'm trying to say? A bad startup idea is, I don't know, something that is obviously bad or something where you just can't get any positive feedback on. But some of the most common tarpit would be something like building an app to coordinate with your friends to decide where to go out at night or where to meet up with people, which is really, it's coming from a good place. It's a good idea.
 
-(00:25:10):
+**Dalton Caldwell** (00:25:10):
 If you ask your friends, "Hey, would you like an app for us to coordinate to hang out more so we can be friends?" They're like, "Yeah, I would love that." You'll get all this positive feedback from the world. And man, people have been starting that startup since the '90s and so you can validate it. Part of being a true tarpit is that you can get good initial validation. Do you get what I mean? And so anyway. And honestly I worked on tarpit ideas myself as a founder, which is a music discovery. This is something I did in my first startup. Music startups are hard and trying to be like, "Oh, we're going to fix music discovery." This was classic things where you can get lots of positive feedback and even get users to work on those things, but there are aspects of it that make it a very hard idea. So does that make sense?
 
 **Lenny Rachitsky** (00:25:59):
@@ -195,7 +194,7 @@ Along these lines, I was talking to a founder recently and she's asking me, "Wha
 **Dalton Caldwell** (00:27:09):
 Maybe my best advice here is for founders to put themselves in the shoes of investors and just imagine what their life is like and how if you are in their shoes you would make decisions. And so given this framework, a lot of investors just don't make that many investments and as per what we talked about earlier, life is short. And so there's lots of things that an investor that in their hearts thinks it is pretty good and they're like, "Oh, I like this person and I like their pitch, but I only am going to do a few investments. And so even though I really like a lot about this, I'm going to say no." And I often think that founders think that there's some secret truth that's being held from them on why someone says no or they want more feedback. "I need feedback." That's like, well, the feedback is we didn't want to invest and it really is just that.
 
-(00:28:05):
+**Dalton Caldwell** (00:28:05):
 And so I think if you put yourself in the shoes of an investor of like, "Hey, I only could do a few of these a year, I have very limited budget." They're really just trying to pick the things that they're either personally most excited about or things that they think can be truly phenomenally big in some way. Or again, I know you do investments too, so it's that you only get so many shots as an investor. And so anything that doesn't seem like this is the one, this is the one I want to do is a no. And that that's actually why they're saying no versus, "Oh, you had a bad zoom setup or something. Oh, we didn't like what color your shirt was. We said no." I don't think that's how this actually works.
 
 **Lenny Rachitsky** (00:28:50):
@@ -210,7 +209,7 @@ Specifically when you're evaluating startups. I wasn't going to go into this, bu
 **Dalton Caldwell** (00:29:25):
 I think it really depends on what stage you're investing at and it's absolutely critical the later stage you get. Right? If you're going to invest in a very high valuation, it is really important. The earlier you go, the less it matters. And some of the most phenomenally good startups, if you were really pedantic about it, the TAM would be tiny. The TAM of Uber would be nothing, right? The TAM of Airbnb would've been nothing. TI funded Razorpay, which is I think the largest payment processor in India, and the TAM of that was tiny because no one was using credit cards in 2015 in India. So you had to believe that the size of the credit card industry in India would 100X. Well, guess what happened? You know what I'm saying? So I'm not saying that having a large market someday doesn't matter, of course it does eventually. But trying to be super pedantic about market size when it's a pre-seed company or someone applying to YC, it's just not something I'd put a lot of thought.
 
-(00:30:34):
+**Dalton Caldwell** (00:30:34):
 And again, Whatnot. What's the TAM of the collectible Funko Pop industry? I don't know. I don't think it's that big, man. I don't know if you did that analysis when you invested, but I think is pretty small, but I wasn't worried about it. That was the last thing I was worried about.
 
 **Lenny Rachitsky** (00:30:49):
@@ -253,7 +252,7 @@ I think you can. So I asked him what is often the most common reason a startup f
 **Dalton Caldwell** (00:37:23):
 I completely agree with what Gustav said, but to look at this from a different frame, I think is that the founders lose hope. And when you and your heart is like, "Yeah, we're failing." I can see it when I'm meeting with a founder, when they resign themselves that they're failing versus. First is when like, "We got one more move in us. We got one more try." You can see in their eyes when they feel like there's more ideas or there's some last ditch Hail Mary thing. It doesn't always work, but it's almost like you have to not accept that you're going to fail. And as long as you don't accept that that's going to happen, there's usually a lot more moves you can try to save the company. Maybe it's to get profitable, maybe it's to do some other zany thing, maybe it's to launch a new product.
 
-(00:38:17):
+**Dalton Caldwell** (00:38:17):
 And so it's pretty rare, I would argue, that the cause of death is that they had lots of firepower and they were feeling really positive and they just ran out of money. That's actually more rare than founders think. It's much more common that they still have some money left. I'm not saying a lot, but some money and they're just like, "Yeah, I'm done. I'm out of ideas. I don't want to do this anymore." And again, fair enough. But do you get what I'm saying? I think founders are afraid that they're going to run out of money and that's why they're going to shut down. And it's way more common that their idea doesn't work and they have a big fight with their co-founder, and then they can't agree on what to work on, and then they just like, "I don't want to do this anymore." And they shut down. That is the most common cause of death, is something that sounds like that story.
 
 **Lenny Rachitsky** (00:38:59):
@@ -274,10 +273,10 @@ That is really empowering, I imagine, for many founders hearing this of just kno
 **Dalton Caldwell** (00:40:57):
 Yeah, I think when I talked to aspiring founders about this a lot, they're like, "Yeah, yeah, yeah, I talked to customers. We get it. Cool." And I'm like, "Cool. Well, how many customers do you talk to?" And they're like, "Well." And they get really quiet. And so I think this is one of those things like, hey, you should have a healthy diet and exercise every day or whatever, where people know it and that doesn't mean they do it. And so I think to start with, you have to get out in the world and talk to people in person. And you can't just hide behind your keyboard and call that talking to customers. Right? I think a lot of folks, the inclinations are to build a landing page and buy some Instagram ads and try to get people to sign up for something. And again, maybe that's something, but I think a lot of the reason people do that is they're just shy and they don't want to put themselves out there because it's a little awkward to go talk to people.
 
-(00:41:49):
+**Dalton Caldwell** (00:41:49):
 And you have to set yourself up to go out in the physical world, get people to meet with you, get them to take you seriously, show them a product you're building. And so again, it'd be very tactical here. You can do a self-assessment. In the past month, how many in-person physical meetings have I had with potential customers? Maybe you've done a lot, I don't know, listener, maybe you have, but it's shocking how many companies I talk to, they're like, "Well, we're focused on raising our pre-seed round before we talk to customers." Things like that. And again, I think the core, core thing going on is just social anxiety and looking stupid. And I think you just got to get past that. You just got to start doing it until it doesn't feel bad anymore. Think about how stupid the Airbnb founders must have felt. They were like, "Hey, you should rent out your house and I'm going to come and sleep in your house, and here's an airbag."
 
-(00:42:51):
+**Dalton Caldwell** (00:42:51):
 The whole thing is a little awkward, right? So you got power through the awkwardness of talking to people, and once you start doing it's actually fun. And so once you get used to overcoming this awkwardness, I think people do much better at talking to customers.
 
 **Lenny Rachitsky** (00:43:08):
@@ -298,7 +297,7 @@ Makes so much sense. So the Airbnb is a classic example of they went to New York
 **Dalton Caldwell** (00:44:14):
 Well, again, some of the companies we talked about, I mean, for Brex, they were just talking to other people in their batch and that worked extremely well. Same with Retool is they just sold it inside of the YC network. I think with Zip, they were just beasts at getting companies on calls with them to ask them about procurement. And I think they had way more than 20% of their time. When you looked at their calendars, oh man, they were talking to customers a lot to build their first product and pre-selling it before they built it. Same with PostHog I guess that's a different go to market. They launched this open source thing to start with and their calendars are filled with people that were trying to implement the first open source version of PostHog or were so excited about it.
 
-(00:44:59):
+**Dalton Caldwell** (00:44:59):
 And people on Hacker News were excited about it and they had this huge influx of people that were excited that PostHog existed and had lots of feedback and web reports. It wasn't always positive, but they never lacked for people that wanted to talk to them once they launched that, which was very helpful.
 
 **Lenny Rachitsky** (00:45:17):
@@ -319,7 +318,7 @@ Oh, Collison Install. Okay. Can you tell that story briefly?
 **Dalton Caldwell** (00:45:53):
 The Collison Install is what often happens with customers, is that they say, "Yes, I want you buy your product." And then they do not implement it, they just go quiet. There's no implementation and this is very bad if you're selling software to someone. If they never implement it, they're going to churn. You basically failed on the one yard line, okay? And so they developed this tactic to be like, "Oh, well, I'm at the neighborhood, I'll drop by your office to help you implement Stripe and just create..." Again, it was a little awkward like we talked about earlier, but you would be like, "Yeah. I'm in the neighborhood. How about I drop by?" And then they would show up and they'd be like, "Cool, cool. Can pull up your text editor?" "Oh yeah, cool. All right." "Hey, can I drive? Can I have the keyboard?"
 
-(00:46:43):
+**Dalton Caldwell** (00:46:43):
 And they would just install Stripe into the customer's website, smiling, being charming guys. And they'd be like, "Oh, that's cool. Okay. Well, can we roll out the website now?" And they basically would not go away until you finish the implementation of Stripe. And again, it was actually helpful because they were doing all this white glove service to get it implemented. That was very effective. And I think the takeaway from that story is even when you get a yes, you're not actually done with sales. You have to finish the last mile to get the thing implemented. And they were very good at that.
 
 **Lenny Rachitsky** (00:47:18):
@@ -340,7 +339,7 @@ This is going to be just a way broad question and I don't know if you'll have an
 **Dalton Caldwell** (00:48:15):
 I don't think personality types matter as much. I've seen very quiet people, very extroverted people. You name it. I've seen all sorts of personality types. So for me personally, I don't think there's a personality type that people should copy and be like, "I need to be like this person. I need to be Steve Jobs. I need to be Elon." I don't really believe in that because there's just so much variation. Tony from DoorDash is so different than a lot of folks, and Rujul is so different and Grant from Whatnot. These are all very, very different people. Patrick is a different kind of person. Ryan from Flexport. These are just very different personality types. But the thing that I would argue folks that build really big companies have in common is they just really want it and they really believe in themselves and they really believe they can make it work. And that they're somehow deep in their internal psyche, there's something that's like, "I'm the one and I won't accept this not working."
 
-(00:49:26):
+**Dalton Caldwell** (00:49:26):
 And even though objectively there's all this data coming in, this isn't working, this is bad. My employees want to quit, my executives want to quit. Whatever it is. Somewhere deep down in there, they're like, "Oh yeah, I'm going to make this work. This company is going to be big." And they just believe. And it's almost like that internal gravitational force inside of them is so large, it warps the world to bend to that will. And people start to believe it because they believe it so much and they convince their employees to believe in and they convince everyone around them that this is going to happen for them. And so again, this is not a personality trait. I'm arguing this is a core belief.
 
 **Lenny Rachitsky** (00:50:10):
@@ -349,7 +348,7 @@ So interesting. And it connects so much to what we've been talking about. Just d
 **Dalton Caldwell** (00:50:31):
 Well, I think it's internally they're convinced. Yeah, I'm not sure it's external. But, and this is the big but, no one has this at the early stages when they don't have a good idea and they don't have customers and it's objectively not working. And so again, I know a lot of founders are like, "Well, I don't feel that way. Oh no, maybe I'm an imposter and I shouldn't do a startup." Well, of course you don't feel that way if you haven't talked to any customers and haven't built a product. But what usually happens is you pivot to a good idea where you start with a good idea that you care about and customers you care about and you launch it. And the better the product does, the more obsessed you get with your own company.
 
-(00:51:12):
+**Dalton Caldwell** (00:51:12):
 I think in the case of Stripe, I don't want to tell Patrick's story for him, but I recall him saying at some point he wasn't as sure that Stripe was going to work until they were a year or two in. And then once it started working and then they really believed in it. But it wasn't like he woke up one day and like, "Stripe is the thing. It's going to work." I think you build conviction and you have this network effect virtual cycle where you get work conviction. The more customers reflect back to you and data reflects back to you that you're on the right track.
 
 **Lenny Rachitsky** (00:51:45):
@@ -358,7 +357,7 @@ This is exactly what Scott Belsky shared in our episode when I asked him when to
 **Dalton Caldwell** (00:52:21):
 Yeah. And so we put out the request for startups just to inspire people to maybe apply with ideas that aren't the ones that we always see. It's not prescriptive like we will only fund ideas on this list. It is not that at all. Remember what I talked about earlier with information diet? We're trying to mix up some of the information diet about what kind of ideas people might be contemplating. There aren't currently. And so a couple of the ones that we put out there, I made one about ERPs which is enterprise resource planning software. And I did that because I get so few applications on that and they're usually pretty good. And I just would love to see more people look at that and learn about what the ERPs are, just because it's so rare that people apply with that. And now I have a feeling we're going to see a lot more applications working on that. And so it worked as intended, which is to introduce this idea space to founders that didn't even know what an ERP was. Now they'll go learn about it.
 
-(00:53:16):
+**Dalton Caldwell** (00:53:16):
 Another one is we'd like to fund open source companies. And so that's one of the RFSs where if more people apply to YC with open ideas, I think we'd be pretty excited about that. Maybe founders didn't realize that that would be something we want to fund. Same with space companies. Yeah, we've had a lot of success with space companies. Several of the folks that are actually going to space right now that aren't SpaceX or YC companies. And so I think sometimes founders feel like those ideas are too bold and ambitious, but no, I'd love if more people apply with space companies. And so think about it that way, where we're trying to put out of idea spaces that perhaps someone subconsciously filtered out as what might be a good startup idea. And hopefully that creates a new set of startup ideation for the person.
 
 **Lenny Rachitsky** (00:54:08):
@@ -391,10 +390,10 @@ One is just your background. So from what I've read, in the early 2000s, you wer
 **Dalton Caldwell** (00:56:06):
 Back in 2003, being in Silicon Valley and being interested in startups, it was a really small space. There just weren't that many people that were into this stuff. And so I remember I cold emailed Reid Hoffman when LinkedIn was 12 employees and he just responded and he's like, "Oh, let's have lunch." He was just a guy and everyone else that was doing, I guess you could call it social networking, that was the people that I knew. There was a few conferences you would go to and there'd be 30 people there. It reminds me of stories about the Homebrew Computer Club. I'm not saying this is as cool. But when I read stories about what it was like when the Homebrew Computer Club existed, it was a very small number of people that all knew each other that were real weirdo outsiders that were into this stuff, okay? And so that's what in the post.com boom Bay Area startup scene, that's legitimately what it felt like.
 
-(00:57:03):
+**Dalton Caldwell** (00:57:03):
 And so I didn't think a lot about the personality traits of these people. Again, they were all pretty different people, but what they had in common is the folks that are now the really big names just had a lot of staying power. Right? So when I met Sam, he had dropped out of Stanford to work on Loot, which is hilariously a way to find people around you to hang out with. An interesting theme here, huh? He was cool. He was this really young guy and he just did that. It wasn't huge. And then he got into other stuff and ended up working at YC, ended up getting involved in hard tech and has now reinvented himself as the big mind behind AI, which again, awesome. But if I think about who he was back in the day, yeah, he was a 23-year-old working on a thing for feature phones to find friends in your neighborhood.
 
-(00:57:58):
+**Dalton Caldwell** (00:57:58):
 Their customer was Boost Mobile. I bet you could go find the commercials for Loot that Boost Mobile put out on YouTube. Those are actually pretty funny. Have you seen those commercials?
 
 **Lenny Rachitsky** (00:58:06):
@@ -403,19 +402,19 @@ No, but I'm going to go check them out.
 **Dalton Caldwell** (00:58:07):
 Anyway, it's pretty funny. So yeah, that's the real story. And then, yeah, I remember I was in downtown Palo Alto at the time, and some of the folks I was friends with were friends with Sean Parker, and this was actually before Sean Parker went to Facebook. He was part of Napster. And so one of my friends was like, "Oh, we need to get my friend a ride to the airport." And so I ended up giving Sean Parker a ride to the Oakland Airport. And again, what was he like? I don't know. He just basically sat in the back seat on the phone the whole time. But again, my point is I wasn't like, "Wow, these are going to be really big successful people that one day will be important in the world." It just felt like a bunch of nerds that really liked the internet and computers, doing things that they were interested in and were just obsessed with this.
 
-(00:58:57):
+**Dalton Caldwell** (00:58:57):
 They weren't like, "Gee, should I move to New York?" Or, "Maybe I should go to law school." It was people that were very bought in to staying working on internet companies. And so you'll see these folks just reinvent themselves multiple eras, right? Okay, like Reid Hoffman, he worked at PayPal, right? And then he did LinkedIn and then he was a VC. He's had all these different eras where it's the same person, but it's almost like a different figure, right?
 
 **Lenny Rachitsky** (00:59:28):
 There's a lot of interesting lessons there. One is that your career is long and you'll have the opportunity to do many things and you can continue to shift. In my example, this is my fourth career, I realized. I was an engineer, then a founder, then a product manager, now whatever this job is. And I think that's really common. I think the other, again, is the personality types point, which I didn't comment on, but I think it's so important that you can be super introverted and be super successful. You can be super extroverted and be very successful. And I think the key there is use your skills and strengths to achieve the same things. You don't have to be the amazing presenter on Steve Jobs type stage. You can do the same thing in a different way. And then the other point there is, again, coming back to you just need to be really excited and enjoy the work you're doing because that'll drive you forward and make you be successful. So I like that the story is a summary of so many of the things you've shared so far.
 
-(01:00:21):
+**Lenny Rachitsky** (01:00:21):
 There's other two other fun stories, maybe pick one. The other one is you sold your startup to MySpace and your job was basically to save MySpace. And then the other is you're the reason Andreessen Horowitz missed out on Instagram and couldn't invest. So which of those would you want to share?
 
 **Dalton Caldwell** (01:00:41):
 Well, it's the same story. And the way that it's the same story is my second company... Basically, I sold my first company to MySpace. It was the music company that I worked on. And they recruited a new CEO who was formerly the COO of Facebook called Owen Van Natta. So again, hilariously part of the same little circle of people. And Owen was like, "Okay, we need to fix MySpace. Rupert Murdoch's got the juice. He wants me to fix it. We're going to do it. So come up with some ideas." And the best idea that I could come up with at the time was doing something around mobile photo sharing, something like Twitter, but for photos. And I figured with MySpace's user base, that would work pretty well. This was in 2010, so it was right as the App Store was getting big, and I had a lot of success in the App Store with imeem. It was one of the top downloaded music apps. And so I was like, "Wow, the App Store was really good." And I was really into apps being the thing.
 
-(01:01:40):
+**Dalton Caldwell** (01:01:40):
 And at this time, Facebook was a little early on. They were trying to do cross-platform mobile apps, if you recall. And their apps were not great. This was, again, ancient history. So that was my plan. And then immediately Owen Van Natta was fired, and so I didn't even really get onboarded. And so I just left. I think I worked in MySpace for a month because the person that acquired my company got fired and I think the whole word chart got fired. I didn't even know who to talk to. It was really great. It was a great experience. You know what I'm saying? I wasn't really sure who my point of contact was at that point. I don't think they knew either. It was just a mess.
 
 **Lenny Rachitsky** (01:02:16):
@@ -424,10 +423,10 @@ Just message Tom.
 **Dalton Caldwell** (01:02:19):
 No, no. He was long gone. Seriously. I know you're kidding. But no, literally, I don't know who was left at that point. Tom was long gone. And so I was like, "Well, I should just do a new startup and I should work on something like what I was thinking about." And I ended up starting the company and quickly was able to raise an angel around because people remembered my company from the first one. And the major investor we had was Andreessen Horowitz. This is one of their first board seat investments, like Marc Andreessen was on my board. And again, I have my own set of stories about that, but it was interesting experience and we launched it in... I think we got half a million or a million users. You can go find tech print articles about it. We launched on Android and iOS and it was mobile photo sharing, and actually it was growing pretty well. Okay?
 
-(01:03:11):
+**Dalton Caldwell** (01:03:11):
 And then what happened is there was another portfolio company called Bourbon, which was originally a ForceWare clone that was built by these two guys. And they decided to pivot out of that and into what... Which was pretty similar to my thing. Again, fair enough, that's just how this works. And they did something smart. Again, this is just me talking, I don't know what their version of the story is. But what I think they did that was smart is if you looked on the paid app store charts, the number one app was Hipstamatic and Hipstamatic cost money. And what do we know about what people want? They want things that are free that cost money, right? And so they basically built a pretty legitimate knockoff of the Hipstamatic filters, combining it with a social graph, and they launched it and it pretty quickly took off. So of course this is Instagram, right? And so it took off really quickly and that was a wild experience for me to be like, "Oh, this seems familiar."
 
-(01:04:07):
+**Dalton Caldwell** (01:04:07):
 And basically because Andreessen Horowitz had invested in my company, was on the board, even though they were investors in Instagram, that was a conflict and they didn't do the deal. And then for whatever reason, this became a big source of Silicon Valley gossip, which was like, "Wow, I can't believe this happened." And so it was just a really weird experience for me as a founder to be right in the middle of something that became culturally so important.
 
 **Lenny Rachitsky** (01:04:37):
@@ -460,7 +459,7 @@ Great. Okay. So for the final phase before we get to very exciting lighting roun
 **Dalton Caldwell** (01:05:45):
 Yeah, I think for contrarian corner, I know where I would start and I think it's relevant for your listener. I think this is relevant to this and you could argue this isn't contrary, but here's what I think. I think growth and growth hacking and doing all this analytics, A/B testing stuff, is a total waste of time for very early startups. And that one of the weird things about having lots of startup advice on the internet, again, this is one of the reasons we started making videos at YC, is a lot of the advice was catered towards later stage companies. Like, "Oh, here's how you set up your board and here's how you motivate your sales team." It was all aimed at series A, series B founders, and not for seed stage founders. The problem was seed stage founders would consume all the later stage advice and get really confused.
 
-(01:06:35):
+**Dalton Caldwell** (01:06:35):
 And so the anti-pattern I see is there are lots of founders that are very familiar with your awesome work, which again, I really recommend, I like it. But when you have no customers and you're reading Lenny's guides on how to set up split testing and how you did growth at Airbnb, oh man, that is so dumb. That is so not helpful. And so you see this inclination away from getting a first customer, getting one customer and talking to that person, and instead they have all this really complex growth hacking theory. I think this also happens if you worked in big tech where your product already has scale. And so if you work at Facebook and your job is to launch new little features, yeah, of course you should make heavy use of analytics and A/B testing and split testing and feature flags. Yeah, yeah, yeah, makes sense. But when you have no users, what are you doing? So do you think that's contrary? What do you think? I'm just trying to argue this advice applied to a startup that's too early is actively not helpful.
 
 **Lenny Rachitsky** (01:07:38):
@@ -475,7 +474,7 @@ Yeah. Maybe just to clarify when you talk about growth hacking. So obviously whe
 **Dalton Caldwell** (01:08:20):
 I think it depends on the idea. I think in the case of Whatnot, it was consumer app and they needed to get users. But they were very intellectually honest on the metrics for how you get a marketplace off the ground. And they didn't just go dump all their money into Instagram ads. They effectively knew they needed to focus on buyers and on the buy side and build momentum on the buy side. They really understood marketplaces. And so for consumer, I think it's having a sophisticated view of how you get the consumer company off the ground. I think if you look at the Facebook story, them getting a hundred percent penetration on the Harvard campus first instead of launching overall. Again, good strategy, would recommend that strategy. So again, the way to extrapolate that is know what your comps are of what companies you... Or type is, and then look at what they did on the zero to one and ignore what they do today. Right?
 
-(01:09:20):
+**Dalton Caldwell** (01:09:20):
 Don't pay attention to what Facebook does today if you're a brand new startup founder, pay attention to Facebook when they were getting their first thousand users. What were those tactics?
 
 **Lenny Rachitsky** (01:09:28):
@@ -484,7 +483,7 @@ I feel like this should be its own episode where we just go into how to get your
 **Dalton Caldwell** (01:09:43):
 I failed at tons of stuff. As an investor, I make lots of bad investments as well as good ones. I think in my startups I pivoted a lot and a lot of things I did didn't work out. And so again, I just gave you a specific story with PicPlz, right? You just heard a specific story there. I guess what I learned is that you just can't let it get to you too much and you got to keep going. And that if you keep going, no one really remembers those as much and it doesn't really define you. Fear of failure shouldn't dominate all of your thoughts. And instead you should use your energy and positivity to keep trying to do good work, right? Because back in the day, if I would've been like, "Well, I guess startups aren't for me, I guess tech isn't for me." I wouldn't have had a career doing any of this stuff. I wouldn't be working at YC, I wouldn't be advising companies, right?
 
-(01:10:36):
+**Dalton Caldwell** (01:10:36):
 So I always had to have in my life a lot of optimism and energy and use that energy and motor to keep me going. And it served me really well, right? Even if lots of stuff I tried didn't work and continue to not work. Again, obvious stuff I know, but yeah, that doesn't mean it's not true, even though it's obvious.
 
 **Lenny Rachitsky** (01:10:58):

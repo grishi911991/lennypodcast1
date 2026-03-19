@@ -75,7 +75,7 @@ It might actually help if you even describe what is a pillar, what is an area in
 **Paige Costello** (00:07:27):
 Yeah. Absolutely. So when I said I'm responsible for that core product pillar, that's one pillar, but then there's also the adoption and enterprise scale pillar and the workflow pillar. Within each of those, there are subgroups, and we call those areas. Each of those areas has a very specific target customer and problem space they're solving for. We've often also dialed up the clarity of the metric at that level. So while we have an R&D set of metrics, we have pillar metrics, we have area metrics, and then at the team level, there's often one or two that they're really driving forward. So you can think of it as a nested structure around our product strategy as well as how we measure success.
 
-(00:08:14):
+**Paige Costello** (00:08:14):
 When I joined, we didn't have areas. We were organized around projects and around locations, and then we worked to make sure that the thinking was more durable and problem-focused so that our roadmaps were not about features, but were instead about what was most meaningful to tackle for our business growth. So that's a big thing that has changed is the altitude of planning and how that nests. Another thing that has changed is the time horizon. So, before, we planned annually primarily. Now, we plan every six months, but for a rolling 12 months. So we have higher confidence in the immediate half, lower confidence in the following half, but we just plan every 12 months, every six months because it gives our business more confidence in what's coming and a better opportunity to align our go-to-market and product planning.
 
 **Lenny** (00:09:10):
@@ -144,7 +144,7 @@ I've seen images of this in various places, but I don't know of any company that
 **Paige Costello** (00:13:00):
 So you might be familiar with lean startup concepts and Double Diamond as it relates to going broad, and then going narrow. So you go broad when you ask like, "What customer should I solve for?" and then you pick one, and then that's the narrowing. Then, you go broad, and you say, "What are the problems this customer has?" and you narrow, and you say, "This is the problem they have." Then, you go broad, and you say, "What solution should we do to this?" and then you go narrow, and you say, "This is the solution that we should start with." That process of going broad, and going narrow, and going broad, and going narrow forces people to get out of their opinion-driven lens because so often, we need to be curious quantitatively and qualitatively about what we're doing and why, and be more systematic and rigorous about getting there. It doesn't take long, but it just breaks the frame.
 
-(00:13:56):
+**Paige Costello** (00:13:56):
 The Double Diamond Process that Asana effectively... Each of our typical reviews or artifacts sit at different inflection points on the Double Diamond. So we actually ask people to do a kickoff where they collect different information at different scale depending on the size of the problem and the ambiguity they're solving. Some people have already done enough customer selection and research that they're starting with, "What are the possible solutions to this problem?" and then they're bringing the spec, and that's the narrowing alongside design, et cetera. But it's really mapping our artifacts against this notion to make sure that the product thinking has that quality of decision-making. Yeah.
 
 **Lenny** (00:14:44):
@@ -183,7 +183,7 @@ I'm going to take a tangent with my questions here and talk about work from home
 **Paige Costello** (00:17:42):
 Well, we were fully remote during the pandemic, and then we came back to the office in an office-centric hybrid format. So we're in the office Monday, Tuesday, Thursday, and then work from home mostly on Wednesdays and Fridays. That dynamic has been designed from the start. We wanted to make sure that we took advantage of what's great about working together as teams, and so it's been the standard. So I would say what's unique about maybe Asana is we knew we would do that from the very beginning instead of hemming and hawing about would we be a remote workplace or not, and what would that mean, and how would we come together, and how would we budget for it. We're like, "No, this is going to be an office-centric hybrid," because we wanted to create spaces for people to work together and move quickly.
 
-(00:18:37):
+**Paige Costello** (00:18:37):
 It's been interesting watching people get back into the swing of things. Even though we knew, it didn't mean that on day one, people were great at being in the office. People were taking standups sitting down. Whereas before, you would walk through our office, and you could hear people at standup because there were standup chants, and people would be out on the floor. Now, people are more likely to do their standup in a room, and we're trying the next level of standing up during a standup, but it's... I'm sure it's a shared experience for other people who are working in offices to get used to using the whiteboards again, to get used to standing up during your meetings. It's bizarre that we could lose a muscle that we had that was so innate so quickly, and I think even in the last month, I would say, and it's in June of 2023, there's more vibrancy in the office, more conversation, more casual... someone eating alone at the cafeteria, and someone sitting down next to them. So it didn't happen overnight.
 
 **Lenny** (00:19:45):
@@ -246,14 +246,14 @@ I love that. In terms of confidence, you talked about the importance of communic
 **Paige Costello** (00:26:36):
 It's a great question. I think being brave and courageous in little moments is just what you have to do. You have to show up, and say it before you're ready to say it, and ask for forgiveness, and be vulnerable. I think when you're vulnerable, people actually trust you more than if you come with all of this armor and say, "I know this, and this is how we're going to do it." So real confidence is often conveyed by being willing to ask the question or to say, "I don't know what you mean by that. Can you say that again?" It's also just how you communicate, looking people in the eye, your body position, your body language.
 
-(00:27:22):
+**Paige Costello** (00:27:22):
 So much of this, I think people forget about because it's really easy to be in a meeting, and looking at your computer, and going through Slack messages. So one of the best things you can do is if you're in a meeting, be in that meeting. Continually scan the faces of everyone in the room, see if someone has a question, pause at the beginning, and welcome people, and chit-chat while people land, and then close asking questions like, "Did I get all of that? Is there anything you would've expected to cover that we missed?" It's really about being open, and that conveys confidence more than being assertive and advocating 100% of the time.
 
 **Lenny** (00:28:03):
 **Paige Costello** (00:29:34):
 I think the main thing is repetition. We're all students of repetition. If you see something done a few times, you're more likely to remember it and internalize it, and so it's also something that... a way that I learn, and so I think that's probably part of it. I remember hearing about a framework called the three Es: experience, exposure, and education. I think it was helpful for me to hear that as a way of growing your career or being more purposeful about your growth because I think when people are earlier in their careers, they tend to think, "Education, education, education," and then they started to think, "Experience, experience. How do I get the experience of being a manager? I need to read about it, and then be a manager." It's very linear.
 
-(00:30:29):
+**Paige Costello** (00:30:29):
 Exposure was such an important one where I thought like, "Okay. So you're not in the driver's seat, but you're in the car, and you hear what's happening, and you're evaluating how this is... what the impact is." This goes back to being really present and analytical, and being a learner because if you can be a learner, not just in an education or experience context, but in an exposure context, you can really grow so much more quickly and in so many more directions than you will get from just what does your day entail from what work is directly required of you.
 
 **Lenny** (00:31:12):
@@ -262,10 +262,10 @@ Is there an example of that happening either to you or you saw a manager leader 
 **Paige Costello** (00:31:18):
 So I'll give two examples. I mean, the way I run my meetings are the kind of meetings I want to be a part of. So I try to make sure that I start with a clear agenda, and I move quickly, but give time for conversation and that it's not fully just sharing information, but debating where appropriate. I think knowing how to manage the conversation and courteously pausing people who are going on too long or taking the group in a different direction than was intended, and just think about the experience of everyone there, and create the experience that you hope that they're creating in the rooms that you're not a part of.
 
-(00:32:08):
+**Paige Costello** (00:32:08):
 An example that I have in terms of experience is sometimes the experience is you doing the thing and getting that experience firsthand. Other times, you need an education, you need a mentor, you need a coach who will tell you what they're saying or give you advice. I was in a really high-stakes product review at Intuit, and at the end of it, everyone else had left, and the leader of the business unit as she was leaving the room said, "Always answer the question that they should have asked." "Always answer the question they should have asked."
 
-(00:32:49):
+**Paige Costello** (00:32:49):
 I was pretty surprised by that advice because it was very profound in the moment because I think when you're a student and you are accustomed... If you're an achiever, you like to get As. You're probably going to hear a question and answer it. You're like, "One-to-one, one-to-one, one-to-one." But what I learned from that was that there's actually another altitude, another point of strategy when you're in a meeting or in a conversation to make sure that you're covering the more important point, the bigger picture, the alternative that the person asking the question maybe didn't see or consider. So I think the mix of experience, exposure, and education really helps you make sure that you're consciously moving forward on each of those fronts or finding people who can help you there.
 
 **Lenny** (00:33:43):
@@ -274,16 +274,16 @@ I love that piece of advice, and it makes me want to ask, are there other pieces
 **Paige Costello** (00:33:59):
 There are a few ways to think about advice, and my advice often meets some mark when it's for a particular person in a particular time in their career. So I would say advice I love giving to people who are early in their career is don't self-select because I think it's really easy to say, "I don't have the experience," or, "I'm not X, Y, Z enough," and not apply. So I really push people not to self-select, and I try to remind myself where that's appropriate to do the same thing. Other advice I often give is just think big, ship small. "Think big, ship small." What's the smallest thing you can do to do that thing? But let's not, because we're trying to ship all the time and in small chunks, start thinking in small ways because it's really easy to get a little too incremental, a little too wrapped around the axle around optimizing a metric and miss the bigger picture, and so think big ship small is another piece of product advice I give.
 
-(00:35:02):
+**Paige Costello** (00:35:02):
 The last piece of advice that I would say that I like is more of a way of thinking. So this is a little abstract, but when employees join Asana, they get a book called The 15 Commitments of a Conscious Leader. It's led by the Conscious Leadership Group. They also get two-day training on some language and tools for how to effectively work with other people, and it's a really... For me at least, it was transformational because I learned some vocabulary and methods that I could share with my peers. One of the things that you learn is to be above or below the line, and something that is this concept of like, "Where are you? Are you above the line? Are you below the line?" If you're above the line, you're committed to learning. You're open and curious. Things are funny here, more playful. If you're below the line, you're committed to winning. You're committed to being right. Things are more black and white.
 
-(00:36:10):
+**Paige Costello** (00:36:10):
 All of us have days where we're having a conversation and we're really in that below line space where it's like, "No, it just is this way. There's no two ways around it." That concept of understanding your personal head space, and then being mindful of how you're operating when you're in that place really was great advice for me and also recognizing where other people were when it related to decisions we were making or context. It also helped me think about rejecting false trade-offs and challenging like... Effectively, there's this notion of how might the opposite be true, and that's a piece of advice that I give myself like this morning.
 
-(00:36:55):
+**Paige Costello** (00:36:55):
 I think it was yesterday, actually. I was like, "How am I going to do tomorrow? Tomorrow, I have to deliver the clarity pillar brief to the area leads and make sure they understand our stack ranked metrics, and they need to know exactly what our strategic priorities are and why, and they need nudges, and they need to be able to translate our voice of business and usability lists into those plans. I need to establish a perspective and make sure this is all written down and they really understand it, and I have a great conversation with them where I get open questions and they feel like they can really challenge my thinking. I also am having a podcast with Lenny in the afternoon. Ugh." Right?
 
-(00:37:37):
+**Paige Costello** (00:37:37):
 At first, it was like, "This is just too much. I should try to move or cancel one of these." Then, I asked myself, "How might the opposite be true?" I was like, "I can do both." It was just enough to pop the balloon because sometimes your brain is so accustomed to having a scarcity mindset as opposed to creating alternative options or seeing a different path. The moment I challenged myself and said, "How might the opposite be true?" my shoulders dropped. I felt more relaxed. I was like, "Oh, yeah, I can do both. It will be fine. We'll have a great conversation. I'm ready to show up, and be curious, and really engage with you on the topics that you've found interesting, and we'll just do that. So, "How might the opposite be true?" has been a really helpful piece of advice or line of questioning that I use with myself to make sure that I'm not taking myself away.
 
 **Lenny** (00:38:43):
@@ -304,7 +304,7 @@ How do you think about splitting up investment in AI exploration within the prod
 **Paige Costello** (00:40:24):
 We've had an ML team for quite some time, making sure that we have test prioritization models and notification prioritization models, and are making our product less work for people to use. But when it came to the massive leap forward in LLMs recently, we staffed a team to really prototype quickly, and discover what was possible, and just apply hypotheses outside of the typical norms of how we work. So they went straight to prototyping instead of going through that Double Diamond I was explaining earlier. What that meant was that we were really quickly able to say, "Wow, this is just so much better than we imagined and would never have prioritized it because we thought it would take so much longer." Then, in other cases, "That sounded good in theory."
 
-(00:41:18):
+**Paige Costello** (00:41:18):
 So skipping a lot of that to just really try it on for a size has been key, and then what we're doing is giving the teams with the most expertise in the customer problems. For example, status and progress reporting, the keys to that car and saying like, "Here's the starter. Here's the hypothesis. Here's how far we got with it. It's dogfooding. What do you want to do?" So we're able to nudge people without wasting time and build the skills locally within the teams that then move those experiences forward.
 
 **Lenny** (00:41:50):
@@ -313,10 +313,9 @@ I want to come back to the coaching topic. I had a few questions there that I mo
 **Paige Costello** (00:42:15):
 Intuit had excellent training programs, the APM program and their manager training. So, on the PM front, the biggest thing that they taught was around customer centricity, and it really started with the founding of the company. For anyone who works at Intuit or has worked at Intuit, they know that there's this story about Scott Cook watching his wife balancing her checkbook at the kitchen table, and staring at it, and saying, "There's got to be a better way, a software." So it was very typical for the product training at Intuit to be all about like, "How do you actually watch customers using your product or just doing the things they do, collecting the artifacts, knowing the workarounds, and using that experience to build opportunities for surprise and insight that then you can capitalize and create products around?" They also are very specific about how they define durable advantage and think about, overall, the product process from a place of customer insight through to the market landscape. So the PM program there was absolutely super thoughtful, especially for taking someone who has never PMed into being a super skilled PM.
 
-(00:43:37):
 They also have a wonderful manager training program, and I think the biggest thing that I took away from their manager training was really on the feedback slide. So delivering feedback is something that I think everyone benefits from, but for managers, it's so much more critical because if you don't do it, and you don't say what you mean, and you don't do it in a way that it can be internalized and acted upon, you really don't set up your teammates, your teams for growth or success in their careers. So their program for helping you think about like, "Okay. I'm going to convey this feedback as situation, behavior, impact. The situation is on Tuesday in that meeting at 3:00. Behavior, you interrupted me while I was saying this thing. Impact, made me feel like you weren't listening to me or made me feel like your voice was more important than mine, or impact, blah, blah, blah."
 
-(00:44:35):
+**Paige Costello** (00:44:35):
 It doesn't matter what the impact is because the way you've set it up is it's a subjective observation. It's not what the camera recorded, it's what you experienced. Therefore, it is true and valuable feedback, and it gets the conversation started such that you can then talk about next steps. That format and framing really helped me understand that delivering feedback isn't about being right or about getting the right information to the other person. It's about sharing the impact of different decisions that they're making. So, especially if you have to give feedback about, God forbid, what someone wears to the office, or how do you feel their work is, or how they're communicating or their body language, having an enough support where you can be really clear about what you're intending and the spirit behind that, but that it's formalized enough that people can really engage with it has been enormously helpful, and I still use it today.
 
 **Lenny** (00:45:35):
@@ -349,13 +348,13 @@ So you've worked with a lot of early product managers. I'm curious what you find
 **Paige Costello** (00:46:11):
 I would say this illusion that you have to be all-knowing and super confident sets you up to be in a place of advocacy instead of inquiry. So PMs who are newer in their careers or who are in a different space than they're accustomed to working really want to be pro really fast. What pro means is trying to cut that straight path, and that can reduce information and conversation that makes you smarter. So some of the challenges that some PMs face are feeling like they need to be the expert, they need to be the smartest person in the room, or God forbid, they think they're the smartest person in the room.
 
-(00:46:56):
+**Paige Costello** (00:46:56):
 Then, what happens is they're really doing that customer, or product discovery, or spec in a little dark room. Then, they show up, and they say, "This is it. This is right. I know it's right, and let's do this as quickly as possible." Everyone else says, "Wait. What? I don't know. I have a question," or they don't, and they still have a question, which is even worse. So I would say something that really holds PMs back is not being collaborative from a place of true curiosity like performative collaboration where they're not in a room or want to do a review, but ultimately, they don't really want the questions or the feedback.
 
-(00:47:40):
+**Paige Costello** (00:47:40):
 I think trying to make sure that you can be in a place of curiosity and openness because that will make your experience more successful is really important. Other people aren't always going to be right, but if you're present for it, you can ask clarifying questions. You can ask the question behind the question. You can hear the feedback, and then say, "Was that something that I must do, that I should do, or that I should consider?" You can actually develop a conversation that will move your relationship forward, and so I would say that's something that I think holds PMs back.
 
-(00:48:17):
+**Paige Costello** (00:48:17):
 PMs tend to be so ambitious and career-centric. There are so many good things about that, but I would say don't let the sound of your wheels drive you crazy. If you're present in your job, and you actually have fun with it and solve the problems, people will come out of the woodwork, say, "You're great, and tell your boss you should be promoted." You don't need to ask for a promotion. Your outcomes should speak for themselves. Yes, you should have sponsors and people who advocate for you, but a lot of that just comes from that raw connection to the work and to your team.
 
 **Lenny** (00:48:55):
@@ -364,10 +363,10 @@ Everyone I talked to about you is like, "Oh my god, I love Paige." I could see w
 **Paige Costello** (00:49:16):
 I would say that all of the advice I've given so far is directly related to things I've learned the hard way. So, especially as an IC moving into a management role, you aren't supposed to have all the answers. You need to ask better questions. You need to be thoughtful about direction and agency. So I would say one of the missteps here is knowing how to give guidance or direction in a way that doesn't feel like micromanagement because what you're trying to do is to teach a repeatable pattern instead of giving a precise instruction that can be used once, and then disposed of.
 
-(00:49:57):
+**Paige Costello** (00:49:57):
 So I think that's a pretty common manager path issue, but I think the faster you learn it, and observe it, and use techniques to manage it, the better. So, for example, I would go to my meetings with a stack of Post-Its, and I would write what I wish I was saying on Post-Its and see if someone else would say it first. Then, if by the end of the meeting, I had decided that I still had a Post-It or two that was worthwhile, I would say them. But you've got to police yourself because no one else will do it because no matter how accessible you think you are, other people know that you're the boss. They're not going to necessarily speak over you or challenge you directly.
 
-(00:50:42):
+**Paige Costello** (00:50:42):
 Another challenge I had is I'm a very optimistic person, and I like to look on the bright side. I'm very positive, and I think depending on the culture you're working with or depending on your team, sometimes they need to hear what's really bad, and they need you to be really real, and they need you to tell them like it is. Something I realized was that I had an experience where I didn't realize that people didn't think I was being authentic because they thought something was bad, and I wasn't talking about it, but it wasn't because I didn't think it was bad or didn't see. It was just because my nature was to say, "Well, I'm not going to talk about bad things because we're doing the things we need to do." As long as the plan is good, I wasn't really highlighting all the problems I saw or really pushing on those head on with my team, and so they felt like they didn't know what I was seeing or if we were saying the same things. That was really an interesting experience. Yeah, there were just so many. Yeah.
 
 **Lenny** (00:51:49):
@@ -382,10 +381,10 @@ I'm curious how you think about your career going forward. How far out do you th
 **Paige Costello** (00:52:50):
 I try to be really intentional about staying as much as leaving a role. When I think about my career as a whole, I try to think about skills or experiences I want to have as opposed to roles, or companies, or specific problems. So something that I think about is... Effectively, I evaluate whether I'm in a healthy role and in a good setup by asking myself about my learning curve like, "Is the steepness of my learning curve doing me a favor here?" because sometimes you might love the organization, love the problem, and feel like you're just not learning, or learning fast enough, or being challenged.
 
-(00:53:39):
+**Paige Costello** (00:53:39):
 That's something that I think is really important. So thinking about the learning curve, thinking about whether the environment is positively impacting your ability to grow your career and make an impact. So, environmentally, you might have not enough staffing or tooling, or have someone in the management team who is toxic, or have a peer who is blah, blah, blah, blah, blah. That stuff matters, and I think people don't talk about it or take it seriously enough that your environment should include people who are advocating for you, and it should just be a place where you feel you've got the right ingredients to set you up to do the good work.
 
-(00:54:24):
+**Paige Costello** (00:54:24):
 Then, the third piece is really around just the problem, the problem your product is solving. Is it fun? Is it interesting? I often like to think about passions are made, not found because I think people... We do this with nine-year-olds. We say, "What do you want to be when you grow up?" They look cross-eyed, and they say, "An astronaut. Just getting a vet. I don't know." There's this moment of panic, and I would say that being comfortable, saying like, "Go try different things, and see if the problem is interesting to you and if the problem is fun or interesting to you." It doesn't mean it has to be sexy. It doesn't mean the company needs to have a brand name. It just has to be something that you're curious about so that you do a better job at your job. So I would say learning curve environment and problem are things that I use to assess like, "Am I still on the right path, or should I consider an alternative?" But when I think about my own career, I really think about skills and experiences as opposed to roles. So I would say that that's more my frame of reference because otherwise, I think I am living in the future and not enough trying to make the most out of the career I'm living right now.
 
 **Lenny** (00:55:44):
@@ -505,5 +504,5 @@ My pleasure. Thanks for having me.
 **Lenny** (01:02:55):
 Bye, everyone.
 
-(01:02:57):
+**Lenny** (01:02:57):
 Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.

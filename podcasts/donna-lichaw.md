@@ -29,7 +29,6 @@ The most effective stories are the ones that we tell ourselves. They may or may 
 **Lenny** (00:00:46):
 Today my guest is Donna Lichaw. Donna is an executive coach, speaker and bestselling author. She helps founders, CEOs and executive teams level up their leadership skills and scale their impact while staying true to their mission, their purpose and themselves. Donna has worked with leaders at companies like Google, Disney, Twitter, Microsoft and Adobe, and she's also the author of the book, The Leader's Journey, which is what we spend our time on.
 
-(00:01:12):
 **Donna Lichaw** (00:04:29):
 Thanks, Lenny. It's exciting to be here.
 
@@ -57,10 +56,10 @@ You actually were a product manager in a previous life. You're also a designer i
 **Donna Lichaw** (00:05:25):
 Actually, it's funny, like all origin stories, there were actually multiple episodes, multiple moments that led me to an epiphany, but the biggest aha moment was when I was working several years ago, almost a decade ago at this point, with an executive team in Silicon Valley. And we were at a leadership retreat, and we were supposed to... At the time, I was a program on effective product leadership, how to be a great product leader, product executive. And the biggest thing that companies wanted at the time and teams wanted was their teams to be better storytellers. And it's still something we hear today, which is, "To be a great product leader or leader in general in any industry is you got to be a great storyteller." And so at the time, I was teaching and facilitating storytelling workshops and exploring that with teams. And it was a few people on this team specifically who I so appreciate their honesty and candor here, which is what this giant tech company is known for, very blunt people working there. And they pulled me aside halfway through the offsite, and they were just like, "Honestly, storytelling is not going to fix our problems. This is silly."
 
-(00:06:56):
+**Donna Lichaw** (00:06:56):
 And what they were able to tell me is that their leaders wanted them to be more effective by having greater influence. And these are terms that we throw around all the time. Be more influential and be a better leader, whatever that means. And what was happening on the ground with these executives was that they were all fighting. I'd hear, "Oh, the head of engineering is such a jerk," or, "This person won't listen to me," or, "My team is demotivated. And I get it, but they need to step up and work more." And there was just a lot of conflict going on here and there that storytelling wouldn't fix. When that happens, and I talk about this in the book a bunch, no one wants to hear your stories. You have to actually be able to connect with people and to work with people and feel good as a leader in order to really step up and lead. I didn't have an answer for this team at the time, and I left this offsite just honestly feeling terrible and not knowing what to do about it except telling them, "I think you got to go work with a coach because this is beyond my pay grade."
 
-(00:08:05):
+**Donna Lichaw** (00:08:05):
 But when I left that day, I just couldn't stop thinking about this team because I had a hunch that stories were still a part of something but not what they needed. Telling stories was not the answer, and so I ended up spending what now is the next decade figuring out, all right, how do you become an effective leader? And of course because I can't do anything lightly, once I went down that path, I ended up switching up my entire business. And now that's all I do is help people be better, more effective, confident leaders who really make the impact that they want to make.
 
 **Lenny** (00:08:39):
@@ -69,10 +68,10 @@ Along those same lines, what's interesting is you actually found that this idea 
 **Donna Lichaw** (00:09:21):
 We all as humans want to be the hero of our own story. It's how we live our lives, it's how we make choices, it's how we understand the world around us, and it's how we communicate back to the world. With leadership, it's much the same, which is we have a mission that we want to accomplish. No matter how big or small, it's something; we're driven to do something. If you're a leader, you want to be a leader. You have to be taking yourself and you have to be taking people somewhere.
 
-(00:09:55):
+**Donna Lichaw** (00:09:55):
 We also have obstacles, so that's a part of any great story. There are challenges. It shouldn't be easy. It shouldn't be so hard that you fail, that's a tragedy, but there are challenges, and it makes life more exciting. You don't do it alone. It's rare that a story just has a single individual. It happens, but that's not most of life. And there are other elements that I ended up uncovering when I looked deeper into what makes the most effective leaders effective, and the biggest thing is stories that we tell people, it's like the tip of the iceberg. And if anything, it even doesn't matter, I've worked with a lot of folks who their teams say, "Stop it with the storytelling. Stop talking at us." And they don't want any of that.
 
-(00:10:43):
+**Donna Lichaw** (00:10:43):
 But the most effective stories are the ones that we experience as we live life and that we tell ourselves as well because we have the ability by saying things like, "Oh, I'll never succeed," or, "Oh, she'll never go for it," or, "He's such a jerk." Or whatever the stories are, these are all stories. And they may or may not be true, they're usually not true, but our brain doesn't know the difference. It's the most powerful ability our brain has is to understand and see stories everywhere. And so once you can really understand that, you may as well leverage it to be that hero in your life. And even as I say it out loud, it sounds so cheesy, but it's true. This is neuroscience and psychology. We just want to be the heroes, and that's what our focus is.
 
 **Lenny** (00:11:36):
@@ -81,10 +80,10 @@ I want to delve deeper into that idea there. People listening to this might feel
 **Donna Lichaw** (00:12:12):
 And it's a little antithetical in a way because it goes against what a lot of us believe, especially if we have I'll say product backgrounds or just business backgrounds or tech backgrounds or anything where we've built things for people. For years, we've had this idea that we build companies in a user-centered way where, all right, build for the customer first and all else will follow. And there's some truth to that on the one hand. And I used to think leadership was the same, which is, well, it's not about you as a leader, it's about who are you bringing along on your journey? And how do they need to be heroes? So how do you enable everyone you work with and everyone you want to follow you to join you and feel amazing with it? That's the user-centered approach where it's not about you, it's about who you're bringing with you and the impact you want to make.
 
-(00:13:13):
+**Donna Lichaw** (00:13:13):
 But what I learned is that it doesn't work that way. And you need to flip that, which is when you start with you first at the center of the equation, and then I'm going to do... Everything for me is a diagram. I'm thinking of concentric circles. Ken Blanchard has a great model for this where you start with you, it's the inner circle, then you are able to lead yourself, then you can lead others. It extends to one-on-one relationships. Then once you've got that, you're able to lead groups, teams, and then outward towards the business.
 
-(00:14:00):
+**Donna Lichaw** (00:14:00):
 When you figure that out and you come from the inside out, it's much, much more powerful because it's not selfish like I would've thought years ago, but it's purposeful. You, as human, we all are driven by a mission, by purpose, by a reason for what we do. And when we're able to have that power us, it then empowers us to connect with others so that we can bring it to life. And especially in a business context, but this is the case in anything, communities and family, but especially in business. It has to start with you. You need fuel from somewhere. And if it comes from without, it's like an eggshell that's just ready to crack. It's not sustainable if it comes from outside.
 
 **Lenny** (00:14:49):
@@ -93,7 +92,7 @@ Can you give an example of someone you worked with that changed their story and 
 **Donna Lichaw** (00:14:58):
 I can think of a CEO I worked with a few years ago who on the outside was so put together. He was the CEO of a billion-dollar company, successful, raised money like no one's business, was able to get people excited about what he was building, join him. And when we started working together, he had recently hired members of an executive team that were just superstars from Silicon Valley and just incredible. And they were so excited to work with him. He was so excited to work with them as well.
 
-(00:15:42):
+**Donna Lichaw** (00:15:42):
 But on the inside, the story he kept telling himself was he's too nice. Nobody listens to him was another story. "People don't take me seriously," was another story. And then there were what I call horror stories. This is not a scientific term by any means, but horror stories that he told himself were things like, "We're never going to make it," or, "They're never going to listen to me," or, "I'll never learn to be a real CEO. And the problem with stories like that is they end up taking over your identity, they shadow and cloud your every day and actions you take and interactions you have with people. And when you focus on them so much, they very well will become true. That's one example. I could tell you a little more about that, what we did about it.
 
 **Lenny** (00:16:45):
@@ -102,16 +101,16 @@ Yeah, that's exactly what I was going to ask. Yeah, if you could share what you 
 **Donna Lichaw** (00:16:55):
 Perfect. In this case... And this is like everyone I work with. And this is absolutely something that everyone listening and everyone in the audience can absolutely do is take a data-driven approach to the stories that you tell yourself. For example, the story, "I'm too nice," it could be true, it could not be true. How did we get down to the bottom of that? In this case, what we did is I went out there and talked to his team. And this is something you can do for yourself as well. If you're extremely busy, you can have someone else do it for you. And I found out how people actually experienced him and his leadership. And I didn't hear he's too nice, I heard he is so heartfelt and so caring. And that's a really cool thing. How rare is that to hear about a CEO, especially a founder? Oftentimes you hear the opposite, which is not really true. Usually when founders are not nice people, they're insecurity's at play. But in this case, yeah, people were like, "We love him. He's wonderful. That's why he recruited us." And so great, all right, validated and a little debunked. Really nice, but not too nice. That was not a problem for anyone.
 
-(00:18:31):
+**Donna Lichaw** (00:18:31):
 Then we'd hear things like... Okay, one story he told himself was, "People don't take me seriously. They don't listen to me. What's going on? I need to command respect and they need to just do what I say." And I hear this all the time. I'm using this one example, but this could be anyone that I've worked with. And what we heard from people instead was it's not that they weren't listening to him, but when you're hiring super senior, whip smart executives to work for you, they don't want to be told what to do, they want to have a grand vision that they're excited about, they want maybe some goals to latch onto and help possibly with a strategy to get there, although probably they can got the strategy all on their own. And they want to then show you how they can help you and the business meet your goals and align towards that vision so that you can build the company that you want to build.
 
-(00:19:35):
+**Donna Lichaw** (00:19:35):
 That story, "No one listens to me," it was the wrong story to be telling. What the actual story was is that people wanted him out of their business and wanted to feel empowered doing their C-level and super senior executive level work. "But we don't want him to be absent because when he does that, it doesn't work. And it's very frustrating when he just disappears for two weeks. So we need him involved, but want him to give us problems to solve. Give us a vision, give us problems to solve and let us do it for you."
 
-(00:20:10):
+**Donna Lichaw** (00:20:10):
 And so they were able to write a better ending of that story together. It was exactly like user research of any kind or customer discovery, which is you find out what could be possible from your customers and then ideally you co-create a better ending together. If you're building products or services, that's how you do it. If you're a leader, you do it by showing up and helping others do what they need to do in a way that feels good for you and that aligns with how you want to be doing things.
 
-(00:20:44):
+**Donna Lichaw** (00:20:44):
 And so this is one example, but I find using real research and data and actually talking to people is most effective. There are other ways to take best guesses, and I'll use the product metaphor again, which is you can try things and experiment and then see how it works and not talk to your users, but you should probably talk to your customers, in other words, your colleagues and everyone who works for you, and really find out what is the true story and what is possible.
 
 **Lenny** (00:21:19):
@@ -120,10 +119,10 @@ There's all these stories that people believe about themselves, and to your poin
 **Donna Lichaw** (00:21:48):
 Absolutely. There are times when the stories that we tell ourselves are true. And when we go out and find out what's possible, it is something that we're doing that needs to change or isn't working. And so one example is, and this comes up sometimes as well, one executive who I worked with once kept getting this feedback that she was too quiet. And when we went out and got feedback, it was true. People were like, "She needs to speak up more." And this is becoming a problem because she was so quiet that her team thought she was not interested in them. And she would just sit back in meetings, not say anything, and they were like, "God, she sucks. This is the worst boss ever. I don't even want to be at this meeting. And why is she here? Why am I here?" And it really was detrimental to them all working together.
 
-(00:22:57):
+**Donna Lichaw** (00:22:57):
 And then she was frustrated because she was always wondering, well, why are they not performing? They're not stepping up. And so it was frustrating all along. And it was true, as far as they saw it, her not speaking up was the problem. But when we got down to the bottom of what was really going on for her and not speaking up at these meetings is she was just listening. Her processing style was she had to listen, and then maybe a few hours later she'd have thoughts. And so even though the team said, "We do want her to participate," what they really needed to know was it didn't have to do with speaking or not speaking, what they really needed from her was to know that she was listening to them and that she actually heard them and was going to do something about it, and that she was quiet in these meetings, she was not checked out. And so simple solution for that, she could start trying to yell more and talk over people and be obnoxious, but nobody wants that either, and so she just started communicating with them more about, "Hey, this is my style. I'm a little slower. I often need a couple hours to really process things. I'm here, and I want you to know that."
 
-(00:24:12):
+**Donna Lichaw** (00:24:12):
 And the irony of establishing those lines of communication with your team when they're not getting what they need is that you often end up doing the thing that you've been trying to do but failing to do anyway. Because she ended up talking more with her team just in communicating with them about her style, and then they started communicating their styles with her and with each other. And this is something that, it's not in the book, but you might've heard of this idea of a personal OS that a lot of us like to have, which is, "Hey, these are my work styles. This is how I process, this is how I do things. These are great ways to work with me, and here's how I'd love to work with you." And they ended up doing a lot of that, and worked out really well. But it was true, she was not speaking up, and it was having a detrimental effect. But the answer was not talking more, it actually was listening more and just having a better relationship with people.
 
 **Lenny** (00:25:09):
@@ -135,7 +134,7 @@ Oh, I like that too.
 **Lenny** (00:25:17):
 Yeah, isn't that great? It sounds like there's these two buckets, it's probably more buckets, but one is a story of yourself that is not true that you can disprove by looking at data, talking to people, and then there's almost a story people have about you that they don't quite get what's going on. And then you could change their story by communicating, "Here's what I'm really doing. I'm actually just listening and I'm actually really deeply paying attention."
 
-(00:25:41):
+**Lenny** (00:25:41):
 If we pick an example, say imposter syndrome, which comes up a lot on this podcast where people feel like, "I am an imposter in this role. I have no idea what I'm doing. It's all going to crumble if I mess up." Say someone has that in their head, everyone can tell I am an imposter and it'll all crumble. How would you recommend someone that this is real or not to understand is this a story in my head or is this real? And what do people actually think? Do you go talk to people? How do you recommend people go about that?
 
 **Donna Lichaw** (00:26:15):
@@ -147,10 +146,10 @@ I'm good enough, I'm strong enough, and gosh darn it, people like me or love me.
 **Donna Lichaw** (00:27:08):
 There you go. It's like you could do that, and it's all very mechanical, and there's ways to prop yourself up, but what if you took a counter-intuitive approach and looked at that story, I'm an imposter, and instead asked, "Okay, that's a good story. How is that serving you?" Imposter syndrome, it's something everyone has at one point or another. When we default to these behaviors of, "Oh God, I'm an imposter. Okay," over and over and over again, I know it doesn't feel good, but we default to that because it's serving us in one way, otherwise it wouldn't become a habit. And I always think of habits as an itch. If you have an itch, you scratch it, you feel better. There's a reason why we scratch itches; it feels better. If you do it too much, it hurts.
 
-(00:28:09):
+**Donna Lichaw** (00:28:09):
 And something like that, telling detrimental stories, have that impact. But when you can intercept them at just the right time and say, "Okay, what if that is true? How does it serve me to constantly say, 'I'm an imposter whenever anything gets hard?'" One co-founder I worked with a while back, she did this whenever things got too hard. And then she was convinced, and founders have this a lot, "Who am I to be running this company? And what am I doing here? And oh my God, I can't be doing this." But when we looked at how that habit of calling herself an imposter served her, what she realized is that every time it kicked in, she worked harder. And it just meant she was hitting some kind of a growth edge. When she would jump into action, she would learn something new, she would read 20 books, she would go out, take a class, she would listen to podcasts and on and on. And she would get better at this new thing, it was fun for her, and then she would feel less like an imposter over time, so it was a very functional thing for her.
 
-(00:29:32):
+**Donna Lichaw** (00:29:32):
 The problem is when she did that too much... I work with a lot of women who this is the case for. She often did way much work. And so she took on emotional labor for other people. She did 10 times as much work as she needed to do, actual work. In her role, she was playing COO and CFO and CEO. And it's just like she didn't need to be doing all of that. And so on a spectrum of it's actually helpful, give yourself a pat on the back for jumping into imposter zone every time things get hard to the other side of the spectrum, which is, okay, but when it's too much, you burn out. You're doing way too much work for other people. You're falling into these unfortunate conventional gender roles that doing extra work you don't need to, so you want to find a happy medium. But I think that the trick is, with imposter syndrome, to not deny it, to embrace it as much as you can, but not embrace it so much that it ends up holding you back. Yes, functional. Even things that we think are bad for us are actually good.
 
 **Lenny** (00:30:49):
@@ -171,13 +170,13 @@ What are some examples of other types of kryptonite that you find leaders have? 
 **Donna Lichaw** (00:32:45):
 They're the kinds that you should avoid and can avoid. For example, scheduling things is my kryptonite, but I do meetings for a living. And I love being in meetings, strangely, and so not scheduling is not an option, but there are ways around it. I automate everything. And some people hire assistants. And there are ways to do it. That's the kind that you're better off avoiding. There's nothing that serves me about having to schedule things or my inability to schedule things properly. How is that serving me? You know what? I don't care. It doesn't matter. Just the kind that you need to avoid.
 
-(00:33:30):
+**Donna Lichaw** (00:33:30):
 Or you could say toxic people or people who just don't add anything to your life. There are kinds of just like, "All right, done. Moving on." But then there are the kinds that it's usually on the inner kryptonite side where you can look at, "Okay, well how does this serve me?" And so wide swath of people example is dyslexia. I work with a lot of founders, CEOs and senior executives who are dyslexic. It's very, very, very common, especially for CEOs. You could say, "Well, that's kryptonite, having to read things or do things with text." And it can feel like that to a lot of people, yet when you look at the science of something like dyslexia, it's not so much an impairment, it just means that your brain is operating at a different level in a different way than most people.
 
-(00:34:42):
+**Donna Lichaw** (00:34:42):
 Same thing with ADHD. And you could extend it to autism and ton of other things as well. But when you're dyslexic, you're thinking spatially, you're thinking big, you're thinking visually, you're not... Yes, you mix up letters or you're struggling with big blocks of text; that's fine. If you're founding a company, you're not in documents all day long anyway probably, so that ability to think big and spatially and visually is probably how you created your company in the first place, or if you work at a large corporation, how you catapulted into executive leadership that way because you're a visionary and you do all these things.
 
-(00:35:23):
+**Donna Lichaw** (00:35:23):
 I think kryptonite, the inner kind of kryptonite, that's how I like to think of it, which is you think it makes you weak, but when you can look at how it serves you, it's often not the case. It could be something that is often classified as a disorder like dyslexia, ADHD, and it could be quirks like the one earlier, "I'm too quiet." Well, no, she was just a really good listener. She just didn't realize that she had a poker face on when she was listening. And no one knew she was listening. Everything, just look at how it serves you. It's the kind you need to avoid, the kind of kryptonite that you need to really look at and embrace. And once you embrace it, just like with the superheroes, it becomes ideally something that's useful in small doses like Superman, or it could be something more like Hulk, which is you could say his kryptonite is his anger, but that's also his superpower. And he can't get rid of it, or if he does, he becomes Mark Ruffalo being really boring like in the latest Avenger movies and he is all meditating.
 
 **Lenny** (00:36:31):
@@ -189,13 +188,13 @@ Yeah, I don't know what the point of that is. Yeah, that's how I see Kryptonite.
 **Lenny** (00:36:41):
 The flip side of kryptonite is a superpower. And I definitely want to spend time here. I'm a big believer in this, you are too, of just how important it is to lean into your strengths and identify what you're better at than most people and use that as your way of getting ahead versus trying to, say, just remove these kryptonite/things you're not good.
 
-(00:37:06):
+**Lenny** (00:37:06):
 For me, it was really a big deal. I actually worked with a coach while I was working. And this was in the biggest step changes for me is just realizing I'll never be amazing at X, Y, Z, but it turns out I'm really good at these things, and so let me just use those things to achieve the things I'm trying to do. As one example, I'm never going to be an amazing public speaker. I hate that stuff. Even though I do this podcast, it's not my strength. And it turns out I much prefer writing and sitting there and thinking, and that's what led to this newsletter. I started doing the thing that was pulling me and was easier for me and ends up being really successful because that's another way of achieving the same thing, it turns out. Here's the question. Why is it so important to think about your superpowers? How do you identify your superpowers? And just how do you think about this area?
 
 **Donna Lichaw** (00:37:53):
 On the one hand, there's so many studies that show that when we play to our strengths, we're much more effective than when we try to fix what's broken. It's a waste of energy to fix what's broken for the most part. But when you can amplify your strengths and figure out how to use them productively so that you can fulfill your purpose, meet your goals, do what you need to do in life and bring others along with you, it's just that you're such a bigger impact that way.
 
-(00:38:31):
+**Donna Lichaw** (00:38:31):
 I'm going to give you an example. And it's funny that we're here talking about this because a while back, I remember we first met over email. I was thinking of resurrecting my newsletter. And I hate writing. And I've written two books; I hate writing. But more than hating writing, I hate email. I hate sending emails, reading emails. I really struggle with it. But yet I have this newsletter that people love and people were begging me to send more of over the years. And at the time, I was like, "Oh, maybe I'll dusted off." And I remember emailing you about this and asking if we could have a call because I had questions about newsletters. And your answer was, "No, no, no, no, no. No calls."
 
 **Lenny** (00:39:23):
@@ -220,7 +219,7 @@ But it was, "Happy to answer any questions you have. Can you shoot me an email?"
 **Donna Lichaw** (00:42:15):
 Gosh, I see this all the time. I especially see this with founder CEOs because there's this very heavy misconception that when you are again catapulted into some kind of senior leadership position, that you're supposed to be a certain way and you're supposed to be loud and opinionated and controlling and tell people what to do, but I've worked with some amazing CEOs who are just incredible listeners instead. And it's the same thing, which is they embrace what works for them and they don't try to be what they're supposed to be. Well, they have to learn that.
 
-(00:43:01):
+**Donna Lichaw** (00:43:01):
 Bob Iger as an example from Disney. I haven't met him. I know people who've met him. And I just always hear, "Such a sweet person. So nice and such a great listener." You can control the world and do it in your way. And so yeah, I see this all the time, any of your strengths, they operate again on that continuum with kryptonite. But if you can figure out how to leverage them and really be comfortable with them, cool things happen, cool things happen.
 
 **Lenny** (00:43:31):
@@ -235,16 +234,16 @@ Okay, how does somebody identify their superpowers, their strengths? I know ther
 **Donna Lichaw** (00:44:04):
 There are tests out there. I have personally not found them as helpful, but some people love them. And so if you've ever taken a StrengthsFinder test or there's a V-I-A character strengths test I think it's called. Those are the two most popular. And you can just take a multiple choice quiz and it'll tell you what your top five strengths or characteristics are. And I don't find it useful because if I just get a list of things, I will never remember what the list is. And it also has no context for me, and so what I do and what I find works better for my clients as well is to pull your superpowers out of your stories from your past and your present, and then eventually figure out how to apply them and transpose them to your future.
 
-(00:44:58):
+**Donna Lichaw** (00:44:58):
 But if you look at your peak experiences from life, from work, but especially from life... Because even if you want to be a better leader in a work context, there's a difference between work and life. It's very blurry, so you're better off not separating them. But if you look at your peak experiences from your past, I would go back to when you were a kid, what's something you did when you were a kid, like a project you worked on or something you were a part of that completely, totally lit you up and that you were so excited about? And I would then look at something from your more recent past. What's a project or something you worked on in the last maybe 10 years that just jazzed you up and you were just so excited to do? And then I would also look at just how did you get into your line of work, the thing that you're doing now? What's that meandering path?
 
-(00:45:59):
+**Donna Lichaw** (00:45:59):
 And when you can look at these three stories as moments in time and you can lay them on top of one another, what you see at key moments is your superpowers popping through. And they're the things that empower you to make an impact, they are the things that do make an impact. And so an example I'll give you is one of... God, another executive I worked with a while ago, she kept being told in this dreaded 360 reviews at her company, they were obsessed with... This is another big, big tech company. They were obsessed with superpowers at this company. And so she would get these 260 reviews from her team telling her what her superpowers were. And so they kept saying, "Attention to detail." And she was like, "What on earth? I hate details. That's my kryptonite. I cannot deal with details," yet they kept telling her, "Wow, you're so great. You have this attention to detail." And then they kept giving her more detail-oriented stuff to do. And she's like, "I should be doing strategy and high level stuff. What is happening here?"
 
-(00:47:22):
+**Donna Lichaw** (00:47:22):
 And she could say, "My strength is strategy." And I hear that all the time. "I'm a strategist." What is that? It doesn't even mean anything. That's not a superpower. I don't know, that means nothing. But when we looked at her past and her stories, what we were able to pull out is that she was really great at connecting things together, connecting themes, connecting pieces, trends and connecting people; connecting ideas together, and then connecting people to ideas. That's when she was happiest and that's when she was most effective.
 
-(00:48:04):
+**Donna Lichaw** (00:48:04):
 And so eventually, that being a connector, it was a superpower, one of her superpowers. It also became part of her identity. And then over time, she was able to shed the great attention to detail thing as she just started embracing that ability to connect. And it made her much more effective at her job in the end. Yeah, look to your past and you can pull out key moments and see what your superpowers are.
 
 **Lenny** (00:48:30):
@@ -301,7 +300,7 @@ What I'm thinking about as you talk about this is I was very shy my entire child
 **Donna Lichaw** (00:51:55):
 When you can look at that in context, what you could see is you could see how it's helped you through life, even if it came from adversity. I'm sure you can also see times when that has not served you and when over indexing on, "I'm going to do it just because I can do it," has actually done a disservice to you. And so that's how you end up using them, which is you really look at, all right, from here to where I now want to go, how can I use this? And what do I need to watch out for if I'm going to over index and use this too much? Yeah.
 
-(00:52:40):
+**Donna Lichaw** (00:52:40):
 Another blanket example that I'll give is problem solving, this keen ability to solve problems. I work with a lot of high achieving especially founder CEOs who are amazing at solving problems. And that's how they got to where they are. It's usually why you start a company. Well, for the rest of us, you do it because you want to see if you can do it. Otherwise, it's just to solve a problem. But when you're a super senior executive, at some point you can't be solving problems for everyone. And if you're just in the weeds solving problems all day, that's when you're not doing your real job and you're going to be the whole team and your whole company nuts. And so you have to figure out, okay, if this keen ability to solve problems is a superpower, how do you apply it differently?
 
 **Lenny** (00:53:37):
@@ -358,7 +357,7 @@ This reminds me of a Steve Jobs quote that I love of... His advice is just, "If 
 **Donna Lichaw** (00:58:21):
 Yeah. I think there's something there. And actually, to bring this back to kryptonite, if it's something little, like let's say Zoom fatigue for example, I know it became definitely a topic when the pandemic hit a bunch of years ago, but I've been working remotely for, God, years, years, and even pre-pandemic. And I'm in meetings all day long. I love it. I love working with my clients. And they're all over the world, so we can't always travel to be with them. We do sometimes. They can't always travel to be with me. But the video's the next best thing, but it can be exhausting. And so does that mean I'm not just never going to have video calls ever? No, because I love what I do, and so I've discovered little hacks for that. One, which is don't schedule too many meetings a day. Great. Do lots of active stuff in between gym walks, whatever, try to get in-person social time, no meeting days.
 
-(00:59:34):
+**Donna Lichaw** (00:59:34):
 And for during meetings, right here, I've got one of my squishies. There's the neurological thing with Zoom where we're just getting stimuli through our eyes and through our brains, but we're not getting physical stimuli, the same I would be getting if we were in a room together hanging out. Even having you just be on the other side of the room and we were chatting, it would be a very different physical experience that would close that circuitry for me and leave me more satisfied as opposed to on Zoom, my brain's on the lookout for something. And so I, a lot of my clients do this too, fidgets help ground me when I'm on Zoom calls. And it's like, okay, great. There are things you can manage, but yes, like that Steve Jobs quote or idea is if, God, if you really don't like and are getting energy sucked for most of what you're doing and it's constant, you got to change your situation.
 
 **Lenny** (01:00:43):
@@ -391,7 +390,7 @@ Okay, there's just a couple more things I wanted to touch on and then I'll let y
 **Donna Lichaw** (01:02:23):
 I trained with Gestalt coaches and therapists when I moved into coaching. Gestalt psychology and Gestalt therapy, the idea is that... Well, it's a lot of what I talk about and especially in the book, this idea of when you want to create real lasting powerful change, you don't do it by forcing change to happen, you instead do it by embracing what is and what's working and then figuring out how to leverage that. And so it works for individual therapy, it works for coaching. It also works more broadly for organizational change and giant transformational development projects or initiatives or any kind of change. But one of the theoretical underpinnings there is when you do understand what's working and you start to get an idea of what's possible or something that you want to go try or do or create or make happen, you don't just go and change everything or do it all at once, you take one tiny step and run a little experiment to get data.
 
-(01:03:41):
+**Donna Lichaw** (01:03:41):
 And so the way I work and the way I learned to work, at least through Gestalt coaching and Gestalt therapy, was you don't leave a session with me without having tried a little experiment first. The analogy there is we would call it an in the room experiment versus then get out of the building and do an experiment. And if you subscribe to, I guess I'm going to call it lean methodology. Although I feel like these names change all the time, and oh, that's so 10 years ago. And I don't care what anything's called, but the idea of experimenting and getting data and then using what you learn to make informed decisions on how to change things and then how to build things and how to make things even more successful, it works for the digital products that we build, it works for the businesses that we build, and it works for ourselves. And ideally, you do it for all the above. And so anything you think is true or you want to do, it's a hypothesis until you test it. And you go out, get data, and then you can do a bigger version, bigger version, bigger version. It works with human psychology and all the things we want to create and learn in life just as well as with products.
 
 **Lenny** (01:05:08):
@@ -400,19 +399,19 @@ Is there an example of one of those little experiments you ran in a session?
 **Donna Lichaw** (01:05:10):
 Bring us back to the example of that one executive from earlier, to keep the continuity here, who thought she was too quiet and her team was complaining about her. And actually the irony, often when people come to me with things that they're embarrassed by, on the outside, she was actually quite loud. As a person, she was really loud and brash and all these things, it's just that in terms of her team, they didn't like how quiet she was in meetings. Especially that dissonance there was confusing to them because she was so loud and boisterous and energetic. But using that as an example, I remember when we first realized that the reason why she was so quiet in meetings is because she was spending a lot of time doing deep listening.
 
-(01:06:04):
+**Donna Lichaw** (01:06:04):
 She started to chill out a little bit about it and stop beating herself up as much and started realizing, "Oh, that's a good thing. Why am I so insecure and getting so angry at myself for doing this all the time?" That's good. She started to chill out a little bit, but then the idea of a bigger experiment was in your next meeting later this afternoon, see what it feels like to sit there and just listen for an hour, just see what it feels like. And then see what you make of it, and then we'll figure out what to do about it. But just see what it feels like to listen and be in awe of, "Wow, I'm really listening."
 
-(01:06:47):
+**Donna Lichaw** (01:06:47):
 And so that would been a get out of the building experiment. But the idea of doing that petrified her, because she's like, "I can't sit for a whole hour just being like, 'Yeah,' patting myself on the back. 'I'm a good listener. I'm a good listener. Look at me.' Or not even good or bad, but wow, I'm really listening." That's all I ever want from people is just this radical appreciation, this awe of, wow, I'm doing this. Everything changes when you figure that out.
 
-(01:07:17):
+**Donna Lichaw** (01:07:17):
 But we decided to run a little experiment because why waste a whole hour of her life when we could just do something in 30 seconds in the room right now? And so we tried a little role play of, all right, what would it be like to just sit here for 30 seconds? And I talked about I don't know what. And just listen to me. We're having a meeting. What does it feel like for 30 seconds to do that? And we did that. And her answer was, "That was terrifying. That was God awful. Oh my God, I have to do that for a whole hour?" And eventually over time, it got easier. It was very uncomfortable.
 
-(01:08:05):
+**Donna Lichaw** (01:08:05):
 This is where I'll bring up the whole superhero analogy. Again in superhero stories, when superheroes discover what their superpowers actually are, they don't just say, "Oh, thanks for this gift," and then run and save the world. Every superhero has a really hard time accepting, "Oh, this is my gift? Hell no." Or, "Wait, what do I do with this?" And they wreak havoc and they make a mess and it's uncomfortable. And even Superman tries to get rid of his superpowers often because he doesn't like being super. And so it's hard to know what you're really, really great at.
 
-(01:08:45):
+**Donna Lichaw** (01:08:45):
 But when you can run little experiments that get bigger and bigger over time and really learn how to... Whether it's embracing your superpowers or anything. Let's say there's something you want to try, something scary. Or look at me with my superhero supply kit. And I was like, "I really want to build a gift box. Let me prototype that." Okay, fine. Five years later, have I done anything with it? No, but I built it. I saw what it's like. It felt good. And then as I got bigger with my experiment of thinking about how can I mass produce this? Where would I sell it? What about taxes? Oh, God. And not for me. And that's fine, so I give them away as gifts. But whether it's product or you or your business, small experiments, get data, go bigger, adjust, iterate, all of it. You will accomplish incredible things.
 
 **Lenny** (01:09:39):
@@ -421,10 +420,10 @@ And I think a lot of the power there is you feel like, "Wow, there's something n
 **Donna Lichaw** (01:09:49):
 Yes. And I think the biggest difference that took me a long time for me to learn is that as opposed to product development, you're testing things not just how is it working and what are the numbers? Well, even with product, we're not just looking at numbers all the time, but when you're experimenting with yourself and with people you work with and with your teams and with your companies, you run it through three filters. And this is not my term, but I'll say head, heart, hands is what I like to think of, which is head, okay, how's this going? What are my thoughts? You might think, yeah, okay, I'm listening. That's fine. Okay, next. Emotionally, how is this going in your heart? Wow, I'm terrified. This feels awful, or this isn't so bad, or whatever it is. Or it might be, no, that's fine. I hear that a lot. "That was fine."
 
-(01:10:52):
+**Donna Lichaw** (01:10:52):
 But then how does it feel in your body? Our bodies are ultimately where we take in our stimuli and then store all of our experiences. And our body also tells us what next action we should take. And if you run an experiment and scan your body and it's like, "Yeah, that felt fine. And then how do you feel in your body? "Oh, numb." Well, that will tell you something.
 
-(01:11:19):
+**Donna Lichaw** (01:11:19):
 Or I hear this all the time, "How do you feel?" "My hands are on fire." Or I was working with one client yesterday, and I think she said something like, "That was fine," and her whole face turned bright red. And then after a minute we were able to say, "Okay, what's going... Fine versus your face turned bright red. What happened there?" And then she realized, "Oh, I'm burning up. This is not okay." Yeah, run it through head, heart, hands. Life is like product thinking and it's also not. We have to go deeper and more broad with our experiences, and then we'll learn the most and be able to make the most informed, amazing decisions. And this is so cheesy, but live a good life and make an impact and be a great leader and do all the things you want to do that way.
 
 **Lenny** (01:12:17):
@@ -439,13 +438,13 @@ Okay, let me ask you a question that my colleague suggested. She gave me a few s
 **Donna Lichaw** (01:13:06):
 Start with the ending. Come up with how you want things to turn out, and then work your way back. And start as far out as you want. It could be decades from now, it could be five years from now, it could be three years from now, it could be a year from now, it could be a quarter from now. It could do all the above. And really imagine. Close your eyes; imagine you're there. Engage all your senses. What do you hear? What do you smell? What do you see? Who do you see? What do you feel emotionally, physically? And what are you doing? What have you accomplished? What's amazing?
 
-(01:13:45):
+**Donna Lichaw** (01:13:45):
 And then if you've got something exciting, go back to the beginning and then imagine how you got there and just write that journey out. If you think of it as an experimental roadmap, then start thinking, all right, what's the first thing I need to learn to know if this is right? Work your way towards that and onwards.
 
-(01:14:15):
+**Donna Lichaw** (01:14:15):
 If you do that and you're like, "I have no vision," which I remember is what happened in this case, you sit with it for longer. You can't write that journey if you don't have that ending. And so you sit with it for as long as you need until you get it, and then you create it. And again, it sounds so cheesy in a way. It's not like I'm subscribing to this anything you want in life, you just say it and accomplish it. I know life doesn't exist like that, but dream it, see it, and then start taking steps to get there. What you end up creating will very likely be very different than you ever imagined. But this is what's going to fuel you. We're human, we're visual creatures. And so yeah.
 
-(01:15:08):
+**Donna Lichaw** (01:15:08):
 And I have the whole mission section of the book and I have lots of choose your own adventure options for troubleshooting and the pitfalls to look out for. But yeah, that's my long-winded answer. Envision it, then figure out how you might've made it happen and go make it happen.
 
 **Lenny** (01:15:27):
@@ -496,7 +495,7 @@ Next question, do you have a favorite interview question that you like to ask? U
 **Donna Lichaw** (01:19:10):
 The question I always ask when I'm interviewing clients. Because if I'm not excited about what you you're doing, we're not going to work together. Yeah, I want to know what that is. And so imagine it's a few years out and you've had the best however long, year or three years of your life, what would you be telling me? And I like to add a twist to that, which is from Benjamin Zander in a book called The Art of Possibility, where with his students, he used to say, "Give yourself an A. If you could give yourself an A at the end of the semester, what would you be writing? Write the ending." And so I love doing that with clients, just seeing what could be possible that we could create if we work together?
 
-(01:20:10):
+**Donna Lichaw** (01:20:10):
 Same thing with job candidates, although it's reminding me, one of my first jobs I ever got out of college, this is in the early .com days, I remember my then who became my boss, he asked me that question when he was interviewing me, where I saw myself in five years. And I remember at the time, my answer was, "Not here, and hopefully making documentary films." And this is like a .com job, but in hindsight, I can't believe I answered it that way. I was like, "Yeah, I'm going to be doing something else in five years." And he loved it so much that he hired me on the spot. And we're still friends many decades later. Yeah, that's my favorite interview question all around.
 
 **Lenny** (01:20:55):
@@ -535,7 +534,7 @@ Amazing. Do you have a favorite life motto that you often find yourself coming b
 **Donna Lichaw** (01:22:04):
 It's a phrase that I got from one of my mentors, and I teach it to all my clients, which is... Her catchphrase is, "Isn't that interesting?" And I have it as a sticky note, a physical sticky note on my computer monitor to remind me, which what it reminds me to do is get into what Gestalt folks call an optimistic stance. And I'm a chronic, serious, acute pessimist. Anyone who knows me, I'm cranky, but I love this reminder to be in this optimistic stance. Again, not that Stuart Smalley, "Wow, everything's great. Woohoo," but it's a kind of radical appreciation. Not isn't this good or bad, but wow, I just stubbed my toe and it really hurts. Isn't that interesting? Let me feel that throbbing toe. Or, wow, someone on my team just talked over me in a meeting 20 times in the last hour.
 
-(01:23:14):
+**Donna Lichaw** (01:23:14):
 Actually, this happened with a client recently. I was there at an executive team meeting, and someone kept talking over the CEO over and over and over again. And often when that happens, you bark right back or you get angry or you get quiet or whatever it is, but when you can really fully appreciate, isn't that interesting? My shoulders are really tensing up right now. Wow. Whatever's going on. You often have more informed... Not often. You will always have more informed, mindful actions that you can take or not take. You can't pay me to meditate or anything or do yoga, but mindfulness, yeah, if you could just think to yourself, isn't that interesting? anytime something extreme happens in life, you will be shocked at what you learn and at what you do accordingly.
 
 **Lenny** (01:24:10):

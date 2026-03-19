@@ -29,20 +29,19 @@ If something is 99% done, it's closer to 0% rather than 100%.
 **Lenny Rachitsky** (00:00:53):
 Today, my guest is Dmitry Zlokazov. Dmitry is global head of product at Revolut, which is a finance super app offering customer savings and checking accounts, crypto, investing, joint accounts, even mortgages. Not only was it last valued at over $60 billion, but in the research that I've been doing into which companies hire and incubate the best product managers, Revolut was right at the top alongside Palantir and Intercom. And so in our conversation, we dig into what Revolut has learned about producing and hiring great product leaders, including a focus on ownership, having people solve really painful and complex problems while making the experience wow and lovable by users. Also indexing towards hiring really smart and driven people early in their career versus people with a ton of experience in the space and so much more. If you're looking for a job that will accelerate your product career or want to help your product team level up, this episode is for you.
 
-(00:01:48):
 **Dmitry Zlokazov** (00:03:46):
 Hi, Lenny. I'm happy to be here.
 
 **Lenny Rachitsky** (00:03:48):
 As you know, I've been doing a bunch of research into which companies hire and create the best product managers, and I've been triangulating this across a bunch of different data points. I've been looking at which companies alumni product managers get promoted most when they leave the company, become chief product officers at the highest rate when they leave the company, become the first PM at a startup, also start their own companies. And when I triangulate it across all these different data points, there's three companies that are kind of sat at the top, you guys, Revolut, Palantir, and Intercom.
 
-(00:04:21):
+**Lenny Rachitsky** (00:04:21):
 Clearly you guys are doing something really special. I don't think a lot of people, especially in the US know a ton about Revolut, and so I'm really excited to have you here. I'm really excited to basically extract as much wisdom as I can from you about what you guys have figured out in helping in hiring and training product managers. So I want to actually start with giving people a slight understanding of what is Revolut. I think a lot of people in the US especially don't know much about it. So what's the simplest way to understand what you guys do?
 
 **Dmitry Zlokazov** (00:04:49):
 Revolut challenges banks in 50 different countries and it all started 10 years ago in London. So maybe let me give you a bit of a context, especially for someone based in the US, it's important to understand that European banking landscape is very diverse. In the US if you travel from state to state, things are different, but for example, you always pay in US dollars, right? In the UK you pay in British Pound. If you travel to mainland Europe, you will pay in Euro, but if you go to Switzerland, you'll pay in Swiss francs. If you go to Sweden, you'll pay in Swedish Krona and so on and so-and-so. Overall, there are 25 different currencies and every time you were traveling and paying in a different currency, banks were charging you exorbitant fees on top of terrible foreign exchange rates, and that's when Revolut launched as a multi-currency card and people loved it.
 
-(00:05:51):
+**Dmitry Zlokazov** (00:05:51):
 They loved that Revolut was saving them 50 or 100 euros, but even more so they loved the transparency and simplicity of the product and that's why when we started rolling out more and more products based on those principles, they were quickly getting trust of people. They were quickly getting traction. So that's how P2P transfers appeared, and then frictionless crypto buying and withdrawal to a bank account appeared. And then more and more products created products, savings products and so on.
 
 **Lenny Rachitsky** (00:06:27):
@@ -81,10 +80,10 @@ Three.
 **Dmitry Zlokazov** (00:09:43):
 And the third type becomes increasingly more important. So the first type is UX product owners. Then there are technical product owners, and then there are data science product owners. So UX product owners are the ones who work on consumer facing part of the product. Usually they have a great taste for things and they understand what constitutes UX that will work and which things will not work. So they also have this expertise in the industry. Then tech product owners, they are the ones who delve deepest into details. Usually those are former engineers who grew into making decisions and driving business. And the data science product owners are usually former data scientists who decided to grow into management positions, but they're still very hands-on.
 
-(00:10:55):
+**Dmitry Zlokazov** (00:10:55):
 And you know what? There are way more things that are common to each of these three specializations. So what we see sometimes is people just shifting them because I would say that what defines the specialization is probably 5, 10, 15% while 85 to 90% is common to each one of them. And those things are, so first of all, being a great problem solver and have a great linear thinking, but also have a creative approach towards nonlinear problems. Then building this context for customer and building empathy towards customer and translating it into the team.
 
-(00:11:48):
+**Dmitry Zlokazov** (00:11:48):
 Then going down to details very, very deep because in our domain there are no obvious things and you need to get to the root cause of the problem really, really deep to understand what will work and what will not work. And that means that you also need to be quite technical, even if you are an expert, you still need to often go as deep as sitting with engineers and reading code. And then I would also emphasize the importance of business acumen because we tend to measure and quantify product performance a lot. And you need to understand, okay, what things will we build that will drive eventually that business metric and that target?
 
 **Lenny Rachitsky** (00:12:41):
@@ -93,7 +92,7 @@ So I love this idea of the product owners having to go really deep. I think a lo
 **Dmitry Zlokazov** (00:12:55):
 For example, to provide the best possible product in every country of presence, we need to have necessary licenses. In Europe, it means that we need to launch local branches of our European bank, for example, a branch for France, a branch for Germany, or a branch for Italy. To launch a branch, you need to fully comply with all necessary regulation. You need to report necessary data on customers to various regulators and authorities. You need to register with local payment systems. And each of these things, they have a lot of projects nested within. We have a very lean team of just a few people who need to scope everything and do it at the scale of 50 countries. So the way we do it is we go very deep on example of each of these projects. For example, we launched a branch in Ireland, we launched a branch in Netherlands.
 
-(00:14:01):
+**Dmitry Zlokazov** (00:14:01):
 Then we reverse engineered what was the best process to do it, and then we went back up on top level and we said, okay, but what's the ideal framework of doing it at scale? And then we formalized it into a process really like an algorithmic process with steps and quality gates and assay needs, what people do we need to hire and how soon do we need to start doing that before we want to launch a new country. Then, so it's not only going deep, but also being flexible and doing this switch between zooming in very deep and then raising on the level of helicopter view and then understanding, okay, so this seems very, very complex in details, but then when you zoom out, how can we simplify it and build a robust process around it, which is scalable? And that's something that we have to do a lot.
 
 **Lenny Rachitsky** (00:15:05):
@@ -114,7 +113,7 @@ Cool.
 **Dmitry Zlokazov** (00:16:08):
 I think in FinTech overall, this is probably the most neglected part usually, but it's also a part that we at Revolut, we pay enormous attention to. So it's not only when you do a trade in the app or when you send money, it's very important for it to be very fast and cheap process for you so that you don't pay a lot of fees. But we also pay a lot of attention to look and feel of the app and how smooth it is and how frictionless the process. Not only we invest in reducing clicks and optimizing finals, but we also want people to feel that we really cared about them. We also want people to feel that we love our customers and we applied extra effort for the product to look great and feel great. And I hear this a lot from our customers, like the app is something they really love and it helps them solve their problems. It's at least one of the ingredients of the company's success.
 
-(00:17:22):
+**Dmitry Zlokazov** (00:17:22):
 And I think people that work at Revolut, they built habit of paying attention to these small nuances, small details that make the product lovable. And then second is handling this context because it's a lot of details where you need to dive, but there are also a lot of dimensions where you need to dive into different details. And I think this ability to keep this large context in your mind and consider second order effects and view subjects from multiple angles, I think that this is also a very important skill that people usually train at Revolut.
 
 **Lenny Rachitsky** (00:18:05):
@@ -123,7 +122,7 @@ Okay, cool. So we have three bullet points on the ingredients of great product m
 **Dmitry Zlokazov** (00:18:27):
 Two things that you need to understand about how Revolut operates is that we operate in small lean teams that are tasked to build products and as I mentioned, and having end-to-end responsibility for products. And usually they're the ones who build it from zero and then they're growing and developing this product. And then another thing is that company is very flat and hierarchy is very flat. We still have our founders, Nick and Vlad, very hands-on going down to details for every product and every part of the business. And every week they have product reviews with every team giving an opportunity to every product owner present directly to CEO and CTO and show what increment has team achieved in the last week, but also get steering from founders, which is super valuable.
 
-(00:19:31):
+**Dmitry Zlokazov** (00:19:31):
 Essentially founders of the company, they still review a hundred percent of screens that are being shipped and everything that you will see in the app pass this review. And there are a lot of eyeballs that were scrutinizing this and thinking of all possible edge cases and nuances that we need to consider to make sure that every single customer will be happy in this product, in this flow.
 
 **Lenny Rachitsky** (00:20:02):
@@ -147,13 +146,13 @@ It's a quite substantial part of product owners who eventually become very succe
 **Lenny Rachitsky** (00:21:53):
 So the other company on the list of top three companies that produce and hire the best PMs, according to the research I've done, Palantir. I just had someone that was at Palantir for a long time and we talked about exactly all the same questions. And interestingly so far we have kind of these three bullet points in terms of what product owners within Revolut get to do. There's a lot of ownership, there's a lot of depth and complexity, and there's a lot of focus on wow lovable products. So interestingly at Palantir also tons of ownership, also tons of depth and complexity. The other ingredient that I want to ask you about is they also have this concept of a forward deployed engineer where they put an engineer in the office of the company they're building the product from, they sit there building it for them with them.
 
-(00:22:36):
+**Lenny Rachitsky** (00:22:36):
 And so there's a lot of skills built in terms of understanding customer problems, talking to customers, getting empathy building, things like that. Is there anything you guys do or focus on around just like talking to customers, the way you approach having your product owners work with customers, understand problems, things like that that might be helpful for people to hear?
 
 **Dmitry Zlokazov** (00:22:56):
 For us, it's a bit easy to reach out to customers simply because the customer base is so big, it's more than 50 million people and usually we ourselves are power users of the product. We receive our salary into Revolut and then we spend with Revolut, our friends the same. So it's like a no-brainer to talk to people continuously and even if you are not proactive in it, they will reach out. If you have a problem in the product, I guarantee that we know about it very, very soon. We've also built tools for product owners and designers to have an easy access to a panel of users via different tools so that they can just start an interviewing process or a survey or a test of different designs in a few clicks.
 
-(00:23:52):
+**Dmitry Zlokazov** (00:23:52):
 For me, it was very important to build this direct connection to customers because when you delegate such an important thing as customer research and collecting their feedback to someone, you will get a refined filtered version. You won't get these nuances of how people describe things, which emotions they feel like and so on, and where they think stuck. It's very easy to lose all those important bytes of information in this process. So I'm a strong believer that it's very important to have direct communication channel to customers.
 
 **Lenny Rachitsky** (00:24:32):
@@ -162,10 +161,10 @@ As you describe this, it's funny how you guys are at the extreme opposite end of
 **Dmitry Zlokazov** (00:25:12):
 I think everyone is striving for talented, skillful smart people and experienced people. Revolut values way more raw intellect and this unquenched hunger to build things rather than experience. So let me maybe bring an example. Imagine we saw this, you hire a great experienced professional with amazing regalia of achieving a lot of things, but then what I see in product, the adoption curve is usually longer than in other functions because product owners by definition are the ones who are the experts in that domain and in all those intricacies of how product is built and how it's used. So what we see from these professionals is they still take a lot of time to ramp up and sometimes they also take time to adapt to new culture or worse, they just rest on their laurels. But you already have super inflated expectations and usually their compensation is by the way, quite high and which adds up to these expectations. And I myself, after conducting maybe 400 or 500 interviews with product owners at Revolut, I also see this.
 
-(00:26:46):
+**Dmitry Zlokazov** (00:26:46):
 Unfortunately, professionals with a lot of years of experience from established companies, they don't have this strong urge to change status quo, which by the way will require toil, tears, and sweat. And that's why even if a candidate doesn't have a lot of years of experience, but they love building things, they've done it, they worked with engineers maybe by the way, maybe in their own startup or one of the best profiles that I've seen is a tech co-founder. So I think that's probably the best way to boost career is to go and found something work in a startup, build things yourself or with a very small team, work in all different areas because in startup you have to work in all different areas. And then these kind of people, they really thrive at Revolut and even if they don't have a lot of years of experience, they actually attack a specific problem.
 
-(00:28:09):
+**Dmitry Zlokazov** (00:28:09):
 They have a sense of what can cause customer pain, and they are very fast moving to solve it quickly and then that's how they get appreciation from everyone around. The team starts respecting these people because they solve some specific problem and then they take another problem, they solve it and then they take another and that's how they grow in the company.
 
 **Lenny Rachitsky** (00:28:33):
@@ -177,19 +176,19 @@ So the way we work, we have a weekly catch-ups with the recruitment team. So ess
 **Lenny Rachitsky** (00:30:06):
 That makes sense. Gokul had this really good piece of advice, I think it was on the podcast, if not he tweeted about it, where you look at there's successful companies, but then there's also what function in that company is the key to their success. And so you want to go like a company A for sales, company B for customer support, company C for design. And so it sounds like that's kind of the way you guys think about it a little bit. Yeah, very cool. Okay. I love how we're uncovering and we're uncovering this mystery.
 
-(00:30:33):
+**Lenny Rachitsky** (00:30:33):
 This entire episode is brought to you by Stripe. Every single one of the Forbes top 50 AI companies that has a product in the market today uses Stripe to monetize it. $1.4 trillion flows through Stripe annually, which is equivalent to over 1% of the entire global GDP. And Stripe isn't just a payments platform. They also have a product called Stripe Billing, which powers billing for companies that you may have heard of, OpenAI, Anthropic, Figma, Atlassian, and over 300,000 other companies. Stripe Billing lets you bill and manage customers no matter your pricing model from simple recurring billing to usage-based billing to sales negotiated contracts. Collect and retain more revenue, automate revenue management workflows, and accept payments globally. Use Stripe to handle all of your payment related needs, including billing, revenue operations, checkout flows, or simply launching or inventing new business models. Learn all the ways that Stripe can grow revenue for your business at stripe.com.
 
-(00:31:33):
+**Lenny Rachitsky** (00:31:33):
 Let me go in a different direction and see if there's more to learn here. When it comes to running your teams, is there something that is kind of fairly contrarian in how you approach running the product team that is maybe not how other companies operate that you think is key to your success?
 
 **Dmitry Zlokazov** (00:31:51):
 I've changed in how I operate after I joined Revolut probably because Revolut is a founder-led company and probably it's because it's self-led, and also because my role is quite spread across many things. So my role at Revolut is leading product function across company, but also leading retail, which is a core part of Revolut business. And it's very easy to be spread thinly across all those domains and catching up with 50 or 70 projects that are being executed simultaneously, which would mean that you will just spend your entire week just catching up on statuses, not really adding value to anyone, but it's also scary to not do it because what if there are some things going wrong and you won't be able to stop it or steer in a better direction.
 
-(00:32:57):
+**Dmitry Zlokazov** (00:32:57):
 So I think that's why also a lot of managers, especially in senior positions, they kind of stay high level and they don't go very deep into details. But how we did differently at Revolut is to go very deep into details. We take maybe 7 or 10 projects which are most impactful for customers right now. And we go super deep into them, really, really deep sitting with engineers like reading code level and understanding, okay, how it's built exactly and what's the underlying issue. And you could think that, okay, but what about others? Let's say 50 or 60 items that are being executed. But the thing is that it actually, it's counterintuitive, but it works really well because first of all, teams, they talk to each other, there are formal and informal ways of communicating through meetups or just meeting in the office and they know which areas are being scrutinized right now and which team is being scrutinized.
 
-(00:34:19):
+**Dmitry Zlokazov** (00:34:19):
 And it also gives information on what are the current priorities in the company. But in addition, it's signaled to other teams that if they are not proactively executing things on the expected level, paying attention to all the details and being meticulous in all those details, especially in quality, they will be the ones that will be reviewed to a such deep level, next phase, next cycle. So as a result, it also builds a great discipline. And since Revolut is such a high concentration of very ambitious people who thrive for being best versions of themselves and grow, and it's very important for them to prove that they can deliver great things and build next great company. As a result, they do everything to operate autonomously. And when you start diving deep into details, you see that everything is fine, you see their modus operandi and you can understand, okay, if this team is on good track or not on good track. And if it's not on good track, it means that it probably will be one of your next areas as of focus.
 
 **Lenny Rachitsky** (00:35:53):
@@ -228,7 +227,7 @@ And then you said still every screen that is shipped, the founders review at som
 **Dmitry Zlokazov** (00:38:56):
 Yeah, yeah, exactly. They have a full overview over everything, but also it allows us to build so many things because there is actually little micromanagement. If founders had to be involved into everything, they had to cut things down. But by giving people autonomy, they actually boost company growth. And as a result, I think Revolut is a strong outlier in the industry in terms of how many products being shipped and how fast they shipped. Another thing here is what I mentioned previously is us investing heavily into platform so that every solution is scalable from the get go so that we don't have any custom solutions. And for example, take our credit team, they ship new products like loans or credit cards in the country literally every month. And it is just maybe 300 people. And I think that a credit division in an incumbent bank is maybe 2 or 3000 people building just credit products for a single country.
 
-(00:40:28):
+**Dmitry Zlokazov** (00:40:28):
 And our team is building it for 50 countries. And yeah, it's enabled through this approach with platforms which we build on top of small lean teams which are fully equipped with necessary functions and also have autonomy in defining what they're building and the flat hierarchy with everyone being accountable and founders having direct view of everyone and intervening if necessary.
 
 **Lenny Rachitsky** (00:41:07):
@@ -261,7 +260,7 @@ Oh my God. Okay. I want to talk a bit about new stuff that you work on. So new p
 **Dmitry Zlokazov** (00:45:02):
 Yeah, so we launched quite a few products that you actually maybe wouldn't expect from a bank starting with crypto that was insanely successful, but also non-financial services like booking a hotel through Revolut app, our loyalty program, rev points, which is sort of disrupting European market where people don't get great benefits from spending with card. In the US you can easily get, like what? 2% cashback with a credit card or in some sort of point. In Europe they don't have it. And we are actually the first to build a program on card spend rewarding people with really meaningful or monetary rewards. In the manner that I described. We understood, okay, what's the recipe of this success to then scale it and reproduce? So we built a new bets framework and essentially everyone can come up with a new idea. It could be a product owner, but it could be anyone, and they need to show some key important things which you usually can expect from a startup like market is there, business case is there.
 
-(00:46:15):
+**Dmitry Zlokazov** (00:46:15):
 We know that we can do it way better than competitors leverage and for example, some things that we have obviously some concepts of product and then what customer problem we're solving and so on. And there is very little bureaucracy, again, thanks to having founder hands-on, we can easily get a green light on anything, start launching it quickly. What we do is assemble same lean team with just a few people to build first version and then iterate and iterate. And the main thing here is to build first version very quickly to get feedback, but then not scale it before you polish the product. But then after we make sure that all metrics are fine, retention is great, we start scaling it. And the good news is that it can be instantly multiplied by our 50 million customer base and get great traction. So for example, one of the products that you mentioned, joint accounts essentially an account that you could have with a significant other one was one of the recently launched feature and it grew significantly and now it has over a million active users.
 
 **Lenny Rachitsky** (00:47:33):
@@ -282,13 +281,13 @@ But there's also, if you don't have the best joint account, but all the other st
 **Dmitry Zlokazov** (00:49:46):
 So I think there are those kind of table stakes that we're building that anyone would expect from a bank. For example, savings account, right? It's just a basic thing that if a bank is not providing savings account, you wouldn't even consider it. But then we make sure that our rates are very competitive, if not the best. Then we make sure that there is no bad UX. Some banks, for example, they don't allow you to withdraw instantly and there are delays or they don't pay interest on daily basis. We will never do that. We will allow you if you want to move money out, you will be able to do it. You won't lose any interest. And interest is being paid daily and this is a fully flexible product. And then on top of it, what I would call maybe some delighters is we will allow you to open the savings account in many currencies.
 
-(00:50:49):
+**Dmitry Zlokazov** (00:50:49):
 So we want to add different currencies because now interest rates are going down, so people might find it valuable to open a savings account in, for example, I know in Europe, Swedish Krona interest rates are higher than Europe, but it could be even something like Brazilian Real with 12% interest rate versus 2 or 3% on euros. And then as the cherry on top, there is this all that in an amazing, you have very smooth, you can set custom wallpapers, you can set goals, you can automate a spare change towards your savings and all those features. So there is an underlying basic fundamental layer that where you need to be just on par with competition, but then there are a lot of things on top that just make people love your product way more. And obviously there are a lot of synergies in between those things. So yeah, thinking of crypto, you can just receive crypto on your wallet and then you can just instantly convert it to cash on your account or just spend it with your card. How amazing can it be? Just buy a coffee with Ethereum.
 
 **Lenny Rachitsky** (00:52:09):
 I love that. Okay, let me take this opportunity to try to summarize what I've learned from you so far in terms of what you guys have figured out about creating incredible product leaders. They go on to do wonderful things and basically one of the top three most successful companies at this. So there's kind of these two buckets as I talked to you and the Palantir guy, there's kind of like the hiring piece and then there's what you do to help incubate this kind of forge for incredible product leaders. So in what you do internally, kind of the four bullet points I've got here is give people a lot of ownership. They're essentially GMs of the product, the feature.
 
-(00:52:46):
+**Lenny Rachitsky** (00:52:46):
 There's a lot of focus on depth and complexity and getting really good at solving really gnarly problems. And then there's a focus on building wow products, amazing lovable products that have a very high bar. And then there's kind of a subtle point that I think is probably impactful here is just working closely with detail-obsessed founders or product leaders like you and learning from you all and just seeing the value and impact of being super detail oriented. On that bucket, is there anything else that you think is super core that I missed before we get to hiring?
 
 **Dmitry Zlokazov** (00:53:21):
@@ -330,7 +329,7 @@ That is super cool. I like that mentality. Let me ask you something completely d
 **Dmitry Zlokazov** (00:57:08):
 My journey into Revolut actually coincided with me moving to the UK, so it was a completely new environment for myself. It's a huge stress load for the brain as well. And it's not only about using the other side of the lane on the road in the UK, but also it's a lot of things, for example, in the industry, some concepts that I've never heard about, and actually I've never worked at FinTech before, so I also changed the industry. So it was a complete turnaround for me and for my career, but I was very determined and excited about it because everyone who I've been talking to, they were saying Revolut is like it's top talent is at Revolut, all best product people are at Revolut, and I really wanted to be part of this great team.
 
-(00:58:11):
+**Dmitry Zlokazov** (00:58:11):
 Eventually it actually appeared to be advantageous for me because I also had this fresh view on things and even in the Revolut app, which is actually way, way better than other banks products. But even there I found some things that for me, because of this lack of context, they were not intuitive and I worked hard with the team to change that.
 
 **Lenny Rachitsky** (00:58:43):
@@ -339,10 +338,10 @@ Okay, great. I'm going to take us to recurring segment of the podcast. I'm going
 **Dmitry Zlokazov** (00:59:11):
 I think the most spectacular failures is probably were on the earliest stage of my career, which I studied back at university and maybe in my second year of university I started building some things, different startups, and one of them was actually a product that makes me proud even now because it was like what, 15 years ago? So 2010, meaning still no one really had even iPhones back then and me and my friends, we started building a website that allows people to buy tickets to the cinema so that they can skip the line so they don't need to come in advance to select best seats and they can just buy a ticket online and go to the seats directly. Something that today seems as a commodity. Back then no one had it.
 
-(01:00:15):
+**Dmitry Zlokazov** (01:00:15):
 People were using pieces of paper and we built an end-to-end system because not only we needed to build a website, but we also needed to build hardware to scan those tickets, for example. And to have these tickets in digital format, we needed to hack SMS standard because again, people didn't have smartphones. They had these Nokias and we were sending images, QR codes inside an SMS, which is like a hack of the standards in a way. And then we were scanning those things with our own devices and we built our own devices with scanners, and we actually created these beautiful devices made from stainless steel, which looked really nice inside the cinema halls.
 
-(01:01:12):
+**Dmitry Zlokazov** (01:01:12):
 And I remember how I was excited about it with my friends. We were like, "What an amazing thing." It's like, look, we are bringing future here, but we actually spent all our investment on this hardware and we were expecting that everyone will just rush into using our system. But it was a very low share of customers who started buying tickets online because people were not ready for it, which was growing quite slowly. And eventually we had to close it because we simply ran out of money because we spent all of it on this hardware without any proven business model. So something that currently looks like an obvious mistake back then, we were just enjoying building a product that we would love to use ourselves, which I think is the right principle, but it also was a very painful lesson. You need to stay lean, you need to validate things before you scale them. You need to think way more about the run rate of your business. So there were a lot of painful lessons for me. Since then, I also try to avoid working with hardware.
 
 **Lenny Rachitsky** (01:02:27):
@@ -420,5 +419,5 @@ Yeah, Lenny, thanks a lot. It was amazing time. Thank you very much.
 **Lenny Rachitsky** (01:09:35):
 Same. Bye everyone.
 
-(01:09:38):
+**Lenny Rachitsky** (01:09:38):
 Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.

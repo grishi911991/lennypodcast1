@@ -17,13 +17,13 @@ And many of the companies that I've either worked with or advised, coached over 
 **Lenny** (00:00:52):
 Welcome to Lenny's Podcast, where I interview world-class product leaders and growth experts to learn from their hard one experiences building and growing today's most successful products. Today my guest is Nikita Miller. A huge thank you to Camille Ricketts for recommending Nikita and for connecting us. Nikita is senior vice president and head of product at The Knot Worldwide. Before that, she was VP of product at Dooly, and before that she was head of growth and retention at Trello for over five years. In our conversation, we dig into how product managers and people getting married are similar, a bunch of advice on getting into product management, a really cool framework for how to align roles and responsibilities within your cross-functional teams, a bunch of advice for working effectively as a remote and distributed team, and the one question that Nikita asks constantly to get the most out of her teams. Nikita is amazing and I am excited for you to learn from her. With that, I bring you Nikita Miller after a short word from our sponsors.
 
-(01:51):
+**Lenny** (00:01:51):
 This episode is brought to you by wealth fronts. Anyone paying attention to the stock market over the past few years knows it's been a wild ride. Many people who made risky stock bets during the bull market are now facing big losses and wondering how to make better informed investments going forward. That's why I'm excited to tell you about Wealthfront's new stock investing product, which is specifically designed to help you make better stock investments. It has all the features you'd expect, including fractional share, zero commissions and $1 minimum. But what sets it apart is a unique feature called Stock Collections. These are groups of stocks created by Wealthfront's investment team that are designed around unique investment opportunities. You can think of Wealthfront Stock Collections like Spotify Discovery Playlists, but instead of helping you find new songs, they help you discover new companies and themes to invest in.
 
-(02:38):
+**Lenny** (00:02:38):
 For example, some popular collections right now are dividend to blue chip stocks, semiconductor leaders, and rising interest rates, and each collection includes a summary of the opportunity and trade-offs to help you make more intelligent investing decisions. To start investing with just $1, visit wealthfront.com/lenny. And note, I'm a Wealthfront client and they arranged for me to share this product with you. Important disclosures and details can be found in the show notes. Are you hiring, or on the flip side, are you looking for a new opportunity? Well, either way, check out lennysjobs.com/talent. If you're a hiring manager, you can sign up and get access to hundreds of hand curated people who are open to new opportunities.
 
-(03:21):
+**Lenny** (00:03:21):
 Thousands of people apply to join this collective, and I personally review and accept just about 10% of them. You won't find a better place to hire product managers and growth leaders. Join almost 100 other companies who are actively hiring through this collective. And if you're looking around for a new opportunity, actively or passively, join the collective. It's free, you can be anonymous and you can even hide yourself from specific companies. You can also leave anytime and you'll only hear from companies that you want to hear from. Check out lennysjobs.com/talent. Nikita, welcome to the podcast.
 
 **Nikita Miller** (00:03:59):
@@ -65,7 +65,7 @@ Genius. So we're going to talk about some of the things you've learned along you
 **Nikita Miller** (00:05:53):
 A few things. So I think Trello initially started out as being the task management or planning tool for anyone as opposed to the others you just mentioned, which tend to be in software in our industry, and that's who we're geared towards. Trello when it first started was very much on being simplicity of design, being easy to use, tactile, easy to onboard. You don't need customization, you can use it in single-player mode or multi-player mode. And so that meant that at the beginning, we got a lot of people using the product that were small businesses, that were families, that were people planning their weddings potentially. 
 
-(06:32):
+**Nikita Miller** (00:06:32):
 And then over time, as our users became more sophisticated or had more problems to solve, that's how I think we evolved and grew with them. So some of it's around this concept of progressive disclosure where you start with a small problem and as it gets more sophisticated, Trello grows with you, whereas I think some of the other products, they start with complexity and if you want something simpler, you kind of have to pull things away or tease things apart. And that was definitely something that helps Trello stand out. I think now, many years later, you'll find that Trello is very fully featured and fully powered and they now lean into that a lot more, but that wasn't always the case.
 
 **Lenny** (00:07:14):
@@ -80,7 +80,7 @@ Got it. When you think back to your time helping grow and retain folks on Trello
 **Nikita Miller** (00:08:07):
 That's probably not what you'd guess. So when I started Trello, I actually joined to build out Trello's enterprise business. And so a lot of our growth and retention was actually about how to get more teams into the product and then spreading it throughout the org, so not only software teams but sales teams or marketing teams. And so the big push there was around collaboration. How do you create a shared perspective for everyone working on a project, not just a software team?
 
-(08:38):
+**Nikita Miller** (00:08:38):
 So we had a good time thinking through what's the customer experience, but obviously in the context of enterprise, which for Trello at the time was really tricky because it's such a customer first product, I think shifting our mindset to understand enterprise and teams specifically as a cohort was very different. And I think we've done a pretty good job of that or the team did a good job of that, and I think being a part now of the Atlassian suite definitely leaned into that even more.
 
 **Lenny** (00:09:09):
@@ -101,7 +101,7 @@ Cool. Building for PMs is what you were doing while you were working in Trello. 
 **Nikita Miller** (00:10:46):
 I think you're right, it is a bitter sweet place to be. I think I less thought of it as building for product managers and just thought about it in the context of productivity overall. And productivity software in itself is really what's bittersweet because there are a lot of trade-offs and when you're dealing with a software team, for instance, how you measure productivity or define it for a PM or a designer or engineer and a data scientist is probably really different. And so the impossibility of solving for all of those use cases I think is always what's challenging, and we know that no one product is actually going to solve all of those use cases, no matter what the marketing taglines are out there.
 
-(11:29):
+**Nikita Miller** (00:11:29):
 And so it was really challenging to figure out what are the core things that a product manager might need to see or a designer or a developer, and how do you make sure that that core is there? So you get the 80% and then you spend time on the 20% that you know a very small segment of users are going to use, but they're probably your core, so maybe you spend some time there. But the answer is no one's going to be happy, and with Trello in particular it was challenging because for a while we built a product that was easy to use for everyone, and so then trying to really narrow in on well, what is a software development use case and what do we really need for that? And that might be very different from what a mom-and-pop shop is going to need or someone planning their wedding is going to need.
 
 **Lenny** (00:12:15):
@@ -110,7 +110,7 @@ That's a good segue to something else I wanted to ask about. You used to build f
 **Nikita Miller** (00:12:26):
 A lot of similarity. So folks planning their weddings, think of it as an emotional, high stakes thing that you're hopefully going to do once, and so the pressure is really there. The pressure and expectations are really high, not unlike product managers or other folks in software, and ultimately wedding planning is this huge project where you have a bunch of stakeholders, friends, family. You need to manage multiple vendors, and the time horizon for a wedding once you're engaged is anywhere from 12 to 18 months, so it is a longtime project. I think there's a lot of similarities there. 
 
-(13:06):
+**Nikita Miller** (00:13:06):
 Some of the things that are a little bit different in terms of how we're building the product is the amount of decisions probably that need that go into wedding planning are far more than you'd imagine. So one of the reasons being at the Knot is so interesting is we go all the way from planning tools, so actively, how do you help people find inspiration and plan their wedding day-to-day to two-sided marketplace. We have our e-commerce business that's supposed to be registry and paper and obviously our affiliate businesses and the ads businesses, so it's a little bit different from a SaaS productivity tool, the business that we're in, but a lot of the problems that we're solving for users are actually really simpler.
 
 **Lenny** (00:13:48):
@@ -173,7 +173,7 @@ It's just a chair.
 **Nikita Miller** (00:16:53):
 It's a chair. Great. So I think about that a lot. What are the roles? What do you expect for each of them and how do you define the responsibilities that we have to each other? I know it sounds maybe on the softer side, but I think a lot of what we can solve for in creating strong teams is exactly that. The exercise that I often do is I generally have an idea of what I think the roles and responsibilities are and the expectations across these four roles, but the exercise especially with leaders in an org is to have them sit down and write them for each other.
 
-(17:29):
+**Nikita Miller** (00:17:29):
 So Atlassian has some of this that they do in the form of playbooks, but it's basically I as a product leader, I'm going to write down what I think the expectations and the role and responsibilities of my engineering manager, of my designer, of my data. And then we look at it together and then we arrive at essentially a contract with one another about what we think that looks like and what that responsibility is to our teams, and from there, we cascade it throughout the org. This is very time-intensive, as you can imagine, and often leads to a lot of debate because depending on the kind of orgs or people's backgrounds, our expectations might differ, but I think that contract early on is really important.
 
 **Lenny** (00:18:08):
@@ -212,7 +212,7 @@ What have you found as impact that comes from doing this a before and after? Wha
 **Nikita Miller** (00:19:45):
 So I'd say recently, I'd say in the past maybe five years, one of the things that has shifted and has caught some people by surprise, I don't know if it should or not, is around project management. So I think 10, 12 years ago, everyone expected that they would have Scrum Masters, and Scrum Masters have largely in many companies just disappeared. But then you think well, where did that responsibility go, because someone has to do project management? And this is different from program management internal to a team. 
 
-(20:18):
+**Nikita Miller** (00:20:18):
 And from my perspective, a lot of that now sits with engineering managers, which is a little bit different from how it was when I started in product where actually, a lot of that was put on PMs. And some of you might recall, it caused a lot of issues with product managers because they were the ones that were constantly like, "What's happening in the sprints? What didn't make it? Why didn't it?" Doing a lot of that work. And I think PMs are still responsible to keep track of that, but engineering managers are increasingly expected to be the ones that are actively making sure that sprint goals, for instance, are met. And that's a shift that I've seen recently that we do have to debate often.
 
 **Lenny** (00:20:57):
@@ -281,7 +281,7 @@ Is there anything else along the lines of what you've learned about building suc
 **Nikita Miller** (00:25:35):
 Outcomes and output also comes up a lot, and many of the companies that I've either worked with or advised, coached over the past few years, it was all about outcomes. Everyone was, "Outcomes, outcomes, outcomes," which is right. You want to make sure you're doing the right thing with the right goal and that's fine. And some folks, myself included at certain points, swung way too far on the outcomes train and forgot that output is an indicator of that. 
 
-(26:10):
+**Nikita Miller** (00:26:10):
 So if you have a team that's doing all of the ideation and figuring out how to make decisions quickly and getting the right documentation and setting up the right product briefs and design briefs and experiment briefs, all the things that we know go into to successful product development, that's great, but if you're also not shipping a lot of things to market quickly enough, then it just doesn't matter that much. So that conversation is one that I think we often have to revisit on all the teams I've ever been on that yes, outcomes are important, but also the indicator is around execution and velocity. So if that's not in line, then a lot of the other things don't matter that much.
 
 **Lenny** (00:26:50):
@@ -341,13 +341,13 @@ Just ask a bunch of questions. "What did you deliver?" And more questions, "Okay
 **Lenny** (00:32:35):
 And it comes back to your approach of just focus on the output, not what they're planning to do, what they've actually done. This episode is brought to you by Ahrefs. You probably know Ahrefs as one of the leading all-in-one SEO tools used by companies like Facebook, Uber, Shopify, LinkedIn, Pinterest, and thousands more, but Ahrefs is not just for big companies. With their new Ahrefs Webmaster Tools, you can optimize your personal website like a professional for free. You can scan your website for over 100 common SEO issues that might be hurting your performance and search engines plus get advice on how to fix those errors. 
 
-(33:09):
+**Lenny** (00:33:09):
 You can have it automatically browse your website's internal and external links and get actionable insights from your backlink profiles, and you can learn what keywords your website ranks for and see how you stack up against your competitors. Visit ahrefs.com/awt and start improving your website's visibility. That's ahrefs.com/awt. Shifting a little bit, you've been a PM for a long time, since 2010 I believe, and a lot of people move out of pm and so it's really cool to talk to someone that's been in the field for a while. What have you seen in terms of how product maybe has changed? The role of product management, the role of product leadership, and also maybe other functions like designer engineering?
 
 **Nikita Miller** (00:33:51):
 I think the biggest change for product at macro is how mainstream it is. I still find fascinating getting degrees in product management and going to business school to transition into product management and the whole discipline. And there's a whole business, honestly, around the business of product management, which I find really fascinating and it didn't exist. And I think for better or worse, that comes with a lot of good and in some ways might have removed some of the quirkiness and creativity that probably is required of product, but that's probably a different podcast. So that's one, just macro. In terms of the roles, I think that what we were talking before about roles and responsibilities and defining those for product managers, I think product managers are increasingly I think a bit more technical or expected to be. I think there was a moment where they were technical and then it was, "No, no, we're all generalists," and now I think we're going back to PMs need to be more technical.
 
-(34:54):
+**Nikita Miller** (00:34:54):
 I think designers, the expectation is that they'll be more business-oriented, design as a means, honestly, to an end. I think that's trending and probably for the better. I think the best designers I've ever worked with are also exceptionally savvy business people. And I think engineers are increasingly becoming what more product-focused, more user-focused. So product engineers is something Trello I think did really well. This idea that great ideas can come from anywhere in the org at any function I think is really magical. So as you're seeing PM's becoming more technical, I think designers becoming more business-oriented, engineers are becoming a lot more product/user-focused, to me that's amazing because it means that we're getting closer to what I'd consider really deep collaboration. And it's not to say that we're not experts. There are expertise within that that we expect of folks, but that care for other disciplines I think is where a lot of magic happens.
 
 **Lenny** (00:35:57):
@@ -410,10 +410,9 @@ And we could talk about that if you want, but it was more of a segue to work-lif
 **Nikita Miller** (00:39:01):
 The PM role is really hard. I feel especially now that I'm managing a lot of teams and PMs at a lot of different levels, I do find that periodically I remind them with the core of my being that, "I know this is hard." It is hard. There are a lot of expectations. You're expected to be competent across many areas all the time, you're expected to have an answer and you're expected to keep your calm and not lose your shit, and that's really hard. It just is. It's stressful. So I think I spend quite a bit of time with my team, my PMs, helping them understand that I understand that. And so when we're problem-solving, let's probably not solve for everything. Let's focus on one of many things that are expected. It's really hard. On work-life balance, as I mentioned to you I think about this a lot, I'm currently a mom and as you can imagine, that's a lot to manage at any given time.
 
-(40:05):
+**Nikita Miller** (00:40:05):
 And so recently, when I think about work-life balance, I don't use the word balance, I use optimization. It's this question of what are you optimizing for right now? Whether it's today or this court or this year, with the understanding that I don't think you can have it all at the same time all the time. And so I'm increasingly coming to peace with that. Where that's been interesting over the course of my career, I was chatting with my husband about this yesterday and was thinking about, early in my career I remember when we had big releases, folks would just work nonstop for a couple of weeks. We would stay in the office late, we would come in early. If it was international, we just probably wouldn't sleep because we wanted to make sure we QA'd everything before we released it, and that was an expected part of the product development life cycle.
 
-(40:55):
 And that was a lot of my early product years and I just did it and it was very exciting and I quite enjoyed it, but even then, the flip side of it for me was I also was a runner back then, so if I was training for a half marathon or a marathon, then the next week I'd probably do my long run in the morning and not start work until 10:00 AM. That was my version of balance. And I think many of us are lucky enough, especially in tech, that a lot of companies get that form of flexibility. So now fast forward 13 years, it is very similar. I don't do all of the drop-offs and pickups for the kids, but there are some weeks where I'm like, "This is the week I'm going to do all of the drop-offs and pickups," or, "This is the day," and that's felt much healthier for me than this expectation that I'm somehow going to balance it all and everything is going to be equally great or cared for all the time.
 
 **Lenny** (00:41:56):
@@ -434,10 +433,10 @@ I get that. Another area I wanted to touch on is remote work and distributed wor
 **Nikita Miller** (00:43:23):
 Yes. My entire career has been with remote or distributed teams. That's right. When I started early my career, I lived abroad for a while. I lived in Shanghai. I had a core team there, but also worked for the distributed team in Europe and Latin America, which meant all kinds of crazy hours and lots of sprints like we just talked about. Things that worked well, one, documentation. It's a thing. Asynchronous communication, everyone just has to get used to it and better at it, so increasingly just being better communicators, whether it's on a video or written.
 
-(44:00):
+**Nikita Miller** (00:44:00):
 I think that's just really important, and everyone building up that muscle is really important. For all of the roles I've been in, this notion of what does it mean to have really meaningful and valuable in-person time that can sustain you for the remote and distributed time is a really important. I think a lot of what's happened now in COVID and even now, a lot of teams have never met their coworkers. They don't onboard in person, they don't have events or offsites as frequently. And I think flexibility is really great, but I think that really, that makes it really hard, and to me, what I've figured out I think is that it especially makes it hard to solve hard problems.
 
-(44:43):
+**Nikita Miller** (00:44:43):
 Solving a hard problem remotely with folks that you haven't spent in-person time with, that you haven't broken bread with, that you haven't disagreed with in person and built that trust is just really hard. In fact, it's much harder. So some of the things I've done even here at The Knot Worldwide is periodically when there's a really gnarly problem, I wave the flag and I say, "Hey everyone, why don't we try and get together for two days and hash some of this stuff out, and then we can go back to our remote lives?" And I think folks have been maybe unsurprisingly very open to that because I think they see not only the efficiency but the camaraderie that can happen there as opposed to what was happening potentially on a Hangouts or a Zoom call.
 
 **Lenny** (00:45:28):
@@ -482,10 +481,10 @@ Awesome. Shifting a little bit, just a few more questions. You mentioned you wor
 **Nikita Miller** (00:49:26):
 The confusion around what product management is is universal. That's not specific to US I think, and the fact that it's changing, that I think was the same. I don't know that I've found that many differences in terms of how we approached goal-setting, all very similar. The need for urgency, all those principles I think this are the same no matter where you are. Part of what I experienced when I started in Shanghai was the feeling that the product manager was expected to have all the answers, which as you can imagine was really overwhelming. And so I remember because I was young and I didn't know that much about product management, and I definitely did not have all the answers, I spent a lot of time helping the team help me get answers and that was a little bit of a culture shift in our team at the time. 
 
-(50:25):
+**Nikita Miller** (00:50:25):
 And I actually think that's kind of carried me through my entire career, which is trying to figure out how to share the product management load so we're equally responsible for what we're building. So that was a good unintentional learning that I think has been really important for my career. I think that part of that learning that I've had obviously here and in London as well was the figuring out how to make room for creativity. So in Shanghai and also in London at the time, this was a decade now so many things have changed since then, there just didn't seem to be as much room for ideas to come from anywhere, which I think is also related to what I've seen before. 
 
-(51:13):
+**Nikita Miller** (00:51:13):
 So making space for people across functions to share ideas and then across geographies to share ideas, especially in companies where English might have been the primary language but most of the employees were not native English speakers, there was a lot of time I think that I felt that I wanted to spend, and I did, on just creating space for people to comfortably share their ideas honestly. And that for me was really formative because I think it's really impacted how I've approached my entire career and I don't know that I would have, had I not had those experiences.
 
 **Lenny** (00:51:52):

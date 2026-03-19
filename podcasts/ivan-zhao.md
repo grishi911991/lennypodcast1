@@ -32,10 +32,9 @@ Tools are extensions of us. And once they extend us, once we shape them, once we
 **Lenny Rachitsky** (00:01:28):
 Today, my guest is Ivan Zhao. Ivan is the co-founder and CEO of Notion. Ivan is a really unique and also a deeply philosophical founder who doesn't do a lot of podcasts, so I'm really excited to share a glimpse into how he built one of the most beloved and most popular products in the world.
 
-(00:01:45):
+**Lenny Rachitsky** (00:01:45):
 We talk about the first three to four years of Notion that he describes as the lost years, how he was able to get into a great school in China by winning a programming contest, the joy and suffering of building a successful horizontal product, plus his approach to staying lean and craft and making trade-offs and also leadership. Also, a wild story about how Notion almost died during COVID because the one database that everything lived in almost ran out of space.
 
-(00:02:10):
 **Ivan Zhao** (00:04:47):
 Thank you for having me.
 
@@ -45,7 +44,7 @@ I know you don't do a lot of podcasts, and so I'm very honored that you're here.
 **Ivan Zhao** (00:05:16):
 Yeah. I think a small town in China, the definition, it's actually 4 million people. It is called Urumqi. It's in the northwest desert part of China. So I grew up there and then I moved into... My mom took me to Beijing, the capital of China. And that's actually how I got into programming, coding, because I'm from somewhere else and in order to go into good school in the capital, you need to win some kind of competition. And there's different paths. You can get at math or you can get at programming like Information Olympiad. I was really into computer games at the time so of course I picked the programming one so I can play computers all day long. And I win some competition and got me to a good school. So that's how I got into programming.
 
-(00:06:05):
+**Ivan Zhao** (00:06:05):
 Later then, I moved to Canada. When I moved to Canada, got into college, did not study computer science since I already knew how to code, but a lot of video games. Did a lot of art actually, art and science. By the time I graduated college, I realized most of my friends are artists. They need to make their websites, get web portfolio made. And I'm the only nerd in my art friend circle so I made three or four websites and realized, "Oh, actually people don't know how to create with the software media, computing media." So that got me into want to create a product like Notion today which it allow more people to create tools, create software for their daily work and life.
 
 **Lenny Rachitsky** (00:06:49):
@@ -78,7 +77,7 @@ It makes me think of Steve Jobs's famous line of how the computer is a bicycle f
 **Ivan Zhao** (00:09:10):
 You know what? Steve Jobs is actually at fault of this in some strange ways. So the story is... Actually, the fact. It's not a story. Xerox PARC has working on the first-generation personal computers called Xerox Alto. Alan Kay was one of the main persons behind it. Alto runs down the system called Smalltalk, which is there's no separation between users and users' app. There's no thing called application. Everything is malleable. You can change the tools. So when Steve Jobs, the famous story is when he went to Xerox PARC to in demo with Alto, he does not... It's the first time he see graphic user interface, one of the first time, and it's also they present them with this Alto system that everything could change. But he did not see the power of it. Even when people would demonstrate like, "Hey," Steve Jobs say, "I don't like this direction of scroll bar direction. When you scroll up and down, it shouldn't scroll the opposite reverse direction." Then people just instantly change the scroll bar direction for him.
 
-(00:10:16):
+**Ivan Zhao** (00:10:16):
 That's the power of the original Smalltalk Alto system. He only saw the graphic user interface. He did not see the underlying object or the environment power. As the generation of Steve Jobs and Bill Gates made PC, personal computing, popular and they stuck with this an application framework rather than the Smalltalk object framework. Then that has all the apps we have today and has the SaaS route we have today.
 
 **Lenny Rachitsky** (00:10:43):
@@ -87,7 +86,7 @@ That vision of how products should be sounds very familiar and we'll talk about 
 **Ivan Zhao** (00:11:32):
 Because the goal is always building a computing tool. It's like what product is this? It's really hard to shape the product. The vision is, the dream is there, but the product is very... There's so many paths. We'll try many different versions. The first version to take, okay, everybody can make and create their software. So let's just build a developer tool that's so easy that more people can do that. We tried that a couple of years and learned that actually most people just don't care. The majority of people, they wake up, they have report due, they need to get their job done, they don't care creating software to optimize whatever they're doing. They don't care. So we give to our friends, give to investors. It did not resonate with people.
 
-(00:12:22):
+**Ivan Zhao** (00:12:22):
 But we really want to build that tool so we just keep going and our realization is actually, let's hide our vision, which is everybody can create their software, in the form factor that people do care. So what kind of tool do people use every day? Productivity software. So that's why it came to Notion today. If you use Notion, Notion are more understood as the productivity suite, but our intent, and if you use Notion, more you discover intent, which is that it has a no-code developer power into it and you can create almost any kind of productivity software using Notion itself. That took us two plus year to realize. So actually the world is not like you. The world are not developer, designer mind. That the world is they only care what's in front of them and they're so noisy.
 
 **Lenny Rachitsky** (00:13:16):
@@ -138,7 +137,7 @@ Yeah, creativity. Okay, back to your story. So there's also a moment where you m
 **Ivan Zhao** (00:17:20):
 Yeah, that was during one of the rebuild phases. During the... We know what the product should look like. It should be a productivity software with a Lego power hiding inside of it. We build on the wrong technical foundation. And if we continue to build on the wrong ones, we're going to run out of money. Company won't exist. So we decided to lay off everybody. At that time, the Notion was five people. The layout I brought back to me and Simon, two people. And morale obviously there was really low. You have to say goodbye to your teammates. And so we have the idea, "Let's just go somewhere that we've never been to change the scenery a little bit." And Japan is always top on our list.
 
-(00:18:00):
+**Ivan Zhao** (00:18:00):
 So the funny thing is if we... And we subleased our apartment and office. We're actually making money living in Japan and then San Francisco. So we did that for a while. We actually travel around the world for a while just to change it up, me and Sam just coding every day and design every day. That's some of the happiest moments. Birthday every day.
 
 **Lenny Rachitsky** (00:18:27):
@@ -153,7 +152,7 @@ So maybe just to close out this thread, for people, for founders that are either
 **Ivan Zhao** (00:19:36):
 I'm lucky and Simon lucky that high is never too high, low is never too low for us, so somehow it wasn't feeling too down. Whenever I feel down, I just go to sleep and next day I'm just reset. So that's lucky for me. Definitely don't be afraid to reset. I think courage is quite important because oftentimes you're working on things don't matter, but momentum just took you there. Your first point of building something you want the world to have. What is the building a product or business? You want user. You want revenue. That's a product business. It's almost like a sports. The market is the arena. Then you'd want to optimize the scorecard where it's building for winning. And I grew up playing sports. I like to compete so I like that.
 
-(00:20:34):
+**Ivan Zhao** (00:20:34):
 And building for something you want the world to have is building for your value. You have some taste. You have some aesthetic. You have some values. You want the world to have more of that. They are different energy. I realize actually fairly recently, they're really different. Depends on which day I wake up, I might be in different mood for things, but building for value it's more lasting and more fulfilling. Looking in the thing we're building today and looking back, I find most proud of thing I create something authentic to myself and happen to be also useful for others, and that just keeps you going. And that feels like a more durable energy source for all those dark years, loss years during Notion, and still every day for me.
 
 **Lenny Rachitsky** (00:21:24):
@@ -174,7 +173,7 @@ Okay. And then there's also, I love these points. Don't be afraid to reset, as y
 **Ivan Zhao** (00:22:53):
 Yeah. I think it's not just a self-help way to say don't be afraid to reset. That's like, that's okay, that's fine. I think the more interesting point here, it's like you can create progress through better abstractions. And that thing compounds faster, can catch up to all the things you build much quicker than you ever thought. Or humans are not thinking, not good at thinking in terms of abstraction or exponentials. We're thinking in terms of linearly. If you just reset it and you find a better way to do it, you can get all the thing you have to some cost recovered really quickly.
 
-(00:23:29):
+**Ivan Zhao** (00:23:29):
 So actually going back to the computing pioneers part, small talk, one of the first system and a huge influence for Notion was really tiny code base and inspired by Lisp, which is another programming languages and probably a hundred lines of code or something. The kernel of things could be really small, but just like math. It can compound. It can have complex behavior that unlocks so much value and things for you. But if you just find those right, you can catch up to all the things you did. You are free to lose really quickly. So I think that's the kernel of why reset is so powerful.
 
 **Lenny Rachitsky** (00:24:10):
@@ -247,10 +246,10 @@ It's still in the bank. You're nodding, if you're on YouTube. You didn't have a 
 **Ivan Zhao** (00:30:44):
 I think going back to the abstraction system way of problem solving, I think we're lucky that me and Simon and Akshay, we have the skillset you probably can run a whole company, which is a couple of us, I can design, I can do marketing, storytelling, close sales deals. So you realize you don't need a lot. But when you can do a lot at the same time or hire people who can do that, naturally keep the company small. And you all know you're doing product management. The overhead is actually more from internal communication. It's really hard to get people's mind to be aligned on things, to see the world in the same way. And the part that you do need people, maybe you can solve better through systems, through better tools.
 
-(00:31:39):
+**Ivan Zhao** (00:31:39):
 Notion itself is a meta tool to build other tools. So we pretty much run everything on Notion. We use the same mindset to build our company. And accidentally, that keep our headcount low, keep our company profitable, which then puts you on a positive treadmill of you don't have to go for the next 18, 24 months to find money. You can just focus on building.
 
-(00:32:03):
+**Ivan Zhao** (00:32:03):
 And also because your team's small, we have this internal Notion called talent density. We don't try to track number of people but we try to track how talent-dense, revenue per employee we are. And people want to work with either more talented people. So it's a positive company group.
 
 **Lenny Rachitsky** (00:32:27):
@@ -277,7 +276,7 @@ Small bus. So along these lines actually, so I visited the office recently and I
 **Ivan Zhao** (00:34:53):
 Maybe there are two dimension part of it. One is the pragmatic part. You just want office to be a pleasant experience to be at. Therefore, most office, the top light feels like hospital. You're just like, "Oh, man." And the white is so pale and the floor is so dark. Why use some kind of cream, make floors more friendly colors? And don't use top light. Top light is evil. So just the office feels cozy so people spend more time. You feel more creative, more at ease in the office space.So the vision work we have is should feels like artist studio or should feel like your home. And that's why most our office furniture are home furnitures. It just feels cozy. That's more so people spend more time, feels more creative, juices flow better.
 
-(00:35:42):
+**Ivan Zhao** (00:35:42):
 The other world just like at least personally for me, it hurts the eyes if you just see ugly things. It's more from a value aesthetic front. It's like we talk about ergonomic chairs. Does it hurt your back when you sit on bad chairs? But you have more visual improve from, at least for me from the eyes. If the chair looks ugly, the wall looks ugly, it hurts. So it's better to not have thing that hurts.
 
 **Lenny Rachitsky** (00:36:05):
@@ -292,7 +291,7 @@ There's a quote that you tweeted once that I think of as you talk about this fro
 **Ivan Zhao** (00:37:36):
 Yeah, I think the key word here is craft. Internally, our company philosophy called crafts and values. Craft is your skill set, your taste. Value is your personal value and how do you see the world. Craft is interesting word. It's like about apply your value to some technical know-how and to make more clever trade-offs to create something new and useful and just keep doing that.
 
-(00:38:09):
+**Ivan Zhao** (00:38:09):
 My wife often refer me as a wood cabinet builder. That's how at least my mindset training towards building Notion is like, "Oh, can I make this wood cabinet more beautiful and more useful and feels nicer on your hand?" And that's like you have aesthetic direction towards it and you have your technical know-how to actually make things happen. Then you need to do permutation and trade-off in your head where on paper and to get there. That to me, that's craft. And building product, to me at least, to me feels that way. Building business feels that way. Building company feels that way.
 
 **Lenny Rachitsky** (00:38:44):
@@ -301,7 +300,7 @@ It's interesting that so much of this conversation is this and the way you think
 **Ivan Zhao** (00:39:13):
 Yeah, I think this is quite relevant especially for product makers and business makers is there's no free lunch. You don't get something for free. You have to give up something. Then what do you give up? It's essentially you give up the right thing that market or your user wants at that given space and time. It's just the craft of building a business or building a product. And that the market is so dynamic, especially now with AI. The optimized function for the market changes so then you need to make new trade-off and new technology emerges. I always feels like AI language model feels like a new type of wood. It feels like aluminum. It's a new type of material. So you can make... Mass air travel wasn't available until aluminum become cheap enough that people can make airplanes that support this at cost. And it's like computer wasn't there until semiconductor becomes... It's like require new technology to unlock new way to making trade-offs, and then you need to balance the technology trade-off with human behavior trade-off.
 
-(00:40:35):
+**Ivan Zhao** (00:40:35):
 As a human, ever since we got out of Africa, we're set, right? That's a constraint. It's invariable. And every generation pick up some new things but after you're 16 years old you don't want to learn new things. So those are there are the people trade-off, technology trade-off. There's some macro. There's a different dimension of things just cooking together that come together as a product more as a business than what is that? And I think a product maker, business maker's job is to find that sweet spot of all the multiple dimensions, then create something has a right to exist. At least it's more durable to exist.
 
 **Lenny Rachitsky** (00:41:16):
@@ -322,10 +321,10 @@ Haven't seen that side of Ivan Zhao.
 **Ivan Zhao** (00:42:18):
 Yeah, I wouldn't say I'm the most soft interaction person at work. It's actually the reverse is true because I grew up in China. People way more direct. People just say what they want, say what they think. And you move to California, you move to US, you move to the West, you felt wow, everybody says everything's wonderful, everything's nice, but that's not true. I would say Notion's ethos probably more like a East Coast rather than West Coast, so somewhere in between. It's more direct.
 
-(00:42:51):
+**Ivan Zhao** (00:42:51):
 What do you want to learn? A bunch of things. I think the early days is we talk about that the world's not like you. The world don't care about you so you have to shave off the idealistic part of you to go something that's like the world actually cares, the sugar coat of broccoli. You have to hide the broccoli within something, the sugar pills. So that's one. That's more self. That's more myself.
 
-(00:43:20):
+**Ivan Zhao** (00:43:20):
 As company grows, you realize... I'm pretty good at storytelling. So that's a one-to-one influence. But as a company grows, you realize you need to be one-to-many storytellers. That's a skill. The one reason I try not to do podcasts and all those things, oh, it's actually it drains energy in a different ways. I prefer just building product and brainstorm sessions. Then you realize it's a necessary craft for me to pick up in order to change the shape of the company, the business I'm building. I treat it like a craft. There's some things skill that's in the video game. You need to pick up something to unlock something else and to make new demand, you trade off with yourself and the business. That's fun though. Every 12, 18 month, Notion's like a new company or at least they require different skill set coming from me. So I need to pick up new things. And it's an infinite game and infinite games are more fun.
 
 **Lenny Rachitsky** (00:44:19):
@@ -340,7 +339,7 @@ I love this word, trade-offs. Comes up again and again too. It's so interesting 
 **Ivan Zhao** (00:45:36):
 If you use the product in the past three years, you realize Notion product, you realize, "Hey, we actually ship bunch of things not so great." Two years ago. Actually last year, 2024, is the year that I can say we ship good stuff at good velocity and good quality and align with our values. We get lost there for a year, a year and a half shipping something not according to our value, not according to my value. Notion, we call Notion is Lego for software. We ship non-Lego pieces into our product. We're still there. We're still cleaning up part of it. That's a realization. It's like going back to the value part, it's like if you create this thing called a product or business, you attract people are value aligned to it. Then if you're trying to optimize too much on this competition revenue side of things, forced to introducing something anti-your-value, then the system, it's like there's organ rejection with your employees, with your customers.
 
-(00:46:42):
+**Ivan Zhao** (00:46:42):
 I'll give you a concrete example. For a while and still is, project management is one of the most important use cases for Notion. And you can get a better project management tool just by hard coding things like sprints, milestones, all those things into your product, or you can do it in the way the Notion are being, through Lego pieces. What are the sprint? Sprints are clusters of a task that group together. So it's a new Lego. So introducing Lego is much harder, slower. You can instead we hard-code a sprint concept into the product. And this doesn't quite fit. And took me at least a year, a year and a half to realize that's not the way we should continue building Notion. We should go back the original Lego way of building the product. So we changed quite a bit internally. Now, it feels good now. Building according to your values is the meta point, at least for me.
 
 **Lenny Rachitsky** (00:47:43):
@@ -397,7 +396,7 @@ Yeah, blessing and a curse. Speaking of a blessing and curse, this is a great se
 **Ivan Zhao** (00:51:56):
 First of all, no regret. And second, I wouldn't want to build anything else because going back to the value, Lego for software doesn't exist and Lego is a horizontal thing. So that's the thing we want to build. We always want to do that. So we did not start to optimize for business but we're optimized for that vision.
 
-(00:52:19):
+**Ivan Zhao** (00:52:19):
 Learning-wise, I think segmentation is quite important because people can use a Lego for different things. Only hardcore Lego fans care about Lego bricks. Most people care about Lego boxes. And they actually want the Lego box to be ready-made. When you unpack the box, the set is there for you, right? That's what we're learning a lot, especially move up market. There's this term that took me a while to learn. It's called solutions. You need to be a solution for enterprise customer, you need to sit somewhere on a P&L to optimize for their business where due third risk. That's Lego box. It's not a Lego brick. Segmentation related to that. So you need to shift your mindset as you more towards B2B, more towards move out market. I wish we have done earlier. For the longest time, I've stalled too much in the Lego brick mindset, now in the solution Lego box mindset.
 
 **Lenny Rachitsky** (00:53:14):
@@ -424,7 +423,7 @@ But you wouldn't do it differently?
 **Ivan Zhao** (00:56:32):
 I wouldn't do it differently myself, but I wouldn't recommend it. It's a problem. The problem space too large to have best practice, but I can share something that's relevant for us. Notion, we always want to build a meta tool, a tool to build the lack of our software. We somehow stand up upon document notes as one use case. And that just gave us a large top of the funnel that there's a 1 billion plus people use this use case every day. So that fuels our growth. We call our internal strategy called B2C2B. All those consumers, personal user use Notion for the most simple way you can use a computer or your phone, which is note-taking or document-sharing. And then they realize, "Oh, Notion can do more of that." There's relational database power, you can do tasks, you can manage track other things. Then they bring Notion to work.
 
-(00:57:24):
+**Ivan Zhao** (00:57:24):
 Half our B2B customers coming from prior personal users, and most of them are using Notion for notes and talk in the first place. So pick. Well, at least we stumble upon a use case, a horizontal use case to give us a large top of funnel that help us grow our more verticalized enterprise use cases, and that's the reason where we ship a calendar product last year because which other category of software has 1 billion plus users? There's document notes, there's calendar, there's email, right? That's why we're also working on the email product right now.
 
 **Lenny Rachitsky** (00:58:01):
@@ -433,7 +432,7 @@ Yeah, man. Watch out, everyone. And then you mentioned AI and it's such a good p
 **Ivan Zhao** (00:58:17):
 We definitely did not expect language model. It's such a gift for everybody building tools, right? Complete change the material you can work with. One realization, it's you have a surface area that people spend daily work with, especially during writing and managing your tasks and project. It's really easy to slice the language model writing AI capability into it. So that's the first part we built. That realization is AI is so good at reasoning and understanding and searching things, and we can do a much better job of finding and searching things if all the information are together. That's what we realized. AI is really good with bundled offerings. AI is really good with horizontal tools. So that's the second phase, we call it. The first product was our AI writer product. Second product is AI Q&A or connectors. Please look at all the information in Notion and give your answer.
 
-(00:59:18):
+**Ivan Zhao** (00:59:18):
 And then we also need to work with the external connector because there's things that are living in Jira, living in Zendesk that other customers still rely on. So we need to build AI connectors. But more and more information coming back to the Notion core. I would say the third one, which is even more fascinating, it's for the longest time and it's still is one of the biggest weaknesses of building for Legos, it's hard to piece together. It's not everybody can put together a Lego set from scratch. There's always the builders and user with the Legos. But guess who is really good at piecing things together, assemble things? Especially things like since Sona 3.5. AI is so bad at writing code. Coding is just assembling things together. So now we're looking at holy shit, we spent the last five, six year building all those Lego blocks for knowledge work. If we're just putting AI coding agent on top of it, you can create any kind of knowledge, customer software, customer agent for whatever your vertical use cases you need. So that's the most fascinating approach for me, and we did not expect this at all.
 
 **Lenny Rachitsky** (01:00:33):
@@ -442,7 +441,7 @@ Thank you, AI. Is there anything else along the lines of building horizontal pro
 **Ivan Zhao** (01:00:43):
 I think market is like waves. There's... Who said this? There's two-way to build business, bundling and bundling, right? There's too much of a zig and the zag. Actually, my favorite version of this is there's a classic Chinese literature called Romance of Three Kingdoms. It's great novel. It talked about the three kingdom era of China and the opening sentence of this novel, it's, "Empires long united must divide, long divided must unite." That has always been bundling, unbundling. It's one of my favorite book to read when I was a kid, but business works same way. When there's too much, you can see this.
 
-(01:01:29):
+**Ivan Zhao** (01:01:29):
 It's like before computers, everything works on paper. Our knowledge work are done through papers is fully democratized medium. Then PC happens during the '80s. The first era is a piece there actually are so many applications. There's early database software, dBASE, it's quite famous. It started dBASE 2 because it gives them credibility. Oh, they have been stick around for some time. So that's the first unbundling phase of software computing. Then Microsoft bundled everything back into one suite in the '90s. Then the SaaS unbundled it. Now, we're at the tail end of SaaS. There's so many verticalized SaaS average company to use almost a hundred tools. It's madness. So there's more the market shifting towards more a bundling approach. And with AI and with the macro, so there's more value to be created through bundling, at least for now. The market could shift again. So understand this trend, I think, helpful to see should you build a vertical solution or should you build horizontal solution because it does different things.
 
 **Lenny Rachitsky** (01:02:40):
@@ -451,10 +450,10 @@ I love that story. Okay, so last question. Something that one of your early inve
 **Ivan Zhao** (01:03:08):
 The tools are extensions of us. That's why our office room named as timeless tools. They extend us a little bit. And once they extend us, once we shape them, once we bring them to world, they can come back to shape us.
 
-(01:03:29):
+**Ivan Zhao** (01:03:29):
 One of my favorite quotes like the Marshall MacLean quotes, "We shape our tools. Then after, our tools shape us." I think that's probably too philosophical for building product or business, but there is a sense thinking what are you bringing to the world that will come back to bite you or shape you? And are you extending the part, the so-called good part of human nature, or are you extending the part that might be more zero-sum, might be more negative, right?
 
-(01:04:05):
+**Ivan Zhao** (01:04:05):
 For me, what is Legos? Lego is creativity. Lego is beauty. Software to me feels like lacking both. It's definitely lacking a lot of creativity. It's so rigid. So I believe both are human nature that worth amplifying. You can build another business that amplifies a different part of human nature. There was Sequoia famously invests in seven sins or seven human natures of human because they're so powerful if you just latch onto them, you can create a business, you can create a product. But at least I prefer to amplify creativity and beauty in the domain of software. To me, that's aligned with my values and I think can at least shape the market, shape our user of our product towards the better part of themself.
 
 **Lenny Rachitsky** (01:04:58):

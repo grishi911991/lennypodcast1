@@ -32,10 +32,9 @@ A lot of people assume that engineers just write code and don't underestimate th
 **Lenny Rachitsky** (00:01:00):
 Today, my guest is Camille Fournier. Camille is one of the most respected technology executives in tech and the author of the Manager's Path, which many considered the definitive guide for navigating your career and moving into management. Over the course of her career, she was CTO of Rent The Runway, VP of technology at Goldman Sachs, global head of engineering and architecture at JP Morgan Chase and head of platform engineering at Two Sigma. She's also releasing a new book later this year called Platform Engineering, A Guide for Technical Product and People Leaders, which you can actually pre-order today and we get into this topic in the latter half of the conversation.
 
-(00:01:36):
+**Lenny Rachitsky** (00:01:36):
 We also dig into what PMs do that most annoys engineers and how to stop doing these things. Why major rewrites are often a trap. Why you may want to be doing fewer one-on-ones. What most surprises people when they become a manager and some really useful heuristics for how long you should stay in IC before you make the leap into management and tons more. This episode covers a lot of ground and we'll help you think about management. platform teams, team culture and the PM and end relationship in a whole new way. If you enjoy this podcast, don't forget to subscribe and follow it in your favorite podcasting app or YouTube.
 
-(00:02:09):
 **Camille Fournier** (00:02:23):
 Thank you so much for having me.
 
@@ -45,23 +44,23 @@ It's my pleasure. I want to start by asking you a question that is on the minds 
 **Camille Fournier** (00:02:42):
 I would say there are a few things that PMs do that annoy engineers and to be clear, I am sure that engineers annoy PMs, just as much. So I've realized this is a two-way street. So I think there's some things that are really easy to fix and some things that are maybe a little bit harder. So the easy things to fix are hoarding credit. Sometimes I think PMs because they tend to be the front-facing person for initiatives, they're talking to customers, they're talking to the executive team, whatever. Engineers sometimes think that they don't get the credit for their work because the PM takes all the glory and all the credit for the project that they really worked very hard on, right?
 
-(00:03:26):
+**Camille Fournier** (00:03:26):
 So making every effort to be credit sharing and inclusive of the engineering team and giving them the opportunity to speak about their contributions when it makes sense. I think those are all things that PMs can do to avoid that kind of ... What I consider a pretty easy annoyance, just like don't pour it all the credit. This is not just you, right? There's a lot of work has to go into that. I think that sort of dovetails into the next thing that engineers really get annoyed about with PMs when they just don't understand the details and act like they don't matter and I think this is just a little bit of a cultural difference.
 
-(00:04:05):
+**Camille Fournier** (00:04:05):
 I mean, even managers, just normal managers, people like me who are looking across really broad areas or you have to be kind of big picture focused, and you forget that engineering done successfully really is all about the details and you don't necessarily have to understand all of those details, but when you act like they don't matter and you don't care about them and it's just like, I don't care, just like tell me when you can get this done or why is it going to take so long? My god, this just seems like such a little thing. It just shows a real lack of empathy for the work that engineers are doing and I think it really can be very off-putting.
 
-(00:04:42):
+**Camille Fournier** (00:04:42):
 Even though I will totally agree that sometimes you're going to get details that don't really matter and you just have to be a little bit patient in those circumstances.
 
 **Lenny Rachitsky** (00:04:50):
 **Camille Fournier** (00:07:08):
 The third is playing telephone. Anybody in a manager role can fall victim to this, but I think PMs especially can be very annoying. So if you are being asked questions that you cannot answer because you just don't know or because that's something that involves a level of technical detail that only the engineers have that you just don't have, and you put yourself in this in-between position where people ask you questions, you turn around, you ask the engineers questions, you take whatever they say, especially when you don't really understand it, which happens sometimes, right? Go back to the original asker and sort of get in this middle-person scenario.
 
-(00:07:51):
+**Camille Fournier** (00:07:51):
 I think that is very annoying and frankly, it's a waste of time for everyone. This is something that managers of all stripes do, but PMs definitely do it and that drives engineers, particularly senior engineers on projects, it's crazy. And then, the last one that I wanted to put on this list is just when sometimes it feels like product managers want to hoard all the ideas for themselves, right? They want to be the ones that come up with every single sort of product idea and every single detail. What I see happen in those cases is that I see engineers start to over-engineer things, because engineers are like, well, I need to take control of something.
 
-(00:08:30):
+**Camille Fournier** (00:08:30):
 I want to have some creative outlet, so I'm going to use my engineering skills as my creative outlet and I'm going to spend a lot of time obsessing over the right framework or the right this, that or the other. That may actually not matter that much with products delivery, but when you take the people that are part of the project team out of the creative loop entirely, they're going to find that creative outlet somewhere else and it's actually kind of bad for the product.
 
 **Lenny Rachitsky** (00:08:56):
@@ -82,7 +81,7 @@ That's fascinating. I want to actually dig further into that around rewrites. Yo
 **Camille Fournier** (00:10:17):
 I think the product managers that have done the best, they're not threatened by other people having ideas. They're not threatened by the engineering team being full of smart people because they realize that yeah, some of the engineers may have good ideas, but they still don't really know how to do the product job. Just my experience is there are plenty of engineers who actually think they can be product managers and they don't really understand all of the elements of the product job that they would need to be successful. And when product managers take the time to build those relationships, well, make sure that people do feel like they can both share their ideas, but also that they start to appreciate what the job of this product person actually is.
 
-(00:11:02):
+**Camille Fournier** (00:11:02):
 And what they're really bringing to the table in terms of really how do we measure this input? How do we really understand the customers, how do we really think through the details of what's going to make this successful from a business or a customer perspective? I do think that that creates just a much better interaction pattern and then, engineers can feel good about sharing ideas and understanding that many of them won't go anywhere, but there's somebody that's actually going to listen and take the time to care about them.
 
 **Lenny Rachitsky** (00:11:37):
@@ -91,7 +90,7 @@ Coming back to some of the things that you said annoy engineers of PMs, this ide
 **Camille Fournier** (00:11:49):
 That one is not always easy because again, you have this tension of a lot of the job, of any management role is being in meetings and filtering stuff so that people who are in focus ... individual contributor mode can focus and get things done and not spend half of their weekend in meetings. You've just got to be very careful about knowing when you're crossing that line and when you're crossing it too often. And if you're having to often say, "Let me get back to you, let me get back to you, I don't know, let me get back to you." Maybe the person you're talking to is asking the wrong level of questions of you.
 
-(00:12:26):
+**Camille Fournier** (00:12:26):
 Maybe you need to connect them to the engineers directly, but just being aware that that shouldn't be a default behavior. That will happen occasionally, but it shouldn't be a thing that happens a lot because if it's happening a lot, then you're likely missing something, you're likely losing something in that telephone game translation and that's going to cause problems over time.
 
 **Lenny Rachitsky** (00:12:47):
@@ -109,55 +108,54 @@ It's more than just saying thank you to all these people, but it's actually some
 **Lenny Rachitsky** (00:14:07):
 I love that. Yeah, I find the best PMs are the ones that talk the least and encourage other people to do the presenting and announcing. And so, I think that's a really good reminder is let your engineers do that. Okay, amazing. So we talked a little bit about this idea of rewriting and how engineers sometimes just want to rewrite the system and I think a lot of PMs do too. A lot of times you're building your features on a thing that someone that doesn't even work at the company and were built five, 10 years ago, and there's always this sense of, "Okay, maybe we should just rewrite this thing everything will move so much faster."
 
-(00:14:39):
+**Lenny Rachitsky** (00:14:39):
 Do you have a really interesting take that I think a lot of PMs will love to hear, which is that rewrites are often a big trap and often don't end up being what you think they might be? Can you just talk about your experience and perspective on this?
 
 **Camille Fournier** (00:14:50):
 Yeah, so I mean I have personally overseen a number of, if not quite rewrites, re-architectures and major system evolutions. So I absolutely do think they are sometimes a thing that needs to happen, but I also, have seen so many instances of cases where the engineers have convinced themselves that the only solution to the woes that they're experiencing with the system, it's hard to support, it's hard to change. Nobody wants to work on it, because it's this old crappy technology, is that they just have to go over to the side, build the new thing that will replace this old system and that is going to sort of free them from their misery.
 
-(00:15:41):
+**Camille Fournier** (00:15:41):
 And I think projects where you acknowledge that you do need to do an uplift, but you make a very thoughtful staged plan as to how you're going to do that, and you really think through, okay, we don't need to touch all of this stuff, but we're going to take the recommendation system, it really needs to be uplifted and that's a well-contained, you know, API and so we can start to fix that without having to change the whole whatever web framework, right? So I do think there are ways to do these evolutions, but people really underestimate. They underestimate the time to migrate stuff from the old system to the new system, is a huge, huge problem.
 
-(00:16:24):
+**Camille Fournier** (00:16:24):
 Particularly when you're talking about systems where you have sort of external people using the system in some way, whether it's web UIs or APIs. You think, "Oh, we kind of know what's going on, so it's not going to be that big a deal." Engineers notoriously, notoriously, notoriously, massively underestimate the migration time for old system to new system and that causes a lot of problems. By the way, you still have to support the old system while you're working on the new system. So I doubt many of the PMs in the audience are ever happy when they hear, we need to go away for six months, a year, two years to build this new thing and we just can't really add any features to the system in the interim.
 
-(00:17:08):
+**Camille Fournier** (00:17:08):
 That's infuriating, I'm sure, and frankly that's a problem and I don't know that that should be an acceptable answer in many cases. There may occasionally again be a case where that is what has to happen, but I think most of the time you can't really afford to just say we're going to go away and we're not going to touch the system for a long time and we're going to build something new over here. So many things about why that doesn't make any sense. So this is a little bit of field of the blog post that you're referring to. So, if you've got a system that doesn't really need feature enhancement or development because it's just sort of fine and the users are using it.
 
-(00:17:47):
+**Camille Fournier** (00:17:47):
 And it's just annoying to the engineers, why in the world would you invest so much money in writing a new version of it? There's a little bit of a cognitive dissonance that sometimes happens if you need to do new stuff and the old system literally is not ... it's not possible to do the new stuff that you need to do, you need to figure out a path to get to a sustainable system or you can continue to add and evolve. You should be investing and so there does need to be an investment, but you have to ask yourself, if I could go away and not touch this and not do anything to it for a long period of time without it really harming my business, is it worthwhile to change it at all?
 
-(00:18:28):
 Does it matter, and there's some questions there. I also think that when people try to do rewrites, particularly again if it's something that you're really trying to just move to a new language for example or sort of modernize in a certain way, [inaudible 00:18:45] a lot of times people really underestimate what the old system does and how well they know what the old system does. There's so much logic buried in legacy systems, it tends to be undocumented, it tends to be weird. You haven't thought through all the business rules, you haven't thought through the data formatting and I think again, it's much, much harder to replicate all the important things from the old system to the new system than people expect.
 
-(00:19:14):
+**Camille Fournier** (00:19:14):
 So there's more than that, but I do think sometimes you need to evolve systems and my advice would be when you're struggling making an evolution plan, take pieces potentially of the old system, uplift them, make them more scalable, make them easier to work with, clean up the tech debt, but trying to say we're going to just go away. We're going to rewrite, we're going to build something brand new and it's going to solve all our problems, it just very rarely works.
 
 **Lenny Rachitsky** (00:19:42):
 I think a lot of PMs will be like, "Yes, thank you so much for saying this, because I think that's also always a big struggle between the ENG team and the PM team." So just to summarize what I think a lot of people miss or what you're saying a lot of people miss when they're thinking about let's rewrite this thing, is the migration to the new system, migrating customers, users, data to the new thing is going to take a lot longer than you expect. You underestimate knowing what it actually does and you're going to miss features and you can introduce new bugs. This actually is very similar to what I've seen with redesigning a whole product flow.
 
-(00:20:15):
+**Lenny Rachitsky** (00:20:15):
 There's always this sense of let's just rethink this onboarding flow from scratch or let's rebuild this part of the product and always it ends up being a negative experiment result. It always ends up being less good and then, you have to spend all this time clawing back to get to where you were and also, you forget the stuff that would ... the features that you had and you're like, "Oh, shit, I forgot about that feature, I forgot about that feature." So it's interesting, there's a very similar situation in the product side. Okay, amazing. I'm going to go to a slightly different topic, which is around engineering leadership.
 
-(00:20:45):
+**Lenny Rachitsky** (00:20:45):
 So I know you've written a lot about engineering leadership, you spent a lot of times with engineering leaders, so I have a few questions here. One is that I know that one of the things that haunts engineering leaders most is finding the balance between staying technical and their technical expertise, and their leadership expertise and basically finding the right altitude of how high ... where to be in the org and also how in the details to be, and also staying technical enough to be relevant. What have you learned in your own experience of finding that balance and how do you advise engineering leaders as they struggle with this?
 
 **Camille Fournier** (00:21:18):
 Yeah, so one piece of advice I give everybody is don't stop being a hands-on technical until you feel like it's in your bones. You feel like you've got mastery that you could ... if you know a second language fluently or if you played an instrument really, really seriously for a long time or maybe a sport really, really seriously for a long time, you'll be familiar with the ... I haven't done that in a long time, but if I was to pick it up, it would be rusty, but I would get there pretty quickly, right? Maybe physically, I wouldn't be as strong as I was or whatever, but I would get there. You can do that with writing code.
 
-(00:21:58):
+**Camille Fournier** (00:21:58):
 You can do that with technical skills if you do it for long enough, I think you can develop sort of a baseline mastery, where you're not going to be as fast and a lot of the challenges of being technical is actually in all the tooling and all the tooling evolution, but you're not going to be necessarily as fast as people who have been doing it, but you won't be completely clueless and I think that all the things you learn getting to that really comfortable mastery of some part of hands-on tech will stay with you and will help you just maintain a level of confidence in your own technical know-how and maintain a level of empathy for what it means to be a good engineer.
 
-(00:22:38):
+**Camille Fournier** (00:22:38):
 And I think just make you a lot less anxious about being hands-off, even though I think everybody who makes that transition for a year or two, especially if you're really have to be hands-off or you just don't have time to write code at all, you are going to be anxious for a while no matter what. The things to then think about from that point is, being technical is also just about knowing what's going on and paying attention and being able to ask ... what people care about with technical leaders in my experience is they want people who actually seem like they sort of understand what you're doing and can ask good questions and help guide you to better decisions without actually being the one who's like, "Oh no, you need to use this library instead of that library."
 
-(00:23:25):
+**Camille Fournier** (00:23:25):
 It's actually sort of annoying when somebody that's very senior and hands-off tries to tell you, don't use this library, use that library because I don't know about you, but I don't really believe people who have been hands-off for that long when they try to tell me what to do and the thing that I'm kind of the expert in right now, but I do appreciate it when I'm given more guidance around, well, have you considered this? Tell me about how you're planning to handle that situation. What are the major technical challenges with implementing this and that can actually spend the time to listen and ask thoughtful questions on the back of that.
 
-(00:24:00):
+**Camille Fournier** (00:24:00):
 The last thing I would say is surround yourself with smart technical people, also as much as you can, and be willing to listen to them, talk about tech and ask them questions about things. I feel like that's part of the reason that I am able to stay technically savvy and credible amongst people who work for me is not that I'm writing code because I'm not. But I am listening to a lot of very smart people talk about technology a lot, down to the level of I'm trying to debug this database issue, what the heck is going on? And just constantly being interested in those stories and learning from them and learning what really smart engineers are thinking about and worrying about.
 
-(00:24:47):
+**Camille Fournier** (00:24:47):
 The more you can build that network of people that are still hands-on and stay in touch with that, I do think that helps a lot.
 
 **Lenny Rachitsky** (00:24:56):
@@ -182,7 +180,7 @@ So I think one of the most successful indie engineers where he just works on his
 **Camille Fournier** (00:27:15):
 Yeah, no, I mean look, I actually ... I feel like I know a lot of smart engineers who are in that category. They're like, we built amazing things in PHP and relatively simple SQL and so much of tech is over-engineering things and I don't totally disagree. I think the challenge is though, of course, what works as a one person show, doesn't always work in a scaled organization for better or for worse, we're in different like, you've got to match what makes one person really productive. Will it make 100 people, 1000 people, even 10 people really productive? That's always a little hard to tell and that's why I do think you should be not ... I think it's always a good idea to be keeping up with what's happening and what's changing in whatever kind of side of tech you're in, but not obsessively chasing every fad.
 
-(00:28:15):
+**Camille Fournier** (00:28:15):
 I think being aware of, but not necessarily chasing them, but particularly, if you're working in groups, teams, larger companies, even midsize companies, there is some amount of, you're balancing the tech that makes one person go fast with the tech that makes 10 or 100 people go fast and those are not always exactly the same thing.
 
 **Lenny Rachitsky** (00:28:35):
@@ -191,7 +189,7 @@ Just to kind follow this thread a little bit and to kind of nerd snipe you a lit
 **Camille Fournier** (00:28:52):
 I will say this, one example I actually put in my own notes for this conversation was GraphQL. I would not tell a team to use or not use GraphQL at this point because it's a bit out of my expertise zone and my level of management. It's not really my job anyway, but it is one of the things that is both popular and thought relatively poorly of by most of the senior people that I know. And so, I guess I would say that's one where I would say if you're seriously thinking about it and you're not Facebook, you may really want to make sure you know what problem you're trying to solve because the impression that I have from sort of listening to people talk about it is that GraphQL is kind of trying to promise front-end engineers that they don't really have to collaborate with backend engineers.
 
-(00:29:49):
+**Camille Fournier** (00:29:49):
 And they can just sort of build whatever and it'll all be fine, and it just doesn't ever seem to work out that well for anybody who actually does it in practice. Again, obviously, it can work out that well because Facebook has made a great go of it. I'm sure there are other companies that are, but that's one where it's not that new but it remains one of these things where it seems like an interesting fad that maybe is burning a lot of people.
 
 **Lenny Rachitsky** (00:30:13):
@@ -212,7 +210,7 @@ Okay, so to close out this thread on engineering leaders, finding the right bala
 **Camille Fournier** (00:31:23):
 Engineering management. I will say part of this is also in particular, if you happen to be a woman or otherwise, underrepresented person in tech because people will tend to underestimate your technical abilities just unfortunately as a get-go. I also think it's particularly important to kind of develop that internal confidence in your abilities before you make this sort of scary leap, which is scary for everyone of have a ... if you have that mastery before you make the leap, I wish more people would do this because honestly, I do think there are a lot of people who never really gained the mastery. They go into management, they lose it and some of them are still perfectly good managers and look, there are good managers who were never technical to begin with.
 
-(00:32:09):
+**Camille Fournier** (00:32:09):
 I don't want to say that that's impossible. I just think that if you care about being technical, if you are technical now and you want to maintain that tech-savvy, don't just become a manager the first time somebody offers it to you. Make sure you've really spent your good time writing code.
 
 **Lenny Rachitsky** (00:32:28):
@@ -243,13 +241,13 @@ I think I might've forgotten about it at this point, but there is nothing as sat
 **Camille Fournier** (00:36:24):
 Yeah, I mean I think there's a few things. I do think ... assuming that they're actually trying to do it well, I do think there are a lot of people who move into management and then just don't really understand the job at all and aren't even self-aware enough to know that they don't understand it, but for those who are trying to do it, trying to do it well. I think a few things that tend to surprise them are the fact that you really don't own your time as a manager. Your team and your management and the company owns your time. More and more the more senior you become as a manager. I think individual contributors often think that if they become a manager, they will still have some of the freedom that they have as a senior individual contributor.
 
-(00:37:08):
+**Camille Fournier** (00:37:08):
 But then they'll also be able to tell people what to do and they'll have all this authority. And the reality is, management is much more ... I'm not a huge fan of servant leadership exactly, but management really is a service job. You are serving the team, you are serving the company. Your job is to help make things better and that usually doesn't mean that you're making all the decisions. It usually doesn't mean that you snap your fingers and people jump. Because if you try that, especially in tech, right? People are just going to revolt. They're not going to listen to you. It's just too hard to have ... that's not the culture that we live in.
 
-(00:37:53):
+**Camille Fournier** (00:37:53):
 And I don't think that's a good culture. I don't think that command and control, I tell you what to do and you do it. It just doesn't create creativity, right? It's the same thing as like PMs, trying to have all the ideas, right? No, you've got all these brilliant people working for you on a team, your job as a manager is not to tell them what to do in every single case. Occasionally, yes, a lot more. If you're trying to convince them of what you think should happen. In some ways, you're sort of nudging, you're encouraging, you're directing, you're setting guardrails for processes or behaviors or whatever, but it's not this glorious fearless leader.
 
-(00:38:36):
+**Camille Fournier** (00:38:36):
 I make all these decisions and everyone looks up to me and it's awesome kind of job. It's much more grueling, much more ... you are really just sort of reacting to things in the moment. And it can be very ... it's a hard job. I do think particularly management when done well, when you're really trying to do it in a thoughtful kind, but also, productive way is a very hard job.
 
 **Lenny Rachitsky** (00:39:06):
@@ -288,22 +286,22 @@ But I wonder. Yeah, because I haven't seen a lot of PM managers move back to IC 
 **Camille Fournier** (00:40:46):
 Yeah, so to be clear, you should have one-on-ones with your direct reports and your manager and you should hold those sacred ... I tend to do my weekly or maybe every other week. So this is not about that set of one-on-ones. So the one-on-ones of the people that you are directly managing and with your own manager. But I think there is this ... I don't know if it's the remote work, sort of explosion that's happened or it's big companies or what, but what I've seen and I've heard a lot of friends at many companies complain about is this idea that everybody is doing one-on-ones with everyone else. So the manager is doing one-on-ones with their team. They're also doing one-on-ones with all of their peers.
 
-(00:41:35):
+**Camille Fournier** (00:41:35):
 They're doing one-on-ones with all of their stakeholders. They're doing one-on-ones with product and design. And I think that it's just not a scalable approach, right? Linearly scale with the number of relationships you have. And so, as your company grows, as the number of things your team supports grow, as the team grows, you just can't scale that way. You cannot expect to maintain a one-on-one approach to kind of organizational relationship building and awareness passed a fairly small team/company. I also think that people think that one-on-ones will solve all of their problems. And I think the reality is you have this one-on-ones with people that don't really want to have a one-on-one with you.
 
-(00:42:30):
+**Camille Fournier** (00:42:30):
 If they're not in the mind to invest in your relationship, if they don't really care about what you're doing, they actually may not like it that you're asking them for a one-on-one, let me show up like, because it's like, okay, well I should do this to be a good corporate citizen or whatever. But they're just like, why are we doing this? What is the point of this? I also think that one-on-ones, particularly when you use them first of stakeholder management. So when you're meeting with people that's not your team, but other stakeholders that you may need to deal with, if you have a lot of stakeholders ... so I've been in a lot of positions where I have a lot of internal stakeholders because I build internal platforms is a big part of what my job has been in the last many years.
 
-(00:43:07):
+**Camille Fournier** (00:43:07):
 Having all these meetings as one-on-ones with those stakeholders can actually be kind of a weakness because when your stakeholders just tell you in a one-on-one that they're happy or unhappy with things, your unhappy stakeholders aren't hearing that. So you may have one really unhappy stakeholder and five really happy ones and all you're saying to your unhappy one is, "Well, everybody else is happy and they're not seeing it for themselves." And they're just having to say, "Trust me, because I've had these other one-on-ones with all these people and they're saying it's fine." And it just kind of sounds whiny.
 
-(00:43:37):
+**Camille Fournier** (00:43:37):
 And so, when you're dealing with a lot of stakeholders and trying to just rely on one-on-one management of that is actually not very productive in a lot of ways. So in general, I guess I just think people should respect their own time more. As much as I just said management, you're kind of at everyone's mercy and that is true, but also respect your time. Don't just load yourself up with meetings because you're a manager and that's your job. Do you really have something to talk to a person about? Do you really need to ... when you have a one-on-one meeting with someone, you are asking for their time. You shouldn't just be doing that kind of haphazardly for fun.
 
-(00:44:24):
+**Camille Fournier** (00:44:24):
 This is a little bit of my personality. I'm not a great company networker. Some people are really good at just like, let's go to get coffee, let's go to lunch and let's hang out and build a relationship. And honestly, those people are really successful in many ways that I am not. I do sort of envy that skill. I'm really good if I work with you. If I work with you on something, generally speaking, people really come to respect me because I'm very engaged and I'm a really good collaborator in various ways, but I'm really bad at just getting to know you random one-on-one, where we don't have a purpose to the meeting.
 
-(00:44:57):
+**Camille Fournier** (00:44:57):
 And that's not to say those are always bad, but I do think that a lot of people with ... that's your comfort zone, if that getting to know you, random, relationship building one-on-one is your comfort zone, I should probably do more of them. You should probably do fewer of them because you should always be pushing yourself to get out of your comfort zone and are you really getting something out of that or are you just being able to tick a checkbox that says, I had eight meetings today, therefore I was productive.
 
 **Lenny Rachitsky** (00:45:26):
@@ -312,13 +310,13 @@ Yeah, that super resonates. Kind of pulling on this thread of how you operate an
 **Camille Fournier** (00:45:51):
 I think we all understand that if we could just figure out and focus on really the most important things, we would just ... everything would be better. And it's hard to figure out what the most important things are, but overwork kind of lets you just sidestep doing the hard work of figuring out what's important in the first place. I listened to one of your podcasts where you talked to someone who said, if you've never fired someone and regretted it, you don't know where the line is, of who you should and shouldn't buy. And I will admit I have mixed feelings about that, although I get what you're saying. If you don't regularly reset your expectations of what you should and shouldn't let slide, do you have any idea where the line of what is actually important to work on is?
 
-(00:46:41):
+**Camille Fournier** (00:46:41):
 I just think ... and the thing about that is it's not like firing people where you do it once or twice and you regret it and you learn pretty quickly, unfortunately. I think you actually have to kind of regularly test the circumstances and challenge with, am I really getting the most out of myself? Am I really producing the best value or am I just making ... swaging my internal guilt about I need to work 60-hour weeks, I need to sleep in the office, I need to whatever, to show that I'm a hard worker and I care. And so, I guess I do really think that people should challenge themselves to be focused and get the important stuff done and always be asking themselves what is important to do?
 
-(00:47:37):
+**Camille Fournier** (00:47:37):
 And what's important to do does change over time. But if you're not regularly doing an audit of your time and trying to knock things off that list that don't matter, you're probably wasting a lot of time on things that don't matter and okay, you don't want to work less. You love working a lot, that's fine, but you could probably just be getting a lot more valuable stuff done if you would do these audits regularly, right? I also think people don't delegate enough. So, if you don't delegate, then you get overwhelmed because your team doesn't know how to do anything, because you haven't bothered to spend the time delegating, which actually takes more time initially, usually, you have to teach people whatever it is that you're trying to get them to do.
 
-(00:48:19):
+**Camille Fournier** (00:48:19):
 Not always, sometimes they'll surprise you and they're better at it than you are, but maybe not. And so, you have to teach them, but then you finally ... you freed yourself up to scale. So I guess I'm just a real believer that working hard and a focused way for over fewer hours I think is a more productive way to approach work. And I think I have lived my career that way. I've been successful in it and I have encouraged it and people who have worked for me, and I think I've seen a lot of success through it, but it's not a thoughtless exercise. It's an active process of constant reflection to get to that focus.
 
 **Lenny Rachitsky** (00:49:11):
@@ -327,10 +325,10 @@ For someone that is listening to this and is like, I want to start doing this, i
 **Camille Fournier** (00:49:23):
 I think there's different approaches you could take, right? One approach you could take is just like every Friday I'm going to stop working at 4 PM or something, let's say, and I am not, or I'm not going to let myself work this weekend. Forcing yourself to log off, forcing yourself to have boundaries and saying ... and then doing out of what did I get done, I think can help. That's scary. And people don't like doing that, but I do think that that's one of the best ways to do it is really just saying, I'm going to log off. I'm going to log off every day this week at 6 PM. I'm going to ... because your brain is probably going to keep thinking.
 
-(00:50:10):
+**Camille Fournier** (00:50:10):
 You might still be a little stressed out, you're still thinking about work, you're still worrying about it, but there is a difference between thinking about it and doing it, and particularly for those of you who are earlier in your careers, this was actually, I think one of the reasons that I did get to mastery was because I was extremely good at being focused when I was at work, when I was a hands-on programmer and really writing code for many of the hours of the day. And that meant I was not ... this was pre heavy social media. I was much less distracted, which I don't know if I would be able to do it in the modern era as easily, but having that real heavy focus time because I was like, "I don't want to work on the weekend. I don't want to stay here until 9 PM every night. I just want to get this done." And it meant that I didn't do quite as many copies.
 
-(00:50:58):
+**Camille Fournier** (00:50:58):
 I didn't go to lunch and chat with people all every day, but I was very, very productive and I learned to get a lot done in a short period of time. And I do think learning those skills earlier in your career and then continuing to apply them throughout your career is another piece of advice.
 
 **Lenny Rachitsky** (00:51:16):
@@ -366,19 +364,19 @@ You'll have to figure out your own metrics. But I definitely think testing the l
 **Lenny Rachitsky** (00:54:14):
 Okay, I'm going to go in a whole different direction. You've got a book coming out about platform engineering and platform teams. This is something that I get a lot of questions about. A lot of people are thinking about moving to a platform team or struggling working on a platform team or struggling working with a platform team. So I have a bunch of questions along these lines. The first is I asked a bunch of people that worked with you what to ask you and someone that worked with you shared this quote about his frustration working with platform teams that he's often complaining to you about and he works on customer-facing products. And so, he said platform teams that are often slow.
 
-(00:54:48):
+**Lenny Rachitsky** (00:54:48):
 They're often pushing us to compromise on features to adopt their systems. They often get infinite funding even though they don't have to show any ROI. And so, maybe from the perspective of working with a platform team, say you're building something customer-facing, any tips for effectively working with a platform team and building a great relationship there.
 
 **Camille Fournier** (00:55:08):
 I'm very sympathetic to anybody who feels that way because part of the reason that I wrote this book, I co-wrote it with a friend, Ian Nolan, is that so many platform teams are guilty of all the things that he's complaining about, that my friend was complaining about, that they don't listen, they're not delivering effectively, they're not explaining their value to the company. And it is infuriating when you're dealing with that. And honestly, I'm very sympathetic. The thing that I would say though is the more you can, first of all, spend the time understanding that the platform team's problems a little bit and trying to collaborate and work with them and be clear about what it is you actually need and how you're willing to work with them, I think the better.
 
-(00:56:01):
+**Camille Fournier** (00:56:01):
 I think if you get mad and you just try to avoid them or undermine them or whatever, that may work in the long run, but it's just going to make everything worse in the short run. So I do think that if you've got a platform team that you're frustrated with, some tips, I would put are like, "Look, find the parts of that team that are good because I'm sure there are some," right? Maybe the databases team is awesome. And really make sure you are maintaining a good relationship with that part of the team and you can point to how you are collaborating extremely well with that part of the team. Help give them product feedback.
 
-(00:56:44):
+**Camille Fournier** (00:56:44):
 This is annoying but sometimes needs to happen because a lot of companies, I actually think product ... you need to have a product mindset and frankly, you need to have product managers to build good platforms, internal platforms. A lot of companies just don't do this. They don't believe that they should waste head count on product managers for internal teams. So you end up with this platform team that has a lot of smart engineers, but they don't really know what to build. So they're just sort of building whatever they think is right. And so sometimes your job is to product manage them, is to tell them, these are the problems that we have and this is what we need.
 
-(00:57:16):
+**Camille Fournier** (00:57:16):
 And the clearer you can be about that, particularly when they don't have a product team, oftentimes, you can kind of lead them from the side in that way. And so I think that's another approach that I would take when you're in that situation. Find the parts of the team that are working and working well with your team and make sure you develop those relationships and try to just get over the anger and frustration and just be clear about what it is that you need and help them understand what they should really be doing and building.
 
 **Lenny Rachitsky** (00:57:48):
@@ -393,16 +391,16 @@ That's awesome advice. Okay, so what about from the leadership perspective, tryi
 **Camille Fournier** (00:58:17):
 First of all, I'm a very strong believer that platform engineering has to involve software engineering. If you don't have any software engineers on your platform team and you only have more operations systems engineers, DevOps, SRE, which I realize there are some SREs that are software engineers, but they tend to not want to write big software. I think you're kind of missing the picture. Platform engineering is not just maintaining cloud infrastructure and doing small scripts or blueprints or enablement projects for other teams, because that doesn't really create a cohesive and coherent platform. It doesn't create products and frankly you need to be ... platforms are products, ultimately.
 
-(00:59:04):
+**Camille Fournier** (00:59:04):
 You should be thinking about how do I create coherent offerings that make this company more productive? So you need software engineers. Yes, you need sort of operations systems, SRE specialists as well. And of course, you need product people. I had product teams on ... product managers for all of my platform teams. I've really developed out that practice in the companies that I've worked for doing this because I just believe that you're not going to get great results if you just believe that to engineers and engineering management. They will do their best and you do occasionally find engineers that have really great product instincts in this space, but the actual details.
 
-(00:59:49):
+**Camille Fournier** (00:59:49):
 And focus of the product work is just you can't write a bunch of code and/or manage a big software engineering team and be a product manager at the same time. That's actually just asking, I think, too much of people to do that really well, at least for very long. So I think when it comes to structuring a team, recognize this is not just like SRE V2. This is more than that. You want software engineers, you want systems engineers, you want product people. And then, one of the reasons you want product folks is because you want to be thinking about impact-based, outcome-based approaches, not just like, "Well, we built this thing that seemed cool, we adopted this technology from this company because that's what everybody on the internet is talking about."
 
-(01:00:36):
+**Camille Fournier** (01:00:36):
 Whether it's VC funded or big company. We actually thought about what are the problems the engineers at my company are facing? How can we improve their productivity or deliver leverage to this business through whatever it is we're building, right? Are we reducing the cycle time for engineering tasks? Are we solving problems that are preventing products from launching and scaling? Are we making really meaningful cost reductions or efficiencies and, in our products or in our platforms? These are some examples of measurable contributions, but I think one of the challenges is that people create these platform teams and think that they can be sort of divorced from having an impact focus because it's like, "Well, you just got to run the infrastructure and make sure it works."
 
-(01:01:29):
+**Camille Fournier** (01:01:29):
 And it's like, "No, you actually do still have to do ... if you do that OKR stuff or goal setting," or whatever, you've got to take a lot of the best practices of product. It's a little different in the internal world, but it's still very important if you want to do platforms.
 
 **Lenny Rachitsky** (01:01:45):
@@ -423,10 +421,10 @@ We dove over right into this topic. Maybe it might be helpful to help people und
 **Camille Fournier** (01:02:51):
 I mean, I guess the high level definition that I have of platform engineering is if you are developing and operating platforms that ... where they're trying to manage overall system complexity and deliver leverage to your business. So a lot of the teams that people think about nowadays and when they're talking about platform teams, they're talking a lot about teams that may have formerly been called dev tools. For example, so your CI/CD tooling for the company, a lot of the cloud infrastructure provisioning and tooling. If you're at a company with certain technical problems, you may very well be building semi bespoke storage systems. For example, maybe part of your platform teams. I actually think that there are ... And then, actually web frameworks ... Web mobile framework and support for that.
 
-(01:03:50):
+**Camille Fournier** (01:03:50):
 That set of engineering can also be part of a platform offering. I actually kind of believe that there's also sort of what you might call integration platforms or platforms that are in between that infrastructurey developer tooly stuff and products. So billing platforms for example, if you have a single billing platform for all of the different products in your company, that shares a lot of overlaps in the challenges of those more dev tools, infrastructurey platform teams because you're probably supporting lots of different product lines that are using this system that needs to be able to scale with certain efficiencies. You need to still do the product discovery.
 
-(01:04:33):
+**Camille Fournier** (01:04:33):
 You probably have a little bit more of a business product focus than the pure internal tools teams, but that gets to the blended area.
 
 **Lenny Rachitsky** (01:04:44):
@@ -435,10 +433,10 @@ For founders that are earlier stage or companies that are smaller hearing this a
 **Camille Fournier** (01:05:00):
 So first of all, I think it gets to be like, you have 50 plus engineers. I don't think this is the kind of thing that you start when you are 10 engineers, right? But when you are ... so there's a lot of ad hoc coordination that's probably happening amongst your engineering groups right now, where maybe you just have one ... you have your GitHub and somebody is making sure that all of that stuff is sort of working. You have a few cloud databases and you got a couple of people on each team and they kind of share notes to figure out what's going on or whatever. Okay, it's all good, but at some point, you hit either a lot of inefficiency where you're seeing the same people across a bunch of different teams.
 
-(01:05:54):
+**Camille Fournier** (01:05:54):
 Each team has the same kind of people having to solve the same kinds of problems. It just seems like why do I have three people in every team, dealing with this instead of centralizing it and making it a little more efficient. It also could be that you hit some core scaling issue that starts to really need a dedicated team to solve. Again, that could be developer productivity. Every development team is trying to do it their own way and everybody is just super slow because you just can't get code released and it all has to be coordinated across every different team and it's just like, what is going on? We need to fix that or you actually have a technical challenging area that needs a focused team to fix the scaling.
 
-(01:06:36):
+**Camille Fournier** (01:06:36):
 Those are some of the signs that you may want to start thinking about a platform team, but it's really like ... generally speaking, I would not jump into it early. This is something for companies that have matured where it's worth investing and making people internally more productive and centralizing certain functions just from a cost and efficiency basis at minimum.
 
 **Lenny Rachitsky** (01:07:02):
@@ -447,10 +445,10 @@ Say you're on a platform team, say you're an engineer or even a PM, any advice f
 **Camille Fournier** (01:07:11):
 If you want to do platforms. If you're an engineer, certainly if you're an engineer or an engineering manager, you've got to remember that half of the work is actually the operational quality, operational excellence of these things. Platform engineering is not just writing code and then throwing it over the walls to someone. Being interested and passionate about the operational challenges and scaling bits of systems I do think is fairly important, if you want to be a great platform engineer from a software engineer perspective, if you're more like a product manager, "Look, you've got to really care about ..." I think you got to be really both interested in working with really smart engineers who are going to know way more than you do about things.
 
-(01:08:06):
+**Camille Fournier** (01:08:06):
 And almost being a really good, not necessarily zero to one but past one person because actually a lot of the best platform type offerings in companies start in individual application teams. An application team has a problem and they solve it for themselves and it turns out that that's actually a really good idea for how to solve that problem. So a good platform team is often looking around for those and then sort of taking them and then assimilating them and making them available to more and more people. And so, I think if you want to be in that kind of zero to one building the brand new stuff all the time, you may not be as happy in a platform team.
 
-(01:08:45):
+**Camille Fournier** (01:08:45):
 But if you're really interested a little bit more of taking things over, stabilizing, scaling them, making them efficient, making them evolve as a company evolves, I think you'll be happier in that circumstance.
 
 **Lenny Rachitsky** (01:09:01):
@@ -459,13 +457,13 @@ Awesome. Is there anything else along these lines before we wrap up and yet a ve
 **Camille Fournier** (01:09:14):
 I think there are two things that we haven't touched on or maybe three that are really hard about platform teams and that I think don't get much press, which is running platform projects is a little bit different than running agile projects. You can take a lot of the best practices you may have learned from agile type product delivery, but you are running longer, running larger scale, more complex builds because a lot of the stuff that you build at the platform level just takes longer. It's a little bit more complicated. So you've got to be willing to get into that kind of stuff, especially if you're in a management job in that space.
 
-(01:09:55):
+**Camille Fournier** (01:09:55):
 You are going to deal with a lot of migrations as well. So it is very annoying. Migrations happen, even if you don't force them on people, your a cloud provider is going to say, oh, you've got to migrate from EKS view 19 to 121 or whatever, and that may require changes in code and then that's a real pain in the butt for all of the application teams. So people who are interested in how to smooth over the customer and company impact of this underlying change, I think we'll be very happy in platform teams. If you're not interested in that, you may not enjoy the work as much. There's just a lot of detail oriented work and platforms. And then of course, the final part is the stakeholders are a nightmare. My friend who wrote the question about how his product or his platform partners drive him crazy. I have no doubt he drives them crazies.
 
-(01:10:55):
+**Camille Fournier** (01:10:55):
 Because you've got all of these stakeholders, your peers and tech, maybe product managers, maybe executives that are like, what is this team? Are they really worth the money? Why are we spending so much on it? I don't understand what they're doing. I could do it better in some cases. So there's actually a big part of the job, particularly as either product managers or engineering leadership is stakeholder management and really learning how to do that well. And that is not always, that's probably I think universally agreed to be the least fun part of the job. I don't think anybody loves it, but it is certainly a skill set. I'm glad that I have. And so, I think if you are thinking about building one of these teams.
 
-(01:11:40):
+**Camille Fournier** (01:11:40):
 And you're like, I can just do the fun tech stuff or the cool product stuff, I'm really passionate about engineering productivity or I'm really passionate about state scale storage systems and I don't want to think about any of the other stuff. You may not actually be happy in the long run in leadership positions. It may be fine as an individual contributor, but for leaders in particular, there's a lot more to it than the fun tech problems, the fun operations problems, even the product.
 
 **Lenny Rachitsky** (01:12:07):
@@ -486,7 +484,7 @@ Okay, amazing. So you can pre-order it now. Rolling to it obviously in the show 
 **Camille Fournier** (01:13:11):
 I find it helpful, for example, if I've written a sentence and I'm like, I like this sentence, but I feel like, I don't like the phrasing or the format that I've used, it needs to be edited, but I can't quite figure out how. I will often put it into ChatGPT and be like, "Can you reframe this? Can you rephrase this for me?" It doesn't always work well, but sometimes it does. It's like, "Oh yeah, if I just switched this around or changed this word choice, it's a much easier to read sentence." I do think it's ... I think it's just before that and small. I think it's large, lots of texts I haven't had as much luck with. I'm a little bit of an AI novice still, I would say.
 
-(01:13:52):
+**Camille Fournier** (01:13:52):
 What I will say is that AI is really bad, if you try to ask it for quotes or at least ChatGPT is. I haven't used a lot of the other ones that much. I actually saw there was some Twitter or some social media thing that's like, did Francis Ford Coppola get fake reviews from ChatGPT of the new, what is it, Agopolus.
 
 **Lenny Rachitsky** (01:14:14):
@@ -501,7 +499,7 @@ Yeah.
 **Camille Fournier** (01:14:16):
 And I was like, I actually had that scenario where I was like, I need a quote ... I was looking for quotes for the book and I was like, maybe ChatGPT knows, but I was like, "Can you give me any good quotes on ..." I forget what it was. Let's just say it was on managing complexity or something like that, and it gave me these really interesting quotes. I was like, that's great, but I better double check that. And they were not real. They were never real, not a single quote. And I'd be like, that's not actually a real quote. Yes, you're right. That's not, so here's a different one.
 
-(01:14:45):
+**Camille Fournier** (01:14:45):
 I was like, that's still not a real quote, so don't ask it for quotes because ... or if you do, make sure it's a real quote and not just an interestingly phrased ... I mean good summarization in some ways of the text, it was sort of quoting from, just not an actual quote.
 
 **Lenny Rachitsky** (01:15:06):
@@ -513,7 +511,7 @@ No, I have not figured out the prompt engineering thing at all. I tried to get i
 **Lenny Rachitsky** (01:16:00):
 I thought this was going to solve all of our problems. Yeah, that role. There's an acronym for how to approach engineering, and there's always like give it the role. Here's the role you're going to play for me. You are an amazing writer and here's what I want from you. Yeah. I'm also very bad at it. By the way, Claude I here is really good at writing. That's one of its superpowers, so if you want to try writing, that's worth trying. Claude by Anthropic. On the second point you made of fake quote. So, yeah, Francis Ford Coppola is coming out with this movie with ... As you mentioned, this trailer is just full of all these quotes that people supposedly said about all his other movies that Godfather and stuff. And they're all like, these are terrible ... They're all terribly mean quotes about his movies.
 
-(01:16:41):
+**Lenny Rachitsky** (01:16:41):
 It turns out, yeah, they're all not real quotes, and they actually took down the trailer, I just read because he's just making up quotes by famous critics.
 
 **Camille Fournier** (01:16:49):

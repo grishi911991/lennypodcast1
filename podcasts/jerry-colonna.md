@@ -17,7 +17,6 @@ We're socialized to bullshit not only ourselves, but everybody else, especially 
 **Lenny Rachitsky** (00:00:49):
 Today, my guest is Jerry Colonna. Jerry is one of the most well-known and respected executive coaches in the world. He's co-founder and CEO of Reboot, an executive and leadership development firm grounded in the belief that better humans make better leaders. Prior to coaching, Jerry co-founded Flatiron Partners with Fred Wilson, which ended up being one of the most successful early-stage investment funds in the world. He's also a partner at JPMorgan Chase and the author of two books, Reboot and Reunion. As you might expect, this ended up being a very real and very open conversation about being busy and self-inquiry and the dangers of a growth mindset and the reasons that leaders and teams most often fail, and it's not what you think. Also, we talk about a very simple equation that Jerry and his team use to cultivate great leaders.
 
-(00:01:37):
 **Jerry Colonna** (00:04:19):
 Well, thanks for having me, Lenny. It's really a delight to meet you and to be with you today.
 
@@ -39,7 +38,7 @@ Please.
 **Jerry Colonna** (00:04:58):
 So I purposely chose the word complicit because complicit does not mean responsible, and that's a really important distinction. And as I often say, to understand the word complicit, think of the word accomplice. As I will share, you are driving the getaway car, you're not sticking up the bank teller. The second half of that question is I say I don't want. And sometimes people hear that question and they interpret it as, how have I been responsible for the shit in my life? And that is not the purpose of this question. The purpose of this question is actually to evoke your own agency, is to look at the ways in which you may have been diluting yourself.
 
-(00:05:56):
+**Jerry Colonna** (00:05:56):
 A perfect example of that would be, I say I don't want to feel busy all the time, but the truth of the matter is I feel really unnerved and disconcerted if my agenda isn't jam-packed. And the reason that this is all really important is part of my approach not only to coaching, but to the process of growing up, is to use what I call radical self-inquiry, to really cut through our own delusions and say, how does it serve me to feel completely busy to the point where I feel exhausted? And perhaps there's another more conscious way of getting that feeling than feeling like crap all the time.
 
 **Lenny Rachitsky** (00:06:56):
@@ -48,13 +47,13 @@ This is a good segue to something that I hear you. You have this equation that y
 **Jerry Colonna** (00:07:14):
 Sure. I'll tell a little story about that. I remember one time I was, this is how the equation came to be. I was doing a talk, I think here in Boulder at Naropa University where I used to be on the board of trustees. It's a Buddhist university, and as is often the case, I'm winging it as I go and I'm walking around probably without shoes on because that's what I do. And there was a dry erase board behind me and I was trying to explain what it was that I do, what it was that I encourage people to do. And I jumped up at the board and I wrote practical skills. And in writing that, what I was trying to convey, what it is that people typically come to a coach for. They want to understand how to do their job. They want to understand how to live. They want to understand the how.
 
-(00:08:11):
+**Jerry Colonna** (00:08:11):
 And then, I wrote plus, and then I sketched out radical self-inquiry. And I said in that moment, I said, "People will come and ask me how, and I will drive them crazy because I will say something like, tell me about your father, or tell me why you chose to be in the job you're in the first place, or tell me about your relationship to money, or tell me about your relationship to self-worth." And then, I expanded it and I put another plus sign and I said, "Shared experiences." And then, I drew an equals equation line underneath the whole thing, and I said, "Enhanced leadership plus greater resiliency."
 
-(00:09:05):
+**Jerry Colonna** (00:09:05):
 And so, the equation is practical skills plus radical self-inquiry plus shared experiences, that is the process of actually talking about the craziness that goes on in your head equals greater leadership. That all makes sense. But then, there was this other piece, enhanced resilience. And when I do this on a dry erase board, I will often circle that phrase, and I say that is the purpose of this whole thing, because the truth is, if you follow my story at all, you know that in my late 30s, the depression that had really marked most of my life had gotten so bad that despite my outward success, I was suicidal and lost.
 
-(00:09:58):
+**Jerry Colonna** (00:09:58):
 And I will turn to the audience and I say, "I get you want to be a great CEO, I get you want to be a great executive, but what I really care about is you not killing yourself in the process." So if we take a step back, the whole point of what we refer to as the equation really boils down to that point, how do we grow up and become the leaders, the adults we were born to be without feeling like crap?
 
 **Lenny Rachitsky** (00:10:31):
@@ -63,7 +62,7 @@ And there's this huge implication here that a lot of people think that when they
 **Jerry Colonna** (00:10:48):
 It's not only not the case, it's the big lie that we're socialized with since childhood. I remember one time I was on the road doing a talk for, I was promoting my first book, Reboot, and I was at, I think it's called the Fitler Club in Philadelphia. I was doing a fireside chat. And after talking with my conversation partner, a guy named Chris Fralic who was one of the co-founders at First Round, really, really good guy. We turned to the audience and there was a Q&A as there often is, and this young guy shoots his hand up and he introduces himself and he says, "I'm 19." And he looks over to his right and his mother's sitting there and he says, "And my mother brought me here," which I laughed.
 
-(00:11:40):
+**Jerry Colonna** (00:11:40):
 And he said, "So what you're telling me is you don't have to be an asshole to be successful." And I could not think of a better summation of everything that I'm about than for a 19-year-old kid to look up and say, "You don't have to be an asshole to be successful." And of course, the corollary to that is you don't have to feel miserable just because you're trying to create a career.
 
 **Lenny Rachitsky** (00:12:12):
@@ -72,10 +71,10 @@ As people start to think about this and think, okay, I feel like I've been headi
 **Jerry Colonna** (00:12:34):
 To be clear, not everyone ends up in that level of depression, but the hack, if you will, is consciousness. So what do I mean by that? Part of what makes radical self-inquiry radical is we're socialized not to ask certain kinds of questions. So for example, someone says, "It's really important for me to be ambitious and achieve a particular goal." What's radical, a radical question to ask is, and what will that do for you? What is it that you believe being "successful" will do for you? How do you define success? Where does that come from?
 
-(00:13:30):
+**Jerry Colonna** (00:13:30):
 In Reboot, my first book, I tell the story of what I refer to as my pursuit of lemon drops. And briefly, when I was a boy, there was a lot... I grew up with an enormous amount of chaos and insecurity, financial and otherwise. And a big source of stability in my life were my mother's parents, my grandfather and grandmother. And Grandpa Guido, who was an ice man and emigrated from southern Italy in early 20th century, always seemed to have, well, he had this endless supply of lemon drops, and they were always kept in this green pantry outside of the kitchen. And for me, the stability and what I considered wealth seemed to match to this notion of this endless supply of lemon drops. And when I got to my 30s and I was outwardly successful and I was a hot shot BC, I had lemon drops, but I didn't feel safe, which was a mindful.
 
-(00:15:02):
+**Jerry Colonna** (00:15:02):
 And so, I told that story in Reboot as part of my exploration into the core question of how did my relationship to money shape my career choices, shape my school choices, shape my own sense of safety and self-worth? So long-winded response to your question, what I encourage people to do is to ask themselves these kinds of questions so that they can raise their level of consciousness so that they can be in the driver's seat of their lives and not some learned behavior that they developed as a child to answer perhaps their parents or grandparents' anxieties.
 
 **Lenny Rachitsky** (00:15:56):
@@ -96,13 +95,13 @@ I don't think it's that strong for me to be afraid of that because I've taken a 
 **Jerry Colonna** (00:17:28):
 Thank you for giving me more of that answer. And trust me, your listeners are going to appreciate you being fully there in just the way you were. So let's take a step back. The fear is, if I can reflect back to your original question, the fear is if I go there, I don't know what's going to happen as a consequence of that. If I pause and ask myself, is this relationship working out for me? I might end up leaving this relationship. If I pause and ask myself if this career isn't working for me, I might leave my career.
 
-(00:18:25):
+**Jerry Colonna** (00:18:25):
 And the good news bad news is that's true. That is absolutely true. And if we look at some of the other observations we were making before like anxiety and depression, we have this belief system that if I pay no attention to the thing that I'm afraid of, it's somehow going to magically go away. If we pay no attention to the source of discomfort, it's somehow going to go away. And that's not actually how life works. More often than not, what we do is we respond to the source of challenge, whether it's a discomfort in our relationship, whether it's a discomfort in the way my life has unfolded. We respond to it by plasting over band-aids and sometimes they're relatively healthy, we become obsessed with working out, or sometimes they're unhealthy. We become obsessed with work or substance abuse or that kind of thing. Or sometimes, and this is super popular right now, we lean into what I would call as a spiritual bypassing where we go to Peru and we go do ayahuasca or we spend the weekend doing mushrooms with friends...
 
-(00:20:08):
+**Jerry Colonna** (00:20:08):
 And what we're really not doing, Lenny, is confronting the parts of ourselves that need some tending to because we're afraid of the consequences. But I'll tell you a quick quote. One of my favorite books is Bruce Springsteen's autobiography, and about in the middle of the book, he has this passage where he talks about having spent 25 years in psychoanalysis. So let me just let that statement land. Bruce fucking Springsteen, 25 years in psychoanalysis. And he has this passage where he talks about the unsorted baggage of our childhood. And what he rightly asserts is that we all have unsorted baggage, and at some point we're going to pay the price of not sorting that baggage. And the price more often than not is in tears.
 
-(00:21:21):
+**Jerry Colonna** (00:21:21):
 Now, this is Bruce Springsteen talking about this. This is not some airy-fairy transpersonal Jerry Colonna coach. And the reason I draw that out is we as children are socialized not to develop these consciousness skills. We are socialized to develop what I would call bypassing skills. And as he correctly points out, if you continue to bypass sorting out your baggage, there's going to come a day where you're going to have to pay that price. It could be in your own depression, it could be in, I've seen this a thousand times Lenny, entrepreneurs sabotaging their successful businesses because the belief system from their childhood goes something like, I don't deserve success so let me blow it up. We put this all under the rubric of midlife, but I don't know, when does midlife begin, 35? When does it end, 70? What I do know is it's the bulk of our adulthood.
 
 **Lenny Rachitsky** (00:22:46):
@@ -117,7 +116,7 @@ Okay. So coming back to this equation, I think I want to give people some things
 **Jerry Colonna** (00:23:40):
 In the time since I've been a coach, which is now going on 27 years, the popularity of journaling has gone up, which is awesome. And part of what happens is people journal, but they don't know what they should be journaling or how they should. So let me give some questions then, and this is a way to approach it. Let's imagine that what we're trying to do, whether we're sitting in meditation, whether we're journaling, whether we're taking time away, we're just pausing and starting to ask ourselves questions. So my famous questions include things like, what am I not saying that I need to say? So let's imagine ourselves in a relationship that's not working.
 
-(00:24:30):
+**Jerry Colonna** (00:24:30):
 Talk about something that could be terrifying. What am I not saying in that relationship that I need to say? By the way, this is a good question to ask if one is responsible for leading people too. Corollary questions to that would be, what am I saying that's not being heard? And then, of course, what's being said that I'm not hearing? So if we just pause and look at those four questions, how have I been complicit in creating the conditions I say I don't want? What am I not saying that I need to say? What am I saying that's not being heard? And what's being said that I'm not hearing? Can you feel the power of all of that in those questions?
 
 **Lenny Rachitsky** (00:25:25):
@@ -126,7 +125,7 @@ Yeah. Scary questions.
 **Jerry Colonna** (00:25:27):
 They are scary questions. You know you're in the radical self-inquiry zone when the questions take your breath away, when the questions, and by the way, you don't have to share the answers to these questions with anybody but yourself. Now, there could be some power in sharing them in a group of friends and sharing them with a group of colleagues, sharing them with a coach, sharing them with a therapist. But the most important person with whom you should share the answers is oneself. This is a little bit of Buddhism here. Self-delusion along with attachment are the biggest contributors to our own suffering. Self-delusion. Everything's great. How you doing? Everything's great. Bullshit. Can we just not bullshit each other?
 
-(00:26:30):
+**Jerry Colonna** (00:26:30):
 So let me just pause. Those are just four questions. My first book Reboot has a set of questions after every single chapter. We also have a journal that we put out that has questions and questions, but the more important thing to take away from this is questions that startle us, questions that may cause us to be a little afraid of the answer, that's where the gold is.
 
 **Lenny Rachitsky** (00:27:02):
@@ -135,7 +134,7 @@ And we'll point people to the book for many more of these questions and the work
 **Jerry Colonna** (00:27:11):
 We were talking about socialization, for example. Prior to launching Reboot, the company, my co-founder, Ali Schultz and I, the roots of Reboot the company began with me designing, or Ali and I designing these boot camps. And the original iteration of the boot camp, we used to call CEO Boot Camp because it was originally we would get first-time CEOs together and we would do a bait and switch. We would pretend to sell them practical skills, and then I would start asking really tough questions like who would you be without the story of who you are? It's like what?
 
-(00:27:57):
+**Jerry Colonna** (00:27:57):
 The notion of shared experience as an important component grew out of that. Because what would happen is imagine sitting in a circle of people who just have your back, who really care about you as a person. And imagine then discussing some of the answers to those questions. Who would you be without the story of who you are? What is it that you wish that people in your life knew about you, but you're too afraid to tell them? And imagine sitting in a group of people who can just hold that space without fixing you, without telling you what you're doing right or wrong? We, too often than not, especially in what I would say the entrepreneurial community are socialized to bullshit not only ourselves, but everybody else. All our companies are moving up into the right, every product that's working, we don't really have any problems because we're crushing it, and that's just a lie. Imagine having the capacity to be in relationship with people where you can just tell the truth. That's what shared experiences are about.
 
 **Lenny Rachitsky** (00:29:26):
@@ -165,7 +164,7 @@ With a little head shake.
 **Lenny Rachitsky** (00:30:47):
 That's right. And the melting face emoji. And that's very much me. And it's funny because I started this journey of the newsletter of just like I call the project avoid getting a real job. And it was just like, cool, just do this newsletter thing, not have the job. It'll be chill, write an email once a week. But I just find myself taking on endlessly more and more. And for me, I feel like the drive is it's just fun to see it grow and for it to keep building and doing well.
 
-(00:31:17):
+**Lenny Rachitsky** (00:31:17):
 This reminds me, there's a quote that Will Smith shared once that I think you'll like. Someone asked him what it's like to be famous, and he's like, "Really awesome as you're going up to fame. Pretty okay as a famous person. Really bad when you lose that fame." And that's how it feels with the growth of this thing. It's just like growth is up. Oh, life's good, and then it starts to stall. I'm like, oh, no, it's all going to fall apart. So I think that's where a lot of that comes from for me. It's just like, oh, what's next? I got to, let's see what else I can do here.
 
 **Jerry Colonna** (00:31:44):
@@ -294,22 +293,22 @@ Absolutely, Lenny. We've heard so many horror stories of outages from even just 
 **Lenny Rachitsky** (00:40:32):
 I know that importing incorrect data can cause all kinds of pain for your customers and quickly lose their trust. Andrew, thank you so much for joining me. If you want to learn more, head on over to oneschema.co. That's oneschema.co.
 
-(00:40:46):
+**Lenny Rachitsky** (00:40:46):
 Just to close loop on this, I think as people hear this, I feel like, okay, cool, everything falls apart. Sure, my parents will love me, my wife will love me, they won't think less of me. However, it's nice to get that really nice couch and that nice hotel and the income, the comfort that comes with income at a certain level is hard to give up. How do you help people get past that that might go away and feel comfortable?
 
 **Jerry Colonna** (00:41:09):
 Well, the good news is, and again, this is a Buddhist reference. The good news is there's a wisdom tradition that teaches all about this. So very briefly, the Buddhist story is in his mid-30s, he wakes up to the truth of birth, old age, sickness, and death. Birth, old age, sickness and death. And he wanders into the forest and he becomes a wandering mendicant and he becomes a holy man, and he's still not satisfied. And as I like to tell the story, one day he decides, fuck it, I'm just going to sit under the Bodhi tree and I'm not going to move until I figure this shit out. And so, he sits and sits and sits, and the story is he sat for 40 days living on a single grain of rice every day because always right, crazy stuff.
 
-(00:42:05):
+**Jerry Colonna** (00:42:05):
 And when he woke up, he woke up to the four noble truths and the four noble truths are life is filled with suffering, that which we do to push away suffering increases suffering. The third noble truth is that there's an end to suffering. That's a really important one. And the fourth noble truth is what's known as the eightfold path to the end of suffering.
 
-(00:42:34):
+**Jerry Colonna** (00:42:34):
 So let's focus on the second noble truth because that's really what you're talking about. When we acquire that nice couch, when we buy that nice house that stretches our income to its maximum, if we're doing it to enjoy the couch or the house, then A-OK. But if we're doing it because we're trying to push away the suffering of am I good enough to be loved, to feel safe, and that I belong, that which we do to push away suffering will increase suffering. And in this case, oh my God, what if they take my house away from me? Oh my God, what if I fall backwards down that staircase of life? Oh my God, what if all of those people who have signed up to my Substack suddenly disappear? You see how the attachment becomes that source of suffering? You see how the thing that we do to make ourselves feel better in fact fuels the tenuous hold that we have on our OK-ness? I'm okay just as I am. I'm okay.
 
-(00:44:03):
+**Jerry Colonna** (00:44:03):
 It all comes down to why we're doing what we're doing. Now, to be clear, this is hard for me. I think it's hard for everybody. When my first book came out, Dan Harris, who's a really good friend and client from 10% Happier said to me, "Don't read the Amazon reviews." The truth is, I've read two reviews. I read it in the first hour after it was released, and I've never read a review since because there's no way I can experience those reviews without becoming attached to how people feel. So thank you. I'll put it over here and I'll just stay focused on the experience that I get from writing.
 
-(00:45:04):
+**Jerry Colonna** (00:45:04):
 And yes, do I want to sell thousands of books? Do I want people to feel moved by my writing? I do, but you know who gets the most out of my writing? Me, because when I sit down, this is my file folder for whatever I might do for our next book, what I'm trying to do is answer questions that I have. For example, Captain Chaos is running the country right now. What is it that the world is going to need two or three years from now? And what's my contribution to that world? Now, just as I say that, how does that feel to you? It's kind of settling. So I know that in order for me to feel good about my existence on this planet, I have to ask myself these questions and I have to attempt to answer these questions. Whether it turns into a book that people buy or not is secondary, I have to do this work regardless.
 
 **Lenny Rachitsky** (00:46:22):
@@ -324,7 +323,7 @@ People hear this and they're like, why would I want to give up this great couch 
 **Jerry Colonna** (00:47:00):
 Lenny, you implicitly asked a how question a few minutes ago. How do I do this? How do I do this radical self-inquiry? And I asked, I responded by offering a few questions. Let's build upon that for a moment, because what you are articulating right now is in the process of asking those questions, you can go back to what Simon Sinek would say is your why. You could go back to your core principle. You could go back to the centerpiece within you, which is what do I believe to be true about the world and how do I want to be in that world? You know what animates me right now is a question? With my children being fully fledged adults, I am really focused on what kind of ancestor to my descendants would I like to be? 20 years from now, 30 years from now, 40 years from now, I'll be gone. What would I like those who follow after me to believe to be true about me?
 
-(00:48:11):
+**Jerry Colonna** (00:48:11):
 And you just paused. I can tell from the Adam's apple jumping up and down, that that question landed for you. It's a question of legacy. It's a question of meaning and purpose. At the end of my days, this is a question in Reboot, at the end of my days, what would I like the people who come after me to say about me? And what I want people to say about me is that he gave a shit about the world, he cared, and he tried, and he was kind. Those are the things that matter to me.
 
 **Lenny Rachitsky** (00:49:00):
@@ -333,10 +332,10 @@ I'm always reminded of that frame of reference when I go to a funeral and people
 **Jerry Colonna** (00:49:33):
 Far be it for me to criticize Mike, and don't hit me Mike, because even as an old guy, I wouldn't want to be hit by Mike Tyson. I don't know what's behind his response, but I can tell you what's true for me. I made oblique reference to Captain Chaos in the world as it is right now. The world's a tough place right now. We live in a world where it's almost normalized that a teenager will shoot other teenagers in school. It's almost normalized that people are dragged off to jail. Something is happening, something that's really disturbing.
 
-(00:50:28):
+**Jerry Colonna** (00:50:28):
 Now, to be clear, we've always had disturbing times. I mean, I was reminded recently, I'm reading a book called Soldiers and Kings, which I highly recommend, which is about human smuggling from Central America into the United States, and it's an extraordinary book. And in reading that, I was reminded of policies that the US government has used over the years, whether it's supporting dictators in Central America or other sorts of things, things that I oppose, that feel immoral, if not directly immoral.
 
-(00:51:15):
+**Jerry Colonna** (00:51:15):
 Why does this come up for me? I can't shake the feeling that someone down the line in my lineage is going to ask of me, "And what did you do, grandpa? And what did you do, great grandpa?" I know what I want that answer to be, which is I tried. Lenny, God gave me the ability to put two sentences together in a way that people listen. I feel a moral responsibility to use that God-given gift to help create the world, that I would like to see, a world of kindness and empathy, a world where poverty is diminished, a world where people feel safe however the fuck they identify. I don't give a damn. So is that my legacy? Yeah, and maybe there's some ego implicit in that, but can I go on for just a bit on this?
 
 **Lenny Rachitsky** (00:52:54):
@@ -345,7 +344,7 @@ Absolutely.
 **Jerry Colonna** (00:52:55):
 At the end of Reboot, I write about this moment, and in this moment I am in Marin County. My wife Allie and I are together. And I'm once again torturing myself with this question. Have I been a good man? I drive myself crazy with that question. Have I been a good father? Have I been a good partner? Have I been a good man? And she says, in a very frustrated way, "All right, already. Enough. You're a good man. Stop." And so, I go for a walk, and as I'm walking, I encounter this toppled over oak tree and the roots are all torn up and you've seen trees like this, and clearly the tree died and clearly a wind came and clearly knocked the whole thing down. And I look at the tree and I say to myself, "Here lies a good man."
 
-(00:53:57):
+**Jerry Colonna** (00:53:57):
 And I liken myself to this toppled over oak tree, and I imagine that that tree had lived its life with its limbs gnarled and twisted by actions that it should have taken and actions that it shouldn't have taken, but good choices and bad choices. But that for the majority of its 75, 80 years, it lived into its purpose of providing shelter and shade for those that may have come from beneath it. And I make this point that at the end of my days, I want to be like this tree just slowly dissolving into the earth, having done the best job I could of being purposeful. I feel better. My suffering is eased when I can lean into that, which then makes me able to be present for the other person, whether it's a coaching client, whether it's a podcast conversation, whether it's just going for a walk with one of my children. I just feel better, and I think I am a better person when I think about things like that. So far be it from me to disagree with Mike Tyson, but I think he's wrong.
 
 **Lenny Rachitsky** (00:55:34):
@@ -384,10 +383,10 @@ Did you have the phone modem where you had to put the phone?
 **Jerry Colonna** (00:58:26):
 Absolutely. Absolutely. It was a big, big deal to go from 1,200 baud to 2,400 baud to 56K. Oh my God, it was like a rocket ship. A year ago, I thought we were going through a similar kind of transition. We're clearly not. This is different. And in the coaching therapeutic world, everybody's like, "Oh my God, ChatGPT is going to replace me." And I don't know, maybe. What I am finding is... I wear glasses. So for those of you who are only listening to the audio, you may find that news. What I am finding is in my own life, it's like I have put on a pair of glasses that are really, really sharp and helpful, and it is disturbing and unsettling because I think it does challenge this question of what is our role as human beings?
 
-(00:59:46):
+**Jerry Colonna** (00:59:46):
 Now, what I come back to, and I could be wrong, but what I come back to is we're talking through a medium, a mediated experience. My signal is bouncing up into the sky and to a satellite. I won't name the company, it's coming back down. I don't know what your access is. We're using this platform or a site to record this, but somehow we're still finding the capacity to be present for one another in a heart-to-heart way.
 
-(01:00:30):
+**Jerry Colonna** (01:00:30):
 And so, when I look at these phenomena, what I lift up is that. What I am hopeful about is that that which does not matter in the experience of being human gets burned away and is taken care of, call it by AI, but that that which matters, which is presence and connection, human-to-human contact, strategic thinking, formulation, you want to talk about it in terms of engineering, the conceptualization, that that gets elevated and our skills get better at doing that. And in the most optimistic point of view, what ends up happening is we spend more time on that which matters, and less time on that which doesn't matter. And I could be completely wrong and we could all be out of work and making sure that the robots are well-oiled, and that becomes our purpose.
 
 **Lenny Rachitsky** (01:01:47):
@@ -408,7 +407,7 @@ All this, some people may think of as this whole idea of growth mindset. I know 
 **Jerry Colonna** (01:05:18):
 Here's what I have a problem with. First of all, having a growth mindset is a very, very helpful thing. What I have a problem is in having and how we can turn a notion like a growth mindset into a fixed mindset, which is, it's this funny little trick the ego does, and the ego says, "Okay, well, this is a growth mindset. Oh, this is not a growth mindset. Okay, then this is good. This is not good. This is bad. This is..." What Buddhism has taught me is that everything's falling apart all the time even our growth mindset. When we get too fixed on the proper way to do things, we're setting ourselves up for attachment and therefore suffering. So if you can hold something like a mindset loosely with that attachment, go for it. Have a blast. Enjoy it. But the minute you start to nail it down to the floor and say this is the way it ought to be, I ought to always have a growth mindset, you've become fixed. And that's what the ego does.
 
-(01:06:48):
+**Jerry Colonna** (01:06:48):
 To be more explicit about it from a business context for example, the great business writer Peter Senge says, "It is virtually impossible to challenge the assumptions that made you rich in the first place." So think about it in our experience of starting a business. We have what the Zen Buddhist would say, beginner's mind, all things are possible. And then, we experience, you were talking about it a little before, a little bit of success, and the ego, which is so terrified of not having success, start to say, "Aha, this is the way to do it." And then, we start to deviate from that because life happens and then the anxiety starts. So the question is, how do you hold a growth mindset loosely knowing that you ought to stay present to the world as it is, respond to the changing dynamics, figure out what's next because that's the growth. So put succinctly, stay attached to the growth and hold mindset a little loosely.
 
 **Lenny Rachitsky** (01:08:07):
@@ -429,7 +428,7 @@ Yeah, exactly. If you're just like, "Why do I need that? I don't need to be the 
 **Jerry Colonna** (01:09:02):
 Yeah, I like that. Look, the fear you're talking about is the fear of complacency. And if we look at the structures of the mind and we look at our socialization, the way we're socialized to ward off complacency is anxiety. And so, if we go back to some of the things we were saying before, if I grow up believing that the way I'm going to make my parents love me is by achieving, then if I become complacent, then what's at risk is their love for me. So just like we made the connection before where unconditional love exists, unconditional positive regard for self, otherwise known as self-compassion can be a powerful motivator, especially when you get to the point where you say, "As painful as it is for me to write, I enjoy writing. I enjoy working out. I enjoy pushing myself. I don't necessarily enjoy it in the moment." But I certainly, when I look at two books on my desk and I say, "You know what? That feels good. That makes me happy."
 
-(01:10:43):
+**Jerry Colonna** (01:10:43):
 To me, the ability to hold the seeming contradiction of those things is a hallmark of my adulthood. It's to get satisfaction out of hard work for me is a much greater motivator than fear of complacency. As I've sort of slip-slided my way into that place, I have found... I work seven days a week. I don't have to, but I enjoy it.
 
 **Lenny Rachitsky** (01:11:29):
@@ -438,10 +437,10 @@ There's another, maybe a last area I want to spend some time on, which is around
 **Jerry Colonna** (01:11:56):
 Well, it's the unresolved, I'll be dramatic with the language, demons from their childhood. It's the unsorted baggage. Here's what happens. Teams are groups, and there are group dynamics that always happen. There is the scapegoat, there is the truth-teller who has to say, "Let me tell you what's really wrong with everything going on." Without the individual's radical self-inquiry skills, groups tend to be condemned to repeating patterns oftentimes of their family of origin.
 
-(01:12:40):
+**Jerry Colonna** (01:12:40):
 I'll tell you a quick story. There's a very famous software blogger, blogger-owned software that I coached for many years, and we were doing an executive team meeting, and something happened in the group as we were talking that I observed once, twice, and three times, and finally, I said, "Okay, guys, I'm seeing something happen here. Every time we get close to talking about something that's really painful, somebody makes a joke and all the energy disappears and everybody laughs and everybody's nice." And as soon as I said it, my client who was CEO at the time said, "Jesus Christ, that's just like my family." It was like, yes, that's just like your family.
 
-(01:13:35):
+**Jerry Colonna** (01:13:35):
 Carl Jung once said, "Until you make the unconscious conscious, it will direct your life and you will call it fate." Let's apply it here. Until you make conscious the unconscious patterns operating in the group, the group will continue to repeat those patterns and you will blame somebody in the group. Romantic relationships from a Buddhist perspective, part of what we do in romantic relationships is we find the perfect foil for us to work out our unconscious phenomena. When we join a group, when we form up in teams and organizations, we are unconsciously finding the perfect foils for us to work out our own shit. So if you want to create a high-functioning team, do your work, and it starts with the person who has the most power in the group. If that person refuses to do their work, the entire group will become a manifestation of early dysfunction in the individual's lives. Does that make any sense?
 
 **Lenny Rachitsky** (01:14:59):
@@ -462,13 +461,13 @@ Yeah.
 **Jerry Colonna** (01:16:05):
 One of the things to ask oneself is what draws me to this position in the first place? How have I been complicit, not responsible in creating the conditions I say I don't want. How have I benefited from the dysfunction that exists in this organization? And benefit is a funny word. It doesn't necessarily mean I'm making more money. It means, for example, a benefit might be, boy, this feels familiar. I always find myself working on teams that are dysfunctional in this way. What is there in that experience for me to learn? So that's one thing.
 
-(01:16:55):
+**Jerry Colonna** (01:16:55):
 You asked about the person who has power. You were using the word leader. I will talk about power, and you threw out, well, should they get a coach? Let's put it into larger context. Should you examine your life with radical self-inquiry? Yes. I would argue that the more power you have, the more moral responsibility you have to actually pause and figure out what it is that you're doing to be complicit in creating the conditions you say you don't want.
 
-(01:17:28):
+**Jerry Colonna** (01:17:28):
 To be a very quick example what I'm talking about. A couple of years ago, I was doing a talk at a venture firm's CEO portfolio summit, the portfolio company's CEO summit. And we're sitting in a room, and of course I'm walking around again with shoes off and whatever, and people are firing questions at me. And one woman says, "Well, I'm the CEO of this 15-person company, and I have a question for you. Why is it that nobody on my team can make a decision without me?" And I said, "Who hired them?" And she, "Well..." I said, "Okay, how does it make you feel when they make a decision that you disagree with?" She said, "I'm furious." "Well, how can you hire people whom you expect to make decisions without running them through you if you can't tolerate them making a decision that you disagree with?"
 
-(01:18:37):
+**Jerry Colonna** (01:18:37):
 You want to build a scaled leadership team, you have to be willing to have them make boneheaded decisions. And that's really, really hard, especially if we're "in founder mode" driving all the decisions. So that's your growth edge. We were talking about before about growth mindset. That's your growth edge. How can I be with the people in my life making boneheaded decisions about something that I care so much about and what is the best way for me to be in relationship about that?
 
 **Lenny Rachitsky** (01:19:18):

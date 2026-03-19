@@ -38,7 +38,6 @@ A lie gets around the world seven times before the truth has time to get out of 
 **Lenny Rachitsky** (00:01:07):
 Today my guest is Matt Mullenweg. Matt is the co-creator of WordPress, which powers 40% of websites on the internet today, including whitehouse.gov. He's also the CEO of Automatic, which is valued at over $7 billion and owns products like WordPress.com, Tumblr, WooCommerce, Gravatar, and Pocket Casts. There is a lot of drama these days around Matt and WordPress and within the open source community, so I thought I'd have Matt on to address many of the criticisms head-on that he hasn't addressed in other places and also just get the full story on what's going on. We also chat about what incepted him to spend over half his life at this point on open source and creating WordPress. Also, why products like Llama are what he calls 'fake open source' and his perspective on AI and open source. Also, how AI is actually trained on open source code and what that means for the future and his approach for deciding what companies to acquire within Automatic.
 
-(00:02:03):
 **Christina Cacioppo** (00:03:51):
 Great to be here, big fan of the podcast and the newsletter.
 
@@ -78,16 +77,16 @@ I want to talk about that, but go on.
 **Matt Mullenweg** (00:06:30):
 And then had this vision where instead of downloading the software and setting up a database and everything, we made a SaaS version of WordPress. I pitched it at CNET, they didn't want to do it, so I was like, "Okay, I got to do this," so I left and started a company called Automatic. And the idea was to essentially compliment the core WordPress software with some commercial services, things that run in the cloud, like Akismet which is our machine learning AI, I guess you'd call it AI now, but anti-spam system, or Jetpack, which is iCloud for WordPress. It does the backups and the real time sync and everything like that.
 
-(00:07:04):
+**Matt Mullenweg** (00:07:04):
 So that was 19 years ago, so that's now grown to be over 1700 people in actually 90 countries so we've actually been fully distributed and remote and asynchronous from the start, which I think is one of our superpowers. I actually wasn't the CEO in the beginning, but in 2014, so I guess 11 years ago, I became CEO. The original CEO was... Well, I guess I wasn't the very beginning, but then I hired Tony Schneider from BCL, probably four or five months in.
 
-(00:07:35):
+**Matt Mullenweg** (00:07:35):
 And yeah, so that is a very full-time thing and Automatic does a lot of products, WooCommerce, which is open source Shopify, which is now half our revenue. And then we have some really cool apps so like Beeper, DayOne, Simplenote, Rocket Casts or trying to fill up your home screens with open web, open source things that are very privacy and user-centric. So running that company is definitely a full-time job. I still run WordPress.org and the WordPress project, so I'm the lead developer there and so sort of manage all those releases in the community and the directories and all the sort of things we do on WordPress.org and this cool thing called Openverse we took over Creative Commons, which is a way you can find sort open licensed images and audio and video. So basically if you notice a throughput through all these things, it's open source.
 
-(00:08:31):
+**Matt Mullenweg** (00:08:31):
 On the nights and weekends or side, a few hours a week I do some angel investing. So I've done over 100 angel investments through an entity called Audrey Capital, which is sort of, if anything's in the sort of WordPress space, I invest in it through Automatic, but if anything's a little more further afield I do it through Audrey Capital and have done some really exciting investments there, everything from name brands like Stripe and SpaceX, but also it was in the seat of Calm or a lot of home automation stuff like Ring, August, smart things. Yeah, just check out Audrey Capital, it's got some fun stuff in there. Daylight Computer, which is one I'm very excited about right now.
 
-(00:09:11):
+**Matt Mullenweg** (00:09:11):
 And I guess finally I love San Francisco, so I an a co-owner of a cool grungy jazz club in North Beach called Keys with Simon Rowe. So if Wednesday through Saturday night, you want to see some awesome live jazz, check out Keys.
 
 **Lenny Rachitsky** (00:09:28):
@@ -138,13 +137,13 @@ Okay, a couple more fun facts before we get into some other stuff I want to chat
 **Matt Mullenweg** (00:11:37):
 Bay Lights, there's two famous bridges in San Francisco, the Golden Gate Bridge, which is kind of the iconic one, there's actually the Bay Bridge, which is the workhorse of San Francisco. It's one of the busiest bridges in the country. And it's really beautiful from an engineering point of view. And so kind of a vision between Ben Davis and artist Leo Villarreal, who's an amazing light artist, actually who started Burning Man was to put, gosh, I forget the number, I think 18,000 LEDs on the side of the bridge on all the cables and create this really beautiful, gentle kind of algorithmic light piece, light art piece.
 
-(00:12:18):
+**Matt Mullenweg** (00:12:18):
 And yeah, Ben Davis was dating an artist friend of mine and we were over and having drinks on my patio and we were looking at the Bay Bridge and I had this kind of thing where there's some lights at the top of the Bay Bridge and I was like, "Oh, wouldn't it be cool if those lights were Christmas lights and they could do patterns or something?" It's the lights to keep planes from hitting it. And I was like, "Oh, you could program that." He was like, "Yeah." It was almost like the Social Network thing where a million's cool, but a billion would be really cool. He was like, "Yeah, that would be cool, but what if we put the whole side of it?" And so I was like, "Oh, cool," and sort of made an angel investment in that thing. They hadn't raised anything or had, I don't even think an entity at that point, but I was like to get you started, I forget what it was, 100 or 150k so I gave them that first bit and then it kind of blossomed into a thing.
 
-(00:13:07):
+**Matt Mullenweg** (00:13:07):
 And then sort of fast-forward, I don't remember the exact timeline, but they were kind of at a final bit of fundraise and they weren't able to close that last bit and I actually mortgaged my condos and donated the last million, million and a half to finish out that project. The Bay Lights were online for 10 years. The technology degraded, and so the environment's very harsh. So actually we just completed a fundraise and are reinstalling the Bay Lights. They're calling it Bay Lights 360. So now it'll be both sides of the bridge, it'll be visible from also Oakland and the Treasure Island because the first version, the city was very worried about the drivers seeing the lights and it might distract them so we had to angle them so that you could only see it from San Francisco, which was a compromise we didn't love because we love the East Bay and everything else like that too. So new version is coming online hopefully later this year in the fall. And also that turned into a nonprofit called Illuminate, which I'm on the board of run by Ben Davis, who I mentioned previously, that does cool public art stuff around the city. So they're responsible for the Grace Lights, all the JFK Boulevard stuff where that has some murals and the beer garden and all the chairs, that's all Illuminate. So their thing is radical public art. So it's like art that needs to be free and accessible. And I think that's so important for San Francisco. We have great institutions know the SF, MoMA, the Opera, etc, that have huge budgets like 100 million a year and Illuminate literally one 10th of that has created something that millions of people can enjoy.
 
-(00:14:40):
+**Matt Mullenweg** (00:14:40):
 And I like to think that anyone along the Embarcadero, you might be going through a tough time, obviously we have people who are struggling with mental health and homelessness and everything like that, but maybe seeing a little bit of art can help raise your soul a little bit. And that's how I think about philanthropy as well. You need to work on the base issues, the fundamentals at the bottom of Maslow's Hierarchy of Needs, and then you also have to work on the things that raise your soul a little bit, so arts. So I like that barbell approach to philanthropy.
 
 **Lenny Rachitsky** (00:15:13):
@@ -159,7 +158,7 @@ Yeah, okay. And the other funny thing you said is about they were worried about 
 **Matt Mullenweg** (00:16:07):
 They call it impossible works of art. There were like 13 agencies that had to sign off, they were worried the lights would distract birds or seals or environmental reviews, and it was really a lot of public bureaucrats and to make that happen, there was 20 places where someone could have said no and it never would happen. So it's very inspiring to see the city come together.
 
-(00:16:31):
+**Matt Mullenweg** (00:16:31):
 Also in San Francisco, I feel like is entering new chapter right now, going from the doom loop to the boom loop. I'm a big believer in the city. So much innovation has come here from food, the burrito, fortune cookies, all these sorts of things are from San Francisco to obviously all the tech innovation that we're all familiar with. It's kind of the city of the future and I don't know what it is in the water from the '60s until now, cultural innovations, things that happen and influenced the whole world, Burning Man, Grateful Dead, et cetera. That all starts in San Francisco. So it's exciting to be here.
 
 **Lenny Rachitsky** (00:17:03):
@@ -174,16 +173,16 @@ Planting the seed, I'm planting the seed. So I want to get into all the drama th
 **Matt Mullenweg** (00:17:56):
 I was a broke kid in Houston, Texas, and my passions were jazz. Houston has actually amazing music programs in the public schools, and so I was very fortunate to go to some of the best civil arts programs, including my high school called the High School for Performing and Visual Arts, where Beyoncé went, Robert Glasper, amazing folks went there. And so music was a big part of my life, and actually economics. So I had this fun teacher, Scott Roman, who participated in our school in the Federal Reserve Challenge, which was run by the Federal Reserve that sets the interest rates and backs the national banking system and everything like that, has this competition for high school students. It ended up being the first academic competition this art school ever won. And yeah, first year we kind of didn't get that far, second year we went all the way to nationals so I got to meet Alan Greenspan, Ben Bernanke was our judge, went to DC. So that was very, very exciting.
 
-(00:19:01):
+**Matt Mullenweg** (00:19:01):
 And so being exposed to us having a great liberal arts education, the ideas of Frederick Hayek, Agnes Smith, Alexander Hamilton, Ben Franklin, Thucydides, all these sorts of things, that philosophy really influenced me. And combine that with that, music lessons were expensive, so we couldn't really afford them, so I would barter and trade. I'd build websites for local musicians and exchange for lessons. So these websites, I would start to put software on forums or different things and that kind of exposed me to open source. So my father was also an engineer, he worked for oil companies and things, but his world was all Microsoft, it was all proprietary. And I always kind of grew up in early days of the internet, so was Slashdots and Jeffrey Zeldman talked about web standards and all these things are really kind of the social milieu and zeitgeist that I grew up in.
 
-(00:19:56):
+**Matt Mullenweg** (00:19:56):
 So combining all this philosophy I studied, it felt that open source was actually the most important idea of our generation. If the founding fathers were around today, I think they would be open source advocates. If you think about it as more and more of our lives are influenced and actually controlled by the software we use, if we don't have fundamental freedoms attached to that software, we're not truly free.
 
-(00:20:24):
+**Matt Mullenweg** (00:20:24):
 So WordPress is under license called the GPL, which has four freedoms, the freedom to use the software for any purpose, so we can use it for anything, whether I agree with you or not, the terms of service is you could do whatever you want with it. The freedom to see how the software works, open up the hood, see how it works, see every line of code, you can audit it. The freedom to change it is the third freedom. And then finally the freedom to redistribute those changes so you can share them. And the GPL has a fun little hack where if you share them, you have to provide those same freedoms to who you share it with. So it's called a viral open source license as opposed to the MIT license or some of the others that aren't.
 
-(00:21:03):
+**Matt Mullenweg** (00:21:03):
 So yeah, just kind of decided that this was what I was going to devote my life to. And so that became getting involved with some early open source projects, WordPress was actually a fork of abandoned open source project called B2. So the code base actually started was something that was already out there that I was a user and contributor to kind of volunteer on the forums and contribute code. And then when it was abandoned, myself and Mike were one of four or five different forks that started that, picked it up and tried to continue it for our own use and then later for our larger community.
 
 **Lenny Rachitsky** (00:21:36):
@@ -192,7 +191,7 @@ It feels like a lot of people are coming around to exactly your worldview in, sa
 **Matt Mullenweg** (00:21:52):
 No, but I actually love that. Also, some people who maybe made their first billion or whatever from proprietary software then come back and it's so cool to see folks like Marc Andreessen or Bill Gurley be huge advocates for open source. I actually remember one of my early meetings with Andreessen Horowitz, Marc Andreessen. I didn't realize that at the time, Tony Schneider and I were sort fundraising and Marc really grilled us, he's like, "How can you build a business on open source? How can you be remote and distributed? Look around Silicon Valley, Google, Microsoft, Oracle, Sun, every great company has had an office. How are you going to build something that can change the internet with people all around the world?" And just had this long hour long debate and we walked out of that, I was like, "Wow, that was the worst meeting ever. They just hate everything we're doing."
 
-(00:22:48):
+**Matt Mullenweg** (00:22:48):
 And then the next day they were like, "Hey, we're interested." I was like, "What happened?" I didn't realize that he had this idea where he wanted to attack the ideas and see how we defended it was how they battle tested things. I guess kind of like a Microsoft culture or whatever where you really grill the idea, I just wasn't familiar with that. But it's so cool now that some of these folks that I've learned so much from are such good advocates for open source.
 
 **Lenny Rachitsky** (00:23:15):
@@ -204,10 +203,10 @@ Llama, you can obviously download and run locally and all these sorts of things,
 **Matt Mullenweg** (00:24:00):
 ... as if you're above a certain threshold of monthly active users. I forget what it is. It's big. It's like 750 million, so it's pretty high. You need a license from them. And so that does not give you the freedom to use the software for any purpose. If at some point you have to ask for permission, you're kind of at the whims of this company who you might be aligned with or you might be an enemy with. And also, how do you define that? So, for example, on WordPress, our products don't have 750 million monthly active registered users, but we reach billions of people per month in terms of visitors. So, is that defined? So, there's just ambiguity there. So, I still think what they've done is amazing and I like that they're releasing it. I was very confused for why they insist on calling it open source because they...
 
-(00:24:54):
+**Matt Mullenweg** (00:24:54):
 Actually, Meta has been a huge open source contributor. React. They've had incredible improvements to the PHP engine, which we benefit from a lot. So, they're actually a big open source contributor. I think Mark Zuckerberg really understands and loves open source too. My best guess now, I don't have any inside information here, but I think they're calling it open source because there's some European regulation about open source versus proprietary AI models. So, I think it might be a weird regulatory thing because clearly they understand this isn't open source. When I wrote the blog post, I was just kind of confused, and thought, "Oh, maybe if I get this message out there, they'll change." And then when they didn't, I was like, "Oh, there must be something else going on. I think it might be this regulatory thing." We were actually a big part of, actually many, many years ago, I think it was React that they were doing something with a licensing or a patent restriction on, and the WordPress community actually got Meta to change that and reverse something they were doing to lock it down.
 
-(00:25:53):
+**Matt Mullenweg** (00:25:53):
 So, I consider my role as an open source advocate to actually be my primary thing. And it's very much my life mission. I hope to work on WordPress the rest of my life, but also just open source in general. I also support Drupal and Joomla. Anything else that's open source, I'm going to be a supporter of because I think when people choose that versus proprietary software, we're increasing the freedom and liberty in the world. It's incumbent on us to make open source, to make a better user experience, to make a better product so that people choose it, and then the world becomes more free, not less free.
 
 **Lenny Rachitsky** (00:26:36):
@@ -222,10 +221,10 @@ Something else that I think is really interesting when it comes to AI and open s
 **Matt Mullenweg** (00:27:43):
 That's beautiful. It's one of the safest things to train on, right, because the license of open source very explicitly allows that. I also like to think about I have some window where my creative output is useful to society. And if you fast forward like 50 or 100, I do believe that the utility for proprietary software eventually approaches zero. When we're sending people to Mars, the operating system of the rockets and the devices and everything like that is not going to be built on the Windows NT kernel, as amazing feat of engineering that that proprietary kernel is. It's going to be built on an open source kernel, Linux or BSD or something like that. And so if you want to be part of something that sort of becomes the fabric of humanity's foundation, like things that allows a Cambrian explosion of things built on top of it, a renaissance of ideas, you want to be involved with open source.
 
-(00:28:38):
+**Matt Mullenweg** (00:28:38):
 And so I really hope that more and more people... I'm a little bit of an evangelist here. I'm a missionary, where I really want to encourage more and more people to consider at least making part of their time, even if just a few hours a week, contributing to open source because you could be part of something that is a huge impact. And it's fun, especially if you're a younger developer or designer or PM or whatever, you can't walk up to Facebook and change your home page or say, "I'd like to change this feature," but you could come to an open source project, some of which have hundreds of millions of users. You could go to WordPress or, gosh, Bitcoin.
 
-(00:29:20):
+**Matt Mullenweg** (00:29:20):
 Or there's all these things are open source, Chromium, Firefox, and you could actually change a feature or project management things or change the design or improve it. And that's I think really, really special. And sort of the thrill for me of knowing that code I wrote is now executing millions of times per seconds and millions of servers around the world, that kind of thrill, that high is, when I first had my first open source contribution, such a thrill. And I've been sort of chasing that and enjoying that ever since.
 
 **Lenny Rachitsky** (00:29:53):
@@ -240,10 +239,10 @@ This also made me think about AI agents are coming around, Devin and all these A
 **Matt Mullenweg** (00:31:10):
 I think Google talked about 25% of their code or characters committed are now sort of AI-assisted, and they're probably on the bleeding edge. I don't know how much of WordPress's code right now is AI-assisted or something like that. But I think over the next five years it definitely approaches maybe a majority. And I'm actually very, very excited, so one of the big challenges that we have as a very open platform is we have this open plugin and theme architecture, so the 60,000 plugins and themes and the way WordPress works is these plugins and themes can modify every single part of the code, so you can really customize everything. However, many of these plugins and themes don't have the same sort of robust security and review process that core has. So, that's where when you hear about security issues with WordPress, it's very rarely in core anymore.
 
-(00:32:03):
+**Matt Mullenweg** (00:32:03):
 We haven't had a remote exploit, knock on wood, it's like I think five or six years or something, but in the plugins it can be somewhat more frequent. And so one thing I'm very, very excited about the next year or two is actually more automated scanning because obviously that code basis is so many tens of millions, maybe over 100 million lines of code at this point. It's impossible for humans to review that, so we kind of rely on developers to review that and manage. And of course, we have bug bounties and everything do that, so when things get reported, we fix it quickly. But I can't wait for more automated scanning there, and I think that could vastly upgrade the security of open source. The other thing that's really exciting is right now you see people building apps and stuff and it's just sort of custom generated code, but I think the next generation of these models or sort of the next layer there is because...
 
-(00:32:54):
+**Matt Mullenweg** (00:32:54):
 As everyone knows, just writing the code is just one part of it. It's maintaining it that really becomes the life cycle of it. And Stewart Brand's new book is all about maintenance, which I'm very excited about. He's publishing, I think, with Strike. And it's actually kind of open source. He's open sourcing the book, so you can see it being written online. But anyway, to go back, I think that if... And they're starting to do that, is when the open source models you say like, "Hey, build me a website." It actually installs WordPress, and then builds on top of that, and then customizes on top of that. Then you get for free that core engine that's always being audited and updated and getting passkey support or whatever the new things are sort of continuously. And then your custom stuff can be on top of that, which I think is actually a lot more powerful than building something proprietary or custom from the ground up.
 
 **Lenny Rachitsky** (00:33:43):
@@ -252,7 +251,7 @@ I love this book concept about maintenance. My sister's partner has this quote t
 **Matt Mullenweg** (00:34:09):
 Well, that's why I think technical debt is one of the most interesting concepts. There's so many companies as well that maybe have big market caps, but I feel like they might have billions or tens of billions of dollars of technical debt. You can see in the interface or how their products integrate with themselves through things. And I think about that a lot in our own company. We definitely have some products, almost a little embarrassed coming on because you have such great product people. And we have some variable quality around some of our things right now. If you check out Gravatar right now, I'm actually really proud of it. It's I think a really great user experience, very slick. But there's parts of... Well, I always say, "I'm the unhappiest WordPress user in the world," so there's parts of WordPress and WordPress.com that I'm a little embarrassed and ashamed of.
 
-(00:34:52):
+**Matt Mullenweg** (00:34:52):
 We have a really large surface area that we cover with relatively few people, and so there's some parts we haven't looked at in a little while that we need to get around to. And it's a big focus for us this year, is actually kind of going back to basics, back to core, and improving all of those kind of nooks and crannies of the user experience, and also ruthlessly editing and cutting as much as possible, because we just launched a lot of stuff over the past 21 years that maybe is not as relevant today or it doesn't need to be there.
 
 **Lenny Rachitsky** (00:35:21):
@@ -261,16 +260,15 @@ That sounds like excellent work for this AI agent of the future that's coming so
 **Matt Mullenweg** (00:35:48):
 This is probably influenced by economics and jazz. And economics is all about systems thinking. And what are the incentive structures of how you set something up? And then in jazz is all about collaboration. So, if there's something unique I have for your audience, I would say it's don't just build a product, build a movement. And to the extent that we've been successful, I think it's that we give people something to believe in, a philosophy, a worldview. Even silly things, like we had this tagline in the footer of the WordPress.org when we started, it's still there, it says, "Code is poetry." This idea that we're not just writing code, we're trying to create something that can have elements. We name every WordPress release after a jazz musician for the past 60 releases or so. So, those sorts of things bring a little art and soul and some fun into it as well.
 
-(00:36:44):
 It doesn't have to be serious all the time. I think they can give something to believe in and work on and aim towards that's more than just a paycheck or more than just the utility, the base utility of the software. So, it's not just the software, it's also like: how are the meetups? How are people getting together? What events are you running? Are there forums? How do people contribute? Is there office hours or town halls? I do a lot of Q&A. So, what are the things you're doing around the software that's allowing people to get involved, that's inviting contributions, that's allowing people to build on top of it? I've studied platforms quite a bit like Microsoft and others, so our whole ecosystem of plugins and themes is part of what's made WordPress so successful, and the moat that we have.
 
-(00:37:33):
+**Matt Mullenweg** (00:37:33):
 The core features of a CMS, you can kind of write with a few developers in a few weeks or something. It's not... It's basically CRUD operations, but to replicate those 60,000 plugins and themes, gosh, no one's done it. That's a huge moat. And proprietary services can create platforms. Shopify has a third-party ecosystem and things like that, but it's never a true platform. And a true platform, it's when your ecosystem makes more money than the core does. And so many times, whether it was the Facebook platform, I'm putting that in air quotes, or the Shopify platform, companies build on it and then they get the rug pulled out from under them because they're too successful.
 
-(00:38:15):
+**Matt Mullenweg** (00:38:15):
 And then the sort of thing you're building on decides, "Oh, we want that money or we want that growth." And they sort of change the API or remove your access. There's so many examples of this, especially on, I think, Facebook and Shopify and others, where people got too successful and all of a sudden they knock on the door and they say, "Oh, that's a mighty nice app you have there. I'd love to offer you some warrants where we own a bunch of your company or we're going to shut it off," or those sorts of things.
 
-(00:38:42):
+**Matt Mullenweg** (00:38:42):
 And again, you don't have freedom unless you're building on open source. That's why more and more companies and people are choosing... If they're going to build a business on top of something else, if you build it on an open source, you have that guarantee. Even if I grew devil horns and became evil and automatic decided to know whatever, WordPress would still belong just as much to you as it would to me. People can fork the code. They can still own it. They can still build on top of it. So, those things I think are really important.
 
 **Lenny Rachitsky** (00:39:13):
@@ -279,25 +277,24 @@ What a segue to all of this drama that's swirling around you these days. I think
 **Matt Mullenweg** (00:39:48):
 So ,to set it, you can get WordPress from WordPress.com or us, but also you can get WordPress from dozens of other hosts. The biggest in the world are like GoDaddy, Hostinger, Newfold. It's not the biggest, but it is in the top 10 or something. It has about 700,000 WordPress installs. There's a company called WP Engine. In 2019, WP Engine started as very WordPress oriented and they contributed a lot to the community and everything like that. They were very respectful about distinguishing themselves from core, so people really realized it wasn't officially associated and everything. But in 2019 they got bought out by a private equity firm called Silver Lake. And anyone who follows business, when private equity buys something, there's some the good ones, but there's also many, many stories about how they can really hollow things out, really optimize our profits, become user hostile.
 
-(00:40:45):
+**Matt Mullenweg** (00:40:45):
 Actually recently read a story where one of the reasons there was a shortage of firetrucks these LA fires was that the fire truck manufacturers have been rolled up by a private equity firm, and they've been raising prices and their supply constraint and things like that. So, there's literally a shortage in firetrucks right now because of private equity. And of course, if you look at healthcare or other things, there's so many examples of where private equity can really, I think, be one of the darker parts of capitalism. So, since 2019, WP Engine has kind of changed a bit, and they really stopped contributing to core and they started using the trademark in a way that was very confusing in the marketplace. And particularly in the past year, year and a half or so, we're just getting lot... I get a lot of support for requests for WP Engine.
 
-(00:41:36):
+**Matt Mullenweg** (00:41:36):
 And when we do surveys, we'd find that 20, 30, 40% of people thought they were officially associated because how they were using our logo and presenting the brand and everything like that was very confusing to people. And as you know, if you don't protect a trademark, you lose it. And also the version of WordPress that they were offering actually wasn't our core vision of the functionality of WordPress. So to save money, they were actually turning off features like revisions. So, a cool part about WordPress that... actually one of my favorite features, is every change to every single post or page is saved forever, just like Wikipedia. So, if you make a mistake, you can always undo it. And of course, as building a great product, that sort of user safety of an undo is so critical.
 
-(00:42:19):
+**Matt Mullenweg** (00:42:19):
 Now, obviously you have to store these revisions, so it takes up more database space. Now, it's trivial, it's megabytes, so on modern databases is not that big a deal. But to save money, they actually turned us off, so they broke the undo feature in WordPress to essentially save money. And so you have this thing where they're offering something called WordPress. I think I refer to it as a bastardized hacked up version of it. It's diluting our brand, and then also people think it's official. So, even close friends of mine were like, "Oh yeah, I signed up for this thing. I thought I was supporting you."
 
-(00:42:49):
+**Matt Mullenweg** (00:42:49):
 And it's came to a head. So, past 18 months they've also... We contacted them and said, "Hey, you need a trademark license or something if you're going to use this or change how you're doing things," and tried to negotiate something and had many different term sheets over the months offered and different things, and they just kept stretching it out. And I was like, "What's going on here?" And I think part of what was going on is last year they tried to sell the company. So, private equity usually holds things for five to seven years, so they were kind of five years into this. They tried to shop it around and sell it. They weren't able to find a buyer.
 
-(00:43:25):
+**Matt Mullenweg** (00:43:25):
 They said, "Well, they don't have any IP, and it feels like they're using your trademark, so they're going to have trouble with you. They don't have a license and things like that." So, while they were negotiating with us, it appears they were also preparing this lawsuit against us. So again, I've been very fortunate in my business career that we've invested in dozens of companies, we've acquired lots of things, by and large, 99% of the time people I've dealt with in business have been ethical, straightforward, honest. I haven't really faced any baldfaced lying or duplicitous behavior. Very, very rarely people who just say one thing and do another or are fraudulent in their behavior, but I think that was happening here.
 
-(00:44:17):
 And so I also just wasn't prepared for it. I was thinking I was a little naive and kind of didn't realize what was going on for a while. So, it came to a head, and at WordCamp US in September, I was like, "Okay, well, if you're still not going to even agree to negotiate, I'm going to give this presentation about how I think both private equity has messed up a lot of open source projects in the past, and how in particular, [inaudible 00:44:46] has done some very bad or evil things." And they were like, "Okay, go for it." So, I did the presentation. I think it was on a Thursday or a Friday. Kind of spicy. People were like, "Oh, can't believe he did that."
 
-(00:45:00):
+**Matt Mullenweg** (00:45:00):
 And then on Monday they launched this with Quinn Emanuel, which is kind of the baddest, nastiest law firm, it's like who Elon uses when he sues people, launched this big multimillion dollar lawsuit against both me personally and WordPress.org, so the WordPress community and Automattic. And also they're spending millions of dollars a month on both lawyers and PR. So, they're doing... If you read... Oh gosh, who was the celebrity that they were recently talking about this, like dark PR stuff where they're boosting things on social networks?
 
 **Lenny Rachitsky** (00:45:35):
@@ -312,7 +309,7 @@ Blake Lively, yeah, yeah.
 **Matt Mullenweg** (00:45:38):
 So, all that stuff is happening, so there's... And I warned people. I think in the presentation I say, "Hey, there's going to be a smear campaign against me." And internally in the company, I was like, "Hey, they're going to dig up everything that's ever happens. Anything bad anyone's ever said to me is going to all of a sudden become a news item." And that has happened. It's been true. So, right now there is a portion of the internet that does think I have devil horns and everything. Fortunately, this is not my first rodeo. I know a lot of people think like, "Oh, Matt was nice for 20 years, and then got mean." But one thing, if you're really open and open source, sometimes you have to stand up the bullies, and you have to fight to protect your open source ideals.
 
-(00:46:19):
+**Matt Mullenweg** (00:46:19):
 Otherwise people could take advantage of it in a way that ultimately can destroy everything you've created. So, this is probably the fourth time the internet has decided I'm the main character or really evil. And the previous ones we don't remember anymore. It's Hot Nacho or the Easter Massacre of Themes or these are the things that aren't even on my Wikipedia page anymore, but those seemed like really big deals at the time.
 
 **Lenny Rachitsky** (00:46:43):
@@ -330,14 +327,13 @@ Including some things I had screwed up, like Hot Nacho was definitely a screw-up
 **Lenny Rachitsky** (00:46:55):
 Wow. Okay, I'm not going to follow those threads, but those are great names.
 
-(00:46:59):
 **Lenny Rachitsky** (00:48:00):
 ... at WordCamp, and you said at the beginning of the talk... oh no, afterwards you were like, "I was really nervous to give this talk," and obviously you can see why. Just what finally convinced you this was time? Was it just to go, as you described, scorched earth nuclear? Was it like WordCamp is coming up and this is the moment to go public with this? Was there something else that kind of crossed the line?
 
 **Matt Mullenweg** (00:48:24):
 It was a unique opportunity because we were essentially saying that, hey, WP Engine isn't going to be allowed to sponsor WordCamps anymore. They're not going to be a... Because we had, again, up to that point really done everything to bring them in and have to be part of the community. So I really had to also explain to our community, hey, why we're going to be excluding this company that a lot of people saw as doing good. If you go to the WP Engine website, they have whole pages about how much they contribute and give back and how they... they do kind of greenwash or open source wash a lot of what they do. So all their marketing branding was around this positive stuff, and so I was like, "Hey, we need to just explain this case."
 
-(00:49:03):
+**Matt Mullenweg** (00:49:03):
 But yeah, again, my defaults and how we've worked with, by the way, every other company in the WordPress space, many of which are much, much larger and make sometimes billions more in revenue than WP Engine, is collaborative. So if there's a trademark violation, usually it's not even lawyers get involved. It's just like there's a email, we have a conversation, we do a call, we talk about it. That's how things get resolved and that's my default. I'm a lover, not a fighter, and that's why this thing doesn't happen very often. I like to say that, yes, if WordPress community or whatever was doing this like every year or every couple months, yeah, you should worry about it, but it kind of happens every like 10 years.
 
 **Lenny Rachitsky** (00:49:46):
@@ -364,10 +360,10 @@ You've had practice.
 **Matt Mullenweg** (00:52:30):
 These are huge controversies in the WordPress history. There actually hasn't been a fork or WordPress around all this latest stuff, but there was when we introduced Gutenberg. It's one called ClassicPress where people actually forked the software. So how I would describe it is previously like 1% of the world thought I was terrible, and now I feel like it's up to like 4 or 5%. So it's still not the majority, but as you know, something negative you feel seven times more than something positive. And when people are angry with you, it's kind of like restaurant reviews or whatever, they're more likely to leave a bad review than a good review.
 
-(00:53:14):
+**Matt Mullenweg** (00:53:14):
 The people who WordPress, 98% of all the core developers have stayed and contribute and are working on the next version and are supportive and all these sorts of things. And part of the reason these folks are so good is they don't spend all their time on Twitter and Reddit arguing with folks, and also the arguments could be... they're very frustrating because people don't engage in good faith. They don't really change their mind when new facts are introduced.
 
-(00:53:43):
+**Matt Mullenweg** (00:53:43):
 And so I've done my best actually because from the open source side I'm really used to engaging with things, and I think that's been one thing I've learned from this is in some forums it doesn't matter how you engage and especially if you have bots or other things running there. I'd leave comments on Reddit and immediately get like 40 downvotes. I'm like, "Hey, this is a article about me and I'm adding a fact to the thing. Why is it getting downvoted? This is very relevant to the discussion." But it's literally hidden. So when you see that thread, you'd have to click like three or four times to see the comment I had left, and so it can really change the perception. And then when you read these things, I think it's just very human nature. Even folks very close to me, if you read a thread and it's all super negative, it's hard to not be influenced by that because we're social creatures.
 
 **Lenny Rachitsky** (00:54:36):
@@ -382,7 +378,7 @@ Yeah. The internet can be brutal. Let me go through a couple of specific things 
 **Matt Mullenweg** (00:56:05):
 Yeah, I think this is until this gets resolved... which by the way I hope it is soon. I think there's no business reason for this to continue. I really hope that they come to a settlement or something. We're ready. They could end this tomorrow if they wanted to. WP Engine could. We can't. We're just defending right now. So it's really incumbent on them. All of our competitors, by the way, are like, "Great. WordPress, the king on the hill, all of a sudden we can use this." And so there's also not just from WP Engine, but also from all the competitors to WordPress, and all the people who would love to capture some market share, they're really leaning into this. So I've seen white papers, I've seen all sorts of things where people talk about this.
 
-(00:56:49):
+**Matt Mullenweg** (00:56:49):
 We're actually in the next couple of days going to publish something really cool on the WordPress.org blog though that shows if you actually look at the numbers, like the activity, number of commits, plugin updates, downloads, installs of WordPress since September 20th when this all started, it's quite healthy. And so I'm not saying that there isn't examples of where someone lost a project or something like that. I'm sure it's happened. It's the internet's big. WordPress has so many millions of users and developers and everything that you're going to get some example. But by the numbers things are actually quite healthy, and in some ways it's not that there's no press is bad press, it's raised the awareness of WordPress quite a bit. So people who haven't talked about WordPress in years are now like, "Oh, Let's talk about it." And so a little bit of drama I think, I wouldn't do this all the time, but a little bit can be a good thing.
 
 **Lenny Rachitsky** (00:57:39):
@@ -391,13 +387,13 @@ Okay, so one of the most common frustrations I've seen on the internet, people c
 **Matt Mullenweg** (00:58:10):
 Yeah, this is totally fair because it's complicated, but people are saying this has been private. This has all been very public and documented on the internet from the beginning. So WordPress.org has always been me personally, and I think because it's... part of the reason we started there is . com was not available when we started. So that's why we started on the .org and things like that. But I think people also assume .org means nonprofit or something, and that's sometimes true but it's not always. It's not a requirement of the .org domain. Then when I founded Automattic and when we did register the trademark that actually was registered under Automattic. So it used to be, for the first five years of the project or whatever, that Automattic just owned everything outright. And again, I had investors and the board and that was under the control of that.
 
-(00:59:06):
+**Matt Mullenweg** (00:59:06):
 Now, as Automattic became more successful I was able to consolidate some voting rights and other things and at least later advocate. Also remember, I was like 21 when all this was happening, so I was not maybe the most savvy about legal stuff or didn't always have the best advice. So later as I learned more, I was like, "Oh, I want to actually take this out of the company and create a nonprofit." And so we ended up creating a nonprofit. Now the rules around 501(3)(C) nonprofits run the IRS are actually very strict. So that's also something as people assume, it's like, oh, doesn't the nonprofit run the software, and we applied for that originally and it was denied by the IRS.
 
-(00:59:47):
+**Matt Mullenweg** (00:59:47):
 So we actually weren't able to put WordPress.org or the software itself under the nonprofit, but we were able to have sort of an educational purview. So what was eventually approved was sort of running the meetups and other things for WordPress, doing educational stuff. We sponsor a lot of learn to code or running workshops in other countries. We have this cool thing called do_action where we'll do a weekend where we take a bunch of nonprofits and build websites for them and stuff like that. So the nonprofit does a lot of exciting things there and then also negotiated with the investors and everyone at Automattic to actually put the trademark under the foundation.
 
-(01:00:31):
+**Matt Mullenweg** (01:00:31):
 Now the compromise there was that Automattic at this point is running WordPress.com. So to continue running that, which at the time had already tens of millions of users and everything, it needed a commercial license. And so the compromise is that the foundation would kind of own the trademark and license it out for non-commercial purposes. I had a license to run WordPress.org because obviously I need that. And then Automattic would retain the commercial license and the ability to sub-license that, so to sell that to others. So this was kind of the grand compromise and create this tripartite structure. I was very inspired by the three branches of government. So there's sort of power in each of those that I think sort of checks and balances each side of it which is on purpose.
 
 **Lenny Rachitsky** (01:01:23):
@@ -406,22 +402,22 @@ Wow. Okay, I get why it's complicated. I get why people would be confused. This 
 **Matt Mullenweg** (01:01:53):
 Yeah, and the frame of that question is kind of interesting because it implies I'm the only person making WordPress which is obviously not true. If you look at the daily commits and activity and everything, it is run by the community. So it's hundreds of volunteers every day that are actually doing the day-to-day work and making the daily decisions and everything happens. So there has been a radical delegation. However, there's ultimately a hierarchy, and I'm the CEO, so I'm like the final final decision-maker.
 
-(01:02:24):
+**Matt Mullenweg** (01:02:24):
 And so I think what people advocate for around this governance point of view is like, okay, well, install a board on top of you that ultimately makes decisions for the product or things like that. And there are other open source projects that have this structure. None of them have been successful as WordPress. So I think your audience in particular, is great software ever created by committee or does it more often reflects a vision of a leader or something that can allow us to... and I think particularly WordPress not just remaining relevant but actually accelerating growth over huge technological shifts over the past two decades.
 
-(01:03:12):
+**Matt Mullenweg** (01:03:12):
 When we started there was dynamic web apps or DHTML or JavaScript wasn't really a thing, and then the social web and then iPhones and then all this sort of stuff that's changed over time, and we've surfed a lot of these technological changes which is very, very hard to do. Most products do not remain relevant over multiple generational changes like that, and that's been because sometimes we've had to make very unpopular decisions. Gutenberg is a huge part of why WordPress is relevant today, and it's actually an open source project we do. It's the block editor. It's actually bigger than WordPress because it's not just used on WordPress, it's used on every WordPress site, but also like Tumblr, other people. I would actually love if Squarespace or Wix adopted Gutenberg. It's meant to be like a really open source framework.
 
-(01:03:56):
+**Matt Mullenweg** (01:03:56):
 But anyway, if we had voted for whether we should do that or not, everyone would've voted against it or the majority would have. It was really a few core people of us in the community, Matias, myself, other core contributors, Ella, Andrew Ozz, that said, "Hey, this is the future and it's going to take 10 years to do and it's going to be a long bet. It's going to suck for the first three or four years, and so everyone's going to hate it in the beginning."
 
-(01:04:20):
+**Matt Mullenweg** (01:04:20):
 But then later with iteration, we've had I think now 200 releases of Gutenberg. We do sort of a very strict every two weeks release schedule since it started. It's going to get pretty good, and it's at that point now where it's actually getting pretty darn good. And the next phase of it, actually I'm so excited about, it's going to be collaboration. So all the real time co-editing like Google Docs and Notion has, it's coming out to this open source thing, and with the technological changes, we're actually able to do it peer-to-peer. So we don't need a centralized server. We can use WebRTC and other cool technologies.
 
-(01:04:49):
+**Matt Mullenweg** (01:04:49):
 I mean, anyway, I'm going sidelining, but I think that sort of more... and if you look at a lot of great companies, there's a board or whatever but ultimately there's an executive, and some of the most iconic companies of our generations are ones where the executive retains some majority of voting control or other things like that which I've been able to do with Automattic and with WordPress. And I definitely think about succession planning and everything like that, but if or when I'm gone I don't want to pass it to a committee. I want to pass it to someone else who can have a role similar to mine and really sort of try to be a steward.
 
-(01:05:34):
+**Matt Mullenweg** (01:05:34):
 There ultimately is a check and balance on that because, again, the community could leave. They could fork the software. People could change. And so you're "in charge" quote, unquote, but you're also at surface. So it's a lot more being like a mayor than a CEO and that you ultimately are accountable to the folks who are contributing and new users and everything like that. So I do feel like there is a balance there. Some of this as well is that there's some people who aren't part of leadership who feel like they should be. So if you look at the Yoast or Korean things, these are folks who actually don't have commit status. They haven't contributed WordPress over the years and serve our normal hierarchy of the meritocracy of how you get the ability to commit code or things like that. They're like, "Hey, I want to lead a release." That's cool, dude, but there's a process. We have different people lead releases over the years, but they kind of worked their way up to it.
 
 **Lenny Rachitsky** (01:06:28):
@@ -442,7 +438,7 @@ If I zoom out, what I'm sensing here is there's people that have this ideal of h
 **Matt Mullenweg** (01:07:11):
 And one of the things I think we've tried to demonstrate with WordPress is actually it's kind of like a open source side and a nonprofit side and a for-profit working in concert. And one of the things people don't necessarily appreciate as much about why WordPress has been so successful is because of Automattic and things like Akismet doing anti-spam or WordPress.com having a free version of WordPress that is introduced over a hundred million people to the software in a way that you could just sign up for free. You don't have to pay for hosting or download it yourself or things like that.
 
-(01:07:43):
+**Matt Mullenweg** (01:07:43):
 So that kind of for-profit, nonprofit, open source, working in concert I think is a really interesting model that we're starting to see a lot more companies do. It's actually very exciting to me that some of the things that were controversial when we started open source or distributed work are now the default for so many exciting new startups, and this whole ecosystems of really, really cool open source, like Cal.com for open source Calendly. There's so much cool stuff out there that actually there's a whole generation of younger entrepreneurs that I find very, very inspiring because they're also bringing modern design and web development and everything to open source which is very neat.
 
 **Lenny Rachitsky** (01:08:21):
@@ -451,7 +447,7 @@ I anticipate a blog post one day, "I told you so, guys." Open source, remote wor
 **Matt Mullenweg** (01:08:55):
 Yeah, this is very complex. So WordPress.org has kind of like a app store. After WP Engine started suing us, creating millions of dollars of legal fees and things, we blocked their access to WordPress.org. So this plugin they had, Advanced Custom Fields, wasn't able to be updated. At the same time a number of security issues were found in it, including some we reported, and so there had to be an update to it. So we're like, "Okay, we'll ship the update for you essentially." And then we were like, "Okay, I think we need to call it something different because it actually isn't theirs anymore." And they still offer Advanced Custom Fields on their own and people can download it from them, et cetera. So we made Secure Custom Fields which was originally under the same directory listing, so again, because we want all the users of it to get the security updates. This is controversial, and actually they actually got a preliminary injunction, so the judge said "Reverse this." So this has all been reversed by the way.
 
-(01:10:04):
+**Matt Mullenweg** (01:10:04):
 There now is a separate fork under separate listing of Secure Custom Fields which actually we have a team on it, developers, designers, and we're creating... just like WordPress was a fork, we've actually forged this. Actually WooCommerce was a forge. A lot of things are forks. So we forked it and now have a new name, new everything that we're doing a lot of product innovation and improving it. So there's a separate project now and separate directory listing for Secure Custom Fields. That's kind of fast-forward to today. They now have access to WordPress.org again. They have updated the plugin. Everything's back to how it was before, and there's now this separate thing called Secure Custom Fields that the WordPress project is officially supporting.
 
 **Lenny Rachitsky** (01:10:46):
@@ -469,7 +465,7 @@ I don't know if I can say why. I do think one thing I've learned is that a lot o
 **Matt Mullenweg** (01:12:00):
 ... 40 characters. Some mediums do not lend themselves well to discussing this. And so I tried, but I'm participating less in Reddit or Twitter and trying to do more long form things like this, where you can actually have the context and things can't be taken out of context. Also, I think there's something where social networks sometimes are tuned to promote outrage. And it was very interesting. We ran a sentiment analysis recently. We were kind of looking at different social networks, analyzing all the comments, and we found, actually, that the negative, the sort of devil horn fraction on, what was it, like LinkedIn, Facebook, Instagram was like 8%. It's actually pretty small. On Reddit, it was bigger, I forget the exact number, but on Twitter it was 52%. You're like, whoa, what's going on there?
 
-(01:12:53):
+**Matt Mullenweg** (01:12:53):
 And so there's something in the algorithm, and again, we can't see how the algorithm works or what the incentives are, but it can promote the most controversial things. I think that's not a novel perception. There's a lot of discussion around how social media might be creating more fragmentation in society, and I think this is just an example of that, where when you have networks, when people are getting the majority of the information from social networks, and those networks are not designed to provide nuance or balance, or even promote truth necessarily, misinformation can get spread far more than... What's the saying? Like a lie gets around the world seven times before truth has time to-
 
 **Lenny Rachitsky** (01:13:30):
@@ -484,7 +480,7 @@ Yeah. I imagine people are going to be like, "Lenny, you didn't ask him this thi
 **Matt Mullenweg** (01:15:15):
 Well, if people have more questions, they can come to WordCamp Asia. We're going to do an open Q&A there. We do town halls in the WordPress.org Community. There's a Slack people can get on and ask questions. So there is kind of a lot of open ways to engage, and I'm definitely happy to do that. I'm probably not going to do it on Twitter as much, but when there's longer form opportunities to have a discussion here, particularly if it's more like real time, like this, I'm very happy to.
 
-(01:15:43):
+**Matt Mullenweg** (01:15:43):
 And that's why if you look at it, there's actually a big difference. WP Engine has not done any podcasts and no press. They don't respond to journalists, they don't talk about this. And I've done the opposite, where I'm really trying to be out there and engaged. And everyone's like, "Why don't you just let the lawyers do the talking?" And it's like, well, but we have community, and also I feel like we're in the right. So when you're in the wrong, you probably say only have the lawyers talk. When you're in the right, I think you should be out there and telling the story.
 
 **Lenny Rachitsky** (01:16:10):
@@ -505,7 +501,7 @@ Yeah, okay. I want to talk about all the companies that you bought and will buy 
 **Matt Mullenweg** (01:17:10):
 Oh, Tumblr is so interesting. At the time, I think it was one of our best competitors. They created this really amazing sort of hybrid of blogging and social networking. And if you kind of zoom back, a lot of things that are now standard on other social networks, even the ability to embed an image with a post, again, it was not supported originally on Twitter and other things. Remember they used to have, what was it, like tweet image, or you have to linked out to other things to post an image to Twitter. It wasn't native functionality, and Tumblr had these multiple post types. You could post a chat, an image. They were, I think, one of the first to support video, so they did a lot of, I think, product innovation under the leadership of David Karp, who's a really amazing entrepreneur and product leader.
 
-(01:17:54):
+**Matt Mullenweg** (01:17:54):
 Funny story, both David and I were at CNET at the same time. They had hired both of us.
 
 **Lenny Rachitsky** (01:17:59):
@@ -532,7 +528,7 @@ Oh, wow.
 **Matt Mullenweg** (01:18:22):
 Who was at the time, again, Yahoo, we don't think about it now, but I feel a little old. But at the time, Yahoo was one of the internet giants and had recently Marissa Mayer, who was one of the big early people at Google, I think part of creating the API program and everything like that, was the CEO of Yahoo. This was, I think, one of her first big acquisitions.
 
-(01:18:46):
+**Matt Mullenweg** (01:18:46):
 Now subsequently, obviously ,we know how Instagram went. I think people were like, "I can't believe you bought this for a billion dollars." And obviously now it's worth hundreds of billions. So that's had a really good trajectory. At Yahoo, I think things became more challenged. So again, this is a little bit of history, but Yahoo then had this thing where they owned part of Alibaba, which then became more valuable than the rest of the company. They had activist investors. I think they had some CEO switches. I think Marissa Mayer leaves or gets fired at some point. There's all this turnover, and I think Tumblr really languished under their ownership. And from what I can understand, the team was actually held back a lot from things they wanted to launch or ways they wanted to iterate. Then Yahoo merges with AOL, which is another kind of early internet thing. That goes for a little while. So again, then Tumblr's just kind of stuck underneath this stuff.
 
 **Lenny Rachitsky** (01:19:43):
@@ -547,7 +543,7 @@ What a deal. 3 million.
 **Matt Mullenweg** (01:20:14):
 But obviously, that represented a lot of value destruction over the years. Tumblr had had some tough times. They actually were banned from the App Store at one point for not moderating things well enough and having maybe a little too much porn. Obviously, Twitter [inaudible 01:20:31] porn. They maybe were a little too out there with it, and we're doing a good job filtering it and keeping away from App Store reviewers or whatever. And so Verizon, to their credit though, there were people bidding more. Actually I think a porn company was bidding on Tumblr that would've paid a lot more money. They really were looking for an acquirer that they felt like would be a good steward. From my point of view, I had such incredible respect for Tumblr as a product. And the community, still, despite all of this sort of stuff that had happened, I think at that point still was like, I forget the exact number, but call it 15, 20 million monthly active users.
 
-(01:21:14):
+**Matt Mullenweg** (01:21:14):
 So really, sort of active core. And one of the things that's so fascinating is over half of that user base was under the age of 25. And actually had a huge, I think, it was like 25 or 30% LGBT+. I think a very unique place on the internet, where people could have a social network where they could be anonymous, they could put on different identities, they could be someplace their parents weren't, like Facebook or Instagram, really still could take a special spot. So we ended up buying it. Now, people are like, "Oh, you bought it for $3 million." But we bought it sort of taking on all liabilities, including, I think they were under investigation by the FTC, there were lawsuits. There was all this sort of stuff. So it was free like a puppy, not free like-
 
 **Lenny Rachitsky** (01:22:01):
@@ -562,7 +558,7 @@ That makes sense.
 **Matt Mullenweg** (01:23:00):
 ... that's happened in a while. So we're kind of trying to do this in a way that's invisible to users on the front end, so changing at the back end while maintaining the APIs and the interface and everything. So it's a fun engineering project. I kind of posted this kind of call to arms, got a lot of fun people applying for Automattic, and we hired a lot of great folks around this sort of audacious project, this big hairy audacious goal. And so that's where it's at now. I've sort of ran it personally for a few years while we're doing turnarounds, but there's a great team there, but still challenged, still not profitable, so we're still subsidizing it from the rest of Automattic's businesses. Fortunately, the rest of our business have done really well, so we were able to do that, but I definitely want to get to a place where it's sustainable.
 
-(01:23:46):
+**Matt Mullenweg** (01:23:46):
 And one of the things we're also experimenting with is can Tumblr have not just an advertising-driven model? I think ultimately the incentives of advertising social networks can lead to the kind of dynamics that you see on the more negative side of Twitter, Instagram, Facebook, et cetera. And so really trying to create a subscription model or a sort of first-party user-driven advertising, where you promote your blog posts or something like that, or you promote a WooCommerce product or something, where it's not a third-party ad ecosystem, which I think has a lot of weird code and malware and lots of stuff I don't love.
 
 **Lenny Rachitsky** (01:24:21):
@@ -583,10 +579,10 @@ Incredible. Okay. I have a question for you. It's kind of a hot seat question. A
 **Matt Mullenweg** (01:26:39):
 Yeah, and I agree with you that just because it's private equity doesn't mean it's bad. And also, something people say is like, "Hey, wait, don't you have private equity investors as well at Automattic?" And we do. Now, they own usually a small percentage, sometimes under 1%, and they don't have control of the company. So I think there's a distinguish. Is it a minority investment or a control investment? And with WP Engine, Silver Lake controls the company. And when they control the company, I think there's a spectrum of actions. Obviously, being more efficient is great, and we should all strive for that. And I think every business does, whether it's private equity or our business or things that are founder controlled. You always want to be more efficient. Now, there's some spectrum there where you over-optimize, or you could have dark patterns. Right now on WP Engine, it's very difficult to cancel your accounts. Actually, I think as of today, 45,000 sites have left, so they're, I think, down to 600. Yeah, well, because their customers have realized like, "Hey, this isn't WordPress, this isn't..." or, "They're suing the guy who started WordPress, so maybe we should not support this commercially." So we have the site wordpressenginetracker.com that sort of shows in real time the sites that are leaving. It's kind of an exciting thing to see that number tick up. Actually, maybe a good example as well, even though there's a lot of negativity, you actually look at how people are voting with their wallets. They're leaving.
 
-(01:28:07):
+**Matt Mullenweg** (01:28:07):
 So I think you have to judge as well, just look at the track record. So one of the things I'm very proud of with Automattic is we are an acquirer of first resort, and we have founders that have sold to us. Paul Mayne at Day One is a great example that didn't need to sell. They're wildly profitable, could have run it himself for a long, long time, but people choose to join because they feel like we'll be good stewards of it in the future, and ultimately just have to look at the track record.
 
-(01:28:36):
+**Matt Mullenweg** (01:28:36):
 So I think don't judge it by what it's called, judge it by the actions over time. And I hope to continue building that reputation for a place that's a good steward of communities and software and everything else for many years to come.
 
 **Lenny Rachitsky** (01:28:52):
@@ -595,7 +591,7 @@ Matt, we covered so much. I asked you all the hard questions and more. Before we
 **Matt Mullenweg** (01:29:04):
 Yeah, follow me. I'm at photomatt, P-H-O-T-O-M-A-T-T, on Tumblr, Twitter, Instagram, everything like that. I post a lot about other stuff. I post a lot about AI and open source and other things. Some WordPress things in there as well. I have these life missions to democratize publishing and commerce. We added a new one last year, which is messaging, so it's in beta mode right now, but relaunching in a few months as a product called Beeper, which takes all your Telegram, Instagram DMs, Signal, everything, brings it all into one app. And you can do some really cool stuff like that, and especially when you start to imagine search or AI, local AI around that. So very, very excited about that relaunch. So I encourage people to, you check out the beta now, go to beeper.com/beta to get the new version, and we're going to relaunch that later in the year.
 
-(01:29:50):
+**Matt Mullenweg** (01:29:50):
 So yeah, I'm very excited about that. It's kind of fun to be working on something that's at the stage where WordPress was in 2003, 2004. So WordPress is quite mature at this point. WooCommerce is kind of where WordPress was in 2010. And then the Beeper stuff, the messaging stuff is where we were in 2003. So one thing that keeps me excited is working at different stages of this.
 
 **Lenny Rachitsky** (01:30:12):
@@ -604,7 +600,7 @@ This feels like a reason to be doing your approach to Berkshire Hathaway is just
 **Matt Mullenweg** (01:30:32):
 Yeah, it's a little bit of a pun. So a fotomatt is also, F-O-T-O-M-A-T-T, is a place that you would go to develop your photos back when you would have film and develop things. So originally my username was Saxmatt because I played the saxophone. Sometimes people mishear that. And also, I started traveling so much. There's been years I do like 400,000 miles of air travel, because I go around the world to go to WordPress events and meet the community. And as a distributed company, we do lots of meetups. And so, it became hard to carry my saxophone around. So my method of artistic expression became photography, and that's actually kind of how WordPress started, was actually originally a site where I could share my photos before Flickr, before Facebook and everything like that, sort of use this gallery software, actually open source gallery software, PHP software, to sort of share all the photos I was taking.
 
-(01:31:25):
+**Matt Mullenweg** (01:31:25):
 And actually now on my website, I think I have over 38,000 photos I posted. And yeah, it's still one of the things I really love. So it's also a username that was available everywhere, and I still do it. So I'm actually going to the Maha Kumbh Mela, the big 300-million-person gathering at the Ganges River in a few weeks. And one, I'm just excited to experience that, it happens every 12 years, but two, I'm just really excited to take some time to do photography. And yeah, I really enjoy it.
 
 **Lenny Rachitsky** (01:31:56):

@@ -32,7 +32,6 @@ I've slept on the floor in China before launching uberPOOL, and when you reflect
 **Lenny Rachitsky** (00:00:51):
 Today my guest is Brian Tolkin. Brian is currently head of product and design at Opendoor. Before that, he spent nearly five years at Uber where he joined as employee 100. Before Uber had UberX or uberPOOL or any shared rides, he actually started on the ops team at Uber, moved into product, ended up leading product and launch of uberPOOL, and then taking it global. He also started the product operations function at Uber. Before that function was really even a thing, which I didn't know until the chat that we had. In our conversation, Brian shares a ton of lessons about building products with a heavy operational component. Also, how to run great product reviews, how he implements the jobs to be done, framework and Opendoor's successfully.
 
-(00:01:32):
 **Brian Tolkin** (00:02:00):
 Thank you, appreciate it. Thanks for having me.
 
@@ -56,7 +55,7 @@ Pendo.
 **Brian Tolkin** (00:06:56):
 Yeah, it's a great question and I think Uber always had this mentality and OpenDoor does too of like a twin turbine jet plane where you can fly the plane on one engine for a little bit if you need to, but it's operating most efficiently and effectively if both are working together, and I think that's really true, right? The reality is operations teams, local teams, can iterate faster, can scale talking to customers really much more efficiently, have great qualitative insights, and so if it's seen more as a harmony instead of a competition, I think that's really, really helpful where it's like, okay, how do we get the insights that are happening day in and day out in the field, on the ground, whatever that may be, and help us build better products because of that, right?
 
-(00:07:50):
+**Brian Tolkin** (00:07:50):
 Like a PM sitting in San Francisco can't be in Opendoor's case 50 markets, walking houses every single day in Uber's case, whatever, a thousand cities understanding the nuances of safety in South America and it's just not possible, but what you can do is foster a really good relationship and a really good feedback loop of how people who do deeply understand those things can help give insights. Now is actually the birth of product operations was that insight as well.
 
 **Lenny Rachitsky** (00:08:22):
@@ -107,7 +106,6 @@ That's an awesome story.
 **Brian Tolkin** (00:13:36):
 One that is good about scaling Uber uberPOOL in China is we were launching Uber pool in China and this was going to be, China at the time was pretty big for Uber, but uberPOOL was not there yet, and so we were going to launch. And myself and a few other folks were in Chengdu China, which is the first Chinese market that we were launching uberPOOL in and we were going to be on the ground took to launch. We wanted to go live at, I believe it was 6:00 AM for rush hour on, I don't remember the day, but whatever, Monday morning, and so we're there over the weekend getting ready to set up and at the same time we were doing some data center testing. And so we flipped on all the testing infrastructure and thought it was going to work and nothing works, and the matching algorithm just isn't working and we're like, oh my god, now it's whatever, 5:00 PM the day before we're supposed to go live, 6:00 PM, 7:00 PM okay, let's get on the phone with the US, try and figure out what's going on.
 
-(00:14:43):
 I remember I slept about 30 minutes that night between 2:00 and 3:00 AM being like, okay, well, we have to go live at 6:00 AM I think there was some press around it. We were planning on going live and I think we got everything finally working at probably about five 30 or six in the morning and launched just in the nick of time. And I'll never forget, we launched, it was great, we monitored, everything was good, and then we walked out for breakfast at 7:30 in the morning. Everyone sleep depressed, no one slept all night and we got these pancakes street food things and I have to imagine they were not that good, but in my mind it was the best meal I've ever had in my life.
 
 **Lenny Rachitsky** (00:15:25):
@@ -140,10 +138,10 @@ Sounds amazing. I want that. Coming back to ops and product, just to close this 
 **Brian Tolkin** (00:18:15):
 The first one we touched on, which is a, there's just got to be mutual respect. Both functions have their time and their place and their skillsets, and you just don't build big businesses of this type without respecting the fact that that both need to exist. The second, particularly on the product and engineering side, is really understanding where and how the technology leverage comes from the business and then being really focused on making sure generally, especially in the earlier days, you are more limited on the technical resourcing side than you might be on the operational resourcing side. And so how do you be really focused on where to invest your time, effort, and energy technically, which is why most of the engineering effort for Uber was on the dispatching system and the pricing system. That's just where the leverage was at the time, given the scarcity of resources.
 
-(00:19:11):
+**Brian Tolkin** (00:19:11):
 And so I think the second one is being really intentional about where those techs are and then being really forthcoming and saying, hey, that means all these other places where yes, it can make things easier, more efficient, et cetera, et cetera. We are okay not investing in right now, and that needs to be an explicit decision and very transparent. But then the last bit I would say is a deep understanding that the real world has entropy and it's hard and it's messy for us at Opendoor, we go into homes, someone may not be home, scheduling may be off, at Uber the driver may cancel the radio GPS. All these things happen, right? Computers are deterministic, but humans aren't, right? And so building products that have a little bit more flex or a little bit more fail safes in case those things happen becomes a little bit more of a paramount.
 
-(00:20:08):
+**Brian Tolkin** (00:20:08):
 One other thing, the last thing I would say is I think that the companies evolve as well. So what I talked about at the beginning of Uber being very focused from an engineering and product side on the dispatching system and the pricing system, obviously over time not to evolve now it centralized all of these functions as the company got bigger and more mature and scale and optimization started to be more important and expansion and that Petri dish of trying new stuff and the tools got better and the tech got easier and there was more internal infrastructure. And so over time things can start one way and shift over time as the business needs.
 
 **Lenny Rachitsky** (00:20:52):
@@ -152,10 +150,10 @@ Let's actually spend more time there. You keep saying things that make me want t
 **Brian Tolkin** (00:21:25):
 Yeah, I mean, maybe a very easy good example to pick just one part of the Uber process in the early days is at small scale, actually back when it was Uber black drivers, every driver was individually onboarded in a 90 minute to a two-hour in-person in the office onboarding with deep setting of expectations. The next version of that... So that's obviously very ops driven. The next version of that is a small classroom type setting of three or five or six drivers at a given time. Also, very ops driven. And then as we got into more mass market products like Uber Taxi or UberX, it was like, okay, maybe 20 or 30 at a time. So now it's a little bit bigger classroom setting. And we said, okay, let's make a video. Instead of giving verbally the same presentation, let's just make an onboarding video and that was the next set of scale, but now suddenly we have a different problem, which is okay, you have to validate all of these credentials.
 
-(00:22:32):
+**Brian Tolkin** (00:22:32):
 So most driver's license who they are, all that stuff at one person, easy at three to four at a time, easy, 10 at a time, a little more challenging but fine. At 20 at a time, okay, you're starting to run up onto it now you fast-forward six months and you're doing a thousand a week or whatever, suddenly your system breaks and it's like, okay, we have reached the point where operational system improvements is no longer viable. So, you say, okay, we have gone from the iteration stage to the scale stage and technology is uniquely good at scaling. So now we say, okay, instead of having a bunch of folks around the world taking pictures of driver's licenses and validating and doing all that stuff, how do we integrate with some type of OCR technology or auto recognition of driver's licenses that feeds to a system that knows what a driver's license is or can do automatic validation and suddenly you've done two things.
 
-(00:23:27):
+**Brian Tolkin** (00:23:27):
 One, you've scaled your system, and two, you've just created a ton of time for what at the time was probably dozens if not hundreds of people running these onboarding sessions all over the country, the world at the time to do other stuff. And so now you can level that up and say, okay, do we do more analytics? Do we do more figure out the next process that needs optimization or whatever the case may be in that virtuous cycle just continues.
 
 **Lenny Rachitsky** (00:23:53):
@@ -194,7 +192,7 @@ A few people told me this. I'm curious how you set up a product review and any t
 **Brian Tolkin** (00:25:48):
 That's very whoever mentioned that. But yes, big fan of doing them actually in particular to maybe bridge the conversations in companies that have ops driven cadences or start out very ops driven because the cadences can sometimes be different. And so the operational cadences that you might have something like a WVRA weekly business review may not be conducive to always picking your head up and saying like, Hey, where's the product going on a slightly longer timeframe. And so I think product reviews in general for all companies are probably really helpful, but actually in particular for some of the product and operations led companies. In terms of things I've learned, I think being really intentional about what the goals are, I think it's okay to say that there are two goals, a goal of accountability and inform to an audience.
 
-(00:26:43):
+**Brian Tolkin** (00:26:43):
 But also most importantly, I think this is the primary goal is to help make the product better, to help the teams think through a problem and to have that, again, back to our earliest conversation, be a very intellectual conversation about the work and how to make the product better and not super scary. Product reviews hopefully are not feeling like firing squads. That's a scary environment to be in and not necessarily one that's conducive to how do we make the product better. Obviously sometimes the conversations have to get a little intense, but in general that's what we're shooting for is something that helps the team go back and think through how to make the product better.
 
 **Lenny Rachitsky** (00:27:24):
@@ -243,10 +241,10 @@ Yeah, obviously it scales are with the size of the company. For us right now, wh
 **Brian Tolkin** (00:32:17):
 Yeah. I think like all frameworks, the right answer is to pick your set of frameworks, have more tools in your toolbox, and then actually understand when and how to apply them. So we try to avoid being a hammer and everything's a nail. We try to for course the framework if it's not working. But I think what I really like about it is it forces you to put yourself in the customer's shoes. I think in a slightly deeper way and be a little bit more empathetic when I think about building at Opendoor versus say building at Uber or when you are building at Airbnb is we are not... Most people at Opendoor, we don't have homes to sell every week or every month, nor do we buy homes every week or every month. On average in the US is something people do once every seven years.
 
-(00:33:10):
+**Brian Tolkin** (00:33:10):
 I'm sure the average at Opendoor is something similar, and so it's a little bit harder to be a customer. I took Uber every day. You probably use Airbnb a number of times a year. And so in some sense for some of those companies, you can bill for yourself, you would intuit the job to be done because you're just doing it for yourself. We don't necessarily have that context. And so a framework that forces us to be really thoughtful and intentional about how a customer might perceive our product is really helpful. The other thing that I like about it is the canonical version of it encourages you to think about the context in which the user's operating or the other things outside of your product that they might be going through.
 
-(00:33:59):
+**Brian Tolkin** (00:33:59):
 And in our case, the home buying or selling journey often is a certainly multi-week, if not multi-month or multi quarter journey with a lot of complexity and a lot of conversations outside of our product. You may be talking to an agent, you may be talking to a friend, you may be driving around the city trying to find a house, and the framework is very flexible and encouraging of saying what is actually the job to be done of this user when they're thinking about our product and what is the context in which they're operating.
 
 **Lenny Rachitsky** (00:34:29):
@@ -279,7 +277,7 @@ Okay, awesome. Any other tips or lessons about just working well with this conce
 **Brian Tolkin** (00:37:06):
 Recognizing that correctly implementing a framework, any framework, but if you don't in particular, we can talk about takes a little bit of time and getting used to and understanding. And so I don't think you can just like, okay, we're going to make the template and then that makes the content better. That just takes people's content and they wedge it into the template. It's actually the cultural internalization of like, hey, this might be phrased as the job to be done, but is this actually the job to be done? Let's talk about why the customer might be in that situation or not be in that situation. Or I think the job to be done might actually be something else.
 
-(00:37:43):
+**Brian Tolkin** (00:37:43):
 Or you might say, hey, the job to be done is maybe an early day version would be the job to be done is to get an offer from Opendoor. And it's like, well kind of, but the broader job to be done might be price discovery for the customer. And so you can have a rich conversation where it's like, well, one might be a little bit influenced by our business goals. I don't think you just run around and people are like, yeah, I'm going to sell my house, but my goal is to get an offer from Opendoor. And so that's like, okay, the template might be the same, but it's actually the content that takes a little bit of cultural instantiation.
 
 **Lenny Rachitsky** (00:38:21):
@@ -318,13 +316,13 @@ Thank you. So are you. You talked about, I'm going to go into another question t
 **Brian Tolkin** (00:40:29):
 Yeah, very hot topic of conversation. We do A/B test. It is obviously the gold standard. And so we do as much as we can. Of A/B testing there are parts of our funnel and flow that have more volume than others. So top of quality testing easier than down funnels, A/B testing purely product or tech features easier than A/B testing processes, operational processes. But you're totally right. We are not doing hundreds of millions of transactions a year. And so experimentation can be more challenging. And so I think one way to think about it is A, acknowledge the problem, which just to say don't, and we've made this mistake many, many times, but don't just force yourself into A/B testing without running the power analysis and say like, hey, are we going to get results? What is the size that will detect and what is the runtime of that experiment?
 
-(00:41:39):
+**Brian Tolkin** (00:41:39):
 And be honest, is that acceptable? A second lesson here, is there certain experiments that are important enough and it's hard to triangulate signal in any other way that you may say a six-month runtime is an acceptable outcome and we are going to start it in June and we will be smarter for it for 2025 planning and we're going to set it and forget it and we're grateful we did, and that's okay. But the only mistake here is thinking you'll get an answer in a month when you won't, and then pretending you do and then waking up a month later and being like, "Well, it was insignificant and this and that." We could have known that. And then the third thing is, and experimentation is all about increasing your conviction in the problem or the solution. So the generalized version of the statement is, if there are parts of your funnel or flow that are low end and you can't run a canonical A/B test, how might you otherwise increase your conviction in the solution that you're building?
 
-(00:42:47):
+**Brian Tolkin** (00:42:47):
 And there turns out there are a decent number of other ways to do that. The first best, most obvious is talk to more customers. But there are other statistical techniques that again, aren't as rigorous or good, but may be possible. You may be able to use observational data, you review with diff and diff, you may be able to look at sister cities or twin cities. You may be able to segment by geo, you may be able to reduce your power and say, hey, we're going to run at 80% confidence for all of our experiments instead of this traditional 95% because that's a worthy trade-off. And if we're wrong one more time out of 10, that's okay.
 
-(00:43:28):
+**Brian Tolkin** (00:43:28):
 You can do a long-term holdout to match your intuition. And so there's a lot of other techniques to hone your intuition. There's a lot of other techniques to build conviction and confidence. And so we try to be very creative on doing that. And then the last bit I would say is if you're not going to get significance, if there's no other techniques at your disposal, then sometimes you just got to trust your intuition and ship it. And if that's what you believe, then that's what you believed and you shouldn't spend time trying to get false precision.
 
 **Lenny Rachitsky** (00:44:01):
@@ -345,7 +343,7 @@ All the time.
 **Brian Tolkin** (00:45:36):
 All the time. And so I think there's definitely a humility to say if you can, if it's relatively easy to test your assumptions or test your hypotheses. That is always better to gut check yourself. And that takes a little bit of humility to say that, but we've all been wrong plenty of times. But if that's just not on the table, I think the reality is you can't pretend it is. And sometimes you got to use taste and judgment and then you say, okay, what is my conviction level and do I have just medium, low or high conviction? And if I have anything low or medium conviction and it's a decision of consequence, I should talk to more customers, check it with another person and see if their intuition matches. Something that gets me personally to the high bucket category.
 
-(00:46:27):
+**Brian Tolkin** (00:46:27):
 And then I think the last part, which is some part of experimentation is if you just ship something because it's your intuition or it's where you want to see the product go, do you have a reasonable feedback loop to understand whether or not you are correct? So that could be customer support or ticket volume or feature adoption, whatever the case is, it may not be an output metric in the traditional A/B test, but some more rigorous system that says, hey, I had this hypothesis, we just shipped it for x, y, z constraint reason for red.
 
 **Lenny Rachitsky** (00:47:04):
@@ -372,7 +370,7 @@ Yeah. So I think it's a really good reminder that just when you're taking on som
 **Brian Tolkin** (00:50:46):
 Yeah. I mean, it's certainly stressful. I think in general we try to live by whether Zillow or anybody else being competition aware, but not necessarily competition focused. And the reality is vast, vast in our space. A vast majority of people still move the traditional way. And so this isn't something where it's like the size of the prize isn't particularly large enough short or anything like that. The reality is it's the largest asset classroom in the United States, and if we just stay super focused on, hey, who are the customers that we serve really well that we talk to every day, there's a little bit of confidence that comes from being able to stay focused on that regardless of the competitive environment, again, because it's not like the market is fully saturated.
 
-(00:51:40):
+**Brian Tolkin** (00:51:40):
 This is the same thing back in the Uber days as well. It's like transportation is almost infinitely large. And so, yes, it feels like there's heated competition between Uber and Lester or whatever back in the day, but the reality is there's plenty of trips that happens and people need to get around sitting in plenty of different ways. That's neither Uber and more Lyft. And staying focused on how you can develop for your customer, I think is the best way to focus.
 
 **Lenny Rachitsky** (00:52:11):
@@ -393,7 +391,7 @@ Yeah. Okay. So, along these lines, something else I've heard that you're very go
 **Brian Tolkin** (00:53:18):
 I think part of this may have been sharpened in the early days of Uber. Everything felt like a fire drill all the time. So the only way to operate, but I think you almost hit the nail on the head in the question, which is a little bit of an intellectual answer of when you reflect the stress onto your teams, everybody tenses up and tightens up. And so it counterintuitively doesn't produce better outcomes. And so I think the other reality to remind ourselves, and these are a bunch of mantras that just are helpful in these moments, is you're never as good as you think you are. You're never as bad as you think you are. And so that more even keeled demeanor, I think allows you to have a clearer head when you're operating under the pressure and to think more clearly.
 
-(00:54:14):
+**Brian Tolkin** (00:54:14):
 I think one of the maybe least helpful answers, but unfortunately, the reality is you got to be in some stressful situations to also have the perspective that cycles past the things past. And that remaining calm is what matters. And so maybe the advice there is reflecting on one of these situations happen, exposing yourself to them, not running from them and then learning from them so that the next time it comes around you can say, Hey, I've been here before. I've slept on the floor in China before launching uberPOOL and thinking we're going to miss a launch deadline. And what were the tools in my toolbox and my toolkit that showed me that in terms of getting it done or not, and what were the lessons?
 
 **Lenny Rachitsky** (00:55:06):
@@ -414,7 +412,7 @@ We'll make it through. Okay. I have this note here that I think either someone m
 **Brian Tolkin** (00:56:33):
 Yeah, absolutely. I mean, I think in most organizations and to do the job effectively, you're going to get signals from everywhere and good ideas come from everywhere. It may be your CS team or CX team. It may be a customer directly. It may be a conversation you had. It may be a YouTube video you watched that sparked an idea. It may be feedback from an executive, it may be whatever. You went out and did a field visit. You are going to get a lot of inputs around what people think about your product, what people think you should do next. And I think that the core job is to understand what really matters, right? What is noise? What is a good idea, what is a suggestion and what is back to the jobs to be done for what is really going to move the customer forward?
 
-(00:57:24):
+**Brian Tolkin** (00:57:24):
 And unfortunately that means saying no to maybe what sounds like some good ideas along the way, but if you can really figure out this is really what matters, that's the core part of the job. It dovetails even back to our earlier conversation. In the early days of building tech and ops companies is where's the tech leverage? Same question, where's the kernel of what really matters that tech can uniquely solve? And let's go do that and be comfortable with other fires maybe burning. That's what really, really, really matters. It's a hard discipline.
 
 **Lenny Rachitsky** (00:58:02):
@@ -423,7 +421,7 @@ I love that. If there's not an example, that's totally fine, but when you talk a
 **Brian Tolkin** (00:58:13):
 I mean, I think back in the Uber days, I think it was like, hey, we're not going to build sophisticated tooling infrastructure. We're not going to build a centralized growth team. We're not going to build any of that. Because if you think about the early Uber network from the simplest form, you've got a rider and a driver and you need to connect them, price the transaction and issue some receipts probably and collect payment. So it's like, okay, do we do that really well? And until we do that really well, all the other stuff is noise. It's immaterial how efficiently we answer support tickets. That's not critical. And so now it's super critical, but in the early days it's not that critical. And even the customer acquisition costs may not be super critical, in this case it's growing rapidly on the things. And so pouring fuel on the fire may not be super efficient there.
 
-(00:59:13):
+**Brian Tolkin** (00:59:13):
 So I think that's a very good generalized example. One other tip that maybe is helpful that I frankly constantly work on and try to get better at is all these ideas and feedback that comes from everywhere, make sure it's written down for a number of reasons. One, you can then go reference it, but two, part of the job is making sure the people who present those ideas are heard and respected and know that it's at least somewhere where it was considered. And then you can look at it all and say, okay, but what actually really, really, really, really matters here? And yeah, that's another tip.
 
 **Lenny Rachitsky** (00:59:55):
@@ -444,7 +442,7 @@ Is there a story you can share of a time you failed in your career had a big fai
 **Brian Tolkin** (01:00:35):
 We can talk about the very early days of uberPOOL, and the first launch, if you will in San Francisco. So, carpooling product, multiple riders in a Mercedes car. And we had this idea that it would be effective for commuters, this was very, very early days. And so part of the launch was, okay, we're going to beta it with just some popular commuting corridors with specific companies or maybe the marina to Google or whatever and try and match people according to what their companies and that's how we'll drive liquidity. And we very quickly realized that back to what the kernel of truth is here is liquidity is the only thing that matters. And there just wasn't enough. There was never going to be enough to do this company based thing. That wasn't the strategy that was going towards from us. And so the reason I don't know if it's a full failure is maybe this is true all failures, you learn from it, you pivot and you go on to the next thing.
 
-(01:01:52):
+**Brian Tolkin** (01:01:52):
 And obviously we did that and then spent a lot of our time and effort trying to say, okay, what are the bounds of liquidity and driving liquidity that we can do to understand what the most important or what the limits of the product are. So as an example, we launched and maybe people in San Francisco. Remember this $5 anywhere in San Francisco, we work for promotion, which is obviously a great deal, obviously costs a lot of money, but the whole idea here is like, oh, okay, if liquidity is what really matters, if we were to juice that and really drive liquidity, how high can our metrics get? And then we can go chase more sustainable ways to do that. But it was a interesting fail case from launching and learning to say, hey, this initial strategy just isn't going to work, we got to go. And any part of it was a hedging strategy where with a small audience and there'll be a beta population, it's like, well, this one you just got to go.
 
 **Lenny Rachitsky** (01:02:51):
@@ -459,7 +457,7 @@ I love that we've circled back to the beginning of our conversation, product and
 **Brian Tolkin** (01:04:13):
 This was great. We covered quite a bit of ground. I think the only, I don't know if this is a generalized wisdom, but something I've been thinking about as my career has progressed a little bit, especially building out proper organizations, especially as more tools come online, it's very clear that there's different types of PMs and we spent a lot of time talking about once we can operate in the physical and the digital or the product and operations worlds. But even within that, there's more technical PMs who grew up in minute engineering discipline. There are people who came from ops and there are people who came from design and grew up in a more user experience background.
 
-(01:05:01):
+**Brian Tolkin** (01:05:01):
 And one thing that I've been moved on as is build out the team is thinking similar to a product roadmap is it's not really about is this person good or bad or whatever, it's is this person's skillset and context to the problem that is really needed. And so back to that conversation on, hey, where do we get tech leverage? It's like, Hey, is this person who has this unique skillset as a PM for this problem type? I don't know if that's helpful, but it's something I've been spending a lot of time thinking about, especially this view job posting niche view product manager. Or it's actually like, well, how can we be a little bit more thoughtful about what the actual skillset needs off this type of team?
 
 **Lenny Rachitsky** (01:05:47):
@@ -546,7 +544,7 @@ Last question. I hear that your interview at Uber was pretty wild. Can you tell 
 **Brian Tolkin** (01:09:48):
 Yeah, I can. So, long story short, I was starting a company my senior spring before graduation and we had to go our separate ways. So I hadn't done traditional recruiting ever. And my buddy called me up and was like, "Hey, we're looking for smart, hardworking people at this Uber thing. Are you interested?" And quick side note, I had actually done some very early diligence work on these taxi apps back in 2011, looking at the time was Uber Cab and Cabilis and Taxi Manage can probably names nothing these days. And so I knew what Uber was and so I said, "Yeah, sure, I would love to." And so I had the first round of interview went well, and they said, great. And at that stage is come on onsite, the full enchilada one works, and this was post-graduation and was helping out some companies but didn't have a full-time job.
 
-(01:10:51):
+**Brian Tolkin** (01:10:51):
 So I said, hey, I'm pretty flexible. How about next Tuesday? I said, great. So we scheduled it and then on Friday or Saturday or over the weekend I looked, I'm like, oh, Tuesday's, July 4th. I scheduled my interview for July 4th. And so I called my buddy and I'm like, hey, I am so sorry. I don't want to make people in on July 4th. Should I cancel? Should I reach out? Everyone's accepted. Whatever you do, do not cancel your interview. Like, okay, I'll be there on July 4th. And so I went in to the office on July 4th and there was a very small handful of people there. It was actually launching that day, was launching Uber's second ever product type, which was Uber SUV. And I had this, I think it was probably five hour gauntlet interview on July 4th from noon to five and missed my July 4th barbecue. And it was quite the experience, but I think maybe set the stage for some of the early days chaos. I'm very glad I didn't cancel the interview.
 
 **Lenny Rachitsky** (01:11:58):
@@ -555,7 +553,7 @@ And was Travis involved in that interview or is it just-
 **Brian Tolkin** (01:11:59):
 Travis was involved in the interview. She was one of the... I think there were four or five people, and the two who were generally guiding my interview process and Travis and one other person starting that day. And part of the gauntlet interview was a simulation of the job, if you will. And so some of that was building some novels on the computers and some of it was writing potential emails to drivers and if she had the driver come in and you did chat, so I was in this room by myself typing away on the first part, which was building the model. And I hear him knock on the door and Travis comes in and he just sits down and says, "Hi, I'm Travis." I don't know who you are, but I'm Brian, and we have a 45-minute chat, or maybe it's been about half hour, 45 minutes. And clearly I'm not producing the work that I'm supposed to of the interview.
 
-(01:12:59):
+**Brian Tolkin** (01:12:59):
 I'm supposed to be building this model. I'm supposed to email it back to the person who sent it to me. Clearly I've done nothing chatting with the CEO. And I hear a knock on the door and the door opens and the person sees that I'm talking to Travis, "Oh, continue, continue" and it was very good. Also, pretty intense conversation with Travis that definitely set the expectations working there.
 
 **Lenny Rachitsky** (01:13:24):

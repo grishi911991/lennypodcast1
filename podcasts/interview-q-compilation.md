@@ -12,13 +12,13 @@ word_count: 3806
 **Lenny** (00:00:03):
 Welcome to a very special episode of the podcast. Ever since I started this podcast, one of people's favorite segments continues to be the lightning round, and in particular, a question I ask guests around their favorite interview question that they like to ask candidates and what they look for in a good answer. What we've done is we've picked my favorite interview questions that guests have shared. Out of over a hundred guests on the podcast, we've got 17 of my favorite interview questions all combined in this one episode. You can use this episode anytime you are preparing to interview candidates, if you want to improve your existing interview questions, or if you're about to get interviewed and you want to prepare for the kinds of questions that you might get in the interview process.
 
-(00:47):
+**Lenny** (00:00:47):
 Before we dive in, let me tell you about our product called Sendbird. The all-in-one communications API platform designed for both web and mobile apps. In a world saturated with multi-channel communication, product teams are discovering the effectiveness of in-app communication. With Sendbird, businesses can elevate their in-app experience with decluttered and branded communication featuring AI powered chatbots, one-way messages, chat, video calls and livestream capabilities, all tailored for commerce, marketing and top-tier support. Forward-thinking companies such as Hinge, Patreon, Yahoo, Accolade, and more use Sendbird to build in-app communication experiences that drive engagement, conversion and retention. In-app communication has the highest conversion, highest engagement and highest satisfaction of any communication channel. And when it comes to investing in this channel, trust Sendbird to take your in-app communication experience to the next level. Start today with Sendbird's free plan, and as a listener of Lenny's Podcast, you'll get an additional two months of unlimited usage and access to all premium features, including creating your very own generative AI chatbot. Visit sendbird.com/lenny to begin your free journey. That's sendbird.com/lenny.
 
-(02:04):
+**Lenny** (00:02:04):
 This episode is brought to you by ePO. ePO is a next generation AB testing and feature management platform built by alums of Airbnb and Snowflake for modern growth teams. Companies like Twitch, Miro, ClickUp and DraftKings rely on ePO to power their experiments. Experimentation is increasingly essential for driving growth and for understanding the performance of new features, and ePO helps you increase experimentation velocity while unlocking rigorous deep analysis in a way that no other commercial tool does. When I was at Airbnb, one of the things that I loved most was our experimentation platform where I could set up experiments easily, troubleshoot issues and analyze performance all on my own. ePO does all that and more with advanced statistical methods that can help you shave weeks off experiment time, an accessible UI for diving deeper into performance, and out-of-the-box reporting that helps you avoid annoying, prolonged analytic cycles. ePO also makes it easy for you to share experiment insights with your team, sparking new ideas for the AB testing flywheel. ePO powers experimentation across every use case, including product, growth, machine learning, monetization and email marketing. Check out ePO at getepo.com/lenny and 10 x your experiment velocity. That's getepo.com/lenny.
 
-(03:22):
+**Lenny** (00:03:22):
 First up, we've got Eeke De Miliano. Eeke was head of product at Retool. She was also a PM at Stripe. Currently, she's actually starting her own company. Here's Eeke sharing her favorite interview question.
 
 **Eeke De Miliano** (00:03:36):
@@ -36,34 +36,33 @@ Next up we've got Shishir Mehrotra CEO, and Co-founder of Coda. Funny enough, we
 **Shishir Mehrotra** (00:04:56):
 It's a very simple question, and it's a coded Eigenquestion test. The question is, "A group of scientists have invented a teleportation device. They've hired you, Lenny, to be their business counterpart, bring this to market, product [inaudible 00:05:14]." This question will actually work well for any role. But say, "You could be a product manager for this thing, bring it to market. What do you do?" That's the whole question.
 
-(05:23):
+**Shishir Mehrotra** (00:05:23):
 Usually people will start asking a bunch of questions and say, "Well, tell me more about this device. What does it do? How does it work? Is it big? Is it small? Is it vast? Does it disintegrate things or not? Does it need a receiver and a sender? Is it safe?" All these different questions come out.
 
-(05:39):
+**Shishir Mehrotra** (00:05:39):
 I'll just let those questions come out, and at some point I'll say, "Okay, nice job generating all the questions. Turns out these scientists, they hate talking to people and they're kind of annoyed by all your questions. And so they've decided that they will answer only two of your questions, and after that they expect a plan. What two questions do you ask?"
 
-(05:59):
+**Shishir Mehrotra** (00:05:59):
 Interestingly, all of a sudden the sharp product managers, engineers, basically every role, they very quickly find what are the one or two Eigenquestions on this topic. There's no right answer, but I'll tell you one of my favorite ones, because the product manager said, "Okay, if I had to ask two questions, the two questions I would ask, one, is it safe enough for humans or not?" That was a very crisp way to get to just safety. How reliable is it? They didn't ask how reliable it is, how many bits in the middle of this. "Just tell me, is it safe enough for humans or not?"
 
-(06:31):
+**Shishir Mehrotra** (00:06:31):
 The second one is, "Is it more expensive CapEx or OpEx? Is it more expensive to buy them or to run them?"
 
-(06:37):
+**Shishir Mehrotra** (00:06:37):
 And then he took those two questions, and he said, "Just with those two questions, I can form these quadrants." You can say, "Oh, it's safe enough for humans and they're very cheap to buy, but expensive to run." Then you probably run them like human fax machines. You put them everywhere you can and you say, "Hey, look, it's expensive to use, but you all have the ability to teleport anywhere you want and this is how we're going to run it."
 
-(06:59):
+**Shishir Mehrotra** (00:06:59):
 On the other hand, they're very expensive to buy, but cheap to run, you'd probably have to place them very strategically, in which case what you'd probably do is replace airports. Because airports are pretty strategically placed in places where people are trying to get around places.
 
-(07:12):
 If it's not safe enough for humans, then you've got a whole different class of use cases where you go value what goods are transported in very costly ways? And people come up with, "Do you do the most expensive things? Is teleporting people's replacement [inaudible 00:07:29], is that a really demanding thing?"
 
-(07:32):
+**Shishir Mehrotra** (00:07:32):
 But these two questions kind of get to the heart of it. The question is totally made up. No teleportation device exists, at least not yet. I find that people's ability to learn the method is significantly higher if it's low stakes.
 
-(07:45):
+**Shishir Mehrotra** (00:07:45):
 That question, by the way, if you ask a kid that question, the new teleportation device, you get to ask two questions, almost every kid will quickly get to two pretty good Eigenquestions. Again, kids are incredibly good at simplifying these things down. It's actually a skill we remove from ourselves. A lot of your candidates tell me things like, "I guess I would ask them what size it is." I'm like, "Why would you ask them? What decision is that going to allow you to make, to know what size it is?" Sometimes they can explain it, but sometimes not. They don't get hired.
 
-(08:16):
+**Shishir Mehrotra** (00:08:16):
 But then, actually, the thing I'd say about it is, there are Eigenquestion kind of everywhere. You could take any product out there. I'll do it with my kids a lot. I was just riding with with my younger daughter, and she said, "How come there's three gas stations in the same corner? Why do people do that?" That's a really insightful observation. What's the Eigenquestion? How do you place a gas station? You can almost take anything and say, "What is the question that really drives this answer?"
 
 **Lenny** (00:08:45):
@@ -72,7 +71,7 @@ This next interview question comes from Yuhki Yamashita, Chief Product Officer a
 **Yuhki Yamashita** (00:08:53):
 "Describe to me a time when you were part of a controversial product decision. What did you do?" All those things. I think it's really revealing, because if they can set up this conflict and understand why this problem was really important and represent both sides and such that you can understand why that conflict existed in the first place, and they can do it in this kind of even-keeled way where you realize that they can take on these different perspectives, you start to learn a lot about that person, I think.
 
-(09:25):
+**Yuhki Yamashita** (00:09:25):
 Or sometimes I just ask them for basic things like, "Okay, talk about a big problem that you worked on." The thought experiment for me is always, coming out of that, do I feel compelled to work on that problem? Right? No matter how boring it sounds on the surface, I think a really great product manager kind of casts something. It's like, "Well, this is why it's so existential and this is why it's so interesting, and really rallied the troops up. That's kind of one big thing of storytelling and communication, because at the end of the day, so much of our job is around that.
 
 **Lenny** (00:09:57):
@@ -93,10 +92,10 @@ Next is JZ, Head of Product at Webflow, former Airbnb colleague, sharing her fav
 **Jiaona Zhang** (00:11:35):
 I do like to do behavioral questions. Just really understanding, when they've been in challenging situations, when they've been in ambiguous situations, how do they navigate?
 
-(11:44):
+**Jiaona Zhang** (00:11:44):
 Ambiguity is a big one for me, because at the end of the day, the PM job is really ambiguous. It's really hard to describe on a piece of paper all the things that you're going to encounter. Good answers are people who put structure and a way forward through the ambiguity. That's what you look for. You want your PM to not just be like, "Oh no, we're swimming in ambiguity," but actually put a path forward.
 
-(12:05):
+**Jiaona Zhang** (00:12:05):
 I think, also, looking for people who are seeking help, seeking those inputs, as opposed to being like, "Yep, this is the way. This is very clear." Because, again, the chances of whatever path you chart out for any product, for anything that you're doing, is the right path from the first time that you do it, so rare. And so I want to see someone be able to get those inputs, be able to say, "This is the path. This is how I learned why I put this path together." And then going back to a lot of the stuff I think we touched upon in this podcast is like, what are the little milestones that make you say, "Hey, is this working? Is this not working?" And then make you either make a different decision. Seeing people do that really well is a big thing I look for.
 
 **Lenny** (00:12:44):
@@ -111,10 +110,10 @@ This next question comes from the very sultry voice of Ben Williams, former VP o
 **Ben Williams** (00:13:22):
 "Fast forward three years, what's different about you then?" A lot of people will default to telling you where they aspire to be in terms of role or title, but what I'm really looking for is signals of humility, of self-awareness, around areas of personal and professional growth. People who can be open about where they think they need to work on to grow themselves as people. I love that.
 
-(13:49):
+**Ben Williams** (00:13:49):
 Also, just generally throughout interviews, I'm looking for curiosity. Day-to-day, good PMs will be asking "why" as much as my six-year-old son does, which is a lot, so I'll try and discern that through the course of the conversation. It's not really a question, but something I'm looking for.
 
-(14:08):
+**Ben Williams** (00:14:08):
 And then maybe I want to flip it, because building on something that Adam Fishman was saying, his theme of evaluating the people dimension of folks you are potentially going to work with when you're interviewing with a company. This was a question I got asked myself recently by a candidate, which I just thought was brilliant, and that was, "Tell me about the diversity, equity, inclusion and belonging initiatives that you've recently personally been involved with?" It just felt like a really great way for them to be able to test alignment of their personal values with those of someone they'd be working with really closely, so I love that.
 
 **Lenny** (00:14:42):
@@ -141,10 +140,10 @@ We are in the final stretch now. There's only five more interview questions to g
 **Nikhyl Singhal** (00:16:25):
 "What's something that everyone takes for granted that you think is essentially hogwash or inaccurate?" Sometimes I'll ask a manager, "Look, you've managed hundreds of people in your career. What's conventional wisdom that you bet against, that you have found is actually inaccurate?" And you could do that for, "What do people think about AI that's inaccurate, that everyone believes?" You could do that for domains. You can do all kinds of things.
 
-(16:53):
+**Nikhyl Singhal** (00:16:53):
 I'm always looking for people to break this sort of interview mindset. Everyone always prepares for interviews, and then their entire conversation is predicting what you think you want me to say. As a result, you can have high-quality people that you dismiss, because they weren't genuine.
 
-(17:19):
+**Nikhyl Singhal** (00:17:19):
 There's no way to answer that question without being genuinely opinionated. Because it starts with, 'What is the thing that you think ...? I want to sit here and then tell me why it's inaccurate." When I break that wall, I'm testing, is this person authentic? Because sometimes I'm dismissing them because they told me nothing new. But I don't want the interview process to penalize them, and this was my save question.
 
 **Lenny** (00:17:52):
@@ -159,7 +158,7 @@ Next up is Scott Belsky, Chief Strategy Officer at Adobe, former Chief Product O
 **Scott Belsky** (00:18:31):
 I like asking about something people have learned about themselves that reveal the limitation in how they work. It's a way to test introspection, and once this person hits their limits or struggles, can they be open and introspective, or are they going to blame and point fingers? So I do ask that.
 
-(18:49):
+**Scott Belsky** (00:18:49):
 I also like the question, "Do you consider yourself lucky?" I think it's a fascinating question, because some people who are super-insecure about where they are and how they got there and might decline admitting luck. Those who are comfortable should admit that they were lucky. I mean, I think the truth is, we're all very lucky and certainly privileged, and I just think that that's always an interesting conversation.
 
 **Lenny** (00:19:18):

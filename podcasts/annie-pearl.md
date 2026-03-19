@@ -17,10 +17,9 @@ Strategy is really just an integrated set of choices that outline how you're goi
 **Lenny** (00:00:27):
 Welcome to Lenny's Podcast where I interview world-class product leaders and growth experts to learn from their hard one experiences building and growing today's most successful products. Today, my guest is Annie Pearl. Annie is currently chief product officer at Calendly. Before that, she was chief product officer at Glassdoor. And before, that she was director of product management at Fox. She's also a member of Skip, a community for chief product officers, and she's on the board of two different companies. 
 
-(00:00:54):
+**Lenny** (00:00:54):
 In our conversation, we cover a lot of ground, including how Calendly builds product, how Calendly has grown, including the wild story of how they got their first 1,000 users, and also how they built a sales team on top of what historically has been a very product-led growth company. Annie also shares a ton of great advice on how to get into product management. I learned a ton from Annie and I know you'll too. Annie also shares a few killer tips for using Calendly, which I loved. And so, with all that, I bring you Annie Pearl through a short word from our wonderful sponsors. 
 
-(00:01:25):
 **Annie Pearl** (00:03:53):
 Thanks for having me, Lenny. Super excited to be here.
 
@@ -42,7 +41,7 @@ Oh, okay.
 **Annie Pearl** (00:04:37):
 But I think that at a high level, I think I recommend first really just kind of opening the door for the person you're trying to schedule time with to share their availability first. So instead of just sending the link, I usually start the email with something like looking forward to connecting, feel free to share, sometimes you're available or if easier, you can choose to find time on my calendar using the Calendly link here. So, opening the door to let them choose before you offer up your Calendly link, I think is a little bit of a subtle way to let them take the lead if they want. 
 
-(00:05:08):
+**Annie Pearl** (00:05:08):
 And the second piece I would recommend too is once you opened that door, you can further reduce the effort on the recipient by adding times you're available directly in the email. So, when you go to share a Calendly link, there's an option to add times to email and you can then just paste those directly into the email you're creating, so that reduces yet another sort of point of friction to ask the user to click the link and get taken to Calendly. So, opening the door and then adding times to email are two things that I do to really make sure that it's not awkward and it doesn't put the burden on the other person.
 
 **Lenny** (00:05:39):
@@ -69,13 +68,13 @@ Transitioning a little bit to product, the main focus of chat, you transitioned 
 **Annie Pearl** (00:06:25):
 I got what I'll call lucky, which is I kind of stumbled into product management after law school, joined the founding team of a startup and ended up doing product management there. But when I think about folks who are looking to get in their product management, I think there's really two paths. I think one is more formal in nature. There are associate product manager programs out there and many scaled companies, Google, Meta. All have APM programs that you can formally apply to. And actually, when we were at Box, much earlier stage company than either of those companies I just mentioned, we actually created an APM program to help grow our bench of more junior PM. So, I think you can actually find APM programs even at smaller, earlier stage companies than even kind of big tech. So that's one, it's just formal APM programs.
 
-(00:07:07):
+**Annie Pearl** (00:07:07):
 I think another "more formal" way to get into PM is really by just directly applying to a junior PM role where there's no expectation of any sort of experience. I've usually seen this work best when you're already working somewhere in some product adjacency. Maybe you're in customer support, implementation, or maybe you're a sales engineer. But you can look at the internal job board and find junior PM roles that are posted and that's one way to make the move. So that's kind of on the formal side like APM programs and just applying via internal job boards.
 
-(00:07:38):
+**Annie Pearl** (00:07:38):
 I think on the informal side, really two suggestions here. The first one is to seek out opportunities to shadow or partner closely with a product manager and maybe even offer to take on some work. So, some of the best PMs that I've brought over to product from other functions, they really start by expressing interest in product and then start partnering closely with the product manager and maybe even doing a little bit of product work before they make that transition.
 
-(00:08:02):
+**Annie Pearl** (00:08:02):
 And one tactical suggestion is there's oftentimes companies will have subject matter expert programs where they want to pair someone from a go-to-market function with a certain product squad or a certain product area. And so that's becoming a SME. It allows you to really get more involved and embedded into the product team. So, that's one suggestion. And then maybe last one is just the path I did, which is joining an early stage startup. There's really usually an expectation that everyone's going to get their hands dirty doing a lot of different things. And so, I think that's one way where you might have an opportunity to try product management if you end up joining an early stage company.
 
 **Lenny** (00:08:38):
@@ -138,7 +137,7 @@ Why do you think it is that not more companies have an APM program? It feels lik
 **Annie Pearl** (00:11:42):
 Yeah, I think when we built this at Box, so drawing on that experience, it was a lot of work. If you're going to do it, you want to do it really well and you want to create an environment where you can help the associate product managers be successful, the goal is to ultimately graduate everyone from the APM program into being a product manager. And so, I think it takes a lot of intentionality and for us, it took a lot of work. We had to make sure we had clarity around the interview process. We had to make sure we had clarity around expectations in the role. We wanted to have a training element. 
 
-(00:12:16):
+**Annie Pearl** (00:12:16):
 We wanted to make sure that, again, we're setting people up for success. So, I think companies have to be at a stage of scale where they can really invest and they have the excess capacity to build the program in a way. I think that's going to help make sure everyone who comes through it has a chance at really learning, growing and ultimately being successful.
 
 **Lenny** (00:12:33):
@@ -207,7 +206,7 @@ Got it. Something that I find is one of the big differences between product orgs
 **Annie Pearl** (00:15:08):
 Yeah. So, when I was at Glassdoor in the CPO role, I had the opportunity to lead design for the first time. So, coming into Calendly, I had led both product and design as well as research. And so, I think it made sense given I'd already done it once to keep that structure coming into Calendly. I think at the end of the day, the real benefit of the structure is really to say at the end, we want to be thinking about everything we're doing through the lens of the end-to-end user experience. And so, if we have product managers who are really prioritizing the problems we're going to go after, and we've got designers who are really trying to think about how do we bring solutions to life to solve those problems, having both of those functions roll into one person just really allows us to think more holistically around the end-to-end user experience.
 
-(00:15:53):
+**Annie Pearl** (00:15:53):
 So, certainly, it can work where you have product and design reporting into different leaders that ultimately report into the CEO, but when you get to this level of scale from just a pure people management, but also just the scale of the business, you know often see this consolidation where product and design start to roll into one leader. And at least in my experience, I think it can help ensure that all the different pieces of work are integrated well together and ultimately deliver a better experience for customers.
 
 **Lenny** (00:16:23):
@@ -222,10 +221,10 @@ What about in terms of the structure, whatever you can share one level below, ho
 **Annie Pearl** (00:17:13):
 Yeah, yeah. So, we have a core team who's really responsible for the core end to-end user experience. In many ways, they're both doing feature development and then they're also doing growth work. So, they're thinking about how do we build new features and functionalities to help our core personas, which is typically folks who are in sales, recruiting and customer success. So, anyone in an externally facing role, we're really trying to help them do their jobs better. So, the core team's thinking about features and functionalities to really help our core end user persona. And then growth work to think about the PLG funnel, everything from acquisition, activation, conversion, and retention. So, that's one group. 
 
-(00:17:49):
+**Annie Pearl** (00:17:49):
 And then, second group is our "enterprise group." And they're really thinking about two different personas. One is the IT admin, the person who needs to make sure that Calendly is secure and that they have all the reporting mechanisms to be able to manage their account and all the tools to manage users and groups at scale. And the second piece of that is also departmental leaders. So as Calendly selling into or being used by a sales organization, the head of sales is not the IT admin, but they are a Teams admin who needs to manage their organization within Calendly. So, the enterprise group really thinks both about the admin, but also sort of the departments and how do we better serve departments. 
 
-(00:18:31):
+**Annie Pearl** (00:18:31):
 And then lastly, we have a platform team who's really thinking about how do we embed Calendly into the business processes of the organizations that we support and that we provide our product into. And so, that's everything from partnerships and integrations to our APIs.
 
 **Lenny** (00:18:46):
@@ -252,10 +251,10 @@ Is there something you do to make OKRs work? Something you've changed, something
 **Annie Pearl** (00:19:44):
 Yeah. When I first joined, I'd say we didn't have this muscle well built out. We didn't really have a clear product strategy at the time or clear OKRs guiding the work. And so, there was a lot of great work happening, but it really was unclear how it all fit together or how we were going to measure success in that work. So that was a first phase. I think the second phase for us was we developed a product strategy. We then had product team OKRs that corresponded to that product strategy, but they were really contained to the product team and each department across the organization had their own kind of siloed OKRs. 
 
-(00:20:20):
+**Annie Pearl** (00:20:20):
 And then, phase three, where really, I'd say we headed into this year, we have a really clear set, as I mentioned, of company OKRs and then in these really tightly integrated plans across the company around how we're going to support the key results and ultimately deliver on the objectives. And this has been a really incredible transformation of dependency mapping, being able to make sure that we're pulling all the levers across the organization to drive our most important objective.
 
-(00:20:47):
+**Annie Pearl** (00:20:47):
 So, I think it's just the kind of maturing of the business from almost no OKRs to product team OKRs to now company OKRs in a really tight planning process to make sure there's a lot of integration across the company to support what we need to do as a business.
 
 **Lenny** (00:21:01):
@@ -270,7 +269,7 @@ Is there anything else that has made a big impact on your ability to build and s
 **Annie Pearl** (00:21:20):
 I think one of the biggest changes that we've made, when I first joined, again, we had a product that served a lot of horizontal users. We help solo users who are freelancers, consultants. We help sales teams, we help recruiting teams, we help customer success, we help folks in education. So, we had a very broad user base. And what that means is that product managers in particular are I think had a really hard time prioritizing. At any point in time, it was really difficult to say, should I do work on feature A or for feature B without that clarity? And so, I think one of the most impactful things we did pretty early on in my tenure here was to hone in on our overall product strategy, but a poor piece of that being what's the actual market we're going after? What are the segments of that market? Who are the personas within the segments of that market?
 
-(00:22:09):
+**Annie Pearl** (00:22:09):
 And so, we've made a pretty clear distinction now that while a lot of the feature work that we'll do to support our target personas of sales teams, customer success teams and recruiting teams will impact folks who are not in those personas. Those are the core ICPs that we're going after. And so, historically, that would've been always a sort of trade off decision and a question. And now I think we have a lot of rigor around who our target market and then persona we're going after. And so, teams can use that to prioritize and also just deliver better value for those users.
 
 **Lenny** (00:22:45):
@@ -285,10 +284,10 @@ Was there anything that was really hard about actually executing that, convincin
 **Annie Pearl** (00:23:45):
 Yeah, I think it's a pretty big cultural shift. So, some of this intersects with the shift from product led growth to adding in a sales motion. So, when I joined Calendly, all of our ARR came from our PLG channel. We didn't have a sales team, we just hired a CRO who was going to build out a sales team. And so, in that world, the way you think about product, the way you think about processes, even the people you have on the team are tailored to that business model. And then, as we sort of moved up market and have now explicitly started to go after teams of users and departments of users and organizations of larger scale, everything about people, process, and product all changes. 
 
-(00:24:29):
+**Annie Pearl** (00:24:29):
 I think I touched on culture because I think that's pervasive across the entire organization. The way that things get done has to be highly integrated versus can be a bit more siloed when you're just sort of the self-service PLG business that in many ways runs itself through the product being well optimized. So, there's a lot of process change that needs to happen, the type of people that you need to bring into the organization, that changes as you layer in the new selling motion. And then the product itself of course has to change. 
 
-(00:24:56):
+**Annie Pearl** (00:24:56):
 So, I guess let's just say the example of PLG and SLG or the direct selling motion is tied in to your question around what are the things that need to change in order to get clear on your target user? And I think it's highly cultural in nature across people, across process, and then obviously across the actual product itself.
 
 **Lenny** (00:25:15):
@@ -315,7 +314,7 @@ Oh man. Okay, so going back to the question. When did Calendly hire their first 
 **Annie Pearl** (00:26:25):
 Yeah. As I mentioned, when I joined two years ago, we just hired our first CRO and the PLG business really represented 99% of our ARR. And then, over the last two years, we've scaled the sales team in our SLG motion. Our sales led growth motion now represents about 20% of our ARR and it's actually the fastest growing segment of the business. I think there's probably two things I would touch on in terms of early sales hires. I think the first is, when you're making that transition from PLG to adding in the sales led motion, because you're starting from PLG, it's tends to be much more inbound in nature. You've got these sales reps who are working leads who have usually proactively reached out interested or as we mentioned PQLs. They have data to tell them that this is someone who has usage within their team, and therefore, we should reach out. 
 
-(00:27:17):
+**Annie Pearl** (00:27:17):
 And so, that's a very different profile of a sales team member than you might need after you need to pursue more of a heavy outbound motion, more of a hunter profile than a grower profile. So, I think that's the first piece is just make sure you think about the motion when you're moving towards a sales led model. In those early days, it's more inbound in nature, and so the type of sales reps you might need are not necessarily going to be outbound, heavy kind of hunting sales reps.
 
 **Lenny** (00:27:46):
@@ -324,7 +323,7 @@ Just one quick question on that actually, because that's really interesting. I d
 **Annie Pearl** (00:27:58):
 Yeah, I think it is mostly background and the type of selling that they've done previously more so than personality type. But I think the second piece, that's important too, and I'll answer your question on that one too, which is the target buyer. So, when you transition from PLG to sales led or adding this direct sales motion, the buyer is usually just the department head. It's the head of sales, it's the head of rev ops, it's the head of recruiting and it's not a senior person in IT or the CIO. And so, selling into this audience is different than selling into IT.
 
-(00:28:32):
+**Annie Pearl** (00:28:32):
 And so, I think you have to be sure again that you have the right fit of sales folks with the target buyer in those early days. And so, to your question around what's that mean? You wouldn't necessarily want to bring on a bunch of sales folks who are at Oracle who are heavy in selling into CIOs in the early days because that's just not who you're the buyer's going to be. I mean, think we will graduate there eventually, but it's probably going to start from team lead to someone in IT to eventually a CIO led purchase, but that's certainly several years away. And so, making sure that the profile, the folks you're bringing on early match that target buyer in addition to match the motion around how you're going to be acquiring customers.
 
 **Lenny** (00:29:15):
@@ -339,7 +338,7 @@ Okay. So, along the same lines, as a product leader working with a strong and la
 **Annie Pearl** (00:29:37):
 The first piece that really starts with is customer empathy. And at the end of the day, seeing the sales team and the go-to-market team as this really great asset that can help you as a product manager get closer to the customer. So, I've certainly seen organizations or been in organizations where the product team doesn't necessarily want to be bothered by sales, but I sort of flip that on the head and say sales and sort of the go-to-market teams in general could be your biggest asset to helping you get your job done well.
 
-(00:30:07):
+**Annie Pearl** (00:30:07):
 When I was at Box, I was a product manager on the enterprise team and I spent a ton of time in the field and I don't know how I would possibly know how to have what to have built or how to build it to solve the needs of our customers if I didn't have that close relationship with the sales team and be able to lean on them because they're talking to, 10X of them were customers that I was able to ever talk to within any given week, really lean on them to be the voice of the customer to help me make the best product decisions that I could.
 
 **Lenny** (00:30:35):
@@ -352,13 +351,13 @@ Just to add that I feel like the core job of PM is just tell people what's next,
 **Annie Pearl** (00:32:16):
 That's right, and hopefully, you have a good reasoning as to why that thing, next is going to have the biggest impact, which is really where I start. I think it really starts with a clear product strategy that will dictate a few things. And I like this framework that's taken from a book called Playing to Win and it talks about how strategy is really just an integrated set of choices that outline how you're going to win in whatever marketplace you choose. And so, a good product strategy is going to answer questions like, what's your sort of winning aspiration, but maybe more importantly, where are you going to play? What are the markets you're going to go after? What are the segments of those markets? What are the personas in the segments of those markets? And then, how are you going to win with a target audience?
 
-(00:32:59):
+**Annie Pearl** (00:32:59):
 And so, what I think this framework does kind of dovetails back to what I was saying before around prioritization is it forces you to create clarity around where you're going to play and where you're not going to play. And so, this really helps the product team hone in on delivering value for a very clear set of people versus trying to build something for everyone. And so, once you've established what that strategy is or what the playing field you're going to go after, then I think you can divide up your product work and service of that strategy. 
 
-(00:33:28):
+**Annie Pearl** (00:33:28):
 So, I'll give you an example. At Calendly, we have the sort of vision, our winning aspiration to become the best place to schedule, prepare for and follow up on your external meetings. And then, we've articulated three horizons around how we're going to get there. Now, the year one that I was here, the percentage of resources we spent on that first horizon and the second horizon was about a 70/30 split and we put 0% of our resources on horizon three. That was too far out in the future and we didn't want to make any investments there quite yet, but we knew where we were going.
 
-(00:34:00):
+**Annie Pearl** (00:34:00):
 In year two, it shifted. We went to a 50/50 split between horizon one and horizon two, but still, no explicit investments in Horizon three. And then, as we're entering to year three now, we've significantly scaled back the investment in horizon one, that's about 30% and then we've got 60% in horizon two and call it 10 in horizon three. So, I think just to close on the question of prioritization, I think it starts with a really clear product strategy which defines where you're going to play and how you're going to win. And then, the work and the percentage of allocation just should feed right into that product strategy and how you're doing against where you need to be in order to achieve ultimately your winning aspiration.
 
 **Lenny** (00:34:38):
@@ -373,13 +372,13 @@ That's an awesome example. I want to get back to the growth stuff, but before I 
 **Annie Pearl** (00:35:45):
 This starts again, I sound like a broken record, but with this really clear strategy around where we're going over the next couple of years and then we take that and we break that down into what are the most important things we need to do as a company this year in order to be able to make the right progress against that strategy. So, we have the company level OKRs and I mentioned that we have about three of those this year. And then, those KRs within the company, OKRs are measured annually, but we have milestones across a quarterly basis so we can measure progress more frequently than obviously on the annual or semi-annual basis.
 
-(00:36:19):
+**Annie Pearl** (00:36:19):
 So, I think that's kind of at the high level. And then, obviously our product roadmaps are going to be in support of those key results that we needed to deliver to the business over the course of the year, but then broken down on a quarterly basis.
 
-(00:36:30):
+**Annie Pearl** (00:36:30):
 I think one thing I'll just touch on real fast on is estimations and dates. Something we've done over the last year is really kind of moved to a model of talking about dates and promising and committing to dates that are within our control. And so, if you think about the product development life cycle, we can commit to a discovery effort of doing research around a certain problem space and we can have a general sense of when we know that effort's going to conclude. We don't know if we're going to actually end up going, and based on the results whether we're going to actually move forward with investing in that area, but that's a body of work we can commit to. 
 
-(00:37:05):
+**Annie Pearl** (00:37:05):
 From there, we then move into, "Okay, if this is something a problem space we want to go after, we're going to go work on a couple different solutions and we're going to go do some user testing and we're going to land on a solution," and that's another sort of phase we can commit to. Then, once we actually have that completed and we actually know not just the problem but the solution, we can do estimation planning and actually have a date for delivery from an engineering perspective. And so, we've gotten a lot better at making the commitments around the work that's right in front of us versus making a commitment around a project six months out when we haven't even done enough discovery, enough design and ideation to have a real clear understanding of estimation.
 
 **Lenny** (00:37:43):
@@ -406,7 +405,7 @@ Sweet. Okay. In terms of the strategy artifacts, how does that look or do you ha
 **Annie Pearl** (00:38:40):
 We have a couple of different layers of this. I think the first is this high-level three-year strategy and this is actually called at the company level. So, if the doc, it also has slides that have been presented many times to the company when we're in the process of making sure that, that is part of new hire orientation so that everyone should understand where are we going over the next three years and then therefore how does this year's objectives fit into that. So, I think that's at that level. 
 
-(00:39:07):
+**Annie Pearl** (00:39:07):
 And then, from there, we've got our product team OKRs. These generally start by docs and we write them in docs. So, they usually get translated into slides at some point for presentation purposes to the company and those are stored centrally in a location and then you get down to the feature level or the project level. And we have different kind of templates for the teams to use based on the type of work that they're going to be doing. And we're a pretty heavy Confluence culture, so we tend to use Confluence as one of the tools for housing and storing information around the work that's being done.
 
 **Lenny** (00:39:39):
@@ -445,10 +444,10 @@ That's a lot of penalties, taking out money at that point.
 **Annie Pearl** (00:41:23):
 Sort of. That's a very good point. I've never asked him about that. And he hired an outside development firm actually in out of the Ukraine to build the first version of Calendly. So, that's the background on Calendly. Why it's important is that the first 10 users were actually customer success agents at a company in the education space that contracted with the same firm that Tope was using to build Calendly. So, he really found his first set of users through the firm that he was using to build the product. 
 
-(00:41:51):
+**Annie Pearl** (00:41:51):
 And then, those CSMs or customer success managers were actually using Calendly to schedule calls with parents in K through 12 education. And so, then those parents started using Calendly for their own parent-teacher conference scheduling. And then from there, the school started using it and then all the parents within the school started using it for lots of other use cases and it grew organically from there. So that was one piece.
 
-(00:42:17):
+**Annie Pearl** (00:42:17):
 I think the other piece that's really important is that he started off by just having a free tier. The entire product was free. Some of this came from honestly not being able to actually build the billing infrastructure that would be required to actually charge. So, it came a little bit out of necessity, but it was also free. So not only was it a better product than the alternatives out there, but it was also free. So, the combination of the viral loop and coming in through getting those first 10 users as part of the firm he was using and then the free aspect or I think what led to the first 2,000, and then 10,000, and millions of users from there.
 
 **Lenny** (00:42:52):
@@ -493,7 +492,7 @@ What's something that would surprise people in terms of how Calendly grows today
 **Annie Pearl** (00:43:43):
 Most people probably think about Calendly as the scheduling link and really for individual users to reduce the back and forth of email and scheduling. So, they think of that one-on-one use case and I think people would be surprised to learn that our team's business, so multiple users in an organization who want to collaboratively schedule together is growing much faster than our solo user business. And that's really where the future of where we think growth will come from is supporting these teams of users who are in externally facing roles and selling into departments and supporting multi-departmental deployments of Calendly across an entire organization. 
 
-(00:44:17):
+**Annie Pearl** (00:44:17):
 So, I think it's still really well known as this solo user tool to eliminate the back and forth of email, but the growth of what we're seeing and where we think it's going to go is actually more teams of users and departments of users and then multiple departments in an organization.
 
 **Lenny** (00:44:32):
@@ -502,7 +501,7 @@ It's interesting when you hear the story of Calendly that just has so many good 
 **Annie Pearl** (00:44:54):
 Yeah. I mean, there's only so many people who, solo users who are going to pull out a credit card. And I think once you also get to hundreds of millions of dollars of revenue scale, just the law of large numbers, it means that growth will slow. And so, you have to figure out where's that next growth curve going to come from. I think the beauty of Calendly is that while we certainly have built features and functionality to support teams and departments, we got pulled there. It wasn't one of those things where we sort of said, "We need to find our next growth lever. Let's go build X." Our customers really pulled us there by the way that they were using the product. 
 
-(00:45:30):
+**Annie Pearl** (00:45:30):
 And so again, a very fortunate position to be in, but when you can see in the data and see how customers are using it, that they want to be working on scheduling with their teams, that was our early sign, that's where the business was going to go in the future.
 
 **Lenny** (00:45:46):
@@ -529,10 +528,10 @@ It reminds me of something just like a bad version of that. I had a friend who w
 **Annie Pearl** (00:47:15):
 I would say on this one, it's the opposite where I feel like everyone really needs the meeting. They're like, "Ugh, I really need to take this to OPA because I need to, I'm working through these problems and I really want to bounce it off of other people." So, I could imagine a world where it would be that. Actually, part of the reason I don't go to the meeting is that I really want everyone to be able to be open and transparent and provide feedback and not feel like there's any judgment from me or any needing to act a certain way because I'm in the room. So, that's sort of why I intentionally don't go. 
 
-(00:47:44):
+**Annie Pearl** (00:47:44):
 Another fun one we do is something we call competitive work gaming. So, on some sort of time interval, sometimes it's been quarterly, we'll have assigned people into groups for the quarter to own a competitor. And their job is to essentially spend a lot of time immersing themselves into the product of the competitor, really trying to think through the lens of, do a SWAT analysis, really try to think through the lens of where's this competitor going and how Calendly only think about that and as it relates to our strategy. 
 
-(00:48:12):
+**Annie Pearl** (00:48:12):
 And so, we spent a quarter doing that and then we have the competitive war gaming day where every team comes and presents and there's prizes and it's a lot of fun, but it's a really great way to stay on top of what's happening across the market without requiring every product manager designer to be deep in the weeds, there are a lot of different competitors. We can bring all of that knowledge together through what we call competitive work gaming. 
 
 **Lenny** (00:48:34):
@@ -541,7 +540,7 @@ That is cool. It's really impressive how you do these exercises and they seem re
 **Annie Pearl** (00:48:51):
 What I touched on earlier is really core to how we build product, which is honing in on this target user and honing in on our target market. I do think it's quite rare. I think in most organizations that I've seen, I think there's a desire to do that. But I think, again, when it push comes to shove, it's really hard for executives to make decisions that say no to things. One of Calendly's actually core principles is focus wisely. It's pretty deeply embedded into our culture. And so, I think one of the reasons that I've been successful in being able to create the clarity around who the target personas are is because I think it's embedded into the culture of Calendly to focus wisely. 
 
-(00:49:29):
+**Annie Pearl** (00:49:29):
 So, I don't know that it'll work in every organization. I think many organizations really struggle to say no, and they're always adding more onto the plate versus taking off. But I do think from an ethos perspective, there is something around focusing and the ability to focus to therefore deliver the highest quality of product that you can to your target customers. That is unique and I think it starts with some of the broader cultural paradigms that exist at the company and then we've now embedded that into the way we think about how we build product.
 
 **Lenny** (00:49:59):
@@ -562,7 +561,7 @@ I feel like sometimes things like that come from a big problem the company had a
 **Annie Pearl** (00:51:08):
 And I think you're right. I mean, because Calendly started as such a horizontal product, which was amazing because that's how it grew so virally and so it had the entry, the wedge into scheduling and how our first horizon and becoming the best horizontal scheduling automation platform was because we had that horizontal focus. And so, it was a blessing. But as we think about transitioning to horizon two, which is really about deepening our support for these teams and departmental users as well as verticals, that's I think the inflection point where we said, in order to shift us from horizon one to horizon two, we need to be making some real trade off decisions and we need to create this focus so that we can actually allow teams to go do that. 
 
-(00:51:52):
+**Annie Pearl** (00:51:52):
 So, I think it's a really good point. We sort of had to create clarity around focus because we were trying to make a shift from broad horizontal platform serving lots of users to a deeper investment into specific users and specific teams of users within departments.
 
 **Lenny** (00:52:07):
@@ -571,13 +570,13 @@ Before Calendly, you were at Box. Before that, you were at Glassdoor. I'm going 
 **Annie Pearl** (00:52:27):
 I love this question. So, they're all different, which is why I just feel so fortunate to have had experiences that were all quite different. So, starting with Box, maybe I'll take your second question. Box, when I joined, we were in the process of moving up market and trying to capture as much enterprise market share as possible, and I was on the enterprise product management team. So, I spent a lot of time, as I mentioned earlier, talking to customers. And in my first year in particular trying to ramp on the business. And I'd say my biggest learning during that time was around how to ask the right questions to really understand the why behind what a customer was asking for and then figuring out how to build a solution to their problem that would also meet the needs of a broader swath of customers.
 
-(00:53:07):
+**Annie Pearl** (00:53:07):
 It became very clear early to me if I would just go build what customer A wanted and what customer B wanted and the customer C wanted, not only would that be wasted effort to do it three times, but more importantly, what they wanted me to go build was going to have a negative impact on the end user experience. And preserving that end user experience was so critical. So, learning how to ask the right questions to understand the actual problem and then build the solution that's going to be most scalable to that problem set across lots of customers was probably my biggest learning from Box.
 
-(00:53:37):
+**Annie Pearl** (00:53:37):
 Moving to Glassdoor, totally different business model. Glassdoor is actually really more of a consumer business and 60 million unique users go to Glassdoor every month and it's a marketplace between job seekers and employers and it's highly, highly dependent on the consumer engagement, growing traffic, getting that traffic to come and engage and apply to jobs. And so, during my time as CPO there, I was responsible now for both sides of that marketplace, the consumer business and the B2B. And so, I learned all about how do you build PR consumer products, how do you think about optimization of a funnel? How do you think about building up a growth team and growth as a discipline? How do you use data and AB testing to make decisions? 
 
-(00:54:17):
+**Annie Pearl** (00:54:17):
 So, I think that kind of consumer mentality and how you approach product, I then have brought with me to Calendly, which is really a blend of both, right? Calendly is first, as we've talked about a PLG business and it looks a lot more like a consumer business like Glassdoor. And then, it's got this direct selling business that looks a lot more like Box's enterprise business. So, I think I've been able to take kind of lessons learned from both Box and Glassdoor and apply them together to Calendly.
 
 **Lenny** (00:54:43):
@@ -592,16 +591,16 @@ And recruiting. Yeah, yeah. Not looking for anything new. Okay. Final question. 
 **Annie Pearl** (00:55:08):
 Yeah, as you mentioned about two years ago, Nikhyl, who was the former CPO of Credit Karma and is now a VP of product at Meta, got a small group of CPOs together who were all going through similar phases of companies' growth, late stage growth companies, and we all were facing the same challenges in our roles. And he formalized this community as a way to help us gather advice from one another, talk through how to manage challenges we're facing and just make us more successful in the roles. And we always joke, we're like the support group. 
 
-(00:55:37):
+**Annie Pearl** (00:55:37):
 We meet on Sundays and it has been incredibly valuable as I've sort of gone through the last couple of years in my role at Calendly. Since then, we've grown the group to about 23 heads of products and CPOs and expanded the charter a bit, which I think is interesting to help product leaders not just be successful in their current role, but also how to think about setting them up for success in the role after this.
 
-(00:55:59):
+**Annie Pearl** (00:55:59):
 And so, we're experimenting with a couple of different interesting ways to help product leaders grow. One of them is we're actually partnering with some companies right now to experiment with how can we help them as they're looking to make their first head of product hire or their first C O hire really hone in on what they're looking for and partnering with the talent partners we know to really help try to increase the success that they find the right candidates. That's something interesting we're doing. 
 
-(00:56:23):
+**Annie Pearl** (00:56:23):
 We also recently launched a podcast covering some topics like, how do you manage the next job search, how do you avoid burnout, breaking down things like equity, and other kind of timely topics. And then also, we just have an active Discord server where we've got all sorts of channels from topics, how to manage the CEO/CPO partnership, compensation, even sharing planning, even sharing some advising opportunities or other CPO roles that kind of come across our radar. 
 
-(00:56:53):
+**Annie Pearl** (00:56:53):
 So, it's been a really, really cool kind of experiment to see how the power of the community. And I know Lenny, you do a ton of stuff around community, how that has helped all of us. I think it's just more effective in our roles and feel like we have a group of people who are behind us supporting us during what is a very hard role.
 
 **Lenny** (00:57:11):

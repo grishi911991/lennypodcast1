@@ -35,7 +35,6 @@ I would say...
 **Lenny Rachitsky** (00:01:08):
 Today my guest is Aparna Chennapragada. Aparna is chief product officer at Microsoft where she oversees AI product strategy for their productivity tools and their work on agents. Previously, she was chief product officer at Robinhood, vice president at Google, where she worked on Google lens, search, shopping, augmented reality, AI assistant, and a lot more. She was also a long-time engineering leader at Akamai, and on the board of eBay and Capital One.
 
-(00:01:32):
 **Aparna Chennapragada** (00:04:35):
 Thank you, Lenny. Thanks for having me.
 
@@ -51,7 +50,7 @@ Wow.
 **Aparna Chennapragada** (00:05:09):
 I have one set brewing that is around AI, unsurprisingly AI and tech and Silicon Valley. It's really interesting for me. This was an accidental discovery. I had always been an SNL fan and Discovery fan, but I went to an open mic because my son sings, and he went to the open mic for singing and he is like, "Mom, you should go do this." And I was like, "Oh, let me go give it a try," and I found that I enjoyed it and was good at it. To your question though, about building better products, I'd say both have PMF, I mean, product market fit, punchline market fit.
 
-(00:05:49):
+**Aparna Chennapragada** (00:05:49):
 Actually, there are a couple of things that I do find really powerful and useful because in open mics or even when you're testing these things, it's a very tight cycle of iteration, and you get live... Open mics are the real live experiments. You put something out there, you get very clear micro feedback from users, and then you get tough feedback sometimes. And I think as product builders, that's actually one of the great skills to have, which is you sometimes launch stuff that have a fantastic vision, but the first version is not quite there. And Reid Hoffman says this, "Hey, if you don't launch the first version and are not embedded, you're doing it too slow." Just that gap in closing that, it's good resilience.
 
 **Lenny Rachitsky** (00:06:30):
@@ -78,7 +77,6 @@ Okay. This is great. Okay, let's get serious again. So you worked at most of you
 **Aparna Chennapragada** (00:07:46):
 I think intellectually I knew that, hey, enterprise, particularly the area that I look at most at Microsoft is focused on enterprise and productivity and transforming companies through AI. And to me, I think two things really strike as very different. One, in fact, I just posted about this the other day saying, in consumer, you're kind of like, "Oh, we have a playbook for make the product work or make the feature work and make it delightful," but I think in the enterprise, you almost have... Every time you think you have one use case, you have really two, which is how do you make sure that the feature works well and there's governance of the feature.
 
-(00:08:25):
 If you think about even something as simple as sharing a link to a document, you want it to be easy, frictionless, but at the same time, you want that to be secure and safe and being able to have auditability and all of those things. And often, I find that when you go from a consumer enterprise, you fall into a trap of either disregarding that and say, "Oh, we'll just focus on one side of the house," or overly crippling the user experience side and leaning on the other side. So I think there's an art and science and nuance and playbook there too, so that's one big learning for me. The other learning, and especially in the AI era for me has been about this... I think there's a famous trailer from the 2000s on Van Damme on these two buses [inaudible 00:09:13] splits.
 
 **Lenny Rachitsky** (00:09:14):
@@ -123,10 +121,10 @@ I try hard to push it out as far as I can. It's like every conversation in San F
 **Aparna Chennapragada** (00:14:18):
 There's a short term and there's a long term, right? There's a lot of hyperventilated, excited talk about the eventual future and all of that. I take a much more practical product building lens on this, and I think about these. At the end of the day, there are tools. Yes, underneath it, there's stochastic models versus very deterministic programming models. You can tell I'm a computer scientist like the way that worldview definitely shapes how I think about this. To me, the short term is there's an evolution. We had apps, and now I think we are firmly in the assistance era where there's human driving the... That's what we think of as co-pilot, right? I think the human driving in the driver's seat but having a lot of assistance from AI.
 
-(00:15:07):
+**Aparna Chennapragada** (00:15:07):
 So I think of this as then you look at the dimension of almost autonomy and delegation and intelligence. As the intelligence, for example, when deep reasoning unlock happened, of course, then you can delegate more to the agent. So I think, to me, there's one dimension where you say, "Hey, agents are somewhat independent software processes that can kind of run tasks," and you're not just thinking about handholding and fine motor stuff. You're saying, "Hey, here's my goal. Go make this happen." I'll give you an example. So we are working on this researcher agent for work. And last night, I said, "Hey, I have an important meeting coming up with the leadership team. I really want to present these frameworks here and this is the roadmap here. Go back and look at all the people that are in the meeting. What are their views on this topic and come up with how I should I be thinking about the right persuasion pitch here?"
 
-(00:16:07):
+**Aparna Chennapragada** (00:16:07):
 And what's magical about this is not just that it's saving time. Typically, we think about the, so far, AI as summarizing a document or saving time. This is like fighting synapses that I didn't quite have and actually giving me new insights and giving me, dare I say, superpowers. So that's a natural evolution of AI, I would say. So when I think about agents, I think about three things. One is an increasing level of autonomy and kind of independence that you can delegate higher and higher order tasks. Second thing I think of it is complexity. So it's not just a one-shot, "Hey, create this image or do this thing or summarize the document," it's build me this prototype that expresses my idea of, say, an augmented reality app. It's a complex task. And then the third thing I would say is asynchronous. It works when you are not working. I think that's the other big thing about these things that you don't have to sit in front of it.
 
 **Lenny Rachitsky** (00:17:05):
@@ -141,10 +139,10 @@ That is really helpful. Along this line of agents, there's this acronym that you
 **Aparna Chennapragada** (00:18:10):
 Oh, that's one of my Roman empires these days. The natural language interface. NLX is the new UX. Here's the deal. To me, I think traditionally we've thought very consciously about GUI because the graphical interfaces are not something natural, and so they have had to be explicitly designed, but they're rigid interfaces. What we have with conversational interface and natural language is it's a much more elastic, right? That doesn't mean it's not designed. Often, I hear a product builders say, "Oh, yeah. With AI, the model leads to the product. So it's just you chat with it." You and I are having a conversation, it's a podcast. I'll have another conversation at Microsoft and that's a meeting.
 
-(00:18:59):
+**Aparna Chennapragada** (00:18:59):
 So conversations also have grammars, they have structures, they have UI elements, they're invisible. And so one of the things that I see and I'm really excited about is what are the new principles, new constructs in natural language as an interface? I'll give you a few examples. And actually a lot of startups as well as big companies are really experimenting with this stuff. One is if you think about it, prompt itself is a new construct and that's a new UI element just like a dropdown was or a menu was. But others that are emerging, especially for agents, I think are plans. So when you give a high level goal, what we are seeing is that when the agent comes back with a plan, preferably an editable plan, that's a new construct.
 
-(00:19:44):
+**Aparna Chennapragada** (00:19:44):
 The other one that I think about a lot is showing the work, progress. You see this with different products. You see with the Copilot, you see with ChatGPT, DeepSeek, this idea of thinking aloud and it's kind of showing the work, but how much do you do it? If it's too verbose, it feels like I'm running some cron job and scripts, but if it's too terse, then I don't know if it's going in the right path, and I don't have the confidence yet. So there are all these new elements. So if you are a product whittler, this is a fun new space to be digging in for product design.
 
 **Lenny Rachitsky** (00:20:22):
@@ -171,13 +169,13 @@ Following the start a little bit. We're talking about just how the future is goi
 **Aparna Chennapragada** (00:22:59):
 I'll start with one stark statement that I say internally and externally, and I am trying to live it is that in this day and age, if you're not prototyping and building to see what you want to build, I think you're doing it wrong. I call it the prompt sets of the new PRDs. I really insist on folks saying if you're building new projects, new features of course come with prototypes and prompt sets. And I think the notion is not to say, "Hey, now everybody's just a biggest version of a software engineer." It is to say you have the fastest path to seeing and experiencing what's in your mind to be able to communicate, right? It's a much more high bandwidth way of communication. I think about that as a really a loop accelerator in terms of product building. That's number one. When in doubt, as someone put it, demos before memos, right? I think that's really number one.
 
-(00:24:04):
+**Aparna Chennapragada** (00:24:04):
 I would say number two, this one is a little bit tricky I'd say, is that what I'm seeing is that the time to first demo is much shorter, but the time to a full deployment is going to take longer. So I think that there's going to be an uneven cadence. So typically, I think there was much more of a you've been this thing, you take a few weeks and then you can iterate and so on. But that inner loop of prototyping and iterating and getting even user research through AI conversations, all of that gets shortened. But I think the bar for scale, therefore becomes much high. In some sense, if you look at it, there's going to be a supply of ideas, a massive increase in supply of ideas in prototypes which is great. It raises the floor, but it raises the ceiling as well. In some sense, how do you break out in these times that you have to make sure that this is something that rises above the noise? So I would say that it's simultaneously thinking about not chasing after every idea. I think is the second one.
 
-(00:25:14):
+**Aparna Chennapragada** (00:25:14):
 I'd say the third thing is there's a lot of conversation around full stack builders. What does the team of the future look like? A product building team. What I think about is I think that is inevitable in terms of there will be a few folks that are, especially at the prototyping early idea discovery stage that the lines of blurred, there'll be a few taste makers at the same time. I think you can still have a lot of people experimenting. It becomes even more important to have that editorial and taste making in a Frontier, one or a few at the heart of it because otherwise you just have Frankenstein product. That definitely doesn't change.
 
-(00:25:58):
+**Aparna Chennapragada** (00:25:58):
 I have one other additional bonus thing, which is a lot of folks think about, "Oh, don't bother studying computer science or the coding is dead," and I just fundamentally disagree. If anything, I think we've always had higher and higher layers of abstraction in programming. We don't program in assembly anymore. Most of us don't even program in C, and then you're kind of higher and higher layers of abstraction. So to me, they will be ways that you will tell the computer what to do, right? It'll just be at a much higher level of abstraction, which is great. It democratizes. There'll be an order of magnitude more software operators. Instead of Cs, maybe we'll have SOs, but that doesn't mean you don't understand computer science and it's a way of thinking and it's a mental model. So I strongly disagree with the whole coding is dead.
 
 **Lenny Rachitsky** (00:26:54):
@@ -198,7 +196,7 @@ Okay, let's talk about product management. There's this fear that emerged as soo
 **Aparna Chennapragada** (00:28:41):
 Yes. Look, if you are a TPS report, mostly process person, and a lot of companies do get confused about product management and process and project management, I think then you do have a question of, "Hey, what is the value add here," especially if AI can read and write 50,000 meeting notes and track things and send emails and so on, but what I do think on the flip side is the taste making and the editing function becomes really, really important. In a world where the supply of ideas, supply of prototypes becomes even more like an order of magnitude higher, you'd have to think about what is the editing function here.
 
-(00:29:34):
+**Aparna Chennapragada** (00:29:34):
 So that does mean that the bar is higher for product folks, but I think there's an interesting side effect I am observing in startups that I'm advising, companies and even within the companies that there used to be more gatekeeping I would say, in terms of like, "Oh, we should ask the product leader what they think." And again, there is a role for that editing function, but you have to earn it now. You just don't get it because of this title, but there's also just unlock of latent really good ideas from smart engineers, smart user researchers, smart designers who now have this expert in their pocket to kind of round out all the other things that they're not typically skilled at to bring forward their ideas and that's amazing, I think.
 
 **Lenny Rachitsky** (00:30:25):
@@ -213,7 +211,7 @@ If only everyone was as famous as Satya and had so much information out there, b
 **Aparna Chennapragada** (00:31:17):
 Yeah. And I think this goes back to actually what you were saying too, which is I think this idea of what is the... There's like a coil spring. There's an intelligence overhang that I just see across the board. And I think the part of product development has to almost rewire ourselves to, I think, Tobi from Shopify calls it the reflexive AI usage. And that's not as easy, and I've been thinking about why. Basically, I mean, I have a cheesy Chrome extension. Literally whenever I open a new tab, it just says, "How can you use AI to do what you're going to do right now?" It's very cheesy, but it kind of helps to pause and think, "Oh, what am I trying to do here?"
 
-(00:31:56):
+**Aparna Chennapragada** (00:31:56):
 But the reason I find it hard, and when I talk even people who are living and breathing in this space, they find it hard is that the updating of the priors is really hard. The models couldn't do some things one year ago. I mean, image generation was full of spellings or reasoning. You just couldn't have deeper and smarter answers. You couldn't do data analysis. So my impression of it from change, trying it a few months ago, that prior needs to be updated. And it's hard to do that, right? You have to do something almost counterintuitive and against the grain to say, "No, no, ignore what you learned about what this can or cannot do." The baby just grew up to be a 15-year-old in a month.
 
 **Lenny Rachitsky** (00:32:40):
@@ -262,7 +260,7 @@ Okay, let's link to it. Let's get it out there, open source this thing. Okay. Yo
 **Aparna Chennapragada** (00:36:02):
 Yeah. I do feel lucky to have a window into these two amazing leaders of this generation. I would say, I mean, again, no surprise as you'd expect from CEOs of multi-trillion dollar market cap tech companies, they are 99.99 percentile in almost every dimension you'd think of intellect, empathy, leadership, product, strategy. There are, of course, flavors of differences. I was the technical advisor for Sundar for the first... At Google and set up the office of the CEO there. And they're, again, a matter of time and context because there's a lot more consumer-oriented focus there. So what I did find Sundar great at it is being really calm and measured and thoughtful in terms of making sure that things have... Dealing with the complex ecosystems.
 
-(00:36:57):
+**Aparna Chennapragada** (00:36:57):
 If you think about the phone ecosystem or even the search and publisher and advertiser ecosystem, it's a very complex ecosystem. He was a master at that. He's a master at that. And I think on Satya, I find it amazing the appetite he has for learning and fine tuning his mental models and just the zoom levels that he can operate at. The macro, the strategy, what's the game? Also the micro, "Hey, why are we not..." Here's a specific insight that I saw on Twitter, and you can count on the fact that he's ahead of pretty much everybody else in terms of spotting those early things too. So it's just been learning from the firehose as they put it.
 
 **Lenny Rachitsky** (00:37:39):
@@ -277,10 +275,10 @@ Underpants. I think it's Underpants, step one.
 **Aparna Chennapragada** (00:38:19):
 Underpants. Exactly, right? So I do feel like there's a temptation to rush and say to go to scale before solve. So I've always said to my teams solve before scale. So what that does mean is there's a different posture and different mode when you're trying to solve a problem versus scaling something that's either post-product market fit or even at least in roughly in the ballpark. So to give you a couple of examples, I think when you look at the solved stage, there are wide lurches. You got to be very comfortable with the fact that you're day one thinking about, "Hey, a plant detection tool." And then day 15, you're like, "Oh, actually, the tech is really good for translating foreign language." By the way, this is not hypothetical. This is what we kind of looked at in Google Lens back then and said, "Okay, what is the intersection and so on?"
 
-(00:39:17):
+**Aparna Chennapragada** (00:39:17):
 So from the outside, it looks like chaos, but actually, in the... And you should be very comfortable... Not only tolerant, I think you should have an appetite for that because the last thing you want is prematurely fix on one local hill. And then you're climbing that in start-ups and entire product areas and companies, big companies make that mistake and three years later you're like, "Oh, how do I get off this hill?" So I'd say that's one big counterintuitive. When you're trying to think about what mode you're in, are you in the solved mode? Are you in the scale mode? One example is kind of making sure that you're comfortable with the chaos. I think the other lesson I've learned is the danger of metrics. And I think again, if you have worked on Google Search or if you worked on Office products, you really have a very fine-grained sense of what are the metrics for this product?
 
-(00:40:11):
+**Aparna Chennapragada** (00:40:11):
 You have the input metrics out, you have the whole shebang, but when you're looking at something zero-to-one. If you decide on a metric two prematurely, that's false precision first of all, right? I mean, CTR. When you have a thousand people, it doesn't mean anything. Retention also may not mean anything. So really being very wary of this big guy, big girl of grownup metrics as I call it, right? You are looking for more qualitative, the sound of click, and what is your... The other kind of the handler uses, what is your set timer and play music? So if you look at Alexa and Siri and Google Assistant and all these things, they had a very promising broad interface. You could say anything, but I think there was one or two things that it was really good at. You could set a timer, you could play music, and you could play trivia. And so you've got to nail those things before you say, "Oh yeah, here you can do anything with it," which is not a good recipe.
 
 **Lenny Rachitsky** (00:41:11):
@@ -295,10 +293,10 @@ There's something along these lines that I've also seen you talk about, which is
 **Aparna Chennapragada** (00:41:33):
 Yeah. And when you think about the solved mode, and this is again sticking with my whole living in one year in the future, I gravitated towards the zero-to-one and solved mode products completely thinking about new category of products. And what I've found, both the hard way I would say, is that you do want to look for at least two out of these three factors, inflection points here if you want to make a really good product. Number one is there a... Shift is a step function in the tech. That's somewhat obvious I would say. Deep learning was one for Google lens. Back then, speech recognition was a step function for conversational search. I would say for Robinhood, the generational shift was very clearly, and the fact that phones were a primary means for you could actually have mobile app for finance that you could use. So look for that inflection. What is the tech inflection? And right now, of course, like LLMs and reasoning models are that step function, but that's not enough.
 
-(00:42:35):
+**Aparna Chennapragada** (00:42:35):
 I would say the second factor that we should look for is, what is the consumer behavior shift? So to give you an example, when we started working on Google Lens, what we said is, "Look, people were taking mostly pictures for sharing, selfies and sunsets and so on. And suddenly, when storage became free, mostly free, and everybody had phones everywhere all the time, you took pictures of everything. And then you had enough of pictures or you use the camera as the keyboard for your world, for the real world. And so how do you then say, "Oh, this consumer shift is big, and so therefore, as you go order of magnitude more photos, then you want more to come out of them and you can apply AI to that."
 
-(00:43:24):
+**Aparna Chennapragada** (00:43:24):
 And I'd say the third inflection point, particularly I would say in enterprise but also in consumer, is the business model shift. Is there an inflection natural inflection point in the business model? So any great products, if you think about all the way from search, again, the second price option and the fact that you had CPCs, same thing with SaaS and the fact that you could actually charge or monetize enterprise products in a different way. And with AI, of course the monetization is a whole different... We've just barely scratched the surface of whether you do seat monetization, usage like on tap, and then of course outcome-based stuff, outcome-based monetization. Hey, have you solved the problem for me and then I will pay you some fees. So all three to me are kind of like, great, but at least two out of three for a good product.
 
 **Lenny Rachitsky** (00:44:21):
@@ -319,7 +317,7 @@ Okay, so speaking of zero-to-one products, I'm going to take us to a occasional 
 **Aparna Chennapragada** (00:46:01):
 It's interesting, the framing... So I'm a dead user of GitHub Copilot, and I would say, "Look, if you unpack..." I think the beauty of this is that code generation has become an amazing tool that LLMs have unlocked. So it is actually really good excitement and action that now code generation has just opened up all of these things that... We talked about the whole idea of prototyping, goes from idea to marks and idea to a clickable prototype in a few minutes. Those are the kinds of things that, of course, we should expect code generation to enable. The way I think about how we are positioned and what we do with GitHub is... So it's a system, not just a product or a set of features.
 
-(00:46:52):
+**Aparna Chennapragada** (00:46:52):
 If I think about GitHub, it's for folks who have the repo there and you have... Of course, you have the assistance in terms of autocomplete and you can chat, but now we have the agent board. It's one of the fastest loops that we are seeing, really strong positive feedback. So in some sense, when you have a system, what you are looking for in terms of building and designing it is not just a single product that can grow, but what is the repository? What is your context? What are the set of features that grow from your expertise? If you're a really expert coder, you want the assistance this product needs to scale for that. If you're a wide coder, you should still be able to do that and so on. So that I think is the way that GitHub is positioned to build on and growing honestly really well.
 
 **Lenny Rachitsky** (00:47:46):
@@ -334,7 +332,7 @@ All roads lead to GitHub. On the flip side of this question, there have been pro
 **Aparna Chennapragada** (00:48:46):
 That is so interesting you say that. So when I came to Microsoft, and I'm an Excel fan, so I actually had a conversation with one of the OG Excel product folks. I was like, "an, what is it about this product?" And he said a couple things that were really interesting for me that just stuck with me. One is and I said, "Hey, Excel is a proof that non-coders also have to program." Programming is really powerful and it's the tool that gives all of the non-coders a really powerful programming ability, and I thought that was just really striking.
 
-(00:49:22):
+**Aparna Chennapragada** (00:49:22):
 And then the second thing that I found out super cool, I don't know if you know this, but I didn't know at least before two years ago that there are these amazing Excel championships like World Excel championships where you see folks who can do just magic. And to me, I think the insight here is also that some tools are harder to learn. Perhaps in the beginning there's friction in terms of learning, but great to use. So it's a very good case of, hey, the learning curve initially, the one-time learning curve might be tricky, but it is because there's so much power and depth in the tool.
 
 **Lenny Rachitsky** (00:50:02):
@@ -349,7 +347,7 @@ Okay. To kind of start to close out our conversation, I want to ask this questio
 **Aparna Chennapragada** (00:50:54):
 Actually, there is one moment where it was a turning point for me. I was in Google Search, I was working on this idea that I thought should just work and it didn't. I said, "Hey, these phones are becoming a thing. Personalization has to be important." So I probably banged my head against the wall for a year or so trying to make personalization work. And it turns out when you have a query that you put into Google Search, the personalization didn't matter as much. And so we disbanded the team, but then I think I started working on this product called Google Now, which was a twist on that, which said, "Hey, actually on the phone, we should be able to push content. It's not about searching with personalization." For example, if you have a flight coming up, we should be able to say, "Hey," connect the dots and say, "you should leave now given the traffic and where you need to go," and so on or if you're deeply interested in stand-up comedy with deadpan artists, you should check out Mitch Hedberg.
 
-(00:52:00):
+**Aparna Chennapragada** (00:52:00):
 These are kind of these really moments that the smartphone should be smarter. So I let that product through the initial zero-to-one phase, and that was a pivotal moment. It made me realize two things. One, I really love seeing around the corner and kind of seeing where things go and building the product rise to the occasion way more than the scaling and sustaining products. Second, it's harsh, but being early is the same as being wrong. This is pre-LLMs, pre-deep learning a lot of the really amazing ideas in terms of next token predictor, et cetera. We'd been thinking of it but didn't have the horsepower to go... The interface was great, the intelligence wasn't there. And I'd say the third thing that stuck with me is I got to work with some really smart... They talk about talent density now, and I think really smart people who have gone on to do amazing things, and so it gave me a taste of what a small group of people can do.
 
 **Lenny Rachitsky** (00:53:02):

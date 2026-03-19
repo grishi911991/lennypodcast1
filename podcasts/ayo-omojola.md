@@ -17,16 +17,16 @@ Cash App, as a team we really cared about what we could do that was different an
 **Lenny** (00:00:36):
 Welcome to Lenny's Podcast, where I interview world-class product leaders and growth experts to learn from their hard-won experiences building and growing today's most successful products. Today my guest is Ayo Omojola, Ayo co-created and scaled Square's popular Cash Card, alongside the hugely popular Cash App. He's currently chief product officer at Carbon Health, one of the biggest and fastest-growing health tech companies in the world. He's a former founder, he's on the board of Pinwheel, and he's an angel investor in companies like Mercury Bank, Fair, Modern Treasury, and dozens of other startups. In today's episode, we dig into lessons from building and scaling the Cash Card and the Cash App, the importance of differentiation when you're building a consumer product or any sort of product.
 
-(01:17):
+**Lenny** (00:01:17):
 How to successfully build a startup within a startup, how to succeed in both fintech and in health tech, plus my favorite part of the conversation, a handful of incredibly insightful and practical principles and philosophies around hiring, team-building, leadership, and going deep on problems. Ayo is such a fascinating human and leader, and I am excited for you to learn from him. With that, I bring you Ayo Omojola, after a short word from our sponsors. This episode is brought to you by Microsoft Clarity, a free, easy-to-use tool that captures how real people are actually using your site. You can watch life session replays to discover where users are breezing through your flow and where they struggle, you can view instant heat maps to see what parts of your page users are engaging with and what content they're ignoring.
 
-(02:01):
+**Lenny** (00:02:01):
 You can also pinpoint what's bothering your users with really cool frustration metrics, like rage clicks, and dead clicks, and much more. If you listen to this podcast, you know how often we talk about the importance of knowing your users, and by seeing how users truly experience your product you can identify product opportunities, version wins, and find big gaps between how you imagine people using your product, and how they actually use it. Microsoft Clarity makes it all possible with a simple, yet incredibly powerful set of features. You'll be blown away by how easy Clarity is to use, and it's completely free forever. You will never run into traffic limits, or be forced to upgrade to a paid version. It also works across both apps and websites. Stop guessing, get Clarity.
 
-(02:45):
+**Lenny** (00:02:45):
 Check out Clarity at clarity.microsoft.com. This episode is brought to you by ECO. Last month, ECO users earned an average of $84 in cashback rewards. How? With ECO, the future of personal finance. ECO is the update to a misaligned financial system, providing an app that works just like your bank, but removes almost all of the middle men, helping even the best money optimizers optimize in less time, automatically. What if you earned rewards for paying your rent, or got rewarded for ordering food and shopping online? Or even earned rewards for saving each month. And then imagine if you got rewarded again, just for getting rewarded. With ECO, you can spend at some of your favorite merchants and automatically get 5% cashback.
 
-(03:30):
+**Lenny** (00:03:30):
 Plus, ECO's APY rewards look more like $80, not 80 cents. And then there are ECO Points, the world's first open reward system. You earn them whenever you do almost anything in the ECO app. ECO is working to make these points the most rewarding points ever, so it pays to be early. Sound too good to be true? Go to eco.com/lenny, sign up for an onboarding, and find out why it isn't. Lenny's Podcast listeners who attend an ECO welcome session will get an exclusive 4% APY on deposits over $1,000. Learn more at eco.com/lenny, that's E-C-O.com/lenny. Ayo, welcome to the podcast.
 
 **Ayo Omojola** (00:04:12):
@@ -38,10 +38,10 @@ I have a feeling this is going to be a really fun conversation, I was doing a li
 **Ayo Omojola** (00:04:32):
 In 2015 I'd been at Cash App for about a year, had massive burnout from the last company, went through IC, kind of like did a hard pivot, imploded a little bit, stuff kind of picked up, sold the company eventually. And my brother, who's my co-founder, and I had this idea, and I think it was actually from printing and mailing my section 83B for something that I'd done. And I was like, "Why can't I just go onto the internet and do this?" And so I had this idea to build an application where you could give it a document and an address, and we would print it and mail it for you. And it was right around when Lob was founded, which was...
 
-(05:13):
+**Ayo Omojola** (00:05:13):
 Lob is like this printing and mailing API. So we built this thing called Mailform, I think it's like one of the top consumer print and mail things on the internet. I'm sure many people who listen to this will have used it for... And then we had to figure out how to grow it, and the way that I actually learned how to do SEO was running around the internet, trying to find ways to tell people that we did this, and that they would find us. And we actually ended up, funny as it turns out, we ended up building a whole sort of SEO content infrastructure around it that has really impacted my thinking. But all the answers on Quora were me just trying to get people... You know, if you remember like 2014, Quora was like this massive thing.
 
-(06:00):
+**Ayo Omojola** (00:06:00):
 So all the answers on Quora were me trying to get people who might be thinking about the problem that we were solving to realize that we exist.
 
 **Lenny** (00:06:06):
@@ -74,7 +74,7 @@ I'm exciting to hear this.
 **Ayo Omojola** (00:08:23):
 But the thing Cash App did right was like 10 things, not one. There were like 10 things that actually best in class, like insane talent density, insane focus, very strong at fraud, a lot of the way Brian, and Dustin, and Jesse, and Dangi tried to organize the amount... Like you know, with Jack's support was just really firewalled from the rest of the square, the hero customer was the consumer, not the merchants, so it was like literally in 100% of the trade offs the consumer's needs came first. And that's a very, very hard thing to do, instead of accommodating like... It made people angry, actually. Really insane focus on design, incredible depth in... This is the thing that I think you will appreciate, but it's very hard to appreciate just as a consumer of things, people would be like, "Hey, what's the difference between you and Venmo?"
 
-(09:26):
+**Ayo Omojola** (00:09:26):
 And the only reason you would ask that is if you just hadn't thought about it for a second. Now, today there's like a lot of convergence on features like... So Venmo's sort of caught up on a lot of the things. But at the time, Venmo didn't have push to debit, Venmo didn't have an instant. For like three or four years in the United States, the fastest and lowest-cost way to move money in the country between any two people who had bank accounts was Cash App. And I think that kind of changed in 2017, when PayPal, Venmo, Apple Cash, et cetera, kind of came out and launched all their things. And so I think actually it's possible that having done only one of those things well, Cash App might have been successful. But I think the reason it's differentially successful in the market today is the compound effect of all those things.
 
 **Lenny** (00:10:12):
@@ -83,13 +83,13 @@ What are some of the lasting lessons that you take to other consumer apps that y
 **Ayo Omojola** (00:10:33):
 This is the thing I struggle with, I saw on Twitter somebody say this comment, that a lot of times when people describe their success to you what they're really saying is like, "This is my lottery ticket number." So to be honest, before I go down this diatribe I don't actually know which of the things are replicable. I just know kind of what I believe to be true, and I'm trying... Some of it worked, some of it not, et cetera. So I think Cash App, as a team we really cared about what we could do that was different and better than what else existed in market. And for us, for a long time it was instant, and if you look at all the products you'll see this sort of theme, of when you cash out there's an instant option.
 
-(11:20):
+**Ayo Omojola** (00:11:20):
 When you get a cash card, we issue your card to you instantly. When you sell stocks, money's available instantly. When you sell Bitcoin, money's available instantly. Like literally, there's no like, "Oh, circle, circle, circle processing," it's like, "Available to spend." And I think there's something actually lasting about the concept of instant, because there still in the world today are like lots of businesses and processes that are like asynchronous, but not for any reason other than, that's just the way the world is. So I think that's like one thing that's kind of narrow. And then I would say another thing that I think is really broad is just being really crisp about why what you're doing is different and better than what exists today. And it's like, being different is not enough, because it's very easy to build a thing that's different form what exists today, because you just have to look at what exists today and build something else.
 
-(12:08):
+**Ayo Omojola** (00:12:08):
 And being better is not enough, because it's also easy to say, "Hey, I'm going to make this thing better and just charge you more money for it." And so I think there's like, different... You optimize for doing a thing that's different, it has to be better than what exists today, and it has to be better than what exists today in a way that matters to the end user, or to the buyer, depending on what your market is. And then after all that, it also... You have to be in a domain that matters, because it's very easy to get those three right, to build like a really... How do I say this? A thing that's different and better than what exists today, in a way that matters to end users could also just be art. Which is just like, art is a complex thing to scale.
 
-(12:58):
+**Ayo Omojola** (00:12:58):
 And so you have to like, then also get the economics right, get the entire pipeline of like how you ship, how you build, how you talk about it, all that stuff has to work as well.
 
 **Lenny** (00:13:08):
@@ -110,7 +110,7 @@ Zooming out for a moment and thinking about just Square and Block, and how they 
 **Ayo Omojola** (00:15:16):
 I don't know necessarily if this was intentional, my guess is it was probably just like a consequence of Square going through, going public and trying to be sort of a rigorous financial institution. I think when you are in a large organization, trying to do a actually new thing, I think small teams are better than big ones, period. And forcing the teams to be like super, sort of thoughtful about hitting milestones and actually adding value, because there's this thing people say about like, "Hey, the startup within a startup, everything's fake." And the reason I think it's fake is because when you're a startup you actually worry about paying the people who work for you, and when you aren't inside of a company you just don't.
 
-(16:02):
+**Ayo Omojola** (00:16:02):
 And there is just a difference between having that existential fear of, "Are we going to be here tomorrow, and not?" So I think a consequence of not having that existential fear is that it's easy to just be like, "Hey, I need more resources," and the organization has some habits around how you acquire resources, and if the leadership of the... If the leadership building the new thing happened to be good at that, you can have growth in a new project's people size that doesn't match the new project's success and potential. And I think that actually ends up... It ends up being a tax over time.
 
 **Lenny** (00:16:36):
@@ -119,7 +119,7 @@ That's a really good point, I didn't think about asking about that. But in this 
 **Ayo Omojola** (00:16:57):
 There are some macro things where, I do believe we were children of fortune, like mobile, et cetera. When I joined Cash App a lot of the people working on it were fairly tenured, both at Square and just like in their careers, and had done sort of really meaningful things. And as a consequence, I do think there's like... This is a thing I haven't quite been able to articulate well, but there was something around a small, tightly-knit senior team super focused on a problem. And the smallness means just like, less prior miscommunication, and then the tightly-knit means a lot more trust. And then I think Brian was obviously just, he'd been at Square for a long time, he knew the organization well, was a color operator on there, knew like talent, like who was good that he wanted to bring on board.
 
-(17:52):
+**Ayo Omojola** (00:17:52):
 And I think that combination of things... Well, not my guess is, there are other things. But I think without that thing, it would actually have been really, really difficult.
 
 **Lenny** (00:18:02):
@@ -146,13 +146,12 @@ I think that's a really good takeaway. Let's transition to talking about what yo
 **Ayo Omojola** (00:19:22):
 It was more I went on exploring, that's where I ended up. I'd say there was maybe three parts, there's one part where when I was exploring there was this guy, Russell Fradin, who now works at Carbon, who had... He introduced me to like a third of my network in Silicon Valley. And basically he said, "Hey, there's this guy who's amazing, he was the founder of Udemy, and now he started this company called Carbon Health. His name's Eren, you need to talk to him." And I was like, "Sure." And Eren, I met, and Eren is brilliant, and also had this crazy way of explaining a complex problem in a way that made the solution obvious. And so he was like, "Oh yeah," like, "Here's how we're going to do it, and here's the thing we spent two and a half hours together."
 
-(20:17):
 And then at the end I was like, "Oh yeah, this is obvious, somebody should just build this thing." And then I think the second part was, I think everyone's the hero in their own story, I'm no different. So I think when I left Cash App, and when I was thinking about [inaudible 00:20:33] I was thinking of starting a company and doing all this stuff. And one of the muscles that we really just spent a lot of time building Cash App was going really, really deep into like the regulatory sort of wallpaper of the problems we were trying to solve. And so we would have sessions where we'd be sitting in a room, like product, engineering, legal, compliance, et cetera, with some regs literally blown up on a projector screen, and a section of text highlighted, and being like, "Hey, what does this really mean?
 
-(21:02):
+**Ayo Omojola** (00:21:02):
 "Okay, what if we build a product this way? What if we structure money movement this way," et cetera. And so I casted myself instead as, "Hey, what if I could be good at regulated businesses, instead of just good at money?" And that was the way that I tied the two together. There were a bunch of other sort of very personal ego things, like, "I want to build a team that's mostly founders." Both my parents were doctors, and I'd been through some sort of scary experiences in the healthcare system. So there was just like a part of it that was about sort of mission and background, but the career part was really about, how do you stick the two things together? And I also wanted to learn... There was this thing that happened in my like fourth year at Cash App where I was like, "Oh, there's this other thing that we have to build that would be amazing if we actually built it."
 
-(21:54):
+**Ayo Omojola** (00:21:54):
 Which is what Pinwheel, the company I'm on the board of, actually is. So I was like, "Hey, we've got to build this platform for payroll," it's like the last giant money movement thing that hasn't really come to move the needle in a long time. And I couldn't get the organization convinced to build it, which kind of is what it is, A. And B, I was like, "Oh, I want to have that insight. Can I have that insight of like what the second thing is faster the same time around?" And I am sad to report that three years in Carbon, I have not had it yet.
 
 **Lenny** (00:22:27):
@@ -167,16 +166,15 @@ You kind of like mentioned this off to the side, this idea that you like to hire
 **Ayo Omojola** (00:23:04):
 Yeah, yeah. I think the team looks today about half and half. So I had this experience going through IC, where... And just kind of growing up, my career in Silicon Valley, where I knew a bunch of founders who were absolute beasts, like incredible people, could do amazing things, and they would bounce off organizations. They would be like, "All right, I'm going to go work at Amazon," and just not last. And when I was at Cash App I went through a bunch of hiring processes where I was like, "Hey, we should try and hire some founders to do this, look at these companies," et cetera. And a thing that would happen that... And this part really isn't about founders, although founders are like one way sort of this happens.
 
-(23:49):
+**Ayo Omojola** (00:23:49):
 But a thing that would happen quite often is, by the time that as a hiring manager you get a bunch of resumes to look at, like you post the job, a bunch of people apply, you're partnering with a sourcer, by the time you get a bunch of resumes to look at they've screened out everyone that doesn't just like fit inside a box. And it's like, at Google, Facebook, Amazon, Microsoft, Apple, and then at certain set of schools, and then a certain type of experience, et cetera. And so what would happen is like, if you just happened to not look like that profile I don't even see you. And I would say, "Hey, I would like to hire some non-traditional candidates here who were like founders or whatever," and I would just never get it.
 
-(24:33):
 It was almost like the machine just worked a certain way, like there was an algorithm, and the algorithm was upstream of me. And I had this belief that sort of these people that I had seen, many of whom have now gone on to start companies that are doing quite well, would be incredible value add. Like basically, it's kind of like, if you could just hold onto a rock for a little bit it can take you pretty far. And so this was one of the things I talked to Eren about actually, early on when I joined Carbon. And I was literally in the job posting, I'd be like, "If you've been a founder before, even if your startup has failed, please apply to this." Because [inaudible 00:25:15] anything common among founders too is, there's like this sort of imposter syndrome that goes hand-in-hand with the chip on the shoulder.
 
-(25:24):
+**Ayo Omojola** (00:25:24):
 And so my team's much smaller now than it was, but I probably I think the whole time that I've been at Carbon, hired about 15% founders. And I'm actually 100% certain the thesis was right, and I think it just came with costs that were kind of theoretical at the time, and now they're real. I think like the two big costs are if there's any waste or bullshit in your organization, like they fucking see it right away and call it out. And so there's this like, you have to... There are just these scenarios where I'd just be like, I just have to sit and listen to somebody tell me all the things that we're doing wrong. So there's one, it's a way to cut through bullshit, that's one cost. And then I think the second cost is, and I say cost as in like it is not better for the organizations. You have these people come in, they're incredible.
 
-(26:30):
+**Ayo Omojola** (00:26:30):
 And you really can only keep them for like two, or two and a half years. And so what ends up happening is, they're just like, "Oh, I want to..." Obviously if you're going to be a person that starts a company you're ambitious, so they're like, "I'm going to run a team somewhere else, I'm going to go try some other thing, I'm going to go build a company." And so it's kind of like a team that I think is differentially higher output, but also differentially higher attrition on the market.
 
 **Lenny** (00:26:55):
@@ -188,16 +186,15 @@ Yeah. I mean, it is unequivocally awesome, like I love it. And I think that the 
 **Lenny** (00:27:24):
 Today's episode is brought to you by LMNT. I just recently discovered this stuff, actually from another podcast, and it is such sweet, salty goodness. LMNT is a tasty electrolyte drink mix with a science-backed electrolyte ratio, and unlike most electrolyte drinks there's no sugar, coloring, artificial ingredients, gluten, or any other BS. Getting enough electrolytes helps prevent and eliminate headaches, muscle cramps, fatigue, sleeplessness, and other common symptoms of electrolyte deficiency. LMNT is the exclusive hydration partner to Team USA Weightlifting and many other Olympic athletes, also dozens of NBA and NFL teams and players rely on LMNT to stay hydrated, along with Navy SEAL teams, FBI sniper teams, and the Marines.
 
-(28:05):
+**Lenny** (00:28:05):
 You can try LMNT totally risk-free, if you don't like it you can share it with a salty friend and they'll give you your money back, no questions asked. To give it a shot, go to drink, L-M-N-T.com/lenny, and you'll get a free sample pack with any purchase, which includes one packet of every flavor. My favorite is watermelon salt. You won't find this offer publicly available, so you have to head to drink, L-M-N-T.com/lenny to take advantage of this offer. Stay salty. While we're on this topic of team-building and hiring, do you have any other lessons and approaches that you've found to be effective in hiring or team-building? Just general rules of thumb, or philosophies?
 
 **Ayo Omojola** (00:28:46):
 My biggest thing, and I say this all the time, is when you're hiring you pick the people, but they pick when. So you're actually like, there's these people... There are many, many people on the team who, the time between when I first met them and the time when they joined the team was like months. There was one person who was like, a year and a half almost. And so the way that I operationalize that is, I'm meeting people all the time, and I am just like, "Hey," like, if I meet somebody I want to work with, I'm like, "Hey, how can I add value to your life so you will consider me somebody who you would like to work with one day, so that when the time comes and there's an opportunity for us to work together, you're actually open to it, as opposed to just some guy that you met on a Zoom one time."
 
-(29:31):
+**Ayo Omojola** (00:29:31):
 And I would say that's like the biggest... The biggest thing is just like, trying to be like, one of my core philosophies in life is that everybody wants something. And most of the time it's not something you have to give, or you can connect them to. But, if it is something that you have to give, or you can connect them to, it's criminal not to, actually. It's like, imagine you, like just imagine you having a conversation with somebody, and that person, knowing that you want something, having it, there's no cost enough to give it to you, and they just don't do it. How crazy is that? And so the way that I sort of bring this to life is, if I meet somebody who I want to work with, I'm like straight up with them about it.
 
-(30:16):
 And I'm like, "Hey, I hope we can find a way to work together one day. In the meantime, it looks like the things you want are not to work with me right now, but they look like this kind of [inaudible 00:30:26] things which I'm aware of. Can I connect you to this person, this opportunity, what have you?" And it's not my thing, like actually Russ did this for me when I came just looking by for the first time. He was like, "Hey, I'm not going to invest in your company, I think it's stupid. But here are all these people who might, go meet them." And that was like transformational for me, and it has turned out that over a long enough time horizon it does come back, and you just don't hold the cards close to your chest, just give them away.
 
 **Lenny** (00:30:54):
@@ -218,19 +215,17 @@ Let's talk about... No, we'll move on from that. I also think I'm zero, zero for
 **Ayo Omojola** (00:32:27):
 This I took away from Cash App, there was... When we were working on the Cash Card, the very first... This is like 2015, 2016, the very first iteration of Cash Card, the head of design at Cash App, this guy Robert Anderson, who's an amazing designer, please hire him if you can, had like this design. He was like, "Hey, I have this design, we're going to do this thing." And I'm like, "Great." I get some sketch files, maybe? PDFs, pre-figma. We mailed them to some card vendors, and the things they send us back are like, you would put this out as the product in your life, in the world? Like, what are you doing? And the consequence, Brian was like, "Hey, we just need somebody to go figure out how to get this thing made." And so I ended up spending a long time just going to different card manufacturing factories around the country, to figure out how do cards get made, what are the possibilities?
 
-(33:26):
 Is there new tech we can take advantage of, will the people even talk to us? Is the thing we're talking about even possible? And we ended up doing... At the time there was a... I wouldn't say like super new, it had been on the [inaudible 00:33:38] for a few years, but it wasn't on mainstream cards yet, this concept of laser engraving. And it turns out that the machine that you use to make laser-engraved cards has like thousands of combinations of settings, which all create like a different physical effect. Like you can increase the power setting and literally burn the plastic, and you would get kind of a red, rough texture. And you could decrease power settings, decrease the aperture, and you would get like a really fine, smooth consistency.
 
-(34:09):
+**Ayo Omojola** (00:34:09):
 And this is like, again, a thing that I learned, which we went through. Between plastic, the overlay, the paper, the envelope, and the finishes, easily 1,000 combinations before we got to like the first version of the Cash Card that was shipped. And there's a team still there, still doing like literally physical card objects that are not the same as anything that exists in-market, just like going into differentiation thing. And then a lot of the stuff we did around our regulatory work, around prepaid, building a digital wallet, et cetera, made me realize that like a thing that would happen very frequently is, you want to work on something and you go talk to an expert. And usually for most people, an expert is not like, hey, the most expert person in the world, because that's a very, very hard thing to know who that is, especially when you're not an expert.
 
-(35:08):
+**Ayo Omojola** (00:35:08):
 Usually an expert is the most tenured person in the world in the domain that you're questioning, and the length of tenure, and the depth of experience actually can vary very wildly from person to person. And so what happened is like, you go ask somebody something, and they would give you an answer which is like the thing that they believe to be true, they're not lying and it's not malicious, and it's just fucking wonk. And you just have to keep pushing until you get to an answer, like I don't really know the right way to articulate this all the way. But its kind of like, you can't stop until you get to the end. And that's one of the reasons why being in a domain that matters is really important, because that's a very, very expensive activity to do if you're in a small team environment.
 
-(35:55):
+**Ayo Omojola** (00:35:55):
 So the way that I apply that today, and I'm sure people at Carbon will tell you this, is I end up asking lots of questions that people think don't matter, because I'm like, "Hey, we're trying to optimize something." And usually what I find is, when you're trying to optimize something for the first time they haven't optimized for it. You actually have to re-measure it, you have to re-instrument it, you have to like rebuild all the queries, all the visuals, et cetera from scratch. You have to look at them like 15 different ways, and then every time two things are incongruent you have to go and figure out why, and it's just like tedious work. And in regulated industries, and I think this is...
 
-(36:38):
 My guess is this will end up being true in almost any complex environment with a lot of variables, that are kind of... And the more sort of constrained [inaudible 00:36:48] they are, I think actually the more this matters, you can't avoid the details, you just have to get into them. And if you don't, you can still do well but it's actually more than likely fortune than skill.
 
 **Lenny** (00:36:58):
@@ -245,7 +240,7 @@ Yeah, perfect.
 **Ayo Omojola** (00:37:14):
 ... there is a field in a database table that tells you why a payment was made. And there's a bunch of values in that field that are very articulate, like, "Hey, this payment was made because it was co-pay, this payment was made because it was the patient was visiting without insurance," right? And then there's like a field, and it's empty. There's a value that's just null, and we use null as like, "Hey..." The way null is described is, after a claim is adjudicated and complete, and the patient has a balance, we leave that field blank if we're just billing the patient for their balance. The problem with that is, if there is any other exception or reason why a payment might occur, and we're in a complex environment, we have over 120 clinics, there's a lot of humans who can press the pay button in a bunch of different places, you will not know if it's included in that field, in that null value field.
 
-(38:15):
+**Ayo Omojola** (00:38:15):
 And so this is like one of those things where I'm in the middle of a Slack with a colleague who's like, "Why are you asking this question?" And I'm like, "I just need us to put residual balance in that field, if that's what it's for. That's all I'm asking." So I do that a lot, and you know, I think people hate it.
 
 **Lenny** (00:38:37):
@@ -278,10 +273,10 @@ Let's come back to Carbon Health for a bit, I just have a couple of questions th
 **Ayo Omojola** (00:42:23):
 Yeah, so one thing I would say in healthcare that fortunately or unfortunately I think is true, is very often the way to make things happen is network-dependent, not necessarily about the merit of the thing itself. So it's just like, there's companies that exist because the founders know the CEO of every major payer in the country, and so there's just like a deal they can get, or data they can get that's not available in any other context. So I think there's just a thing there of understanding if that's the business that you're in. I think in Eren and Caesar's case in Carbon, because we're direct to consumer, we're not trying to sell to payers, we're not trying to sell to employers. And Eren, obviously just hugely successful, [inaudible 00:43:13] person starting the largest education platform on the planet at Udemy.
 
-(43:18):
+**Ayo Omojola** (00:43:18):
 There was actually really, really good founder market fit, he was a person who had very, very technical, and had a ton of DTC success doing another thing that was DTC. But there are businesses, like there's a company that I recently invested on working with, where the founders are incredible and very, very technical, and not super high on network. And so a lot of what I try to do with them is like, "Hey, I need this person to talk to this person. And then also, this is like a really crisp, specific use case that you need to optimize around." And maybe I'm wrong, who cares, I'm just some guy. What does it matter what I think? It doesn't have to be what I think, it just has to be crisp. And using that as a way to like... Because the more crisp it is, the easier it is going to be for you to know who the decision-maker and the organization you need to get to is.
 
-(44:05):
+**Ayo Omojola** (00:44:05):
 Because I just find... I'm sure you see this in B2B, this is so much... There's just so much leverage in knowing the person in the place who actually has their finger on the button, versus trying to network your way in, and people don't want to spend their social capital introducing you to this department, or they've just got like 19 other things going on. So I think that network thing is just a thing that sticks in my mind, that when I see a lot of healthcare tech startups swimming through the soup, a lot of it is about there's some organizations that have to navigate to get to the right decision-maker, and they have to do it 100 times. And so much of it is like, just waiting for the guy who promised me the intro to make the intro.
 
 **Lenny** (00:44:48):
@@ -302,7 +297,7 @@ Yes, in wisdom, in insights, and your attention, yeah.
 **Ayo Omojola** (00:45:17):
 Yeah, exactly, exactly. So, Carbon is an extremely vertically integrated healthcare provider based in the United States. By extremely vertically integrated, what I mean is we build and run the clinics, the providers work for carbon, and we build and run the software, and we run the entire operation, and it's all like full stack in-house. And when I say we build our own software it's like, wait, how you book, how you pay, the literal buttons that the provider presses to say, "Hey, Lenny's blood pressure looks good," all of that is software that we build in-house, all the way from front, from like the patient clicking book an appointment on Google.com to the claim being sent to the insurer, we build the whole thing full stack ourselves.
 
-(46:04):
+**Ayo Omojola** (00:46:04):
 We have, I want to say 130 clinics around the country, I believe we're in about 17 states. We do virtual care, I think we're one of the biggest healthcare providers in California, and we do both urgent care and primary care. And the thing that gets me super-excited about Carbon is, a lot of the experiences we build are the things that as a consumer, you believe should exist in healthcare. So I want to say, last year we launched this diabetes program where you slap on a continuous glucose monitor, you link it to Carbon, and it streams your blood glucose measurements directly into our EMR natively, and your providers can see it and interact with you around it. They can help intervene, they can tell you like new dietary, lifestyle choices to make. And we're going to do that with every device at some point, on some scale, and you don't have to pay $200 a month to use it. $200 a year-
 
 **Lenny** (00:46:04):

@@ -78,13 +78,11 @@ Before our chat, I'd asked you what people ask you for advice most around, and y
 **Jeremy Henrickson** (00:09:12):
 I think there's a lot of different answers here, and I think a lot of them are very specific to the nature of the business that someone's in, like different businesses can maintain velocity in different ways. I think there's kind of a universal truth that you want small teams with clear missions. Right? If there's 300 people trying to work on one thing, the just sheer communication challenges, Dunbar's number, all of those things come into play and it's really, really hard to act quickly. And so having smaller groups of people breaking down what is always a very, very large problem into sufficiently small bits that small groups can attack wholeheartedly and minimize horizontal communication, I think is the first thing. I think the second thing is that to the extent it's like a technology problem. The more you can bake into a clear platform, it reduces the decision-making complexity for everyone who's working on the domain part of the problem.
 
-(00:10:09):
 And so a clear like a platform with a clear interface [inaudible 00:10:12] easy to use in all the ways that both engineers and product people want it to be easy to use, simplifies the space in which people have to think about these problems. And that's not always easy. Platforms are not, you can't just write a platform and hope it's going to work for the products. It's very much an iterative thing, but the more one can invest in that and have the right kinds of people who are capable of doing that sort of both systems thinking and product thinking simultaneously, I think is really important. The third thing, just from a leadership point of view is diving deep. Right? It's very, very tempting to float up here as a leader and say, "Hey, you take that hill over there, you guys do this over here." When in fact where you really learn where the challenges are or the problems or the successes is by just being there with the people in the trenches on one of the things, whichever one seems hardest or most complicated.
 
-(00:11:05):
+**Jeremy Henrickson** (00:11:05):
 And so I try to do that as often as I can. And I found that I always learn a lot by going through that detailed exercise. And I think the last thing is it's just making sure that teams have the right distribution of experience and seniority. Sometimes you get a team started and the team is perhaps doing something that's zero-to-one and they're amazing at all this zero-to-one stuff.
 
-(00:11:28):
 And then two or three years later, those same people are trying to scale the product to millions of people and it turns out that A, they don't like that part of the job as much, and B, maybe they're not as good at it. So I think you [inaudible 00:11:40] constantly look at the team and make sure that a people are doing things that they love and if they're not like, Hey, we've tried this other thing instead and recalibrate the team and make sure the right kind of skill sets are there. And I found if you do all of those things and then have product leadership where we're saying this is what we need to do and very, very clear and precise on what needs to be done, then you can usually actually even accelerate over time because you bake more into this platform, it allows your engineers to do more with less, and that's always pretty amazing.
 
 **Lenny** (00:12:07):
@@ -99,7 +97,7 @@ So with the small teams with clear missions, is there an example of that at Ripp
 **Jeremy Henrickson** (00:12:20):
 One example is maybe three years ago when I was just starting at the company, we decided that we needed to build a time and attendance product, lots of market demand for us and that we hadn't built it yet, something that many customers need. And so there were a bunch of ways we could have chosen to do that, but the way we did it was to say, look, let's find one engineer, really talented systems engineer who's actually capable of doing kind of product thinking and have Parker, CEO also spend time on it. And you start there and Sachit brought a few people on with him.
 
-(00:12:56):
+**Jeremy Henrickson** (00:12:56):
 And those four people over the course of maybe nine months or so, built a time and attendance product. It was the only thing they were doing. They didn't have to worry about what was going on with our payroll product except to the extent they had to integrate with them a little bit. They didn't have to worry about what was going on with the benefits team or our IT products. They were monomaniacally focused on this one thing and then identifying the places where yes, you, there's connectivity to the rest of the suite, and that allowed them to move extremely quickly.
 
 **Lenny** (00:13:24):
@@ -108,7 +106,7 @@ How much of that was Parker being on the team, helping them unblock everything v
 **Jeremy Henrickson** (00:13:30):
 I think it was mostly small and focused. Obviously, Parker can do things and unblock them in the way that only a CEO can and that helps. But the thing is at Rippling, like we've now replicated that a dozen times. That's our model for starting new things. And so it can't just be him unblocking things, though he does unblock things. It's more that this pattern of having these small groups be able to do things and then being able to have go to those people, whether you're Parker or somebody else in the company, and be able to say, Hey, how are things going? Or are we working on the right things? Or let's see the latest designs for that thing and comment on it.
 
-(00:14:05):
+**Jeremy Henrickson** (00:14:05):
 All of those things can happen just at a much greater tempo than if you're trying to go three layers down into the org and do things. I think that's the other, maybe the key point here that everyone is exposed senior leadership, yes, we have a management structure because you have to, but that management structure does not interfere with the ability of anyone anywhere in the organization to look at what's actually happening. And that happens very directly.
 
 **Lenny** (00:14:29):
@@ -123,10 +121,10 @@ What is that model roughly?
 **Jeremy Henrickson** (00:14:45):
 Yeah, so the model's quite simple. In the vast majority of cases, we realize we need to build something and we have the one-page view of what that is. And usually, we're lucky enough that the things we're building sort of exist in some form in the industry today, not in the differentiated way that we can build it, but time and attendance is an example. That's a well-known thing in the industry. There's whole companies that do only that, right? So we start there, we find a single engineer who is extremely entrepreneurial, understands what it means to operate at tempo, understands what it means to make decisions with low information, understands how to work very, very quickly with a design partner.
 
-(00:15:22):
+**Jeremy Henrickson** (00:15:22):
 So we have a design partner and we say, "Look, come into Rippling, spend a few months getting to know the platform first of all. So go work on this other team, understand what's easy for them, what's hard for them, how the platform works, how other products have been built on top of this. Go talk with other people who founded products here and understand what their experience is so that you can learn from and iterate on it, get an opinion about your product, and then start building it."
 
-(00:15:48):
+**Jeremy Henrickson** (00:15:48):
 And during this intervening time, they're also recruiting a team of usually 2, 3, 4 other engineers who kind of have that same zero-to-one mentality and they start building. And usually over the course of six to nine months, we can get a product from a blank sheet of paper to something that is launched or at least that we're using internally when we dogfood our stuff really heavily. And then it grows from there. And then sometimes when you launch one of these products, you get close to launch, you realize, hey, actually a team of five or six people can handle this product ad nauseam. Sometimes you have to bump it up. It's like, okay, this thing's about to go to production, there's all these other things to do, the team needs now needs to go from 4 to 15 or something like that. Really depends on the product, but that's the general life cycle and then you keep growing and scaling it.
 
 **Lenny** (00:16:34):
@@ -165,10 +163,10 @@ This reminds me you're also, I hear not a big fan of MVPs that you building prod
 **Jeremy Henrickson** (00:18:16):
 First of all, I don't want to knock on MVPs. I think MVPs have their place extremely useful, particularly if you're literally the zero-to-one company that's never done anything before and you don't have clear market validation. I think in our case specifically for Rippling, a minimum viable product would do a disservice to both our customers and to the very team that was building it. And the reason I believe that is that when you design a minimum viable product, you're optimizing for speed. And in that set of optimizations, you are minimizing the deeper product thinking about what can fully differentiate our product based on not only existing kind of capabilities within our products and platform, but based on what it ought to do in the future.
 
-(00:19:03):
+**Jeremy Henrickson** (00:19:03):
 And so it sort of limits product creativity, but worse, it leads to building the wrong thing technically, right? So if you're only thinking through the simple cases and you're an engineer and no one's pushing you on saying, "Wait, what about that healthcare hospital administration case where it's mission-critical life," then you're going to make a different set of as architectural assumptions, and then you're going to build on those and you're going to build on those for six months, nine months a year, and you'll have dozens or 100s of assumptions built on top of those.
 
-(00:19:38):
+**Jeremy Henrickson** (00:19:38):
 And it's extremely difficult to unwind those decisions once you've built them into the product. And therefore we believe very deeply it's like, sure, understand those simple cases. Understand if you're a two-person company, you don't need all of these other things. And what is the product going to look like for you to approach it but also understand what it would mean to have 10,000 people globally around the world with this ridiculously hard use case? What's the model that would support that? And let's make sure that as we're doing the technical and product design for this thing, that it accommodates that view, even if we're not going to support it in the first version, even if we make the product decision to say, "Look, we actually don't need to handle that case right now." You still build the product in a way that's not going to prevent you from getting there in the future. And does that take a little more time? Sure, yeah. But does it save you time in the long run? Absolutely. Right. And so that's our approach.
 
 **Lenny** (00:20:39):
@@ -177,7 +175,7 @@ Is there an example that comes to mind of a product you build at Rippling or Coi
 **Jeremy Henrickson** (00:20:49):
 Yeah. So I think a great example of this at Rippling is our global payroll product. We could have said, "Hey, look, we just need to support this one country. We need to support, whatever, the UK," let's say. So we're going to copy all of our US stuff, just replicate it and change all the things to be UK-like. That would've been the fastest thing to do to dramatically oversimplify, but that's not what we did. What we did is we said, look, we need to launch a six countries and these are six super different countries that we want to look at. And they're going to have different requirements from an HRIS standpoint, from an employer of record standpoint, from how you pay global contractors, from how payroll works, and we're going to make a system that works for those countries. And there's lots of downstream implications for that.
 
-(00:21:39):
+**Jeremy Henrickson** (00:21:39):
 But what it means is that now our global payroll system, adding a country is, it's not easy, but it's a lot easier than it would've been if you had to continue to stamp out and replicate and then of course maintain all of these things that have very little underlying connectivity. And instead, what we have is 80% of the system is baked into our global payroll platform, and then the 20% is country-specific. And most of that specificity can be handled not by engineers who are very, very expensive to change things that are local specific, but instead can be configured by somebody that's in compliance, by somebody that's in legal that needs to get the right documents into the system. And all of that stuff can be handled by the system, which allows us to move much faster sort of going forward.
 
 **Lenny** (00:22:27):
@@ -198,7 +196,7 @@ So when I think about Rippling, I think of you got the culture is to do things t
 **Jeremy Henrickson** (00:23:40):
 The idea of a compound startup for us is that we're basically a lot of businesses that all work together. If you think about the products we offer, we have payroll, well, there's entire companies built just on payroll, insurance, and benefits, entire companies. That's our entire life. In fact, a fragment of benefits is the entire life cycle of a whole company. Our IT products, device management, and identity management, time and attendance, each of these things are industries into themselves with multi-billion dollar companies serving each of them. The insight Parker had before he founded the company was actually the result you get that when you have that is that there's all this data that gets replicated and copied and as impossible to keep in sync everywhere. The right answer is to have a single system of record, one place, one database where all of that information is resident so that each of these downstream systems can always have the right data at the right time.
 
-(00:24:34):
+**Jeremy Henrickson** (00:24:34):
 And then you can build on top of that things like workflow and reporting and analytics and permissioning and all these kinds of underlying capabilities. So the idea of a compound startup is all of these different businesses benefit from being built on top of one platform. The activation energy for that is extremely high. So before my time at the company, Parker, Prasanna, the technical founder, and others, built all of the first versions of all these products and it was a minor miracle, they were able to do that. But having done it, we then had that platform and we could continue to build new verticals and new startups on top of that foundation.
 
 **Lenny** (00:25:16):
@@ -207,7 +205,7 @@ This touches on something that comes up a number of times in this podcast, which
 **Jeremy Henrickson** (00:25:38):
 Yeah, I think that's right. So I mean, the fundamental contention is having a single system of record is better for many, many, many reasons, right? The most simple of which is there's a single source of truth and all of these other products can rely on it. But also, unless you start without assumption of everything being in a single system of record, there's a bunch of other things you can't do. You can't build out a, I don't know, a permissioning system that looks at the various attributes across all of these products. You now suddenly have to do an integration and each of these products talks different languages. You can't do simple things, build a product and say, who is this person's manager? Most products, you can't do that. Most products you find some system of truth, export everybody's name and email address and a spreadsheet, have another email address or another name, maybe an employee ID of who that person reports to and upload that to another system, which by the way is immediately out of date because organizational structures change all the time.
 
-(00:26:35):
+**Jeremy Henrickson** (00:26:35):
 Whereas with Rippling, it's always correct. We are the system of record. So all of our products, they're like, "Hey, who's that person's manager." And the system immediately knows. And that's a very, very simple example of something that you can only do if you start with solve it to come back to an earlier point, like solve the most complex use case first, solve the fact that this data all needs to be in the same place. And so our ability to differentiate boils down to that one fundamental decision, which just allows us to do things that are literally impossible for any other company to do.
 
 **Lenny** (00:27:09):
@@ -216,7 +214,7 @@ What would you say is one of the most unique things about Ripplings culture that
 **Jeremy Henrickson** (00:27:15):
 I would say it's fundamental, speed of execution. I think in speed of decision-making. It's the thing that is probably the hardest to explain to people before they're here. It's hard to understand until you experience it. It's like let's not schedule a meeting for next week or tomorrow or later today. We're in the middle of a meeting, we need to make a decision. Let's either make the decision or if we can't, let's Slack call in the person that we need in order to make that decision. And we'll be done with the decision today.
 
-(00:27:44):
+**Jeremy Henrickson** (00:27:44):
 And like sure there are irreversible decisions you can't make that way, but for the most part, we really value the tempo of decision-making and the speed of response. And no company I've been at any scale, 5 people, 5,000 people, has ever operated at the tempo this one does. And I think that our ability to continue to operate at that tempo, which is partly due to the fact that we are a compound startup and have these small teams independently operating teams and all the rest of that is a really differentiating thing about the culture of the company.
 
 **Lenny** (00:28:14):
@@ -225,7 +223,7 @@ I'm reading Kevin Kelly's new book where I don't know if you've seen his new boo
 **Jeremy Henrickson** (00:28:43):
 Obviously, a huge piece of this is Parker himself. It's an attribute of his personality, he likes making decisions quickly, and it's also a deliberate strategic decision on his part to have a company that makes decisions quickly. And so he models this constantly, right, in Slack, in conversations in person, and in every way possible. And there's an expectation throughout the company. If you kind of look at our leadership principles, this ability to make decisions quickly is something that kind of everybody promulgates. But also I think there's a number of things we've done to bake it in the way that we even do say quarterly planning. And the fact that there's this timeline for decision-making that doesn't leave a lot of room in the way that we expect people to know their domains, especially in product, right?
 
-(00:29:29):
+**Jeremy Henrickson** (00:29:29):
 In product, you don't own little feature, you own your product and you're expected to be the world's foremost expert in it. And if you are, what that means is instead of having to come back to people three days later with an answer, just off the top of your head, you can be like, "Yes, this is what I think I should do about that or give me 30 minutes, look something up and I can tell you what we need to do about that." And so all of those things in combination just yield an environment in which these decisions happen very quickly.
 
 **Lenny** (00:29:55):
@@ -246,7 +244,7 @@ Are you hiring or on the flip side, are you looking for a new opportunity? Well,
 **Jeremy Henrickson** (00:32:27):
 I think it's really context-dependent, but I think it starts with whoever is in the role of making the top-level product decisions of them being one extremely clear about what those priorities are and more importantly, extremely clear about what all the priorities aren't. Right? There are so many things that could be important or people can make the case for being important or whatever that are fundamentally distracting from the core mission of getting something done.
 
-(00:32:55):
+**Jeremy Henrickson** (00:32:55):
 But secondly, for that person to go all the way to ground on it, we have one of the leadership principles is go and see. Right? So to look at the thing and then walk all the way to ground and talk with the engineer who's writing the code on the thing. Because inevitably this top-level communication is insufficient to get to the detail of what matters and doesn't matter. And you don't have to do that everywhere, but if you do it in enough places, what it does is it creates a clear expectation of that kind of clarity across the board and forces everyone to up their game a little bit and just helps people understand what the expectation is. Right? And I think in the absence of those sort of clear expectations, it's difficult for people to perform at their best. Right? And so we try to do that pretty frequently.
 
 **Lenny** (00:33:43):
@@ -261,7 +259,7 @@ I guess first of all, do you have a sense of where that came from and why that e
 **Jeremy Henrickson** (00:34:16):
 In the early days of our global efforts, when we were first trying to figure out what global payroll was, it was really tempting to say, "Oh, well we're going to go into the UK and that's going to be relatively similar to what we're doing in the US." But our kind of head of payroll went in and said, actually, here are the ways in which we knew it was going to be different, but here are the ways in which we didn't anticipate that it was going to be different, which made us realize that we had to completely alter our approach for how we think about learning about each of these countries and going into them and having a fulsome experience.
 
-(00:34:50):
+**Jeremy Henrickson** (00:34:50):
 And that then backs into things like, well, every country does tax filings, every country does them slightly differently, but how are we going to build a tax filing system that's going to allow us to satisfy the needs of every country in which we're going to run payroll? And it was only through that very early on deep look at how one country was actually operating and then doing the same thing with the next country that we were able to set in motion, all of those things. It's not like we knew all the answers at that point, but it allowed us at a much earlier stage to put in motion a bunch of stuff that we need to do that then got subsequently much more clarified and much more precise over time.
 
 **Lenny** (00:35:30):
@@ -276,7 +274,7 @@ Yeah.
 **Jeremy Henrickson** (00:35:36):
 That's right, went all the way to ground. It's like, okay, let's go and open up the big old, I mean, it's online these days, the big old textbook and look like it's, or you're in the United States, it's like you have to go look at Ohio or Pennsylvania, which have all these little local city or county based taxes. And it's incredibly instructive to look at just a few of those and think, wow, how do I think about configuring these change unannounced? Some city administrator or the city legislature, whatever they call them, they decide to change the tax rate. Well, how are we going to know about that? How are we going to change it? How are we going to change it so it's effective at the right time?
 
-(00:36:14):
+**Jeremy Henrickson** (00:36:14):
 And you don't think about those things until you've gone all the way to ground and looked at how these things are actually worked, how they're communicated, and how they're thought through. And I think the same thing is true of every aspect of every product in different ways. Right? It might be a technical thing, it might be a design thing, it might be a compliance or a regulatory or a governmental thing, but whatever it is, that detail always exists. And unless you're getting down there and seeing it and understanding it firsthand, you don't really understand what your product needs to do.
 
 **Lenny** (00:36:42):
@@ -303,7 +301,7 @@ Why do you find that to be important? I know you weren't necessarily design all 
 **Jeremy Henrickson** (00:39:01):
 I mean, this is one of my favorite ones because I think particularly for a product org, right? Because product leaders have to be right most of the time because their decisions reflect across the entire org and their decisions fundamentally spend time and they spend energy. And if they make good ones, the company does really well. And if they make bad ones, the company doesn't. And one of the things I really value in product leaders are people who can go into an ambiguous information with ambiguous situation, with incomplete information and a complex decision space and can look at that and listen to everybody and read whatever they need to read and say, this is where we need to go.
 
-(00:39:43):
+**Jeremy Henrickson** (00:39:43):
 And even if everyone else is like, ah, I don't know, that feels wrong for this reason, this reason if they have the confidence to make that call, and then a year later when you look back on it, for them to have been right, that's extremely valuable. And it's one of these things that it's really hard to test for. You can get it by talking with people and asking, "Hey, was this person usually right in respect?" And people think about it, but in the context of a given company, just you have to take the time and see if those decisions are largely right. And it's the one value we have. It's like you can't really learn it. Either you're really, really good at making those kinds of decisions or you're not, right? It's a very peculiar skill that we really value.
 
 **Lenny** (00:40:28):
@@ -318,7 +316,7 @@ And so just a few questions along this lines, because a lot of companies start o
 **Jeremy Henrickson** (00:40:55):
 So it starts with an assumption that we're going to have to be everywhere ultimately, that you don't actually have to build native global payroll in every country in the world. Just makes sense to do that every country in the world. But you definitely want to be able to pay people in any country in the world and you want to be able to have contractors anywhere in the world and have their information be in your HRS anywhere in the world. And so the decision for us, we were fortunate to, or when we made that decision, to have quite a few customers already, like thousands of customers. And so we knew not only where their kind of US employees were, but by virtue of being an employee system work, we actually knew where they had other employees. And so it was quite easy for us to say, focusing on US-based companies, which is incomplete data.
 
-(00:41:35):
+**Jeremy Henrickson** (00:41:35):
 But if we just look at our US-based companies, we know that there is immediate demand for those people to pay people in countries X, Y, and Z. And we just listed those out in raw numerical order. And then we kind of looked at, okay, how hard is it to build in these countries and how valuable is it to build in these countries? What is the strategic value of building in the UK or Canada or Germany or India or wherever? And then we had a discussion on where is there risk or where is this hard? Where is there a long pull? Where does this like, in what countries does it take a long time to get approval or whatever? And we just stack-ranked them and then we revisited that decision. The early decisions that we made on exactly which countries. We have subsequently reordered those over time. And as we've dove, dived in the countries, and learned more, we rejigger things like a little bit. But for the most part, that same basic list we started with is still mostly right.
 
 **Lenny** (00:42:29):
@@ -327,7 +325,7 @@ Okay. And then the other question a lot of founders always struggle with is when
 **Jeremy Henrickson** (00:42:41):
 I think our case is slightly special, but I think the right answer to that question is always before you think you do before you think you need to because there are, it's harder than everyone if they've never done it before, it's harder than you think it is. It's more specialized than you think it is. People in the UK really, really care if there is a U in color, just as we care if there's not a U in color. There's just all of these subtle lessons that, like cultural lessons for companies that take a really, really long time to absorb. And so my view is you always should do it earlier than you think you should that, than you think you have to. In our case, it was always something we knew we had to do. In fact, we have a very clear thesis that companies that aren't global, particularly in payroll, but also in kind of insurance and benefits in IT. If you're not global, you're just not going to be around in 10 years because companies were becoming global, and then COVID happened and companies became global much faster.
 
-(00:43:35):
+**Jeremy Henrickson** (00:43:35):
 It stopped being the province of 100-person companies plus and started filtering down into very, very small companies. It just became commonplace for small companies to be multi-country. And so that very much accelerated our timetable. And then you saw other people noticed that too, and you saw other companies starting to try to address parts of this problem as well. And so there's this kind of competitive dimension, which is sort of secondary in most ways because we were going to do it anyway, but that also kind of adds a little bit of a fire under the thing.
 
 **Lenny** (00:44:06):
@@ -336,7 +334,7 @@ What have you found to be most surprising about expanding internationally to be 
 **Jeremy Henrickson** (00:44:16):
 I think the thing that was most surprising to me the first time I did this back at Guidewire in the [inaudible 00:44:23] and remains the most surprising thing to most people every time I do this again, is that every country is unique. You can't just take your US-based approach and drop it into another country. Other countries find it insulting. It doesn't matter how much success you've had here. Everyone always believes rightly or wrongly that their local context is special. And you have to respect that. And it comes down to little things like they're being a you in color or not. Or if you ever see a demo delivered to somebody in another country where they see a detailed screen about a person and it includes a social security number, it's like that you immediately lose credibility. Doesn't matter how good all the rest of your stuff is.
 
-(00:45:08):
+**Jeremy Henrickson** (00:45:08):
 And I think that that is consistently the thing that I think is most surprising to people is the degree to which that's true, which seems obvious in retrospect. If you took a German system or something and demoed it in the United States with poorly translated stuff, we would think it would suck too. But it's not, it's really hard to adapt to that mindset. And so it takes just a lot of energy to overcome that organizationally.
 
 **Lenny** (00:45:32):
@@ -351,7 +349,7 @@ Frameworks. So I know that you're not a huge fan of frameworks. We were chatting
 **Jeremy Henrickson** (00:45:54):
 Look, I think frameworks are very helpful. So I'm not exactly anti-framework, but I am anti-process as a substitution for deep product thinking, right? So I like to have just enough process to create a frame so that the right decisions can happen and know more. And I think there's a danger, especially as companies scale, that you end up saying, well, if only we categorize everything correctly and Jira, like we will be able to make really good prioritization decisions. So I'm like, sure, extremely helpful to have clear categorization and things that Jira doesn't have like data and analysis and to be able to do all of that stuff. But what you really need to do is decide important to build and then have a way to build it really efficiently. And so I think the right answer, the right amount of process for any given team is like, or the right framework for any team is really just dependent on their specific life cycle.
 
-(00:46:47):
+**Jeremy Henrickson** (00:46:47):
 So you won't see me saying like, oh, we need to use this scrum thing or that combine thing, or whatever the latest, newest thing is. It's like, don't care about any of that. What I care is about something that's going to enable this team in this context at this point in their life cycle to build the right thing as efficiently as possible. And I'm fine if those are different for different teams. And the only place I care about unification is one on the quarterly planning process. And two, everything does need in fact to be in Jira because otherwise, you can't rationalize about what's actually getting done in not.
 
 **Lenny** (00:47:18):
@@ -372,7 +370,6 @@ What is that actual difference? Do you find day-to-day? Is it timeline differenc
 **Jeremy Henrickson** (00:49:25):
 I think the difference is in the day-to-day velocity of decision-making, because we can, Rippling, if you're on, I don't know, pick a random team. If you're on the device management team, you know what you got to do, right? There's no ambiguity. You're not debating about whether Mac or Windows is going to exist in the future. There's none of that cognitive dissonance. There is, we need to build this. It's hard to figure out how we need to build this, right? Because there's all these different things that we could leverage, but we need to basically get this done.
 
-(00:49:58):
 And so the kind of total velocity I would say is higher here, which does not say people work harder or less are at Columbia. Columbia was an amazingly fast environment, but it was also subject to the fact that you just don't know what the crypto markets are going to do, and you have to be incredibly reactive to that. And so I think maybe that's the one thing, like the reactivity to the environment and the crypto environment, what's going on, and the uncertainty of the regulatory environment, all that stuff. We got really, really, really good at handling those things really rapidly, which is something that we need to handle somewhat less [inaudible 00:50:34].
 
 **Lenny** (00:50:33):
@@ -423,10 +420,10 @@ So you've hired a lot of PMs over the years. I'm curious, what's something you'v
 **Jeremy Henrickson** (00:53:00):
 I mean, I don't know that I have any particularly special insight here. I think there's a couple things that I do ask that maybe are more of an emphasis because it's Rippling than not. But the first of those is when people are going through our process, there's a part where they do this case study and an important part of the case study is that it's actually too complex for people to have all of the answers upfront. There's just the space of the problem is too large to do that, which means that in the interview there's a lot of opportunities or in the case study there's a lot of opportunities. So just ask ad hoc questions or to change one assumption. And seeing how people react to that is really indicative of how deeply they understand a new problem or how quickly or how mentally agile they are.
 
-(00:53:47):
+**Jeremy Henrickson** (00:53:47):
 And some people are extremely good at that here in assumption and they blink a couple times. They're like, oh, well that has these 400 implications. And they just start rattling them off. And some people get really flummoxed. I mean obviously for our environment, that former is really, really important to us. I think the other thing that really matters to me is the insightfulness of questions that people ask, which is indicative of number one, their actual interest in the job.
 
-(00:54:14):
+**Jeremy Henrickson** (00:54:14):
 People tend to ask better questions when they're more excited about working at a place and done their research and are asking people about it. And also the quality of those questions can vary quite dramatically. And that's okay. I don't expect the quality to be the same all the time, but sometimes people ask a question, I'm like, "Oh man, I would've never thought to ask that question. That's such an insightful question." And then I pause and I have to think about my answer a little bit. And so it kind of pushes me to be a little bit better. And when that happens, I know I usually have pretty good candidate on my hands.
 
 **Lenny** (00:54:42):
@@ -435,7 +432,7 @@ Is there an example of someone asking a really good question that comes to mind 
 **Jeremy Henrickson** (00:54:49):
 I remember about three years ago I was interviewing a guy named Kyle Boston and Kyle is now runs our platform product organization. And I can't remember the specific question he asked, but it had something to do with, wait a minute, if you have all these products and you have this employee system of record thing underneath it, we be thinking about how to create these various pillars of underlying platform technology, things like [inaudible 00:55:22] all this stuff. And this was before we fully formalized the concept of our platform beyond the kind of employee system of record.
 
-(00:55:29):
+**Jeremy Henrickson** (00:55:29):
 And I remember thinking, yes, we should, and that had entered our minds before, but the fact that somebody which who had almost no context on the company, that's what was impressive about this question. It's like, man, you've been thinking about Rippling for a couple weeks while you're interviewing with a bunch of other companies or whatever. And you've thought about it deeply enough to have this insight into the nature of the platform that we're building immediately gave me a bunch of confidence in his ability to think through the sorts of things we need him to think through.
 
 **Lenny** (00:55:58):
@@ -450,7 +447,7 @@ You talked about this prompt you give product managers not to give away what you
 **Jeremy Henrickson** (00:57:01):
 In terms of a general kind of approach, I think a prompt should always reflect the actual business that they're going to kind of come into. So when we do, so our process overall is actually quite short. It's basically get in contact with us somehow, eventually get connected with a hiring manager, have a conversation with them. Then more or less you have a conversation with me, which is a product discussion. And then we have a case study which follows that. That's the whole process. Modulo, other conversations around the edges. And the questions that matter are around how do people think through that product discussion, which is relevant to our business. How do people think through that case study? That's number one. And the second thing is there's always a part of my interview, which is maybe sounds very simple, but it's just like, Hey, what questions do you have for me?
 
-(00:57:53):
+**Jeremy Henrickson** (00:57:53):
 We actually do that before we do the product discussion. And that's an incredibly important question because it is again indicative of these things that people have thought through or not thought through or the depth that they're thinking or their interest in engagement in the role. And at that second discussion, it doesn't have to be perfect or anything, but it is a very strong signal when people, whether they've thought through a set of questions they want to ask or just on the fly generating them, you learn a lot about how people think about product, about what they're looking for, about what they like doing and not doing, just through those questions.
 
 **Lenny** (00:58:30):
@@ -459,7 +456,7 @@ For PMs that are maybe in their early career that are listening to this, what ad
 **Jeremy Henrickson** (00:58:41):
 Be humble. Being a product person means that by definition you're living in a world where no one knows the right answer yet because if somebody did, they would've already built it. And so having, no matter how smart you are, there's a lot of smart people out there. There's always stuff you don't know. There's always people who are going to know things that you don't know. And it is only through that acknowledgement that you can actually have the humility to say, I'm open to absorbing all of this stuff, I don't know. And open to synthesizing all this stuff and coming to different conclusions.
 
-(00:59:12):
+**Jeremy Henrickson** (00:59:12):
 And so I found that that humility is one of the biggest differentiators in early career leaders who are able to let go of how awesome they were in school or in their first job or whatever. I mean, I had to do this and realize the job is always hard and the job is always about discovery every single day. And if you can maintain that curiosity and elasticity of thought and creativity and light coming solutions could be awesome. But if you close yourself off to that and think you always have the right answer, then there's like no hope.
 
 **Lenny** (00:59:49):
@@ -474,7 +471,7 @@ The final question you've brought up Parker a number of times and something that
 **Jeremy Henrickson** (01:00:47):
 Yeah, no, that's a great question. So I think you've got to be adaptable, right? It's like any other relationship, right? You have to understand what the nature of that relationship is, where that person's going to care, where you're going to care, the ways in which you can challenge each other. I think fundamentally you need to make sure that person is willing to be challenged, right? So I've seen product leaders or CEOs who are kind of unwilling to be challenged and I wouldn't be able to work with those people.
 
-(01:01:17):
+**Jeremy Henrickson** (01:01:17):
 But yeah, Parker is incredibly strongly opinionated, but he's also incredibly informed, which makes for some really, really great debates. And I've just found that whatever, and it's not even CEO, but whatever a manager's idiosyncrasies are, you have to find a way to work with those. And I think that adaptability, like I'm just sort of, I like being a moldable puzzle piece where I can just fit in. I think that's actually one of my core skills. And so that's worked out for me and Parker and I before I started developing a deep foundation of respect, which is extremely important to building that. And over the years it's just gotten deeper and deeper and we don't always agree, but when we can have a totally reasonable discussion about it, and that's what makes it fun.
 
 **Lenny** (01:02:06):

@@ -17,7 +17,6 @@ I think a lot of people think about markets almost like these bodies of water, i
 **Lenny** (00:00:56):
 Today, my guest is Sarah Tavel. Sarah is a partner at Benchmark, one of the most preeminent venture capital funds in the world, where she focuses on investing in consumer and marketplace startups. Prior to Benchmark, Sarah was the first product manager at Pinterest. And though I normally have a policy against VCs on the podcast, as you'll see, Sarah thinks very much like a product and growth leader. And I always learn a ton talking to Sarah about startups and marketplaces. We also learn in our conversation, she used to play rugby and was apparently one of the best tacklers in her league. 
 
-(00:01:28):
 **Sarah Tavel** (00:03:12):
 Super excited to be here. 
 
@@ -30,16 +29,16 @@ Thank you for the exception.
 **Lenny** (00:03:33):
 What I want to do with our time together is dig into two frameworks that you've developed and use with founders that you work with to help them build successful companies. One is focused around customer businesses, and one marketplace businesses.
 
-(00:03:49):
+**Lenny** (00:03:49):
 Let's just start with the first framework. I think you call it the Hierarchy of Engagement. Just to start, could you maybe just share a broad overview of this framework? And also, just where it emerged from, where you came up with this concept? 
 
 **Sarah Tavel** (00:04:02):
 Sure. I think one thing you'll notice about me is that I have an allergic reaction to vanity metrics, what people talk about as vanity metrics. When I made the transition from Pinterest, where I was leading product for the discovery team, so I was responsible for all the discovery surfaces on Pinterest. The home feed, the search, the recommendations, a couple other teams. Ultimately, what those teams were about was about engagement, increasing engagement of Pinterest. It was helping people, when they were on Pinterest, find something that they loved enough that they wanted to pin it to one of their boards.
 
-(00:04:48):
+**Sarah Tavel** (00:04:48):
 When I started to meet with all these really talented consumer founders building consumer social products, this was during a time when everybody was getting excited about growth hacking. What you would see is that you would see all these founders coming in, and they all had these up and to the right graphs, whether it was sign-ups, or downloads, or MAUs. It felt to me like it wasn't obvious that those metrics that they were all getting very attached, and focused on, and showing in these presentations was the wrong thing to focus on. It didn't get to the heart of whether they were on the path to building enduring consumer social product. They were missing, at the core, the criticality of engagement. 
 
-(00:05:45):
+**Sarah Tavel** (00:05:45):
 I just started to feel this and it became like a pebble in my shoe. I started just to go through that process that you've gone through many times before of writing and distilling it, and that's where I came up with this hierarchy. What you realize when you look at social products is that they're almost is this action which I call the core action of that product that forms the foundation of the product. When a user completes this action, it's clear that they both understand the utility of the product, they understand what that product is all about, and it's an action that, if they perform the action, they're very likely to come back. So for Facebook, the obvious action is friending, in the beginning days. For Pinterest, it's pinning. I don't know if you're an Evernote user. For Evernote, it's writing a note. When you perform that action, that means you're an engaged user. Of course, there's a lot of other actions that you have to do. You can follow people on Pinterest, you comment on Facebook. But the end of the day, if you're not doing that action, you're not really a user to the product. That's why the MAU thing doesn't really mean anything. It's really looking at, I think, of users completing the core action. You can look at this as a cohort, weekly, daily, whatever the right cadence is. But that's the foundation, that's level one. 
 
 **Lenny** (00:07:16):
@@ -54,10 +53,10 @@ For What's App, it might be sending a message. Okay, cool.
 **Sarah Tavel** (00:07:36):
 Yes. Yes. By the way, this action, it's very important to pick the right action. You want to make sure it's an action that scales to enough users. You want to think about, "If I think about my product roadmap and optimize for it, what do we end up doing?" 
 
-(00:07:56):
+**Sarah Tavel** (00:07:56):
 Just to give you a more concrete example, actually in the early days of Pinterest, we weren't sure what it was. We had all these things we were measuring. We were measuring follows, we were measuring clicking through, liking something, pinning obviously, time on site. We would do these experiments and you would get all this different data where some things would go up, some things would go down. What were we optimizing for? 
 
-(00:08:24):
+**Sarah Tavel** (00:08:24):
 There's something that's really, really important about having that clarity of this is the action that is most important for our product. All things, our NUX has to lead to this. If a user isn't doing this, then there's something missing from their experience of the product. It's super important to get real clarity and know exactly the one that you're going to be picking to go forward. 
 
 **Lenny** (00:08:49):
@@ -96,16 +95,16 @@ Awesome. I want to come back to how to apply it, in maybe some examples, after w
 **Sarah Tavel** (00:10:32):
 Perfect. Let's say you're building your product and you're starting to see that you have users completing the core action. Then, the next challenge you have, and I've seen this many times before, is that then you have to figure out how to get those users to stick around. You want to retain those users. Obviously, if they do the core action once or twice, and then they run out of steam, you're going to be in a really challenged position to build something that endures. 
 
-(00:11:03):
+**Sarah Tavel** (00:11:03):
 The test for me, of whether you're building a product that has the ingredients to create a retentive product on a micro level, just at the user level, is that the product should get better the more you use it, and you'll have more to lose by leaving it. I'll give you a couple examples there, a couple of my favorite products. 
 
-(00:11:26):
+**Sarah Tavel** (00:11:26):
 Obviously, Pinterest. One of the features that I worked on when I was at Pinterest and we shipped was this idea of a picked for you feed. The idea was every time you pinned something to a board, we would take that information that the user gave us and use it to create recommendations in their home feed. It may have been the first algorithmic feed that was in a social product because, suddenly your home feed wasn't just things and people that you followed. The truth is, people weren't really following other people on Pinterest so we needed a way to make the experience get better the more you used it, so we started to do these recommendations in your home feed. 
 
-(00:12:10):
+**Sarah Tavel** (00:12:10):
 It was this experience that, the more you pinned, the more personalized your home feed got for you. Then, the more you pinned, you also had more to lose by leaving Pinterest because, all of a sudden, you had all your favorite books, articles you wanted to remember, the recipes that you were planning on cooking one day, the holiday planning that you were doing. So you wouldn't abandon Pinterest because Pinterest was this repository for these different expressions of your identity, or these different bookmarks that you wanted to back to. That was this idea. It's very important that the core action is the thing that you use as the product to make the experience better over time. 
 
-(00:12:52):
+**Sarah Tavel** (00:12:52):
 Evernote, another example. I don't know if you're an Evernote user.
 
 **Lenny** (00:12:57):
@@ -144,19 +143,19 @@ It's interesting growth strategy, basically.
 **Sarah Tavel** (00:13:57):
 Yes. Yeah, it's very true. Let's say, now, you have a product, it's growing, more people are completing the core action. When they complete that core action, the product gets more retentive for them. It gets better the more they use it, they have more to lose by leaving it. Then, your tall task, and this is the hardest thing to overcome, is how do you make the product self-perpetuating? This is where I love to think of every time a user users your product, let's say they're clicking on the mouse or they're tapping on their phone, I love to think of it as this kinetic energy that they're putting into your product. You're taking that energy, and your job with a great product, is to take that energy and, as much as possible, convert it back to the experience that they're having with your product. 
 
-(00:14:55):
+**Sarah Tavel** (00:14:55):
 Now, the biggest thing that you can do is a network effect. The more I pin something on Pinterest, the better the experience for every user on Pinterest. Every time I add a pin to a board, I'm creating a new edge in Pinterest Graph, that Pinterest then uses to create recommendations and enrich their understanding of all those objects on Pinterest. The network effect is the strongest thing that you can do. And obviously, if you have that, which all social products have to in some way, you have to spend time, as much as possible, just maximizing where that shows up, fine-tuning it, removing friction so that it's a flywheel that spins faster and faster. 
 
-(00:15:42):
+**Sarah Tavel** (00:15:42):
 But, there's other loops too, that you have to identify and then maximize. These are the growth and re-engagement loops. These are classic loops, you talk about these a lot, they exist in marketplaces and social products. How do you get it so that, as your users use the product, they want to share it with other people? They create metadata that you can then use for SEO. You have collaborative experiences that pull other people in. There's all different things you can do here. And then, there's also things that you can do to re-engage a user.
 
-(00:16:18):
+**Sarah Tavel** (00:16:18):
 As an example, in the early days of Pinterest, if you pinned something, you're pinning something that you found on Pinterest that somebody else pinned. So we would send a push notification, "Hey, Lenny, Sarah just pinned your pin to her art board." Now, if you were a dormant user at that point, it's been a couple weeks since you'd used Pinterest, that notification might pull you back into Pinterest and be like, "Hey, I wonder what other pins Sarah has on her art board." It's a great re-engagement loop where Pinterest doesn't have to do anything there intentional. The user is creating the action that drives the outcome that Pinterest wants in that example. 
 
-(00:17:03):
+**Sarah Tavel** (00:17:03):
 Now, as much as I love Evernote, this is a place where Evernote obviously falls down. There's no loops that they can take advantage of, that when I use the product, I make it better for you. There's no loop where, when I use the product, I want to pull you into the product. They tried at some point, to do collaborative journals, it doesn't work. That's a place where, because of that, Evernote had to spend money to acquire users, they tapped out. They missed that level three. 
 
-(00:17:38):
+**Sarah Tavel** (00:17:38):
 There's other examples I could speak to, of companies that weren't able to transcend to level three, that you wouldn't otherwise think. I think of companies like Houseparty and Clubhouse. What was interesting about both of those products is that you would think that the more users that came into Clubhouse or Houseparty, the faster the flywheel should spin. But the challenge was that they relied on push notifications. I don't know if you had this experience, but let's take Houseparty as an example. You started to follow a lot of people on Houseparty, and then all of a sudden, your push notifications just got overwhelming. Because it was a realtime product, that you had to use push noti cations to know the moment to join the product, but when you had so many push notifications because the more people you followed, the more notifications you had, you just get to this point where you start ignoring them. It becomes this thing where, even though the flywheel should be spinning faster, it starts breaking down. That's the real tricky nuance in this level three.
 
 **Lenny** (00:18:52):
@@ -225,7 +224,7 @@ This is breaking news.
 **Sarah Tavel** (00:24:35):
 I'm not funny enough to make something like that. But for the people who do have it, they get accruing benefits because they get people to follow them. And that's the mounting loss too, where they've grown their identity on a platform even though it's a pseudo-anonymous identity. The challenge when you have pure anonymity is that you don't have that accruing benefit or mounting loss that happens. 
 
-(00:25:05):
+**Sarah Tavel** (00:25:05):
 I don't know if you ever played with Secret, but it's similar to TikTok or something like that. These are the types of experiences where, over time ... The network effect doesn't work because the anonymity creates the conditions for bad behavior, so that starts to pull down the community. And then, it is also the experience where you'd use a product and you can delete, and then come back three months later, and because of the anonymity aspect of it, your experience isn't any different. I find anonymity, people keep trying it, and super talented founders keep hitting their head against that wall because it has the very early fun growth, but it just continues to be a product that isn't able to persist without some persistent identity. 
 
 **Lenny** (00:26:05):
@@ -255,7 +254,7 @@ Right. You have the chance of level three with social.
 **Lenny** (00:26:48):
 Right, awesome. Okay. On this thread of retention, it's a thing that I speak about often, everyone always talks about. The most important thing you got to get right is get retention to a good place because if you can't retain people, nothing's going to work anyway. 
 
-(00:27:02):
+**Lenny** (00:27:02):
 So just to spend a little more time here, is there anything else you recommend to founders to help them with increasing retention and getting to a healthy place with retention? 
 
 **Sarah Tavel** (00:27:13):
@@ -276,7 +275,7 @@ Nope, you're in the hot seat.
 **Sarah Tavel** (00:28:00):
 ... like a group of people who signed up in a given week and that's one cohort. You look at it both on an active user basis, like are those people continuing to come back to the product? And I particularly love to look at that on a weekly active user completing the core action pieces of like, are users completing the core action? How is that changing overtime for each of the cohorts? And then also, looking at activity level within those cohorts. And so, what you love to see is the kind of classic smile graph where, as the network grows and users start to use the product more and more, you start to see that, overtime, they actually become more retained in the product as opposed to kind of the classic leaky bucket where the cohort just keeps on dwindling down. And until you reach a point with your cohorts where there is a plateau, you have more work to do on figuring out the retention of your users.
 
-(00:29:04):
+**Sarah Tavel** (00:29:04):
 The second thing is just focus. So I can't tell you how how many times also you'll meet a founder and they will... There was one example I saw, it was a kind of a dating app, friend making app, and he was growing it via TikTok, which is not geographically constrained at all. And so, he's growing the user numbers, but without focusing on a specific geography, it's gonna be really difficult to make that type of product a high retention product.
 
 **Lenny** (00:29:39):
@@ -285,10 +284,10 @@ Coming back to the framework, which layer do you find most often is the one foun
 **Sarah Tavel** (00:29:54):
 What I often feel is that, a lot of times, product founders, consumer founders, see where they want to get to, they compare themselves to the full expression of a product that you see with other products, ROBLOX, Instagram, TikTok, whatever it may be, and they want to get there.
 
-(00:30:19):
+**Sarah Tavel** (00:30:19):
 But what that ends up meaning when the when a new user signs up is that there's too much in the beginning to to take in and understand, and you don't then have a very focused product that gets the user to the thing that you most want them to do. And that's actually part of the importance of understanding level one, what your core action is, is that you want to make sure that when a user comes to your product, signs up for the first time, doesn't have necessarily a lot of contacts on what the product is itself, that they see the thing that they're supposed to do and you get them to do it. And a lot of times, in the beginning, there are just so many other things that a product might have that you're defusing that attention that they would otherwise have had on the on the thing that's most important. 
 
-(00:31:19):
+**Sarah Tavel** (00:31:19):
 And so, I feel that that's the first mistake, and it's kind of natural that it would be the first mistake, but maybe the largest mistake that I see people make. 
 
 **Lenny** (00:31:32):
@@ -303,19 +302,19 @@ To close the loop on this sort of discussion, could you just share again a few e
 **Sarah Tavel** (00:32:03):
 I mean, I'll tell you the exercise that we did at Pinterest because as I mentioned before, it wasn't obvious to us in the beginning of Pinterest like were we a social network? Like should we optimize for the follow graph? But you have to remember, Pinterest, this was 2011, you had Twitter growing like crazy, Instagram was growing. Those were both asymmetrical follow graphs that they were creating, right? And so, it wasn't clear at the time whether Pinterest was actually just creating a new follow graph, but that was about things instead of what Twitter was or what Instagram was. And so, it wasn't obvious.
 
-(00:32:45):
+**Sarah Tavel** (00:32:45):
 And what happened actually is that there was two efforts that I think of as like kind of bottoms-up and top-down that helped really clarify that, actually, pinning something was the core action, it was going to be our North Star. We called it weekly active pinners.
 
-(00:33:03):
+**Sarah Tavel** (00:33:03):
 And the two things were, there's always this like bottoms-up analysis that you do, which is, we looked at every action that you could do on Pinterest, so we had liking, following, clicking through, time on site, pinning, repinning. And we looked at, first of all, what percentage of users complete those actions? And if you do that action in a week, what's your propensity to come back the following week? And we basically ranked that.
 
-(00:33:38):
+**Sarah Tavel** (00:33:38):
 And what we saw was that if you pinned something, repinned something, which is finding something on Pinterest, I'm using those synonymously, or click through, you had an incredibly high probability that you would come back. So if someone's pinning something, they're coming back to Pinterest the next week with a super high, more than 90% probability at the time.
 
-(00:34:02):
+**Sarah Tavel** (00:34:02):
 And then there's like the top-down way of thinking about it, which is, well, what is Pinterest for? And if a user does come to Pinterest and they never add something to a board, do they really understand what Pinterest is? And yes, clicking through makes you want to save it. The click through is valuable, you want save it, so clicking through is obviously really important. But at the end of the day, if they don't like that pin enough that they want to save it themselves to their board, then we haven't done our job. 
 
-(00:34:36):
+**Sarah Tavel** (00:34:36):
 And so, we did this kind of top down, bottoms up analysis to make it very clear that when we launch an experiment or launch a new feature, if the probability, if the percentage of people that pin something doesn't go up, or the number of pins for that cohort doesn't go up, that experiment is not a a successful experiment.
 
 **Lenny** (00:34:58):
@@ -330,16 +329,16 @@ Basically, what is most causal of retention as you're describing. And I love thi
 **Sarah Tavel** (00:35:20):
 I'll tell you one other one that I thought was super interesting, which is that when I initially published this post, I had assumed wrongly that YouTube's core action was watching a video. And then Shishir Mehrotra, who was the kind of CPO of YouTube, he reached out to me and he said, "That's what it was in the early days, but we started to realize that it wasn't actually our core action. And we did a lot of analysis on YouTube and what we realized was that subscribing was the core action on YouTube."
 
-(00:35:59):
+**Sarah Tavel** (00:35:59):
 And it makes so much sense when he said it, right? You're a creator, you're uploading content onto YouTube, there are a lot of other places at that time that you could have uploaded that content to, but you care about YouTube because that's where you're growing your audience, right? And so, the more people that subscribe to your content on YouTube, the more you have the accruing benefits and mounting loss of using YouTube.
 
-(00:36:26):
+**Sarah Tavel** (00:36:26):
 And so, that was super important on the creator side, which, one of the funny things that will bridge to our next conversation is that all social products are really marketplaces, right? YouTube is a marketplace. You have the creators uploading content and the viewers who are watching it, supply and demand.
 
-(00:36:46):
+**Sarah Tavel** (00:36:46):
 And so then, the subscribe button is also very interesting because then from the demand side, the viewer, why would I come back to YouTube consistently versus, again, all the other places I could spend time on if it weren't for me having found creators for whom their content really resonates with me so much so that I subscribe to their content? 
 
-(00:37:10):
+**Sarah Tavel** (00:37:10):
 And so, I loved that example because it showed a little bit the evolution that can happen with these companies, but then also, just the beauty of like you know you've got something really right with the core action when it's helping both sides of your network.
 
 **Lenny** (00:37:26):
@@ -396,19 +395,19 @@ Okay, so let's start with the same question, just what's kind of the broad way t
 **Sarah Tavel** (00:39:18):
 It's a framework or hierarchy that is for marketplace founders. It could actually be B2BC or B2C, or marketplace product leaders that are like either getting started or scaling their marketplace and helping kind of prioritize and focus on the things that most matter.
 
-(00:39:42):
+**Sarah Tavel** (00:39:42):
 And it came out of a similar reaction, a very similar parallel to what I was experiencing, meaning, all these consumer social founders. Like they would talk about MAUs and I just felt like it didn't get to the heart of whether they were building enduring value. And I actually started to realize that GMV was very similar. GMV, it's a metric that it seems like... Of course, you can't build a marketplace without growing GMV in the same way that you can't build a social product without growing MAUs. But if you focus, if the race that you think you're running is to grow MAUs or to grow GMV, you're not actually going to run the right race. It can take you... 
 
-(00:40:32):
+**Sarah Tavel** (00:40:32):
 And actually, with marketplace, very interestingly, it can take you in the wrong direction. So what would happen is I would meet all these founders and everybody got fixated on this milestone of $1,000,000 of GMV. Right. And I think a lot of people started to feel like if you could hit $1,000,000 of annualized GMV, it means you're ready for your Series A. But it's kind of self-evident that not all GMV is created equal, right?
 
-(00:41:02):
+**Sarah Tavel** (00:41:02):
 So imagine a food delivery company 10 years ago. You could have $1,000,000 of GMV by focusing on LA, or $1,000,000 of GMV by focusing on Boston, or you could have $1,000,000 of GMV by having $500,000 here, $200,000 here, like spreading it out. And I would meet so many founders who would say, " Oh, well, I thought we had to prove out that the value proposition resonated in these other cities and so, that's why we're diffusing our focus." But what they what I would always feel is like they were just making their job so much harder by doing that.
 
-(00:41:46):
+**Sarah Tavel** (00:41:46):
 The other way you could think of it is like if you're trying to get to $1,000,000 of GMV as quickly as possible, you're actually motivated to go after a really big market, right? It's a lot easier to get to $1,000,000 of GMV when you're skimming the cream on this big ocean of a market, then to be very, very focused on a smaller market. And getting to $1,000,000 of GMV in a constrained market is a lot harder, takes longer, but it's actually the path to building something that endures.
 
-(00:42:16):
+**Sarah Tavel** (00:42:16):
 And so, I was having the same conversation again and again and I just felt like I needed to crystallize it or synthesize it in a way that would be easier to communicate, and that's what led to this hierarchy.
 
 **Lenny** (00:42:30):
@@ -417,19 +416,19 @@ Awesome. Okay, cool. So you've touched on a number of the important elements of 
 **Sarah Tavel** (00:42:35):
 Okay. There's probably a couple core insights, but the first one that I think about with this hierarchy is that when you're building a marketplace, you actually have to start from the goal and work backwards from there.
 
-(00:42:51):
+**Sarah Tavel** (00:42:51):
 Now, what's the goal? Marketplaces, I mean, you have so much incredible content on this, they're just incredibly difficult to build. You're basically building two companies at the same time, right? You have the product and go-to-market org for the demand side, the product and go-to-market org for the supply side. And somehow, you have to make these two line up so that they serve each other's needs. It's an incredibly difficult dance. And yeah, it's one of the hardest types of companies in the software world that I think you can build.
 
-(00:43:29):
+**Sarah Tavel** (00:43:29):
 And you do it because you think about the the full expression of these models and you think about companies like Airbnb or Amazon or eBay or Google, where once you have scale and have very dominant market share, you have a product that just is the best place without question of fulfilling this need. And they end up being very profitable cash-flowing businesses. And you see that, and that's the business that you want to build, that's why you're going through all the hardship of building a marketplace, getting the marketplace off the ground to get to that place.
 
-(00:44:10):
+**Sarah Tavel** (00:44:10):
 And there's kind of very clear analysis. I published it in the hierarchy. I have this incredible graph that I remember seeing when I board observer for this online classified company called OLX led by Fabrice Grinda. And it kind of shows that the more dominant a marketplace is relative to the number two in its space, the more profitable that business is. And so, it's just like a very clear like you don't want to be... Obviously, when you're building a marketplace, you don't want to be in the middle of the pack, but even being number one but just barely number one doesn't give you any of the benefits of a marketplace model, you're fighting for each incremental point of market share. It's not clear to the supply side or the demand side that you're like the main place to be. And so, it only becomes really clear once you have that dominant market position where you're just so much bigger than the number two
 
-(00:45:09):
+**Sarah Tavel** (00:45:09):
 And the only way to get to that place, to get to that moment of real dominance where you have this winner take most dynamic is that you have to tip your market, and that's the only scalable way to do that, and that's what level two is.
 
-(00:45:26):
+**Sarah Tavel** (00:45:26):
 And so, how do you maximize your chance of tipping a market? You have to focus on a really constrained opportunity, and that is level one. So that's kind of like the broad framing, which is like a really important thing of how, when you're building a marketplace, you actually are building towards that point of dominance. And so, it's part of the reason why being really, really, really focused in level one is so important.
 
 **Lenny** (00:45:57):
@@ -447,34 +446,34 @@ Let's do it.
 **Lenny** (00:46:13):
 ... which I think is the most counterintuitive step for people building a marketplace where, as you said, normally, it's go big as fast as possible, get as much GMV as possible, just make everyone happy as quickly as you can. And your advice is, essentially, do the opposite. Make it very...
 
-(00:46:29):
+**Lenny** (00:46:29):
 You have this like great acronym of thimble that, I imagine, you'll talk about that I love, I always think about. So yeah.
 
 **Sarah Tavel** (00:46:34):
 Yeah. And part of what's so hard about this idea focus is I'm lucky to meet with just incredibly ambitious founders. And the hardest thing I think about building these marketplaces is that the ambition can often feel like this sun, like the heat of the sun that's trying to warm everything up, and you're going after this big market, warming the ocean.
 
-(00:47:05):
+**Sarah Tavel** (00:47:05):
 And I think that, really, what the the best, ambitious founders do is they focus that ambition like a laser beam on a small market, the thimble. And what you do is like you're getting that thimble, you're getting the product market fit really, really right with this like small, constrained market. And if you heat that up really, really hot, then it expands from there. 
 
-(00:47:29):
+**Sarah Tavel** (00:47:29):
 And part of this is that we have to accept a couple of points of scarcity. One is that, you can't raise hundreds of millions of dollars from the start, where we, especially today, live in a world where there is a constraint around capital. And so, you have to be able to take that capital in the beginning and make the most out of it. And the only way to do that is to be very, very focused.
 
-(00:47:57):
+**Sarah Tavel** (00:47:57):
 And the second thing is that the constraint is the founder's attention. And again, these things are really, really difficult to to get off the ground, and the only way that you can do it is by having myopic focus on a segment.
 
-(00:48:13):
+**Sarah Tavel** (00:48:13):
 And the example that I always think about was a very cool thing that we all got to see, which is when the food delivery wars happened, where you had companies like DoorDash and Postmates and Uber Eats, and then, the incumbents of Grubhub, take very different strategies. I make comparisons to Postmates and and DoorDash, both successful companies, but Postmates, from the very beginning, had very big ambition and went after all the big cities. They went after, not just restaurants, but restaurants and Apple and retail, bicycle. I remember, there were so many things that they went after all at the same time.
 
-(00:49:06):
+**Sarah Tavel** (00:49:06):
 And when you're playing that game, you're always being compared to whatever other substitutes there are in the market, right. And you're it and that just when you have constraint of capital and attention you're you're spreading yourself thin across a lot of different vectors of kind of preference for the customer and the seller.
 
-(00:49:28):
+**Sarah Tavel** (00:49:28):
 DoorDash on the other hand, famously and very controversially went after the suburbs in the beginning. And the beautiful thing about the suburbs is that there is very little competition because no one thought that you could do it economically. And they probably weren't wrong in the beginning, like DoorDash lost a lot of money in the beginning fulfilling delivery in the suburbs, just because the delivery times, the driving was so long, but by going after a market that other people weren't focused on, it let them get to a place where they were able to really make the customers on both sides of their marketplace happy enough that they retained.
 
-(00:50:11):
+**Sarah Tavel** (00:50:11):
 And this word happy I use, I should expand on it a little bit because the realization I had as I reflected on this kind of feeling that GMV is really actually a vanity metric, it doesn't get at the core of whether you're building enduring value. It's like very clear and there's plenty of examples I could give where there are companies that had incredible scale and still were disrupted by a startup. And it's because actually, customers don't care how big you are, they don't care how many transactions you've accumulated. What they care about is when they have a transaction with you, how happy do you make them? How much better is the experience that you provide than any other substitute that they could use? And if you do a good job, then they're gonna keep coming back to you. And so I call it happy GMV.
 
-(00:51:11):
+**Sarah Tavel** (00:51:11):
 And that's actually the thing that I think you as a founder or product leader have to focus on, which is, what do I think is going to be the experience of a buyer or seller that leads them to retaining and tracking that as like the happy path and therefore, the happy GMV.
 
 **Lenny** (00:51:29):
@@ -492,10 +491,10 @@ Exactly. And sometimes, as we saw with Postmates, sometimes it's both, which is,
 **Lenny** (00:53:42):
 This entire episode is brought to you by Gelt, your gateway to smarter tax solutions. Navigating the world of taxes can be complicated and stressful, Gelt is here to change that. They blend advanced technology with expert CPA knowledge to handle your taxes effortlessly. Whether you're a business owner, investor, or executive, Gelt is here to optimize your tax strategy and enhance your financial success. People working at companies such as Notion, Google and Lyft have already experienced the guilt difference. They've seen significant savings and a transformation in their tax handling. And now it's your turn.
 
-(00:54:18):
+**Lenny** (00:54:18):
 Why choose Gelt? Because they offer year-round proactive tax planning and clear, fast communication. With their technology, you'll stay ahead, making the most of every tax benefit. Ready to elevate your tax strategy? Visit joingelt.com/lenny today. With Gelt, you'll save more and stress less. Again, that's joingelt.com/lenny, join, G-E-L-T.com/lenny. Redefine your approach to taxes with Gelt.
 
-(00:54:47):
+**Lenny** (00:54:47):
 I want to talk about what it looks like when you you've got it working and it makes sense to start expanding, but before I do, there's one kind of example I found in my research which is really interesting, which is Thumbtack where they, from the beginning, went national and across many categories. And the founders admit maybe that wasn't the right idea. It took them a long time to get to something that was really working. But on the other hand, their thinking was to create enough of a flywheel for people to keep coming back. How often do you need a plumber? How often do you need a DJ? So there's-
 
 **Sarah Tavel** (00:55:22):
@@ -534,25 +533,25 @@ Awesome. Okay, let's talk about layer two around tipping the marketplace.
 **Sarah Tavel** (00:58:10):
 So layer two, I think, will actually illuminate again the importance of that constrained focus for layer one. You're doing all these things that don't scale, that you've written so much about, Lenny, about kick-starting, the marketplace, all those things that you can't just keep on doing forever.
 
-(00:58:29):
+**Sarah Tavel** (00:58:29):
 Now, layer two, level two is about figuring out how to do things that do scale. And really, you're doing it in service of this kind of mythical moment of a tipping point. And the tipping point is this idea that you often reach some kind of saturation point in a market. You've reached an experience, you've kept on working on the product experience, you've taken a lot of friction out, and you keep on growing, growing, growing. And you're doing that in service of increasing happiness.
 
-(00:59:06):
+**Sarah Tavel** (00:59:06):
 And this is a really important thing. The growth that you're doing, you should have a lot of clarity on your flywheel at this point, and know that you're growing in service of accelerating your flywheel. And people talk about the flywheel as liquidity. You could think of it as happiness, which is that the more the flywheel spins, the more you're able to make both sides of your marketplace happy.
 
-(00:59:33):
+**Sarah Tavel** (00:59:33):
 And what you're doing is you're growing into a greater percentage of your market. And as you're doing all these things again that don't scale, then you reach this moment where things start to get a lot easier. You've kind of pushed the boulder up the hill and it starts to slide down. And what you notice first, I think, is you start to see it on a micro level where you might have suppliers that start to tip to you or buyers that tip. You might see your cohorts get a little bit better. You start to see some organic growth.
 
-(01:00:06):
+**Sarah Tavel** (01:00:06):
 And let me give a story or an example of a company that I got to see where the marketplace started to tip. So we're investors in a company called REKKI. And REKKI is a marketplace for restaurants and their suppliers. And it's, imagine in the beginning, this kind of app that you could use. It almost looked like WhatsApp, that a chef could use instead of doing a voicemail at midnight when they're leaving the restaurant or typing something into WhatsApp and texting it to their supplier, an email, whatever it is. They could use this REKKI app and it would make it a lot easier for them to do that. And then of course the marketplace elements is that then they'll be able to discover other suppliers on REKKI if they need them.
 
-(01:00:57):
+**Sarah Tavel** (01:00:57):
 Now in the beginning, REKKI had to have their own sales force and they were going to London, knocking on the doors of these restaurants, finding and cornering probably the chef in the kitchen to show them the app, to get them to change to this new app called REKKI. And it's a very high cost of sales effort to have, as you might imagine. But then what started to happen is that every time they got a new chef onto REKKI, that order would then go to the supplier that that restaurant normally ordered from. And so instead of getting the voicemail, the supplier would start to see a nice order form that was from the restaurant and provided by REKKI, powered by REKKI.
 
-(01:01:43):
+**Sarah Tavel** (01:01:43):
 And what would happen is that as REKKI grew more and more in London, these suppliers started to get more and more of their restaurants ordering via REKKI. And then some of the early suppliers started to be like, "Well, this is so much easier for me. I would much rather get this order form from REKKI than have to listen to an hour of voicemails from chefs with different accents and different ways of ordering their food in the morning when I come in.
 
-(01:02:12):
+**Sarah Tavel** (01:02:12):
 And so then the suppliers would reach out to REKKI and be like, "Hey, here's a CSV of all of our customers. Can you reach out to them and onboard them to REKKI because I'd much rather have my orders come via REKKI than the way I'm getting them." And so you go from this moment of the hard high cost of sales, pounding the pavement, to getting a list on a silver platter of restaurants to onboard. And that's that feeling of tipping, where all of a sudden something goes from being really freaking hard to so much easier.
 
 **Lenny** (01:02:52):
@@ -567,13 +566,13 @@ In your experience, is this tipping often just happens as you become more succes
 **Sarah Tavel** (01:03:32):
 I don't think Ronan predicted that that was what was going to happen. And you're constant, that kind of customer obsession, having the relationships with the suppliers, having the relationship with the buyers, so that you have your ear to the ground. And when they start to lean in a little bit, you're there to receive them. And so I think this is very much part of what great marketplace founders are able to do, is they're able to start to feel that there's something tipping in their direction and then create momentum behind it.
 
-(01:04:10):
+**Sarah Tavel** (01:04:10):
 And that's a lot of what this level two is all about, which is that, I think, every marketplace has to figure out what I call tipping loops. And there's two types of tipping loops that work together symbiotically to help a marketplace scale.
 
-(01:04:28):
+**Sarah Tavel** (01:04:28):
 The first are the growth loops. And so we just talked about an example with REKKI. There are many examples of this Hipcamp, another marketplace I'm lucky to work with. If you and I went camping on Hipcamp and I booked a tree house on Hipcamp, and you are going to join me on it, I could then as part of my checkout flow, essentially invite you to my reservation so that you could see the maps, the more information about the tree house and any of the sites around it. And so I'm the person that Hipcamp acquired, but then I pull you into my experience and that's a great buyer to buyer growth loop.
 
-(01:05:12):
+**Sarah Tavel** (01:05:12):
 There's classic seller to seller loops or buyer to seller, all these directions. And then the great marketplaces see those loops and they figure out ways to accelerate them. So classic seller to seller referrals. Uber drivers would tell their friend, "Oh, you should start driving for Uber, it's great." But then Uber incentivize it with a referral bonus, and you started to see Uber drivers literally writing blog posts about how much they loved driving for Uber because some of them were making more money getting the referral bonus then actually driving. And so you're trying to find these growth loops and you maximize them.
 
 **Lenny** (01:05:56):
@@ -594,16 +593,16 @@ And then Faire is an awesome example too. It sounds similar to REKKI as you desc
 **Sarah Tavel** (01:07:53):
 I love it. And so the second type of loop, and again this loop works symbiotically with the growth loop, is what I call happiness loops. And I think of them almost as the kidneys for your marketplace as you grow. The happiness loop, the idea is you have a lot of new sellers coming in, and of course you have new buyers, but you want to make sure that you are matching your buyers with the sellers that are going to give them the best experience.
 
-(01:08:23):
+**Sarah Tavel** (01:08:23):
 And so, normally in a consumer social product, churn is heartbreaking. Once a user churns, they're almost never going to come back. And with a consumer social product, you're trying to get to massive scale. But when you're building a marketplace, actually, there's a healthy amount of churn that you want on the supplier side because there are just going to be suppliers who aren't going to create a great experience for the buyer, and you can't do anything about that.
 
-(01:08:53):
+**Sarah Tavel** (01:08:53):
 And so we've all had the Uber driver who you give one star to. That person you don't want on your marketplace getting matched with buyers. And so you're trying to then make sure that, as you grow, you have a natural mechanism in your marketplace to reward the suppliers that you want to reward and to churn out the ones that you don't. Of course your job is to do your best to set all the sellers up for success, but it's an inevitability.
 
-(01:09:24):
+**Sarah Tavel** (01:09:24):
 And so there's two great examples I think of in these happiness loops, which is around search ranking, and then reputation. Search ranking is just a very obvious one, which is, you're trying to understand what creates a happy experience for the buy side, and then reward the sellers that provide that experience.
 
-(01:09:47):
+**Sarah Tavel** (01:09:47):
 So I think an interesting example that ended up actually changing but still is illustrative, is that UberEats in the very beginning of their journey, thought that their advantage in the market was going to be about having really fast delivery, right? Because they already had this network of drivers and so they thought that that's where they were going to really lean in and have an edge over any competition. And so in the search ranking, they rewarded restaurants that prepared the food quickly, and so answered the Uber Eats request, and then actually got the food out as fast as possible so that Uber Eats became synonymous with the quickness by which you got the delivery. And so that restaurant that takes 40 minutes to prepare the food, they would get ranked low in the experience for Uber Eats, even if the food was really, really great.
 
 **Lenny** (01:10:45):
@@ -612,22 +611,22 @@ Okay, so we've been talking about tipping of the marketplace. Is there anything 
 **Sarah Tavel** (01:10:53):
 Yeah, there's two other things that come to mind. One, just as a reminder, and then one as a caution. So the reminder is in order to tip a market, you have to reach a saturation point in that market. You can't tip a market before you've penetrated it to some saturation level. And it goes back to level one of why you want to focus on a constrained market.
 
-(01:11:23):
+**Sarah Tavel** (01:11:23):
 Let's take growing a food delivery product in Des Moines, Iowa versus LA or New York. When you're growing in a small city and you're focused on restaurants, you're going to be able to get to this tipping point a lot faster and more efficiently than if you're going after a very big market. And so there's a real advantage to being able to prove out the playbook as quickly as possible and as efficiently as possible before you move on to bigger challenges. And so I think it underscores, again, why it's so valuable in the beginning to focus on something that is constrained.
 
-(01:12:09):
+**Sarah Tavel** (01:12:09):
 And again, Postmates focusing on San Francisco, the city. DoorDash focusing initially on the suburbs, much smaller opportunity, but one that they could really knock the cover off the ball on. They had no competition. They had a customer that was desperate for attention, and so they could make them happy. And that just sets you up for real success to go from strength to the adjacent market.
 
-(01:12:38):
+**Sarah Tavel** (01:12:38):
 The second thing that I'd say is, and this is so important is that not all markets are susceptible to tipping, right? We've all experienced this, I'm sure Lenny, with the companies that you work with, the companies I work with, where there are conditions of a market that make it vulnerable to tipping. I have six in my post just to name a couple classic ones.
 
-(01:13:11):
+**Sarah Tavel** (01:13:11):
 The first obvious one is just concentration on the supply side. In order to be able to tip a market, you need suppliers to want to lean in on your marketplace. My partner, Bill Gurley talks about how great marketplaces create the new incumbents. So you basically have suppliers who aren't the incumbents. The incumbents aren't going to lean in on your marketplace, they're already fat and happy, but you want to have these hungry suppliers who lean in. But if there's already concentration in your marketplace, in the ecosystem, the market that you're playing in, then you're not going to have sellers lean in, and you're not going to be able to create a flywheel that spins where the more sellers you bring on, the better the pricing or experiences on the demand side because the sellers are happy and there's nobody that's hungry or fighting. And so that's just a critical, critical point.
 
 **Lenny** (01:14:14):
 Bill Gurley and I actually had a little Twitter debate once about supply versus demand and which one's more important. And basically his pitch was like, "All that really matters in the end, to build a successful marketplace, is can you find the demand? Can you bring the demand to your marketplace?" It makes all the sense in the world. Everything in the end is, "Can you find customers?"
 
-(01:14:34):
+**Lenny** (01:14:34):
 In the work I've done looking into marketplaces, what I find is the hardest thing to do, to bring people to your marketplace, is to find the supply and bring it to people, basically aggregate it. And your point here is exactly right, is that basically the value of your marketplace is to find this non-concentrated demand that's all over the place and bring it together and make it easy to transact with. So I think that is really important, just to double down on this point, that what makes the marketplace valuable is supply that is hard to find that you make easy to find and transact with. And I feel like that's almost the core of what makes marketplace work.
 
 **Sarah Tavel** (01:15:13):
@@ -639,7 +638,7 @@ Yeah, I think we're both right. Right, right.
 **Sarah Tavel** (01:15:15):
 Because in the beginning, the only way you get started with the marketplace, obviously, is you're bringing the supply online, and that's what opens up the opportunity. And the only way then for you to have a chance at tipping the market is if there's enough fragmentation on the supply side to create a differentiated experience for the demand side to care about your marketplace. But the only way to build long-term enduring value with a marketplace is to corner the demand side. And so it's kind of a little bit that evolution of a marketplace that ends up changing who you focus on.
 
-(01:15:55):
+**Sarah Tavel** (01:15:55):
 And I don't know if you've experienced this in my experience with the marketplaces that I work with, it's a constant like, "I have to focus more on the demand side right now. Okay, now we got to focus more on the supply side." And it's just back to how difficult these businesses are to build, especially when you have limited resources, that it's like the forever battle of building a marketplace.
 
 **Lenny** (01:16:15):
@@ -660,7 +659,7 @@ So, it's very city dependent. At Airbnb we had basically many attempts at a dash
 **Sarah Tavel** (01:16:53):
 There's definitely that, but I think actually the bigger challenge with B2B marketplaces is on the homogeneity of the supply. When you think about a lot of labor marketplaces, and let's take a classic example of Mechanical Turk, right? What you need in a marketplace for that flywheel... I have a graph in my slides where you show that the more you penetrate the market, the happier you're able to make your customer. You should have an exponential experience where the flywheel doesn't slow down. Now you take Airbnb as an example, there isn't a limit to how valuable it is to have more supply on Airbnb because everybody has their own special preferences. And there probably is a theoretical limit, but you just feel like there is always going to be the, there's such heterogeneity in the supply for Airbnb, that that's what has let Airbnb really close and escape competition.
 
-(01:18:04):
+**Sarah Tavel** (01:18:04):
 With B2B marketplaces what sometimes happens, like a labor marketplace, is that you have this homogeneity in the supply, where it's not clear that adding the next incremental unit of supply actually changes the experience for the demand side. And so at Mechanical Turk, whether Mechanical Turk has a hundred thousand Turkers or 5 million Turkers, it probably doesn't really change the experience for somebody who is using Mechanical Turk. And that's why in the early days, a Mechanical Turk, you saw a lot of other copycats or clones of Mechanical Turk doing something similar because it didn't take that much supply for them to be able to create an experience for a segment of the market that was as good as the already scaled Mechanical Turk.
 
 **Lenny** (01:18:55):
@@ -699,19 +698,19 @@ Okay, cool. Let's talk about dominating the marketplace and what that looks like
 **Sarah Tavel** (01:21:51):
 So yes, level three, and this is the one I feel like every founder who starts a marketplace, they're chomping at the bit to be able to really focus now on growth. Because all along, I feel like we've been holding you back of just, "Focus, focus, focus." And what you're doing through level one and level two as you're honing what you're building, is that you're basically building a playbook. You don't yet know whether this playbook is repeatable. It's not always the case that the dynamics of one market is the same elsewhere. I'll take REKKI as an example. In the London food scene, there's significant fragmentation of suppliers. In the Berlin food scene, that's not the case. And so it's not always the case that whatever you did in one market works in another market, but usually there's something that rhymes. There's a hint of what is going to work.
 
-(01:22:56):
+**Sarah Tavel** (01:22:56):
 So what happens now is you have a market that's tipping, and the question then is, are you ready to take your eye off the ball and start to diffuse your focus into other markets? So there's kind of three vectors then that any marketplace can grow at this point.
 
-(01:23:17):
+**Sarah Tavel** (01:23:17):
 The first vector is within the existing market where you already are tipping that market. You as a founder then have to make a very personal decision, that what you're looking at is the context of your competitive situation. So if you're tipping a market and you have no other competitor going after that market, you're the first one to see this opportunity, then I think you have two things that you want to do at the same time to grow.
 
-(01:23:49):
+**Sarah Tavel** (01:23:49):
 The first thing is that you want to take the existing market that you're in and you just keep doing what you're doing, and you may even find ways to stretch beyond that initial market that you're going after-
 
 **Sarah Tavel** (01:24:00):
 ... Beyond that initial market that you're going after, within the same market. And so, what I mean by that is Uber went from black cars to UberX to UberPool. They kept on finding ways in the geographies where they were already dominant to keep on getting stronger by expanding the use cases that they serve. So you have continuing to grow and penetrate the market, find ways to answer more use cases in that market that you can do, especially if you don't have a lot of competition. And then, the third vector of growth is you want to then try to get as many plates spinning in as many markets that you can handle as quickly as possible. And this is like the blitz scale, right? This is the land grab. And again, your equity value that you're going to create is going to come from dominating the market.
 
-(01:24:59):
+**Sarah Tavel** (01:24:59):
 And so you don't want to plant a thousand flags in a thousand markets at the same time, spread yourself too thin, and not decidedly win any one market. You always want to put more wood behind fewer arrows. The more scale that you have, the more cities or categories where you have the flywheel starting to spin and you're starting to see the tipping point happen, the stronger your company will be. Each market that you get, you have scale in, where you'll have contribution profit. You take that contribution profit, you invest it in new markets. The more markets and contribution profit you have, the more venture capital you'll be able to raise, which you then reinvest in growing. And so, this is really the place where you are, as aggressively as possible, while, at the same time, not losing sight of the fact that your goal is, in each market individually, to dominate that market, you're trying to grow into as much possible market opportunity as you possibly can.
 
 **Lenny** (01:26:10):
@@ -762,10 +761,10 @@ Yeah, I love Hipcamp by the way.
 **Sarah Tavel** (01:30:39):
 Okay, well, amazing. Well, if you have a tent and a sleeping bag and you're not afraid to put your thermos in a running river and clean the water, then that was the early days of Hipcamp. It was for the hardcore camper, which itself, feels like a very small market. It's not actually that small, but it is a smaller market than other people might themselves get comfortable with. But then, what would happen is that hosts on Hipcamp, and I stayed at one of these Hipcamps, and it's just such an incredible experience, the host started to make a little bit of money from Hipcamp. And they took that money, and they started to invest in structures on their land. So in the beginning, maybe it was a fire pit or a bathroom or shower, and then, it became a tree house or a yurt.
 
-(01:31:34):
+**Sarah Tavel** (01:31:34):
 And so, what happened with Hipcamp is that, in the beginning, it was going after this very different market segment, but as they became successful, made their landowners money, those landowners invested that money back into their land and started to open up the market opportunity for Hipcamp, into people more like me, that are glampers, that want that experience in nature, but maybe don't want to pitch a tent to have it. And so, that's kind of one of those examples of an underestimated market that ends up growing beyond that. There's warning stories here too. I always think of Etsy. So Etsy, I remember, actually, when I was at Pinterest, being driven crazy by Etsy, because Etsy was all about handmade goods. But as they were running up to going public, they started to chase GMV. And what that looked like is that they started to have a lot of mass produced goods on Etsy.
 
-(01:32:38):
+**Sarah Tavel** (01:32:38):
 It drove me crazy at Pinterest, because there was this one seller of these scarves, that was clearly a mass produced scarves, and they were spamming Pinterest constantly with pins of those scarves. And it was just very clear that Etsy had kind of lost its way in that moment. They would start to chase GMV growth. They were going beyond what they actually stood for, and they ended up having a real reaction from the sellers that were making handmade goods and the buyers. It was this big erosion of trust, and they ended up, I don't know if it was related, but it ended up precipitating, I think, a CEO change, to the CEO that is there now and who has obviously done an incredible job building Etsy from there.
 
 **Lenny** (01:33:26):
@@ -774,7 +773,7 @@ Yeah, we had the VP of product from Etsy on the podcast. And we talked about tha
 **Sarah Tavel** (01:33:59):
 It's a couple things. One is, and I'm thinking actually of one founder I met recently, where there's that earned secret, where they see a market opportunity that other people are overlooking, that hasn't been addressed. Maybe there's a reason why it hasn't been addressed in the past, but now is the moment, there's something changing that's creating a current in the market. We could talk about currents later, if we want to, but that there's something that's creating momentum in the market, that's opening up an opportunity for this marketplace to exist. And for whatever reason, that founder is the person who sees it. And it's kind of one of those things that, once you see it, you're like, "How does it still work this way?" And it makes so much sense for somebody to come in and do something about it. And then, the second thing that always just deeply resonates, and it's obvious at this point why this would be true, is a founder then that really has focus.
 
-(01:35:01):
+**Sarah Tavel** (01:35:01):
 And it's kind of back to focusing their ambition, like a laser beam, as opposed to this broad sun trying to do everything. And so, you really feel like they're focused on the right things, and that actually leads to the third thing, which is you really feel, when a founder is either trying to fool you or fool themselves with vanity metrics, versus the true intellectual honesty and the intellectual rigor of, "What's really working in my business? What's not working? Where are we focused to make that the best it can be?" And man, that is always, that's how you build long-term, enduring value, and it's something that I think it's consistent across all the founders I'm lucky enough to work with.
 
 **Lenny** (01:35:52):
@@ -831,7 +830,7 @@ I like that. Basically, it's happy developer in the case of DevTools or happy en
 **Sarah Tavel** (01:43:05):
 It's kind of fun to ask the question whether LLMs change the game or open up new surface area. So in my post, I write about three ways that you can look for a new opportunity. I think it was like, number one, you always find a horizontal marketplace and you find the kind of low NPS part of that segment and you create a marketplace around that. eBay, being a horizontal marketplace, the sneakers being a low NPS part of that, and you get GOAT. The second is finding a niche that no one else is paying attention to. And the Etsy examples we gave, the Hipcamp stories, and bringing that online, taking friction away, and showing that it's actually a bigger market than you think. And then, the third is changing the atomic unit of the supply. So that kind of like Grubhub, the atomic unit there was a restaurant that has its own delivery fleet, and then, Postmates, DoorDash, Uber Eats came in and said, "Actually, it's any restaurant, we'll provide the delivery fleet."
 
-(01:44:15):
+**Sarah Tavel** (01:44:15):
 And so, they opened up the available supply. Now, when I think about LLMs, I think there's a real opportunity for the third one. LLMs may make it possible to bring on a supply type that maybe the long tail, that was just, it was too much effort to reach out to them, onboard them, but maybe if you automate that work, you actually create an opportunity to expand the supply in a way that none of us can anticipate right now. And then, who knows whether there's an opportunity with LLMs to create a better experience in one of these kind of low NPS segments of a market or a niche market itself, that makes it possible to bring it online. So I haven't seen anything yet, but I am definitely on the hunt.
 
 **Lenny** (01:45:05):

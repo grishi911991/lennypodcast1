@@ -12,10 +12,10 @@ word_count: 10075
 **Lenny** (00:00:03):
 If you're a product manager, you've almost certainly come across one of Brandon Chu's Medium posts. His writing about all aspects of the job is some of the best writing out there on the skills of being a PM, and has informed a lot of my thinking on both product management and writing. Brandon is currently a VP of Product at Shopify, where he's been for seven years, and in our conversation, we talk about what it's like to build product at Shopify, what Shopify has learned about being effective working remotely, having done it from day one, the impact of writing on one's career and how to get started, the benefits of becoming a platform PM, the manager track versus the IC track, and a bunch of other stuff. Brandon is a wealth of knowledge on the art of product management, and I'm really excited to bring this episode to you.
 
-(00:46):
+**Lenny** (00:00:46):
 Do you want to reduce friction in your onboarding flow? Then let me tell you about Stytch, and that's Stytch with a Y. Stytch is on a mission to eliminate friction from the internet. They're starting by making user authentication and onboarding more seamless and more secure. They offer super flexible, out of the box authentication solutions for companies of all sizes, from email magic links to SMS pass codes, one tap social logins, to even biometrics. Stytch is your all-in-one platform for authentication. Stytch customers have been able to increase conversion by over 60% after spending just one day integrating, and with their API and SDKs, you can improve user conversion and retention and security all while saving valuable engineering time. Your engineers will come and thank you for using Stytch, because Stytch keeps you from having to build authentication in-house, and the integration process is super fast and super smooth. To get 1,000 dollars in free credits, just go to stytch.com, and that's Stytch with a Y, and sign up and just mention that I sent you.
 
-(01:52):
+**Lenny** (00:01:52):
 This episode is brought to you by Persona. Persona helps founders, product managers, and engineers easily solve any identity related problem, including handling KYC, AML, and basically all manner of identity fraud. You can integrate Persona in an afternoon, and personalize your flows using their SDK to meet your users on any device. Persona's identity building blocks allow you to manage your entire end to end onboarding flow, verifying that each new user and their data are legitimate. Persona is trusted by both startups and the world's largest companies, including Square, BlockFi, Gusto, and Udemy. And for a limited time, Persona is offering listeners of this podcast a free end to end KYC and AML solution, where you can collect the user's government ID and/or their selfie, and automatically verify that those two pieces of data are legitimate. You can also enrich that information to automatically see if the person exists on various watch lists. Just go to withpersona.com/lenny to get started. Brandon, thank you so much for joining me.
 
 **Brandon Chu** (00:03:01):
@@ -57,13 +57,12 @@ Exactly. It's all coming together. Okay. So you wanted to be an astronaut, event
 **Brandon Chu** (00:04:19):
 So way back in university, I kind of grew up actually in the era where people really wanted to work on Wall Street still. So I actually came up through the finance ranks and stuff like that. And I worked in industry at Kraft Foods of all places for about four years, but how I kind of broke into product management is I got really bored that really quickly. And I started moonlighting and bootstrapping a startup on the side and it was called Tunezy and it helped YouTube musicians at the time, which were blowing up. This is kind of when Justin Bieber was becoming famous by doing webcam cover music and stuff like that. And we helped YouTube musicians monetize their fan bases by offering fan experiences at their tour stops. And so this was really early. This is before YouTube even had a music category. And so my co-founder and I, neither of us were technical, but we were pretty good at pitching.
 
-(05:08):
+**Brandon Chu** (00:05:08):
 And so we kind of entered a lot of startup competitions and we got some funding and some office space and we quit our jobs literally the weekend after we won that. And then fast forward three and a half, four years, we never really made a really big company out of it, but we kind of soft landed sold the company. And I'd say that's my first foray because my job as a co-founder there was really to work with engineering and design. And it was through that experience that I learned everything about product and I got a lot more technical too. I was able to do a little bit on the front end. And so from that, after the acquisition and the integration that parlayed that into product management career basically. So I joined a growth stage startup in Canada, in Toronto called FreshBooks, which is still around today.
 
-(05:50):
+**Brandon Chu** (00:05:50):
 They're a Series D company now. And I kind of learned the chops of product management there because the folks there were X Microsoft 15 years, really technical, process-oriented and framework heavy product management. And I had my just scrappy entrepreneurial experience. So I kind of hardened my PM skills through that over about four years. And then I joined Shopify the week of the IPO actually. So that's almost seven years ago and it was one of the largest companies I ever worked at. I had 500 people even then at least because I'd been in startups prior. So I thought maybe the story's over.- But as I met Tobi through my interview process, I realized that that was definitely not true. And it obviously is not true now.
 
-(06:30):
 So yeah. I've been seven years there, various PM roles, areas of the product and then eventually really started to build some domain expertise around platform management and developer ecosystems and kind of grew my career there. And through that domain, became product director and then a VP of product. And then in classic Shopify form, I completely threw it all away and started something a little different inside the company 18 months ago. So now I lead what we call product acceleration, which is the team that does all of Shopify's investments and then [inaudible 00:07:02].
 
 **Lenny** (00:07:02):
@@ -72,7 +71,7 @@ Amazing. So I was looking at your LinkedIn and just hearing this story, especial
 **Brandon Chu** (00:07:26):
 I think what I learned over the arc of my career is that especially when it comes to product management specifically, it's a lot of the hard skills that PMs are known for, so organizational, analytical, good communication, even technical skills. There's sort of table stakes and commodities to be an entry level PM. And to be clear, it's not easy to be a PM. It's not an entry level job. And so that is no knock on that. I'm saying to grow beyond that though, I think domain expertise can take you a little bit further like if you're an amazing payments PM or you have some really nuanced knowledge and whatever, 3D modeling or something like that.
 
-(08:05):
+**Brandon Chu** (00:08:05):
 But I think ultimately to have the highest trajectory and what certainly was a tailwind for my career was you guys have to lean into those founder skills. And so things like being a great storyteller, how to get the most out of people around you, foster creative and motivated teams and know how to make really, really hard high conviction decisions that actually can't be solved. You got to take a leap of faith and how to do that and bring teams through that type of ambiguity and then how to lead by example and have accountability when you make those choices. So I found that ultimately, those really became the things that were limiters for some careers I observed and then were definitely propelling for a lot of the people that made it to high level of leadership.
 
 **Lenny** (00:08:47):
@@ -81,13 +80,13 @@ Awesome. And I know you wrote a lot about a lot of these things, which we'll tal
 **Brandon Chu** (00:09:20):
 Shopify has an incredibly strong product culture. Whether it's uniquely different, I can't know for sure, but I would say I'd start with, it's a highly technical company. That's not unique, but it's just something that should be known about Shopify. When I joined, all project management was just in GitHub, just commenting on poll requests and even marketers in order to augment or upload a blog post, you'd have to commit and deploy it. So there was no breaks given for folks that didn't want to touch code and stuff like that. I think it was very much and this all stems from Tobi, a very well renowned developer in the Rails Core community and it all kind of flowed from him.
 
-(09:59):
+**Brandon Chu** (00:09:59):
 And so because of that, I think everyone in the company had their hands really deep in the product regardless of what function you are, which brings me the second thing I think is really awesome with Shopify, when it comes to how the product org works, it's that we don't actually put the product org on a pedestal as the only people that can have an opinion about the product or should be listened to when we think about what should be built. There's sort of an understanding of Shopify that everyone at the company from engineers to support, to sales, everyone's responsible for product thinking and it's not just the area for a small group of PMs.
 
-(10:38):
+**Brandon Chu** (00:10:38):
 And so that's some of the foundations of it. And again, all stems from Tobi. I'd say the last one is that this comes from the fact that we have Canadian roots. And I say that actually in a way that's almost opposite of the stereotype when it comes to tech anyway. There has been a lot of failed tech companies in Canada and no company that's ever truly been global. And so ambition and a founder mentality has been something that we've architected the culture of the product team around. And so 30 to 40% of the PM team are ex founders either through failed startups or through acquisition.
 
-(11:15):
+**Brandon Chu** (00:11:15):
 And this is really important to us for obvious reasons about just versatility and grit and growth mindset but then also we are building a platform for other entrepreneurs, whether they're merchants on our platform or developers to build their own stuff. And so we have a lot of empathy for our customers through that. And so the way this is all kind of coalesced is the one liner job description we give to PMs as they come in is "Your job is to help teams ship the right thing at the right time in the right way." And it really comes down to two main concepts. There's help teams. So it's like servant leadership. You're not necessarily the CEO of the product. You're not dictator. Everyone's responsible for product thinking and you're there to help the team get to ultimately the right thing. And that is what you are accountable for.
 
 **Lenny** (00:12:00):
@@ -102,13 +101,13 @@ Awesome. Spending a little more time on decision making in general at Shopify. I
 **Brandon Chu** (00:13:15):
 What we do have is an annual planning cycle basically, we call investment plans and it's for fairly large SWOTs to the organization. I'm talking like 20% chunks of all of Shopify consolidated under a VP here and there to put forward a vision for what that team's going to accomplish that year, whether that is a directional change or even specific outcomes in some cases. And we spend time aligning with both Tobi, the rest of the C level exec team, even sometimes the board on what that is and what headcount may go with that and what not. But that's sort of the main arc of planning. What happens after that is just chaos, all the teams underneath and like I said, one fifth of Shopify may be moving towards one investment plan, that's at this scale almost 2500 people. Right? So they're all now chaotically moving towards those end goals and iterating through ideas good and bad.
 
-(14:15):
+**Brandon Chu** (00:14:15):
 And so this is actually where Shopify is a really hard place too, because we do this because we recognize a couple things. One is it's important that we set broad direction, so everyone can put their energy towards the right place. But we also want a place where we're hiring smart people so that they can figure out what to do. And we also know that in software and in tech and in this world, things change so rapidly. So don't even kid yourself that we're going to plan out everything we're going to have to do for the next year to get there. And so we set this directional kind of outcome and vision based kind of north star for where we want to go. Then product directors start to basically shoot their shot and say, "This is how my group can contribute to those things. Here's what we're going to try to commit to in the next quarter basically."
 
-(14:58):
+**Brandon Chu** (00:14:58):
 And it's through that almost back and forth, the trust battery thing that I was talking about plays in. Again, they're selling it to their peers, the engineering directors. They're selling it to the VPs. They're selling it to the broad team as well to get momentum behind it and to say, "You know what? This feels right. Let's start doing that." But what's really amazing and also difficult about Shopify though is we're pretty good at never falling into sunk-cost fallacy. So we'll throw it all away anytime if the world changes. Right?
 
-(15:29):
+**Brandon Chu** (00:15:29):
 And so that's why it's actually a really tricky place for a lot of folks because there are cases and it's happened to me many times where it's just like you're building three, six months into something and it's just not important anymore or the world changed. And so that's kind of how the sausage gets made. And it really comes down to giving teams the agency, giving product folks at certain levels the responsibility to make a bet, and then having the humility to understand that soccer's hard, the world changes and that we always have to ask ourselves this is the most important thing that we can do right now.
 
 **Lenny** (00:16:03):
@@ -123,7 +122,7 @@ I'd love to actually hear whatever you could share on the COVID period of Shopif
 **Brandon Chu** (00:17:08):
 Yeah. Through all the roadmaps, we asked ourselves, "Hey. Our customers, their livelihoods are at risk right now." And this is when no one knew it would actually be a tailwind for e-commerce. Right? We didn't know the severity of COVID. It could have been a really, really bad pandemic from a death rate perspective. So no one's betting like, "Oh, everyone's going to stay home for two years and everyone's going to buy stuff online." Everyone's like, "Okay. All our customers are going to go to zero, unless we help them figure out how to actually survive through this."
 
-(17:40):
+**Brandon Chu** (00:17:40):
 And so of course, online only merchants or merchants who were well established online have that infrastructure. There wasn't supply chain issues yet. So they're good. The focus then turned, of course, to all these both hybrid brick and mortar online customers and customers that are only brick and mortar. And so we did all those things. Some restaurants and grocery stores on the platform, how do we help them do exactly that buy online, pick up at the curb? How do we help them launch buy gift cards now at a discount so that basically you can, as a consumer, help these companies stay afloat. If you recall back in 2020, that was a huge thing. Buy gift cards at the restaurant you like, because if you don't, it might not exist.
 
 **Lenny** (00:18:22):
@@ -144,7 +143,7 @@ I wanted to actually ask about that and so I'm glad you brought that up. The fac
 **Brandon Chu** (00:20:31):
 Finding enough that in-person still matters. It does. And that doesn't mean we're rolling back at all the fact that we're remote only, but what we've done is we've actually instituted with something we call bursts. So bursts at Shopify are the ability for your team generally maybe once a quarter or whatnot, to just come together to do really high velocity creative work together, to hang out together. And so we've gone pretty far on this where we actually have in-house built web and mobile apps that allow teams to one click, say I have 20 people. We want to do a burst in Laguna Beach and then click the button and then flights get booked, hotels get booked, food is taken care of. No one has to pay any. There's no expenses that go back and forth. The app itself helps you check into those places.
 
-(21:24):
+**Brandon Chu** (00:21:24):
 And we have really cool experiences. And in France and Ireland, I'll leave a little bit to the imagination, but it's really cool. So we started allowing kind of that as the world opened up for travel and now teams are doing it all the time. I'm going next week actually to one with our team.
 
 **Lenny** (00:21:24):
@@ -153,7 +152,7 @@ You just do a personal burst. I just want to go to The Bahamas first.
 **Brandon Chu** (00:21:46):
 You can try. We've done other things too, because you spoke in Bahamas. I actually worked out of the Caribbean for five weeks in March. And because we also had a policy that we instituted that said for 90 days out of the year, you can work in any country you want. And so what we tried to do with a remote only world is we tried to turn all the weaknesses on its head and to say, "Okay. Well, we can't see each other every day, but let's remember all the ways that sucked from a commute perspective and even when you were together, if you were just working in your desk and never even talking to each other, that wasn't great. So why don't we just optimize for the stuff that was amazing about it and make it super easy and fun?"
 
-(22:23):
+**Brandon Chu** (00:22:23):
 And that's what bursts became. And then, hey, we have amazing infrastructure now. We can work with global teams 24/7/365. Why are we forcing people to stay in a location? The reality is the 98 thing is mostly because of a tax thing, but ultimately, we have the infrastructure that people can just log in from wherever. And so why not lean into.
 
 **Lenny** (00:22:44):
@@ -162,7 +161,7 @@ Yeah. This is really interesting. I love that your answer to how to work remotel
 **Brandon Chu** (00:23:01):
 I hate saying that it is all in-house because that is not easy, really accessible for midsize or below companies, but basically, you initiate an event called the burst. You can choose what type of thing you're trying to do, whether it's a pure work thing or you want to have a little bit of activity and social aspects of it. There's different locations, depending on how many people are going that are available to you. There's a booking system. If you choose to do something a little more low key and just meet in, let's say a major city, then we actually allow you to access our old offices. So the leases didn't go away. So we had to use these offices for something and these offices have now completely been retrofitted. They're beautiful. And they are amazing. I wouldn't even say co-working spaces. They're just community spaces now that you go in and you can use them and you have everything. There's food there. There used to be there's board rooms and whatever you want to have your little offsite or whatever it may be.
 
-(24:01):
+**Brandon Chu** (00:24:01):
 And then there's a rating system after. How is the burst there? There's a whole team that manages the logistics of all these things. So that it's very just like we don't have managers all over the company trying to figure out flight plans and stuff like that. And yeah. It's great. And we also get the data to be able to see, hey, what teams haven't been together in a very long time? And ask the lead, "Hey. Why is that? Is it because everything's good and people are busy? Maybe something about a baby or something like that and they can't get around." Or is it a prompt that, "Hey, maybe your energy is low as a team, it's time to get together." So that's the benefit I think of having built that app and that infrastructure is that we get to really understand how it's actually helping.
 
 **Lenny** (00:24:42):
@@ -183,13 +182,13 @@ I aspire to be you.
 **Brandon Chu** (00:26:41):
 And also thank you for being generous saying I've slowed down a bit. The reality is I haven't written anything since 2018. So when I reflect on it, I think I wrote those in a time where I was figuring out a lot of stuff while I was executing. And I wanted to crystallize in my mind some mental models and frameworks that had been forming somewhat intuitively. The funny thing about those posts when I reflect on them and I've rarely reread them, but every once in a while, someone shares an excerpt and I end up kind of rereading and be like, "Do I even believe this still?" But when people read them, they think like, "Oh, they're learning from someone who's figured it out for a while and now they're sharing it later in their career or something."
 
-(27:21):
+**Brandon Chu** (00:27:21):
 But the reality is, and maybe this resonates with you. It's like I figured out everything in those posts at the exact moment I wrote them. It was the writing process itself that actually allowed me to solidify those mental models and those frameworks in my mind. And so I wasn't ahead of the game in any way. It was just I think I really wanted to disambiguate the chaos in my mind about what my job was. And it took me to really interesting places. And I think it was also coupled with two things, which was I had a really good career trajectory at the same time so I could actually observe. I wasn't too mired in being a PM one for five years and then moving. I was moving through things really quickly so I was able to contrast things because it was literally like, "Oh wait, three months ago, it was that. Now, how do I change?"
 
-(28:03):
+**Brandon Chu** (00:28:03):
 And that, of course, is not just me, but it's also at Shopify I grew so much during that time. Right? We grew seven years ago. I came at just under 500 people. Were over 12,000 people today. And so it was a really formative time for the whole company and definitely myself. And in terms of just writing well and shipping quality posts and stuff like that, I'm sure this resonates with you. You just got to put in the work. You got to put in a lot of hours. I put 40 hours into a post, do it on the weekends or I brain dumped a first draft of it in two hours and drew 38 hours of editing or getting feedback from people or drawing some diagrams that I put in there. But it was that process.
 
-(28:44):
+**Brandon Chu** (00:28:44):
 And I think it was such an amazing thing to learn how to do is to just sit and write for five hours and reread the thing and actually also get feedback from people. Don't be so afraid to share raw, early thoughts and for it to not make sense but then when you give to someone objective and they read it, they'll be like, you really learn things about how you put a narrative together in your mind versus how someone actually reacts to it. And so that fearlessness to get a lot of feedback, I think, was something I developed through those years.
 
 **Lenny** (00:29:14):
@@ -252,10 +251,10 @@ There is in our little internal wiki thing.
 **Brandon Chu** (00:32:34):
 So I'm literally ancient in the company. And so one of the amazing effects that the writing had was that people that would join my team already knew how I thought. It was pretty onboarded a lot of the PMs that would join my team because obviously, they're going to look for who their leads is and Google that a bit and they see a posting and be like, "Is this person legit or not or whatever?" And so I didn't really even have to onboard many people in so many ways. They kind of knew how I thought about the world. And also, even when I was in Shopify and writing those posts, there's so much noise in Shopify. It's a very chaotic place. There's so many exciting things happening that it is very hard to tell a 200 person PM org, "Stop. Pay attention to this idea."
 
-(33:20):
+**Brandon Chu** (00:33:20):
 So I actually found that writing externally and getting momentum externally was a better way to influence internally what was happening, to the effect that Tobi would read my post here and there and he'd be like, "Great post." And I'd be like, "Hey, daddy loves me." But no, but seriously, it would help build my trust battery with Tobi because of the way that those posts gain traction and whatnot. So it has had an incredible, incredible impact on my personal career. And also I think it has brought a lot of really great people to Shopify. Literally every week a new PM messages me and says like, "Hey. I just joined. Your post had a lot of influence on me or whatever. And I'd love to meet up and blah, blah, blah." But that has been amazing and it's so rewarding. Another small example, this wasn't in the black box, product management like general cannon or whatever per se, but I was working on the integration product with Facebook Messenger via Shopify.
 
-(34:16):
+**Brandon Chu** (00:34:16):
 And as part of our launch, I wrote just to get more, because we're a very small company than them. So we're using any angle we can. So I'm writing on my personal blog about this thing that we launched and David Marcus, who's now leading their blockchain crypto stuff, but he was CEO of PayPal for a while. And then he came in to lead all the Facebook's payment stuff and Messenger. Oh, sorry. Kind of lead Messenger. Anyway, he shared it on his Facebook and on Twitter. And then that blew up and all of a sudden, the CPO of Shopify, Craig or whatever, now starts thinking I'm legit even though... Because someone of his caliber was also sharing these things, about a product that we built and whatnot. So it was just really interesting how these little things had an impact on how people perceive you and thus how much impact and momentum you can create inside a company.
 
 **Lenny** (00:35:08):
@@ -276,7 +275,7 @@ I wanted to ask, what's your favorite thing that you've written? Which piece is 
 **Brandon Chu** (00:36:36):
 I don't know if I have a favorite, but the one that always I'd say has overall had the most traction or just constantly, even to today, people still tweet about or message me, whatever, was the one about making good decisions as a PM. Basically, the short of it is, the first thing it argues is that the most important thing to figure out when you're dealing with any decision is actually figuring out how important that decision is. Since we're faced with hundreds of decisions in any given moment around the product or whatever, and that we're only human and we can only prioritize a few, you got to figure out the importance of them so you can prioritize. And so it talks about things like either decision reversible or not. Does it affect a lot of users in a material way or not, stuff like that, ways to prioritize them basically.
 
-(37:22):
+**Brandon Chu** (00:37:22):
 And then it kind of argues that okay, given the fact that we only have limited time and that the most important decisions are so much more important than the other 98, 99 of them, you should basically spend all your time on those very few important decisions. And for all other decisions, you should just literally just go with whatever your gut is or delegate it because you're only human and your gut is going to be right a decent amount of time too. And so just make those fast so that you can keep the team velocity high. You don't ever want to be a blocker, that's the other tension and then spend all your time on these few critical decisions.
 
 **Lenny** (00:38:00):
@@ -297,13 +296,13 @@ I love it. We're definitely going to link to that in the description for this ep
 **Brandon Chu** (00:38:39):
 I've been wanting to write literally for three years. It'll probably be really long, but just a huge post about being a platform PM as opposed to product PM. And there's so many interesting differences in the ways that you have to think about prioritization. And I even told a story about it's a big cultural change too, that you have to affect people way beyond your team. Now you have to also work and you have to tell us to work multiparties. So you're building a, let's say a developer platform that they're building apps. Okay. Now there's multiple stakeholders. So the developers building these apps that are going to be consumed by these businesses, these merchants, and these apps also may be presented to end buyers. There's now three constituents and there's all these crazy things around policy, data sharing, just tension between which side gets economically rewarded for doing what. There's a lot of really interesting things.
 
-(39:33):
+**Brandon Chu** (00:39:33):
 And so one day I hope to write something about that and that's even on just the pure strategy and kind of economic view of it. But then there's also a super fascinating product design and engineering problems of just like, okay, you have this web app or whatever, and you want apps to exist in it. Well, how are they going to exist in it? Right? Okay. Are you just going to let them put their link in there and then it opens up a new tab into that other product that's kind of lame? That's basically a Facebook comment of a link, or are you going to allow the actual third party product to exist inside of your product and how are you going to do that? Is it going to be an eye frame? Well, that's kind of janky.
 
-(40:11):
+**Brandon Chu** (00:40:11):
 If it's going to be deeper, then now we're talking about direct data integration. We're talking about maybe your app serving UI on behalf of that app, but then some of the data comes from the third party server and it gets really, really interesting in terms of user experience and whatnot and it's actually quite common in our life that we don't think about it.
 
-(40:29):
+**Brandon Chu** (00:40:29):
 So when you long press on an app on your iPhone and it has a shortcut list of things you could do quicker. Right? Okay. Say if you long press your email app, it'll probably say create new email as one of them. That's an extension. That's iOS saying, "Hey, Gmail app. I'm going to give you the ability to actually deep link this experience into your app through our operating system." Right? Someone actually had to design that idea, that user experience and we just take it for granted because that's how it works. Right? But there's so many crazy decisions there about, well, if you go too far, you give Google too much control there and they could do some really messed up stuff. Or if you don't go far enough, then it's really just lame. It's not actually powerful. And so it's a really interesting domain.
 
 **Lenny** (00:41:18):
@@ -318,13 +317,13 @@ I want to chat about the PM career track, but maybe before we get into that, I k
 **Brandon Chu** (00:41:39):
 I actually say the first thing is as a PM, your psychology has to really change around your own validation. So usually, you can build a product, ship it, customers tell you if it's good or not. The cycles for platform work are five to 10 odd times longer. You're maybe changing something on the infrastructure level, then opening up an API and then doing an alpha period for the API where developers now build on that and test things. And then you move into a beta. And then finally, two years later, some end customer actually uses that app, right, for this. And you're not designing actually the end user's experience. You're designing a canvas for developers to build their own creative ideas on. And it's just a very different type of work. And so I would say that's the first thing psychologically is be prepared for those much longer cycles.
 
-(42:29):
+**Brandon Chu** (00:42:29):
 Surround yourself with people on your teams that find ways to enjoy that process and also find ways to celebrate rewards along the way like we would, not rewards, but celebrate shipping things along the way. When that API went into alpha, there's no press release, but how do you make the team feel amazing about that work? Right? You have to tell the big narrative about this is going to change how merchants actually get different apps in these areas or whatnot. And here's some of the crazy things that we're seeing in the early adoption, et cetera. So that's my main thing on psychology. I'd say in terms of preparing yourself, you really have to think about before you even get into the technical or design execution of any particular platform area, really think about the principles behind the platform that you're building. So an example, and then a contrast with Shopify's, in Amazon's platform, I'm making this up, but I assume that a pretty big important intro principle is that if there's ever a toss up between deciding between the seller and the buyer, the consumer, we're going to decide with the consumer. Right?
 
-(43:40):
+**Brandon Chu** (00:43:40):
 That's why every time you refund something on Amazon, anytime you got a complaint, send you another one. Right? They made that trade off to be a consumer focused platform and obviously, that's been amazing for them, but you also hear the contrasting stories of sellers that are really pissed off Amazon that have ruined their businesses and whatnot. So not to hate on that, but that's a second order effect of that decision. In Shopify's case, we are here to support entrepreneurs and businesses in making their dreams come true and creating independence. And that is sometimes at the cost of developers on our platform. And so sometimes we may make a data policy change saying, "Hey. It's more important that the merchant has access to this data across apps. And it's important that actually you push that data back in Shopify so that you don't hold that data back so that this other app can't use it."
 
-(44:33):
+**Brandon Chu** (00:44:33):
 And now we're sending the same end customer two marketing texts when they've already opted out of marketing texts or something like that. And so this is where you have to understand those principles and the stack rank of the constituents there to be able to make good policy and design choices. And I think it's something that if you're not conscious of early as a platform PM, you will blow up some stuff or there will be some bad instances that come up or you'll get blocked by the CEO or whatever on the day before it launches, which has happened to me.
 
 **Lenny** (00:45:07):
@@ -333,7 +332,7 @@ Oh, no. This sounds like a very hard place to be in an organization, building a 
 **Brandon Chu** (00:45:32):
 That's a really tough question. I think if you have any particular interest in the types of problems that you solve, I'd give you a little snapshot of the things you think about as a platform PM. If that stuff gets you really interested, then follow that guy. I don't think it's either, or I don't think one is better than the other. I think they're completely different types of problem domains. I don't think it's also a one way door. I'd say even if you do primarily user facing or consumer facing side of the product, you're going to be consuming things on some platform somewhere, whether it's an internal API or a third party or whatnot. So you're going to experience platforms good and bad. Right? And so you'll learn about it. And then alternatively on the platform side, you're going to be designing the canvas and you're going to see what gets built there and you're going to learn what are good and bad bounds of not a single user experience, but a universe of user experiences that are possible.
 
-(46:26):
+**Brandon Chu** (00:46:26):
 If you create a UI kit or something like that, you're going to see the good and the bad that comes out of that UI kit being given to the third party ecosystem and you'll learn about consumer. And so I also think oscillating between them is an amazing experience too, because there are really long cycles and platform work. And sometimes it's nice to ship and iterate and grow week over week and talk to your users about every single feature that you're shipping every other week. And that's so fun in different ways. And so I think having both is actually the right goal in both experiences.
 
 **Lenny** (00:47:00):
@@ -342,7 +341,7 @@ To zoom out a little bit and as a final question, if you could suggest just one 
 **Brandon Chu** (00:47:13):
 Everyone has so many different backgrounds, but I'd say overall, based on most PMs that I've met, I'd say, look, it is hard to do when you are a PM somewhere, but do a legitimate side hustle, found a company on the side and learn everything else. Because I think sometimes you're in this silo of your feature, your area or whatnot. And you forget what it means to sell something to a customer, what it means to support a product, what it means to ship something and get destroyed because it doesn't even work or something like that. And so I think it humbles you a bit. It reminds you of how hard it is to build software and how many people it takes to do that well. And especially if you're not in technical, really lean into it and build something simple, learn how to build something simple for yourself, demystify the technology.
 
-(48:03):
+**Brandon Chu** (00:48:03):
 That experience will take you far. I love telling people that literally don't even know what HTML is or something like that, which I was one of those people that from right now over the weekend, you could build a clone of Twitter using a tutorial on Rails or something like that. You can do it. You may not know everything that's actually happening, right? But you could actually get that deployed and it'll work and it'll blow your mind that you did that. And I think once people break through that wall, when they're nontechnical, I think the momentum builds from there and so the side hustle and then also break technical walls or obscurity is what I would recommend.
 
 **Lenny** (00:48:43):

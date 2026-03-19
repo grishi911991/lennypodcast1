@@ -14,13 +14,12 @@ word_count: 17789
 **Sriram Krishnan** (00:00:00):
 I hate Jobs-to-be-Done, I think it is a terrible framework, I think no successful company has ever been built on top of JTBD and if you pick JTBD, you're probably doomed and I'll give you an example. When you sign up for Instagram right now, when you sign up for Facebook for many, many years, Facebook knew that it needed to get you to 10 friends in 14 days. If you got your 10 friends in 14 days, you were probably going to use Facebook. So it'd be like, "Well, we're going to throw every tool we have at our disposal to get you to 10 friends and 14 days."
 
-(00:00:23):
+**Sriram Krishnan** (00:00:23):
 So if you signed up for Facebook for many, many years, you'll get this little thing called People You May Know. Then you'll have this person who just signed up for Facebook, you go, "Why I'm seeing this person?" It's not because you need a friend, because they need a friend. So what Facebook did was it made your experience slightly worse to make that person's experience slightly better. This was performing no job for you, it was trying to perform a job for them.
 
 **Lenny** (00:00:49):
 Welcome to Lenny's Podcast where I interview world-class product leaders and growth experts to learn from their hardware and experiences building and growing today's most successful products. Today for the first time ever, I've got two guests, Aarthi Ramamurthy and Sriram Krishnan, both former product managers who between them worked at basically every major tech company including Netflix, Meta, Snap, Twitter, Microsoft, even Clubhouse. Sriram is now a partner at a16z. They're actually married and both individually amazing. Together they host the Aarthi and Sriram Good Time Show, which started on Clubhouse, it's now on YouTube and famously they had Elon Musk on back in the day, which led to Clubhouse's crazy rocket ship growth, which we definitely touch on.
 
-(00:01:32):
 **Aarthi Ramamurthy** (00:04:20):
 Thank you. Thanks so much for having us, Lenny. This is a bucket list thing because we are on Lenny's Podcast.
 
@@ -57,7 +56,6 @@ Speaking of Elon, I was always curious, how did you actually get him on the show
 **Sriram Krishnan** (00:06:18):
 Well, I think it's actually similar to how a lot of good things in my career have happened, which is I just had a conversation on the internet. I have this whole thing where I do think a lot of people trying to get ahead in their career, especially in technology, should just write cold emails, cold DMs, notes, put out content, et cetera and that leads to good things.
 
-(00:06:39):
 In Elon's case actually, what wound up happening was a few years ago, he DMed me out of the blue. At the time, I was working at Twitter and I think he saw something I'd written and wanted something from the company and I think he went through the org chart and he DMed me. And I was like, "Well, I'd love to help you," and he sent me his phone number. And I called him and I was like, "Is this [inaudible 00:07:00] and we had a conversation and we built up a relationship after that. This was when Clubhouse first came on the scene and I was like, "Well, who do we get on?" and Elon hadn't done a lot of press appearances, I think he's done a lot more since then obviously, and I texted him and he was like, "I'm game," and the rest is history.
 
 **Lenny** (00:07:20):
@@ -93,10 +91,10 @@ And I've done two startups. The second one I did, three years in, we still sort 
 **Sriram Krishnan** (00:10:56):
 Yeah. The broader question of how do social products acquire the users is super interesting. One of my favorite pieces written on this is Eugene Wei's Status as a Service. Eugene should absolutely be on your podcast someday. It's a 10,000 word piece, which is amazing and highly suggest people read it. But one of the key takeaways from that piece is the idea that when you have a new network, think of it as a new country, you want the high status people and high status mean they're interesting, people want to be where they are in some shape or form because they have money, they're smart, they're cool, they're good-looking, whatever it may be and you want to get them onto your network. And there's exactly an interesting corollary that they're often underserved by other existing platforms. And because if they're already well-served, they wouldn't want to move to you.
 
-(00:11:43):
+**Sriram Krishnan** (00:11:43):
 And Eugene doesn't talk about it, but if I look at say the history of all the three, four large social media companies, you've seen this pattern. For example, they've often each had a breakout set of stars who are unique to the platform. For example, if you look at say Snapchat, you had folks like Kylie Jenner who really broke out first. If you look at Instagram, I would think The Rock, Cristiano Ronaldo, a lot of others are organic to Instagram. But let's say you get to TikTok. One of the things you'll see is a lot of the folks from the Instagram world rarely move to TikTok and there's a couple of reasons. One, they didn't really need to because they were already popular on some of these other existing platforms, but two, TikTok actually took advantage of a different set of skillsets. People who are really good on video, people who could dance, be funny. And so you saw the rise of Charli D'Amelio and Addison and so many others who are different.
 
-(00:12:31):
+**Sriram Krishnan** (00:12:31):
 So every single time, I think you need to go after a set of people who are high status who are also underserved. So coming back to Clubhouse, I think one of the interesting things is I think these celebrities are super interesting, but what is more interesting for me is all the homegrown folks. I actually consider us as a part of that, we would not be here doing the show if it wasn't for Clubhouse. There are many folks who had that original launch using the platform, so I think for folks here who are thinking about social platforms, it's interesting about okay, you need interesting people from elsewhere, but you also need homegrown talent. And by the way, you are a perfect example of this phenomenon because you are Substack's homegrown talent and I think you bring a lot of value to Substack. And there are a lot of people with huge newsletters, et cetera, but I think your rise and your popularity is so tied to Substack now and that's actually a great example of all of this.
 
 **Lenny** (00:13:25):
@@ -135,13 +133,13 @@ Yeah. They're up there. So you mentioned the chat with Elon and how you're very 
 **Aarthi Ramamurthy** (00:14:32):
 Let me take a small stab at it. Look, I think it's also very personal to our context and our upbringing. For us, Sriram and I came from a fairly middle class family in India, this city in India that most people here won't probably know. And we grew up really liking computers but didn't have access to a computer for a longest time. In both our cases, our parents bought us our first computers after saving money for it and it was a hard thing. And when we eventually got onto it and started learning to write code, we met each other online. We're dating ourselves now, but we met on Yahoo Messenger back in the day and we worked on this nerdy coding project, that's how we connected. So technology and computers have given us everything.
 
-(00:15:19):
+**Aarthi Ramamurthy** (00:15:19):
 Our first jobs were at Microsoft, we built developer tools and platforms. If you were in our shoes, you would feel the same way too. Tech has given us so much. And so for us to come here all the way from India, through multiple cities, we lived in Seattle and then here, the Bay Area, I've started tech companies, it is a bit frustrating to see the other viewpoint because you can see how much it has uplifted people, careers, lives, but also just from what we've been able to work on, what we've seen our friends work on and ship and put out there, it has dramatically moved the needle. And so for us, we are the living testament of tech actually helping us and help us do better, so I don't even see the other viewpoint from like, why wouldn't you be optimistic about technology? I don't get it.
 
 **Sriram Krishnan** (00:16:10):
 Yeah. I think the personal part was really core. I think there's generally two schools of thought. One school of thought, I would broadly write up as things are getting worse, technology is making things worse and we should all do less, build less. And then the other school of thought, which I think I subscribe to, is technology is not perfect, the impact technology is definitely uneven, but pretty much most of the good things in the world over the last 100, 200 years are responsible for it. And we can have a whole long discussion about the evidence why and we have lots of very fancy sounding intellectual theories as to why, but at the heart of it is what Aarthi said, if it wasn't for tech, we wouldn't be here, we wouldn't be doing this.
 
-(00:16:45):
+**Sriram Krishnan** (00:16:45):
 I suspect a lot of folks who are listening to this wouldn't be able to listen to it, wouldn't have the opportunities they have or have the opportunities we have. It is a great level up. My dad pretty much had the same job for his entire life, essentially from age 25 till the time he retired and there was really no easy path out for him. And I imagine like, "Hey, if he was born 40 years later and he had a laptop and an internet connection and could get on GitHub, here are opportunities that would be just impossible, even 30, 40 years ago and that's all from technology." So I think that's at the heart of it, it's the best thing we have of getting ahead.
 
 **Lenny** (00:17:21):
@@ -156,31 +154,31 @@ Yeah, I love that the richest people have the same phone as me and nothing they 
 **Aarthi Ramamurthy** (00:18:54):
 Sriram has way more structured thoughts on this and honestly, he's way better at this than I've ever been. He's basically slowly corrupted me and brought me to the dark side. But what I have come to believe and this differs from what I used to believe is especially if you're working in a big company, you are one of the many thousands of employees in there. Generally what you get told is, "Hey, just ship really good products, put your head down, go to work. The products will speak for themselves. That's just how it's going to work. Don't do this whole personal branding and all of that stuff. It's such a distraction," and that's generally what you're told.
 
-(00:19:34):
+**Aarthi Ramamurthy** (00:19:34):
 Most of my career I was like, "Yeah, of course that makes sense, that's kind of what you do." But I've come to realize that that is just not true and this might be a controversial opinion, but you have to get out there and build your own brand. You have to figure out what you stand for, what your core values are, what you believe in, what you think you want to do, what your next career trajectory is going to look like. All of that is just up to you. It's not up to the company to figure it out for you, it's not up to anybody else, it's just up to you.
 
-(00:20:05):
+**Aarthi Ramamurthy** (00:20:05):
 And I think building a personal brand is looked down upon so much that people think of it as a dirty word. It's like, "No, you can't do that." "Oh, look at this person who's branding themselves," kind of thing. But I almost see it as what distinguishes you from everybody else and that is not so much saying something that you're not good at or touting yourself more, it's really about highlighting, "I'm really good at this thing and I want to talk about this thing and I want to do videos about it or write about it or tweet about it." Whatever is your forum, you have to put yourself out there.
 
 **Sriram Krishnan** (00:20:43):
 I mean this is probably one of the most important things that somebody can do and I spent... no, we spent years slowly climbing the corporate ranks. We were junior product managers, IC product managers, senior product managers, slowly climbed the ranks and ran teams, et cetera. And I spent years just thinking that all I need to do is put my head down, do my job really well and that was it. But then I looked around and I suspect a lot of listeners here probably have the same feeling that some sort of people were getting way more opportunities, some sort of people are way farther ahead even though I was mostly sure that somebody else was doing a better job and I was trying to understand why. And I think building a network, which I'll try and define because I think a lot of people have assumption of what it is, is at the heart of this. So building a network is very simply having relationships with human beings. And let's start off by saying first of all, these have to be authentic, genuine relationships.
 
-(00:21:29):
+**Sriram Krishnan** (00:21:29):
 One thing, it drives me crazy when somebody will come and say, "I'm here to network." I'm like, "I don't know what that word means." So all you're trying to do is have authentic, genuine relationship with people and expecting nothing in return, so that's great. And then people are like, "Oh, well that's awesome, but I'm a senior... for example, I was a senior PM at Microsoft for a bunch of time and then kind of similar at Facebook for a bunch of time, you're like, "Well, what does it mean? I'm here, I'm going to my meetings, I'm doing my day, its only so many hours." I'll be like, "Well, let's start off with go and meet every single peer that you have you don't directly meet with. Go get coffee with them and ask them, 'Hey.' Have no agenda. Just ask them what's going on in their life, who are they, what their life story is and then who are a couple of interesting people that you should meet with? Go talk to your manager and go talk to their peers."
 
-(00:22:14):
+**Sriram Krishnan** (00:22:14):
 Super important, by the way, your manager, peer relations are super important. Go have a coffee with them and they'd be like, "Great, I'm love to meet this person." Then when I joined at Facebook, I was notorious for being the person who sent a cold email to every single Facebook leader. And I'd be like, "Hey, I'm new here, I want to meet. Let's grab coffee," and everybody will say as everyone is a new person and always asking the same thing, which I'll be like, I show up, I'll tell them my story, I'll ask for their story. I'll be like, "What are you folks focused on? How can I help?" Again, no expectation of anything in return. And then I'll be like, "Who else should I talk to?"
 
-(00:22:42):
+**Sriram Krishnan** (00:22:42):
 You do this, you do two coffees a week and literally just ask me two hours a week, everyone has two hours a week, it'll start compounding over overtime and time. And then as the years go by, you keep in touch with the people you used to work with you, these folks will go to other places, five years, six years go by, you start in your mid-20s or late 20s and you know hundreds of people all over. And the important thing about this is that it is a resource in so many different places. For example, one, if you ever need help, you're trying to look for a new role or you're trying to be like, "Hey, I want to hire this person, who knows something about this person?" or, "I want a new role. Who's looking for something?" that network becomes your key resource.
 
-(00:23:21):
+**Sriram Krishnan** (00:23:21):
 Now what I think a lot of people don't do, it's just simple things. Number one is often people just have a great meeting with a peer and then they will never ever follow up. I'm sure a lot of us have the amazing first introduction email they never followed up, don't do that. I try and make it a point to make sure I always meet them once a year, once every six months. I'll just leave a note, "Hey, what's up?" And the other key part is expecting nothing in return. And generally people are very good at reading other people and if you go and being like, "Hey, I just want to meet you because I want a job or I'm here to network," whatever that means, they don't want to meet you. Just go and be very curious about who they are and try and help them. And you'll be surprised wherever you start, within a year, two years, you'll know hundreds of people who you can tap into, so I think that is super powerful. That's just building relationships.
 
-(00:24:05):
+**Sriram Krishnan** (00:24:05):
 The other part is brand building. Both Aarthi and I at different points in our career have gotten feedback in our job saying, "Oh, with Sriram and Aarthi, it's brand build too much, et cetera." I have learned that that is terrible feedback and to totally ignore that and if anybody hears anything like that, just totally ignore that. The things that work well for me and a lot of others is putting yourself out there and that can be anything. That can be like you make a presentation internally, you write tweets, you're prolific on GitHub, you make a YouTube video, it doesn't really matter, but put yourself out there because the internet rewards people being out there. And what happens when you put yourself out there? It's a Bat-Signal. It's telling people that, "Hey, I'm here, this is my body of work," and you know what the internet does? It'll send amazing people to you.
 
-(00:24:45):
+**Sriram Krishnan** (00:24:45):
 You'd be amazed how often somebody just have a random great Twitter thread with no followers and somebody super interesting will email them and that leads to amazing things happening, it encourages serendipity. So over the years, I wish I had listened less to people who said I should not do this and listened more to the people who said I should do this more.
 
 **Aarthi Ramamurthy** (00:25:02):
@@ -231,10 +229,10 @@ That's beautiful.
 **Sriram Krishnan** (00:28:51):
 The woman I married, ladies and gentlemen, right there. You marry the right person, everything else becomes [inaudible 00:28:56]. I haven't really talked about this before and I'll keep some of this slightly hidden, but I think the heart of it is I'm just curious about people, I'm just dumb about a lot of things. And I don't mean it as this false modesty way, I know a lot of folks are smarter than me. Lenny obviously is so much smarter than me at writing a Substack newsletter, it's just evident, Andrew Huberman is great at... Brian Armstrong great at building a crypto company, all these folks just evident. But what I realized is a lot of folks sometimes just want to be with other amazing peers. And one sort of hack I built over the years, I was like, "All right, let me just bring interesting people together."
 
-(00:29:34):
+**Sriram Krishnan** (00:29:34):
 So I bring them in, let's just say various kinds of online communities, they're probably over 100 at this point. And I say, "Okay. You trust me, you trust me and I make the rules." Everyone keeps some level of confidence, everyone is a peer, they're all accomplished in their own way, no one is rude or mean or goes off the rails. So I'm a party host, so I'm like, "Okay listen, nobody is going to get super crazy over here," but I'm also curating. I'm like, "Well, I need somebody super thoughtful, I need somebody who's a little controversial, I need somebody who's funny, I need somebody who's like the celebrity... I'm trying to put together, engineer the right vibe or the right atmosphere, but digitally, I'm very anti-social in person. And some of these just happen over time. You put together the group of people and they hang out online and over times, you have a very famous CEO becoming best friends with somebody in their early 20s who's just getting started just because they're in the same space together.
 
-(00:30:35):
+**Sriram Krishnan** (00:30:35):
 So I love creating those online spaces and I think it's something anybody here listening can do. Just take some of your favorite people, stick them in a WhatsApp group or a Telegram group or a Slack channel... which is by the way, Lenny's Slack, highly, highly recommend it. Lenny is great at that. But yours has hundreds of thousands of people and I think sometimes there's an intimacy from having smaller groups, like 5 people, 10 people like a shared space and then kick it off. And you'll be amazed of after a year or two, of how much intimacy and how much connection where sometimes people open up about losing their jobs or having a divorce or something really personal and intense just because of the shared trust. And I think there's something very heartwarming and fulfilling about being able to facilitate some of that.
 
 **Lenny** (00:31:22):
@@ -243,25 +241,24 @@ I want to dig into that a little bit more. You've built these incredible communi
 **Aarthi Ramamurthy** (00:31:38):
 Find the niche, start really small and find the niche. I think oftentimes I've seen other startup founders and I invest and advise in a lot of early stage companies. I went through Y Combinator, so I go back to YC as much as I can and go help out folks. But oftentimes I'll see people starting companies or founders coming in and being like, "I'm going to build this product that is going to cater to this community. I'm going to build this world's largest community off this kind of thing," and it almost starts at this super scaled version and then they set themselves up for failure.
 
-(00:32:14):
+**Aarthi Ramamurthy** (00:32:14):
 You're almost better off doing these small, niche, non-scalable things to go find these oddball set of people who are doing this, who are really interested in this one thing and kind of scale from there and grow from there. And I think that's one big thing that when you're starting to build a community, don't start to build this super scaled community. Start with few people who are passionate about a particular problem and want to get together kind of thing. Start there. Two, I think people, and this might be a controversial thing, but I often think people don't think through monetization. If you're a community builder early on, start thinking about, if you're truly focused on this as a business, how would you actually make money off of it?
 
-(00:32:55):
+**Aarthi Ramamurthy** (00:32:55):
 Oftentimes they hit some sort of scale and be like, "Crap, now what do I do? And then they're try all these options, they will have some churn and then they're like, "Oh no, but I thought this was a very sticky community." I'm like, "Yes, but it's not as sticky as this particular price tag." And so you have to start thinking through, if we hit a particular velocity, what is that going to look like? What are the things that I'm going to unlock. And think through monetization a little bit ahead of time before it comes in and becomes a crutch rather than a weapon that you can go leverage.
 
 **Sriram Krishnan** (00:33:24):
 But I want to say, Aarthi is kind of the creator of Facebook Stars and of so much of the thinking there and I can see her go super deep on this. Of course on everything she said, I have a slightly different framework. First of all, I really don't like the word community because the word community, the word networking, the word platform is a little abstract and it can mean a lot of things. And I like to think of things like a dinner party or church or things that seem more tangible and people know, "Okay, I know exactly what that is." So when I think of a community or starting one, I think first of all, it's a party. And you're first starting off, you're like, "All right, what is a vibe?"
 
-(00:33:57):
+**Sriram Krishnan** (00:33:57):
 For example and this is also true for every social media platform where if you can be a crazy, people are dancing on bars, having a great time, getting really drunk party or you can have a really formal dinner where everyone is seated, there is plates with name tags and there's a clinking of glasses and you have to dress up. And they're both fine, they're both fun in their own way, but you need to tell people, as the host, which one it is. And by the way, I think one of the things that Twitter didn't get right in the original days which some of the other apps did, it never told people what kind of party it was. It like, "Are we going to Michelin star restaurant where sit down or it's a sports bar after the Super Bowl and you can go crazy?" And if you don't do that, people make up their own rules. That's number one.
 
-(00:34:37):
+**Sriram Krishnan** (00:34:37):
 The second part is as the host, you have to curate the original set of people and you need a mix, this is super important. I think sometimes people do this thing where they either optimize for "interesting famous people" or they get the most talkative lot of people. And I actually read a bunch of books on hosting great dinner parties, I actually have some interesting suggestions there and it'll say like, "Well, you need a mix." For example, in any organization, let's say you're the VP that everyone knows about, but that VP doesn't have the time to maybe participate on a WhatsApp channel or a Slack channel and chit-chat all the time or show up for everything. And then maybe you need the really boisterous young BD exec who's out and about and meeting everybody. You need that person, you need somebody who's quiet and thoughtful. You need to merge different kinds of energy and that's almost an alchemy and that's more art than science. You have to start there.
 
-(00:35:27):
 Third I think is as the host, you have to have a sixth sense of how is a community feeling at any given point in time? Are two people dominating the conversation? That person hasn't said anything in a while. One of the things I like to when somebody joins a group or one of these places, I try and get them into a question which they will feel happy about because you know what happens the very first time you walk into a party? You look around, you're like, "I don't know anybody here. Oh gosh, okay. I know this one person and I'm going to go talk to them," and you just feel nervous. I'm trying to break that. For example, if you walk in a place and you didn't know anybody, Lenny is actually very good at being social, but I'd be like, "Hey. Lenny has one of the most popular things on Substack and he just wrote [inaudible 00:36:04]. I'm just giving you an opening, you to feel comfortable and that's another part.
 
-(00:36:08):
+**Sriram Krishnan** (00:36:08):
 The third part I love is rituals and religions do a great job of this, which is do something every month. There's a little group I hosted some of my friends and during all of COVID, we did a Zoom meeting every Tuesday evening. And that was a ritual, it had nothing, it's just Zoom meeting with a bunch of friends, people can share-
 
 **Aarthi Ramamurthy** (00:36:23):
@@ -295,10 +292,10 @@ Wait, I feel like Sriram's bar is so low for-
 **Sriram Krishnan** (00:39:55):
 Dude, no, this is really important because I think what stops a lot of people is, I've had probably 100 plus conversations where somebody who's incredibly accomplished will come to me and they'll be like, "Hey, I want to get on Twitter, I want write content or I want to Substack or I want to do a podcast." I'm like, "Great." They're like, "But I don't know what to say, I look dumb, I don't want to get judged." But I'm like, "No, you're so accomplished," and it is the fear of being judged that so often stops people. So whenever I hear that word cringe, I'm like, "No, no, no, that's actually fine, you're fine. You'll figure it out," and here's why I say that.
 
-(00:40:30):
+**Sriram Krishnan** (00:40:30):
 Number one is what the most important thing and even, listen, if you just remember one thing from this whole thing is just get started and do something every single day. And this sounds so basic, like Aarthi and I have is a running joke where it's like it's diet and exercise is what we say. It's like we are talking to people about how do you get healthy and you have the 100 different things you can do or podcasts you can listen to, but most of it's like, "Well, diet and exercise." And with creating content, diet and exercise, you just write a piece of content every single day because what's going to happen is it builds muscle, it gets you familiar with the medium and you start understanding what works in that medium and what doesn't and you start building reps.
 
-(00:41:08):
+**Sriram Krishnan** (00:41:08):
 You know who never works out in my opinion? Is somebody who'll think for weeks, build up an amazing tweetstorm, blog post, newsletter, whatever it may be and then stops because the effort is so high. So I'm like, "One, do something every single day." The second part of it is, I actually think you don't have to talk about what you accomplish, you only have to talk about you. And by the way, this is going to sound very froufrou, but you are the best you out there. So for example-
 
 **Aarthi Ramamurthy** (00:41:33):
@@ -322,7 +319,7 @@ But everybody has that, whether you say it out loud or not.
 **Sriram Krishnan** (00:43:15):
 Well, I'll give you a story. So I spent years, I'd be like, "I'm a PM leader, I run organization, I should write smart PM things. I should write the kinds of things that Lenny writes." For example, I'll say that, "Lenny's Post the other week from Duolingo is... I was so jealous. I was like, "Man, this is the kind of content... I would be like, "It's amazing, banger post." But the problem was when you start doing that, you start censoring yourself. And I'll say, I've written a lot of posts over the years and I'll try and sound smart, I have a great intellectual framework in some of this work, but you know what my most popular post and tweetstorm of all time is? It is how to write a cold email.
 
-(00:43:48):
+**Sriram Krishnan** (00:43:48):
 And when I wrote that tweetstorm, I was like, "Man, I'm going to sound so dumb," because Lenny doesn't need to know how to write a cold email and neither does the VCs I work with, everyone knows that. But the thing is, what is obvious to you and may seem cringey to your peers is definitely not obvious to a lot of people and they will connect to you, they will relate to you. When somebody says like, "Well, is it too basic? How do I get started with my job?" I'm like, "No, there's a lot of people who this is not obvious to," and I'll just put myself out there and what's the worst thing? Somebody thinks you're moron? That's fine. You put some new piece of content out there the next day and they'll fix it or you can just ignore that.
 
 **Lenny** (00:44:23):
@@ -340,7 +337,7 @@ Yeah. I actually think you make a very interesting point, which is I think a lot
 **Aarthi Ramamurthy** (00:45:14):
 And also for that kind of content, everyone can tell. I think it just comes off as not authentic. I mean I feel like the universe figures itself out over time, but I do think there is a level of, just because Sriram thinks no content is cringey does not mean people all feel that way. You can't just magically just wipe that out. I feel like everyone just feels that way, whether or not you say it out loud. I do think there is a process of iteration and acknowledging that, "Yeah, okay, this is bad, but I'm going to put this out there anyway and we'll just keep working on this," and coming back to it.
 
-(00:45:46):
+**Aarthi Ramamurthy** (00:45:46):
 I really appreciate people who would just do that and just keep coming back to it every day and like Rocky style, chip away at things. I really have appreciation for those folks because it's hard. I've realized over time that everyone is deeply feeling as if they're imposters and we talked about this. Imposter syndrome is so real, it is so gut-wrenchingly real that it's not just every one person, it's most people I think. So to be able to overcome that threshold and look at your amazing peers and your seniors and everybody else and then still be able to put yourself out there, I think we have to really appreciate that and help them go iterate and just get better over time.
 
 **Sriram Krishnan** (00:46:27):
@@ -352,7 +349,7 @@ Wow, look at Sriram.
 **Sriram Krishnan** (00:46:42):
 ... I'm sorry LinkedIn folks. And it was one of the things about how do you set product strategy as an organization and I was like, I called them, I was like, "Dude, come on. You're four years into your role, nobody believes that you actually are driving this from a place of actually really knowing it. And that is fine if you're learning, but you are trying to project this person you're not." But the thing which I was talking to him, I was like, "I know you've done this amazing deep dive on this other niche topic. You've gone out, you read all the posts, go write about that because you are an expert legitimately in something you think is niche, as opposed to a fake expert on this other thing you want to be."
 
-(00:47:17):
+**Sriram Krishnan** (00:47:17):
 He went and wrote this follow-up post on something very niche and that went really popular because the truth is, there's not a lot of great content out there, especially great content from people who actually done the thing. You'd be surprised how niche you can be, but if you actually done the work, talk to a people, aggregated some posts, people come seek you out and you don't have to do it. So anyway, so lots of LARPing, lots of cringey LinkedIn content for sure.
 
 **Lenny** (00:47:43):
@@ -361,28 +358,27 @@ Just to close this out, I 100% agree with the idea that people should be just tr
 **Aarthi Ramamurthy** (00:48:01):
 Oh, yeah. We have and I still, I don't know about Sriram. Sriram comes off as so much more confident and has so much gravitas that nobody ever thinks of it, but we both do, we both deeply have imposter syndrome. Every single day, anything we do, we look at ourselves, we are creators, we have this show on YouTube and then we look around at everybody else who have millions of subscribers and followers and everything and we are like, "Why are we creators? This is not a thing. We should not be doing this stuff. I just think people haven't been honest with us on how much we suck." It's like you have these loops in your head and then every once in a while, you'll see a comment being like, "This was amazing. I just had to stop doing what I was doing to listen to this whole thing. It was so valuable for me." And you're like, "Oh, okay. We are not all the bad. That's, I think, okay."
 
-(00:48:48):
+**Aarthi Ramamurthy** (00:48:48):
 So we go through this a lot. For the longest time, I had really severe imposter syndrome through school, college, getting into Microsoft. Even after I got through the Microsoft, which we were one of the youngest product managers there, I still was like, "Oh, someday they're going to figure out that this was all... they'll know the real me and they'll be like, 'Oh man, we made this mistake with her.'" And it was just such a real crippling thing for me. Even now I feel like maybe it's not 100% true, but I can kind of see the gradients there, so very real thing.
 
 **Sriram Krishnan** (00:49:27):
 Yeah, it's so true. I have a hack or a technique of how to get over imposter syndrome. But I'll just say, and this is just if folks here feel it, every new job I've been in, I have always felt that I didn't deserve to be there and I mean I genuinely. When I joined Microsoft, I was a young student, I was like, "I don't know anything. These folks are professional, they've been doing this job for years." When I moved to the US I said, "Look, my accent is super intense, I'm Indian, these folks have been doing this for many years, they have very different lifestyles, I don't know what I'm doing here." When I move to Silicon Valley, I got no hired by probably four or five different companies and one of them told me, "You work for Microsoft so you can't really cut it in Silicon Valley because you're from Seattle," which I'll never forget.
 
-(00:50:07):
+**Sriram Krishnan** (00:50:07):
 And I look at the person from LinkedIn from time to time, I'm very typically like, "Well, I've cut it now," and I'm very petty that way. And then of course and then when I start running large organizations, several hundred people or more, I was like, "I've never done this before." I'm in a meeting, everyone is looking to me, "Do they know that I've not done this before? Because I haven't done this before and can they tell?" And it's every step of the way. So it just pushes every step of the way and in the beginning, it was quite crippling, but over time, you build things to help you. And I think for those listening, if you feel this way, the thing I've learned to do is you have to retreat to a place where you feel real mastery of. So for example, when I was at Microsoft, I was like, "Well, I don't speak the language very well, English," and I had an accent, et cetera, but I knew that I was the most online developer person out there.
 
-(00:50:57):
+**Sriram Krishnan** (00:50:57):
 I knew every single online community, I was very plugged into open source, so in every meeting when the topic would come to, "Hey, what is happening with Ruby on Rails?" I was like, "I know this better than everybody else," and I learned to put together a presentation. Because then you start with the base of something that you feel super comfortable in and you build from that. And what you realize when you build from that is you are like, "Oh, actually you know what? People really respect that and they react to that." And I also learned not to do other things. For example, for them for years where I would listen to people from a certain academic background or I'll be like, "I wish I could do slide decks like they could," or, "I wish I could have these intentional... but I was like, "That doesn't really matter. You just need to come from a place where you are confident you've done the work."
 
-(00:51:39):
 So if you folks are listening and you feel imposter syndrome, next time you walk into a meeting, just think about, "Okay, this is a place where I know I spend so many nights and weekends," and it can be super tiny, it can be one little button, one customer, but you've done the work, you've had multiple conversations, it is [inaudible 00:51:54]. And you start from there, you talk about that and you build out from that and you will feel comfortable. So I've done that in pretty much every role now and I still catch myself doing-
 
 **Aarthi Ramamurthy** (00:52:03):
 Yeah, I think for me, when I was a first time founder, I definitely felt that way and there was all this, at that time, which was conventional wisdom. Nobody we knew at that time were founders, it's not our friend circle, they all worked in medium to big companies. My family, nobody has ever been a founder, entrepreneur, it's not a thing. And so when I started this I was like, "Oh my God, I'm making a mistake." But then you read all these people tweeting or writing posts, being like, "If you're a founder you'll be really good at fundraising. Best founders learn how to... I sucked at fundraising. I was so bad at it. It was just like, "Oh, you have to be able to tell your story."
 
-(00:52:41):
+**Aarthi Ramamurthy** (00:52:41):
 I tried. I email like 250 founders, took 85 meetings and 50 plus second meetings and then got 30 checks. This was my seed round which took eight months to close or something and I was like, "Oh my God, I'm so bad at this. I should just give up right now." And then I started building this startup and I was like, "Actually I'm really, really good at understanding customer acquisition and really trying to find creative ways to cheaply acquire customers." And I kind of started putting together playbooks on it, what I can go do there and I tried this, I tried this, then I started talking to few for our own investors and I'm like, "I don't know if your portfolio companies are finding this useful, but I tried these tactics." And they were like, "Oh my God, I'd never heard of that."
 
-(00:53:28):
+**Aarthi Ramamurthy** (00:53:28):
 And so I realized that that's the one place I could be really good at and I can grow my business in a really profitable way very quickly. And then investors started talking to me about other companies and all of that stuff and it became a thing and that helped me get more confidence over time. It was like, who cares if I can't do these other things? I can do these few things and this is really, really important to build a sustainable business and I think I can do that. And that for me kind of helped me get over it. It's not anyone telling me, "Don't worry, you'll be good at it," that never helped, it was just I had to do it myself to figure it out.
 
 **Lenny** (00:54:02):
@@ -391,7 +387,7 @@ It's interesting both of your pieces of advice is find the thing you're actually
 **Sriram Krishnan** (00:54:21):
 That's actually such a profound point and I wish somebody had told me that earlier in my career because early in my career, I would get all this advice like, "Oh, Sriram is too loud and too boisterous." And the thing is, nobody I know has ever become successful by trying to fix their weaknesses, it's just impossible. The only way you succeed is one, you might need to mitigate some of them, especially if they're really, really holding you back. But you have to lean into your strengths, which is a weird thing because I think when we do performance feedback, it's feedback and so much time we are like, "Well, these are all the good things and then let's talk about the ways you know can improve."
 
-(00:54:53):
+**Sriram Krishnan** (00:54:53):
 It's almost the flip time and I think if you're doing performance feedback, you'll be like, "Well, these are things you're really good at, let's make you even much better at that. Let's make you fly faster, run harder, close the deal, write better code." Oh yeah, and some people are mad at you for these things. You should watch it and maybe fix some if it's really bad, but that's not what's going to pull you ahead. It's the superpowers that's going to really pull you ahead, so let's focus on that.
 
 **Lenny** (00:55:15):
@@ -418,7 +414,7 @@ You guys are hilarious. There's something I actually along these lines I was goi
 **Sriram Krishnan** (00:56:49):
 Yeah, it's a good question. First of all, it's kind of a jarring change because you realize, "Well, I have power, but I'm also called upon to do a bunch of things," because no meeting, let's call it an exec review, let's say and you're the exec they're presenting too. It doesn't really matter what your title is. All of a sudden, you're having to do a bunch of things. You're making decisions, but you're also providing feedback, sometimes explicitly, sometimes implicitly.
 
-(00:57:10):
+**Sriram Krishnan** (00:57:10):
 You might piss off somebody by naming somebody and not naming the other person, you might piss off somebody by not inviting them to the meeting. You might have to feel like, "Well, I really want to overrule this person, but if I do, they might get mad at me." And there are so many different things which you have to keep in your head as well as like, "Is this the right path for the team, for the company," or whatever the situation is and it can be really overwhelming. And I learned a lot of how to do great exec reviews from my time at Facebook, from Zuck and from Andrew Bosworth. Andrew Bosworth, Boz, has some great posts on his site, boz.com, about how to do reviews and-
 
 **Lenny** (00:57:40):
@@ -430,19 +426,18 @@ Oh, that sounds good. He's great.
 **Sriram Krishnan** (00:57:43):
 He's great, he's fantastic. Let me know when you have him, I have some questions I want to get you to ask him. But Boz had a few ways of thinking. First of all, let's start with Zuck. Thing I loved about Zuck's exec reviews was that it was clear when you walked into the room that you are talking to one of the most powerful people on the planet. But what he did which not a lot of other people in this position do, is he would tell you what the rules of engagement were for every meeting or [inaudible 00:58:08]. He'd be like, "Look, I'm going to give you a spectrum of A, how much I care about this topic. Everything from I don't care, I don't know why you're talking to me, do I care kind of care little? I kind of care so I'm happy you're getting this update, do I really want you to do this? But you know what, if you overrule me, that's fine. All the way to I'm the founder, I'm the CEO, just do this." But he will make it clear where he stood on the spectrum.
 
-(00:58:27):
+**Sriram Krishnan** (00:58:27):
 The second thing he would make clear is why he believed the things he did. For example, the very first time I pitched him on what is the Facebook Audience Network which grew into probably one of the largest ad networks on mobile, he had all these sort of ideas, he was like, "We shouldn't do an ad network because," and he had all these opinions on, "Well, mobile ads all look terrible, they are spammy, X, Y and Z." But he was really good at articulating those to you and also saying, "Well, if you can prove me wrong on these legs of my logic tree, I will let you overrule me, unless I have a strong opinion." So when you walk in a meeting, you're like, "Well, I know the framework, I know what the dance is, do you convince him?" Or maybe there's no shot to convince him and that's fine. He's the CEO and that's fine too.
 
-(00:59:10):
+**Sriram Krishnan** (00:59:10):
 So I really learnt that it's so important to clarify for your team the framework you're operating in with you. And it's also maybe a clarifying function for yourself as so how do you actually feel about this and why do you feel like that? That's number one. The second part of it is inside a meeting, there's a few things I think you need to do which is clarify what kind of meeting is it. Is it just an update? "Great. We're just going to get an update? I'm going to listen to you, I'm going to applaud you for a job well done, I'm going to send you on your way." Or is it a decision in which case, what are the pros, cons, et cetera? There are some real big failure modes where one kind of meeting slides into another kind of meeting where somebody is like, "Why are we doing that? Is that a thing?"
 
-(00:59:46):
 And then somebody will start fighting on and people are like, "Oh gosh, we shouldn't have brought this topic at all." And everyone listening to this has probably been to one of those meetings. There's also something else which teams sometimes like to do, which is they'd be like, "Hey, we have a hard problem. We don't know what to do." They're trying to kind of push the responsibility of the [inaudible 01:00:02] from them to you which may be fine, but you should be like, "Hey, are you saying that you can't make up your mind and you want me to make up your mind for you?" You want to be very explicit because often I've seen this when there are hard decisions, teams are like, "The exec feels strongly, we don't want to know what to do," and they kind of want to push the accountability to you and here, we watch out for that a lot.
 
-(01:00:25):
+**Sriram Krishnan** (01:00:25):
 There are a lot of hygiene things we think are very important. For example, send out a pre-read before, make sure it's the right people in the room, not everybody, but not missing out key people. Make sure you're paying complete attention, make sure everyone gets a chance to talk which by the way, I was really bad at. And those things go a really long way. Oh, and one final thing, have a regular rhythm to those, so you're doing this every month, et cetera. What I hate, I stole this line from Gokul Rajaram, is the phrase, "Hero meetings." All of us have been this which is there's a big thing, there's a big review, it's probably a go/no-go, maybe it's career limiting, maybe it'll get our team funded and everyone is stressed out. You spent two weeks working on a deck and the first 20 minutes of conversation goes totally sideways because the exec thought of something. Every one of us has been one of those. Those are bad.
 
-(01:01:11):
+**Sriram Krishnan** (01:01:11):
 The way to fix that is to have a regular check in, so you have meeting every single week and becomes like you're not spending weeks, it a muscle, it's a rhythm of what you do and those are reason. Sorry, I went on a bit of a speech there.
 
 **Lenny** (01:01:21):
@@ -451,7 +446,7 @@ What I was thinking about is you two have worked at basically all the big consum
 **Aarthi Ramamurthy** (01:01:34):
 Oh, man. At a startup, I tried all kinds of things. We kind of grasp at straws and build whatever. And also I think I fell victim to, a lot of startups do this where they'll see some theme that has become a meme with investors and they'll be like, "I'm going to go build that company. I'm just going to take that technology, adopt it." You're kind of start of seeing that with AI now where it's like everything is now an AI company. Of course everyone has incorporated AI part of it is you get it, you kind of want to be in the game and be cool, but if it doesn't really fit with your product hypothesis and thesis and what your customers are asking for, don't fall for that fad.
 
-(01:02:18):
+**Aarthi Ramamurthy** (01:02:18):
 And I did stuff where I totally fell for the fad. I think I had a consumer electronics e-commerce, like a machine learning model where we rent and then recommend the right things to go buy. But then we were like, "Oh, Uber is doing this whole UberX thing where it was people having their cars and they could do this thing." And at that time, I think this whole shared ownership of stuff became such a big thing and I was like, "Oh, I'm going to do that exact thing where it's like it's less-
 
 **Lenny** (01:02:51):
@@ -517,10 +512,9 @@ Man, the kids listening to this like, "What's he talking about? What was before 
 **Sriram Krishnan** (01:06:14):
 Yeah. And this was 2005/2006, so right before the iPhone came out, the two years and we were fresh out of school, both of us worked on this. And there was basically an ID, Visual Studio, and we had an extension where you could write code on a slimmed down version of the .NET Framework and you would run apps on these small phones and these small Pocket PCs. And the team was fantastic, we're all still friends and without that, we wouldn't have our jobs or careers, so that's not the point. The point is we all knew these phones were terrible and slow and awful, but what we were told all the time was, "Listen, nobody can change this because the carriers control this market. They determined what software goes on a phone, goes on a device, so this entire ecosystem is all about competing with Blackberry."
 
-(01:06:53):
 In fact, the codename for Windows Mobile 5.0 was Crossbow and kind of a little secret which I think is kind of public now, Crossbow was a weed killer, it killed blackberries. And so the whole idea was how do you kind go after the enterprise market Blackberry and work with the carriers? And then in 2007, Steve Jobs comes out and says, "I have three launches for you, actually it's one thing." I remember texting my manager, I was like, "You have to see this keynote," because it was so obvious that this thing was going to change everybody. And everyone in Microsoft was like, "No, it's the carriers who have all the control. They will never let these devices [inaudible 01:07:32]. But actually, it turns out that's not true.
 
-(01:07:34):
+**Sriram Krishnan** (01:07:34):
 I learned two lessons from that. One is the market is bigger than all of you. You can work with the amazing team, you can work with the A plus team, A plus company, but if the market shifts, you can't overcome a bad market or a bad space. The second part is at the heart of it, if you feel some product is bad and if you feel like this new thing, it's just better to use and you can just feel it instinctly, you have to follow the instinct. Because I remember being like, "Yeah, the iPhone is cool, it feels so much better, but okay, maybe they're right, maybe it is the-
 
 **Aarthi Ramamurthy** (01:08:04):
@@ -541,10 +535,10 @@ Bombastic?
 **Sriram Krishnan** (01:09:47):
 No, balanced and give measured answer and say, "Well, every framework has good and bad ways and there are good things and bad things," and I could probably given one of those answers. No, I actually think the more fun thing to do is I'm going to say I hate Jobs-to-be-Done, I think it's a terrible framework, I think no successful company has ever been built on top of JTBD and if you pick JTBD, you're probably doomed and here's why. Let's go back to the canonical example. And there's nothing Clayton Christensen who was a legend, amazing, the milkshake, what is the idea of being the milkshake? You are a person, you go into a commute and you're like, "Hey, I'm going to get this milkshake because it's the exact right quantity and save me on my commute." But they changed it up and all of a sudden, boom, it was not serving the job and look into the thing that actually it is serving the customer for.
 
-(01:10:39):
+**Sriram Krishnan** (01:10:39):
 I'll tell you that's not how actual real companies work because in real companies there are so many different parameters. For example, maybe it is really, really hard to go build that milkshake. Maybe there's another person who opens up across the street who builds a better milkshake than you do. Maybe the cup configuration in the car changes, maybe the supply chain for milkshake changes. But in my world, let me make this more concrete, when you work in social media, there are often so many other agents in the system where you can't focus on one person's equation. I'll give you an example. When you sign up for Instagram right now, when you sign up for Facebook for many, many years, Facebook knew that it needed to get you to 10 friends in 14 days.
 
-(01:11:14):
+**Sriram Krishnan** (01:11:14):
 If you got your 10 friends in 14 days, you were probably going to use Facebook. So it'd be like, "Well, we're going to throw every tool we have at our disposal to get you to 10 friends and 14 days." So if you signed up for Facebook for many, many years, you'll get this little thing called People You May Know. Then you'll have this person who just signed up for Facebook, you go, "Why I'm seeing this person?" It's not because you need a friend, because they need a friend. So what Facebook did was it made your experience slightly worse to make that person's experience slightly better. This was performing no job for you, it was trying to perform a job for them. Was the right trade-off or not? I don't know. We had this problem at Twitter. The single best product launched for the last five years at Twitter was the introduction of the algorithmic ranking and-
 
 **Aarthi Ramamurthy** (01:11:53):
@@ -553,7 +547,6 @@ God, hearsay. Oh my God.
 **Sriram Krishnan** (01:11:53):
 ... and it saved the company and power users hated it. They're like, "I know how to control my timeline, I know who to follow," et cetera, et cetera. It turns out though, this is not built for power users. It was really built for a regular person when they sign up for Twitter to be able to give them a great experience because we knew the power users, they already have. And by the way, TikTok really great example of that. So how do you make the trade-off? Do you pick power users or do you pick a regular person? What is the trade-off between them? Jobs-to-be-Done does not tell you that.
 
-(01:12:22):
 Let me tell you this. If you go order a package from Amazon right now, five years ago or three years ago, you would've gotten an email, it'll tell you what is that package, what is in it and when it's showing up doorstep. Last couple of years, it doesn't, why? Because Amazon doesn't want Google to have that data inside Gmail system. So it is, for very, very valid competitive reasons, made your experience worse because that's the right thing do for a company. So real life and real product is all about these trade-offs and whenever I've seen people trot out JTBD, it's a tell that they actually haven't dealt with a trade-off, where you have to make one person's life slightly worse in one situation for some other interesting dynamic. Okay, I'll stop with my mini speech [inaudible 01:13:02].
 
 **Lenny** (01:13:02):
@@ -577,7 +570,7 @@ For milkshakes.
 **Sriram Krishnan** (01:13:55):
 Right, for milkshakes. Yeah, if you're starting a milkshake company, go for it. But I'll say, so people have good [inaudible 01:14:01] what is the alternate, would involve not JTBD, how do we actually figure this out? And I think a much better way and I really understand the early Facebook years, which is systems thinking. Think of all the players in the system, think of all of their incentives and how they interact with each other. So in that milkshake example, your car, the person, the competitor across the road, the supply chain, the profit margin of each person, the podcast they have to listen to, what is each person's incentives that you're trying to drive and look at how they all work together.
 
-(01:14:31):
+**Sriram Krishnan** (01:14:31):
 So for example, so then when you look at the algorithmic rankings case, sure it kind of deprioritized a certain set of people, but it prioritized the other set of people and you could then have a much more rational discussion about whether that trade-off is worth it. Maybe it is, maybe it's not, but it's a much better discussion that, "Well, that person wanted milkshake, we're not giving them milkshake," what do you do? That doesn't help you at all. And yes, it may be a good tool in ways that I absolutely have not seen so far, but-
 
 **Aarthi Ramamurthy** (01:14:55):
@@ -598,7 +591,6 @@ Examples is good. Let's do one more example.
 **Sriram Krishnan** (01:16:00):
 One last example, okay. One of my favorite posts from Lenny in the recent times, I don't know when this episode going to go out, is the Duolingo growth post. I've been sharing it all the time, it's exactly one of the best posts I've seen recently. What is the job that people are hiring Duolingo to go do? Help teach them a new language, right? That sounds about right, some version of that. But if you look at that post, what actually saved the company?
 
-(01:16:21):
 So they tried dozens of different things, found their North Star metric, the current user retention rate, then they tried leaderboards, realized why leaderboards don't work. Then ultimately, it is streaks that worked up. Tell me how do you use Jobs-to-be-Done to get to a world where, "Hey, we really going to show these fire emojis and you need to kind of get that fire emoji every day. Because what it's really getting at is the sense of [inaudible 01:16:45] so there is no JTBD brainstorming offsite that'll ever get you there. What I've seen quickly, is almost always when you get a great product breakthrough like that, it comes from one person usually having a product intuition about something, about the psychological thing the product delivers and systems thinking. Those are the only two places I've ever seen it up. Okay, I'll stop now.
 
 **Lenny** (01:17:08):
@@ -631,7 +623,7 @@ Yeah. I find it useful in specific cases, not as a scaled product development pr
 **Aarthi Ramamurthy** (01:18:38):
 Some of it Sriram covered before, it's put yourself out there, don't be afraid to put yourself out there. Oftentimes, for us, it took us a decade plus to feel comfortable doing that because we came in, we look different, we sound different, we have strong accents, the number of times I got told at both startups and before then, "Oh my God, your accent, it's so difficult, I can't hear you," or, "I don't understand what you're saying." I got told before fundraising that nobody will be able to invest in my company because the accent is too strong. You already have these virtual barriers in your own head and then you have people coming and telling you actively that you are different and you can't succeed.
 
-(01:19:24):
+**Aarthi Ramamurthy** (01:19:24):
 Now if I had to do it all over again, I almost think these differences are what sets us apart and makes us unique. And you can do really interesting things with them because you are going to a place where you are rare and that's, I think, a really good thing. So you should sharpen that rareness and do really interesting things with it, whatever that might be. We have this show called Good Time Show, it's Aarthi and Sriram's Good Time Show and we focus a lot on outsiders being insiders or how you started out as... For us, we are quintessential examples of that where we're outsiders to tech, to Silicon Valley, to being in this world and we kind of "made it" to being here. And we often talk about what it takes to do that and whatever your version of being outsider and becoming an insider means. And for us, part of it is not being afraid to put yourself out there, power of cold emails, networking and being really proactive about that. What would you add to that or how do you think about it?
 
 **Sriram Krishnan** (01:20:25):

@@ -12,13 +12,13 @@ word_count: 10566
 **Lenny** (00:00:03):
 Merci Grace has been a founder, an investor, head of growth at Slack, and now a founder again. She's also one of the co-founders of Women in Product, which, if you listen to this podcast, you know I'm a huge fan of. In our conversation we cover what she's learned from her time helping Slack build a product team and figure out growth, how Slack innovated the concept of product-led growth and scale it to become one of the biggest B2B companies in the world, the most common mistakes companies make when going product-led, signs you can and should go product-led, when to hire your first head of growth and what to look for, a bunch of advice on hiring, something Merci is incredibly good at, and so much more. I hope that you enjoy this episode with Merci Grace.
 
-(00:49):
+**Lenny** (00:00:49):
 So many product managers are basically treated like project managers. They get hired thinking they'll be deep in product strategy, vision, and getting to know their customers, only to wind up organizing other people's work and refining backlogs and organizing tiny, tiny features. If that sounds familiar, you need Dovetail, because Dovetail gets that the true heart of product management is understanding what customers want, why they want it, and how to give it to them. That's why Dovetail built a suite of user research products that help you get to the core of what your customers really want and why they want it. Dovetail offers powerful analysis tools to help you identify themes, patterns, and insights in your customer interviews, allowing you to make better data-informed decisions about what solutions you should build next. Organizations the world over, like Atlassian, Canva, Datadog, GitLab, Nielsen Norman Group, Sketch, Deloitte all use Dovetail to get a better understanding of their customers and build better products. Try Dovetail's products for free for as long as you need. You can sign up and dive straight in at dovetailapp.com/lenny.
 
-(01:59):
+**Lenny** (00:01:59):
 This episode is brought to you by Mixpanel, offering powerful self-serve product analytics. Something we talk a lot about on the show is how startups can build successful and amazing products. And relying on gut feeling is a really expensive way to find out if you're heading in the right direction, especially when you're raising money, because VCs don't want to pay the price for these kinds of mistakes. That's why Mixpanel will give you $50,000 in credits when you join their startup program. With Mixpanel, startups find product market fit faster, helping you take your company from minimal viable product to the next unicorn. Access realtime insights with the help of their pre-built templates, and note that at every stage Mixpanel is helping you build with confidence and curiosity for free. Apply for the startup program today to claim your $50,000 in credits at mixpanel.com/startups with an S. And even if you're not a startup, Mixpanel has pricing plans for teams of every size. Grow your business like you've always imagined with Mixpanel.
 
-(03:02):
+**Lenny** (00:03:02):
 Merci, thank you so much for joining me. I've always been such a fan of yours from afar through your writing and your Twitter. We've interacted a bit on Twitter. We've never really had a deep conversation. And so I'm really excited. And so, welcome.
 
 **Merci Grace** (00:03:18):
@@ -36,7 +36,7 @@ Having been in VC now, having your own startup, what did you learn in that time 
 **Merci Grace** (00:04:42):
 Oh, yeah. So many things. I think one of the things that is quite obvious from the get-go, when you have had a few months under your belt, you've been seeing a bunch of pitches, and seeing the one-on-one pitches and then seeing the partner meeting pitches, is how different really great CEOs and startup leaders are at storytelling, at coming up with a pithy answer, at owning the room. The fundamentals of their businesses might not even look a lot better, but when you're in that room, you feel so differently about it. So I think how much really the founder matters.
 
-(05:21):
+**Merci Grace** (00:05:21):
 And then the other thing, and this is my surprising thing about venture that I tell people that I didn't expect to learn, which is, especially on Twitter and even in the media and the press, some merger happens or doesn't happen, some deal happens or doesn't happen, and there's a lot of armchair quarterbacking where people are sort of filling in, "Oh, that happened because this fundamental shift in the market for X, Y, Z, because this research division and blah, blah, blah," a lot of things that seem really objective and really rational, but deals happen or don't happen typically because of interpersonal dynamics and sometimes even just personality clashes or petty holdouts from years before. And so I think how personal it is and how it's not always necessarily about the fundamentals of business. It's oftentimes because people just can see you as a founder, or CEO, or can see you running something like this. And so it's very subjective, more subjective than I thought it would be.
 
 **Lenny** (00:06:32):
@@ -45,7 +45,7 @@ It's interesting. In both examples it comes back to the founder and how they pre
 **Merci Grace** (00:06:54):
 Yeah. When you have the opportunity to tell the story, when you have a pitch, when you're writing a blog post, when you're speaking at a conference, really, it's your stage. You get to manage the narrative and to say things in a certain way, position things in a certain way. And so that's where writing is really important. So even for a pitch or a conference talk or something like that, always start with an outline, always get really clear about, what's the arc of the story that you're telling?
 
-(07:25):
+**Merci Grace** (00:07:25):
 And honestly, looking at things like movies and TV shows, every pitch should start in the middle of the action, like a thriller or like a drama, like Mission Impossible movies always start with Tom cruise doing some crazy shit in the middle of the job right before the job that the actual movie is about because it gets your attention. And so I think that's one of the things that people often try to fit whatever the template they think is. And often in business, it ends up being, "Oh, what's this more staid, boring way to say this?" And in truth, great storytellers are not boring and they don't seem businessy.
 
 **Lenny** (00:08:09):
@@ -66,10 +66,10 @@ Speaking of amazing founders, I want to segue a bit and to talk about Slack and 
 **Merci Grace** (00:09:44):
 Oh, yeah. It's funny, especially now, many years later, but Slack internally in 2015 kind of timeframe, it wasn't totally clear to people that the social aspect of Slack wasn't something that was important or meaningful to Slack internally. And so people would email us or talk to us at parties about, "Hey, have you seen Discord? They're coming for you." I'm like, "It's similar. It's not going after the same market." And people would actually join the company with some very concrete ideas or expectations about the social use case for Slack. And so, one of the best things, honestly, that the early founding team at Slack did and were able to give to those of us who followed them was the understanding that this is a tool for work. And that made thousands of small decisions instant and obvious.
 
-(10:47):
+**Merci Grace** (00:10:47):
 There was this internal campaign that was very irritating to me at the time from people saying, "We absolutely need to allow people to block each other on Slack." All these people who are using open source communities, all these different sort of use cases for it. And I went on a bit of a rant, I would call it in... I think it was our culture channel, which was just its own sort of total shit show, but this channel where people would this meta thinking about Slack, and there was this consistent question about blocking. And so I went on quite a little tirade about how blocking is a tool. And so, yes, if someone is, you feel, harassing you and you would like to block them in the immediate moment, it will make you feel better. It'll make you feel a little more safe.
 
-(11:41):
+**Merci Grace** (00:11:41):
 But businesses have an HR function and they should absolutely know. You're first of all sort of brushing it under the rug and letting this person go off and treat other people in this negative manner. And then the sort of counterpoint that I also provided is that blocking isn't always used by people to protect themselves. It could be used by people who don't like you at work to exclude you from important meetings or discussions. Your performance drops off. You eventually get put on a PIP or you have issues continuing to perform your job at work because people singled you out and multiple people blocked you and excluded you from the conversation. And I think that argument eventually made headway with people, but the fact that it was such an open conversation at the company really helped me see that it wasn't obvious to everyone that Slack was a work tool because it feels so social and it feels so fun.
 
 **Lenny** (00:12:45):
@@ -114,7 +114,7 @@ What did you learn from that experience of just how to grow a thing like Slack t
 **Merci Grace** (00:17:13):
 Yeah. I think one of the best things that we did is that we really started with curiosity first, and we weren't like, "Okay, here are all of our baseline metrics. We already know what's important. Let's just do this." Because April Underwood, former CPO at Slack, had this great line that she would say internally, which is, "No one has built Slack before." I really loved that as this kind of mental starting place where it's like, there isn't going to be this cookie cutter thing. And it was funny too, in the experience of building out onboarding and running all these experiments at Slack, to see people copy things from the product that we knew were not working.
 
-(17:59):
+**Merci Grace** (00:17:59):
 And so I think when I first joined early 2015, we had an onboarding experience that had these little circles that would animate. It was very light, too light. There were too many of them. I remember my first few weeks doing customer support in Zendesk, and I would get screenshots from people reporting some unrelated bug and notice this person has been a user for six months and I can see they still have these little throbbers all over the place. Okay, this is not working. People don't understand that they're supposed to click on them. I think Discord has a similar design, but they use the little World of Warcraft style exclamation point, which I'm sure is much more effective. But it was hilarious and also kind of sad to watch people trying to replicate things in our product that actually weren't even working for us, but they had no insight into that.
 
 **Lenny** (00:18:52):
@@ -189,7 +189,7 @@ I love that advice. Just step out of yourself and recognize people have differen
 **Merci Grace** (00:26:49):
 Yeah. My thoughts and feelings about onboarding really go back to my experience designing games where I would design the game from the onboarding experience. So there wasn't a sense of, okay, here's exactly the game and all of the game dynamics. But how you introduce something, how you frame something matters a lot. How will someone discover this? And so if you can think about even an online product that you're working on from that first introduction, "What will it be like for someone to come in here? What will I be asking them to integrate with? Will I be asking them to upload something, to invite someone else? What are the steps between the user and the full value of your app?" is something that's very useful to think about literally from the first days that you're designing the product.
 
-(27:46):
+**Merci Grace** (00:27:46):
 Unfortunately, many people think about onboarding at the last minute and it ends up being the final piece of product work, or, and this may be a little bit controversial of an opinion, but I'm not a fan of the plug and play frameworks for onboarding for that reason. I've seen them advertised actually using, "Here's how to replicate Slack's onboarding in using our tool," and things like that. And I'm like, "Oh God, don't do that because what worked for Slack won't necessarily work for you." And it certainly won't be native and feel deeply tied into the product experience, which it absolutely should be.
 
 **Lenny** (00:28:29):
@@ -210,7 +210,7 @@ That's awesome advice. It makes me think about Teresa Torres and her framework a
 **Merci Grace** (00:32:13):
 Oh, yeah. So one of the most common things that I see folks do when they haven't had much experience really simplifying onboarding down or something like that is they'll often have an idea of, "Okay, here are the seven things that you have to know about our product." And one of those is usually some power user feature that an executive really likes or something. They'll have this idea that they want to have a carousel that meets you when you open up the product and it takes you through all of these informational panes. And what's funny is that then if you were to talk to those same people in a usability study for some other product, they'd be like, "Oh, yeah. No. Click. I'm not going to read that."
 
-(32:58):
+**Merci Grace** (00:32:58):
 But again, that's that sort of, we have this expectation of our users that they're going to give a shit, that they're going to read the text, that they're going to be at the level of investment in our product that we are, which is just categorically false. You have to understand that people have really limited attention and no one cares about your product the way that you do. And so it can feel like you're dumbing it down or oversimplifying. And if you don't feel that way about your onboarding, about the growth work that you're doing, it's probably too complex.
 
 **Lenny** (00:33:34):
@@ -249,10 +249,10 @@ I love that. Coming back to product-led growth and figuring out how to do that w
 **Merci Grace** (00:35:56):
 Ideally, that's something that you've thought about pretty deeply before you even started to code the product, because whether you thought about it consciously or not, you have already decided whether it is going to be product-led or sales-led. If it is the type of a solution that you need buy-in from the head of HR to use because you need to integrate with systems that have a lot of PII in them and no IC has the keys to that system at any size of a company, boom, you know have a sales-led motion. That is what it is.
 
-(36:32):
+**Merci Grace** (00:36:32):
 And so I think just having that sort of objective distance to your own product is always a fruitful kind of place to begin. If you have a product that even if it's for a specific function but anyone at any seniority level in that function could pick it up to use it, so DevTools are probably the most successful product-led growth companies that we don't talk about being product-led, but that's totally how they grow. A junior engineer or a really senior engineer can pick up some dev tool and play around with it and start using it, decide to take it into work or not.
 
-(37:09):
+**Merci Grace** (00:37:09):
 So anything that you can pick up without needing to have the keys to Dad's Porsche in order to test out can be product-led. More and more I'm also seeing companies that have a enterprise sales motion to capture the customer at the point of adoption, but then they want to use product-led growth frameworks or tools to expand their usage to either drive up retention or to actually expand the number of seats and the number of departments that are using that tool. And that's actually a very good use for all of the same sort of frameworks and user experience concepts.
 
 **Lenny** (00:37:53):
@@ -261,7 +261,7 @@ We're throwing out a lot of these terms, and I realize it might be helpful just 
 **Merci Grace** (00:38:10):
 Yeah. For product-led, I think about it being something that anyone can get value out of your tool immediately and that the tool doesn't need to be augmented by a conversation, or a webinar, or anything like that with someone else in order for them to get to a certain threshold of value. Often you learn a lot as a business from doing a white-glove onboarding for certain personas, and they didn't need you to do that, but you wanted to do it. So, that's still really product-led.
 
-(38:46):
+**Merci Grace** (00:38:46):
 And then it's funny, bottoms-up is often used in exactly the same way, but I would think of bottoms-up as being not just product-led but also something that can be adopted by anyone at any level within the organization. So there's tools for people managers, like a range, and a bunch of other ones, whereas a manager is running their one-on-ones, getting feedback from their team, et cetera, using this tool. That's a product-led tool often, but that's not really bottoms-up, because in order to grow that tool, you need to do a very good job of finding where managers are in businesses, targeting them, retargeting, and doing things to specifically reach out to someone in that particular function. Whereas, bottoms-up should be literally anyone at a 500 person company could start using this.
 
 **Lenny** (00:39:40):
@@ -282,7 +282,7 @@ Is there anything else that you think is important that if these things don't ex
 **Merci Grace** (00:40:23):
 Yeah. The other one that I don't hear people talk about very often is whether there's really day zero value in the tool. This is something that came up for me a lot when I was looking at a lot of these sort of video apps. So both the Presence app, where you're replicating a kind of office experience, or pre-pandemic, now I think this use case is a little more obvious, but pre-pandemic, getting on video chat with someone. And what it does is creates an automatic transcript of your meeting.
 
-(40:55):
+**Merci Grace** (00:40:55):
 There isn't necessarily a lot of day zero value from doing one meeting on a tool like that, but often the pitch would be, "Hey, in six months or three months, you'll be glad that you recorded the transcripts for all of these interviews that you did because of X, Y, Z reason." That is not something that is valuable if they've been using it for months. It is not something that can be product-led because there's product-led in one direction, there's product-led back out in that same direction. And that can be the frustrating part about product-led growth is that the easier you make it to come in, also the easier it can be to leave.
 
 **Lenny** (00:41:37):
@@ -303,7 +303,7 @@ How recursive.
 **Merci Grace** (00:42:29):
 Yeah, I know, and here we are again. It's all in that initial network, right? So the founder is always the first salesperson. So in that way it is often the case that one of the first three or four people who work in a company is actually a salesperson. But the point at which you should start to hire someone else to do that is when you, as the founder, absolutely cannot meet the demand even though you're getting up really early and staying up really late and building your investing deck on the weekend instead so you can continue to meet with customers.
 
-(43:01):
+**Merci Grace** (00:43:01):
 And then the other time to do that, apart from just being maxed out, is when you are moving in to and usually up to a customer that both wants and expects to meet with a salesperson. That was what we went through at Slack, was moving from that engineer-driven SMB motion to then getting adopted at companies that really wanted to have a conversation with someone before they continue to spend a lot of money on their product. I think that's one of the things that maybe younger founders or people who haven't worked at enterprise companies before can discount is the customer preference. And then actually there's a whole set of customers that literally have to talk to someone before they can buy anything or just really want to.
 
 **Lenny** (00:43:51):
@@ -342,7 +342,7 @@ Are there any universal things that you look for that maybe other people may not
 **Merci Grace** (00:46:58):
 Yeah. I always ask people to do, for an ICPM... World's different if you're hiring a director or a VP. For a standard PM role, I always make people do work. I think we've gone back and forth on Twitter about this. And it's funny, it's definitely something that it's just in the last, I don't know, five or six years, I feel like people are really pushing back on doing what they I think unfairly characterize as free work for a company. I treated this out, but I mean, if you don't want to even do three hours of free work for a company, you probably don't want to work at that company. It's this weird, if you need to be paid for every second of effort that you're putting in, I mean, you probably shouldn't be near a startup in that case because, I hate to break it to you, but the startup that you're at might not be successful and then you will have done all of this work for "nothing."
 
-(47:57):
+**Merci Grace** (00:47:57):
 And so I really use that as a way to see into how someone thinks, the quality of the solutions that they bring, how they communicate. There's just so much bundled up in giving someone an actual problem, ideally to pick, not one that's assigned to them, but, "Here's three different problems." Because you learn a lot about someone from every choice that they make. I think that's probably my most controversial hiring topic, but I've found a very direct relationship between the people who just really kicked ass on this, went on to be very successful and lead organizations at Slack.
 
 **Lenny** (00:48:32):
@@ -357,7 +357,7 @@ What did you look for in their results of their project?
 **Merci Grace** (00:48:40):
 The quality of the solution. Something like Slack is not a deeply technical product, but I was a little bit surprised to see a number of smart people who'd worked at good companies who decided that, "Okay, it's magic wand time." And now assuming that, for instance, Slack bot was a state machine that had a bunch of contacts and would have this almost NLP-driven conversation with you. So that was a big red flag to me, for someone just not... And it's funny because I'm not like an engineer and I wouldn't even think of myself as a "technical PM." But PMs have to know basics of how the tools work and what would work in the tool. So, that's a big one.
 
-(49:34):
+**Merci Grace** (00:49:34):
 Whether someone was able to tell a compelling story was huge, especially at Slack, which was a very product-driven company, a very narrative-driven company. If you were going to present data, it needed to be within a very specific context. And it wasn't a company where the number always won. It was a company where the story always won. And so if someone did a great job of structuring a narrative, they had technically possible but also creative solutions and they picked one for good reasons, they would know how to measure it and how to build something like that, they were just going to be much better than someone who didn't hit literally every single one of those things at a high-level.
 
 **Lenny** (00:50:21):
@@ -378,7 +378,7 @@ Yeah. So we've been talking about hiring, and I want to come back to the growth 
 **Merci Grace** (00:51:13):
 Yeah, yeah. It is time to start working on growth when you feel like you have product market fit. It doesn't have to be totally perfect because you absolutely use a growth team to really accelerate and improve your product market fit. That is a part of the value of the growth team. But you do need to feel like, "Okay, once we..." Even if it's do a white-glove onboarding with people, if I spend 20 minutes with you and I show you my tool and I explain how it works, wow, you really get it. You want to pay me money for it. You're still using it six months later, you're ready for a GRIF team. You don't have to have all of your ducks in a row. You don't have to have everything instrumented.
 
-(51:59):
+**Merci Grace** (00:51:59):
 And then what I often tell people is that, "Your first PM to touch growth or just engineer or PMM to work on, it should be someone who has a lot of trust at the company and who really loves and understands your customer." Because a lot of the growth stuff is pretty straightforward. It's a funnel, right? There's a lot of fantastic classes like Reforge. There's a lot of writing on the internet about how to do it. But to a certain extent, everyone is inventing the specific things that work really well for their customer and their product.
 
 **Lenny** (00:52:35):
@@ -393,7 +393,7 @@ Oh, wow.
 **Merci Grace** (00:53:31):
 One of the interesting things that I've seen about hiring women is that women do tend to be less aggressive and risk seeking than men do. I really didn't want that to be true, and I think I'm an outlier in being a multiple time founder and things like that. I have a risk profile that I have been bummed to see is not something that's widely shared by other women. And so I think part of it is that you, if you're just looking at passive inbound or through referrals or things like that, you're just going to end up with fewer women in your pipeline and you are going to close women, I think, at a lower conversion rate than you close men, especially if you're an earlier or riskier business.
 
-(54:21):
+**Merci Grace** (00:54:21):
 And so in order to offset that, you just need to go interview a lot of women and not blame it on the pipeline. You need to actually go seek them out and find them. And then once you do, it can be this really self-reinforcing mechanism. The way that a lot of diversity initiatives that companies work is that it's one thing to have a team of all white men, but if you have two African American people in your first 20 people, you could have a lot more diversity and not even amongst just that one group. Women want to work with other women, but men of all races I think look at an organization, but let's say it's all white people, but there's a few women, they may look at it as just a more diverse, more friendly place and be less intimidated to be, for instance, the first person of color who works there.
 
 **Lenny** (00:55:16):

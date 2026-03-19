@@ -45,7 +45,7 @@ Okay. First question is just when you think back to the people that have done be
 **Vikrama Dhiman** (00:05:05):
 Over the last decade and a half, I've had the opportunity to work with some really strong product managers, learn from strong product managers, and some of them have had rapid career growth. When I was younger and I was starting off, I used to think it's all about the product. If you've got a really cool product to work on, your growth's guaranteed. And if you got really a product which no one cares about or a stream which no one cares about, then your growth is going to be slightly slower. But as I started seeing more and more product managers at their craft, I saw that working on a cool product area is not the only thing. In fact, sometimes some product managers would come back and complain that despite their product doing really well, they've not really grown.
 
-(00:05:51):
+**Vikrama Dhiman** (00:05:51):
 And while some other product managers whose product didn't have the impact really grew. And as I started looking at it and as I started making notes, as I started talking to other product leaders, what I discovered was that the really strong product managers who were also growing in their careers did some things differently. And based on that, I created a career growth framework for product managers, which comprises of three things, and I call it three W's. So what you produce, what you bring to the table, and what's your operating model? The really strong product managers are good at usually two of the three things. The ones who rise and when they are rising, they are performing well on all the three access. So if you would like, let's talk a little bit more about each one of these W's.
 
 **Lenny Rachitsky** (00:06:49):
@@ -60,7 +60,7 @@ Okay, cool. Yeah, let's talk about these.
 **Vikrama Dhiman** (00:07:11):
 So what you produce, a lot of people index on the impact while and they start thinking about goals, they start thinking about direction and they start thinking about strategy. While it is important to know at what stage of the career you are and what kind of a product that you are working on, the very first thing that anyone, when you're starting off, produces is outputs, okay? The output can be launching a product, it can be analyzing and running an experiment, and it could even be just being a part of the team and contributing to a go-to market strategy. So focus on that output significantly. As you get comfortable with output and you start getting comfortable with working with different stakeholders, you start controlling what outputs are necessary, which is when you move to the outcomes. Outcomes are product areas, goals that you can own and or collaborate with other stakeholders on.
 
-(00:08:14):
+**Vikrama Dhiman** (00:08:14):
 And when you start figuring out which outcomes are necessary, that is when you move to the leadership and directional areas. The mistake that I see a lot of product managers make is they start operating in either output or outcomes. And when you are transitioning to outcomes, it's very important that you continue to still hone your craft on outputs. For instance, do you just give up on the go-to-market strategy or do you start making product nodes which are then picked up by marketing people and are able to be used to create that go-to-market strategy? You always, always have to have the output and outcome even when you're moving up the so-called career management ladder. So that is very, very critical that as you are producing, even when you are at the senior most levels, don't forget your IC roots, don't forget the IC component. And sometimes it is necessary to just pull up your sleeves and go back and keep working on those things. That also gives you a lot of creds with others in the team as well.
 
 **Lenny Rachitsky** (00:09:20):
@@ -105,16 +105,16 @@ I love it. Okay, let's keep going. Number two.
 **Vikrama Dhiman** (00:15:43):
 Number two is what you bring to the table. Now, I think how I describe that is what is your impact on impact? So the first access is impact, but you also need to have an impact on impact. And this is what I had missed a lot in my early career, that you put the coolest product areas, your product area is successful and that automatically guarantees your growth. It doesn't. You have to also show that yes, you were a useful contributor to having that particular impact. The simplest thing on this is that is your PRD quality good enough? Are you writing that the draft notes that go and circulate to the care teams, to the marketing teams and so on? Are you making sure that you are deriving from the strategy that has been shaped or you're constantly just pushing back on the strategy? Similarly, you also how you are drafting the north stars, how you are working on the experiments, how you're working on the data, how you're working on the metrics.
 
-(00:16:43):
+**Vikrama Dhiman** (00:16:43):
 All these things take time, effort, and energy. And I know there is some literature and there are some operating models where people are working only at strategy levels while all of these execution of these artifacts is being done by some other people. I don't think, especially when you are starting off, that's a very, very good thing. Even when you are mid-senior, I don't think that's a very, very good thing. You have to have to be able to produce these artifacts which are product artifacts. Even if there are people in strategy creating their artifacts, even if design is coming up with a design brief, you need to have a cohesive product strategy or product PRD and work backwards from PRD and product knows yourself. These things are important to show you are progressing on four pillars, which is data and metrics, design and research, technology skills, and strategy.
 
-(00:17:41):
+**Vikrama Dhiman** (00:17:41):
 Product managers constantly are evaluated on this when you interview, but you also have to demonstrate these on the jobs. And the best way to demonstrate these is through the artifacts, through the notes that you are sending. So you must have that impact to impact through the artifacts that you work on. For a lot of product managers, when I ask, "Hey, I was working on this very impactful area. I'm not able to have the impact on my career, what is missing?" And when I go and ask, "Can you show me your last PRD? Can you show me the last product note that you sent? Can you show me the product strategy doc that you have or collaborated on? Can you show me the brief that you sent to the design team on the problems and the ranking of those problems?" Usually, you'll find something or the other missing.
 
-(00:18:31):
+**Vikrama Dhiman** (00:18:31):
 In cases that those are bad, you will find that the pre-iteration planning, pre-sprint plannings are not running properly. You will find that the Jira storyboards are very empty and there's just a title in the subject and nothing gets described and so on. So you'll miss all these pieces. So these are the things which you bring to the table and it's very, very important that you work on these aspects as well. Finally, we have what's your operating model, which I feel is the most important thing which you have to have to focus if you are going from mid-senior to senior level. This is essentially about communication, collaboration, organizational skills and community skills.
 
-(00:19:16):
+**Vikrama Dhiman** (00:19:16):
 And across product managers, again, because of the folklore of mini CEO and others, I see that a lot of people get carried away in the way they operate as product managers with other stakeholders. There are three tenets that I define in working well as a product manager with others. Number one is raise difficult issues without being difficult to work with. Bring out important topics without drawing importance to yourself. And finally, you are in charge of getting the decisions made and not making all the decisions yourself. I think as long as you follow these three tenets, you will have a successful relationship across stakeholders. These three tenets are easy to say, but they become very, very hard to embody and display on a day-to-day basis. But this is essentially going to be your struggle no matter at what level of product management you are operating at in your career or within your company.
 
 **Lenny Rachitsky** (00:20:28):
@@ -138,7 +138,7 @@ What you bring to the table is one of the most misunderstood attributes and aspe
 **Lenny Rachitsky** (00:23:26):
 So you have these three buckets of what you produce, what you bring to the table, and what your operating model is, the three W's. So let try to summarize and see what I missed and then we'll move on. So one is just focus on executing, getting things done that are helpful to your team, your company, your manager, and focus on just getting stuff out. Not so much in necessarily in strategy. Even when you're a manager and a leader and a VP, just like you're still responsible for producing things, not just telling people and being wise. Two, what you bring to the table, my takeaway here is produce high quality artifacts that raise the bar.
 
-(00:24:05):
+**Lenny Rachitsky** (00:24:05):
 The way I think about this is as a PM, you want to have this aura of I got this. People put something on your plate, you want to feel like Lenny's got this, I'm not going to have to worry. It's going to be forgotten and I know it's going to be done well. And then the third piece is this idea of an operating model. Basically just make sure decisions are being made. It's not about you that you're pushing back on bad ideas. Is there anything else I missed before we move on?
 
 **Vikrama Dhiman** (00:24:31):
@@ -156,22 +156,22 @@ So let's talk about the flip side of rapid career growth, which is career growth
 **Vikrama Dhiman** (00:27:15):
 I think part of it is on a lot of us in product leadership space. We've not done a very good job in defining rubrics, growth frameworks and so on. But even in places where growth frameworks exist, like three W's, what I've seen is that clean mindset shifts and changes can enable faster growth, but those mindset and changes also can hinder your growth, right? So the first thing is whether you are focusing on things you control or whether you're focusing on things that are beyond your control. Second, what's your relationship with change? And third is how you see yourself. The third is very, very powerful and we'll talk about that as well. The first is what you control. If you drew an access of what you control and what you cannot control, as you're starting your career, most of the work that you're doing is in what you control, right?
 
-(00:28:15):
+**Vikrama Dhiman** (00:28:15):
 You are very obsessed with feedback, you're very obsessed with, "Okay, can I do this?" "Can I do this?" "Okay, I'll probably not do this. I'll probably do this", and so on. You're not worrying about the overall corporate strategy, you're not looking at what the competitors are doing, what is their market cap and all those things. You're focused a lot on your craft, you're focused on a lot on your output and you're focused on how you are growing. As you start becoming mid-senior, I see the conversation shifts from what can I do, how am I learning, how am I growing, to why is the organization not doing this for me? Why can that stakeholder not change this thing about themselves? Why do I not get to work on projects like this? Things which start going outside your control. And it is very, very important that you keep your focus no matter what stage of career you get into what you can control.
 
-(00:29:16):
+**Vikrama Dhiman** (00:29:16):
 And again, it's easy to say that everything in universe should be in your control. It doesn't happen like that, but a large number of things that impact your career are within your control. And go back to the three W's that we spoke about, what you work on, what you produce or what do you bring to the table, and what's your operating model? And there is tons to do on data, tons to do on technology, tons to do on communication, collaboration, design and research, strategy and community. And you can spend years and years and years crafting those things. Focus on those things, growth will happen at every single stage. The second aspect of it is your relationship with change. Again, when you are younger, when you're starting off, rate of change is crazy. You are growing almost every six months. You are picking up skills and experimentation, you're picking up skills in how to analyze.
 
-(00:30:15):
+**Vikrama Dhiman** (00:30:15):
 You're picking up skills in how to work with different kind of stakeholders. And since the rate of change of your skills is high, your rate of growth is also high. Again, as you start becoming mid-senior, I start seeing conversations on, "Okay, maybe I should not do that. Maybe I should not take on this product. I don't know what it means for my career. I don't know what it means for my growth" and so on. So your rate of change slows down. So it's very important that as you get to mid-senior level, you are constantly checking on what you can do to keep increasing your rate of change. And one of the simplest things that you can do is if you think you are four on data, figure out who. And you may be four on data out of five in data. Within your organization, start benchmarking yourself with the best in the industry.
 
-(00:31:13):
+**Vikrama Dhiman** (00:31:13):
 You'll automatically see that your scale drops and as your scale drops, you start seeing what you need to improve and do. If you start seeing that on communication and collaboration, you're reaching four out of five within the PMR, start mapping yourself to other stakeholders in other functions. Again, your score will fall in your eyes and you will start figuring out what are the things that you can do as well. So keep your focus on rate of change and rate of growth will automatically take care of itself. Sometimes it also involves changing your team or even changing your company, but those should be the last results. There are significant things that you can do within that as well. One of the final things that I see which limits you, especially as you start growing in your career and you reach mid-senior levels is how you see yourself.
 
-(00:32:04):
+**Vikrama Dhiman** (00:32:04):
 I see a lot of product... And I've been guilty of that. When I see that a lot of product managers, that's included me at some stage, doing these things, people will come back and say, "Oh, I am a very high agency PM" or, "I'm a very collaborative PM." Earlier on, I used to think that okay, I need to give this kind of work to these product managers. I need to fit them with these kind of team, these kind of work areas, these kind of opportunities. But then I started understanding these things are not just signaling, they are also anti-signaling. They are like, "Oh, I'm high agency. So it's sometimes okay if I'm little brash, if I cut corners somewhere, if I sometimes come across as a little rude to some people" and so on, right?
 
-(00:32:55):
+**Vikrama Dhiman** (00:32:55):
 Similarly, if I'm seen as a hyper-collaborative person, so it's okay if sometimes I'm not very decisive, if I'm not moving fast and so on because I'm this kind of a PM. So it's very important that you check for what are the stories that you're telling yourself because those stories are defining you at a basic level, which is then very hard to correct through frameworks and structures. So figure out what is the story that you are telling yourself. If you are not able to figure that out, talk to the people you trust so that they can tell you that as well, and then correct those stories. And the moment you are able to correct those stories, you may be back on the growth path again.
 
 **Lenny Rachitsky** (00:33:39):
@@ -180,10 +180,10 @@ Wow, there's so much meat and wisdom in what you just shared. I want to go in so
 **Vikrama Dhiman** (00:33:57):
 Yeah. So I'll give an example of when I joined Gojek. The very first thing that I learned in my career was SQL and Oracle. And I was very proud of the fact that my data skills are awesome and I know several frameworks and I know several tools and so on. And when I joined Gojek and I saw one of your guests, Crystal, and I saw the work that she was doing and her team was doing and I just immediately was like, "Yeah, no, this is not... I'm nowhere near", right? And similarly, I also thought that my communication skills are really good and my product strategy skills are very good, but then I worked with people like Dito and people like Sidu who was so good at their craft that it challenged me to see that okay, what is it that I am missing? What is it that I am doing wrong?
 
-(00:34:57):
+**Vikrama Dhiman** (00:34:57):
 And it auto-calibrated me in my eyes on where it was, but that also created a hunger in me that this is what I need to fix. And I immediately corrected my assessment of myself that I'm not the strongest product manager on data. I'm not the one who knows all the strategy pieces or even strategy frameworks or how to bring everything to a strategy point of view or communicate it from an effective perspective. And then I started framing I'm still in a learning phase. When I see that I'm not in that phase now, I try and make myself humble by interacting with people who are far smarter than me on different scale or reading different books, or watching podcasts like yourselves. And that keeps you grounded on the fact that okay, you are always learning. And I also found that seeing yourself as someone who's a learner is an enabling story to tell yourself, okay?
 
-(00:35:58):
+**Vikrama Dhiman** (00:35:58):
 It may not be the most exciting story, it may not be the most memorable story about yourself, but it is definitely one of the enabling stories as well. Similarly, I think one other thing that I used to say about myself was more that I'm very high agency PM. But as I started working more in Southeast Asia, I learned that mindfulness is also very, very important, that not every team, not every culture will work with you in a very hyper aggressive style. But you still need to get the work done. And I'm still learning on that and therefore, I've started using a word, I don't want to be a high agency person, I want to be a mindful agency person. And so these terms are very important because these are the stories that you keep telling yourself and these also then start shaping your behavior. I do feel that I have a lot to do, I have a lot to learn on these skills, but these things definitely keep you grounded and you keep coming back to the learning phase again.
 
 **Lenny Rachitsky** (00:37:09):
@@ -192,19 +192,19 @@ It's interesting that when you saw Crystal being incredibly good at working with
 **Vikrama Dhiman** (00:37:54):
 I think as product managers it becomes difficult because a lot of your growth is being determined because of feedback of others. And because product management is so ambiguous and still not defined, the stakeholders can also give feedback on variety of dimensions. Some of them may not even be important enough to give feedback on, but they are important enough for them and so therefore, they give you feedback. And therefore, you have to shape that feedback in. But you also have to consider that there are these eight access that we spoke about, the data access, the design and research access, the technology access, the strategy access, communication access, collaboration access, organizational skills access, and the community access. You need to channelize feedback into okay, is this an area that you are targeting for growth or not?
 
-(00:38:51):
+**Vikrama Dhiman** (00:38:51):
 And one of the most important things that I learned was that when I joined Gojek or even earlier, there would be so many different areas that I needed to improve on and still need to improve on. You can't improve on every single area. That's what overwhelms you. You need to pick which is the area which is the maximum leverage for you and improve on that particular aspect and then move on to the next area, then move on to the next area and so on. Obviously, if you are floundering in something, if you're really negative in something, then you fix that first because that will give you the highest leverage. But if you are picking up data and design and strategy and technology all at the same time, that's when you'll overwhelm you.
 
 **Lenny Rachitsky** (00:39:33):
 So to summarize the advice there is one, be actually very open to feedback you're getting. It's easy to say that, it's hard to actually listen to people criticizing you and act on it. So I think that's an important takeaway here is just actually, feedback is a gift and actually understand that and try to act on it. I have a great interview with Jules Walter who's a PM at Google now, and he has this awesome quote about how whenever people give him hard feedback, it's like internally he's just melting, but that's externally he's like, "Thank you so much for that feedback, I really appreciate it. It's very valuable."
 
-(00:40:10):
+**Lenny Rachitsky** (00:40:10):
 And so that's a good way to get people to keep giving feedback. Okay. And then the other piece of advice you just shared there is pick a focus area. Like say you're getting all this feedback, your strategy isn't amazing, your PRDs aren't great, just find one thing to focus on. And I don't know, do you try to do somewhat quarter? Somewhat year? Do you have a heuristic of how long to spend on one thing?
 
 **Vikrama Dhiman** (00:40:31):
 So different skills take different time and how you are progressing also depends a lot as well. For skills which are softer in nature like communication and collaboration and community, those are skills that you will work on all your life. You'll never achieve anywhere near two or five on five on those ever. There'll always be something that you will miss, there will always be a new context, there'll always be a new set of stakeholders, new company cultures that you have to adapt to. For others, you have to see that what gives you the maximum leverage in your career. When you're starting off, my recommendation is that you pick between data and tech one, and definitely one on design and research and strategy.
 
-(00:41:18):
+**Vikrama Dhiman** (00:41:18):
 So usually, that's the combo that I recommend. My advice is if you're coming from design and research background, then you pick data or tech. If you're coming from a data or tech background, then you pick design and research, and that gives you the maximum leverage because that's a skill that you will necessarily not have developed over the years. Once you've demonstrated on two of these three, between data, tech and design and research, then you start focusing on strategy. We've had great success at Gojek in transitioning a lot of product managers, especially in Indonesia, using this framework. And it's produced a lot of good product managers for us.
 
 **Lenny Rachitsky** (00:41:59):
@@ -213,17 +213,17 @@ Well, let's actually follow that thread. That's really interesting. And so the a
 **Vikrama Dhiman** (00:42:15):
 Yeah. For instance, we recently had two PMs, one who came from a growth background. This is actually [inaudible 00:42:24]'s team. And one from a research background. And with both of them, we use very different tactics. So we gave one of finding driver redesign, which was very much a very design-focused product, but we still had them leverage their data skills because we were able to create a PRD with incredible amount of data on exactly what different segments of customers we're doing. And that then we worked with designers on what the designs and the framework for that will be. And even now, Lenny, if you will come and see our finding driver redesign next time you are in Asia, it's a piece of art. And if you would see that that was worked on by a product manager who actually came from a growth and data background, that makes it even more special.
 
-(00:43:13):
+**Vikrama Dhiman** (00:43:13):
 Similarly, the PM who transitioned from research, I kept giving feedback on technology and data skills are the ones that we need to check. And I need to hear from engineers that yes, they're able to work with her very strongly. And once she was able to do that, she's recently turned a very heated question on one of the features that we were doing into a full-blown solution with designs, with trade-offs and everything, and able to now convert it into a question for leadership on how we should be approaching this particular product and direction. So I think that's proven successful as well. Similarly, there's another person who took risk who was originally from research and again, worked a lot on our products, including our enterprise product. And she's doing an amazing job as well. Again, going through that path of okay, these are the things that you need to leverage.
 
-(00:44:14):
+**Vikrama Dhiman** (00:44:14):
 The only watch-out is that it doesn't work out always. In some cases, some PMs will pick these things up fast, and it also makes a big difference if you are transitioning when you are slightly younger in your career. If you are already senior in a function and then you are transitioning, sometimes it can take a lot of time in transitioning and picking up those skills. But it's definitely doable if you get a very strong product leader working with you who's able to shape those skills for you. So it's sometimes okay to go a little slow when you're transitioning so that you're able to go faster later rather than getting faster somewhere and then being stuck there for a while.
 
 **Lenny Rachitsky** (00:45:00):
 **Vikrama Dhiman** (00:46:56):
 I think we've been in technology product for several decades now, but we are still figuring out what an exact definition of product management is. And even the strongest definitions are slightly principled and philosophical in nature, they're not very concrete, and that also means that every and different technology companies have gone through different journeys and they've defined the roles very, very differently. And even within a very large company, you will see that different teams, different divisions are approaching the roles very, very differently as well.
 
-(00:47:34):
+**Vikrama Dhiman** (00:47:34):
 And on top of that, what that does is that not only internally the product managers are figuring this out, their managers, their leaders are figuring these things out for them, but the other stakeholders who have to work with these product managers are also confused and they don't know what to expect. And the number one question I get from stakeholders is, is a product manager expected to do this? Because they also don't know, okay, is this expected from a product manager or not? And my general answer to that is, if this is something which is blocking the progress on the product, then yes, the product manager should work on that.
 
 **Lenny Rachitsky** (00:48:09):
@@ -232,10 +232,9 @@ Love that.
 **Vikrama Dhiman** (00:48:09):
 But that works if the product managers have had some training and they have had some training in working with different stakeholders and they have had something on the job. What I've figured out is that there are certain functions and there are certain disciplines which you can't define, but you can only become better at with practice. For instance, what is an actor or what is a dancer? Right? So these are things that you will get better at as you become skilled at it. And earlier, these things used to be looked at as something which is very artistic, only the people who are talented or only specific kind of people can do it. But now, each one of those has become [inaudible 00:48:57] and frameworks as well. So there are courses on filmmaking, there are courses on acting, there are courses on dancing and so on. And similarly, product management is that space as well.
 
-(00:49:08):
+**Vikrama Dhiman** (00:49:08):
 So you have to understand there's an art to it and there's a science to it, but you can use the science to figure out the art. So that's the philosophical side of it. The second side of it is what we spoke about earlier that instead of figuring out what is product management, figure out what's your contribution, what's your output and figure out are you contributing on these access on data, on design, on technology and on strategy. And one of my favorite things is that if you created these four circles of strategy, of technology, of design and of data, and you created a product management circle which encircles each one of these, so you are the only discipline, which is the co-collaborator for all of these disciplines and tying all these things out.
 
-(00:49:59):
 So it's not about you standing alone, it's you always collaborating and pairing with someone else. But you are the only one who's pairing with everyone else and therefore, you have that unique insight which no one else in the team will have. That role can be played by someone else, it doesn't necessarily need to be called a product manager. But if you are being called a product manager, you figure out the [inaudible 00:50:24] the time piece that you are. And when you are added to the team, you must dream the team's overall contribution, overall energy and overall output up and not down.
 
 **Lenny Rachitsky** (00:50:37):
@@ -262,10 +261,10 @@ Like Crystal basically?
 **Vikrama Dhiman** (00:53:57):
 Crystal. And level zero is someone who cannot even basically define the basic metrics for this particular product and won't be able to figure out is this particular thing impacting orders or users or revenue. And so you'll really not be able to figure even that piece out. Similarly, on design and research, for product managers, we focus a lot more on problems and are you able to identify problems from a user's perspective. That's at level zero. And level five will be somebody who's able to define the user problems but is also able to tie them to business roles as well. So that makes it the holistic. Similarly, on technology, it's one of the skills which is relatively easier to define where you don't have any tech understanding. If somebody asked you what is HTTP or API or internet and you'll be like, "Okay, I don't know what it is."
 
-(00:54:55):
+**Vikrama Dhiman** (00:54:55):
 And while on the other end, you are able to have deep debates and could probably write technology design documents yourself as well. I think sometimes people get confused between data science. And in different organizations, I see data science bucketed either in data or in technology. Either is fine as long as you are clear on what your organization's framework is. Similarly then, there is strategy. Strategy is I think another area in product management which gets very confusing because there is obviously corporate strategy, there is business strategy, there's pricing strategy, there's strategy everywhere. Product strategy for me is where you are able to define that while somebody defines that this is the mountain that you're going to climb, but okay, how are you going to climb that mountain is basically the product strategy piece.
 
-(00:55:47):
+**Vikrama Dhiman** (00:55:47):
 So you are not in charge of okay, are you focused on growth? Are you focused on revenue? Are you focused on profitability? That's someone's choice. Are you going to pick this country? Are you going to pick that country? But once that is picked, what are the user segments that you're going to focus on? What are the needs of those user segments? How are we going to figure out what the right product for them will be? What is the order in which we are going to work on that? That whole piece of product strategy is with the product managers. And again, in the first case, you are basically going to rely on everyone to tell you, do this, do this, do this. In second and in the level five cases, you are able to articulate a very coherent product strategy at a broad level as well.
 
 **Lenny Rachitsky** (00:56:33):
@@ -280,7 +279,7 @@ Widjaja? Okay, okay. Great. Going in a different direction, we're going to move 
 **Vikrama Dhiman** (00:57:12):
 I used to think intent is the most important thing, right? And when I was starting off, that used to be the advice that as long as your intent is right, even if some of your words are not landing, even if some of the comms are not landing, that will work out. What I've seen is that it's not enough. Your actions, your behavior, and the way you communicate, the way you collaborate, that also has to communicate and show who you are as well. So intent is not enough. And that's a thing which I think a lot of people in my age group just don't get, but people who are slightly starting off their career, it resonates well with them. Second thing I think where I feel that it's become, I don't know, is it contrarian or it's become politically incorrect, is that you still need to put in the effort and our number of hours is effort.
 
-(00:58:23):
+**Vikrama Dhiman** (00:58:23):
 And I think that's one thing which has become very politically incorrect to say over the years when I was younger, it was the norm that yes, you will have to put in the effort, you will have to put in the hours to grow and improve your skills. And it's not even about your growth in the company, it's just your own growth. You have to spend the time, effort, and energy into growing. I think a lot of that is getting lost in the debates between complete workaholism and just being not very serious about your growth at all. So I think those are the two that I find myself having to explain myself again and again and why I feel this way.
 
 **Lenny Rachitsky** (00:59:14):
@@ -301,10 +300,10 @@ First question, what are two or three books that you've recommended most to othe
 **Vikrama Dhiman** (01:00:19):
 The first book is a book which I feel is not quoted enough in product management community, is a book called Small Data by Martin Lindstrom. This is a person who was an advertiser or marketeer who would go and make campaigns for big brands in different countries, and so would have usually very short time to get the pulse of that space and design a campaign around it. And how he got insights very quickly from, and what are some of the takeaways that are there for people working in product space, not just product managers, but designers, researchers, strategy people, anyone really, I can't recommend that book more. And I've cited that book a lot internally.
 
-(01:01:09):
+**Vikrama Dhiman** (01:01:09):
 The second book that I recommend is Adam Grant's Originals. I think it's a very important book. It changed a lot of things. When I spoke about that I was going through this crisis of, oh, I'm behind so many things after joining Gojek, Originals was one book that I read which really, really helped me think about my growth and how I see myself. And anyone who is stuck or anyone who feels they are superstars, they are the innovators of the century kind of a thing, it's a book that gives you a very good reality check. And the third book that I recommend is definitely Daniel Kahneman's Thinking, Fast and Slow. I think especially the thinking slow part becomes very, very important piece as well.
 
-(01:02:11):
+**Vikrama Dhiman** (01:02:11):
 And the reason why change is hard, the reason why feedback is hard is because we are used to thinking fast and we are not used to thinking slow. While if you actually think slow, you'll actually welcome change and growth.
 
 **Lenny Rachitsky** (01:02:26):
@@ -337,7 +336,7 @@ Is there a favorite product you've recently discovered that you really love?
 **Vikrama Dhiman** (01:06:08):
 So the reason why I've not watched a lot of drama or TV recently is because I've discovered these short video apps through Instagram and all of these apps, they dub Chinese TV serials into English or there will be subtitles in English and they are delivered in TikTok style two-minute videos. And it's a masterstroke in how the series are constructed. The first few episodes, which is like 10 episodes which is about 10 to 15 minutes, sets up the story in such a way that you have to unlock the next 10.
 
-(01:06:47):
+**Vikrama Dhiman** (01:06:47):
 And these videos are quite expensive. They end up, one series takes more than the entire cost of monthly cost of Netflix to view. But it's just amazing how the whole product has been put, how all these products have been put together on unlocking the lamification aspects of it, the storytelling aspects of it, the content cutting part of it, and even the selection of the stories part of it. And what I'm told is that once I've learned about it, I've also been reading about it, they're actually companies which are able to give you tools of where you can construct this app yourself. And multiple people, two-people, three-people companies are churning these out and earning a lot of profit from it as well.
 
 **Lenny Rachitsky** (01:07:41):
@@ -373,5 +372,5 @@ Thank you so much, Lenny.
 **Lenny Rachitsky** (01:11:53):
 Bye, everyone.
 
-(01:11:55):
+**Lenny Rachitsky** (01:11:55):
 Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.

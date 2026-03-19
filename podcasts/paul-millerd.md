@@ -14,32 +14,31 @@ word_count: 10937
 **Paul Millerd** (00:00:00):
 Take three hours during a workday. Has to be during a workday. Block off your schedule, sneak out. People can pull this off. Go for a walk without a destination or do something from your childhood that you used to do all the time. Did you use to play basketball? Did you use to paint? Did you use to play an instrument? And just pay attention. What is emerging? Do you feel bad for sneaking out of work? Where does that bad feeling come from? What does that mean about your definition of work and what work means to you?
 
-(00:00:30):
+**Paul Millerd** (00:00:30):
 A lot of people have never really thought about, why do you work? People say money. Okay, that's fine. But what else? Why? Are you trying to be a good person? Do you see a good person as somebody that works every day? Maybe. These are a lot of scripts people grow up with. You're really just creating this space to get in touch with, how do I actually feel about work? How do I get to know myself more? Are there things that I've lost touch with that really bring me alive?
 
 **Lenny** (00:00:59):
 Today my guest is Paul Millerd. Paul is the author of The Pathless Path: Imagining a New Story for Work and Life. His book is getting a lot of traction within the tech community, because it explores a different way of living, essentially breaking free of the default path for your work and your life that we all basically start on. What Paul describes in his book is almost exactly the path I took to figure out this very weird and wonderful work that I do now with the newsletter and podcast. And because of that, I think this is an important conversation to have, because it may inspire you to explore a different path in your own life.
 
-(00:01:33):
 **Paul Millerd** (00:04:38):
 Excited to be here Lenny.
 
 **Lenny** (00:04:40):
 I'm more excited to have you on. You published a book called The Pathless Path, which I have right here. Last I heard you've sold over 40,000 copies of this book, which I know puts it in the top 1% of books sold, possibly in the top 0.1% of books sold. It's an absurdly high number for books sold. People don't really know this. And especially for a self-published book, it's a huge success.
 
-(00:05:02):
+**Lenny** (00:05:02):
 And I thought it would be good to start with a concept that you call the default path. What is the default path?
 
 **Paul Millerd** (00:05:08):
 Yeah, I think the default path is different for everyone and slightly different in every different culture. It's really the story in your head about what you should do. And most of us have some sort of script that we're living out. This is especially powerful when we're in our late teens and early twenties, right? We're trying to execute a script.
 
-(00:05:31):
+**Paul Millerd** (00:05:31):
 And it can be different in every country. In the US it's sort of like go to college, get good grades, get a good job, make a good salary, buy a house, get married, have a family, things like that. And when it comes to work, the default path is get a job and work continuously for all of adulthood.
 
-(00:05:50):
+**Paul Millerd** (00:05:50):
 And when you opt out of the default path, there aren't really offerings. People have a hard time even contemplating it. You'll trigger insecurities in other people by just existing outside the frame of the default path. And it's the default path in their head of their conception of how the world should work and does work, right?
 
-(00:06:15):
+**Paul Millerd** (00:06:15):
 So a lot of what I explore is what is life beyond the default path, and what are the stories we can use to one, at minimum, feel better about what we're doing? And two, what are the stories we can adopt to thrive?
 
 **Lenny** (00:06:32):
@@ -60,7 +59,7 @@ Absolutely true.
 **Paul Millerd** (00:08:54):
 Right? And so we're constantly needing to reinvent and reevaluate. And I think thinking of our lives as this smooth trajectory up this corporate ascent sort of limits the possibilities of our own life. So just acknowledging that we are being disrupted. We all have personal lives where we have relationship challenges, health challenges, external shocks, inflation, things like this, that are changing our reality all the time.
 
-(00:09:25):
+**Paul Millerd** (00:09:25):
 And it sort of sucks that there aren't these comfortable middle class jobs that are growing and abundant. They're shrinking. David Autor, a economist from MIT, has pretty good research on this, and it's just making people a little more unsettled. It sucks, but this is the reality we're living in, especially places like the US becoming super tech heavy. And how do you navigate that? It's hard. Everyone's struggling with their relationship to work.
 
 **Lenny** (00:09:58):
@@ -69,7 +68,7 @@ Let's actually talk about the pathless path. You've been kind of touching on var
 **Paul Millerd** (00:10:07):
 I really shied away from trying to define it super clearly. I think I have this passage at the beginning of the book that it's like the pathless path is basically a shift away from the default. It's a shift away from not knowing what you're doing as a problem to be solved toward an embrace of uncomfort, discomfort, and uncertainty. 
 
-(00:10:32):
+**Paul Millerd** (00:10:32):
 And it's sort of a personal journey of shifting away from operating around scarcity towards operating from a sense of abundance, having faith that things might be okay. And on a path like yours, this is a necessary condition. You have no idea what comes next, because nobody has been on the Lenny path before. 
 
 **Lenny** (00:10:57):
@@ -78,10 +77,10 @@ True.
 **Paul Millerd** (00:10:59):
 Right? And a lot of us are in this situation. Now if you're an accountant at an accounting firm in your early twenties, maybe there is a track, and you can sort of plan it, and it's pretty legible. But even still, I would argue that developing a relationship with uncertainty, not knowing what's happening, experimenting a little more, it's all of these things in one. And it's sort of my attempt to come up with a better narrative around work.
 
-(00:11:27):
+**Paul Millerd** (00:11:27):
 And it's been pretty cool, because a lot of people are embracing this and now using the term like, "I'm on my pathless path." And it allows people to sort of name it and gives them comfort. 
 
-(00:11:40):
+**Paul Millerd** (00:11:40):
 I've had people email me that have been on a path for seven years, and they're like, "This is the first time I actually felt okay about my path," because a lot of what my book is, is an exploration of, why does it feel so weird to do your own thing? Why does it actually feel shameful to leave a full-time job? Which is an aberration in the history of the world.
 
 **Lenny** (00:12:06):
@@ -90,10 +89,10 @@ I imagine a big question everyone's mind right now is, "This sounds amazing. I w
 **Paul Millerd** (00:12:29):
 So I think it ranges from a short sabbatical. And to someone like you or me who are sort of on this path and committed to this creator path, and things like that, there's a huge component of their creator economy. Not the creator economy from a VC perspective of all these startups that are going to save creators, but creators that are actually betting on themselves, finding some deeper satisfaction, a better relationship with work and committing to it. But it also encompasses people that are independent freelancers, that have a stable path, more predictable income than creator economy stuff. And it also includes people that are jumping from job to job.
 
-(00:13:16):
+**Paul Millerd** (00:13:16):
 I also have examples of people that are older. I talk to a lot of people in their fifties. They've solved their financial problems, but they've lost that sense of aliveness. And they're looking to re-inject that, and they need maps of how to approach that, how to think about that, what are the models, things like that. 
 
-(00:13:37):
+**Paul Millerd** (00:13:37):
 So yeah, it's a pretty big umbrella. It's a nice way to claim everyone's path, but I think the shared ethic is really a sense of possibility, and opportunity, and optimism. 
 
 **Lenny** (00:13:54):
@@ -102,19 +101,19 @@ So just to kind of list out some of these end, and I think what's interesting is
 **Paul Millerd** (00:14:15):
 The big shift there, the big shift for me actually, when I left my job, I wanted to run away. I wanted to escape work. I wanted to not work. And I more or less accomplished that. I basically lowered my cost of living in Asia to about 1,000 per month. 
 
-(00:14:34):
+**Paul Millerd** (00:14:34):
 But then I started developing this relationship with writing, and creating, and all these things I actually really enjoyed. And I wasn't doing them to be famous or grow a following. I just really liked them and I liked doing it in public, because I was meeting others that were engaging on these ideas. 
 
-(00:14:52):
+**Paul Millerd** (00:14:52):
 So the big aha for me was, "Oh, you can design around liking work." The hidden assumption I had around work for the first 32, 33 years of my life was work sucks. You have to figure out how to tolerate it.
 
-(00:15:13):
+**Paul Millerd** (00:15:13):
 And within that frame, try to do your best to enjoy some of it. But ultimately, it's a trade-off of your time. You have to suffer through it. A lot of it is going to suck, and you have to put up with that.
 
-(00:15:26):
+**Paul Millerd** (00:15:26):
 Now, I think I'm very protective of what I do and don't do. This is why it was very easy for me to say no to Penguin. I didn't want to write a second book for them. I want to write a second book the way I did, which was super fun process. Writing a book was one of the most fun things I've ever done in my life. And so I sort of think about protecting them. 
 
-(00:15:48):
+**Paul Millerd** (00:15:48):
 And a lot of people are looking for meaning through work in a job shaped container. And I think that's just really hard to find. You can find it for short bursts, but maybe after seven or 10 years, it's just not doing it anymore. 
 
 **Lenny** (00:16:05):
@@ -123,10 +122,10 @@ So let's talk about how to go about finding your pathless path and create the sp
 **Paul Millerd** (00:16:31):
 A three month sabbatical is much more attainable than people think. Companies are desperate to keep people and are much more open to things like this these days. And the way I frame it is if you're assuming you're going to work continuously in adulthood, that's about 500 months. Try to find three months of that where you can create space and reconnect with yourself, explore things, just see what emerges, see how you feel. I think this is so vital for people in their thirties or forties who've worked for 10 years just to reconnect with themselves. 
 
-(00:17:11):
+**Paul Millerd** (00:17:11):
 And three months in a total of 500 months, people accomplish much more impressive things than that, like saving for their dream home. That is such a powerful thing people aim for that they make it happen. Even people that don't have a ton are able to make that happen, because it is such an important priority. And for me, I think creating this space was more important than owning a house, getting married. It was the most important thing for me.
 
-(00:17:42):
+**Paul Millerd** (00:17:42):
 And I actually quoted your piece. I pulled up the quote. It said, "Lenny Rachitsky took a sabbatical after a long career in product management, thought he would return to work. But by the end of the break, it was crystal clear to me that I was ready to move on to a new adventure." And then you said several weeks into your sabbatical, you stopped checking your email. "My heart was no longer in the work. I didn't yet know what I wanted to do next, but I knew it was time to shake things up." And you probably weren't in that state when you were still at Airbnb. 
 
 **Lenny** (00:18:16):
@@ -135,16 +134,16 @@ That's right. I was super into the work. And I think the way I thought about it 
 **Paul Millerd** (00:18:35):
 Yeah. And so you have smart listeners, and smart people are great at excuses. So they'll say, "I can't do it because of this." I always think these things are much more possible if they really are the main priority. 
 
-(00:18:48):
+**Paul Millerd** (00:18:48):
 So what I tell people is fine, don't take a sabbatical. Take an afternoon. Take three hours during a workday. Has to be during a workday. Block off your schedule, sneak out. People can pull this off. Go for a walk without a destination, or do something from your childhood that you used to do all the time. Did you use to play basketball? Did you use to paint? Did you use to play an instrument? Do one of those two things, even better if you do both.
 
-(00:19:19):
+**Paul Millerd** (00:19:19):
 And just pay attention. It's a sort of form of work mindfulness. What is emerging? Do you feel bad for sneaking out of work? Where does that bad feeling come from? What does that mean about your definition of work and what work means to you?
 
-(00:19:38):
+**Paul Millerd** (00:19:38):
 A lot of people have never really thought about, why do you work? People say money. Okay, that's fine. But what else? Why do you work? Are you trying to be a good person? Do you see a good person as somebody that works every day? Maybe. These are a lot of scripts people grow up with. Or people that don't have a full-time job, are they bad people? 
 
-(00:20:04):
+**Paul Millerd** (00:20:04):
 And so you're really just creating this space to get in touch with, how do I actually feel about work? How do I get to know myself more? Are there things that I've lost touch with that really bring me alive?
 
 **Lenny** (00:20:19):
@@ -153,10 +152,10 @@ It's interesting how much of what you described, we didn't know each other befor
 **Paul Millerd** (00:20:43):
 Yeah, and I think people will say, "You can do that because you worked at Airbnb," or, "Oh, you can do that because you"... I've talked to hundreds of people. So what I did before the pandemic for years was I opened up my calendar every Wednesday and I said, anyone that wants to talk to me about work can talk to me about work.
 
-(00:21:02):
+**Paul Millerd** (00:21:02):
 So at this point, I've probably talked to 500 plus people about their relationship to work. And the reason that's not surprising about what happened to you is it happens to almost everyone. The sabbatical almost has a 99.9% approval rating. 
 
-(00:21:22):
+**Paul Millerd** (00:21:22):
 I talked to one person. She was like, "I took a sabbatical, I stayed at home. My husband was still working for two months. I couldn't wait to go back to work." I was like, "Cool. You're the first person I met that didn't get anything out of a sabbatical."
 
 **Lenny** (00:21:37):
@@ -177,10 +176,10 @@ If founders are listening to this and feeling like, "Shit, why would I give peop
 **Paul Millerd** (00:22:43):
 I would say if that's their reaction, it sounds like they have an insecurity around work. So I would interrogate that first. What is the implicit story they have about how much people are supposed to work and such?
 
-(00:23:00):
+**Paul Millerd** (00:23:00):
 Yeah, I don't know if it's a good employer strategy. I think a decent amount of people would leave. I know Intel, I have friends that have done the sabbatical at Intel. You get six weeks after seven years. Maybe after seven years, they're a bit burnt out that they don't have enough time in those six weeks to unwind. 
 
-(00:23:22):
+**Paul Millerd** (00:23:22):
 But I think getting creative, especially now that remote work is so much more common about these opportunities, to let people become the people they want to be. People leave companies because they don't see a path to be the person they want to be. 
 
 **Lenny** (00:23:40):
@@ -189,7 +188,7 @@ Okay, so you take a sabbatical, or you take an afternoon, or you take a walk. Yo
 **Paul Millerd** (00:24:00):
 I think meeting others. So in exercise, I'll have people do if they're curious about this... And for the most part, I don't want to convert people that like what they're doing and like traditional jobs. But a lot of people are curious, and I say have a path expert conversation. Reach out to somebody, sort of like a podcast, that's ahead of you on a similar path, and just send them a message and say, really thoughtful message. Say, "Hey, you're on a path a few years ahead of me. I'm really curious about this. I don't have people in my life that have done things like this. Can I just pick your brain? If we can't jump on a call, can I send you a list of questions?"
 
-(00:24:42):
+**Paul Millerd** (00:24:42):
 Most people will agree to that, especially the latter if they're a writer, because writing just enables them to come up with new ideas. So I'll always agree to do the written questions. I don't do the open calendar anymore now that I have a daughter. She wins my time over random stranger's booking. But if people want to send me questions, I'll always answer them in text form.
 
 **Lenny** (00:25:07):
@@ -202,13 +201,13 @@ Somebody sent me an article today about this guy. I think he was a performing ar
 **Paul Millerd** (00:27:39):
 I think it's easier to make money in a sustainable, long-term way doing stuff you actually like doing. That sounds so simple, but it actually would've been really hard for me to stay on my previous path. 
 
-(00:27:53):
+**Paul Millerd** (00:27:53):
 Now, in my case, it was not until my fifth year that I came close to the salary I left. For the first three years, I really optimized for exploration, creativity, just getting to know myself again. I made 50 grand the first year, because I was freelancing. Then I made 30 grand, 24 grand, and then 30 grand. So I was really optimizing for getting to know myself. I dramatically lowered my cost of living, and that is one path. 
 
-(00:28:26):
+**Paul Millerd** (00:28:26):
 But this year, I'll make more than I ever made. And that is mind-blowing to me, because every single day of this year has been absolutely delightful. I've spent abundant time with my wife and my daughter. And it's so crazy.
 
-(00:28:44):
+**Paul Millerd** (00:28:44):
 Now, if I had stayed in my previous path, I'd be making a lot more than I make now. But that path was not viable for me for becoming... I'd be so frustrated right now if I had to go back to work. An eight-month-old, I know you have a four-month-old. Wait till eight months old. They're so fun to hang out with.
 
 **Lenny** (00:29:12):
@@ -217,13 +216,13 @@ I can't wait. You talked about this lower spend, lower expense life. What other 
 **Paul Millerd** (00:29:33):
 I've talked to so many people at this point. I've seen all sorts of things. I've seen people move abroad. I've seen families with kids and a mortgage sell their house and decide to live in an RV. I've seen people dip into their retirement. I've seen people apply for grants and get those. I've seen people apply for loans.
 
-(00:29:55):
+**Paul Millerd** (00:29:55):
 A big move that a lot of people do is turn their current job into a contract job, which a lot of employers are a lot more open than people would think. Because a contractor's very easy to fire. You can fire a contractor in a day. So if the company's struggling, boom, you're gone, right? 
 
-(00:30:14):
+**Paul Millerd** (00:30:14):
 And so there is more risk, but if you're known in the company, it can actually be a somewhat stable path to create more space in your life. You say, "Hey, I want to work three days a week. I want to be a contractor. Here's exactly what I want to do. Are you open to this?"
 
-(00:30:30):
+**Paul Millerd** (00:30:30):
 And as soon as you're a contractor, they can't tell you where to work. You can develop a relationship and they can ask you to work in a certain place, but they don't have control over where you work. 
 
 **Lenny** (00:30:42):
@@ -232,10 +231,10 @@ A trick that I found really useful actually for helping me feel comfortable abou
 **Paul Millerd** (00:31:15):
 Yeah, I love this. I think this is something I've been thinking about a lot lately, and I've actually been trying to write something around this, which is that naming what you're spending money on or coming up with agreements like that, you're sort of saying, "This is money I'm investing in my life MBA." Because if somebody says, "I'm going to Stanford Business School," generally you'll receive positive praise. "Oh, that's awesome." But what they're really doing is not working for two years and spending 150 to $200,000, and not earning a salary.
 
-(00:31:55):
+**Paul Millerd** (00:31:55):
 And then to me, it was really interesting to look back at my path. Now, the first three years of my path, I broke even. But compared to being in business school, people thought business school was way better of a path for me. People were judgmental in my path, critical of my path, insulted me, projected their insecurities on me. "How could you do this? This is so crazy. What's your plan?" So coming up with these reframes is super powerful. 
 
-(00:32:26):
+**Paul Millerd** (00:32:26):
 One powerful one that worked for me was consider it a gift from your former self. So on the consulting path, I did like it for a while, but at the end I didn't like it. I was sort of just grinding through, going through the motions. I was good at it, but I really didn't want to be doing it if I had choice. And so I earned a decent income doing it. So would I gift that to my future self to be happier? Yeah. So now that I'm in the present, receive that gift and be like, "Thank you former self for working that job."
 
 **Lenny** (00:33:08):
@@ -250,10 +249,10 @@ So I imagine not everyone ends up on a beautiful, amazing new life. They go down
 **Paul Millerd** (00:33:38):
 I think there are surprisingly few stories of that. I think that is people's fear of what might happen. What I've seen in reality, as soon as people are without an income or without a job, they spur into action. People, we're far more creative than we give ourselves credit for. Having a child, we have no idea what we're doing when they come out.
 
-(00:34:03):
+**Paul Millerd** (00:34:03):
 But it makes perfect sense that you're going to figure everything out, because you have to. You have no choice. And so the ingenuity and creativity of people as soon as they bet on themselves and go off into the wilderness, is far more than people expect. 
 
-(00:34:24):
+**Paul Millerd** (00:34:24):
 And it also has to do with regrets. People do not regret the things they do. They regret the things they didn't do. And the reason for this is if you've made a mistake, you can actually take action to correct it. But if you didn't do the thing that you're regretting, there's nothing you can do except do the thing. 
 
 **Lenny** (00:34:46):
@@ -262,7 +261,7 @@ And it reminds me of a quote that you have in your book that I have here. The se
 **Paul Millerd** (00:35:00):
 Yeah. And I wonder if you've found this too. Sometimes, the best way for me to write is to go for a walk, or to take a couple days off and just sort of reset. Creative work can't be forced a lot of time.
 
-(00:35:20):
+**Paul Millerd** (00:35:20):
 And increasingly, a lot of work is creative work. Your work at Airbnb was ultimately creative work. You're creating new products and offerings, in a whole new conception of an industry. You're making stuff up. A lot of times, I think people get fried in these companies because they're not actually given the schedules and the support systems around what actually enables creativity. 
 
 **Lenny** (00:35:53):
@@ -277,22 +276,21 @@ So kind of along the same lines, another important concept that you talk about i
 **Paul Millerd** (00:36:40):
 So years before I left, and I'm curious if you had a similar experience, I was starting to read personal development books. I was reading Tim Ferriss. I was doing these small experiments like coaching on the side, helping people with their resumes, volunteering, helping people with careers. 
 
-(00:37:00):
+**Paul Millerd** (00:37:00):
 And so I was writing too. I was writing for fun on Quora with no goals. And all these things make perfect sense now. And even looking back further, I was always tinkering on the internet, and all these things fit my story perfectly now.
 
-(00:37:16):
+**Paul Millerd** (00:37:16):
 But I didn't know why I was doing them at the time. But each one gave me the confidence to be like, "Okay, I don't love my day job, but all these random things I'm doing on the side, like writing an article and posting it on Medium and LinkedIn, and the people I'm meeting, this is really interesting and energizing. I'm going to pay attention to that energy. Something is there."
 
-(00:37:41):
+**Paul Millerd** (00:37:41):
 And when I quit my job, I didn't really have a plan for how to deal with that, but I had experienced enough of this positive energy. I was like, "I want to chase that. I want to go after that."
 
 **Lenny** (00:37:53):
 That's exactly what I found. So I'll tell my story briefly on this. Some advice I got when I went on my sabbatical that ended up being incredibly powerful is essentially what you just said, which is when you're doing stuff during some period of time off, pay really close attention to what gives you energy after you do the thing. Say you have a call. Did that give you energy or did that sap you of energy? Do you feel more energized or you feel like, "I'm tired now"?
 
-(00:38:19):
+**Lenny** (00:38:19):
 So it's like after calls you make, after things you do with friends, after some kind of hobby you're trying to do, after you write some stuff, just pay really close attention to what energizes you, what saps you energy. And then my whole strategy was just do more of the things that energize me and do less of the things that de-energize me. 
 
-(00:38:37):
 So in my case, I thought I'd want to do some advising or consulting. I found after every advising call, I was de-energized. I was just like, "No, I do not enjoy this as much as I thought." But after writing and putting a piece out, I was like, "Wow, this is really cool." Even though writing's very hard and there's a lot of de-energized moments, broadly it's like, "Wow, this is cool. People seem to really value this." So I started doing that more. I thought I wanted to start a company, but that kept sucking me of energy as I was working on ideas. So that alone was really, really powerful. And it sounds like really simple advice, but it's really [inaudible 00:39:10].
 
 **Paul Millerd** (00:39:10):
@@ -316,7 +314,7 @@ That totally resonates. I'd be excited about that if I was a boomer. In the book
 **Paul Millerd** (00:40:45):
 Yeah. So a big source of inspiration around this is Tim Ferriss' fear setting, and he basically forces you to write down what are your fears, how could you mitigate these. But more powerfully, the second part is... And you're framing them around action. And so he reframes, what is the cost of inaction? And that was really powerful for me, and it sort of exposed a lot of the costs in the current state of what I was doing. 
 
-(00:41:16):
+**Paul Millerd** (00:41:16):
 And so actually, I want to thank you. It's funny, you messaged me as I was listening to a podcast you were on. I think it was the one with David Perell. 
 
 **Lenny** (00:41:26):
@@ -325,19 +323,18 @@ Yeah, I slid into your DMs.
 **Paul Millerd** (00:41:31):
 But I was listening to your podcast and you were talking about hiring a community manager. And this is actually something I've done in the past few weeks. And I think I was scared to commit to the community because I didn't want to create a job for myself.
 
-(00:41:48):
+**Paul Millerd** (00:41:48):
 And one thing I've realized is that I'm scared of creating a job for myself, but I sort of reframed the cost of inaction. What's the cost of inaction is if I don't actually hire someone, I'm going to drain all my creative energy, and that's an existential risk to this path. And so that's one example of I'm always thinking about these things, and that enabled me to take very quick action on that. 
 
-(00:42:17):
+**Paul Millerd** (00:42:17):
 But I think it was helpful to hear from you. You were like, "I'm not a community manager." And this is a big aha for me, because I launched my community at the beginning of this year. I suck at community management. I'm not good at it, but I found somebody that actually was good at it and I was like, "There are people that like this and are good at it." So that's one thing. I think more broadly though is some fears don't disappear. So that's a very specific project-based fear.
 
-(00:42:47):
+**Paul Millerd** (00:42:47):
 Existential fears around health, death, importance, money, they don't really go away. I think the great thing about this path for me is that you can't pretend like they don't exist. They sort of just punch you in the face. You'll wake up one day and you'll have an existential breakdown of, "What the heck am I doing? Is this sustainable? This is so silly. Am I going to run out of money? Next year, are my book sales going to tank?" And so the longer I've been on this path, those big worries turn into these small little daily things that pop up. And I'll sort of have a conversation with my fear and I'll say, "We're worrying about money today. Okay, I see you. Yeah, that's real. Yeah, I don't know if we can solve that, but yeah, six and a half years, let's keep going. Let's see if it works."
 
-(00:43:48):
 Yeah, that's the thing that makes me feel better every time something like that comes up is, it's worked this long. It's probably going to work for a lot longer. There's this concept of [inaudible 00:43:56], of the time something is going to last is usually as long as it's already lasted. And so that always makes me feel better. The main thing I think about, is am I going to run out of stuff with a newsletter to write about? And it's been four years now. I'm like, "Nah, it's probably going to keep going for at least four more years."
 
-(00:44:12):
+**Paul Millerd** (00:44:12):
 It's very important to dance with your fears and really get in with them. If I'm afraid of not making money, it's very reasonable that book sales will fall. And so I don't know if we can sustain our lifestyle on what I have set up two, three years down the road. But taking that fear and saying, "Okay, I'm going to solve that and make that fear go away by getting a job," is off the table. So I have no choice but to actually just be like, "Yeah, that fear's going to be here. It's going to be part of my life, and we're going to have to just deal with it."
 
 **Lenny** (00:44:52):
@@ -346,7 +343,7 @@ Along those lines, is there a path you took that was a big failure or didn't wor
 **Paul Millerd** (00:44:59):
 The first 10 years of my career, I just kept jumping from job to job. I think I was looking for my current path in job shaped containers and I couldn't find it. And I was just so desperate to find a really good situation.
 
-(00:45:15):
+**Paul Millerd** (00:45:15):
 And there were all sorts of circumstances, like bosses who hired me, kept quitting immediately after I would join. Layoffs, all sorts of random things that happened that were very weird. And I just sort of kept searching. 
 
 **Lenny** (00:45:33):
@@ -358,25 +355,25 @@ And so this is how I started my podcast. I just said, "I'm going to do five epis
 **Lenny** (00:46:39):
 I connect to something you said earlier, which I super resonate with, which is you want to avoid creating jobs for yourself that you don't enjoy with this path. There's so many things you could be doing and so many pulls that often, for me, it's like writing a book is always this thing that's out there. Actually, starting a podcast with one of these for a long time, "I don't want to start a podcast. Life is good. I got this awesome newsletter. Things are going great. Why would I want more work?"
 
-(00:47:05):
+**Lenny** (00:47:05):
 Eventually I crumbled, and I did it, and here we are, and I'm happy I did. But there's all these other things that are always like, "I should do these things." But I think it's really important to pay attention to what do you not enjoy and don't do that. It's easy to create bad jobs for yourself.
 
-(00:47:19):
+**Lenny** (00:47:19):
 A really clear example of that is finding a niche that you don't enjoy, spending time on in this life of writing about something you don't actually care about, or podcasting about something you don't care about. You just created a job for yourself you hate. Why would you do that? And so it comes back to paying attention to what gives you energy. 
 
 **Paul Millerd** (00:47:37):
 So I've created a lot of slack in my life. So I'd say 95% of my days, I cannot work. So I don't do meetings. I don't really have employees or anything like that. I have contractors, but I hire contractors for very specific roles. And I create systems such that we can do it asynchronously. And of course, I'll have conversations with them if they want to jump on a call. But I optimize for people that want asynchronous and work on those specific things. So I'm just very conscious of that.
 
-(00:48:15):
+**Paul Millerd** (00:48:15):
 I think one challenge I have now is I've created so many things that I'm doing a few things really well, and then sort of ignoring a lot of them. So I actually feel like I'm in this evolution right now of trying to figure out what comes next. 
 
-(00:48:35):
+**Paul Millerd** (00:48:35):
 So we haven't even talked about this, but I started this business strategy early on in my path because I wanted to productize my consulting. And one of the consulting projects I loved early on was training people on consulting skills. I did a training program for a consulting firm in Boston, and I was like, "Ooh, I could turn this into an online course." And that has slowly built and evolved, and I do workshops now with companies. And that made most of my money from years two to five when I started moving away from project-based consulting.
 
-(00:49:13):
+**Paul Millerd** (00:49:13):
 And so the game I was playing was make money from that, don't focus on it too much, spend minimal time, don't try to maximize for success. Create a self-paced course, because I am not interested in making more money in a cohort-based course, because I just don't want to spend the time. And then use all the abundant time to write and explore, create podcasts, spend time with my wife, and do all the non-work experiments, see how I feel and write about it.
 
-(00:49:44):
+**Paul Millerd** (00:49:44):
 Now I'm making money from the work I love, which is very weird. I'm going to make, I'll hit soon about $200,000 made for my book, which is mind-blowing. I published a book completely on my terms about what I love and loved the process of it. It's so crazy. 
 
 **Lenny** (00:50:05):
@@ -385,10 +382,10 @@ That's amazing.
 **Paul Millerd** (00:50:06):
 And so now I'm building a community around that. That's really fun. I'm doing the podcast. I have some sponsors around that. And so that's sort of taking over. I still have this StrategyU though. 
 
-(00:50:19):
+**Paul Millerd** (00:50:19):
 So now I'm trying to figure out how to unwind some of these things. I'm actually exploring trying to find somebody that might want to start their own pathless path, like a strategy consultant that wants to leave that world, that wants to be an operator on this business. So if you're listening, I've recently come to terms with this might be the path forward. 
 
-(00:50:38):
+**Paul Millerd** (00:50:38):
 But yeah, it's a constant journey of protecting your time, creating that space, going down projects you want to execute, but then stepping back and like, "Okay, I have all this maintenance I'm doing. How do I outsource this, eliminate it, restart, recreate?" And I think this path is really just a commitment to constant reinvention, which is really, really hard. And you shouldn't do it unless you get some satisfaction out of personal reflection and that journey.
 
 **Lenny** (00:51:09):
@@ -403,13 +400,13 @@ We'll link to it in the show notes too. Just a couple more questions. I feel lik
 **Paul Millerd** (00:51:42):
 I don't buy that, because I've met most people and most people are like, "Hell no," when they hear about my life.
 
-(00:51:51):
+**Paul Millerd** (00:51:51):
 I think it's an interesting critique. I also think there's a more secular trend of gigification of work. All the growth in the economy from 2005 to 2015 in the labor market came from alternative work arrangements. So if you search David Deming's work on this, it's pretty compelling. Right now, we don't really count non-traditional work that well, so it's really hard to get good data on this. But even the way companies are treating their internal talent, it's much more project-based. People are shifting around, moving to different roles a lot quicker. And I think that's going to continue. 
 
-(00:52:29):
+**Paul Millerd** (00:52:29):
 So you could make an argument that people will actually be able to slot into companies more easily in the future. Right now, companies under exploit the creator economy and the freelance economy, because they're so tied to you have to hire somebody through a full-time job. 
 
-(00:52:47):
+**Paul Millerd** (00:52:47):
 So I think there's two sides to that, is one, most people would hate my life. And two, the world is becoming more giggified. So it could go back the other way actually. 
 
 **Lenny** (00:53:02):
@@ -418,7 +415,7 @@ I really like that advice. Paul, is there anything else you want to leave listen
 **Paul Millerd** (00:53:14):
 I think the key thing that doesn't get talked about enough is it might be hard and it might suck, but it might be worth it. And I think that's a hard reframe for people, because people will say, "Well, I'm worried about not knowing what I'll do or not making money and all these things." And it's like, yeah, I felt like after quitting my job. 
 
-(00:53:44):
+**Paul Millerd** (00:53:44):
 But man, I'm so glad I did it, because it enabled me to now know that I don't have regrets about trying this and figuring it out. And a lot of people that do go back to their jobs are so much happier, because they know I tested that, I found my boundaries, I need more stability. It's not this quit your job and get rich pitch. It's very much like if you're somebody that has a sense that there's something more, there probably is, and it might be worth exploring. 
 
 **Lenny** (00:54:17):
@@ -433,7 +430,7 @@ Perfect.
 **Paul Millerd** (00:54:28):
 So I'm very committed to creating resources for people around this. My podcast is all conversations of people on an unconventional path, and sort of the inner game of work. And I don't talk about tactics and outcomes as much as really just, how does it feel? How'd you deal with that? Things like that. And so I do that in my newsletter, my podcast, etc. But just find people that are on interesting pasts and ask them about their lives. 
 
-(00:54:59):
+**Paul Millerd** (00:54:59):
 One interesting thing I've had happen to me over the past few years is I've just met a much more wider diversity of people. I'm friends with people that work at restaurants, and work part time, and work weird schedules, and work nine months of the year and take three months off. And now it just feels so much more normal what I'm doing, because before all I knew was full-time workers. I was working all the time, and that's all you're surrounded by. So yeah, try to find the weirdos. 
 
 **Lenny** (00:55:30):
@@ -454,7 +451,7 @@ What are two or three books that you've recommended most to other people?
 **Paul Millerd** (00:55:52):
 Yeah, one is called The Great Work of Your Life. Sounds like a cheesy title, but that's actually a good resource for people that want to hear about people from history. Over the past several hundred years, different eras of people that really did design their life around work. It was really interesting, and that was a great book.
 
-(00:56:16):
+**Paul Millerd** (00:56:16):
 A second book I'd recommend, I actually really like Luke Burgis' book Wanting. That was another great personal story/deep dive into a nerdy topic. That's my favorite kind of book. That's the kind of book I wrote, which was personal memoir plus nerdy deep dive. And Luke Burgis' is really good too, more from a tech perspective, because he went down the startup path as well. Tut that's a great book. That was my favorite read of the year. 
 
 **Lenny** (00:56:44):
@@ -484,13 +481,13 @@ Yeah, yeah, we have that one too. It fits. So we've brought that around the worl
 **Lenny** (00:58:44):
 That's awesome. I don't know if folks know, but there's a lennybot.com site that uses all of my podcast transcripts and newsletter to have a little bot that you could ask questions to. That's working actually, shockingly well. We're going to try using the new GPT thing that they just launched, where you can kind of train your own GPT and that'll be fun. And actually, a podcast listener reached out to me and offered to help build this thing, so that's a huge success story from this podcast. 
 
-(00:59:12):
+**Lenny** (00:59:12):
 Next question, two more questions. Do you have a favorite life motto that you find yourself coming back to, sharing with friends, finding really useful in work or in life?
 
 **Paul Millerd** (00:59:22):
 One, coming alive over getting ahead. That's something I keep coming back to. I'm default skeptical of chasing achievement, and I use this to remind myself that it is about that personal energy versus extrinsic outcomes. 
 
-(00:59:43):
+**Paul Millerd** (00:59:43):
 I'm very convinced from my own life experience that the extrinsic outcomes aren't going to do a ton for me. Sure, I need to make enough money. But when I'm in extended states of feeling alive and connected to everything I'm doing in my life, that's it. And I basically repeated this mantra to myself right before rejecting the book deal. It was like I did not feel good in the conversation with the people. They talked down to me, they told me that I probably wouldn't succeed, and it was like coming alive over getting ahead. Don't need their prestige. 
 
 **Lenny** (01:00:21):
@@ -499,7 +496,7 @@ Final question. You've been podcasting, I think, for six years. What's your best
 **Paul Millerd** (01:00:36):
 Yeah. I think if you want to podcast to make money, it's probably not something you should get into. Even if you have an audience, it's probably not the best way. I think if you have a massive audience, it can work, but it takes a really long time. Podcast is the ultimate long game, so you need to find some intrinsic connection to what you're actually doing. If you don't love the conversations or the format you're doing, don't do it. 
 
-(01:01:05):
+**Paul Millerd** (01:01:05):
 But yeah, I would recommend more people start podcasts. I'm against... The New York Times says there's too many podcasts, but I take the opposing view. I don't think there's that many podcasts. If you ask people in their personal life out of tech bubbles, "How many people in your life have a podcast?" Now in Austin, a lot of people have podcasts, but yeah, most people don't have a podcast. Even if you do something like interview your parents or anything, it's such a cool, creative thing. It's free. It's free, and you can send it to everyone in the world. Podcasts and newsletters are incredible innovations. Let it rip. You had to get permission to do these things 10, 15 years ago. It's so great to be alive in today's world. 
 
 **Lenny** (01:01:52):
@@ -520,10 +517,10 @@ Speaking of that, Paul, we've been on our own pathless path. I feel like we're g
 **Paul Millerd** (01:03:01):
 Yeah, so I've been compiling a lot of my more recent stuff under pathlesspath.com, that will link you to my podcast, newsletter, community, and book. And I'm always willing to gift my book to anyone in the world who wants it. Just email me. I'll even send you a printed copy, if you don't have the money to do it. And I'm always happy to send bulk orders to people that want to gift it and do book clubs or things like that. And happy to send it at the author rate, which is about $4 per book.
 
-(01:03:34):
+**Paul Millerd** (01:03:34):
 And yeah, I am starting to explore the potential of selling my StrategyU business or finding an owner operator who might want to get some sort of profit sharing or something like that. It'd be interesting if there are former consultants that might be interested in something like that. 
 
-(01:03:54):
+**Paul Millerd** (01:03:54):
 I don't know. I'm so bad at asking for help. I think if you want to share my book, that would be cool, because it is pretty neat to make money doing something from something I'm really proud of. 
 
 **Lenny** (01:04:08):

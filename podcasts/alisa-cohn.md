@@ -32,7 +32,6 @@ My three questions to end the meeting are...
 **Lenny Rachitsky** (00:01:00):
 Today my guest is Alisa Cohn. Alisa is an executive coach who has worked with C-suite execs at both startups like Etsy, Wirecutter, Venmo, and DraftKings, along with Fortune 500 companies like Microsoft, Google, Pfizer, and the New York Times. She was named one of the top 50 coaches in the world by Thinkers50 and the number one startup coach for the past four years by Global Gurus. What I love about Alisa is that she gives her clients very specific and actionable advice. In her conversation, Alisa shares specific language and phrases that you can use when having a difficult conversation with your reports to make these conversations go much smoother and be less difficult. Also, three questions you should ask at the end of every meeting to make the most possible forward progress after each meeting. Plus, why your job as a leader isn't to make people happy and what you should be focused on instead, and a set of questions that she calls the founder prenup that you should talk through with potential founders to make sure that these are the people that you want to be working with for a long, long time.
 
-(00:01:59):
 **Alisa Cohn** (00:04:54):
 Lenny, it's so great to be here and thanks for having me.
 
@@ -72,10 +71,10 @@ I feel like it's stuff that I'm going to have to deal with. It's like this drama
 **Alisa Cohn** (00:06:48):
 You can think about it some more, right? I'm not going to put you on the spot right now, but just to say for all of us, the reason they're difficult, to your point, they're difficult. But we're putting meaning on things all the time, every day, all the time, and I think it's important, it's actually helpful in motivating you to have difficult conversations, but also in helping them go well. If you can get to the bottom of what you're putting on top of it, what you're weighting it with, because I can understand that again, you are not alone. I don't want to make people upset. Totally.
 
-(00:07:20):
+**Alisa Cohn** (00:07:20):
 And also, I would just say on the other hand, when you're enlightening someone or you're working out a situation with someone and it's difficult, if you don't give them the opportunity to hear what you have to say, if you don't bring this up, then you're never going to have the opportunity to help them see something differently or help them improve or help you improve the relationship or whatever it is you're trying to do. And so, I can understand it's a natural thing. I don't want to make them upset.
 
-(00:07:51):
+**Alisa Cohn** (00:07:51):
 No one wants to make anybody upset, but through that upset on the other side of that, can often be a whole new possibility and a whole new revelation, and actually a lot of joy and freedom. I think that we forget about all the other possibilities that come out of difficult conversations and we just land on these really uncomfortable parts about like, "oh, it's going to be a lot of extra work" or like, "They're going to get uncomfortable or even maybe cry." And I think it's just really helpful to tap into what you make it mean and then also what other possibilities it could mean.
 
 **Lenny Rachitsky** (00:08:23):
@@ -102,7 +101,7 @@ The best story I've heard to make that really real for me, I think it was Kim Sc
 **Alisa Cohn** (00:11:05):
 Yeah, a hundred percent. One of my clients, he was running a division and one of his people was not doing it right, not doing it right, not getting the right kind of data, not having to do the right kind of analysis, whatever it was. We were talking about it and I said, "Well, how come you have another feedback with her?" And he said, "You know, she's just going to cry. She's just going to cry. She's older, whatever, she's just going to cry. It's going to be too uncomfortable, whatever." So we worked, we talked and talked and talked. I gave him a script. We really worked it out and he agreed that he would go in and have that conversation with her, which he did.
 
-(00:11:40):
+**Alisa Cohn** (00:11:40):
 And he reported back to me and he was shaken. She cried. Of course she did. She cried. That's what he knew she was going to do. And so she was upset and she went home early and the whole thing. The next day she came in and she said, "Thank you so much for telling me that. I wish someone had told me that 15 years ago. I think I could have had a different career." And I think that is so meaningful for all leaders and people who are responsible for other people to understand that you're uncomfortable when they start crying, of course, or they have this difficult reaction or whatever. But honestly, the only way you're going to be able to help someone grow in their career and become the best person they can be is by leaning into these tough conversations.
 
 **Lenny Rachitsky** (00:12:23):
@@ -111,7 +110,7 @@ What I love about the scripts we're going to talk about, which we probably shoul
 **Alisa Cohn** (00:12:55):
 Well, we can start with performance feedback and we can just sort of take a typical example. So first of all, once you've done your work to get your mindset right to kind of know what you're doing it, and then you just really want to really be able to wrap your mouth around the words. So what that looks like is practicing, and the script could be, "You know, Matilda, I want to chat with you about the way you're interacting with your peers. So what I'm hearing from them is that you're missing deadlines on a regular basis and not letting them know you're missing the deadlines, and that also you're not fully keeping your team up to speed.
 
-(00:13:27):
+**Alisa Cohn** (00:13:27):
 And so they're kind of confused running around. Now, we both know that the most important way you can be successful here and also achieve your goals is to make sure that you are working with your peers in a way that's consistent and that they can count on you and you can count on them. So I wanted to let you know about this. I want to certainly hear what you have to say, but the most important thing is that we leave this discussion knowing how you're going to make sure that you're keeping your peers in the loop and also your team in the loop."
 
 **Lenny Rachitsky** (00:13:55):
@@ -162,10 +161,10 @@ Mm-hmm. Wow, I like that. I'd want to follow your advice if I got that. So the w
 **Alisa Cohn** (00:19:05):
 Yeah, I mean you just really said it and I think it's such an important point, observable facts. The idea that this is not a judgment. This is not... Sort of as less judgy as possible is also very helpful. It makes it neutral. It's observable facts and it's also sort of based on expectations, right? So the writing is, we expect it to be at a certain level and it's not that way. And here are the reasons it's not, the specific reasons, it's not.
 
-(00:19:35):
+**Alisa Cohn** (00:19:35):
 The way you interact with your peers, it's important to be at a certain standard, and here's why. Because when we all work together, we're going to be able to execute and when we don't, unfortunately we won't be able to. So you staying in sync with them is important and the observation is that they don't feel fully in sync with you.
 
-(00:19:52):
+**Alisa Cohn** (00:19:52):
 And so every time we talk about this, it doesn't become this, "Oh, I don't know. I just feel..." By the way, some things you have to give feedback on and they are kind of a feeling and those are more difficult, but so many things if you do the work to really think about what is the observable data, I always ask my clients, what's my evidence that this is happening? And you have to spend some time thinking about it, but it's really worth it because it makes the feedback easier for you to give and easier for them to hear.
 
 **Lenny Rachitsky** (00:20:20):
@@ -174,7 +173,7 @@ Is there anything else along the lines of this specific type of feedback that is
 **Alisa Cohn** (00:20:29):
 Well, I think just that the reason, one of the many reasons that people have gone uncomfortable giving feedback is that somebody might get defensive or they might start crying as we talked about. And so I have a script also, which is if someone gets defensive, which is it's like I'm giving you this feedback and you're getting defensive and I say, "Well, let's pause for a second. First of all, I want you to know that I'm telling you this actually, just to make you better because I know how important your career is to you. I know how important the success is to you and it's important to me too as your leader. The second thing is, my observation is that you're getting a little bit emotional. I want to know if we can continue having this conversation now or if we need to kind of pause it. At the end of the day, we really have to have this conversation and I really want to see you make changes, but I understand you might need a few moments to digest it."
 
-(00:21:18):
+**Alisa Cohn** (00:21:18):
 The importance of that for you is not even what you say, but that you have prepared and you are prepared for if someone has that kind of reaction and that you don't have to, yourself, react to it. You know, "No, I'm not doing that. No, no, no, no, whatever." And you can say, "Yes, you are." Now we're in a fight and that is not cool for anybody. It's certainly not cool for you as a leader. So it gives you the opportunity to recognize that you have another tool in your toolkit rather than just react.
 
 **Lenny Rachitsky** (00:21:48):
@@ -219,7 +218,7 @@ Well, let's pick another topic. I know you have kind of five buckets and types o
 **Alisa Cohn** (00:25:24):
 Of course that's challenging. So again, getting your mindset right, recognizing they're disappointed, they're going to be disappointed, recognizing how you felt, the time that when you didn't get a promotion or whatever. And so kind of coming to it with some compassion. And also, you have to get your reasoning right. So sometimes people think they should get a promotion because they were here for a year or whatever. Sometimes people think they should get a promotion because they're the only internal candidate who's qualified for this or they might have a sense of themselves succeeding or achieving that is more inflated maybe than you see them. So trying to think about where they're coming from.
 
-(00:25:56):
+**Alisa Cohn** (00:25:56):
 And then the conversation is just, "Matilda, I know this is going to be challenging for you to hear. I know you were hoping to get that promotion, but I want to let you know that we are going to actually be looking for an external candidate. I want to give you a few thoughts about why. First of all, in discussing this with my peers, I'm realizing that we need someone who has done this role multiple times in the past and has that experience. Number two, I think it's really important that they have an expertise in a specific realm that we've identified as really important. So for those reasons, we're going to bring someone in from the outside, not going to promote you, but I want you to know this. Number one, it's really important to me that you're able to succeed in your career here. And so I want to continue to help you find opportunities to build your skills and to advance. And then number two, when we bring this person in, I'm committed to finding someone who's a great people leader, who is going to help you build those skills."
 
 **Lenny Rachitsky** (00:26:54):
@@ -246,7 +245,7 @@ Just get right into it. Yeah.
 **Alisa Cohn** (00:27:51):
 Yeah, just get right into it. Yeah. By the way, the other piece on that might be, if it's appropriate, I'd love you to digest this information and then let's talk about it again next week to see what you've come up with or see how you feel about it because you want to send, this is not the script, this is for me to you. You want to send the, I care about you message because that's the other thing. In the workplace, people, they're going through all their feelings, all their emotions, disappointments. They're going to go home and tell their spouse, didn't get the promotion or whatever. It's going to loom large. It's going to be demoralizing.
 
-(00:28:24):
+**Alisa Cohn** (00:28:24):
 When you, as a leader signal a lot, I care about you, I care about your feelings, I care that you're disappointed, I care about your career, you are always going to be able to help people stay resilient in the face of setbacks and ultimately, do extra work, do the right work for you and be engaged in your company because you've spent the time and energy making sure they know that even when things are not going their way, they have an ally in you.
 
 **Lenny Rachitsky** (00:28:56):
@@ -255,10 +254,10 @@ What do you do if they just disagree, if they're just like, "But I do have those
 **Alisa Cohn** (00:29:06):
 Yeah, that's the defensiveness stuff. And again, I hope you've done your homework to identify that actually that person doesn't have those skills and if there is a [inaudible 00:29:16] for example, but I do have those skills or sometimes people, I think more, even more often, they don't respond to what you just said. They will instead explain to you that they've been here for a year or they're the only internal candidate or their peer got promoted.
 
-(00:29:31):
+**Alisa Cohn** (00:29:31):
 Right, they'll sort of explain to you things which are not part of your decision-making process and then it's helpful for you to say something like, "Yeah, listen, Matilda, I really understand that you were thinking that after a year, you'd get promoted around here. And in the past, I do think because of the stage of our company, probably people have been promoted at that period. That's not the place we're at right now. As we scale, we really need to think about not just what we need for today and tomorrow, but for the future. And that's why I want these specialized skills in here. I think it's going to help the entire company."
 
-(00:30:02):
+**Alisa Cohn** (00:30:02):
 So that's an example of a discussion that you could have. I do have the skills. That's kind of interesting. I'd love to hear what you see as those skills. And it's not a problem to have the conversation right there then, but if there's a "Yes, I do, no, I don't, yes, I do, no, you don't," that pushback is never productive. And so, that's where you want to probably again take a pause and say, "Listen, I totally hear you. You and I have a different point of view about this. I'm not sure if it's productive to continue to discussing right now. Let's talk about it again in a week. But I also want you to know this is a decision that I've made."
 
 **Lenny Rachitsky** (00:30:39):
@@ -273,10 +272,10 @@ Let's do it. Let's get into it.
 **Alisa Cohn** (00:31:13):
 [inaudible 00:31:13]. I'm willing to get into it. I just want to say two things about that. First of all, when you're firing someone, the hope is that it's not a surprise to them. You've had multiple conversations with them that they're not living up to your expectations. It's essential because the truth is, you want to create a culture where people are not surprised by being fired. And that's not even true for this one person you're dealing with. That's true for the entire company. So just kind of getting in the mindset of recognizing that if you shied away from those conversations, kind of like, "You're the problem here and you have some catch up to do."
 
-(00:31:43):
+**Alisa Cohn** (00:31:43):
 The second thing is that before you fire someone, I think it's helpful to have the conversation before the firing conversation because something you said Lenny is like, "Oh, but maybe I'm wrong. Maybe I'm not sure." And that bleeds into, "Maybe I haven't been clear with this person." Regularly with my clients, I'll say, "Okay, have you been crystal clear about what you need from this person?" And what they always do is the hand motion like well, sort of, but well, maybe. Which means no, which means no. You've not been crystal clear or you don't perceive even crystal clear. The way to make sure that you're crystal clear is by having the conversation before it comes to that.
 
-(00:32:23):
+**Alisa Cohn** (00:32:23):
 What that looks like is, "Listen, Matilda, we have to have a difficult conversation right now. I've talked to you multiple times about coordinating with your peers and not having them surprised about missed deadlines, and I've talked to you multiple times about keeping your team in the loop on different things. After six months of these conversations, I want you to know that the peers continue to feel like that you're operating on your own without coordinating with them. And I continue to hear from your team that they're not fully on the same page. I need you to know that this is very important. I need you to fix this within the next 30 days. Otherwise, I'm sorry to say, we're going to have to find a way to part ways because I can't keep this going with you. I know you have it in you to change. I value all you bring to the table, but if you don't fix these things, we're not going to have a future together."
 
 **Lenny Rachitsky** (00:33:19):
@@ -333,7 +332,7 @@ Feels very reasonable to me. Is there anything else along these lines?
 **Alisa Cohn** (00:35:46):
 I think what I want to say is that the conversations you need to have at work are not just difficult conversations. What I call them is sort of delicate conversations because what I think people also shy away from is just simple praise, specific praise. And I think it's really important to get in the habit of pointing out what your people are doing well as carefully as you need to prepare for pointing out what they need to improve. And sometimes leaders feel like, "Yeah, it's all working. It's all working. I don't have to tell you." Or if I do tell you, it's kind of like "Good job." Right? One time a leader or a manager I was doing in a training program, she said, "I don't like getting positive feedback. I only like getting negative feedback." And I said, "How come?" And she said, "Oh, positive feedback is just like, oh, good job. Negative feedback, you can learn something. You get something from it."
 
-(00:36:40):
+**Alisa Cohn** (00:36:40):
 So the positive feedback should have the same standard, which is, "I saw the way you ran that launch, it was fantastic. All these different benefits came from it. You're so organized, keep doing that." Or "The way you're keeping your peers in the loop, considering you've only been here three months is extraordinary. I've never seen someone so communicative. It's fantastic. Keep doing that. That's really working for you." If you do that often enough, you do get in the... First of all, it's positive, obviously. You become in the habit of getting better at positive feedback, which is extremely motivating to people at work. It helps them see their progress because that person I just mentioned, she's barely keeping her head above water and she's having trouble fitting in or whatever, but you come around and point out the things that are working. Again, it's very morale boosting. She knows where she stands, and then one day, if you have to give her these difficult messages, you've already sort of laid the reservoir of goodwill.
 
 **Lenny Rachitsky** (00:37:37):
@@ -352,13 +351,13 @@ Right, right. True.
 **Alisa Cohn** (00:39:09):
 [inaudible 00:39:09], I work with a lot of founders and so, don't forget that the entry-level position for a founder is leader, and they have it, they often not had a lot of other experiences being a leader or a manager, and so they're just doing the best they can. It makes sense, right? And they kind of get all this information from other people and their HR leader wants to have a happy engaged workforce and they don't want to upset people for all the reasons we talked about, why you don't want to upset people. Nobody wants to upset people.
 
-(00:39:40):
+**Alisa Cohn** (00:39:40):
 And so there's this idea of, they're trying to now be now be the leader who everyone loves and makes people happy. So they would often bend over backwards to make people happy, to keep people, their morale up. But what really needs to happen very often is, we need to drive towards results. And the way this system is working is not going to drive us towards results or this employee continuing to not really do a great job at their job and not really pushing themselves. And you don't want to push them because you don't want to upset them, you don't want to give them difficult feedback, so you're just going to keep hoping it works out.
 
-(00:40:23):
+**Alisa Cohn** (00:40:23):
 Ultimately, that leads to the demise of your company. I mean, ultimately right, as you're a startup? If you're not in a startup and you're a large company, it still is very subpar performance, obviously. And you're dancing around hoping and praying they're going to get there and they don't really know there's a problem. And so, I think it's very misguided for leaders to have this notion that their most important role is to keep people happy, is to create this high engagement workforce. High engagement workforce is great.
 
-(00:40:56):
+**Alisa Cohn** (00:40:56):
 I think what that comes from is winning culture, which means we're set up for success. We've got the structure for success, we have the culture for success, everyone understands their role, they know the impact of their role. So doing the work to figure out and help them figure out the impact of their role and that when they work together and achieve these milestones, they win and then we celebrate the wins and then we do it all over again. And when you create that kind of a workforce, I think it's much more dynamic, even though sometimes in doing that, you have to redirect people and ruffle their feathers.
 
 **Lenny Rachitsky** (00:41:26):
@@ -373,10 +372,10 @@ Is there a story, an example of a founder you worked with or that comes to mind 
 **Alisa Cohn** (00:41:57):
 One company comes to mind. One leader I worked with. Sometimes I think to myself, if I'm writing a book, the book would start with, "It all started with the avocado toast," because he wants to do right by his workforce. And so they have avocado toast at 10 AM, like tea time kind of a thing. And it became this great ritual where people would kind of hang out together and that was great. And then that turned into other longer periods of just hanging out together. Again, these are good things. And that turned into evening socials and everybody was enjoying spending time together, but they continued to be not fully clear on what they were actually supposed to do. And there began to be kind of a cliquey, gossipy culture of who's in and who's out. And that would take up a lot of the socialization time discussions. So rather than talk about expectations about the work and about results, and again, the results were not showing. So it wasn't a lot to celebrate.
 
-(00:43:05):
+**Alisa Cohn** (00:43:05):
 They started at a culture committee. So they had a culture committee to talk about how we can make people happier around here. And you can imagine there's now layers and layers of things where we're trying to focus on engagement and we're trying to focus on the employees having a great experience. And the leader I'm working with is completely sincere. It actually want to have a great workplace. But I think the misguidedness was that he hadn't done a great job setting expectations. He had not done a great job of quote unquote "codifying their culture" because culture is not just avocado toast and working together and having socials, culture is things like, we go the extra mile or culture is we make sure, or it could be, we measure twice and cut once. Those are kinds of things that are really about the way we get work done around here. And certainly, a focus on results is like, are we following the process to then get the revenue and to then build a profitable company or are we just kind of hanging out together?
 
-(00:44:07):
+**Alisa Cohn** (00:44:07):
 So he had to come to terms with his own discomfort of addressing this with employees and his own discomfort in being a corporate drone of, "Oh, expectations and in the workplace and how we do things." And it turned out that's the whole thing with coaching and with working with people is that you kind of see what their underlying assumptions and beliefs are and there's a reason everyone does what they do. So there's a reason he's doing what he's doing. We had to come to terms with that and then he had to really courageously make some changes about the way he was operating. And ultimately, they had to part ways with one or two really toxic people who were creating this gossipy culture and making people feel not included and not focused on results. And then when they all got on the same page, they were able to gain a lot more traction.
 
 **Lenny Rachitsky** (00:44:56):
@@ -397,7 +396,7 @@ So along these lines, you talk about how a lot of founders have to come to terms
 **Alisa Cohn** (00:46:01):
 Yeah. And I think as we grow as leaders, we all have to realize our own blind spots and the difference between what we thought and what is actually going on. So I worked with a founder who she wanted to be was a visionary leader, which is fantastic. I would love that. And she was an incredibly visionary person, very inspirational. But what she didn't see is that what her company needed was somebody to structure and hold people accountable and help them create goals and achieve milestones and course correct when they got off course. And she'd be very frustrated when all those things happened. People got off course, people didn't have goals, people weren't structured to work together. But what she didn't realize was that was, in one way or the other, her job to make that happen.
 
-(00:46:49):
+**Alisa Cohn** (00:46:49):
 Now, maybe she needed to have, and I would talk to her a lot about this, a partner, like a COO or somebody else who could be the person who would be sort of managing the internal while she got to be more visionary, inspirational, but ultimately, it was her job to make sure that that was in place. And she didn't sort of see that and she did not adjust her style. And so there's a lot of wheel spinning that happens from that. Even though, by the way, she was an incredibly inspirational person and incredibly inspirational leader and she meant so well. There was nothing malicious about it. It's just that she didn't see the situation for what it was and then adjust.
 
 **Lenny Rachitsky** (00:47:30):
@@ -412,7 +411,7 @@ And so it's interesting. A lot of people have to realize the thing they think wa
 **Alisa Cohn** (00:48:10):
 Yeah, totally. Actually, I'd like to say something about that because so many... Founders are kind of mavericks and they come into a situation or they start at this company and they want to do things their own way and that's fantastic. Otherwise, they wouldn't be a founder. That's actually fantastic. And so many of the founders I've worked with want to reinvent leadership. Right? They want to have it with no process, they want to have no hierarchy, they want to have autonomy, whatever it is.
 
-(00:48:37):
+**Alisa Cohn** (00:48:37):
 And my feeling is like, "God bless. You should absolutely try to do that." But at the end of the day, what happens is, they kind of invent for themselves the understanding that they need to have process, hierarchy, roles and responsibilities, goals, OKRs, whatever it is. And I think it's helpful sometimes to go through that fire of thinking we can do it a different way. But ultimately, I think that the ways to structure a group of people and get them organized so that they can win, are kind of well trod. And I would say that it's helpful to get through that stage quickly so that you don't have to constantly reinvent the wheels of leadership.
 
 **Lenny Rachitsky** (00:49:19):
@@ -427,7 +426,7 @@ Okay, so it's, what did we decide here? Who's going to do what by when? So basic
 **Alisa Cohn** (00:51:01):
 Yes. Who else needs to know? There's so many executive teams that I've worked with and at first, they go into their room, they have their meeting, they make their decisions and then they leave and they don't tell anyone. "I made this promise for my team that you guys need to kind of go do." Or, "We decided on a policy of some sort and we forgot to tell everybody." And again, no, absolutely no maliciousness, just that they forget or they're too busy and there's not part of the protocol and the process inside of the company that encourages and really insists that people share important information, so cascading that down.
 
-(00:51:37):
+**Alisa Cohn** (00:51:37):
 But even the first question, what did we decide here? If you really go around the room at the end of a meeting or six people in the meeting, let's say, and you say to everybody, "What did we decide here?" And they all write it down, you will get six different answers, even though we're in the same meeting. I love that it's so powerful, but also, so helpful to really raise that up, to surface that and then to figure out what to do about it.
 
 **Lenny Rachitsky** (00:51:58):
@@ -472,10 +471,10 @@ Yeah. It's so easy just to like, "Yeah, I'll start a company. We have this cool 
 **Alisa Cohn** (00:57:36):
 So I do have kind of an extensive questionnaire, so we just touch on a few things, but one thing I think first and foremost is, what are your values? And I think it's really essential to do some sort of values clarification exercise. You can find a ton of them online. You can find a list of values and just pull out your core values and just compare them with each other because when you are aligned, it's great. Or when you're adjacent, it's also great.
 
-(00:58:01):
+**Alisa Cohn** (00:58:01):
 I might care a lot about excellence, Lenny, you might care a lot about learning. Fantastic. Those are great values that we can kind of, go together. I might care about excellence and you might care about work-life balance. Wow, let's talk about that because I think it's going to be really important as we go through our startup journey that we understand both of us, what does work-life balance mean and what does excellence mean? Because those two things can at times be at odds with each other, just as kind of an example.
 
-(00:58:30):
+**Alisa Cohn** (00:58:30):
 So talking through those core values in advance and updating them regularly, even as you go down the path together is so essential. Just so you know where the other person's coming from. Because the other problem is, someone acts in a certain way, you don't know them that well maybe, or maybe you've known them as an eighth grader. A lot of founders do know each other from their youth and they've matured into different kinds of people. And so you think they're acting strangely, but actually, they're acting in accordance with their values. And so getting a handle on that upfront can solve, I would just say, solve a lot of problems before they start.
 
 **Lenny Rachitsky** (00:59:08):
@@ -484,7 +483,6 @@ So signs that your values don't align. It's basically you both can't be true is 
 **Alisa Cohn** (00:59:26):
 Yeah, worth the conversation because in fact, as you say that, I'm like, "Well, I guess you can do that. Right. You can do that." And so therefore, that's where the conversation has to figure out how you're going to marry these two values, which might be at odds or might be aligned, but let's talk through what work-life balance means to you and let's talk through what excellence means to me, and let's see if we can have a meeting of the minds about it or at least I know where you stand.
 
-(00:59:50):
 One of the founders I worked with, he would text or Slack his co-founder on weekends and the co-founder wouldn't respond. And that was extremely frustrating to the person, to the co-founder I was talking to. And it turned out, after they finally addressed it, it really was about wanting to have some downtime and some, quote unquote, "Balance." Nothing wrong with that, but because they didn't talk about it, both sides made [inaudible 01:00:20] big assumption about it and then it caused this conflict that didn't have to happen if they'd had the conversation in advance.
 
 **Lenny Rachitsky** (01:00:25):
@@ -511,7 +509,7 @@ Awesome. All right. So values. What else?
 **Alisa Cohn** (01:02:01):
 Yeah. So another one is, vision of the company. So when this company is successful, what does that look like? And what that might look like is, we're in control of our destiny and we are able to operate this business independently and we have a lot of freedom. What that might look like is a big venture outcome that we all read about. And if you are both assuming that you both think the same thing but aren't talking about it explicitly or talking about the trade-offs you need to make inherent in that, then what often happens if you have differences is they come home to roost while it's too late or when it's too late.
 
-(01:02:40):
+**Alisa Cohn** (01:02:40):
 So an example is the two co-founders I worked with, one of them would said to me wistfully, this is like five or six years into the company, and the company was going well, but it was challenging and they had all their growing pains and like you mentioned about Sheryl said all the chaos. And he said to me, "Gosh, I don't see why we have to grow. I just wish we could actually have fewer employees. And I used to love it when I knew everybody's name and I would just much prefer an environment where we didn't have to grow." Well, unfortunately, they were already venture backed and also, the other co-founder had a very lofty ambition for a very big company. And since they hadn't talked about that, it was way too late to even have that conversation and it was a very painful reckoning for both of them to realize they were not on the same page.
 
 **Lenny Rachitsky** (01:03:33):
@@ -532,7 +530,7 @@ Okay. Great. What else?
 **Alisa Cohn** (01:04:01):
 Another one is, it's sort of a two part question. How do you handle conflict? So how do you handle conflict? But then, you might want to ask your spouse, someone close to you, "How do I handle conflict?" Because you might think, "Oh, I handle conflict with such an enlightened person. I'm so neutral about it. I'm so great at bringing things up." But the person who's close to you might say, "You seethe until you're ready to bring something up and it's really uncomfortable in the seething period." So it just gives you a little more self-awareness about how you actually handle conflict.
 
-(01:04:42):
+**Alisa Cohn** (01:04:42):
 And that's really important because I might be the kind of person who wants to bring up conflict and talk about it immediately. The other person might be a person who totally wants to talk about the conflict but wants to let it settle first and wants to also go through their own thinking process about what's important to them and might actually feel like they've resolved it themselves without having to have a conversation with you. And if you're the person who's like, "Let's talk about it, let's talk about it, let's talk about it." And they're like, "I'm working through it myself." Now you have conflict over the conflict and it just turns into dynamic that's not necessary.
 
 **Lenny Rachitsky** (01:05:22):
@@ -553,7 +551,7 @@ For sure.
 **Alisa Cohn** (01:05:57):
 Another one is, how do we decide when we disagree? And that is a very good thing to explore because there's actually a lot of different ways to decide when you disagree and they're all good. And if you have it sort of upfront and it's just for an ongoing discussion, but if you have it up front like when we disagree, because that's definitely going to happen, let's assume that the person who cares the most can win that argument. That would be a great way to do it. It might be, the person who's got the best perspective and the most expertise can win that argument. It might be, we'll go back and forth when we really disagree. First you win and then I win, like that, back and forth.
 
-(01:06:41):
+**Alisa Cohn** (01:06:41):
 There's so many different ways to handle it and if you talk about it upfront, you'll be much more likely to be able to actually put that into practice when you do disagree because you will definitely disagree. There's no way around that. And that's not even a bad thing. You're smart people. You have this dynamic tension in the relationship. You bring different things to the table. You've got different perspectives. Disagreeing is normal. Working through it and having a practice and a process of working through it, will help it be a good conversation rather than this sort of sulky difficult conversation.
 
 **Lenny Rachitsky** (01:07:12):
@@ -562,7 +560,7 @@ I love it. Maybe one more?
 **Alisa Cohn** (01:07:14):
 Yeah. So another one is, what kind of company culture do I think is important? People definitely don't talk about this before they found the company and they assume they're on the same page. So one founder might be, "I want to have this great company where everyone loves it and we're all loving together and working hard together. And it feels like a..." To use your word before, "It feels like a family." By the way, that's great. That's fantastic. "I want to have a get it done, results-focused culture where we're just executing the hell out of everything and that we're just focused on winning."
 
-(01:07:52):
+**Alisa Cohn** (01:07:52):
 By the way, those two can actually exist together. But if you're pushing in one direction without the other and your co-founder is pushing the other direction without yours, it really can feel like two different companies. And that's... When I go into a situation at one of my client sites, often I will hear from the employees, "It feels like we have two different companies and two different cultures depending on whose team you're on." And that, of course, leads to lack of coherent working together and certainly even just lack of different standards and expectations.
 
 **Lenny Rachitsky** (01:08:24):
@@ -571,7 +569,7 @@ Awesome. Okay. To kind of start to wrap our conversation, I want to take us to a
 **Alisa Cohn** (01:09:04):
 Absolutely. I mean, so many examples. I'm going to give two quick examples. One is, when I first started my coaching practice, I just kind of started and so I just did everything I could to get clients, to build a business, to build a practice, to build my brand, all the things. And I was working so hard and I think I'd had this conversation with somebody that didn't go very well. And I just thought, in my mind's eye, I thought, "Well, what will become of me?" That was my voice in my head for quite a long time, "What will become of me?" And I was living in Boston at the time. I got onto the floor, my hardwood floors in my Brookline condo, and I just balled in the fetal position. I just balled and balled and balled for an hour. It wasn't 10 minutes, it was an hour.
 
-(01:09:50):
+**Alisa Cohn** (01:09:50):
 And I was so frightened and just upset. Am I going to be able to make this work? And it was a while and I got into the couch and took a little stress nap. And then I got up from my stress nap and I just started making more calls and doing more things. And that was definitely a rock bottom moment for me. And I think what I learned is, you have to literally pick yourself up from the ground and pull yourself forward. And when you keep taking action, action, action, win or lose, win or lose, you'll get where you need to go. And that turned out to be true. But in those moments, I was not thinking that was going to turn out to be true.
 
 **Lenny Rachitsky** (01:10:32):
@@ -586,7 +584,7 @@ Great story. You said you had another story.
 **Alisa Cohn** (01:10:56):
 Yeah. I'll tell you a second story, which is more focused on actually my work life. So one thing that I do is I do coaching of course and I do off sites. And this was early, early days of my coaching career and I was doing this off site and it wasn't going well. And I was debriefing with my client during the breaks and at one point she said something like, "I just think we should end this offsite. I just think we should just decide it's over and it's not working." And I felt horrible, obviously, humiliated, certainly, and just like that's a failure. That's like, "Oh, fail." And I know that what I took away from it was that I can improve my skills in every aspect of running an offsite.
 
-(01:11:40):
+**Alisa Cohn** (01:11:40):
 So getting aligned with the client in advance, making sure that I had the right activities getting us to our goal, being very goal-oriented and focused, and making sure that I had kind of understood the rhythm of what it takes to bring people together. So I took some training on that. I worked my mentor on that, and I got so great at offsites after that experience. I'll tell you that was a real low because in the moment, in that moment, I'm not thinking, "I'm going to get great at offsites." In that moment I'm thinking, "Oh, my God. I'm going to get... What will become of me?" But I turned it into, in my mind's eye, or I should say, I turned it into the ability to build my skills. And I just want to tell everybody, even at your lowest moments, anything that you're learning from that, can then be turned into fuel to build your skills to get great at the thing that you're not great at.
 
 **Lenny Rachitsky** (01:12:31):
@@ -601,7 +599,7 @@ Amazing. Alisa, we covered a lot of stuff. Is there anything that you were hopin
 **Alisa Cohn** (01:13:10):
 The only last thing I want to talk about, just sort of circling back to your role as a leader, I was one time working with the CEO who was handling the fact that this launch was not going well, as in the launch wasn't happening. [inaudible 01:13:25] foot off, foot off, foot off. And his point of view was, you need to have patience with it as it goes. And my point of view is, because I've talked to a lot of the people around, was that there was a massive process problem going on that he was not kind of touching into and really investigating because the product manager wasn't experienced, was kind of hiding it because he knew he didn't have the skills, was fighting with engineering, it just wasn't working.
 
-(01:13:53):
+**Alisa Cohn** (01:13:53):
 And when the CEO was telling me, and we really had a long discussion about this where I kind of enlightened him about some of the issues that he needed to get involved and fix, he kept thinking, "I need to have patience." So what I want to say to everybody is, sometimes you need to have patience and sometimes you need to look at the process. And I think you, as the leader, need to have the wisdom to know the difference, but also your finger on the pulse to recognize, is this an issue with patience or an issue with process?
 
 **Lenny Rachitsky** (01:14:22):
@@ -622,10 +620,10 @@ Is there anything else that you wanted to share or touch on that you think might
 **Alisa Cohn** (01:15:21):
 We talked a little about the co-founders prenup, which I think people would think, "Well, I'm not a co-founder, I don't need that." I just want to invite everyone to also think about a different tool that I have, which is called the Personal Operating Manual. And it helps prompt you to talk about working style together because you may not be co-founders, of course, but you're working on a team with a bunch of people and they all have their different working style.
 
-(01:15:42):
+**Alisa Cohn** (01:15:42):
 So it's kinds of questions like, what communication style do you like the best? How do you like to work? Do you like large uninterrupted blocks? Do you like meetings here and there? When I'm trying to get a hold of you for something important, what's the best way to do that? What is one of your pet peeves or some of your pet peeves? How can I get a gold star with you? Also, this is my favorite. What's your delegation style?
 
-(01:16:10):
+**Alisa Cohn** (01:16:10):
 Do you want me to check in with you regularly, like once a week as I'm working down the path of a project? Or do you want me to just let you know when it's done and just tell you at the end that it's been complete? So lots of different ways people assume other people work because it's like your style, but actually it's just your style. So those kinds of conversations can be great for working together and also be a great team activity.
 
 **Lenny Rachitsky** (01:16:34):
@@ -724,10 +722,10 @@ I love how your energy just changed into coaching mode when you said that. I lov
 **Alisa Cohn** (01:21:47):
 Oh, thank you. Well, I work with executives at startups and also at large public companies, so feel free to reach out if you want to have a conversation about coaching. And you can find me at alisacohn.com. And actually, I'm going to take some resources and put them at a special link, which is alisacohn.com/lenny. If you want to download the Co-Founder Prenup. I also have a Personal Operating Manual and a few other resources I will put there. So alisacohn.com/lenny and you can also join my newsletter from there.
 
-(01:22:20):
+**Alisa Cohn** (01:22:20):
 And I think in terms of helping me, I guess there's two things I want to say. My life's work genuinely is to make a difference. When I became a coach, it was because the music in my head was to make a difference. And so I hope I've made a difference for all of you today and I would invite you to try one thing that makes you uncomfortable, this week. As soon as you hear this, this week, try something that makes you uncomfortable and feel free to let me know on LinkedIn or even send me an email and let me know what you did that made you uncomfortable.
 
-(01:22:51):
+**Alisa Cohn** (01:22:51):
 So that would be very meaningful to me. And the second thing that would be very meaningful to me is if you would go find my podcast called, From Start-Up to Grown-Up and give it a listen. Maybe give it a rating and review because as you know, Lenny, the way people find your podcast is when other people are interested in your podcast.
 
 **Lenny Rachitsky** (01:23:09):

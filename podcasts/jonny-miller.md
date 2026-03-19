@@ -17,7 +17,6 @@ I have this idea that I call the feather brick dump truck phenomenon, and basica
 **Lenny** (00:01:02):
 Today, my guest is Jonny Miller. Jonny teaches courses and does one-on-one coaching with tech professionals helping them with something he calls Nervous System Mastery, which is essentially a set of tools and techniques for cultivating calm, upgrading your resilience, and increasing your aliveness. If you can get better at dealing with stressful situations, avoiding burnout and being more confident in meetings and big presentations, it becomes a superpower and a huge advantage in both business and in life. I actually read a post by Jonny about a year ago, and it totally changed the way that I think about nervousness and stress, and I still apply many of his lessons today.
 
-(00:01:41):
 **Jonny Miller** (00:04:37):
 It's great to be here, Lenny.
 
@@ -39,7 +38,7 @@ All right, this episode's already gotten very heavy and I'm sucked in. I'm excit
 **Jonny Miller** (00:07:38):
 So I find this top down, bottom up distinction to be incredibly helpful. Most people when they try to calm down, they use tactical reframes or maybe mindfulness or maybe reframing the situation in a positive light. There's lots of different practices that people use which do have some effect. But in my experience, working with the physiology, using what's known as a bottom up approach, primarily using the breath, although there's also other approaches that you can use, it's just such a rapidly more effective way of shifting your state.
 
-(00:08:11):
+**Jonny Miller** (00:08:11):
  And to give a little bit of context and maybe some science as well, we have what's known as afferent and efferent neurons going up and down our body, and there's four times more afferent neurons going from the body to the brain as from the brain to the body. So you can almost imagine there's a super highway of traffic of information going up to the brain and four times less going from the brain to the body. And so by learning how to pull on the levers of our physiology, we can rapidly change our state. And then from there, by changing our state, that impacts the thoughts and feelings that we have. So instead of trying to change the story or trying to fix something or trying to solve something, which is what most people do by default, myself included in the past, if you change your state first, then there's a cascading effect which changes your thoughts and your feelings.
 
 **Lenny** (00:09:06):
@@ -114,7 +113,7 @@ What's your advice for doing this? Is this before you go into a big meeting or a
 **Jonny Miller** (00:17:42):
 I kind of like to share building a toolkit of different practices that are appropriate for different contexts. So something like the 4, 4, 8 breathing, you could do pretty much anywhere without anyone necessarily noticing. Humming is slightly more obvious, but if you're about to jump on a zoom or something, you can totally do it with your eyes closed. Things like expanding your awareness or bringing your awareness down to your feet and your hands, which creates a kind of grounding calming effect that also you can do if you're in a busy room. Maybe you have social anxiety, even orienting and labeling things that you are hearing and feeling, kind of bringing the awareness and attention back into the body that also has an effect. And then there's longer practices for say, non-sleep deep rests, belly breathing, things that you can do if you have 10, 20 minutes and you're at home and you want a downshift.
 
-(00:18:30):
+**Jonny Miller** (00:18:30):
 So I like to kind of give people a big toolkit to see what works for them and then cherry-pick which ones are suitable to different situations. And another way that I think about this is, I call it, if this, then breathe. So it's like if I feel overwhelmed, then I do the humming. If I feel anxious, then I do 4, 4, 8 breathing or alternate nostril breathing and kind of having my own little recipe set that I have for different context is really helpful and I work with people to kind of build those toolkits themselves.
 
 **Lenny** (00:19:03):
@@ -165,10 +164,10 @@ So yeah, that's a good metaphor there.
 **Jonny Miller** (00:21:35):
 Yeah, yeah. So yeah, let's do it. So again, kind of sit up straight, and this time you want to be pumping the breath from your lower belly and you pump the breath on the exhale. So I'll demonstrate it briefly. It's like breathe in.
 
-(00:21:56):
+**Jonny Miller** (00:21:56):
 Okay. So yeah, take a full breath in and begin.
 
-(00:21:58):
+**Jonny Miller** (00:21:58):
 And let go. And full breath in. And sigh on the exhale. I already feel a little bit tingly.
 
 **Lenny** (00:22:25):
@@ -294,7 +293,6 @@ Yeah, so I have this idea that I call the feather brick dump truck phenomenon. A
 **Lenny** (00:36:18):
 This is such an important point and such a good way of thinking about it. It reminds me of Andy Johns and the episode we had there of just how long and willing to the episode there of just how all these little things came up along the way and then eventually just became incredibly unsustainable to live the life that he was living.
 
-(00:36:34):
 **Jonny Miller** (00:37:55):
 Yeah, so I'll tie this in with a concept that I call emotional debt, which is basically when our nervous system experiences stress, there's known as a mobilization cycle, and if that cycle isn't completed or we don't get to downshift or relax on the other side, that gets stored in the body as allostatic load, which I call emotional debt. And over time, that creates fragility in the nervous system. And so what that fragility can look like is anything from being impacted by small things in a kind of disproportionate way. So noticing that you are more reactive than normal, maybe you're a little bit more snappy, maybe you get frustrated by little things, maybe your sleep isn't as good, maybe you wake up not feeling fully rested. Maybe relationships are often, especially intimate relationships are usually a place that this shows up or relationships at work. So those are the classic early warning signs. And then as that emotional debt threshold increases in the same way that say with technical debt, if you're building a product in the beginning, it's fine, and in fact it's even necessary in the beginning. It's great that our body can buffer the stress response because it allows us to function. But if we don't pay off that technical debt or emotional debt, then over time it accumulates and it can also come out through health crises, health challenges. It just gets basically progressively worse until that debt is paid off.
 
@@ -310,10 +308,10 @@ And then how does one start to pay off this debt if you've spent years just work
 **Jonny Miller** (00:41:08):
 Yeah, well, I mean that's a big question. I'll probably get some pushback for this, but I'm not a big fan of talk therapy alone or at least therapy that doesn't have a somatic or body-based component. And from my understanding of the nervous system and how we store this stress, just talking about things and keeping things on the level of the intellect doesn't actually address the root of the challenge. What we need to do is create a certain sense of safety to kind of go into those buffered emotional responses and feel them all the way through and allow that mobilization reflex to complete.
 
-(00:41:48):
+**Jonny Miller** (00:41:48):
 And so to kind of give a personal example, when I was living in Bali, I did several hundred breathwork journeys where you breathe in a certain way to get into an altered state, and then in that place, these memories would arise of these things that happened 5, 10 years ago. And my body, it would either move a certain way or the anger would come through. Sometimes there would be sadness or grief. Often there's a lot of stored emotion that's held in our body that just needs permission to kind of be felt through and be released. And so for me, it was a journey of coming into right relationship with my anger and my grief, and honestly my shame as well, giving myself permission to feel this gunk that had been stored in my pelvis.
 
-(00:42:35):
+**Jonny Miller** (00:42:35):
 So I'm not saying you have to go to Bali and do 200 breathwork journeys. That's definitely not... I mean, that's a path. But first it begins with, as I said, cultivating interoception and even being aware that there is this tension, there are these things in your body. Secondly, having the practices of self-regulation so that if these things come up, you don't get overwhelmed. You're able to downshift and ground. And then thirdly, it's the practice of what I call emotional fluidity, which is basically creating the conditions of welcoming the full spectrum of emotions as they arise. And often it's very helpful to have a guide or a somatic practitioner, I like somatic experiencing, hakomi, the two modalities I'm a big fan of. And yeah, that's the journey and a process and it depends how many years you've been operating in a slightly numbed way, and it's different for everyone. But it begins by tuning into and listening to the body and then having honestly curiosity about what is there and just following that curiosity and the body starts to show you what is ready to be seen.
 
 **Lenny** (00:43:49):
@@ -334,7 +332,7 @@ So maybe coming back to this question of say someone is listening and wondering,
 **Jonny Miller** (00:45:58):
 Yeah, so it's typically different forms of nervous system dysregulation and that shows up as it could be someone's breathing pattern if they're constantly in this sympathetic or hypervigilant state, if they're always tracking for things, looking for the worst case scenario. Another common one, and this is particularly true in the tech sector, is being very much in the head and living in the thoughts and the mind the entire time. And there's a form of disassociation that happens as a kind of protection mechanism essentially because it's uncomfortable to be with the sensations in the body. And because our society tends to reward people for solving problems and being in their mind, that is a pattern that continues for many, many years or even decades.
 
-(00:46:43):
+**Jonny Miller** (00:46:43):
 Other ones are, I think the most obvious one for people is emotional reactivity, where your response to a certain situation is disproportionate to what's happened. So for example, if you said something to me of that doesn't make any sense, and I was like, I freeze maybe... And this is another important point that most people have two versions of reactivity. Some people will freeze, withdraw, shut down and disconnect, and other people will become more aggressive, become bigger and attack and fight back. And knowing which way you tend to orient, for me, it's usually shrink and freeze and shut down, knowing what your pattern is and also knowing what the sensations are when this happens, it's really helpful for you to be like, "Oh, that thing's happening." My priority now is to downshift and kind of find a sense of safety basically in the body and then interact, then make the decision, then have the conversation. Because if you can keep going from that place of reactivity, nothing good happens from that place. No great decisions were made from that place. So again, that's a place where having the interoceptive awareness to know, "Oh, this is what's going on." Being able to then downshift your system, kind of access a sense of, "Oh, I'm okay, actually this isn't so bad." And then moving on from there is a profoundly practical and just useful skill.
 
 **Lenny** (00:48:14):
@@ -343,7 +341,7 @@ Kind of along these same lines, you wrote somewhere this idea that you have a bi
 **Jonny Miller** (00:48:28):
 Yeah, so I think I wrote about this in one of the Every essays. I think the title was The Best Decision-Making Is Emotional. And I basically wanted to kind of poke at the phrase, I think I saw someone on Twitter say, "Fact over feelings, like don't let emotions ruin good decision making." And yeah, there's so much that I can say about this. But basically there was a landmark study by this guy, Damasio, this kind of famous neuroscientist, and he studied a patient called Elliot. And Elliot had a tumor in his brain that was removed and it basically meant that he was unable to feel emotions. So his entire emotional capacity was removed. And Elliot went from being a successful married businessman to divorced, broke and unable to choose what he could have for lunch. He was unable to make the most basic life decisions, and it's because he didn't have access to that emotional sense in his brain.
 
-(00:49:22):
+**Jonny Miller** (00:49:22):
 And so our brain is like a prediction making machine, and as I mentioned earlier, there's this highway of sensory data that's coming up through the body. And if we don't listen to that when we are making decisions, then we're losing out on a lot of information. And what tends to happen, I see this in clients that I work with, is if they are avoiding feeling a certain way, let's say, that they don't enjoy feeling conflict or anger, then they will make decisions subconsciously to avoid feeling that way. And it becomes a huge bias and a huge problem because people make decisions because they're afraid of feeling a certain way. And if you are on the other hand able to just welcome and be with whatever emotions would arise on the other side of a decision, you're able to decide clearly instead of being skewed one way or the other.
 
 **Lenny** (00:50:16):
@@ -358,7 +356,7 @@ Do you find there's ever a downside to being too in touch with what you're feeli
 **Jonny Miller** (00:50:49):
 Yeah, it's a good question. And some people do have a very high interoceptive capacity, and that can be overwhelming. In which case I would recommend focusing on the breathing practices to build that capacity to downshift, so you're able to just function. And there's definitely people who are overwhelmed by the stimuli of day-to-day life being out in traffic, like they're very easily overwhelmed. And for those people working on increasing nervous system capacity to kind of hold that amount of stress, maybe it's through sauna and cold plunge, maybe it's through gentle titration of stresses and then downshifting, that's actually really valuable.
 
-(00:51:28):
+**Jonny Miller** (00:51:28):
 I'd also say that the ability to function well, this applies to a lot of high functioning people, which is probably honestly a lot of your audience. It's very helpful in the moment to, let's say something comes up, you want to be able to buffer intense emotions and say, get through the meeting, get through whatever it is. It's a very helpful skill. But if you don't, then give yourself spaciousness afterwards to downshift and allow yourself to feel whatever was brought up by that experience, you are going to be adding to this emotional debt over time. And as I mentioned, some people, it might be a year before there's some kind of breakdown, burnout. Other people, it might be longer. And usually it's more unfortunate in the longer case because it creates a long-term health crisis and then lower amount of money or time is able to repair the damage that's been done, which can be really tragic.
 
 **Lenny** (00:52:24):
@@ -379,7 +377,6 @@ Your voice would be so good for these, by the way. You found your calling.
 **Jonny Miller** (00:53:22):
 Nice, yeah. It's really fun for me to do. But basically what it involves is a guided body scan. So this is also a great way to practice interoception. It's something that I didn't mention earlier was that when there's cortisol present in our body, the cortisol basically acts as a numbing agent, so it's much harder to kind of tune into those sensations. But using this, I think it's a 14-minute guided NSDR practice, you're basically lying down, there's a guided body scan, there's relaxing music in the background. And by the end of it, you feel like you've had a two-hour nap. It feels incredible.
 
-(00:54:00):
 And particularly for people who myself tend to get tired in the afternoons, if you space this out, usually between 1 and 3:00 PM for me, that will give you a second wind in the afternoon and it'll mean you won't end the day collapse on the sofa. So I think it's great for improving interoception, it's good for allowing your body to downshift and relax instead of being in that kind of high tone sympathetic state all throughout the day. So it gives your body a break, and it just feels really good. Honestly, it's probably my most played practice of everything that I teach, just people listen to it every day. So I'll share that in the show notes as well.
 
 **Lenny** (00:54:41):
@@ -394,7 +391,6 @@ I think with a lot of the sort of advice, if you listen, Tim Ferriss and Huberma
 **Jonny Miller** (00:56:05):
 First experiment with a bunch of different practices and see which you enjoy and notice how you feel before and then how you feel afterwards. That's kind of the key because once you know that it feels good, you're not going to have to force yourself or motivate yourself to do it. You'll just do it naturally because you know you'll feel great afterwards. I would recommend starting really simple, so starting with the 4, 4, 8 breathing or humming, doing that in the morning for just two minutes, two minutes in the beginning is enough. And I would also recommend listening to the NSDR practice at least once or twice. If you work from home, it's pretty easy after a lunch break, something like that could also be in the evening when you get home as well. Some people use it to help fall asleep.
 
-(00:56:52):
 And then the final thing that I would recommend is if you have the resources and you have access, finding a somatic practitioner or somatic therapist is so [inaudible 00:57:03]. I mean, I emerged a completely different human on the other side of the 200 breathwork journeys. I have a different experience of life basically released so much time. Even my voice sounds different. If you listen to the podcast episodes I recorded four or five years ago, my voice is higher pitched. It just sounds different. It has a different resonant quality to it.
 
 **Lenny** (00:57:27):
@@ -427,7 +423,7 @@ Wow.
 **Jonny Miller** (00:58:41):
 With meditation, I think it really depends on what you are training. It's like saying what's your opinion on exercise? Well, are you training mobility or stamina or strength? It's the same with meditation. You could be training loving kindness. You could be training your focus and attention. You could be training spacious awareness. So I'm a big fan of embodied meditation practices. So this is often the classic vipassana body scan is a good example. Again, I mean that's basically interoceptive practice where you are just moving your attention through different parts of your body over and over and over again for days on end.
 
-(00:59:17):
+**Jonny Miller** (00:59:17):
 In the case of vipassana retreat, meditation is helpful for the specific skill of increasing the psychological space between a stimulus and your response. So if you have some degree of meditation practice instead of getting wrapped up in a certain emotion or we're even believing a certain thought pattern, there's usually an ability to kind of step back a little bit and see if what it's, so there definitely is a place for meditation. But my viewpoint is that we've kind of over-indexed for mindfulness and meditation in over the last 20 years. There's so many apps, there's so there's much talk about it and we've completely forgotten the body-based approaches. So I'm not saying don't meditate. I think meditation for sure has its place, especially if your goal is more of the traditional waking up and seeing through the nature of the self, that's a different kind of path in my opinion. But if you're looking to function more effectively and be more in tune with your body, then there's a whole different category of practices in this bottom up variety that we've touched on today.
 
 **Lenny** (01:00:27):
@@ -448,7 +444,7 @@ Fascinating. I want to spend a little time on a new segment that we have in this
 **Jonny Miller** (01:02:17):
 We've already touched on I'm not a big fan of talk based meditation, which will probably get me some comments I would imagine. I'd say the other one that's worth mentioning is I think that we vastly underestimate the impact of burnout, particularly from a bottom line perspective. There was a research report that I did a couple of years ago where we interviewed these leaders and they'd all experienced burnout of some degree. And we said, if you were to estimate how much this costs your startup or business, what would you say? And the median response was a hundred thousand dollars, which I imagine is more than most people would think.
 
-(01:02:57):
+**Jonny Miller** (01:02:57):
 And most people aren't actively investing in burnout insurance. Like it's not something that's on many people's radar besides meditation practices and things like that. And I think part of the reason that the cost is higher is because there are these second and third order consequences of talent attrition, of opportunity costs, lost productivity, you lose great leaders, make shitty decisions in the run up to the burnout itself. There's also this idea of emotional contagion, which there's some research from Wharton I believe, and they show that the leader or the CEO has a disproportionate impact or their emotional state has a disproportionate impact on the people in their team. So something I'd like to say is the nervous system of an organization is a reflection of the nervous system of the CEO. And so I think that's just something which I would like to see talked about more.
 
 **Lenny** (01:03:53):
@@ -493,7 +489,7 @@ Do you have a favorite product you've recently discovered that you really like?
 **Jonny Miller** (01:08:11):
 One is these blue blocking glasses. These are raw optics, blue blocker glasses. They block out a hundred percent of blue light and they are a lifesaver if I'm ever going out of the house basically after dark, I'll wear these to drive. I'll wear these to even dinners with friends sometimes. And it basically means that I'm able to then sleep well that evening. So that's one.
 
-(01:08:38):
+**Jonny Miller** (01:08:38):
 And then the other thing I'll briefly share, this came through the other day, you mentioned the vagus nerve earlier and that device, I have three devices here that are all vagus nerve stimulation devices. This one is called Neuro Sim. This one I believe is Pulsetto, and I think this is a Apollo Strap. I haven't used them that much yet, but they basically work by sending low level electrical stimulation directly to your vagus nerve. So this clips on your ear because the vagus nerve goes through the right side of the neck. Same with Pulsetto. And I'm really curious to compare the effect of these versus say breathwork, humming, the other body-based practices. Obviously, you can do both at the same time, but I am just interested in playing. So I wouldn't recommend them yet, but I think it's interesting that they exist.
 
 **Lenny** (01:09:29):
@@ -553,5 +549,5 @@ Amazing. Thanks so much, Lenny. This was super fun.
 **Lenny** (01:13:48):
 Same for me. Bye everyone.
 
-(01:13:51):
+**Lenny** (01:13:51):
 Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.

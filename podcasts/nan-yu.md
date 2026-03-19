@@ -38,7 +38,6 @@ My goal is to feel bad in the same way that customers feel bad.
 **Lenny Rachitsky** (00:01:17):
 Today, my guest is Nan Yu. Nan is Head of Product at Linear, which is one of the most beloved, most beautifully designed, and also the fastest growing B2B SaaS product out there today. You rarely see the kind of love that people have for Linear for any enterprise B2B SaaS product. So, there is a lot that we can learn from how Linear operates and how they build product. In my conversation with Nan, he shares a system that he uses for being creative and coming up with non-obvious solutions to customer problems, why it's a red flag to him when PMs tell him there's a trade-off between speed and quality, how he talks to customers in order to figure out the emotion that they want to avoid and then figure out the solution to avoiding that emotion, plus some killer advice on how to land a job, including how he landed his job at Linear and his previous role at Mode, and so much more.
 
-(00:02:06):
 **Nan Yu** (00:04:59):
 Thanks for having me. I'm a long-time listener and reader, so it's really a treat to be here.
 
@@ -57,7 +56,7 @@ I mean, it's really good to hear that because in a lot of ways, that's what we'r
 **Lenny Rachitsky** (00:07:11):
 What I love about Linear, I feel like it's an inspirational business because many people want to, "I'm going to build just a much better version of something," and often that doesn't actually work out. Often nobody cares enough. There's all these barriers and reasons. People don't switch to something that's better, and Linear is an amazing example of building an excellent product and actually succeeding, and there's a lot more to it maybe than just building an awesome product. So, that's what I'm excited to dig into and understand how you all operate, and I guess just based on these results, to me, this is the ultimate sign of product market fit. People being sad they can't use a product in B2B enterprise software especially, so let's get into it.
 
-(00:07:52):
+**Lenny Rachitsky** (00:07:52):
 First question I want to get into is something that I think you see and the team at Linear sees that a lot of people don't see, which is that there's not actually a trade-off between speed and quality. I think a lot of people think this is just an innate fact and something I've heard you talk about is that's not actually true. I actually saw Patrick Collison tweet this exact point that I'll read after you... I want to hear your thoughts, but talk about what you've learned about how there's maybe not actually this trade-off between speed and quality.
 
 **Nan Yu** (00:08:20):
@@ -117,13 +116,13 @@ I imagine a criticism you all get. People are like, "Yes, Linear is so great, so
 **Nan Yu** (00:16:14):
 This question actually comes to us a lot from candidates that are interviewing with us. When you go like, "Hey, do you have any questions for us?" This is the question that we're going to get. So, we hear it quite a lot, and it's very sensible for them to ask it because they see history being littered with the corpses of startups trying to compete in this space and not making it, and I think when we examine this problem, we look at, "Well, what kind of feature requests can we debate and what kind of feature requests do we absolutely have to say no to?" And the stuff that we absolutely have to say no to is also the exact kind of thing that leads to this bloatedness that makes ICs hate their lives, and it's very specific. It's customization features requested by middle managers in order to make reporting a little bit easier at the cost of making IC workflows worse.
 
-(00:17:16):
+**Nan Yu** (00:17:16):
 It's like if it fits that description, we're just saying, "No." There's no debate because we've already thought about it and this is the thing that we can't take a single step down this path. So, I think that's honestly one of the core promises of Linear is that we will not make this particular trade-off. So, when you see people saying like, "Wow, Linear is so much faster. It's so much easier to use and it makes my work so much more enjoyable." This is the reason because we have not taken a single step in this direction. It's very easy for a PM to say yes to this kind of request because often they're talking with buyers. Any kind of B2B type of space, they're talking with whoever the gatekeeper is and sales is putting pressure on them, and they're saying like, "Hey, we really want this one feature. It's going to make our reporting nicer." 
 
-(00:18:02):
+**Nan Yu** (00:18:02):
 So, the director's going to be really excited by this, and we'll definitely make a buying decision based off of this, and we have to convince them that this is a false trade-off. The whole premise is wrong because the moment you start going down this path, and you make the IC user experience worse, they're just going to disengage. No one has to do this. If I'm an engineer, I get paid to write code. My performance review is based on my code contribution. It's not based on like, "Did I fill in all the tickets right?" So, I'm just not going to do that part, or I'm going to do it very sporadically, and then I'm going to just focus on my actual job. 
 
-(00:18:38):
+**Nan Yu** (00:18:38):
 And then all your reporting is wrong because all the data is wrong, and it's sparse, and you get situations where people will... They'll say like, "Well, here's a dropdown field that someone put in here that's required." There's nine choices. I don't know what any of them meet, so I'm just going to pick one at random. I'm still going to pick the first one. Also, I'm going to pray that my boss is not actually using this data to do any kind of reporting and that has consequence because the data can't possibly be correct. So, I think for us, it's a very easy decision when it comes to that particular category of feature request.
 
 **Lenny Rachitsky** (00:19:12):
@@ -186,7 +185,7 @@ Do you have a heuristic of how often you need to hear something for you to... co
 **Nan Yu** (00:26:17):
 Part of it is you hear something, and you're like, "Gosh, that actually is... " Not only is that true. It means that the way we thought about this was a little bit wrong, and I call this process... I don't know if it's the right way to describe it. I call it a kneeling where you have a thing, and it's not quite the right shape, and you put it out into the wild. So, this happens way in the first bit of the life of a particular feature. You release a thing, and then you start getting feedback about it, about hey, it doesn't quite fit reality, and then you ask yourself like, "Did we test that aspect of it? Did we actually match that part to reality?" And if you didn't, then it's like that's the part where you don't actually need that many pieces of feedback against it. It's not really a volume thing. It's like, "Did we think about this right or wrong?" That's one sort of category.
 
-(00:27:01):
+**Nan Yu** (00:27:01):
 Another category is just you're getting a request for maybe a very big feature or a feature set from a lot of different people, but then you dig in, and you try to say like, "Okay. Well, tell me about how you're trying to use this," and there's 100 different use cases. So, you have choices here. You can either build the big feature that covers all the long tail of use cases or you can try to see if there's really concentrated pools of use cases for this that really make a lot of sense to adopt as a first order type of feature. So, I think those are the two sort of strategies that we employ the most. It's like, "Did we think about this wrong? And now we're just learning something about how it matches reality or for this big general feature that people are asking for, are there actually more specific use cases that we should be solving, and we should be solving really, really well?"
 
 **Lenny Rachitsky** (00:27:52):
@@ -195,10 +194,10 @@ A thread that's coming through so far across a lot of these examples is getting 
 **Nan Yu** (00:28:18):
 Yeah. I'll give you an example of all of these things, which we just launched a feature called Customer Requests, and basically what this does, it adds a new concept of Linear, which is a customer. For B2B companies, this is very relevant, and the reason we did this is because we kept getting this request for fully customized fields, and we would be like, "Well, what is it that you want with your custom fields?" Because the problem is you add 100 custom fields and all your ICs start hating it. So, we don't want to go down that path, but what is it actually you're trying to do? And 40% of them were because, "Well, I have a customer," like Walmart or whatever, right? Like, "Walmart asked for this feature, and it's really important. I need everyone to know that Walmart needs this. I need to track it. I need to see how have we report... " 
 
-(00:29:09):
+**Nan Yu** (00:29:09):
 We can report on what have we done for Walmart over the past year so that when my CSM has a one-on-one conversation with a rep, they can have some kind of evidence that we've been doing stuff for them, like all this kind of stuff. We're like, "Okay. Cool." That sounds like a very useful and powerful thing you want to do. How do you expect people to tag these things? Well, manually, because that's how we did it in our spreadsheets. It's like, "Okay, instead of that, we're going to hook up with your customer support tools. We're going to hook up with your CRNs. We're going to automatically bring in feedback from these companies. We're going to analyze the emails where they're from, and then if someone requests a feature that gets escalated into engineering, it'll just be tagged with whoever asked for it. You don't have to do anything, but you will know, and you can still report on this stuff, but there's nothing about this that makes ICs lives harder.
 
-(00:29:54):
+**Nan Yu** (00:29:54):
 In fact, it makes them feel more confident because when they're building the thing, they actually understand who's asking for it and exactly what the email said. So, when they're doing the design or the details, they can actually see the real-life use cases that are present and solve for those directly.
 
 **Lenny Rachitsky** (00:30:09):
@@ -207,10 +206,10 @@ As I'm hearing this, it's like, "Okay, obviously, this seems like an obvious sol
 **Nan Yu** (00:30:59):
 It's funny because I think from the outside, I'm on these sales calls and then the AE or someone's watching me ask these questions, and I think often they're like, "What are you doing? You're just asking questions from angles that I don't even know what your goal is here," and my goal is to feel bad in the same way that customers feel bad. They come to us with a request, "Hey, we want X," and it's like there's something motivating it and you can do the normal analytical thing and be like, "Ask five whys," and try to figure out like, "Well, what are your goals?" "And as a persona X, I want to achieve this outcome." You can do it that way, but you might miss the reason that they actually feel bad for not having this thing like, "I can't accomplish this goal. So what?" "So, I'm not going to get promoted at work."
 
-(00:31:44):
+**Nan Yu** (00:31:44):
 Okay, great. I understand the severity of your problem at this point. What is the actual emotional valence that is motivating whatever you're telling me? And it takes a little while to get there. You can ask people directly like, "How do you feel?" And they're not necessarily going to tell you, but if you have a long enough and deep enough conversation with them, you start to level with them, and you're starting to see stuff from their perspective, and the more you see it from their perspective and the more they know that, the more they're willing to open up to you and tell you like, "Okay, honestly, I had this thing happen where I marked the ship date of this project as December 30th because it's a Q4 project, and I wanted to put it at the very end, and then my marketing team lost their mind because they're like, 'We can't ship something on December 30th. Everyone's on vacation,'" and you're like... And then they're like, "Yeah, this has made me feel really bad." 
 
-(00:32:36):
+**Nan Yu** (00:32:36):
 So, I don't ever want to put dates on things ever again. So, like, "Okay, cool. We can help you deal with that. If that's what you're feeling, then I can start building stuff to make sure that you never have to have that bad feeling again."
 
 **Lenny Rachitsky** (00:32:50):
@@ -225,7 +224,7 @@ I could see why people love Linear is it just makes them feel less bad less ofte
 **Nan Yu** (00:34:27):
 So, to set the background of this, I've worked in very, very competitive industries. I worked at Everlane, which was a direct-to-consumer clothing brand. I worked in Mode, which is like BI tools and there's so many BI tools out there, and then obviously, Linear. We're project management. There's a lot of project management tools, and I think the more competitive your industry is, the more the low-hanging goal-oriented stuff is already picked because every PM from every one of these companies has been asking like, "Well, what's your goal? What is your job to be done," and all this kind of stuff. So, you have to look at things from an angle that other people might not have seen and for me, and for us, it's the angle of where are the emotional hooks that you're experiencing as you go through your work day, as you use our product, as you use competitors' products?
 
-(00:35:21):
+**Nan Yu** (00:35:21):
 I think it's probably underexplored because... I don't know. I feel like PMs and engineers, we're like very thinky people. We avoid the touchy-feely stuff. So, I think that's the opportunity. You can see where are you feeling bad throughout your day where you don't even know? You might think, "I hate Mondays." "Why do you hate Mondays?" "Well, on Mondays, I have to go out and gather a whole bunch of stuff to write this report that it's really annoying." "Oh, so if I gave you a button that made the report, would that help?" It's like, "Oh, yeah, then I might not hate Monday so much." So, I think Paul Graham has a word for this. He calls it schlep blindness, right? It's like I'm schlepping through life, and I'm just completely blind to it, and it's true. You have to have an outsider come in and see what the rhythm of your feelings are throughout the day, throughout the week, and you note the spots where you could really use a lot of improvement.
 
 **Lenny Rachitsky** (00:36:14):
@@ -234,13 +233,13 @@ Is there an example? I've shared a couple, but just where you've noticed this in
 **Nan Yu** (00:36:26):
 A big feature that people love about Linear is we have this thing called Triage Management, and what it does is it systemizes this thing where if I put an issue into a different team, if I'm asking them to do something or I'm reporting a bug to them, it sticks in a special zone where it'll notify the right people. They're on a rotation and people will be able to respond to it in an organized manner, and I think this kind of automation, this feature, it came out of two different fields people were having. One, people were trying to implement this stuff by hand, and it was just a lot of touches, and they were doing it, but they felt like, "Oh, I'm totally underwater." "Why are you under water?" "Well, I have to throw all these tickets around and route them correctly and stuff like that," and they didn't see this as an opportunity to have a tool specialize in managing their triage queue. 
 
-(00:37:23):
+**Nan Yu** (00:37:23):
 Because they were managing by hand.... They were on top of it, but it just felt really bad because they just had to spend so much attention doing this and then there's the folks who didn't do that. The feeling was just like, "Well, it's totally out of control. People are just throwing tickets over the wall, and I don't know what to do with them. I don't know where they are. They end up in all these holes and then the people on the other side are like, "I throw tickets over the wall. I have no idea what happens to them. I have no expectation that people are ever going to respond to them." So, there's all of these bad feelings that people are having. They all have the same root cause, which is like there wasn't a very automated organized way to deal with your triage queue.
 
 **Lenny Rachitsky** (00:37:54):
 Marketers, I know that you love TLDRs. So, let me get right to the point. Wix Studio gives you everything you need to cater to any client at any scale, all in one place. Here's how your workflow could look. Scale content with dynamic pages and reusable assets effortlessly. Fast-track projects with built-in marketing integrations like Meta, CAPI, Zapier, Google Ads, and more. A-B test landing pages in days, not weeks with intuitive design tools. Connect to tracking and analytics tools like Google Analytics and Semrush, and capture key business events without the hassle of manual setup. Manage all your client's social media and communications from a unified dashboard, then create schedule and post content across all their channels. If you're on content-rich sites, Wix Studio's no-code CMS lets you build and manage without touching the design. And when you're ready for more, Wix Studio grows with you. Add your own code, create custom integrations with Wix-made APIs, or leverage robust native business solutions. Drive real client growth with Wix Studio. Go to wixstudio.com.
 
-(00:38:55):
+**Lenny Rachitsky** (00:38:55):
 I'm going to try to summarize some of the secrets of Linear's success so far. So, the first is get something out as quickly as possible, say, in the first 10% of the time that you have to build this thing and get it out to internal users and then maybe a growing list of beta users and people that are aware of they're using early stuff. Two is prioritize the IC and the user, basically, versus the buyer or the middle manager that wants reporting and all these custom features. So, it's basically focused on the user, which I think you hear a lot, but I love this very specific example. Three is when you hear asks for features and requests, get to the specific person using the thing, not just general, "Okay, cool. I've heard it 100 times." Find the person that actually needs this thing and understand what's going on, and then four is look for people feeling bad in a moment working in the product. Is there anything else that I'm missing that's important or any nuance you want to add?
 
 **Nan Yu** (00:39:54):
@@ -258,7 +257,7 @@ Is there an example of something that's sitting in your roadmap? I don't know if
 **Nan Yu** (00:42:31):
 Yeah, sure. Capacity planning is a thing that's been sitting in our backlog, and it's something that we see managers struggle with all the time, which is like I have a limited amount of personnel and resources, and I need to deploy them in such a way where we can theoretically accomplish our roadmap, but also we don't get blocked by some bottleneck that we don't end up blocking all of the projects because this one engineer is stuck on some info thing, and that's a thing people struggle with all the time. All the solutions out there are bad. The best solution is a very, very custom spreadsheet that someone would make, and it's a lot of upkeep. So, we have some ideas about how we might automate this, how we might use existing data within Linear to really help out with this problem, but I don't think we've quite cracked it yet. 
 
-(00:43:18):
+**Nan Yu** (00:43:18):
 I think there's some nuances that we have to really explore a little bit further. So, we're continuously developing this, and as we hear from hear from users that are struggling with this problem, we will get on a call with them and sit down with them and talk through it.
 
 **Lenny Rachitsky** (00:43:31):
@@ -285,7 +284,7 @@ It was a thing he talked about. Yeah, there's always a push of what's the 10X ve
 **Nan Yu** (00:45:57):
 When you think in that way, when you're saying like, "Hey, what's the 11-star experience?" What you're really asking is like, "Hey, what's the most luxurious version of this hotel stay? Or what's the most unforgettable kind of experience we can give people?" And you throw away things, I don't know, like cost. You throw away things like practicality because that's not what's interesting. What's interesting is I want to actually explore the possibility space, and I think this is really important to do because the goal is to get you to see beyond your defaults. We have all of these constraints that we're operating under that we psychically have in the back of our heads that we just don't even realize we have them. So, just break past all of them, and then you can really see what your options are because we talk about product decisions. It's like, "Oh, yeah, you have these choices. What are you going to decide?" There's all this decision-making kind of theory.
 
-(00:46:52):
+**Nan Yu** (00:46:52):
 But the biggest risk is you didn't see the right choice to begin with. You have these three choices and none of them were right. It's this fourth one that was over in this corner, but you didn't look in that corner, so you never found it. So, I think the whole goal of this is to try to expand the search space of what you're trying to do.
 
 **Lenny Rachitsky** (00:47:09):
@@ -318,10 +317,10 @@ Here we go. We're going to share screen.
 **Nan Yu** (00:48:18):
 All right. So, this is just like a demo space instead of Linear. So, the feature where we did this that I remember very clearly, because it was recent, is we built this feature to save drafts for your issues. So, Linear, as hard as an issue tracker, if I make a new issue and let's say I'm trying to report a bug or something, so it's like I make a bug report, then I might start thinking through like, "Okay, what are the repro steps?" And then I start typing them, and this happens all the time. When you're at work, you're doing this and someone distracts you. If someone pings you on Slack or you have to go to a meeting or something like that, you're like, "I got to put this away for a second. I'll come back to it later." Note to self, figure out the actual repro steps and do it.
 
-(00:48:56):
+**Nan Yu** (00:48:56):
 So, what can you do? Well, you want to save it as a draft. So, we're like, "Okay, this is the problem," and the first version of this, we're like, "What do we want to do? Linear is about being fast." So, we don't want to get in your way. We want to say like, "What is the fastest draft saving experience possible?" So, if you save it as draft, you can save it as draft. If you decide to not... you want to throw it away, you don't want it, just hit the X button, and it'll just throw it away. We're not going to interrupt you with a popup that says like, "Do you want to save your changes," or any of that kind of stuff. We'll just absolutely get out of your way fast as possible. So, we're like, "What's the risk here?" Well, it might feel really unsafe.
 
-(00:49:31):
+**Nan Yu** (00:49:31):
 If you close this, and we don't ask you if you want to save change, you might feel like, "Oh, I just lost my changes on accident." We knew that going in. We built this anyway, and it felt super unsafe. It turns out that sort of inkling that we had was true, and we really felt exactly how unsafe it was. So, then we were like, "Okay, well, what's the safest thing we could possibly do?" The safest thing is just auto save everything. So, you start a new issue, and then you start typing some stuff, and it's just like auto saving as soon as you type a single character and that did feel quite safe. So, cool, but it also ended up leaving behind a whole bunch of like a paper trail of things you change your mind about. You've probably had this happen in document tools where you have a whole bunch of things in your space called like Untitled Document or New Document and stuff like that. It's just like-
 
 **Lenny Rachitsky** (00:50:24):
@@ -330,7 +329,7 @@ So many untitled folders.
 **Nan Yu** (00:50:25):
 Yeah, so many untitled folders because the moment you say new folder, it starts saving it, and then you don't actually mean for that to happen. So, we had those two sorts of variations that we built, and we fell through and where we ended up was a balance between those two. So, what happens is if I'm creating a new issue, like I am here, and I close it out, it'll interrupt me, like we have to interrupt you, otherwise it feels too unsafe. So, I can save the draft, I can go to my drafts, and then if I'm in this draft I've already made, and I go in there, and I start to say, "Okay, I'm going to keep working on it," but then I get interrupted again, then I'm just going to auto-save it for you. There's no point. I'm not going to ask you again.
 
-(00:51:06):
+**Nan Yu** (00:51:06):
 I'm always going to auto save it because I'm not going to create a new object. I'm just making modifications in place. So, we made this very specific choice of on a brand new issue, we will interrupt you, and then on an existing draft that you're messing around with, we're just going to auto save everything and someone doing a analysis. If they did a detailed teardown of these decisions, they might say like, "Wow, they made very specific choices here," but the path to get there is to do something totally extreme in one direction and then totally extreme in another direction and then find where they really meet up.
 
 **Lenny Rachitsky** (00:51:39):
@@ -369,7 +368,7 @@ Something else that you've mentioned when we were chatting that connects to some
 **Nan Yu** (00:54:38):
 If you think about how a lot of B2B software gets created, it's because there was some person in the middle of some giant company who implemented some kind of process, and they're like, "Wow, this process is really working for us. Maybe we should make it easier," and they build a little tool internally and then all of their colleagues can now press on buttons and good things happen, and then they turn that process and that tool. They spin it off into a startup, and they make a startup. This process repeats thousands of times. So, when you adopt that tool, you're not just adopting the actual software, you're adopting the idea that this is a practice that you ought to be doing in the first place. So, if you're a marketing person, and you adopt some marketing software, you're not just saying, "Okay, now, I can write emails and send them to people."
 
-(00:55:24):
+**Nan Yu** (00:55:24):
 There's all sorts of process around that. You're organizing stuff into campaigns. You're measuring click-through rates. You're calculating cost of acquisition and all that stuff probably comes equipped with a tool because those are the right practices to do when you're doing this sort of marketing exercise. And whether you knew about it before or you learned it from the tool, like as a buyer for this kind of product, what I'm doing is I'm saying like, "Hey, I'm going to bring in this baseline level of marketing competency into my organization, that this is the worst we can do is whatever the tool defaults are."
 
 **Lenny Rachitsky** (00:55:58):
@@ -384,7 +383,7 @@ This connects to a couple things I know about Linear, one is what you've shared 
 **Nan Yu** (00:57:19):
 Yeah. Yeah. It's definitely connected in a way, and I think sometimes when people talk about... You mentioned like being opinionated, and I think sometimes when people talk about being opinionated, it can feel like they're almost saying like, "Hey, this is arbitrary," like your opinion and my opinion, they're just too opinions, man. Neither is right or wrong. What we try to do is find where there's actual consensus amongst a lot of different high performing teams, and then we can take those practices and say like, "Okay, for a team that isn't already practicing this, can we give them a button so that they can start practicing this?"
 
-(00:57:56):
+**Nan Yu** (00:57:56):
 When we see companies doing a really good job of managing their triage queue, but it's very manual, we're like, "Okay, can we automate this? And then for this other company that really needs it that they don't know this is what they need, can we just give them a button to activate this?" And now they have the practice within their org, too.
 
 **Lenny Rachitsky** (00:58:10):
@@ -399,7 +398,7 @@ I want to come back to something, a thread that's come up a couple of times in o
 **Nan Yu** (00:58:44):
 Yes. Something that's worked really, really well for us is we think of product management as partially like a go-to-market discipline in the same way that sales and marketing are, right? When you talk to people and like, "Hey, tell me how product management works in your company," they'll probably say something about like, "Well, there's engineering product and design. They work in this triad, and here's how they interact and collaborate," and we all understand why that's useful, why that's helpful, but this other form of collaboration between product management, sales and marketing, I think it's something that's probably really underexamined and often I feel like in organizations, you actually see some antagonism between product and sales and marketing, and I think that's a shame because when we come together, the way we think about the way that we think about selling is a matter of like... especially because we sell to very expert practitioners, and they have a very sensitive BS detector.
 
-(00:59:51):
+**Nan Yu** (00:59:51):
 So, a big part of what we try to do is we try to help our marketing team pick exactly the right word and the right phrasing to make us sound native to the language that our customers speak and also-
 
 **Lenny Rachitsky** (01:00:04):
@@ -468,7 +467,7 @@ You have a pretty unique approach to finding a gig. I heard from the founder of 
 **Nan Yu** (01:04:51):
 Project management is a unique role. Because we do just about everything, you don't really get pigeonholed into being compared along a single dimension with everyone else, and everyone who's hiring PMs, just like when they're hiring execs, they're hoping that they bring them on to solve some burning problem that they have. So, it's your job when you're in the interview process to figure out what that burning problem is. So, put on your discovery hat and go figure out what is the actual job to be done of the hiring manager when they're bringing on a new PM onto their team? And if you can do that and then make a good case that you are the person to solve that problem, then hiring you becomes a binary choice between do I hire the solution to my problem or do I hire someone else?
 
-(01:05:48):
+**Nan Yu** (01:05:48):
 And I think what ends up happening a lot is when you're in a interview process, you're just trying to put your best foot forward, trying to say that you're great at everything. You have very few weaknesses. Maybe you tried too hard, like whatever, but everyone's going to say that. So, you're just one of end people, and you want to make yourself a little bit of just you versus the field. You're the solution to a problem and then everyone else is like a roll of the dice. 
 
 **Lenny Rachitsky** (01:06:15):
@@ -513,7 +512,7 @@ Absolutely, with some deadlines.
 **Nan Yu** (01:09:49):
 You were an engineer before too, right? So, it's just like engineers is basically like, "Oh, yeah. Yeah, deadlines, they're complete fabrications," and the only way to make deadlines real is to take them so seriously that they are basically like a P0 problem, and everything else has to not matter in comparison to the deadline because that's the only way you're going to be able to signal to the team and also to all the stakeholders that you're actually taking it seriously. So, my feeling on deadlines is don't have too many of them, and when you do, it's a P0. So, the engineer is working on it. They don't get to work on anything else.
 
-(01:10:28):
+**Nan Yu** (01:10:28):
 It's like, "Oh, I need them for this," like nope. Nope. You're not pulling them off of anything. We're doing this. As a PM, your job is to just cut as much scope as possible to make it possible to hit that deadline. Like what are the things actually blocking us from doing it? Because what you want to do is at the moment where you have to make the go, no-go call on whether to ship, you want to be able to actually have a product that you can say yes to. It might not have all the features you had wanted or whatever, and you can say no. You can make that choice, but you want to set yourself up to be in a position where you can actually say yes or no to something, because what often happens is like we want this thing. Well, it's not even close to being done yet, so there's no possible way we can say yes. I can't ship it. It's half broken. It's like, "No, no, no. You want to get to a point where it works. It might not be the product that you want, but it is an actual real product that you can conceivably ship."
 
 **Lenny Rachitsky** (01:11:19):
@@ -576,7 +575,7 @@ Okay, cool, but still really good and on Netflix. Okay, cool. Do you have a favo
 **Nan Yu** (01:16:06):
 I didn't discover it, but I discovered a version of it that was really interesting. There's a pen. Actually, I have one on my desk. It's called the Sakura Micron. I don't know if you use these. It's like a felt tip pen. It's really great. It was originally invented in Japan for artists to draw comic books and stuff, and you can use it for anything. I use it for journaling or whatever, but I was on Amazon. I was trying to buy more, and I found a package that said like, "Bible Study Kit." I was like, "Why is this labeled Bible Study Kit?" And it was literally just the pen in four different colors, and it was because the thing doesn't bleed through pages. So, if you have a Bible, which they often have these really flimsy newsprint pages. It's not going to bleed through.
 
-(01:16:51):
+**Nan Yu** (01:16:51):
 And it's just really interesting to me that someone marketed a normal package of these pens as a Bible study kit and for people who were looking for that keyword, and it was official, too. It was not something hacked together. It was actually an official packaging of this.
 
 **Lenny Rachitsky** (01:17:04):
@@ -597,7 +596,7 @@ Final question. You worked at Everlane for a number of years, and you shared the
 **Nan Yu** (01:18:19):
 Yeah. So, I mean, to be clear, I witnessed the creation. I don't think I had a direct hand in it, but yeah. So, I saw this advertisement the other day on Instagram for... It's called the Women's Box-Cut Tee, and it's a wide and short for women, and I looked, and it had 20 colors of it, and it sells super well, and I remember when we created this thing, and it was because there was a batch of defective men's t-shirts. They all came in an inch and a half too short. So, we couldn't sell them. You would have your belly button sticking out. No one wants to wear of that. So, what we did was like, well, we have to salvage the inventory because we were a very small company, and we had to make cash flow, and we couldn't just damage it out.
 
-(01:19:06):
+**Nan Yu** (01:19:06):
 So, the design team and the marketing team came together, and they said, "Okay. Here's what we're going to do. We're going to cut another two inches off of this and make it really cropped and market it towards women as like a cropped boxed-tee silhouette, and we did that. We're like, "Okay, hopefully, we can salvage this inventory and not have to take a write-down." It sold out in a week, and we're like, "Oh, okay. I guess we just made a hit product," and it's one of these things where it's very hard to know what this was. Was this a marketing thing? Was this a design thing? I don't know, but you just come together, and you find the right product market fit in the weirdest way.
 
 **Lenny Rachitsky** (01:19:43):
@@ -627,5 +626,5 @@ Yeah, of course. Thanks, Lenny.
 **Lenny Rachitsky** (01:20:40):
 Bye, everyone.
 
-(01:20:43):
+**Lenny Rachitsky** (01:20:43):
 Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.

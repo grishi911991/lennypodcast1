@@ -38,7 +38,6 @@ Do you sort of need that desperation. You have to burn the boat.
 **Lenny Rachitsky** (00:01:03):
 Today, my guest is Jessica Livingston. Jessica is the co-founder of Y Combinator, the first and most famous startup accelerator, which since 2005 has funded over 5,000 companies, including over 200 unicorns now worth over a billion dollars, including companies like Airbnb, Stripe, DoorDash, Coinbase, Dropbox, Instacart, Reddit, the list goes on. Jessica is also the author of one of the bestselling books about startups, Founders at Work, and hosts the Social Radars Podcast. She lives in England with her husband, who you may know, and her two sons. In our conversation, we dive deep into Jessica's superpower of being the Social Radar. She got this nickname in the early days of YC because she can read people incredibly well. This becomes a huge unfair advantage when you're evaluating and investing in early stage startups and founders, but also becomes useful in every part of your life. There's actually a quiz that I'm going to link to in the show notes called Reading the Mind in the Eyes that I suggest you take to see how you do, and it'll give you a sense of how well you are at reading people.
 
-(00:02:08):
 **Jessica Livingston** (00:02:50):
 Thanks, Lenny. I'm glad to be here.
 
@@ -48,17 +47,16 @@ I want to start with a quote by someone you may know, Paul Graham. So he wrote, 
 **Jessica Livingston** (00:03:41):
 It's sort of a hard question. It is true, I was one of the co-founders of Y Combinator, and yet I'm often sort of left out of news articles, Wikipedia people want to take my entry off of Wikipedia all the time. I'm not as notable and I'm sort of like, "Gosh, I'm a founder of Y Combinator, author of a best-selling book on startups. What does a girl have to do?" But it is what it is. It's the external views, and it doesn't matter to me. Do you know what I mean? People within YC know what I've done, the Y Combinator alumni know what I've done, my friends and family and people I respect in the Silicon Valley community know what I've done, most of them do. So that's fine.
 
-(00:04:35):
+**Jessica Livingston** (00:04:35):
 But it is true, I've often been sort of erased, and in some cases it's annoying because it's a lot of people who have a certain narrative about Y Combinator that don't want me to exist, I'm maybe making that up a little bit, or the people that don't want me to be part of the narrative are the ones that think that Y Combinator, it's run by white men, only invests in white men. And gosh, if there was a woman on the founding team making choices of who to fund, that would undermine their narrative. So I think sometimes that's what happens too.
 
 **Lenny Rachitsky** (00:05:15):
 Fascinating. Just a convenient story to tell sometimes.
 
-(00:05:20):
 **Jessica Livingston** (00:08:13):
 I will try Lenny, I will try. I don't talk much about it because it's hard to talk about. I don't understand. It's hard to put into words exactly what it is about me, but it's true that my nickname at Y Combinator was the Social Radar. And I think it was because my three co-founders were deeply technical people, and I was not. But I would look at other things about founders. When we'd have these 10-minute interviews, I would look at, do the co-founders get along? Are these people committed? Do they really know about their product? Do they care? Are they going to quit their job? Or are they telling us that they are going to quit their job, but really aren't? All these little social cues that I'd try to pick up on.
 
-(00:09:10):
+**Jessica Livingston** (00:09:10):
 And in a lot of cases, red flags about them that I'd add to the decision-making process. And so that's why they called me the Social Radar, and it just sort of stuck. And it's because I love people and the dynamics and understanding what's motivating people. I just love it and I love founder psychology, founders personalities. I am absolutely fascinated with it.
 
 **Lenny Rachitsky** (00:09:38):
@@ -73,10 +71,10 @@ There's this line you wrote somewhere, and Paul's written this, and other people
 **Jessica Livingston** (00:10:06):
 Well, in the early days, especially before I knew a lot, as much as I know now, about startups and founders, early on, I was learning a lot in the first few years. And in the first few years, it was just the four of us. So I would be in charge of going out telling people, "Wait here while we do the interview, come on in." I'd be in charge of the stopwatch that would time us. And I'd say, "Okay, our time's up." And it was very administrative, and I would observe. Paul, Robert and Trevor, my co-founders would be asking them all sorts of questions about their product and their technology and blah, blah, blah, blah, blah. I would occasionally ask questions, but I'd usually remain pretty silent. And so I don't think people even really noticed me. But I would be just watching them and sort of trying to observe as much as I could, not understanding sometimes even the technology that they were talking about. I let my co-founders do that.
 
-(00:11:06):
+**Jessica Livingston** (00:11:06):
 And then after, we'd be talking, they'd look at me and they'd be like, "Should we fund them? Jessica, should we fund them?" And sometimes I could tell based on the conversation whether they thought that the technology was good or how they felt, and sometimes I'd say, "Absolutely we should." Or sometimes I'd say, "Guys, I'm a little nervous. Did you see how that founder interrupted the other founder and wouldn't let the other founder talk?" Because my three co-founders sometimes wouldn't notice this.
 
-(00:11:39):
+**Jessica Livingston** (00:11:39):
 They'd be so caught up in the conversation they were having about the technology, especially Paul. Paul would get really into things. And sometimes I always tease Paul, because one of his defining qualities is that sometimes someone would have an idea that he'd get so excited about that by the end of the interview he'd be giving them ideas about how to grow their product and what they could become. And they'd sit there saying, "Yeah, yeah, that's a great idea." And then he'd say, "Fund them." And I'd say, "Whoa, whoa, whoa, Paul, you can't just fund this because you love the idea. Let's take a step back and let's look. Like these two founders are working at Google and they don't say they're going to quit. That's not good." And I'd point out these things that I had observed. But I mean, we always agreed. It was very rare that we wouldn't agree on funding something. We were usually on the same page.
 
 **Lenny Rachitsky** (00:12:33):
@@ -85,7 +83,7 @@ I see. It's interesting that you talk about these behaviors, co-founders interru
 **Jessica Livingston** (00:13:08):
 I've definitely heard that Steve Jobs could be an. I've heard stories. But I think I would've funded him because he's so incredible and he was so smart and so interested in the product and knew... I'm very persuaded by people who know what they're talking about and love their product and are domain experts. But I did consciously, especially early on, less so later on, early on, I did sometimes tend to say, "I really think this person's an asshole, I do not want to fund them." And we often wouldn't. And very early on when we were just funding 10, 20, 30 startups a batch, sometimes I have been known to say, "I don't know if I can have dinner with them every week." It was that point. And I don't think we've ever regretted any of those. It didn't happen all the time, that was rare. But life's too short, and I wanted to be able to work with these founders.
 
-(00:14:16):
+**Jessica Livingston** (00:14:16):
 And as it turns out, it was sort of important early on in weeding out explicit assholes because that was the basis of our Y Combinator community, which is now thousands of founders. Now, of course, all the founders aren't all running their company anymore, but I would say most all of the founders bring something useful and valuable to the table. So if you ask a question on Bookface, on our forum for founders, someone is going to be there to help you. And it's amazing. And that all started very early on, there was this culture of older batch mates helping newer ones, and this pay-it-forward mentality where everyone helped one another and rooted for one another and made introductions for each other. And I think it's a big part of our Y Combinator community now.
 
 **Lenny Rachitsky** (00:15:12):
@@ -94,10 +92,10 @@ So I wrote down a few of the things that you mentioned you look for, and you loo
 **Jessica Livingston** (00:15:36):
 There's looking for in the application and then there's looking for in the interview, and now we have software that looks for all of the red flags in the application that I used to do by hand. In the application, I'd look for just weird things, like was there a huge gap in the equity allocation? Did one founder have 99% and one founder have 1%? That's weird. I'd want to dig in on that. That doesn't feel right. Are they going to quit their job? Are they going to move to Silicon Valley? What are their current shareholders? Is like 90% of their company already owned by someone else? There all these weird things that we like to just flag. And we wouldn't necessarily not fund someone because of them, but it's just more data. So that was in the application that I'd look through all of those.
 
-(00:16:33):
+**Jessica Livingston** (00:16:33):
 But in the interview I definitely was sort of, one thing I remember I would always look for was, when you'd have a conversation with us, a lot of times, Paul especially, but Robert and Trevor, would really be getting right into the idea and questioning you, and how do you know this? And what about this? And if a founder would get defensive, that was always a bad sign, always a bad sign. The best founders would say, "Gosh, I have thought about it and here's what I figured out." Or, they just have this almost a tennis match and a conversation rather than closing up and feeling like, oh, this person's interrogating me. You could just sort of, the open-mindedness, the flexible-mindedness of people was really important. I'd get really excited about domain expertise. Like my co-founders, we all loved that. If someone was fixing their own problem in a broken industry, we loved that.
 
-(00:17:39):
+**Jessica Livingston** (00:17:39):
 Definitely, I'd look for co-founder relationships. And again, I'm not saying I was always right, but you could tell if... One founder, I'll give a story, one founder, once we asked a question and one person started to respond and the other founder put his arm in front of him and said, "I'll answer that question." And it was just so weird that he wouldn't let his co-founder speak. We'd have situations where we'd call people like hackers in a cage, where it's kind of obvious there'd be a business founder, business person, who had clearly convinced a programmer to join the team. They were given, the programmer was given, very little equity and just we called them programmers in a cage, like hackers in a cage. And sometimes that works out, I'm not saying it doesn't. But I'd always try to observe, okay, does this hacker in a cage have any say in the company, the direction of the product? That sort of thing. Because the programmer needs to have opinions.
 
 **Lenny Rachitsky** (00:18:50):
@@ -106,10 +104,10 @@ It's so funny. I love this metaphor. And I totally get what you mean. I want to 
 **Jessica Livingston** (00:19:10):
 Several things. First of all, being defensive is really bad, if you're a startup founder, because you're always going to get people who question you. And it's your job to educate them, if it's a new area, you're doing something presumably pretty new, you're always going to have people who question it or say, "That product's already out there, why is yours better?" You have to educate them. You don't want to be defensive about it. Also, a lot of times, the first idea isn't bang right on, the right idea, and you have to be open-minded and maybe adjust it in a certain direction. The famous PayPal story, how it started off being the PalmPilot, or money transfer. And money transfer between the PalmPilots or whatever. And then all the customers were using a janky version on the web, and they were begging for this to be on the web. And finally, the founder said, "Oh, I see what most people want this for." You have to be open-minded to see what direction really is what your users want. And so if you find someone is defensive, usually they're not open-minded.
 
-(00:20:26):
+**Jessica Livingston** (00:20:26):
 The other thing is that the best founders will want to learn from other people and listen to other people. You talk to the Collison brothers and say something, they ask you a question, they're listening to your answer. So many founders think, oh, I can't learn from anyone. But the best founders are always listening and having spirited debates about things. I mean, that's part of the process. And so I think when someone's defensive, it's just a bad sign. So I would look for that.
 
-(00:21:01):
+**Jessica Livingston** (00:21:01):
 I loved when I'd find someone sort of showcase that they'd make something happen no matter what; they're scrappy, they're hustlers. I remember... Can I tell the story about the Airbnb interview?
 
 **Lenny Rachitsky** (00:21:17):
@@ -163,7 +161,7 @@ Okay. When Eddie and Daishin applied, they were not doing the sneaker company, t
 **Lenny Rachitsky** (00:28:24):
 I love sharing these stories. If you have more to share, please keep throwing them out there.
 
-(00:28:27):
+**Lenny Rachitsky** (00:28:27):
 So a few things I've noted so far, of things that you look for, and I think it's important to note this is very early stage evaluation where the founder and the team is, it's incredibly important, because the idea often shifts.
 
 **Jessica Livingston** (00:28:42):
@@ -199,7 +197,7 @@ What does earnest look like in practice? And how does that come across?
 **Jessica Livingston** (00:31:33):
 I think it means being sort of humble about... And if you get asked a question in the interview and you don't know the answer, they say, "I don't know the answer to that. I'd have to think about it." Or, "I don't know the answer. I've given it some thought and here's what I have come up with." And they're just honest about things, and they're not trying to do the whole smoke and mirrors thing, which we've definitely gotten people like that, that avoid the question or are doing it for the wrong reasons.
 
-(00:32:08):
+**Jessica Livingston** (00:32:08):
 I remember there was one group that were 45-year-old men and they were building an app for teenagers in fashion. And I remember just thinking, we were asking them, "Why have you chosen teenagers in fashion?" And it was so clear that they thought they could make easy money, and it wasn't because they cared about fashion. It wasn't because, "Oh, I have a daughter who's really into fashion and I've seen this need." It was just like, they made up the idea. And that is not earnest, that is not authentic to me.
 
 **Lenny Rachitsky** (00:32:47):
@@ -208,17 +206,16 @@ You talked about it, so there's this earnestness you look for, also not being de
 **Jessica Livingston** (00:33:03):
 Confidence is good. You definitely want confidence. It's hard to... I think you can see it when you experience it. Like someone who's confident in answering your questions but isn't defensive, there's definitely a difference. And I don't know, this is why I'm saying it's sort of hard to articulate these things, but confidence means you can say, "I've thought about that and I don't know the answer." That's confidence. And they'll say, "But here's what I do to try to figure it out. Here are my plans to address that." Confidence, I should have put that upfront because that's very important, especially when it comes to fundraising, you cannot go into an investor meeting lacking confidence. You can come into YC's interview lacking confidence, but we will then help you in the next three months to gain more confidence.
 
-(00:33:58):
 **Lenny Rachitsky** (00:34:43):
 Awesome. A couple other things you mentioned earlier, just to unpack a little bit. So being committed, something you look for, and co-founders getting along. In terms of committed, I imagine, these are very practical things. How are they actually going to stick to this? Are they actually excited to work on this? Maybe talk about that a little bit.
 
 **Jessica Livingston** (00:35:00):
 We all know how hard startups are, but I think you don't really know how hard it is until you actually do it. A lot of people would start a startup still having a job at Google or wherever, and they do it on the side. I do recommend, if people are just getting started and don't want to raise money yet, starting it on the side is a great way to get going, but at some point you have to commit, you have to burn the boat, because we found that founders who were still getting a paycheck and health insurance, once the going got tough, they did not quit their job. And you sort of need that desperation like, "I have to make this startup succeed because it's my job." Not like, "Oh, I'll just stay at Google." You need that. And we found that founders who weren't leaving their jobs, it was just not working out. Or that co-founder would always wind up leaving the company because they didn't want to actually leave their job.
 
-(00:36:01):
+**Jessica Livingston** (00:36:01):
 And that's fine, there are people that can't leave their jobs for financial reasons. That's fine. You just shouldn't be starting a startup if you're not going to be prepared to leave your job. So that's the leaving of the job thing. And the co-founders getting along, oh my. I spent a lot of my time at Y Combinator when I was there all the time, full time, mediating co-founder disputes. And so many startups died or had near-death experiences because the co-founders didn't get along or broke up. It just happens all the time. And so that's why I think, during interviews, I was desperately trying to search for any clues that the co-founders didn't get along, or if they blatantly contradicted each other. But you could also tell if they were answering, finishing each other's sentences.
 
-(00:36:59):
+**Jessica Livingston** (00:36:59):
 I love co-founders that have a history together; either they went to school together, they went to college together, work together, maybe they're siblings. Because when you have a long-term relationship, you trust each other and you know each other's weaknesses, and you're usually on the same page with your aspirations and everything. It's really scary when two founders get together just to start the startup and don't have any history. Massive red flag. Sometimes it works out like in the case of Dropbox, Drew and Arash both went to MIT, but I think they didn't know each other before they started Dropbox, and it worked out. But most of the time it doesn't.
 
 **Lenny Rachitsky** (00:37:46):
@@ -243,7 +240,7 @@ Well, it's because you don't have a lot of data. If someone is just applying wit
 **Jessica Livingston** (00:40:08):
 Paul used to always call me Detective Livingston. Before I was a social radar, I was Detective Livingston. I cannot help myself noticing weird things, just dumb things, like if Paul had on a yellow T-shirt and then an hour later came in with a blue T-shirt, I'd be like, "Why do you have a blue T-shirt on?" I have to understand what happened in that hour where that T-shirt is different. Or people's what, their relationships, what drives them? I was always like this, and I think it goes back to my childhood.
 
-(00:40:44):
+**Jessica Livingston** (00:40:44):
 I spent hours and hours on the phone with people, with my girlfriends, dissecting situations, and then all through high school, and college, I mean the amount of time we wasted discussing social matters with people, and boys, and things like that. It was just frightening how much time I wasted, but I just was genuinely interested in it. And what drives people and why did this happen? I don't know if I ever noticed I did this, but it was just, my point is, it's always been a part of me. And I definitely notice and having an aversion to phony people. I always have. I've never been one to fall for someone who's super phony and tried to have them as a friend or anything. I just can tell, and ugh, I hate it.
 
 **Lenny Rachitsky** (00:41:34):
@@ -282,7 +279,7 @@ That's exactly right. Is there kind of a way you've thought about honing this sk
 **Jessica Livingston** (00:43:35):
 No, but one of the things I do try to do is sort of reinforce. Sometimes I'll have a feeling about someone, maybe we fund them, maybe we don't. I'd sort of like to know what happens a few years later. I like to follow up. There definitely have been some situations where I haven't liked someone that we funded and it's taken 5 to 10 years before they failed. And in some cases, for a bad reason. Where I'll say, "Oh, thank God, I was right about that. I did have this feeling." Or, "I knew they'd be successful." Like the GOAT guys who I was saying before, there was definitely a period when Grubwithus, their first startup wasn't doing well, and they were starting, that maybe some people would've given up on them. And now I can say, "I was right about them. That feeling was right."
 
-(00:44:35):
+**Jessica Livingston** (00:44:35):
 So I do try to sort of follow up with some of the really strong gut instincts that I had, to see if I was right. Often, when I have a gut instinct, it's like a negative thing. So we wind up not funding someone. So I really need to know if that person went on to be super successful. And I will answer your question right now, there's no one that I had a strong dislike for that I sort of said, "We should not fund them," that has gone on to be a super success. Thank God.
 
 **Lenny Rachitsky** (00:45:10):
@@ -333,7 +330,7 @@ Amazing. So if we were to zoom out, in early stage investing, the main thing you
 **Jessica Livingston** (00:50:20):
 I really think that our advantage was that my three co-founders were deeply technical people. And I think a lot of investors back then weren't, didn't have that background. And I think that that background really helped YC choose good founders. So I don't want to make it sound like it was that big of a deal, but advice? Advice for how to hone... I mean, I think just try to pay attention to subtle cues. If you really feel like, gosh, I'm so clueless about these things, try to just tell yourself, "Okay, I'm going in to evaluate these founders, evaluate this investment opportunity. I know I'm bad at these kind of judgments. I'm going to remember, do they seem like they get along?" Because there are no trick questions. I don't have any trick questions that you could ask, or it's just paying attention. Have a conversation.
 
-(00:51:26):
+**Jessica Livingston** (00:51:26):
 Do they understand their product well? Are they defensive? Maybe have your own little checklist that you think about. You don't have to have it written down, but you think about, and then afterward, you spend some time thinking, were they defensive? When I asked them why this is better than the competitor, how did that go? Or ask them, maybe do have some questions, if you don't know how long they've known each other, ask them that question. "How did you two meet? Have you ever worked together before? How's it going?" Just be a little bit more conscious about asking these types of questions to reveal some key information for your investment decision.
 
 **Lenny Rachitsky** (00:52:09):
@@ -348,7 +345,7 @@ Please.
 **Jessica Livingston** (00:52:36):
 So Paul, sort of late at night, and he emailed me, because I had gone to bed, but I had my thing, and he emailed me. He's like, "Check out this quiz. I got 25 out of 36. What can you get?" So I got my computer out because I was like, I have to beat Paul. And I did it, and it was really hard. They'd only show the eyes and then it would say, what is this person thinking? Are they happy, sad? But some of them were really hard to distinguish. Are they irritated or are they angry? It's kind of hard to tell the difference between irritated and angry. And I remember looking into these people's eyes saying, "What are they trying to communicate to me? Are they irritated with me or are they mad at me?" Kind of thing.
 
-(00:53:24):
+**Jessica Livingston** (00:53:24):
 And as I went through, it would tell you if you got it correct. As I almost got to the end, I was like, "Oh my God, this is going to be a near-perfect score. I have to nail this." And when I got 36 out of 36, I was like, "Yes." And I told Paul, he tweeted it. We then, a week later, had this YC event in London, and I swear to God, about 10 people came up to me to talk about this eye quiz and how they had not done well, and what was my secret? It was very amusing. I never thought that anyone would think it was that interesting.
 
 **Lenny Rachitsky** (00:53:59):
@@ -399,7 +396,7 @@ I've heard of it, haven't listened.
 **Jessica Livingston** (00:56:21):
 Okay. So just for the listeners, it is a podcast hosted by three actors; Jason Bateman, Will Arnett and Sean Hayes. And they invite Hollywood people, actors, directors, musicians, sometimes athletes, on the show. And the thing is, one person, one of the hosts invites the guests, the other two don't know. So there's no preparation, and it's the most fascinating thing. I love movies and I love television, and I can tell you another weird eccentric gift of mine is I remember every name in Hollywood and know all their children and all this stuff because I've been reading People Magazine since I was 13. So I loved, you'd learn so much about the actors as people because they weren't talking from a script or their media messages for promoting a movie. It was like just genuine conversations. Most of the time these actors knew the people and were friends, and I just found it fascinating. I could not stop.
 
-(00:57:25):
+**Jessica Livingston** (00:57:25):
 And I thought there should be a really informal conversation like this with startup founders so people could understand the people behind the startups. And it's not too scripted and not too, maybe, I don't want to say professional, because I hope it's professional sounding, but it's very conversational and authentic. I was trying to mimic that a little bit. I convinced my colleague and friend, Carolynn Levy, who of course has a full-time job being one of the amazing lawyers within YC, and she's super busy. I convinced her to do it with me so I could have a partner in crime. And then we just started and I said, "We'll do a few episodes, see how it goes, and we'll keep going if it's fun." And I have had so much fun catching up with all the people I've interviewed. At this point, I forget how many podcasts I've even done, but maybe-
 
 **Lenny Rachitsky** (00:58:24):
@@ -444,7 +441,7 @@ I love these lessons. Is there anything else you've learned about interviewing? 
 **Jessica Livingston** (01:02:54):
 Remember, I've been interviewing people since YC started because I was working on Founders at Work simultaneously when we started YC, and so that was a collection of interviews. And back then, I can't say I was that good at it. I've gotten much better. And then I've since gone, I used to do a lot of interviews at startup school on stage with people, and now the podcast. I think one thing that is that the guests trust me. They trust that I'm not going to try to have a gotcha moment. I'm not trying to lure them into saying anything controversial. Do I love it when they say something that hasn't been said before? Yes. But I'm not trying to trick them.
 
-(01:03:37):
+**Jessica Livingston** (01:03:37):
 And just like you, I tell them, "You will have a chance to review this before it goes public." And I think that disarms people and they say, "Okay, I can open up because I know if I regret saying something, it's not like talking to a reporter who's going to publish it." I care about them. I care about making them look good, and I'd never want to betray their trust, and they know that. So that's part of it too. For me, with the podcast, I have some questions that I do ahead of time just so I have something down, but I also just let the conversation go where it's going, and we get into some random tangents that I find are really fascinating.
 
 **Lenny Rachitsky** (01:04:26):
@@ -453,7 +450,7 @@ Is there a story that stand out to you just that sticks with you from the interv
 **Jessica Livingston** (01:04:29):
 The podcast that really sticks with me is the Parker Conrad episode, of Rippling, but we spent a lot of time on Zenefits because if you didn't follow that story years ago, the press annihilated him. And in talking to him, I learned why. There was a smear campaign paid for by someone still at Zenefits. There were legal threats made to force him to sign this legal document that would allow them to have a non-compete in California so that he couldn't another company, basically making his life miserable, disparaging him. Stories planted in the press. And I had him come on and I had him tell what really happened.
 
-(01:05:29):
+**Jessica Livingston** (01:05:29):
 And even I, who have seen so much shit behind the scenes with startups in Silicon Valley over the years, stuff you just couldn't believe. This was unbelievable. And the thing that really sticks with me is that no reporter ever, maybe no reporters listened to it, but no one said, "Hey, I got that wrong years ago. I shouldn't have written that. That wasn't true. Let me set the record straight." So he doesn't care. Parker's moved on, he's successful with Rippling, he doesn't think about this stuff. But I do. I care about justice. And it was a horrible thing that was done to him and it affected his health, it affected his life, and I just am glad to have sort of been a conduit to set the record straight.
 
 **Lenny Rachitsky** (01:06:24):
@@ -528,7 +525,7 @@ Not the search engine.
 **Jessica Livingston** (01:10:54):
 They're so funny and fabulously written. His use of words makes me laugh so hard. And so I would specifically recommend the starter books that... He wrote tons of books and he lived till he was like a hundred. Start with Very Good, Jeeves or Right ho, Jeeves, Carry On, Jeeves. Those three are really good books. And then I tend to read, so Paul's the big reader in the family, he reads riveting books on Roman grains and anything that has to do with medieval history. I tend to read biographies of people, especially musicians, especially English musicians, strangely. And so I've recommended, to a lot of people, if you really want a good autobiography, because I sometimes hate autobiographies because I feel like people hold back and don't really share everything. Keith Richards, his autobiography called Life, is really good if you're a fan of the Rolling Stones at all. That was really good.
 
-(01:12:04):
+**Jessica Livingston** (01:12:04):
 And then I recently read Barbra Streisand's biography called, I think it's called, My Name is Barbra something, and I kept thinking as I was reading this, every female founder should read this book. And you're looking at me like that's so random, but it's because she was such a success within this totally male-dominated world of Hollywood and just treated like garbage and dismissed and called a diva when she was very particular about something. Whereas, a man would be called a great director and she was called a diva, and I felt like every woman should just read this to inspire them. It was such a great book. Long, but very good.
 
 **Lenny Rachitsky** (01:12:52):
@@ -553,7 +550,7 @@ It's like boring but so powerful and important. And I try to live that same way.
 **Jessica Livingston** (01:14:51):
 In my career, I definitely have to say my husband, Paul Graham. I've just learned so much from him over the years, and he's such a good person and I think people who know him, all know that he is. It's just, he has such a big online personality either through Twitter or through his essays. And so he has a lot of people that don't like him, because he also speaks what he believes. And he is not afraid to say anything if he believes it's true and needs to be said. Whereas, I'm the exact opposite. I'm like, "Oh, I'm not going near that. I'm not touching that with a ten-foot pole. I don't even want to get in someone's crosshairs or fight with someone." And I admire that so much. There's so much that he's done with Y Combinator and just in our personal life that is just so admirable and I've really learned a lot from him.
 
-(01:15:53):
+**Jessica Livingston** (01:15:53):
 It's such a boring thing to learn from your husband, but at the same time, I'm going to extend this, I'm going to windbag a little bit longer. I have learned so much from the founders that we funded. Some of them are just incredible people and have been through so much and survived so much and built these amazing companies that I couldn't have even imagined when we funded them, that these companies would be as successful as they are, and they're all, so many of them, are just great people. And they now teach me things, honestly. Like Brian Chesky teaches me things. The student has become the master. He knows so much more about me and running a business, and I often will go to him for advice. And so I'm really lucky to be surrounded by so many smart people in the startup world, because as a startup nerd, I could talk about startups and think about them all the time, and it's so great to have all these people around sort of lifting me up.
 
 **Lenny Rachitsky** (01:16:58):
@@ -568,7 +565,7 @@ Okay. Here's the actual final question. Is there a fun story of early days YC, w
 **Jessica Livingston** (01:17:58):
 It's funny you ask, because actually one of my ideas I've had lately is that I want to start thinking about writing sort of a YC biography kind of book. I don't know when the time is, but the point is, I have to remember things because it's hard. When it's been 20 years to go way back, you have to remember specific things that happened. YC, I just remember the early days being so magical and so pure. When we started, no one knew about us, no one was bothering us. We just did what we were doing with no distractions. We were helping, albeit a very small group of founders, eight in that first summer, we were just doing what we loved doing and growing organically. And no one was scrutinizing us or blaming us for things or writing negative news stories about us. The negative stories in the press, because I'm a people-person and I'm very sensitive, Paul's not as sensitive as me, and so he doesn't care if there's a negative story in the press that's not true.
 
-(01:19:09):
+**Jessica Livingston** (01:19:09):
 I do. It really affected me, and I hated when we got big enough that people would lie about us and say bad things. So I look back fondly when we first started of it was the most fun time of my life, the most productive time of my life, didn't have kids then, and I could just help the founders and learn about all these exciting things that happened in the startup world, because it was new to me then, the startup world was new when we started Y Combinator, so I had a lot of learning to do. And I met all these cool people, and it was just very authentic, no one was doing it to be cool.
 
 **Lenny Rachitsky** (01:19:48):
@@ -577,7 +574,7 @@ Okay. Well, let me ask maybe one other question. Was there a moment when you fel
 **Jessica Livingston** (01:19:56):
 There were sort of two moments that I remember I felt like YC was working, because remember, we started Y Combinator as 100% like an experiment. Could we fund younger founders with small amounts of money? That was it. Then that summer we created this batch investment idea, and then that became the idea of funding them in batches. And that was the first aha moment was after that first summer when we invited people to participate in the Summer Founders Program, which is what it was called. And remember, that first summer had Sam Altman, Emmett Shear, Justin Kan, Alexis and Steve of Reddit, they were in the first batch. And the batch thing worked really well because they all became friends. We could have dinner every week, and bring in guest speakers and then introduce them to investors at demo day, and that whole batch-investing thing was an aha moment and we said, "Oh my gosh, let's keep doing this. This really works." And so that was a moment where we knew we were onto something, and that's when we then did it in California in the winter.
 
-(01:21:11):
+**Jessica Livingston** (01:21:11):
 But the second big moment was probably, I remember it was like a year later, and no reporter would write about us, investors really didn't think that much of us, but I remember when Reddit got bought by Condé Nast in 2006. It was that, and then at the same time, I think it was like Charles River Ventures or one of these Boston, maybe it wasn't even Boston, but it was a VC firm, did the seed program where they invested maybe a 100K in startups, and the press loved that. They wrote all about this $100,000 investment, and they'd sort of mentioned Y Combinator as doing small investments. And then that, coupled with the Reddit press, sort of made us feel like, oh my gosh, we are sort of legitimate, and the eyes of outsiders became sort of aware of who we were. And I sort of felt like we've arrived, we've been in the press, people are finally paying attention.
 
 **Lenny Rachitsky** (01:22:17):

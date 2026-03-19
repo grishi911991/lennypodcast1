@@ -14,13 +14,12 @@ word_count: 11383
 **Lulu Cheng Meservey** (00:00:00):
 I often say to find your audience's cultural erogenous zones. So what it means is people have things that they either care about or don't, and you're not going to change that. So it's a huge lift to try to change someone's worldview or their passions. It's a light lift to take the thing you want to talk about and just shape it into, to fit into their worldview or their passions. There's not always a fit.
 
-(00:00:33):
+**Lulu Cheng Meservey** (00:00:33):
 There's going to be people who are just not your natural audience, and you should know that and not waste your time. But if your natural audience cares about X and you're offering Y, then it's your job to create the API or to create the bridge from X to Y. With messaging, it's not build it and they will come. It is so hard and you'd have to be superhumanly gifted to the extent that I can't recall seeing in my entire life, where you create a message and a story so powerful that someone who didn't care at all before suddenly makes that their passion. It's so much easier to take what they're passionate about and understand it, and then convince them that if they care about that then they should care about your thing because of this connection.
 
 **Lenny** (00:01:18):
 Welcome to Lenny's Podcast where I interview world-class product leaders and growth experts to learn from their hard won experiences building and growing today's most successful products. Today, my guest is Lulu Meservey. I met Lulu while she was head of comms at Substack, where she was infamous for taking big risks and bold stands, and as a result creating a lot of attention for Substack, and other companies she's represented. Lulu is definitely the most innovative and interesting comms person I've worked with.
 
-(00:01:46):
 **Lulu Cheng Meservey** (00:04:39):
 Thank you Lenny. Great to be here.
 
@@ -30,7 +29,7 @@ I am really excited to chat all things comms and PR. I've never met a founder or
 **Lulu Cheng Meservey** (00:05:03):
 So there's a few ways to make the idea spread, the overall principle is you have to make it memorable and you have to make people want to say it of their own volition. And so what doesn't make them want to say it is doing a favor for a corporation. What does make them want to say it is they want to bring joy to somebody else, they want to make somebody laugh, they want to appear interesting, or they want to project some part of their identity. And so a few things that you can do with an idea to make it spread better, you can make it into a joke, so you can turn it into a line that people will repeat. You can use an analogy, you can take something and just say it over and over, move fast and break things, don't be evil, build something people want.
 
-(00:05:47):
+**Lulu Cheng Meservey** (00:05:47):
 You can create a mental image that is very colorful. So I have a mental image for people that I use a lot, which is put the pill in some cheese and we can talk about it later, it's about how to craft a story that will stick. But when I say put the pill in cheese, people tend to remember that and it's more easily repeatable. And then the last thing is use a story, use an anecdote instead of using adjectives because adjectives are so subjective, they're meaningless to people. So if you give them a story that's something they can repeat over the dinner table.
 
 **Lenny** (00:06:17):
@@ -51,10 +50,10 @@ So you've definitely done this on Twitter. It might be fun just to share a tweet
 **Lulu Cheng Meservey** (00:09:00):
 I actually have a negative example too. I think it's useful to share my mistakes or missteps in addition to what went right, because there's more mistakes and missteps than what goes right. In general, you try a bunch of things every once in a while they succeed. But I think it's useful to think about what didn't land. And so one of mine was when you might remember this because this was the Substack era, when we were taking a lot of incoming for not censoring enough, and we took a stand that we want to encourage free expression. I was actually on maternity leave, so I was a little bit out of the loop, but I wanted to jump in there and support the cause. And so I did a thread about why we're standing by this principle even when it's hard, and the thread was pretty well received, it traveled a lot.
 
-(00:09:53):
+**Lulu Cheng Meservey** (00:09:53):
 I think it was 30 something thousand likes among people that we cared about, people who write on the internet. And then there was one tweet in the thread where I said something like, "Doing this isn't pleasant, but neither for that matter is the sea." Completely esoteric reference, it was fresh in my mind because it was from a New Yorker book review where in that context it was poetic and evocative and beautiful. And I did the thing you're not supposed to do, which is take an inside joke with yourself and release it into the world.
 
-(00:10:33):
+**Lulu Cheng Meservey** (00:10:33):
 And that one tweet was a dud in the middle of the thread where you could see the likes drop off precipitously and people were like, "What are you talking about?" And then afterwards I looked at it with fresh eyes, "Yeah, this makes no sense whatsoever out of a context." And also I'm not a New York book reviewer, so that was a good don't. But the fact that it was such a colorful metaphor actually caught people's attention in an accidental way. I didn't mean for it too. I guess that's a don't, does that serve as an example?
 
 **Lenny** (00:11:08):
@@ -63,7 +62,7 @@ Yeah, that'll work and we'll go through other examples. But that's a good segue 
 **Lulu Cheng Meservey** (00:11:34):
 I think if you're a startup your enemy is the status quo. And when you don't take risks, when you minimize risk by doing nothing, the best way to minimize risk is to do nothing. You're letting the status quo win. You're letting your greatest enemy and rival and threat to your business win by default, because you're not even going to try to compete. And so I always encourage people to try to make mistakes of commission rather than omission. Because if you make a mistake of commission you can observe it, you can learn from it. You know right away that it's happened. You can move really quickly and adapt and become better.
 
-(00:12:11):
+**Lulu Cheng Meservey** (00:12:11):
 Whereas if you make mistakes of omission you're letting status quo win, you're not observing, you're not learning, and you're maybe not even noticing opportunities slip by. So the example that I use, again, an analogy to make it more memorable, my analogy for this is if you are investing money in the market versus if you're just sitting in cash. If you're sitting in cash you won't lose your money and it feels safe. But over time the world moves and the market grows, and everybody else is getting richer and you're getting poorer in real terms. Whereas if you make an investment it'll go up and down, there'll be some volatility. It's not just going to go up every day, but over the long run you'll be much, much better off.
 
 **Lenny** (00:12:54):
@@ -72,10 +71,10 @@ Is there an example of something you did that you took a risk and it worked out,
 **Lulu Cheng Meservey** (00:13:00):
 The stand for free speech thread would be a risk that worked out. It was a risk because it was a topic that a lot of people were already mad about, which will happen with every topic that matters. It felt a little risky for me because I was on leave, I wasn't really in the middle of things. I was addled already, so I had at least one thing in there that was nonsensical. So there was the execution risk of would I'd be able to do this well.
 
-(00:13:29):
+**Lulu Cheng Meservey** (00:13:29):
 There was also the risk of you poke your head up and make a thing where there wasn't a thing, and if that were to go wrong and embarrass the company or if that had made Chris or Hamish or Jerraj upset, that would've been upsetting to me and obviously a failure of my job. So that was a risk that I took and we took and they were supportive, and it did work out because the people who were most likely to write on Substack generally appreciate that stance.
 
-(00:14:00):
+**Lulu Cheng Meservey** (00:14:00):
 I actually have one more for you Lenny when you asked about what are things that help stick in people's memory, there was the fail example of the sea analogy. I think a useful example that works is I often say to find your audience's cultural erogenous zones, and it is something that you immediately know what I'm talking about. If I say know your audience's cultural erogenous zones, you know what it means, it's a shorthand that everybody understands. It's not an inside joke with myself, and it's something that is unusual and upraising that you're going to repeat it and hopefully remember it, so there's one for you.
 
 **Lenny** (00:14:40):
@@ -84,7 +83,7 @@ You told me about that framework and I definitely wanted to hear more about it. 
 **Lulu Cheng Meservey** (00:14:54):
 Yeah, they really got it in the erogenous bull bullseye. So what it means is people have things that they either care about or don't, and you're not going to change that. So it's a huge lift to try to change someone's worldview or their passions. It's a light lift to take the thing you want to talk about and just shape it into, to fit into their worldview or their passions. There's not always a fit.
 
-(00:15:26):
+**Lulu Cheng Meservey** (00:15:26):
 There's going to be people who are just not your natural audience, and you should know that and not waste your time. But if your natural audience cares about X and you're offering Y, then it's your job to create the API or to create the bridge from X to Y. With messaging, it's not build it and they will come. It is so hard and you'd have to be superhumanly gifted to the extent that I can't recall seeing in my entire life, where you create a message and a story so powerful that someone who didn't care at all before suddenly makes that their passion. It's so much easier to take what they're passionate about and understand it, and then convince them that if they care about that then they should care about your thing because of this connection.
 
 **Lenny** (00:16:09):
@@ -93,7 +92,7 @@ This makes me think about one of the other tweets that I think went crazy, which
 **Lulu Cheng Meservey** (00:16:25):
 Yeah, it is that. I have an example for you Lenny. The one that my mind goes to is when Kamala Harris was running for Senate. Put aside what anyone thinks of Kamala Harris as a politician or if you agree with her politics, it doesn't matter. When she was running for Senate, she had this example where not enough people care about K-12 education. It's not a sexy topic and only moms care about it, whereas people cared a lot and still do about national defense, national security.
 
-(00:16:55):
+**Lulu Cheng Meservey** (00:16:55):
 And so she said the way to get their attention is you go to people who care about national security and you tell them, "Did you know that in order to enlist for the army you have to have a 10th grade reading level?" If you can't read at that level, you're not going to be able to read the army field manual. And so if you care about the future of national defense and being able to maintain a standing army, you need to care about middle grade reading standards. So that's a perfect example, and in fact it stuck with me such that many years later I'm still repeating it to you.
 
 **Lenny** (00:17:28):
@@ -102,13 +101,13 @@ Something else that I think what you teach helps with is underdogs coming up aga
 **Lulu Cheng Meservey** (00:17:49):
 First, you have to acknowledge that you're the underdog, and you're not going to use the GE playbook from the 1980s or whatever. So acknowledging that means knowing that you're not going to play the game that requires you to have more resources, more and deeper relationships, and institutional backings, and to be able to draft off of the current narrative. So all of those things are going to be not in your favor. If you're a startup for example, by definition you're trying to disrupt something, you're trying to do something differently, you're fighting the status quo. And if that's the case then you can't rely on maybe the government, maybe mainstream media to support what you're doing. And so you should assume that you want to go with an approach that doesn't require a lot of money or people, that doesn't require that institutional backing and those relationships.
 
-(00:18:40):
+**Lulu Cheng Meservey** (00:18:40):
 That means building your own distribution, which you can do starting from day one. You can start doing that before you even have the company. It means taking your story and winning hearts and minds. Number one, by making it a story that you shape to fit people's cultural erogenous zones of your audience. And number two, by finding the centers of gravity in society, like the influencers that are going to help spread it for you. Because you're not going to on day one call up the New York Times and get them to print the story that you want them to. So you need to figure out who are the influencers and the way to do that, I'll cut off the rabbit hole after this because you can just go deeper and deeper, but the way to do that is in concentric circles. There's a general who said if there's a problem I look for it in concentric circles going back to my own desk.
 
-(00:19:33):
+**Lulu Cheng Meservey** (00:19:33):
 If you want to spread something you go out in concentric circles starting from your own desk. So you need to get first really clear with yourself about what your message is and just get really crisp with it. This is hard to do because you know too much, so out of the 1,000 facts in your head you're going to have to pick just between one and three. And then the next circle is going to be your co-founders, your executives, your employees, your investors, you go to your power users, and you go out from there, and it has to be in that sequence.
 
-(00:20:06):
+**Lulu Cheng Meservey** (00:20:06):
 But once you get the sequence and you identify who the people are and you know who your audience is, and then you're able to hone in on what their cultural erogenous zones are, then you're able to craft the message, have the delivery mechanisms, and then know your target, and then you're off. But you just need to do that exercise upfront, so you don't have a lot of wasted motion.
 
 **Lenny** (00:20:25):
@@ -129,7 +128,7 @@ To make this even more real I'm trying to help people understand this concentric
 **Lulu Cheng Meservey** (00:22:46):
 It's the employees at the middle, almost always, and then it is depending on the company. So here it would be the power writers, it's youth, a lot of the original writers. Bill Bishop comes up a lot, he was Substacker number one, he's always really meaningful. And then it's fast growing writers. It is writer influencers. There are certain members of the media that cover media and writing, and so they matter a lot. And then investors are in there just to keep close to the fold.
 
-(00:23:18):
+**Lulu Cheng Meservey** (00:23:18):
 But if you're a different kind of company that might be employees board, institutional investors, government and regulators then users, just depending on how much power each group has to influence your future. And the reason I say go out in concentric circles as opposed to just hit each of these groups kind of haphazardly is that's your way to control the message. Because each circle is going to assume that the inner circle knows better than them and they're going to follow the lead of the inner circle. So an example is if you and I have a company, Lenny and Lulu, this is a DTC startup.
 
 **Lenny** (00:24:01):
@@ -156,7 +155,7 @@ That's such a good point. For someone that's trying to do this maybe internally 
 **Lulu Cheng Meservey** (00:25:56):
 Yeah, you take out your one-page Google Doc. I feel like most comms problems can be solved with one-page Google Doc. So you go to your one-page Google Doc and you take your audiences, you list them, probably stop at five or six because past that it's like way, way first world problem. You'll have more than enough work to win over the five or six inner circles, and then you have to rank them. And you rank them by how much they're able to influence your success and how much credibility other groups assign them. So then you have your inner to outer circles.
 
-(00:26:32):
+**Lulu Cheng Meservey** (00:26:32):
 And then for each of them you would think about what do they care about that's their cultural erogenous zones and where do they reside intellectually? So do they listen to podcasts, if so, which ones. Do they go to in-person conferences? Are they getting all of their news from Reddit? If so, which subreddits are they on Hacker News? Once you map that out, then again you have the people you're trying to reach, the ideas and messages that resonate the most with them, and then the ways to actually reach them.
 
 **Lenny** (00:27:04):
@@ -189,7 +188,7 @@ Okay, let's get into that.
 **Lulu Cheng Meservey** (00:29:06):
 I think it's useful to try to bring as much discipline as possible to comms, because you're really just measuring vibes. In a world of OKRs and data and metrics it's hard to know if you're doing the right thing with comms. And so I think whenever you're able to establish a framework its useful, so this one is kind of a mathematical formula of comms for a purpose. It assumes that you have a business goal and as a business goal, not communications goal, it's not get this many impressions or go viral or blah. It is we're going to grow our revenue by X, or we're going to make this penetration into this user base. When you have your business goal you're going to need certain people to do certain things for that goal to come true. So for example, you're going to need this type of person in this quantity to buy these sneakers in order for you to meet your revenue goal.
 
-(00:30:07):
+**Lulu Cheng Meservey** (00:30:07):
 So now you know who the people are and the action they need to take. The next step is what do they need to believe in order to take that action? So they need to believe that their feet are not comfortable now, and that it's possible for their feet to be more comfortable and that'll have a positive effect on their life, and that this new sneaker technology is real, so they need to believe these things. Then it's where do they reside intellectually? How do you deliver that message to them, and that's the who do they listen to? Which accounts do they follow? Which podcast do they... what trips do they take? What newspapers, et cetera. And when you have that then you have the equation of we need to deliver this message to these people through these mediums in order to get them to do this thing with this call to action. And that way you know that you're at least pushing forward and getting something done with your comms as opposed to just saying words into the ether.
 
 **Lenny** (00:31:11):
@@ -216,7 +215,7 @@ I love it, this is what this podcast is all about. Let's do it.
 **Lulu Cheng Meservey** (00:31:29):
 This is a useful one for early stage startups especially, or anybody who's just trying to be lean and efficient, which is anyone who's an underdog like we talked about earlier, that if you decrease the surface area than with the same amount of force you can apply more pressure. So the amount of pressure is the force divided by the surface area, this is a basic equation for physics, but it's also true of communications, which is if you decrease the surface area and don't try to appeal to everybody with everything. And you're targeting exactly whom you're talking to and you are sharpening your message to a point, to get them in the bullseye of the cultural erogenous zone. Then you're able to with the same amount of effort or expense or time, you're able to make more of an impact, you're able to apply more pressure.
 
-(00:32:30):
+**Lulu Cheng Meservey** (00:32:30):
 So I think of it as there's a continuum between you can either hyper-target, so the extreme of the continuum is you are becoming the life partner of one person. That's the ultra hyper targeting. And then the other end of the spectrum is you're appealing to everybody. You're appealing to a larger number of people, but with a weaker message, in a weaker way. So you could say world peace is good, nobody disagrees with that practically, but also it doesn't stick and it's not meaningful to them. So you have to choose where you're going to be along that continuum. And for most startups I would choose towards the fewer people end of it, where you choose who's going to be your diehards and then you foster them and create really deep meaningful relationships with them. And the way to do that is to decrease the surface area and apply more pressure.
 
 **Lenny** (00:33:23):
@@ -247,7 +246,7 @@ Is there an example that comes to mind of someone that did this really well? I d
 **Lulu Cheng Meservey** (00:38:25):
 Balaji did this really well with his book The Network State, that book was super successful. He didn't do a lot of the traditional book tour New York Times stuff. He went his own route, and I think that was really smart if you're going to put it in the setting of this framework, it's he created his own distribution channels. He didn't try to compete with the roster of Harper Collins on their turf, and when he created his own distribution channels he focuses on who are the diehards and the truth fans, and these are people that he fosters. He goes on podcasts that reach these people. He doesn't deviate from messaging to try to appeal to everybody. There are people who just will never like that guy and he is totally fine with it. So he's not watering down who he is to appeal to people who will never like him, which it's tempting for companies to do.
 
-(00:39:17):
+**Lulu Cheng Meservey** (00:39:17):
 You hate when people are mad at you, so you try to appeal to them and then your true fans lose their passion because the thing that made you so special has now gone milk toast. So Balaji fosters his true fans and then when the book launched they propelled him to the top of the Amazon list, because they were out there evangelizing, proselytizing. You probably saw all these tweets about his book. He didn't pay anybody as far as I know. He didn't pay anybody to do that. He just shared it with the people and they wanted to show that they were into this.
 
 **Lenny** (00:39:46):
@@ -274,10 +273,10 @@ Yeah, absolutely. He had that crazy viral tweet about the ports and that's a rea
 **Lulu Cheng Meservey** (00:42:58):
 Well, Balaji is more go direct than me. He thinks that I'm soft in this area because I think that there's still a place for engaging with media and that it's just another tool. He's for just straight-up go direct undistilled. But I think that for everybody a 100% of the time you want going direct to be a part of what you're doing, whether it's all you're doing, or whether you're doing something else, you can't not have a direct channel. So what that actually looks like, and people say this all the time go direct. What does that actually look like to go direct? It means that the founder or executive for some very senior person has to be speaking from themselves. First person, may be first person plural, and speaking in a human voice authentically. You see them make mistakes, you see them be vulnerable, and they have to become an ambassador to the community.
 
-(00:43:55):
+**Lulu Cheng Meservey** (00:43:55):
 If you don't have that, then you don't have a direct channel even if you have a Twitter or a Substack or whatever, it's not direct if not connected to a person because if the other side of it is a corporation there's no direct connection. And then the second thing is start building your own audience as soon as possible. You can do this alongside engaging with the media or doing traditional things. To the point of focusing your energy and decreasing the surface area, for startups I would not recommend trying to do an Instagram, a Twitter, LinkedIn, YouTube, and TikTok. I would choose the thing that that person is the best at. So if your spokesman is going to be your CEO, which is a good default, they're going to have a dominant communication style where they're the best at being themselves. And that's important because if somebody else is ghost-writing all their stuff, it shows.
 
-(00:44:53):
+**Lulu Cheng Meservey** (00:44:53):
 So some CEOs are better at writing long form. Some CEOs are better at doing videos. Some do better with audio or podcasts, some are better with short form. The way that Elon Musk communicates on Twitter, he's born to do Twitter. You can't picture him writing long thoughtful blog posts, it's not a thing that he does. Whereas Brian Armstrong or Hamish or Chris, they write great blog posts that are sincere and effective, and that's better than them just trying to do it only through tweets. So pick the thing that your spokesperson is the best at and then invest everything into that channel, and then build it up to a decent amount and then expand outward. Because if you try to build six or seven channels at once you're just not going to get anywhere.
 
 **Lenny** (00:45:47):
@@ -310,7 +309,7 @@ That is really good advice. I'm going to throw a fishing line into the pool of e
 **Lulu Cheng Meservey** (00:49:41):
 I think it's really interesting to see what Mike Solana is doing with Pirate Wires. Here's an example of why it clearly makes sense to have the founder be very active on Twitter because he is his own recruiter and spokesperson. So I think the makeup industry actually is at the forefront of this. The makeup industry is smarter than all of us in how they use social media and influencers, because they caught on very early on that people don't buy makeup to subscribe to makeup brands, that they do it because a certain celebrity or influencer or Kardashian has this nice looking eyelid and they want their eyelid to look that way.
 
-(00:50:25):
+**Lulu Cheng Meservey** (00:50:25):
 And so going back years before the rest of us were talking about going direct, there are makeup companies that would spend $0 on marketing, and minimal efforts on press and pour all of it decreasing the surface area. Pour all of it into fostering a small roster of influencers and having them spread the message. And so I think watch makeup companies, watch consumer companies, they're doing it right, they speak with a human voice, they speak through human beings and they're fast. If there's a trend the same day they will have hopped on the trend... within an hour they're on the trend, as opposed to other industries or more traditional companies that take a few days and they route through approvals and then the opportunity's gone.
 
 **Lenny** (00:51:11):
@@ -325,7 +324,7 @@ Just a couple more questions around this going direct concept. I don't know if y
 **Lulu Cheng Meservey** (00:52:14):
 There's two reasons it's important, there's the offense and the defense of it. The defense of it is going back to having the underdog, the insurgency mentality. If you're trying to do something different that goes against the grain, people are going to attack you. Not everyone's going to like it. And the point is that not everyone should like it, but you need a way to stand up for yourself because you don't have the big institutions and power structures that are going to do that work for you because you're going against the grain. So if you're going to stand up for yourself there's only one way to do it, which is you do it. And so building the audience and the channels and you have to prime the market. By which I mean if you're a public company, you're priming the market by getting them used to how you convey information to them.
 
-(00:52:58):
+**Lulu Cheng Meservey** (00:52:58):
 If you're a small startup or a founder, you're priming the market by making your audience aware of how you normally communicate, so that when you do something it's not weird. If you never post and then suddenly you start posting, people are going to think you're having a crisis or something like what is going on? They're going to try to read into it. So you have to already have the cadence and the relationships set up so that when you need to draw on them if you're under attack then you can, that's the defense of it. The offense of it is if you're doing something new and if you're mission driven, and if what you're doing is truly unique and innovative, no one else will be to tell that as well as you. The most friendly, sympathetic reporter on Earth could not tell that as well as you because they don't understand it as well as you, and so the onus just falls on you to do it.
 
 **Lenny** (00:53:52):
@@ -334,10 +333,10 @@ If someone listening is like, "Yep, okay, I fully agree, time to do this." What 
 **Lulu Cheng Meservey** (00:54:03):
 Step one would be assessing what are you good at and what do you enjoy? So that's where you decide, do I like long form writing, or do I enjoy podcasting, or what are my mediums? Step two is setting up your account on those channels. So if you enjoy long form writing then you're going to have to choose, do you do a Substack, do you do Medium or whatever else? There's a objectively right answer on that one. But if you are doing short videos you're going to choose are you going to invest in Instagram, or you're going to invest in TikTok, you set that up. And then you start building your audience. And when you start if you're actually starting from zero, get some pipeline of talent ready. Sorry, not pipeline or talent, pipeline of content. Get it ready, it's the same way as if you're launching a Substack.
 
-(00:54:54):
+**Lulu Cheng Meservey** (00:54:54):
 If you're launching a Substack you want to get a week or two of posts ready to go, so that out the gate you can build a lot of momentum. With different social networks it actually helps the algorithm if you come out the gate strong and are really regular. So TikTok, for example, if you're starting at TikTok with zero followers, you want to get a week or two of solid data just in the pipeline so you can hit it, hit it because the algorithm favors you right as you're starting out because they want you to keep going, so you want to ride that as much as possible. So that's step two is just get yourself ready for launch. Don't do one post and wait, get a bunch of posts ready and then boom, boom, boom. And then three is to have an ongoing content strategy, you know who you're going to reach, you know what they care about.
 
-(00:55:42):
+**Lulu Cheng Meservey** (00:55:42):
 So you have to plan out, "Here's the cadence with which I'm going to talk to them. Here's how I'm going to do community management and respond to people, and here are the ways where I'm going to do announcements." And you get into a cadence because it's the same as growing a newsletter. The regularity and the consistency is a big part of growing. And so it's the same with audience. A mistake that people make I think is just every once in a while trying to go viral as opposed to just being consistent. And then some posts do better than others organically, but that's the way to do it. I don't live that. I'm not a good example because I'm so self-loathing about being on Twitter I will go away for one or two weeks and do nothing, and then I'll come in with a bunch of posts in one day. It's not a best practice. It's not the way you're supposed to do it. Ideally, you're just there every day saying something and then it builds over time.
 
 **Lenny** (00:56:36):
@@ -358,7 +357,7 @@ And also what I find if something does go viral, whatever the correct term is an
 **Lulu Cheng Meservey** (00:58:03):
 I think that's true. One thing that I've noticed about your audience, Lenny, is that it's the right audience. It's the people who find value in what you do, and they're in the right place and there's a match. Sometimes in the effort to just gain followers for the sake of it or a go viral for the sake of it, you end up with a mismatch of the audience. You had this viral hamster tweet, and now they're all here expecting hamster content, and they're not engaging with you, you're not bringing value to them. It's just making the number go up, which is not that meaningful. So one example of this is there's all these threads about how to just grow on Twitter for no reason, just grow for the sake of growing.
 
-(00:58:48):
+**Lulu Cheng Meservey** (00:58:48):
 And it's a lot of generic advice of make sure that you bullet point out the 10 things. But it's always pablum of make sure that you value your relationships, and make time for yourself. And things that are not enriching people's lives they get a lot of likes that are low value likes from random people about the internet. But I don't think that they're deepening a relationship with a meaningful audience, and I don't think that they're really capturing the respect and admiration of their peers. So I think it's just important to consider what trade-offs people make in their efforts to grow.
 
 **Lenny** (00:59:28):

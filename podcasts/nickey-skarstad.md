@@ -12,10 +12,9 @@ word_count: 13091
 **Lenny** (00:00:04):
 When I asked in my newsletter Slack community who I should have on the podcast who's a bit under the radar, but amazing, Nickey Skarstad was the first name that I heard. And I was not surprised. I actually overlapped with Nickey at Airbnb, where she had a legendary reputation as a PM who everyone loved, but got shit done. Before Airbnb, Nickey worked at Etsy for over seven years where she went from being a forum moderator to director of product management. Then she went on to work at Airbnb for a couple years.
 
-(00:00:31):
+**Lenny** (00:00:31):
 After leaving, she went on to be VP product at The Wing, and is currently a director of product management at Duolingo. In our conversation, we cover how to set vision, translate that into goals, and then how to execute on it, making your strategy actionable, and keeping your teams aligned and focused, designing your product review sessions, how to maintain product quality, and what skills have most contributed to her success in her career. I hope that you enjoy this conversation with Nickey Skarstad.
 
-(00:01:02):
 **Nickey Skarstad** (00:03:28):
 Thank you. Thanks for having me.
 
@@ -25,10 +24,10 @@ My pleasure. Today, you are director of product at Duolingo, which is an awesome
 **Nickey Skarstad** (00:03:48):
 Yeah, so it's been a long, meandering journey, which is fun. And so I've been in technology roles now for 12 years. I've been in PM roles, actually product roles, for 10. I'm starting to be the person with experience in the room, which is really fun and kind of daunting at times. But how I got my first role in product was I was at Etsy in 2010 is when I joined. And I joined them, I'd say it was post-product market fit, but before they truly started to really grow and scale. And I actually joined them on their community team. So I worked as a forums moderator, and then as a seller education specialist. Yeah. Spent a couple years doing that. And then through that process became sort of one of the internal voices that had a really good understanding of how their customer, one of their core customers, their sellers, were actually using their product.
 
-(00:04:38):
+**Nickey Skarstad** (00:04:38):
 And the VP product at the time, his name's Mark Headland. Hey Mark, if you're listening. Was like, "Hey, Nickey, you're in all these product meetings. Have you thought about being a product manager?" And at the time I was like, "Oh God, no. Never." I was like, "No. Technology what? Engineering? I'd have to work with engineers? I know nothing about engineering." And so I was very imposter syndrome-y about it. And he gave me a little nudge, and was like, "I think you'd be really good at it."
 
-(00:04:59):
+**Nickey Skarstad** (00:04:59):
 And so I tried it. And I started as an APM. And I was at Etsy for around, I think, it was seven years total, and spent the majority of time actually in PM product roles. So I left as a director of product. And for most of my time there, I worked on the seller side. So it was all seller tooling, working with sellers to figure out how they could grow and scale their businesses. And it was an awesome, wild ride. But that was my first role in product. And then I went on after that into several other product roles as well.
 
 **Lenny** (00:05:27):
@@ -37,13 +36,13 @@ Yeah, let's get into it. Where'd you go next?
 **Nickey Skarstad** (00:05:29):
 So after seven years at Etsy, I was kind of getting the itch to try something new. When I took a step back and was like, all right, what do I want to do next? I really loved the marketplace component at Etsy. And I don't know if this is just says something about my personality, or actually probably your personality too, is marketplace product is really hard, right? You have this constant balancing of both buyer and seller sides or both sides of the marketplace. And I really liked that. And it was something that I was good at.
 
-(00:05:54):
+**Nickey Skarstad** (00:05:54):
 And so I was like, all right, where else could I go that's interesting or having a moment? And I was like, Airbnb. Has to be Airbnb. I was a huge fan of their product. They were also post-product market fit. But sniffed around, ended up basically getting an opportunity to join the experiences team. And I joined that team when the product had just launched. So they had done sort of their early thinking, the existential thinking. Had a brand new product in market, and then I joined the team.
 
-(00:06:18):
+**Nickey Skarstad** (00:06:18):
 And so I was the first boots on the ground product manager, and really helped that team figure out how do we get product market fit? And then how do we start to think about how to scale it, which was, you can imagine, experiences is interesting because it is a very nuanced product in that, and this is similar to Airbnb if you work on homes as well, but part of it is building the digital experience that someone will interact with when they're booking an Airbnb experience. And the other part is actually influencing the live event experience that you will experience when you actually join an event or an experience.
 
-(00:06:52):
+**Nickey Skarstad** (00:06:52):
 And I think that layer of abstraction for me was really fascinating, and something I've learned a ton about is it's not just influencing the digital product, but it's actually the consumer experience when their boots around the ground. And that is another layer of complexity. And so that was super fun. I was there for about, I think, a little over two and a half years. Started as a PM. I think I got promoted a couple times. Left as senior product lead, I believe was my title. And forever grateful for that experience because I learned a ton about product market fit and also product quality.
 
 **Lenny** (00:07:23):
@@ -58,7 +57,7 @@ I'd love to unpack that a little bit. There's kind of two questions in my mind. 
 **Nickey Skarstad** (00:08:40):
 Yeah. So I don't think that's easy for sure. One of the things Airbnb did for experiences is we had this balancing metric, which was basically using the review rate as sort our end all, be all top line goal. So you can imagine a business like that. Obviously we needed to have revenue kind of moving through the platform, and we cared about high level bookings. But really at the end of the day in the beginning, we were obsessed with making sure every person who booked actually had a good experience when they showed up to experiences.
 
-(00:09:08):
+**Nickey Skarstad** (00:09:08):
 And so especially if you are building early product, really thinking about how can you pick some good quality metrics that might actually balance or conflate with growth metrics, and use that as sort of your north star because it really helped the whole team to understand what they were actually trying to do at the end of the day. Growth was important, sure. Obviously we needed to grow for a lot of reasons. But the most important thing was that the actual customer experience was great. And I know Airbnb does that in other places too, but that really was experience's top line goal was our review rate and quality and it trickled down for sure.
 
 **Lenny** (00:09:43):
@@ -67,7 +66,7 @@ How did they operationalize that? Because it sounds great. Cool, let's make sure
 **Nickey Skarstad** (00:09:53):
 Yeah. So a big part of that was actually operational, which was just making sure that hosts who weren't meeting those specific rigorous standards. There was a lot of coaching and education that was happening. Some of that was in the product and some of it wasn't. It was something that was discussed at all of the meetings that we had across everyone's teams, right? Everyone understood that it was important. And so I think that really impacted both the ops team as well as the product team who are literally building the product that would bring that to life. And I think just thinking from, especially if you're a founder and you're thinking about building your sort of early metrics, there's a lot of ways to really make sure your team really understands what that means.
 
-(00:10:33):
+**Nickey Skarstad** (00:10:33):
 Another thing we did a lot on the experiences team is we just dogfooded all the time. And so we were lucky in that it's a really fun product to dogfood. We were taking experiences all over the world all the time. But it really helped because you would know right away when you showed up to an event, if you were going to have a five star experience or if it was not going to be great. I mean that really helped us too because then we would go back to the teams and be like, "All right, we were just in San Francisco. We were on an experience last night, and it did not go well. What do we do about it?" So there's lots of ways to do it. But dogfooding is a good one.
 
 **Lenny** (00:11:02):
@@ -82,10 +81,10 @@ Great. Okay. Maybe one more question on this topic because it's so interesting. 
 **Nickey Skarstad** (00:12:03):
 Yeah. So another one that we used at Etsy, which was an interesting one, is we realized that, so one of the pieces of product that I owned was the onboarding flow. So it was onboarding new sellers specifically. And you can imagine if you're owning that flow, you're just going to be like, all right, we just need a ton of sellers, and we need them to open their shops right away. So we started and we went down that path. And then we realized we actually tanked a couple of downstream metrics that we didn't really understand at first. And those metrics were basically getting sellers to a first sale. So we opened up a lot of shops, but they actually weren't successful when they were on the platform, and they weren't successful in a certain amount of time.
 
-(00:12:37):
+**Nickey Skarstad** (00:12:37):
 So we did a lot of unpacking of what happened there, why did we do that, and actually does that matter? And the end answer was, yes, it matters greatly. When Etsy sellers are opening their shop, it's really important that you get them a sale right away because it's a huge motivator, right? If you make a sale in your first day, you're like, "Oh wow. Okay, this is a thing. I could make money doing this. This is exciting. I get to ship something to my buyer." If it takes you seven days, you start to be like, "Oh no. I'm not good enough. I'm terrible at this." 10 days, into 30 days, it really impacts people.
 
-(00:13:06):
+**Nickey Skarstad** (00:13:06):
 And so we actually put more friction in the onboarding flow to help to start to solve for that. So we actually slowed you down. We made you be more thoughtful about what you were listing. And by doing that, we actually helped you get to a first sale faster. And so that was another good example of a quality metric that we used, which was, I think it was first sale in seven days. I might be wrong. But something along those lines. And it actually conflated with the high level growth metrics, but it was a huge quality predictor, and it was really important for long term seller success.
 
 **Lenny** (00:13:32):
@@ -100,16 +99,16 @@ Got it. At Airbnb when I was working on supply growth, our main goal for the sup
 **Nickey Skarstad** (00:14:40):
 Yeah. So I went to a startup. And for lack of a better way to describe this, they were basically kind of building a marketplace as well, but it was more of a marketplace of ideas. And I hate when people say that, because I think it's cheesy, but it's true. They had physical co-working spaces, and they were trying to take some of the magic that was happening in their spaces. So people meeting each other, networking, people getting funding for their startups, et cetera. And they wanted to bring it online and they wanted to try to scale it so it wasn't constrained inside of their four walls. So I helped them basically come up with a longer term strategy, start to figure out how to unpack that, and get product market fit. And then also just build a technology team around trying to solve that.
 
-(00:15:16):
+**Nickey Skarstad** (00:15:16):
 And so that started late 2019. And then I was out for a bit, had a baby. And came back and then COVID happened. And they were a physical co-working business. That was where their majority revenue came from. And so COVID was pretty horrible for what they were trying to do. They also had some other cultural issues, and so the whole thing kind of paused/fell over. So I actually spent a year hiring a team and then had to lay them off, which was a great lesson in leadership. I'm not going to lie. I learned a lot about how to lead in that experience.
 
-(00:15:49):
+**Nickey Skarstad** (00:15:49):
 But after that, and it was COVID, I had a eight month old, and so I spent time actually just vibing with my kids, which was kind of fun. And then ended up going to Shopify after that. And so I was looking for a more bigger scaled, not startup, and was trying to find something a little bit more something where I could be longer term and was more excited about, and took a platform role at Shopify. And so that was really interesting in that I had, honestly, for the most part spent the majority of my career in super consumer facing roles. And the role that I took was more platform.
 
-(00:16:20):
+**Nickey Skarstad** (00:16:20):
 And I realized that, honestly, pretty quickly after I took the role, I was like, oh, good to know. I didn't really understand what this job was and now I know what it is, but it does not give me energy. And so I felt like I had a lot of red energy every day. And so I made a call pretty quickly to bounce, which was actually another good learning experience. I think I've gotten a lot. As I've advanced through my career, have learned a lot about what gives me Nickey Skarstad energy and have been really prioritizing that, especially in a post-COVID world.
 
-(00:16:46):
+**Nickey Skarstad** (00:16:46):
 And so left Shopify, and made my way to Duolingo. And so Duolingo has been super fun. I've been there since September of 2021. And in the process of helping them kind of think through a zero to one product challenge, something that's newer. Can't really talk about it unfortunately, but has been another sort of product market fit thinking exercise. It reminds me a little bit of some of the work that I did on experiences. And so it's been actually pretty challenging. It's super fun. So I'm also having a great time here as well.
 
 **Lenny** (00:17:12):
@@ -118,10 +117,10 @@ Amazing. The companies you worked at is incredible and there's so much I want to
 **Nickey Skarstad** (00:17:37):
 Yeah. So I think I really learned that while I was there, and also I want to make sure I actually had a great experience at Shopify and I think it is an awesome company. I would highly recommend people work there, especially if they like platform product work. One of the things I did when I was like, I don't know if I love this is I actually went through my calendar and I changed the colors of all of the meetings on my calendar to red, yellow, and green after I had the meeting. And I looked. And basically if it was yellow, I was like, okay. It was a fine meeting. My energy was baseline. If it was red, I was either bored or I was stressed, or I was not having a good time. And if it was green, it gave me energy and I felt excited and I wanted to keep working on that.
 
-(00:18:17):
+**Nickey Skarstad** (00:18:17):
 And when I looked back at the last few weeks, it was almost all red and yellow. And I was like, okay, this is really from an energy standpoint, I don't think I love this. And so I would say think about the work that you're doing and that lens. Get really good at figuring out what are the things that you love most about being a product person, and how can you optimize your next role for those things that you love?
 
-(00:18:39):
+**Nickey Skarstad** (00:18:39):
 We should talk a little bit more about this, but each company has a very different product org. And the day to day of your job as a product manager, depending on where you go in the product that you're building, is very different. And so really thinking through what that work looks like, what their process is, who your end consumer is, what will the actual work you be doing every day, what will that be? And if you can get really clear on that, and then get clear on what gives you energy and what you love, it makes it a lot easier to figure out where you should go next.
 
 **Lenny** (00:19:04):
@@ -142,7 +141,7 @@ I can see them.
 **Nickey Skarstad** (00:20:58):
 But they were doing that because they had such a passionate, involved, engaged early community that they could not just ship things and have them land well if they did not involve their community early. So they were doing prototyping, beta testing, and basically getting people to try things and give feedback on things. I honestly, I think before a lot of people were, and that was something at the time that was really interesting and has really stayed with me, it's how to work with community and how to build community around the product that you're building.
 
-(00:21:25):
+**Nickey Skarstad** (00:21:25):
 Because at the end of the day, especially when it's early days, it really helps scale, get people to evangelize what you're building, help teach other people how to use it, things like that. And so I learned how to do that at Etsy. And I think that was super formative. And then also just Airbnb, what we talked about before, and just deeply baking in product quality and the end consumer experience into everything that you're building is also something I literally apply every day. So if I had to choose, it would be those two places, but I plan on continuing to learn.
 
 **Lenny** (00:21:54):
@@ -157,13 +156,13 @@ And then in terms of how they structured their org, is there anything there abou
 **Nickey Skarstad** (00:22:07):
 Yeah. So I think there's kind of two overarching popular organizational modes for product org specifically. There's either the functional organization where everyone in the product team will report up through either a VP product, or a chief product officer, or something along those lines. And I think that actually really works in certain circumstances and is great. And typically how that works is you'll have your product partners, your trifecta, if you will, you have your design partner and your engineering partner, they will typically also report up into functional leadership. I think in bigger organizations that really works well, especially when you have orgs that need a lot of development in the function. So you'll have a lot of either APMs or product managers who are newer in their career and need a lot of support in development. And I think those functional ways of building makes sense. When I was at Etsy, that was the way that the reporting structure was and it made a lot of sense.
 
-(00:23:00):
+**Nickey Skarstad** (00:23:00):
 And then on the flip side, actually, when I was at Airbnb, because experiences was this new pretty nascent business opportunity, it had a GM structure. And so basically the whole product org that worked on experiences laddered up into a business leader and that business leader managed all of the functions. So they were the manager of the operations team, the marketing folks, product, and whatever. And I actually think that really worked for team like experiences at a company like Airbnb because what it did is it gave the leader of that business a ton of autonomy to really figure out what does this business need to be successful? And they didn't have to rely on, I guess they did in some ways, but not 100% rely on the larger company's resources to get the work that they needed done.
 
-(00:23:44):
+**Nickey Skarstad** (00:23:44):
 And I actually think that had they launched experiences inside of the Etsy style of organizational structure, it never would've succeeded because it had such a unique business need, and it needed its own process and ways of building product, et cetera. And because they sort of, hate to say wall it off, because it wasn't fully walled off, but because they gave it its own space and its own structure, it allowed it to succeed because they were able to fund it in the right way, give it the resources that it needed, et cetera.
 
-(00:24:14):
+**Nickey Skarstad** (00:24:14):
 So I've seen those two types of models work. And I think if I was a founder and I was building my initial product org, how I would think about it was basically what are we trying to build? What is the product? And then what type of process do we need to put in place for us to figure out how do we build it? And then what type of people do we need? And then really taking a step back to really figure out, all right, organizationally, how do we shape this so we can make sure that those people have autonomy and they have what they need to just be able to cruise? So I honestly don't think there's a right way. I know that's a non-answer. I think it really depends on what you're trying to build and the stage at which you're at.
 
 **Lenny** (00:24:48):
@@ -182,16 +181,16 @@ Unnamed sources. Unnamed sources.
 **Nickey Skarstad** (00:27:51):
 Yes. Well I'm glad to hear that because that actually is some of the work that I honestly love the most. And when I look at my calendar, those are moments where I am green energy. And so I have some first principles that I like to apply when I'm thinking about setting high level vision and strategy. And the first is make sure that you pull in your people and your team. I've seen a lot of director level people through my career who will try to work on strategy in a vacuum alone. They'll write a document and they'll be like, "Okay, team. Here's what we're doing. Here's our strategy." And it never goes well. And it doesn't go well. It might be the right strategy, but because you did not bring people along on that journey to come up with it, they did not feel like they had a hand in crafting it themselves. They are often not bought in, and getting people to buy in when they haven't been involved is very challenging and time consuming. We don't got time, right?
 
-(00:28:40):
+**Nickey Skarstad** (00:28:40):
 And so I think that's my first principle is just bring along the team. And I think there are ways to do that where you're not voting on strategy. You should not be voting. I think good product work is often not democratic, right? You need a clear leader who understands a lot of the signals and understands the larger competitive marketplace that can make decisions. And I think, especially when you're thinking about strategy, it's great to get input, but ultimately at the end of the day, you should have one person who is responsible for it.
 
-(00:29:06):
+**Nickey Skarstad** (00:29:06):
 And the other thing is a lot of times people don't really talk to leadership or the larger business leaders to get organizational context that helps them come up with the right strategy. They'll sort of build something in a vacuum, and then they'll come up with it and they'll get a ton of feedback from people across the org that were like, "Oh, this conflates with our strategy. We're doing this, and it's very similar." Or, "Our structural platform actually does not have the capability for us to do that thing." Whatever. And so just make sure that you're talking to people. And also all the way up to the CEO, and making sure the founder and the CEO is very bought in because ultimately, at the end of the day, they're choosing to resource what you're working on and are going to help you meet what you need. So those are some of the foundations for good vision and strategy work.
 
-(00:29:51):
+**Nickey Skarstad** (00:29:51):
 And then kind of zooming down into the weeds, I really like the vision mission strategy pyramid. I think might be a little tired. I like to think it's wired. But yeah. So if you just think about a pyramid shape, at the top is vision. Below it is mission and strategy, and then objectives. And this is a very simple framework. You honestly just Google vision mission strategy objectives, and you'll see it in Google image results. And all it is really is thinking about hitting those specific notes and thinking about them top down. So where do you need to go long term? What is the long term vision of what you're trying to do? In 10 years, if you could zoom up and look at what an ideal path for you would be, what is that? Write it down.
 
-(00:30:32):
+**Nickey Skarstad** (00:30:32):
 And then you start, as you go down the pyramid, you get clearer and basically you bring things down to your moment in time more clearly. So if you're thinking about your mission, all right, it's another level of abstraction of how do we make our vision come to life. And then you get into strategy. All right, how do we actually pick apart what we think is going to need to happen for us to actually be able to execute on that vision? And then your objectives can be OKRs, or whatever sort of goal setting model that you use to really one level get clear on, all right, in the next three to six months, what are the actual notes that we need to hit to be able to sing that beautiful symphony, is a terrible metaphor. And now I'm open to say it. But whatever.
 
 **Lenny** (00:30:32):
@@ -206,7 +205,7 @@ That's evocative. While we're on that topic, actually just to interrupt briefly,
 **Nickey Skarstad** (00:31:30):
 Yeah, so I think visioning exercise is a great moment to pull in your larger team. Because I'm remote now, I would use Miro or FigJam. Duolingo, we use FigJam typically because we are super embedded in Figma. In the past I've used MURAL. I actually personally like MURAL's whiteboarding product better. So I would open that up and I would walk through a number of things with the team and do a brainstorm literally. All right. Where do you all see us going in 10 years? What do we think what is the larger competitive landscape going to do in the next 10 years that could need to influence the work that we're doing? What are their ideas, and get everyone thinking.
 
-(00:32:05):
+**Nickey Skarstad** (00:32:05):
 Good brainstorm are often cross-functional. So go outside of your own team. Can you pull in somebody from marketing? Can somebody from the larger policy team sit in? How do you make it really cross-functional and really zoom up and give everyone the space and the freedom to think existential and to frame it that way,?we are going to be thinking in a five to 10 year timeline. Do not worry about what's happening today. And honestly, if you do that right, those are super fun exercises.
 
 **Lenny** (00:32:30):
@@ -221,10 +220,10 @@ And so do you just kind of schedule a meeting, kick it off, point everyone to th
 **Nickey Skarstad** (00:32:44):
 So I would pre-fill out the Miro beforehand. So figure out what are the things you want to discuss with your team, create them as headers in the Miro document. So when everyone lands in there, you have a very clear here's what we're talking about today. You can put that into the agenda on your calendar invite. I've actually been to some really good strategic brainstorms that will attach some kind of competitive thinking landscape in advance. So people could have a little bit of a pre-read.
 
-(00:33:06):
+**Nickey Skarstad** (00:33:06):
 And then when you get into the actual session, you already have the time allotments scheduled and thought through. And both Miro and FigJam have really awesome timer, and it'll play music while everyone is working. It's pretty cute. FigJam's sounds are really well done. Whoever their sound architect is, bravo. And it'll ding after, give them 10 minutes and it'll give you a nice chime, and then you can review them together and you can go through each touchpoint that you want to talk about.
 
-(00:33:33):
+**Nickey Skarstad** (00:33:33):
 After it's done, I like to do some synthesis together in the meeting. So basically grab ideas that are similar, bucket things into concepts that are alike. And then I will take it later and spend more time thinking about it. I think a lot of people think you have to actually come away with a vision together in a meeting that's very clear, and you don't. You can just come up with ideas, take a stab at drafting it, and get some more feedback before it's final.
 
 **Lenny** (00:33:56):
@@ -245,7 +244,7 @@ Got it. Where do you put, say, these OKRs? Do you just brainstorm, come up with 
 **Nickey Skarstad** (00:36:06):
 Yeah. So the way that we do it at Duolingo now is we work on quarterly OKRs. And so that process will kick off usually the third month in the quarter. Really thinking through, all right, how are we trending on our OKRs this quarter? Did we commit to the right number of things? How are we doing? And then it is going, all right, so what do we need to do next quarter? And ideally, again, that's going to plug into a longer term plan. Otherwise it feels a little messy, and it feels not grounded in a long term plan or strategy in any way, shape, or form.
 
-(00:36:36):
+**Nickey Skarstad** (00:36:36):
 And then, so what we'll do is spend a few weeks as a team coming up with, all right, what could the next quarter look like? What is going to add the most impact and help us execute on that long term strategy? And then how do we make sure that we're setting the right objectives and KRs below them? And then usually there's some sort of leadership review. I actually forget, Lenny, how did goal setting go at Airbnb? I honestly don't remember. It sounds terrible, but it was a while ago. I can't even remember if Airbnb used OKRs.
 
 **Lenny** (00:37:03):
@@ -284,7 +283,7 @@ Do you have any examples or stories that come to mind of those sorts of decision
 **Nickey Skarstad** (00:40:17):
 Let's see. Yeah. So one big one that we made at Airbnb that was pretty formative in early days was we came up with basically an articulation of what we thought a good experience was, and the standards that an experience needed to meet for it to be considered a good experience for us. And that was a many month long term project. And it was so important because we ended up building the product around it, building our policies around it, building how we educated our hosts around it. We had one moment in time to figure it out and get it right until it scaled everywhere. And so that was a true one way door decision where it was really hard to change later because we literally needed it to be relatively final.
 
-(00:40:53):
+**Nickey Skarstad** (00:40:53):
 On Etsy, there was some big decisions that were made at certain points in time around what can be sold in the marketplace, and how to think through what constitutes something that is hand made. Those were one way door decisions, right? It's really hard to change that later because it's going to influence all of the listings that you have in your ecosystem. And so I think really thinking through those types of things are important and really setting teams up to be able to pause and spend some time to get it right because it will influence the end product in a very real way.
 
 **Lenny** (00:41:23):
@@ -293,7 +292,7 @@ How do you know if it's a one way or a two way door decision? Do you find that i
 **Nickey Skarstad** (00:41:34):
 Yeah. I would say I think I'm good at this 80% of the time these days, just because I've seen it done wrong in a lot of ways. But I think it's a muscle that you build honestly, and you get better over time about thinking about second order thinking. And so it's starting to understand, all right, if I make this decision today, it's going to impact this next level of decisions and the next level after that. And that will cascade through our larger system.
 
-(00:41:56):
+**Nickey Skarstad** (00:41:56):
 A great book to read if you are a product person is Thinking in Systems by Donella Meadows. It's just about really thinking through how systems work, and then you can start to extrapolate what is the second order effect of the system. And if you think about that through your own ecosystem, it starts to help you understand, all right, this is a linchpin in our larger ecosystem that we got to be really careful about if we're going to touch it or change it longer term. But I do think some of that it's muscle, you build it over time. You make a couple of mistakes sometimes, and then you have to realize the true consequences of those mistakes and you don't make it again.
 
 **Lenny** (00:42:29):
@@ -302,7 +301,7 @@ Can we talk a bit more about the second order decision framework? I know you hav
 **Nickey Skarstad** (00:42:50):
 Yeah. Basically what second order thinking is is you being able to think beyond the decisions that you're making today. The decisions you make today will affect tomorrow's decisions and your ability to build on your decisions that you made today. And this feels very existential and meta, but why it's important is that, especially when you're building product, is there's a cost associated with your time of everything you build. Especially when you're building marketplaces or anything with UGC content. When you make a change today, and it impacts every single user in your ecosystem that then is going to act on that change, it's really hard to make those changes later.
 
-(00:43:23):
+**Nickey Skarstad** (00:43:23):
 Let's talk about Airbnb home listing as an example. Really thinking through what are the pieces of data or all the pieces of data in the system that we need to actually list a home. And then how do we use those throughout our whole system in different ways? And then anytime you have to change those things. So that could be little simple things like truncating the length of the title of an Airbnb home when it's listed on the platform. You're going to have mad hosts, you're going to have design changes that need to be made to make sure that they can actually display something in a different way. It gets just inherently more complex the more complex your system is. So that is probably a terribly described way of describing second order thinking.
 
 **Lenny** (00:44:01):
@@ -317,10 +316,10 @@ On the second order thinking, sorry, I called it second order decision, but in t
 **Nickey Skarstad** (00:45:05):
 Yeah. So I think there's many ways to do this. If you have a spec-ed template or a piece of documentation that your team typically use when they're writing out product strategy or product requirements, et cetera, you can put a line in here to force people to think about it. I also think thinking about first principles and writing out first principles for the changes that you're making often are in service of second order thinking. Where it's like here are the things that we care about. Here's why these things are important. And we want to make sure these are baked into what we're building. Typically you'll write those through the lens of second order thinking.
 
-(00:45:36):
+**Nickey Skarstad** (00:45:36):
 Shopify uses first principles a lot in everything that they build. And this is something I took away from that way of working because it's extremely effective. If you can get teams to align on first principles early on, it saves you a lot of heartache later because you've got people to align way early days before you even got into the design process, or before you had to start thinking about how do we actually technically implement this.
 
-(00:45:56):
+**Nickey Skarstad** (00:45:56):
 And then the other way I would say is there's ways to structure or have thoughtful discussion around second order effects. That could be a brainstorm. You could use Miro to think about that. We're going to make these changes today. How do they cascade through our ecosystem? What are the gotchas or the things we need to worry about? And again, I think the more complex your ecosystem is, the more you are forced to do this. A lot of founders in early stage products don't think like this because they're so focused on the product market fit. We need to just get something that people are using. That then when they get product market fit, they realize when they get into scale mode, they didn't build something scalable, and they have to rebuild things which can actually really hurt them when they're trying to grow really quickly later on.
 
 **Lenny** (00:46:35):
@@ -335,13 +334,13 @@ Awesome. I love that. Okay. So going back, because I wanted to close this thread
 **Nickey Skarstad** (00:47:38):
 Yes. Oh, the shiny object thing is very real. Good question. So for example, I just did this recently where I brought my team along through the OKR process for Q2 planning. They had a say in basically what we decided we were going to work on. It went up for leadership approval. We got approval. And my process was I used Loom, which is another one of my favorite products. It's just a really easy screen share and video recording tool that you can share with teams. And so I just recapped, "All right, here's what I presented to leadership. Here are the feedback that we got. Here's the strategic feedback that we got. And here are the changes we're going to make. Any questions, let me know." And I posted it in Slack.
 
-(00:48:10):
+**Nickey Skarstad** (00:48:10):
 So I was just trying to keep the feedback loop really quick and tight with teams rather than wait till the next meeting you have with them a week later. I was like, all right, I'm going to just try to spend five minutes recording this and get it out ASAP. And that helps because then it gets people excited. Okay, cool. This thing that I worked on got really great feedback from leadership, and now we're working on it. I'm excited to get going.
 
-(00:48:29):
+**Nickey Skarstad** (00:48:29):
 And then it depends. Usually depending on the project, I have some sort of kickoff. I don't usually do a quarterly kickoff or anything like that because I think there's usually disparate teams owning different parts of strategy. But usually having a good weekly team meeting where you're really thoughtful about cascading feedback down from leadership, constantly checking in on what are we trying to do here? What is our strategy? How are these goals that we set laddering up? Are we achieving it? Are we not? Whatever. Having a meeting like that where you're kind of constantly talking about it each week also helps people feel bought in and not get distracted.
 
-(00:48:59):
+**Nickey Skarstad** (00:48:59):
 And actually I found that teams who are very bought to your vision and strategy are less distractable. Where I usually have more trouble is with leadership that aren't necessarily in the weeds with your team every day. And I'll get an idea. "Have you thought about doing this one random obscure thing?" "Yes. However, it's not in service of this long term plan, so we don't want to do that right now because we don't think it's the best use of our time."
 
 **Lenny** (00:49:23):
@@ -362,10 +361,10 @@ Okay. Another thing I wanted to make sure we have time to chat about is product 
 **Nickey Skarstad** (00:49:56):
 Yeah. So I have a lot of strong feelings on product reviews. And it's because I've been in a lot of different organizations and I've seen a lot of bad ways of doing this honestly. And I think it also depends on the product that you're building and the team that you've created. So I don't think that there's one right or wrong way to do this.
 
-(00:50:12):
+**Nickey Skarstad** (00:50:12):
 Where I've seen them fail is when they happen at the function level, and they're not done or shared as a team. Typically it's normal to have a design review or to have some sort of technical review. And the more you can try to bring those different review processes into one central moment to check in, the better it tends to go. Because what happens is you'll have feedback in a vacuum. The design leader will give the designer feedback, and then you don't hear about it. Or there'll be some technical flaw that happens in a very specific technical review that doesn't get back to the larger team.
 
-(00:50:43):
+**Nickey Skarstad** (00:50:43):
 So finding ways to make sure that those parts of your process are shared across each function, and you attend them and prepare for them as a team, I think really helps a lot of that. I'm not saying that you shouldn't have a design review. Of course you should. I mean, you should just be really thoughtful about having moments, especially if there are moments where you're blessing something to move forward, to making sure the whole team is there. And that there's a very strategic check-in process to get those things approved that everyone knows about and is a part of.
 
 **Lenny** (00:51:11):
@@ -374,7 +373,7 @@ Is that a meeting that you do weekly and you invite the designer and the enginee
 **Nickey Skarstad** (00:51:23):
 Yeah. And I think especially going back to the one way, two way door moment, giving teams autonomy to ship some things that you think are two way doors and aren't necessarily mission critical are important to your vision, but aren't going to conflate with the larger system, I think trying to keep things quick and not have too many barriers for people to ship is incredibly important. So you'll have to figure that out for your own org and it's nuances, but that is something that is important.
 
-(00:51:49):
+**Nickey Skarstad** (00:51:49):
 But when there are moments where you think it is basically a feedback gate, where it's a gate you need to walk through and a specific moment in time where you've gotten feedback, I think having a cross-functional meeting where there's a clear pre-read or something that's sent before. It's like, here's what we're talking about today. And then aligning on, do we think this meets our goals and does this meet our quality bar? And doing that in a really thoughtful way just so the team gets feedback. So the leadership is plugged in, but also so you're not standing the way of people shipping their products.
 
 **Lenny** (00:52:17):
@@ -383,7 +382,7 @@ And then do you check in throughout the process of the product being built, or d
 **Nickey Skarstad** (00:52:26):
 Yeah. Ideally in a perfect world, there's three check-in moments. There is the first principles check-in. What are you trying to build, or what are you trying to do? What are the sort of foundations that you're going to build on? What is the most important thing? What are you solving for? Getting approval on that, weirdly, is almost the most important thing. Because it saves a lot of teams a lot of time when they get later in their feedback review process and people are like, "You're not solving for the right thing." So that's important.
 
-(00:52:49):
+**Nickey Skarstad** (00:52:49):
 Once you've aligned on that, then it's like, all right, what approach are we going to use? What are we going to build? And that's sort of how we solve the problem. Making sure that there is a technical component there too so there's some sort of infrastructure review or architecture review, or whatever you want to call it. And then it's like, all right, this is ready to ship. Let's check in again. Do we think it's ready? And I think that, again, it depends on your organization. If you have a very small team, you might be very plugged in and these things might not need to happen. But in bigger organizations, especially where leadership isn't always able to be in the room, making sure that you have a clear checking in a few times to make sure that everyone is moving in the right direction and everyone feels good is, I think, a worthwhile exercise.
 
 **Lenny** (00:53:27):
@@ -398,13 +397,13 @@ Got it. One last question before we get to our exciting lightning round. And it'
 **Nickey Skarstad** (00:54:30):
 Yeah. I would say last couple years have just been a huge shift in my ways of working. I sort of grew up as a PM in IRL environments where we did the majority of our work together in the same room. So that was whiteboarding, having a quick sync after you had an in person meeting to finalize some details or keep hashing out a problem. It's so cheesy and overhyped, but the proverbial water cooler moment where you see somebody, and you're like, "Hey, how are you doing, Hey, did you hear about this thing?" All of those things literally went away overnight.
 
-(00:55:01):
+**Nickey Skarstad** (00:55:01):
 And I think especially the job of a PM, it's hard under normal times because you are doing so much labor to make sure people are informed and give feedback, et cetera. And then overnight you took away a lot of the methods that they were using to do it. And so I think that has been a pretty profound shift for a lot of people working in product roles.
 
-(00:55:21):
+**Nickey Skarstad** (00:55:21):
 The good news is there's a ton of new tools and new technology that's actually being built right now that's majorly helpful for this. So I use Slack in very new ways today than I did two years ago. Things like just making sure to post more asynchronous updates. Trying to actually take the burden off of an IRL or a Zoom meeting. Can we talk about this asynchronously and do it in Slack? Slack has this really great feature called huddles where you can just quickly get on. It's just audio. So there's no video. And you can just have a 30 second conversation. It's good for standups and things like that. Suggest you try it if you haven't yet.
 
-(00:55:56):
+**Nickey Skarstad** (00:55:56):
 And then a lot of the old in person whiteboarding, things like that, you can do those now using awesome tools like Miro and FigJam. And I feel like, especially at Airbnb, we had such an international team that there was always somebody who was remote typically. And I think we never really got the remote experience right. And now that the majority of our teams are remote, I'm a fully remote person, I've been a lot more thoughtful about making sure we're creating a really good experience of how we're working for the larger team. And so I think you have to hack on this with your team. Different teams have different ways of working, but trying to be a synchronous, using Slack, making sure you're following up in very visible ways where people can see. Don't rely on Zoom meetings to fill all of your time. Otherwise people will literally hate you. And things like that really make a huge difference.
 
 **Lenny** (00:56:43):
@@ -473,7 +472,7 @@ Amazing. Thank you for sharing all that. And thank you so much for joining me, N
 **Nickey Skarstad** (00:59:43):
 Yeah, so I have newly become obsessed with TikTok, like I said before. I've been creating some fun, little short form videos. One of my regrets as a long time product builder is it's very time consuming to write down the stories of building products and to share them. But I found TikTok actually really easy to do that. So I'm going to try to experiment there a little bit more.
 
-(01:00:01):
+**Nickey Skarstad** (01:00:01):
 So you can follow me, I'm @NickeySkarstad on TikTok. And then I have a newsletter. I call it Builders. It's nickey.substack.com. Nickey is spelled like Mickey Mouse, but with an N. N-I-C-K-E-Y, .substack.com. And I publish their occasionally. I need to get it going again. But again, trying to write down more of the stories of actually being a builder who's been doing this for a long time. Because a lot of us don't have a lot of time to actually talk about it, but it's really interesting work and I want to share it more.
 
 **Lenny** (01:00:29):

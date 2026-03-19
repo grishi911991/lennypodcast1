@@ -14,7 +14,7 @@ word_count: 15931
 **Jonathan Becker** (00:00:00):
 There's a lot of different ways that we are beginning to use AI to do more with less, basically. The effect ultimately that we've seen from a human capital point of view is displacement. We have more people now than we've ever had, but the nature of the work that they do is more strategic. It's more about modeling, validation, asking the right questions, being focused around creative levers. And less so the like trench work of implementation and bid modifiers at the keyword level on Google search, and some of the really hardcore manual analysis we had to do.
 
-(00:00:35):
+**Jonathan Becker** (00:00:35):
 On our creative group, we can come up with mockups, in literally, 1% of the time that it took. And so you still have to understand what questions to ask of the AI and be capable of iterating, but these rough drafts that you might show the artwork of to a client to say, "Do we like this more or do we like this more?" That's AI generated. It's really interesting.
 
 **Lenny** (00:01:01):
@@ -27,7 +27,7 @@ It's my pleasure. What we're going to be doing with this episode, is we're going
 **Jonathan Becker** (00:05:20):
 Sure. No, that's a great way to kick things off. And again, thank you for having me here. If I think about it, my experience goes back about 15 years into this space. I started off as a web developer. And as I built and structured websites for people, I became pretty obsessed and fascinated with the fact that you could build landing pages or homepages, or whatever it was. Basically the content on a website, and structure it in a manner where you had the chance to surface in organic, so SEO results more prominently. And as I became a practitioner of SEO, SEO really being my first love of marketing, I started attracting attention and people wanted to hire me on as a freelancer. And what I noticed is that as people started asking me questions like, what was the ROI of our SEO campaign? Or, how do I scale this, or whatnot? The answers to their questions ended up being a lot more aligned with what then was the biggest driver in the paid acquisition world, which was paid search.
 
-(00:06:25):
+**Jonathan Becker** (00:06:25):
 And so I started experimenting with paid search. And what I found was that it was a tangible format and lever through which we could basically give people the types of results they were expecting from SEO, but that were obfuscated in terms of Google's analysis algorithm from an organic point of view being somewhat intangible. And Google slowly removing a lot of the data early on that allowed you to guess and test more easily. 10 plus years later, what started off as this freelancer consultancy that I started running in a walk-in closet in my old apartment, became 130 people. And we manage about $500 million a year in ad spend for small and large companies, including Uber, Asana, Tempur-Pedic. We've worked with Lululemon. Very exciting companies, mostly from the United States, even though we randomly happen to be based in Vancouver, Canada.
 
 **Lenny** (00:07:26):
@@ -36,10 +36,9 @@ There's a number of threads I'm going to pull on there over the course of our ch
 **Jonathan Becker** (00:07:35):
 I had been running Thrive for a couple years, and it was a very excellent regional agency in Canada with really cool local clients. In 2013, I got invited to go down to the TED conference, which was in Long Beach, California. And my friend Andrew Wilkinson asked me to join him at a dinner that night. I didn't know anybody from the TED community at the time. So we have dinner, and then afterwards as it goes at conferences, there's an after party. And so essentially I hop into a taxi, everybody else sped off in their cars, or however which way they were getting there. And as we're talking to the driver saying, "Hey, we're going to this place, can you take us?" There's a knock on the window and the person outside says, "Hey, I think I'm heading to the same destination. Do you mind if I hop in this car with you?"
 
-(00:08:25):
+**Jonathan Becker** (00:08:25):
 And so we're like, of course. And I turn to him and I'm like, "I'm Jonathan. I run a 10 person agency out of Vancouver." And he says, "Hey, I'm Garrett Camp. I started a company called Uber." And so ironically, I meet the founder of Uber, the company that is in the process of disrupting the entire taxi industry worldwide in the back of a taxi cab. And what happened next basically changed my career forever. We end up at this party. At the time I was spamming Uber's referral program. Kind of a long story, but essentially I was using paid search to camp out on their branded keywords. And as people would sign up with my confusingly similar snippet to Uber's organic snippet, I was essentially siphoning off referral credits. So I would get $20 every single time someone signed up.
 
-(00:09:18):
 And I ended up making tens of thousands of dollars doing this. And so fast-forward, I'm getting a drink at the bar next to Garrett, and in my head I'm like, should I tell him about this? Maybe I can land them as a client. This would be really interesting. And essentially I tell him, I'm like, "Hey, I'm doing this. I'm adding zero value, but this is a loophole in your marketing system, and someone should close it." He essentially is like, "I need to report this to the board, but here's my card, write me what you're doing and we'll contact you." And so I get contacted by a bunch of his lieutenants. If you've read the book, Super Pumped. All the people that we dealt with at the time are in the book, and [inaudible 00:09:58]-
 
 **Lenny** (00:09:58):
@@ -78,10 +77,10 @@ Performance marketing. [inaudible 00:13:35]-
 **Jonathan Becker** (00:13:34):
 ... you can call it, can be seen as a drug, I suppose, when you are entirely reliant on it to fuel the revenue of your business. The analogy that I try and use here is that it would be very dangerous if I was advising you with your life savings and I told you to put it all in a single stock in the stock market. Stocks can be volatile. And as a result of that, your net worth would fluctuate quite a bit in the short-term and the long-term based on a lot of things that you don't control, like the external markets, or things that are happening within the performance of that particular company that you invested in. When I think about all of the marketing mix, so email, direct mail, linear television, performance, marketing, whatever it is, I think about it as investing capital with the expectation of a return. And in the same manner that I would not take all of your life savings and dump it into a single stock, I don't recommend putting all of your money into a single performance marketing channel, and then somewhat exposing you to the volatility of fluctuating CPCs or changing market conditions. I would agree with you that it is a drug, in a sense, if you have all of your eggs in one basket, and that basket takes you on a very intense rollercoaster in terms of performance. But when I think about the fact that Thrive manages $500 million a year, I think of myself to a extent as a fund manager, we are managing people's money with the expectation of a return. And part of the strategy is to diversify across channels. And so we decrease the reliance of any individual project on a singular channel and its performance.
 
-(00:15:26):
+**Jonathan Becker** (00:15:26):
 And similarly, I always say to people that the first rule of performance marketing is not to forget about offline marketing and the classic marketing that works for organizations. In other words, direct mail can really work, email marketing works beautifully, SEO can really work. There's all of these wonderful things at your disposal. The real crash and burn scenarios that I've seen are these, not fly by night brands, but brands that figured out... Just like with Uber, I figured out this weird tie-in where I could make free money from their referral system. Sometimes people find shortcuts, hacks if you will, to scale rapidly because of one specific nuance of the Facebook ad platform, or something like that. And what they fail to see is that those loopholes come and go.
 
-(00:16:19):
+**Jonathan Becker** (00:16:19):
 And so if they scale massively and their entire business is predicated on the performance of this one loophole that they found, or investing everything in a single channel, and then the conditions change, they're not going to be very happy and the business will suffer dramatically. And so when I think about this, it's a responsible channel mix, diversity, and understanding that you can't be overly reliant on performance marketing for the success or failure of your business.
 
 **Lenny** (00:16:48):
@@ -90,10 +89,10 @@ What about the second part of that question of when you think about when compani
 **Jonathan Becker** (00:17:06):
 Yeah. I would say that the answer to that question is different at different stages of a company's life cycle. Early stage, look at what the company is doing, look at your own company. Have you established product market fit? Is this an idea that has yet to be tested, and are they entirely looking to performance marketing to scale everything? Are they at risk of it becoming an over-reliance on performance marketing? At a later stage we look at certain criteria that they might or might not possess. Typically, that will come down to resourcing.
 
-(00:17:43):
+**Jonathan Becker** (00:17:43):
 The question at a later stage is not, does it work? But, to what scale can it work? And so we are looking at things like, do they have adequate creative resources and buy-in? Does creative resourcing tie into performance, and can we create a feedback loop there around testing? I'll talk to you about that in a bit. Do they have professional marketers on staff? Are there people who have experience doing what we do, that speak our language so to speak? Or is part of this an organizational educational, and creating buy-in through stakeholders process that needs to take place? Do they have technical resources? If we say, "Hey, tracking and attribution is broken, here's how to solve that." Can you implement it? And so on and so forth.
 
-(00:18:27):
+**Jonathan Becker** (00:18:27):
 There's no one magic formula for what works or what type of company will be successful on performance marketing channels. Just as evidence of this, Google, which I think had a down quarter reported sales this week, and it was $70 billion in three months. And Facebook similarly just recorded yesterday evening, and it was $32 billion. That's $100 billion on just Google and Facebook in three months, and the majority of that revenue is from ads. This works really well for lots of different companies, it's just a question of at what scale.
 
 **Lenny** (00:19:06):
@@ -102,7 +101,7 @@ Just to pull an thread a little bit more. Something I've heard from other guests
 **Jonathan Becker** (00:19:37):
 It's always nice when there's a quick turnaround on investment and return. And that's wonderful for like D2C or e-commerce style businesses where they're essentially taking the revenue to fuel additional inventory and operating costs. However, not all businesses work that way. And so, in a B2C or B2B lead generation scenario, we have to undertake pretty sophisticated modeling around these abstract concepts, like lifetime value. Which is difficult, because most businesses are relatively new that we work with, and so the idea of lifetime value is a misnomer. They don't know what that is yet.
 
-(00:20:15):
+**Jonathan Becker** (00:20:15):
 But we have to model things like LTV to CAC, so cost per acquisition costs versus lifetime value and the period within which the payback occurs. You end up getting to a pretty sophisticated place where you can build out things like a lead scoring model, which predictively can determine in a statistically significant way the likelihood that one lead will convert to revenue over another. And so there are ways around the slower payback period that still end up being pretty accurate based on what you're bidding on today versus the latent revenue that will be accrued to those campaigns through attribution.
 
 **Lenny** (00:20:58):
@@ -111,13 +110,13 @@ Do you have any just rules of thumb for someone listening and trying to decide, 
 **Jonathan Becker** (00:21:18):
 Product market fit. If you know that your business sells into audiences. Let's say you are a social media influencer or you had a really strong email marketing game, or organically your content surfaces within Google search results. Or, you did a lot of direct mail and linear television and billboard advertising and that worked. If other things work, it is highly likely that paid acquisition will work. The issue for most companies is in this incorrect assumption that the data that is provided through paid channels allows you to have full end-to-end understanding of attribution. Which is wrong, it's never been that way. And the other aspect of this is the patience to understand that every business is unique, and these metrics that we know are important are different for every business. Lifetime value, like propensity to repurchase, ROAS, which is return on amount spent, CPA, CAC, all of these different things are different for every business.
 
-(00:22:24):
+**Jonathan Becker** (00:22:24):
 Even if I worked with two hotels in the same city, they would have different results based on the nuances of their budget, their brand, the market that they sit within, the services that they offer, and so on and so forth. I think that everything else, the main problem here is that nobody should expect an overnight turnaround with performance marketing. It is a very difficult channel to manage, and that's why people hire experts like us to help them with it because it's a never ending problem with constantly changing issues. It's always been like that, that's not a new thing since pandemic, or whatever. And it will take some time to work out what works.
 
 **Lenny** (00:23:07):
 I have this framework of there's these four growth channels, basically growth engines is what I call them. There's paid/performance marketing. There's SEO, there's virality in their sales. And essentially there's some companies whose growth is almost primarily paid. A few that come to mind are booking.com, which we know well at Airbnb, which is almost all paid growth driven. Credit Karma comes to mind as a classic paid performance marketing. I keep coming to paid growth as my term, so I'm just going to stick with that. TikTok initially was very performance marketing, paid growth oriented. Wish was another one I think about.
 
-(00:23:42):
+**Lenny** (00:23:42):
 And I want to talk about how much things are changing within this realm. But before we get there, do you think there's still an opportunity for startups to emerge where they get to scale almost exclusively through performance marketing? And this question actually came from Twitter, someone tweeted this randomly the other day. And I was like, oh, that's a great question for Jonathan. And by the way, her name is Liz.
 
 **Lenny** (00:24:00):
@@ -126,10 +125,10 @@ And I was like, oh, that's a great question for Jonathan, and by the way, her na
 **Jonathan Becker** (00:24:06):
 I'll put it this way. Every unicorn from the 2010s era that scale did performance marketing, but not everyone during that time who did performance marketing scaled. So I want to remove the bias here that just because all the successful organizations did this didn't mean that it was a magical channel for everyone. We had plenty of projects that we worked on that flatlined during that period. And so the sense that there was a period of time where this was easy or it worked on any project is not correct in my opinion. With that said, we see companies that are spending millions of dollars a month on performance marketing channels like Google and Meta still, despite all the ups and downs that they have faced and they do so profitably.
 
-(00:24:55):
+**Jonathan Becker** (00:24:55):
 And I think there's some really great examples of companies that have scaled in relatively recent times, almost exclusively through paid. Grammarly is a really good example of this. They have been good at solving for this problem that exists around understanding the cost per acquisition versus lifetime value, how sticky customers are, predicting how much revenue can come from a customer and backing out into therefore how much we can pay per click and per lead and so on and so forth. Athletic Greens is another good example. So Athletic Greens is actually a pretty old company. I think they've been around for 10 years. I think they have retail distribution. I think they have done a lot of the more classic marketing things that are important in terms of developing that channel mix. But I think the amplification of that brand really, really gained traction quite recently where now everybody knows what Athletic Greens is, and that's because they're buying loads of ads on TikTok. They're buying loads of ads on other social channels like Facebook. They're investing in podcasting partnerships. But this is all digital paid acquisition.
 
-(00:26:07):
+**Jonathan Becker** (00:26:07):
 And so it had a wonderful effect on this really interesting business that they had already built. So yes, it's still doable. We still see people doing it, and I think that there's been a bit of a reckoning in the performance marketing industry pertaining to things like privacy and the changes that Apple made and people being very creeped out at how their data is being used rightfully so. And then obviously the economy in 2022, we had a terrible macroeconomic shift where interest rates rise and inflation's out of control. And so of course the first thing that people cut are typically marketing budgets and we see Facebook and Google and other ad channels directly suffering from that. So all of that said, these storms pass. And so when the economy improves, generally speaking, I imagine people will go back to trying to find as much inventory from a pay per click point of view that they can purchase as possible and figuring out the economics of how to do that.
 
 **Lenny** (00:27:08):
@@ -144,7 +143,7 @@ Exactly. So broadly, who do you think is having the most success now with the ch
 **Jonathan Becker** (00:28:18):
 I'm not going to really be able to point to this company is really getting it right and I think that you can do that, but it's like saying, a friend of mine who recently on Twitter tweeted this funny thing where he was like, this is the number that I used to win the lottery said every successful founder ever trying to give advice to other founders. And so in other words, just because they won the lottery doesn't mean you're going to be successful picking the same number.
 
-(00:28:43):
+**Jonathan Becker** (00:28:43):
 To that extent, there is a bit of a playbook around modern day performance marketing, and that includes everything from really stringent and rigorous creative testing and thinking about that correctly to understanding the subjectivity of attribution and its strengths and weaknesses, doing a lot of work around validity of these campaigns. So really just the measurement and whatnot. Companies that can do those things and then understand their own marketing economics, in other words, quite basically how much can we afford to spend in acquiring a customer on any channel before that acquisition is no longer profitable. So really focusing on the profitability of the bottom line and not just break net growth, for instance. Companies that have those capabilities and see the world that way tend to be successful in performance marketing.
 
 **Lenny** (00:29:39):
@@ -153,10 +152,10 @@ When you were giving your intro, you talked about how you initially started doin
 **Jonathan Becker** (00:29:56):
 When I'm asked a question of should we put money into organic search or paid search? My response is often that they're actually not mutually exclusive to one another. So it's a great idea to do both, and that backs into my strategy of diversification of channels. So don't build up exclusively in one area and create volatility within your marketing mix essentially. SEO is a wonderful marketing capability when it's built out correctly. I think the issues that you run into are cause and effect related. So one of the things that people really like about performance marketing theoretically is that we can spend a certain amount and then if we're modeling things correctly, we can essentially determine how much revenue is generated from the actions that we took. Finance teams love that, C-suite teams love that, they can build projections, they can budget around it. There's some degree of predictability around it if it's done properly.
 
-(00:30:52):
+**Jonathan Becker** (00:30:52):
 Search engine optimization is different in that the attribution can be tough. It's difficult to determine whether ultimately the actions that you took contributed to a rise in organic traffic. You have to essentially correlate that. And the reason is because when you build clusters of content and it's grouped thematically and you're targeting buckets of keywords, whether they're long tail or head keywords, whatever it may be, you can publish all of that on your website. Google still has to crawl it. They run it through their analysis algorithm, which is comprised of 200 different signals, of which maybe 20 to 30 have been publicly disclosed. So it's a bit of a black box.
 
-(00:31:37):
+**Jonathan Becker** (00:31:37):
 We don't really know ultimately what ROI comes off of that unless you're very sophisticated, like probably one of your other guests, Ethan, in terms of measurement. Whereas paid, the ROI is still a difficult problem to solve, but there was a lot more of a linear relationship as it relates to attribution. And so paid being tangible was the reason why I leaned heavily into paid and ultimately away from SEO. But I do think that if you do SEO properly, the payoffs are indisputable and it is certainly an important part of a modern media mix.
 
 **Lenny** (00:32:18):
@@ -171,10 +170,10 @@ And the URL to point people to, and then we'll do the rest.
 **Jonathan Becker** (00:34:00):
 Yeah. I don't know if that's a great idea for consumers, by the way. But in the meantime, there's certain things that have just been fully automated. In the context of creative, it's still one of these things that for now is not auto-generated in the world of AI and all the changes that we're seeing. Maybe that's something that will change. But for now, essentially creative directors and their teams are concepting and producing different types of assets. And so there's a bunch of problems that we typically see when people come to us. So number one, performance marketing and brand marketing in a lot of organizations are two different things. And the designers that occupy brand teams bandwidth and whatnot often don't have a sense of how paid acquisition works.
 
-(00:34:48):
+**Jonathan Becker** (00:34:48):
 And so one of the pitfalls of working with certain companies or the mistake that they make is the design team will hand off a file full of random assets for paid acquisition without any sense of how the channel works. And what I mean by that is these days we're using the analogy, the classic analogy of the funnel to organize our thinking around creative assets. So you can think about this as generating intent at the top of funnel and capturing intent at the bottom of the funnel. When I think about an experience that I want a consumer to have on Facebook, audience targeting and creative, I think about us beginning a conversation at the top of funnel creatively with an audience, having that conversation change as we say different things, and the audience that we're targeting ultimately graduates through different behaviors on our website from one to another, and then ultimately it resulting in an end to the conversation where they take an action hopefully that the brand that we're working with is looking for.
 
-(00:35:56):
+**Jonathan Becker** (00:35:56):
 And so there's a clear beginning, middle and end to that. And one of the major pitfalls that we see is that certain brands just dump one homogenous message into all of their targeting. You see the same ad over and over again. It creates banner blindness and it's a total lack of efficiency. The antidote to that is to have resources dedicated to paid and essentially iterate upon the creative assets themselves based on the data that we see coming from ad sets and campaigns in various channels. And so what that means is that you have to experiment. You have to take a bit of a scientific approach, although it's a bit of an art and a bit of a science. You have to try and isolate variables, maintain similar conditions across targeting, and then determine which style and feature of an ad performs best at which stage of the funnel versus which audience. And the results that we see are dramatically different from brand to brand. But if you are not undertaking rigorous testing in conjunction with how you are driving the iteration and design of your ads, then you will not make progress essentially.
 
 **Lenny** (00:37:11):
@@ -183,16 +182,16 @@ Is there a specific example that comes to mind here as something we did that jus
 **Jonathan Becker** (00:37:28):
 Yeah. So I think from a testing point of view, let's say I was running ads on Meta, beneath the campaign level when I create a campaign, the structure that my testing might take would be that I would have an audience, a single audience at the ad set level, and then I would have two nearly identical creatives within that ad set. The only thing being different across those two creative assets is a single variable. So it might be the copy, it might be an image or whatnot. That allows us to isolate a lot of variables and really test into one singular change across two creative assets. There's a lot of nuance to this. So sometimes the ad-serving algorithms, even when we set up a test structurally in that way, we'll serve one ad a different number of impressions than the other ad, in which case we then have to say, what is a leveling factor that allows us to look at these two ads equally, even though one received dramatically more impressions than the other?
 
-(00:38:31):
+**Jonathan Becker** (00:38:31):
 This becomes where it becomes subjective in terms of how you want to determine success. But a good example is looking at the click-through rate, which is essentially a ratio or a metric like impressions until conversion, which is a leveling metric that allows us to determine, even though in a scenario where two ads facing the same audience within the same campaign received different numbers of impressions, we can still measure the efficiency or effectiveness of one ad over the other using metrics like that. And so from a testing point of view, I think that this is one way that we might look at trying to assess ad performance so that we can gather learnings, send that back to a creative team and say, hey, it turns out that when this copy is used at this stage of the funnel, it converts 50% more frequently than this other copy.
 
-(00:39:26):
+**Jonathan Becker** (00:39:26):
 So let's now take that copy, use it as our base copy and challenge it with a different type of copy and see if we can continually iterate and refine. So that's a very practical example of how ad creative testing might work on a channel like Meta. You asked for specific examples where we've seen an unlock. There's two that come to mind. Several years ago we realized that highly produced ads from brand teams, and there's nothing wrong with brand teams, we work with them all the time. They do amazing work. I think we're just trying to work as a singular unit as opposed to being fragmented. But a lot of the brand guidelines of different companies would end up yielding these highly polished assets. And when you launch those on Instagram back in the day or something like that, what we found is that they would always underperform next to user generated assets.
 
-(00:40:23):
+**Jonathan Becker** (00:40:23):
 So a brand that essentially has an influencer in front of it that says, I tried this product, I love it, I'm filming this ad from my iPhone. Look, check it out. Here's the product, here's me, I'm better off for it. Whatever it is that they're talking about. The unpolished iPhone, mobile phone creative, suddenly we realized massively outperformed these other channels because there was an authenticity to it. And rather than the brands themselves saying, hey, trust us, our product is great, here's a third party essentially validating what is so great about these brands, basically. So I can't speak to specific clients because I'm not allowed to talk about the work that we've done in large part, but that would be one example. And another example is we worked with a furniture company several years ago, which scaled dramatically, but they were having difficulty early on thinking through how to scale social ads.
 
-(00:41:21):
+**Jonathan Becker** (00:41:21):
 And so paid search worked really well for them. Social ads, again, they had these highly produced styled rooms and one of the owners had their dog in the office all the time, and so they have these models sitting on furniture or whatever it was, and they would take these beautiful styled shots of their furniture in a room and one of the art directors was like, put the dog on the couch and let's take some photos of dogs on furniture, which made it more playful and approachable. That one change resulted in a total unlock of their performance on paid social channels. It would double or triple the ROAS that we were seeing type thing. So it's these minute differences that you can test into that ultimately can drive performance.
 
 **Lenny** (00:42:04):
@@ -213,10 +212,10 @@ You mentioned Google and Facebook. What is your take on TikTok and YouTube and m
 **Jonathan Becker** (00:44:59):
 So when I say Google and I say Facebook, I'm talking about the Google ecosystem of channels inclusive of YouTube. And when I talk about Facebook, I'm talking about Facebook, Instagram, and probably eventually WhatsApp, which I think will probably launch ads later this year. With all that said, some interesting opportunities these days really exist on channels like Amazon and TikTok as well as a number of other challenger channels I think. Snap I'll talk a little bit less about because I think really there's just fewer and fewer people potentially using Snap. There's no knock on Snap. I use Snap, I like it a lot, but at the same time, most individuals or organizations tend to want to place ads where there's a lot of views and engagement and the king of this right now is definitely TikTok. And so TikTok faces its own set of challenges and arguably there is as much an opportunity there as a barrier at the moment.
 
-(00:45:58):
+**Jonathan Becker** (00:45:58):
 I love TikTok. I'm a consumer of content on TikTok, not a producer of content on TikTok. Their ads platform kind of reminds me of where Facebook ads was like six, seven years ago. It's not super sophisticated and attribution is not great yet, but you can get cheap CPCs because there's just fewer organizations advertising there. Fewer companies have figured out how to make that work. And same thing with Amazon. Amazon is a bit of a bespoke channel. It doesn't work for a B2B SaaS company. It's more specific to D2C I would say. But essentially those channels are wonderful. They're not at the point yet where they're kind of ubiquitous. Every single advertiser that has ever worked with us I think in the last 10 years is for sure on Google. Everybody does that. And then the question is, what else can I invest money in with the expectation of profitability?
 
-(00:46:53):
+**Jonathan Becker** (00:46:53):
 And so TikTok and Amazon, and even if I want to break out YouTube, they tend to be a little bit more specific and they definitely work, but not for everybody yet. And so the question becomes, will TikTok become as prominent as a social ads platform like Meta Ads? And we just don't know yet. What we see working very nicely on TikTok, by the way, are these founder led brands where the founder is the ambassador and they're doing those handheld videos with their iPhone. They're talking about the merits of the products that they make. They're talking about the problems that they solve. They are great at cultivating a following. Their content is highly engaging. Those types of organizations crush it. Also, companies that got really good at partnering with influencers. So we haven't talked about partner marketing that much, but affiliate marketing companies got into this early, and then influencer marketing networks are all over this. But essentially having these third parties be an ambassador for your brand in an authentic way, partnering with them, having them generate the content. And that's the nature of the partnership. Stuff like that seems...
 
 **Jonathan Becker** (00:48:00):
@@ -234,7 +233,7 @@ Just broadly, would you say TikTok advertising today is underrated, overrated, o
 **Jonathan Becker** (00:48:16):
 If you are e-comm based, if you're wholesale, retail based, anything direct to consumer, you have to investigate TikTok and try and figure out whether there's a way of promoting your products there, basically. It's a massive, highly engaged audience with somewhat specific demographics. It's a very exciting opportunity. Other brands need to pay attention to this and figure out what their entry point is going to be. And just because the innovation hasn't happened for B2B SaaS yet on TikTok doesn't mean it won't. TikTok wants that to happen, and so the question becomes how. And so someone will unlock that, and they'll make a billion dollars because of it.
 
-(00:48:59):
+**Jonathan Becker** (00:48:59):
 But I wouldn't recommend that channel to everybody yet, and at Thrive for instance, we don't have a huge amount of people coming to us yet saying, "Hey, I'm spending $750,000 a month on TikTok, can you help me?" Type thing. The other problem with TikTok is that it's extraordinarily creative, asset dependent, and heavy. And so you are launching net new assets several times per week, it is hard for creative teams and brands to produce that much content. It takes a machine, and that's expensive, and so that all factors into the cost of not only just the ad dollars, but the creative resourcing and investment that's required to power that. So it can be done in a more nimble manner if you're spending less, but you can't really get to a million dollars a month on TikTok without having a huge amount of creative being pushed to that channel.
 
 **Lenny** (00:49:56):
@@ -243,16 +242,16 @@ Awesome, that's really good advice. I want to chat out about AI soon, just becau
 **Jonathan Becker** (00:50:20):
 So I'm agnostic here in terms of where people should be spending money. I see this world in terms of impressions and clicks, and does that conform to the marketing economics of a project that needs to be achieved in order for it to grow. It's less about where to place your money and how to think about the placement of those funds. And so the common mistake that we see as people build out a funnel, so to speak, for B2B lead gen projects, or B2C lead gen projects, is they'll be overly reliant on the first of a sequence of metrics that ultimately yields a sale.
 
-(00:50:57):
+**Jonathan Becker** (00:50:57):
 So typically it's something like cost per lead, marketing qualified lead, sales accepted lead, there might be a couple more metrics there, and then eventually a sale occurs. And so that the thinking is that, okay, for sales to occur, I need more leads at the top of the funnel. The more leads I have, the more marketing qualified leads I'll get, the more sales accepted leads get, and ultimately the more opportunities there will be and the more revenue will generate.
 
-(00:51:24):
+**Jonathan Becker** (00:51:24):
 And so if I think about this world of lead generation on performance marketing platforms as a function of cost per lead in that sense that I just described, then the tendency is always to want to drive down the cost per lead, thinking that that's the efficiency, I can get more cheaper leads and that will yield more revenue. When in fact it turns out that if you flip that conversation on its head and say, not all opportunities and sales are equal, and instead of focusing upfront on a cost per lead, I now want to focus on what is a high value customer, so the cost per lead is actually higher, but the ROI of targeting those people is also higher. And so to get the higher quality leads, it's not a function of CPL.
 
-(00:52:15):
+**Jonathan Becker** (00:52:15):
 And so that is a very common pitfall that we see when people come to us. The antidote to this, it's interesting, so Thrive developed an ETL tool, an extract transfer load tool called Thrive Stack. It's not commercially available, but if you wanted a commercially available version of this, you can use something called Supermetrics. Basically Supermetrics is a data connector. There's a world of different data connectors out there, but it allows you to pipe, via an API, revenue data from your CRM into a third party database that can then be joined with data from the channel itself. You can build tables within a database and normalize them together in a manner where you can start to determine the relationship between, again, the audience that a particular cohort of opportunities came from and whether a sufficient degree of revenue is derived from those opportunities.
 
-(00:53:08):
+**Jonathan Becker** (00:53:08):
 And then you can build upon that what is known as a lead scoring model, which allows you to bid in real time on the audiences that have a higher likelihood to convert to high revenue generating customers. And so the magic there, we talked a little bit about rates of return and instant gratification in the performance marketing world, lead generation inherently is a slow gratification process. And so the problem is that if my pipeline is full of opportunities that yield revenue in two months, six months, sometimes 12 months, how do I determine how heavily to bid on different leads today in order to predictively have an outcome where I'm maximizing revenue? And a lead scoring model basically solves for that.
 
 **Lenny** (00:53:59):
@@ -271,22 +270,22 @@ It's, "Half my marketing dollars are wasted, I just don't know which half."
 **Jonathan Becker** (00:56:41):
 Exactly, I love that you knew that. He said this in 1919. The world was a very different place there, but oddly enough we still have these types of problems today and it's because the world of what I did and what happened because of what I did is very complicated. There's so many variables, some of which we know, and then some of which we don't know that we don't know, type thing. And so attribution, as it stands in our industry, is still an incredibly subjective art and somewhat of a science. It doesn't mean that it's impossible, and it doesn't mean that there aren't varying degrees of sophistication as it relates to attribution, but we're still in a place where we have to understand the business and its goals, and then start to work on an attribution model.
 
-(00:57:32):
+**Jonathan Becker** (00:57:32):
 An attribution model is probably something that is never solved, but I'll give you a couple of examples. So number one around attribution, it's important to determine whether an organization, a company, a client, is focused on profitability or growth. Whether I use one attribution lens or another will drive those outcomes. And so these days, for a number of different reasons, you mentioned iOS 14.5, in addition to third party cookie deprecation, and whatnot.
 
-(00:58:02):
+**Jonathan Becker** (00:58:02):
 There's no one way necessarily of approaching attribution. The most classic and commonly held version of attribution used to be a cookie-based form of attribution called last click attribution, meaning that the last click in the sequence of clicks that yielded a conversion would be attributed with all the revenue from that conversion. Other models in a cookie-based world involved first touch attribution, so it's actually the first click. So I launch an ad, it's in an audience that doesn't know about my service or my brand, and so the first click that I get should be given all the credit for that sale. And then there's multi-touch attribution, which can take several different forms, but essentially is saying it's not one way or the other of the two first versus last click options, it's somewhere in between. So I'm going to create a weighted attribution model where the first touch gets so much of the credit and the last touch gets so much of the credit.
 
-(00:58:59):
+**Jonathan Becker** (00:58:59):
 This is very subjective, as you can see. I am essentially looking at my business model, determining what my goals are, and then I'm backing out into an attribution methodology that I think adheres to both the economics of my business and the capabilities of these platforms. And again, we live in a world where a single brand might do television advertising, they might buy media in magazines, they might buy billboards, they might get impressions from Facebook, they might do paid search, so there's a big argument over how to ultimately model this.
 
-(00:59:34):
+**Jonathan Becker** (00:59:34):
 So there was something called an IDFA that Apple allowed advertisers to use, and essentially what that was, it literally means ID for advertisers, and it allowed Facebook, Google, and other advertisers, Snap, TikTok, whoever was essentially selling ads that were predicated on being displayed on a Apple mobile device or a desktop device, it allowed the advertiser to provide attribution metrics and certain types of customer match metric metrics in their own platforms. And so when Apple ultimately launches its privacy changes, I believe in mid-2021, overnight it allows users to say, "Well, I don't want to share that information, I'm not going to share my IDFA anymore." Or, "Yes, I do want to share my IDFA." And so what you see as a result of that is less of the core data that Facebook in particular would've required to make attribution more airtight and ultimately validate its advertising.
 
-(01:00:43):
+**Jonathan Becker** (01:00:43):
 So because we can no longer validate attribution on Facebook as seamlessly, we are in a situation where we're not sure any longer which audiences to target, and we're not sure how to run all of our creative testing, and ultimately we can't even determine the degree of revenue that's coming from particular campaigns that we've launched, and whatnot. And so it created quite a stir in the world of attribution, which is obviously this core discussion to is it working or not? People want to answer John Wanamaker's question, but the modern methodology now is through a number of different approaches to validation.
 
-(01:01:25):
+**Jonathan Becker** (01:01:25):
 So the cookie based attribution, which had been probably the most popular version of attribution in the 2010s, really up to this point, is now one of the ways that we would look at this, but we would also include things like various forms of statistical modeling, customer surveys, population surveys, there's a number of different ways to the same place here. Statistical modeling, by the way, one thing that's very popular these days, which I think was originally created in the 1950s, is a form of statistical modeling called media mix modeling. It's essentially regression analysis, and it is trying to determine the causal relationship between, again, what you did and what the effect was on revenue. That's very topical in the industry these days. If you're looking for a tool off the shelf that can help with this, Recast is something that I see people using. But a lot of organizations build these highly customized bespoke models that ultimately feed the algorithm inside of an MMM model in a customized manner.
 
 **Lenny** (01:02:27):
@@ -295,7 +294,7 @@ What is it, or is there a recommendation of just like, hey, if you're trying to 
 **Jonathan Becker** (01:02:42):
 The advice is that there's no single source of truth. Anyone who claims that they are a single source of truth, whether it's an individual, a model that they've created, or a tool that they've created, is not being accurate. I believe that the approach that works to attribution is that it's an ongoing investigation and it never stops, and essentially what you're doing is looking for evidence that validates the outcome of your performance marketing campaigns one way or the other.
 
-(01:03:12):
+**Jonathan Becker** (01:03:12):
 There have been plenty of incredibly sophisticated attribution models that we've helped build and invalidated with MMM or other types of tools that have indicated that the campaigns do not work. So I will repeat that, we, a very sophisticated organization, have stood up campaigns that we measure and ultimately determine do not work, and that is an important finding in terms of an organization's determination of whether they want to continually invest, take budget out of these channels, or invest into other areas.
 
 **Lenny** (01:03:49):
@@ -310,10 +309,10 @@ Yeah, they're basically, they're building the model as a SaaS tool to do attribu
 **Jonathan Becker** (01:04:29):
 Interestingly, and I think I alluded to this earlier, but our industry has been influenced by AI for over a decade. So Google, Facebook, even Microsoft, these are some of the organizations that historically have been at the bleeding edge of artificial intelligence, and their goal was always to automate as much as possible within these platforms. And so the effect ultimately that we've seen from a human capital point of view is displacement. So we're actually, we have more people now than we've ever had, but the nature of the work that they do is more strategic, it's more about modeling, validation, asking the right questions, being focused around creative levers, like some of the things that we've talked about, and less so the trench work of implementation and bid modifiers at the keyword level on Google search, and some of the really hardcore manual analysis we had to do.
 
-(01:05:19):
+**Jonathan Becker** (01:05:19):
 So I think if we are the canary in the coal mine for other industries, what will be interesting is I assume that if you work in an architecture office that you'll be doing less of the drafting, and it's already been a change that's occurred in those offices, but you'll be doing less of the drafting and more of this strategic problem solving around what kind of building is necessary for the client in this scenario, type thing.
 
-(01:05:42):
+**Jonathan Becker** (01:05:42):
 And so on a practical level, though, some of these conversational AI models are very interesting for us in that when I think about creative testing, for instance, we can have ChatGPT come up with all kinds of variants of copy that we would not have necessarily thought of. It can do a lot of drafting of things like RFP responses, so we can feed ChatGPT 100 previous RFP responses that we've done and have it spit out net new responses to net new questions in a net new RFP, and it's like 80% good and still requires 10 hours of work to massage to the point where we can send it off to a client, but that replaces a week of work with five or six people that it would've previously taken.
 
 **Lenny** (01:06:33):
@@ -364,7 +363,7 @@ Zero, I believe zero.
 **Jonathan Becker** (01:10:06):
 Because we invented something called the printing press, and the printing press took over what was a cottage industry for very specific individuals that allowed them to control the flow of information. Yet today it's not like we have fewer writers or creative thinkers, they're just using different tools to arrive at the same place. You could say the same thing of the loom. There used to be people who would stitch your T-shirt together, or your sweater together, and none of those people have work anymore. There's still people who knit, I suppose. But your clothes are made in factories with machines, and the quality of the clothing is arguably a lot better than it was, maybe I'm wrong about that point, but you can make more of it and more sophisticated clothing.
 
-(01:10:46):
+**Jonathan Becker** (01:10:46):
 There's no question that AI is going to displace and replace certain industries of people, certain roles. I'm not going to pretend like I know whether that's a good or bad thing, and I'm also not a poster child for AI, I am really just using the technology that's available to us to run our business the best way we can. We haven't let anybody go yet because of these efficiencies. The people who used to do the artwork are the ones using these tools, and I think they're excited that they're more productive. Is there going to be nuance around that? Of course. Are some people going to be sad about the changes? Yes. I think human nature is that people generally don't like change, but I think over time we've seen change has been a productive and positive thing for society, not a negative thing.
 
 **Lenny** (01:11:35):
@@ -394,7 +393,7 @@ What's your general advice for, say, an early stage startup when it makes sense 
 **Jonathan Becker** (01:13:12):
 Mm-hmm. We need people in-house to do our jobs properly. Agencies are not mutually exclusive to personnel in-house. If we don't have a point of contact, for instance, at an earlier stage company and we're supposed to report to the CEO, CEOs tend to be very busy people and we often just can't get the information and approvals that we need to be successful. If you think that growth marketing is an opportunity and that performance marketing is a subset of growth marketing that you want some focus on, the reality is you're going to need expertise and you probably should start in-house and then hire an agency.
 
-(01:13:49):
+**Jonathan Becker** (01:13:49):
 Again, there's different stages of companies and different examples of what makes sense at different stages and the nature of the work that we do at different stages changes. Very, very late stage, we're kind of doing a lot of this sophisticated production work. We're implementing sophisticated testing, we're working on attribution, we're building beautiful reporting, but in a sense, we're maintaining this machine that already exists. Earlier stage, we're doing a lot more of net new experimentation, trying to discover what is working and what sequence of audience targeting versus creative asset display will work, what channel mix works, and all of that. A lot of times the body of work that's required to nail that and the inputs to literally out front what questions to be asking isn't something that a small in-house team possesses and so they will work with an agency to scale faster, to get where they're going quicker, to bring in more resources quickly, basically. Then later stage, sometimes it's a permutation of the same thing or we're really just managing a whole bunch of different capabilities that they have because it's very complicated and difficult to staff.
 
 **Lenny** (01:15:05):
@@ -439,16 +438,16 @@ Super nerdy, geeky kid. I would take apart-
 **Jonathan Becker** (01:17:39):
 I would take apart my parents' computers, I'd try and rebuild them. I was fooling around with bulletin boards before websites existed, stuff like that. Then I became a web developer and as I transitioned into a performance marketing role, I realized that being technical and having technical aptitudes was extraordinarily helpful in terms of being on the front line of what we were doing and solving problems. If you're making your first hire, you probably want them to have the ingenuity and capability to solve a lot of the problems that you're going to run into within the context of tracking, attribution, data visualization, and then campaign management. Number one, do they have a technical background? That can be multidisciplinary.
 
-(01:18:22):
+**Jonathan Becker** (01:18:22):
 At Thrive, we have someone who is a nuclear physicist that left discipline and became a performance marketer. We have people who have left mathematics and become performance marketers, people who left finance, full stack engineering, all kinds of stuff. Those are technical fields where people tend to be good at math and good at problem solving, and so that's a strong piece of evidence that they might have a strong aptitude for performance marketing and managing this.
 
-(01:18:52):
+**Jonathan Becker** (01:18:52):
 Another thing is just literally do they have experience in this discipline? Have they managed on any level Meta ads, Google ads, TikTok, Amazon, some of the things we talked about? Do they have an appreciation for some of the inputs that we just discussed today that ultimately create the conditions for success within a performance marketing environment? Do they understand the role of creative? Do they understand the role of proper attribution and are they capable of understanding the mechanics of your business and so on and so forth?
 
-(01:19:29):
+**Jonathan Becker** (01:19:29):
 I would say just fundamentally, those are some of the areas that when we are interviewing we're looking for. As an agency too, we are looking for the ability to work with people and be excellent at client services. One of the questions we might ask, I actually borrowed a Jeff Bezos question from early stage Amazon where I asked people without much warning in an interview, I'll ask them whether it's okay to do a bit of a thought experiment together and whether they are comfortable responding to a logic question. I'll ask the question of, "How many windows are there in New York City?" There's two things that I look for in this scenario. One is can they think on their feet? I'm not actually looking for the correct answer. It's a pretty difficult question to solve. But number one, do you realize that windows are not just building windows and windows are also in cars and trucks and stuff like that, so there's more than one type of window. Then can you just do the arithmetic of saying there's so many buildings per hectare or square mile or whatever it is and it's division multiplication type stuff.
 
-(01:20:33):
+**Jonathan Becker** (01:20:33):
 But also from a client services point of view, I'm trying to see whether in a scenario where I've asked them something that they obviously probably weren't prepared for, that is a strange thing to ask and probably makes them feel a little bit uncomfortable, how they react in that situation. Do they remain composed or do they lose their composure and get frustrated or even angry that I asked them something that's pretty weird to ask? Their reaction there is often a good leading indicator of whether or not in a client scenario working with our clients, they can compose themselves in a difficult situation.
 
 **Lenny** (01:21:10):
@@ -469,22 +468,20 @@ Awesome. Last question. We started with the story of how you landed Uber, and I 
 **Jonathan Becker** (01:23:38):
 It's a fun story and I think it's about ultimately confidence and knowing your craft. I believe it was like 2015 or 2016, we were essentially contacted to participate in an RFP down in Los Angeles. RFPs are difficult processes and essentially a department of a company is saying, "We want performance marketing and here are all the questions that we're going to ask you and exercises you need to complete in order to vet you as to whether you are the right partner or not." Sometimes RFPs are incredibly thoughtful and they're run by people who have either done a lot of RFPs in the context of what we do or they know specifically what the outcome is. Then in other cases, they're very experienced marketing departments with senior people and an approach that they may take is every stakeholder within that department gets to submit one or two questions to a long list of questions and the respondents have to respond to all of this.
 
-(01:24:38):
 The RFP process for Snap was somewhat complex and they asked a range of different questions and we find ourselves in LA at a hotel the night before, it's 2:00 in the morning, my business partner and another team member that we had brought down are sweating and we're like, "How are we going to build a presentation out of this? They're asking so many well-meaning but difficult questions that are zigging and zagging." In a pitch situation you want to tell a story, it's important, and that story has to have a beginning, middle, and end. It was just difficult and yet here we were and we had worked with all these really cool organizations and I was very confident that we knew precisely what we were doing. I kind of had this eureka moment where I was like, "Here's what we're going to do." It was Brent MacArthur, my business partner and I kind of arrived at this together, but we're kind of like, "Here's what we're going to do. We're going to have a completely unique take on how to respond to this and we're going to build a deck that's bespoke around X, Y, and Z."
 
-(01:25:54):
 We work till 6:00 in the morning, I think we get a couple hours of sleep and then by 10:00, we're sitting in their offices. Essentially the pitch is something like this. I stand there in front of about 20 different executives from their organization and I say, "You have thoughtfully curated an RFP for us to respond to today, and you have asked us to respond to about 20 to 30 different questions. With the utmost respect, I am not going to answer any of your questions today. I'm standing here because you are looking for a marketing partner and you need expertise in this area and instead of telling you the answers to the questions that you asked, I'm going to tell you what I think you need to do to get where you want to go and if you agree with me and my logic and what I talk to you about here today, then you should hire us. If you do not agree with my logic and you think that we're out to lunch, then you should not hire us."
 
-(01:26:47):
+**Jonathan Becker** (01:26:47):
 You could hear a pin drop in the room. My own team I think was a little bit surprised. We had a whole bunch of technical difficulties that day. Someone who was supposed to Zoom in couldn't make it and so I have to ad lib part of the pitch that I wasn't prepared for, lots of zig and zags. They thank us for RFP response, lots of handshakes and smiling faces, but we don't know whether we're going to land the client or not.
 
-(01:27:12):
+**Jonathan Becker** (01:27:12):
 Then about two hours later, I was driving to San Francisco with a friend, immediately leave LA for SF because I had a bunch of follow on meetings, and I get a phone call and they were like, "We loved your approach. Congratulations. You're hired."
 
-(01:27:28):
+**Jonathan Becker** (01:27:28):
 These days I think Snap is still a really interesting organization, but at the time they were kind of bringing the future of a social platform or what a social platform could be in the same way that we think about TikTok right now. TikTok wasn't on the scene yet and Facebook was very worried about Snap and there was tons of engagement on Snap, so this was the it client of the day and it felt amazing.
 
-(01:27:55):
+**Jonathan Becker** (01:27:55):
 Essentially the lesson was that you have to trust yourself and understand your strengths and weaknesses. In situations where someone is well-meaning but may not understand what they need, be brave and tell them what they need rather than just conforming to what they're asking for because sometimes inadvertently that leads you down the wrong path. We took a big risk and it had a wonderful payoff and we have, in addition to this story, we had a wonderful relationship with them for a couple years.
 
 **Lenny** (01:28:28):

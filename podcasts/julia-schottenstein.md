@@ -14,13 +14,12 @@ word_count: 10632
 **Julia Schottenstein** (00:00:00):
 M&A is always about creating plan Bs. And the way I would think about it is for any one company, there's only ever two to three buyers that find what you're building to be extremely strategic. And the strategy that I would do in how do you get noticed is I would figure out the area that you bring a competitive advantage. And I would inflict pain on that potential buyer. Make it impossible for them to not notice you because that's when they're going to have their ears perk up and say, "Well, what's going on with this company?"
 
-(00:00:33):
+**Julia Schottenstein** (00:00:33):
 The really important piece here is you want to do that in a way that's still friendly and open. I see a lot of founders get this wrong and they prematurely will shut down a conversation or they won't talk to an incumbent or a potential future buyer because they take too competitive of a stance. But that's a mistake because M&A is all about creating plan Bs and you don't want to shut that door down prematurely because you don't know if you can really go the distance and be an independent company. So you want to have optionality.
 
 **Lenny** (00:01:04):
 Welcome to Lenny's Podcast, where I interview world-class product leaders and growth experts to learn from their hard one experiences building and growing today's most successful products. Today my guest is Julia Schottenstein. Julia is a product leader at dbt Labs where she leads the dbt Cloud product. She's also the co-host of the dbt Labs podcast called Analytics Engineering Podcast, a show about data trends that impact analytics engineers work. As you'll hear in this episode, Julia actually led the acquisition of a startup that I'm an investor in called Transform from the side of dbt Labs.
 
-(00:01:37):
 **Julia Schottenstein** (00:04:17):
 Super excited to be here.
 
@@ -30,7 +29,7 @@ So you have a really interesting career path in that you went from VC into produ
 **Julia Schottenstein** (00:04:34):
 I do have an unusual background, but it doesn't surprise me that people who are interested in product are also interested in investing and vice versa. For me, I've always had three interests broadly and that's an interest in business, an interest in technology and an interest in markets. And I get to express those interests both in investing and in product, but just with different weights. So in product you go a lot deeper on the tech and markets is less of a focus, but you still get to do all three. So I have a unusual background and I used to be a professional investor at NEA. Spent all my time investing in early stage startups that built for technical audiences. So think dev tools, infra data companies.
 
-(00:05:22):
+**Julia Schottenstein** (00:05:22):
 And in 2019 I first discovered dbt, which was an open source data transformation framework. And I got really very, very excited about dbt because when I talked to people that were using it, the way that they described their experience on dbt was like unlike anything I had heard before. It was much more of an identity for them than just a tool that they were using to get their job done. And that really struck me. And as I thought about what was happening in the market, there was a lot going on in 2019. The markets were changing quite a bit. Cloud data warehouses were starting to explode. This was the year where Snowflake went from a 4 billion company to a 12 billion company. And I thought to myself, if dbt worked, it could work in a really extraordinary way. And I naturally tried to spend all my time getting close to Tristan, who's the CEO and founder and I wanted to invest.
 
 **Lenny** (00:06:24):
@@ -57,10 +56,10 @@ Awesome. Okay. So something you touched on there that was really interesting of 
 **Julia Schottenstein** (00:08:52):
 So the way I would look at joining an early stage company would be the same way I would evaluate investing in one. So there are four things that I care about when I'm looking at really early stage companies and it's people, market, product and distribution. And I'll touch on each of those four to say a little bit more about what specifically I'm looking at. So people, this is really the CEO, the founder of the company put simply do you trust this person to lead. And for me, Tristan had this really rare ability to paint a very compelling future of the industry and how dbt was going to be a part of making that vision a reality. But he also was really, really detailed in the day-to-day work of the analytics engineering work. And it was that range in scale that made me feel like this is a founder that's very rare and compelling.
 
-(00:09:42):
+**Julia Schottenstein** (00:09:42):
 The next is markets. We touched on it a little bit, but what I'm looking for in markets it's like is it growing? Is there space for new entrant to make its mark? And when it came to dbt, it was an explosive time in cloud data warehouses and it was that chaos that was really the opportunity for dbt because they created some orderliness and structure to the way that people worked with their data in the cloud data warehouse. So that was very compelling. The next is product. Everyone who's listening hopefully either is interested in products or has a product background. So I won't say too much there, but can you talk to users or potential customers, are they building something that's really special, unique? Can you hear that, spark that enthusiasm and figure out if this is going to be special.
 
-(00:10:31):
+**Julia Schottenstein** (00:10:31):
 And then the last, I think this is more important arguably than if they have a good product but is distribution, do they have an advantage on how are they going to get to market because that's really, really hard? And think about how they think about their competitive advantage on either the ecosystem or distribution and how they're going to ultimately sell the product. You're not going to get a 10 out of 10 on all four dimensions. So when you're joining a company, you also have the benefit of dedicating your time. So try to think if they're weaker on one dimension, what is it that you bring to the table or what are you special at that could potentially de-risk the success of the company
 
 **Lenny** (00:11:11):
@@ -81,10 +80,10 @@ Okay, cool. So I want to shift a bit to talking about an area that you have a lo
 **Julia Schottenstein** (00:13:57):
 When it comes to acquisitions, the time to start thinking about an M&A strategy is hopefully when you don't need one. And the best strategy that I could give a founder is to have a really strong offense in building their company. And when founders start their businesses, they don't usually set out to start a company to sell it to another business. They start it to be an enduring independent standalone company. And if you have that path, then you'll have the upper hand in absolutely every single M&A conversation because you have a viable alternative, which is do nothing, stay the course, you don't have to sell. But of course that's not the case for most companies. Most companies don't have a viable path to being an independent company forever. So they have to think about M&A. So M&A is always about creating plan Bs.
 
-(00:14:49):
+**Julia Schottenstein** (00:14:49):
 And the way I would think about it is for any one company, there's only ever two to three buyers that find what you're building to be extremely strategic. And the strategy that I would do and how do you get noticed is I would figure out the area that you bring a competitive advantage and I would inflict pain on that potential buyer. Make it impossible for them to not notice you because that's when they're going to have their ears perk up and say, "Well, what's going on with this company?" We just bought this company Transform. They are playing a really good playbook here.
 
-(00:15:25):
+**Julia Schottenstein** (00:15:25):
 And the really important piece here is you want to do that in a way that's still friendly and open. I see a lot of founders get this wrong and they prematurely will shut down a conversation or they won't talk to an incumbent or a potential future buyer because they take too competitive of a stance. But that's a mistake because M&A is all about creating plan Bs and you don't want to shut that door down prematurely because you don't know if you can really go the distance and be an independent company. So you want to have optionality.
 
 **Lenny** (00:15:54):
@@ -93,10 +92,10 @@ I love this term with pain on your potential acquirers. What are some examples o
 **Julia Schottenstein** (00:16:03):
 Yeah. I mean I can share the transform stories of a company we just acquired, we announced it in February. So dbt Labs, we build transformations, that's our main product. And we were venturing into a new product area that we call the semantic layer. And to describe what that is quickly, it's allowing companies to define their business metrics and so that whenever anyone queries it, we always serve back consistent data on those business metrics and transform. They were a pure play company only in this metrics layer, semantic layer. And they had a really strong product.
 
-(00:16:41):
+**Julia Schottenstein** (00:16:41):
 They had figured out some of the technical challenges and they had solved it early on. They had the benefit of having worked at Airbnb, which and Airbnb in the data world is famous for having a really successful semantic layer metrics layer called Minerva. And what we had at dbt Labs is really good distribution and ecosystem, but we were a little behind in bringing a product to market and we felt that pressure from Transform because they were doing such a great job at being vocal and loud about how their semantic layer solves these really hard technical problems.
 
-(00:17:20):
+**Julia Schottenstein** (00:17:20):
 But they didn't have any distribution. So that was really tough for them and they were putting pressure, but they were still positioning their company as a partner to us because they wanted our community to be excited about what they were building and hopefully lure them over to use their product. So because they had positioned themselves as a friendly partner when really we were trying to compete for this similar use case, when it came time to do an acquisition, we were really excited because we knew their product was good and they had already done a lot of the work to make integrating with dbt possible and that helps us post acquisition do the integration much more easily.
 
 **Lenny** (00:18:01):
@@ -105,10 +104,10 @@ How do you just think about either as a startup or even an incumbent about how t
 **Julia Schottenstein** (00:18:15):
 So we recently codified our philosophy when it comes to competition. And I'll give Nick Handel the founder of Transform who led this exercise at dbt Labs. But we really have three pillars when it comes to competition. So the first is hold true to our vision. We're really excited about the path and the journey that we're going on at dbt Labs and we don't want the distraction. So occasionally you'll have competitors maybe throw shade or throw stones, but most of that is just noise. If you have a lot of conviction that you're going in the right journey, you want to just keep your eyes straight ahead and run your best race and not be too distracted by what maybe some critics are saying.
 
-(00:19:00):
+**Julia Schottenstein** (00:19:00):
 The second philosophy we have is really a grow the pie philosophy. So we want to work with our partners in our ecosystem to make the opportunity set even larger and we see that today. We mostly serve reporting and BI use cases, we're seeing lots of companies start to operationalize their data. Now with this big wave of ML, clean Transform data assets are being used to train machine learning models so that the pie continues to grow. Let's focus on that as our target and work with people to make the opportunity set really attractive and not try to slice it up too thinly.
 
-(00:19:37):
+**Julia Schottenstein** (00:19:37):
 And then the last one is we want to lean into our strengths. So we have an ambition to be a platform company and we know what we're good at, but we also want to leave space for our ecosystem to offer solutions to our users that help them out. And we really want to foster an ecosystem where we can partner with lots of companies in the modern data stack. And generally speaking, when it comes to competition, we take a really long-term view and there are a few areas that we do want to hold our ground and that's in our transformation standard as well as our semantic standard because we believe those two are better served together for the user's sake. But for everything else, we really feel like we can work with our ecosystem and accomplish what we want to accomplish and also help them accomplish their goals too.
 
 **Lenny** (00:20:27):
@@ -117,13 +116,13 @@ This might be a good time to just chat about dbt and the success the company has
 **Julia Schottenstein** (00:21:01):
 So I think dbt did a lot of things right, but I'll point out too that really stick out to me. And the first is just power and simplicity and the second is a commitment to being open. And I'll touch on what I mean by those two things. So when dbt was first getting started, you would hear a lot from companies, I don't understand, what's so special about dbt? We have a SQL templating tool at our company, we built one in-house. Like this is really straightforward and simple and it's true like dbt is really simple, but that is the power of it.
 
-(00:21:37):
+**Julia Schottenstein** (00:21:37):
 So our founders, Tristan, Drew and Connor, they had a belief that the people who do data analysis work, that really work closely with their business stakeholders should also be the ones to contribute to creating clean data assets in production because that data prep work is a necessary prerequisite for any analysis that you do. So dbt was really this belief that if you know SQL, we want to invite you to do these workflows that were traditionally held by data engineers but you had to earn that. So dbt has this nice framework where it's harder to mess up, keeps data quality really high, but it is pretty simple to get started and learn and learn. And that was really the unlock in the industry. We were definitely solving a pain point at the right time.
 
-(00:22:26):
+**Julia Schottenstein** (00:22:26):
 And then the second thing is this commitment to being open. So dbt is open source and that's the main guts of dbt where you write your business logic and it helps in a number of ways. Specifically it helps with flywheel, keep the flywheel running and also with network effects. And I'll explain what that looks like. So dbt is really easy to get started with at your company with reduced friction. We're building a product that people, so they talk about it, they want to share it both at their organization and with other companies. Other companies get started with dbt again with reduced friction.
 
-(00:23:05):
+**Julia Schottenstein** (00:23:05):
 We now get to see this really diverse set of use cases for dbt across company sizes, across industries and it allows us to build a truly horizontal company. As our company grows, we get to invest back into our community and our product and the flywheel begins to spin faster. And then meanwhile we have a really large user base. So we have 20,000 companies using dbt every single week and that attracts partners to want to build for dbt and so they share best practices, build workflows, and now if you're a company and you've standardized on dbt, you've really unlocked an integrated modern data ecosystem that wasn't available for you before. So that has a flywheel and also benefits everyone that decides to be on the standard. So it's those two really important trends that made dbt so powerful today.
 
 **Lenny** (00:24:02):
@@ -156,10 +155,10 @@ That reminds me of a story you told me about how you made your eng team do some 
 **Julia Schottenstein** (00:26:47):
 Okay. So I'm going to preface this story by sharing that I'm a huge math nerd and one of my favorite books on logic is called Girdle Escher Bach. And in this book there's a fun scene where there's an ant farm that bands together to do the work of a computer flipping bits from zero to one to solve logic gates. So this chapter of that book was really the inspiration for an exercise that I ran my team through. So about a year ago we were doing a big zero to one new project at dbt Labs and we were going to change the algorithm for how we built customers data transformation graphs. And I needed a way for the team to really internalize all of the changes that we were going to be making and I needed them to own it because otherwise they wouldn't be able to anticipate all of the edge cases and it wouldn't be quite as durable. You couldn't copy paste the algorithm.
 
-(00:27:41):
+**Julia Schottenstein** (00:27:41):
 So I showed up to a team offsite with a spool of rope and sticky notes and I think my team looked at me crazy, went with two heads when I started to tie people up to create a graph. So each note of the graph was an engineer and the rope was the edges of the graph to connect them. And then we worked through the new algorithm extremely slowly, step by step. And it was a way that you couldn't leave that exercise without knowing exactly what was going on because everyone had a role to play.
 
-(00:28:16):
+**Julia Schottenstein** (00:28:16):
 So I think a lot of times when you're starting something new, you get into a situation where a few people really understand it and they're running way ahead of the rest of the pack. But I needed a way for the whole team to go along for the journey. So I'm constantly trying to create these important moments or memorable moments for the team so that it's centered around our mission and they can have the ownership of taking the project and making it successful. So it was perhaps a overly creative or kooky way to spend the day, but it was really successful.
 
 **Lenny** (00:28:49):
@@ -184,10 +183,10 @@ We think about dbt open source. It's really the guts of the data transformation.
 **Julia Schottenstein** (00:32:09):
 Pricing and willingness to pay is such a hard conversation and lots of startups don't do this early enough in their company journey. Likely a side effect of zero interest rates where investors were happy funding GitHub stars and usage and companies never thought about how am I going to make revenue or make money, which is it's important. So for us at dbt Labs, I don't claim to be perfect at it, but we're trying to get a better muscle around it. And I always think about Madhavan who wrote this book Pricing Innovation. I know you've had him on the show before, but he shares that you don't get to decide if you're going to have a pricing or willingness to pay a conversation. You only get to decide what. So it's much better to have that conversation before you build the product than have it when your sales team's trying to sell something and people aren't excited about what you've built, aren't willing to pay for it.
 
-(00:33:04):
+**Julia Schottenstein** (00:33:04):
 And at dbt Labs we have this value, it's one of our core values that says we are more concerned with value creation than value capture. And we really mean this. When we talk about what is the value of dbt Labs to our customers, they often talk about how it's either 20 to 35% as valuable as what they spend on their cloud data warehouse. But what we charge our customers is a very small fraction of that 20 to 35% and that's by design. And last year we did our first ever pricing change in the company history and you learn a tremendous amount when you have that event because you get to test the price elasticity by of your customers.
 
-(00:33:49):
+**Julia Schottenstein** (00:33:49):
 And it's so important to learn that lesson while the company is still smaller or the stakes are lower because pricing just is always evolving. It's not a fixed thing, it gets more complex over time. So we have to think about it quite a bit because my team builds proprietary software for dbt cloud and when we lose a deal we most often lose it to dbt open source and we like it that way. We're happy to lose to ourselves, but we have to really think very deeply about what are people willing to pay for and what moves the needle for them and focus on that.
 
 **Lenny** (00:34:26):
@@ -250,7 +249,7 @@ Agreed. Specifically for people thinking about selling their company, are there 
 **Julia Schottenstein** (00:43:19):
 This is a tough one. I think a lot of companies are on the sidelines for a number of reasons. And they could be on the sidelines because they just did an acquisition and they're trying to digest or integrate that company. They could be on the sidelines because they're not growing headcount as much and M&A is often org chart gymnastics of folding the target companies headcount into your budget and plan and maybe just don't have a lot of space. Or probably more common right now is there's just a general uncertainty about the future. And in highly volatile markets people want to take care of their own and even the best M&A deals at a level of complexity that a lot of buyers are just not looking to take on right now.
 
-(00:44:07):
+**Julia Schottenstein** (00:44:07):
 So there are a number of reasons why people might sit out, but what I would do if I were in a position of wanting to sell my company is I would come up with a buyer set of maybe a dozen and really there aren't more than a dozen companies that will find what you're doing to be a very good fit. Start with your buyer set and then start calling the list by looking at some of the criteria that might count people out. And then go have those conversations. And if you're in a Hail Mary situation, be very transparent about it. Maybe open up the buyer list. But if you still have some room, I would maybe focus on two to three partner or buyers and really play a different playbook, which is inflict pain. Make it really hard for them to not notice you but do it with a smile and be friendly at while you do that.
 
 **Lenny** (00:44:57):
@@ -277,7 +276,7 @@ And you mentioned a value that you have at dbt. I forget exactly what it was, bu
 **Julia Schottenstein** (00:47:42):
 The value that I shared is we are more concerned with value creation than value capture and that really drives everything that we do. We try to put a lot of good out into the world and it pays back slowly. The whole mission of dbt Labs is to help analytics engineers disseminate organizational knowledge through data. So we really believe also being participants of sharing that information and getting more people knowledgeable about all sorts of things.
 
-(00:48:13):
+**Julia Schottenstein** (00:48:13):
 Transparency wins. We're a really transparent company. We share our board decks. We have lots of communication and participation in all of our Slacks. We're writing culture. We have hard conversations in the open. So that's another a big one. Transparency always wins. We are humble. We don't ever feel like we are successful. We come at this from a very humble space where we feel like we have to serve our community and our users and that really motivates us. And then another one is just work done well as its own end and it's really focusing on the journey and not the end destination.
 
 **Lenny** (00:48:56):
@@ -298,7 +297,7 @@ Is there any other frameworks or just general processes that you found to be rel
 **Julia Schottenstein** (00:52:10):
 I'm not a big framework person, but there's two sayings that I find myself repeating or I either to myself or to others. And it's worse is better and tech debt is a champagne problem. And what do I mean by that? It's really to help me combat this perfectionism because perfect doesn't exist and you should instead go with good enough because when you ship, that's the moment when you get to learn a lot from your users and you just can't anticipate it. You try very hard to understand exactly how people will use the product and get all the edges ironed out. But you can't until you ship. And I'll share an example. So my team helps support the dbt cloud scheduler and the initial version of the dbt cloud scheduler was pretty naive. We were a little embarrassed by it.
 
-(00:53:02):
+**Julia Schottenstein** (00:53:02):
 It was a big old for loop over a big old jobs table. So we would look like is it time for this job to run? Okay. Yes, run this job. Okay. It's not time for this job to run next, continue on. Is it time? Yes, run this job. And it would just loop over and it's extremely naive and very simple, but it got the job done. And I try to remind the engineers, we would be so lucky to have tech debt because that means people are using the product. And now we've had to rebuild our scheduler several times over because we do have meaningful scale. We have 8,000 companies using our scheduler. We have to manage 10 million runs per month. But what we didn't need at launch was a distributed scheduler with coworkers and RabbitMQ. We just didn't need it because we had no users. So these two sayings that worse is better and tech debt is a champagne problem, just really reminds people like, let's ship, let's get it out into the user's hands and then we'll learn and iterate and it'll be a better experience for them.
 
 **Lenny** (00:54:08):
@@ -307,10 +306,10 @@ That's a good segue to my last question. So weren't a PM before this role. You h
 **Julia Schottenstein** (00:54:30):
 So I pull a lot on my experience or some of the things that I did was as an investor in my current role in product. And maybe I'll touch on what is the scale of a venture capitalist might be a little bit foreign for people, but venture capitalists, they spend all their day meeting lots of different companies, context switching. They have to know a little bit about quite a lot of different things. And they do this to refine their investment tastes or find their investor judgment. And they're also investing a lot in their network and connecting people, supporting people, and mining people for ideas that are way smarter than they are. So you do that all the time in Venture and I've brought a lot of those skills with me into product and it translates really well.
 
-(00:55:17):
+**Julia Schottenstein** (00:55:17):
 The first is I still spend a lot of time investing in my network and I think it's an underrated way for a PM to spend their time. And I try to build a network of operators at other companies that are like dbt Labs that are growing nicely, maybe a little bit ahead of where we are. And I ask them questions, how did you navigate open source? How did you navigate pricing? How did you navigate acquisitions? And then I take the best ideas, figure out which ones I can apply and bring it back to dbt Labs. The second thing is I really think my special T or my superpower is that I'm a T-shaped generalist. So I know a little about a lot of things from finance to business to product. I have to go a lot deeper in product in the areas that I specialize in. That's where the tail of the tea comes in. But it's precisely because I've had a diverse background that makes me more effective when I'm trying to get things done within the organization. Because I have just more credible experiences that I can pull from.
 
-(00:56:18):
+**Julia Schottenstein** (00:56:18):
 And then the last thing that I think maybe doesn't show up day to day in my product work, but in investing, you're constantly thinking about risk and the power laws, and we touched on this before, but most investments don't work out. You lose the dollars that you put in, but all the returns come from these rare events that make up for all the losses. You have to think about what are the uncapped upside opportunities in investing. And I think in product, you still have to do the same thing. If 50% of the things I worked on went to zero, we'd have a problem. But it encourages me to continue to make bets for the company that has the chance of bending the trajectory of our business.
 
 **Lenny** (00:57:03):

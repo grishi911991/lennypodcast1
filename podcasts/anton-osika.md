@@ -35,7 +35,6 @@ People love the product. That's the driver of the growth.
 **Lenny Rachitsky** (00:01:15):
 Today, my guest is Anton O-C-K. Anton is co-founder and CEO of Lovable, which is essentially an AI engineer that takes an English prompt and codes a product for you in minutes. You can then talk to it, iterate on the product, and then launch it to the world. It's one of the fastest growing products in history. The fastest growing startup in Europe ever, and as Anton describes, their goal for Lovable is for it to be the last piece of software that anybody has to write because it'll be able to create all future products for us. They launched just a few months ago in the first four weeks, hit 4 million ARR in the first two months across 10 million ARR, all with just 15 people. Absurd. In our conversation, we covered a lot of ground, including a live demo of Lovable, how their team operates, how they hire, what has most enabled their team to scale this quickly with so few people, pro tips for using Lovable, how it all started, how he recommends you build product teams going forward with tools like this existing, what skills will matter more and less going forward?
 
-(00:02:17):
 **Anton Osika** (00:05:19):
 It's a pleasure to talk to you, Lenny, great to be here.
 
@@ -301,7 +300,7 @@ Yeah. Okay, cool. I did a survey recently on tools that my listeners and readers
 **Anton Osika** (00:34:49):
 The packaging for non-technical people is what we aim for and I showed you in the demo that you can edit the text, you can change the colors and so on instantly without having to go into the code editor and without having to wait about 30 seconds for the AI do the full change. So that's the big way that we think about packaging it. And then for making sure that this can be used as productively as possible in a larger team. Something that's different from I think all the other tools is that it is synchronized with GitHub and that means that you can use Cursor, or the people in your team that want to be more low-level, they can use Cursor and while the people who don't want to mess and set up their local file system and commit to GitHub and so on, they can use Lovable's.
 
-(00:35:48):
+**Anton Osika** (00:35:48):
 Not getting stuck is I think the most important thing for people. And that's why we entered this space late, we haven't done the same type of marketing as many others and we still, from the people that I talked to, ranked as the one that works most reliably.
 
 **Lenny Rachitsky** (00:36:06):
@@ -316,13 +315,13 @@ I don't think they let you do that. Amazing. Okay. And then what's the vision fo
 **Anton Osika** (00:36:37):
 I have to say. So we're building the last piece of software and it is inherently very hard to predict how the world looks like in five years. These days it's very hard. But the last piece of software, how I see that is that it's almost instant to go from what you want to change in the product or what product you want to build to having it fully working end-to-end, integrated with any of your existing systems or integrated with the very powerful third-party providers. Already today you can just ask, add and chat with OpenAI and then you get the chat with OpenAI in your product. But that's just working perfectly is something that's coming in the coming two years, I would say. And then after that there is a lot of things in building a product that is not just the engineering side, right? And I think an AI can be very useful in aggregating and understanding your users.
 
-(00:37:42):
+**Anton Osika** (00:37:42):
 So, if you use the analytics tools, you know that there is something quite common which is to see how users have interacted with the product. AIs can do that on an absolutely massive scale and propose changes to a human to say, "Oh, yeah, that sounds like a good change to make it a bit more intuitive." And it can also automatically run A-B tests so that you can see the data, all these improvements to the product. I think that's on the horizon as well, quite.
 
 **Lenny Rachitsky** (00:38:15):
 What's interesting about this in one way is people wonder just what jobs will be more important, what skills will be less important? Let me share a thought I have and then I want to get your take and see where you go with this. It feels like what is getting more valuable is being good at figuring out what to build and then knowing if the thing you had built is correct and good and ready. So it's like discovery, ideation, idea, part of the step of launching a product and then it's like taste and craft. Just like is this the thing? Is this going to solve people's problems because the building now is being done more and more and it's interesting, it used to be the reverse engineering was the hardest, most valuable skill and now it's figuring out what to build.
 
-(00:38:59):
+**Lenny Rachitsky** (00:38:59):
 You could sit there and you could just tell it what to build and a lot of people get to your screen I'm sure and they're like, "I don't know what to build, I don't know what people want." And it's like that's the thing now. So just reactions to that and thoughts on what's skills will matter more and less.
 
 **Anton Osika** (00:39:13):
@@ -406,7 +405,7 @@ Awesome. Okay. I want to talk about prioritization. I imagine all these things t
 **Anton Osika** (00:48:21):
 Just top line? I think identifying what is the biggest bottleneck, what's the biggest problem and iterating fast on saying, "Okay, this is the biggest problem, let's really, really solve that problem." And then picking in the next one and not overthinking, not dreaming out the long roadmap, that's my [inaudible 00:48:41]. There's a very, very simple algorithm. Understanding what is the, mostly the biggest problem is not always a simple problem I think. Yeah, so we spend time as one should on talking to users, reading up on what people are writing. We have the feature board for where people do a lot of requests, as you say. And then when we pick one of the problems, we are quite engineering-led. For a product like ours, it's hard to be have product managers that are not engineers say, oh, this is what we should do now because the right solution to the problem might be entangled in things that are technical details.
 
-(00:49:32):
+**Anton Osika** (00:49:32):
 They might be entangled in technical details of like, "Okay, yes, this is the biggest problem, but we should have this larger technical initiative that's going to solve all of these problems." So it's quite engineering-led compared to many other product companies.
 
 **Lenny Rachitsky** (00:49:48):
@@ -499,7 +498,7 @@ Wow, that's huge. Okay. Because basically most people, so that's going to be a b
 **Anton Osika** (01:01:49):
 I am a bit hard-pressed to find something that totally failed, but I think there's a bit of a product lesson where I was the first employee at an AI startup here in Stockholm called Summer Labs, and the premise was just, okay, so humans learn in different ways. If you personalize, then you get two standard deviations more effective learning. So there are a lot of products like education software that helps you learn that is not personalized. And we were building an API to personalize learning and the AI and so on, it was pretty good.
 
-(01:02:34):
+**Anton Osika** (01:02:34):
 But the thing that we were doing in the end was to say like, Okay, here's this product. Someone has to build a product or some way to learn or be it like English thing Duolingo, and then the people that have that product have to use this advanced AI API to start making it personalized. And it is very hard retrofitting like, oh, you have to switch out the engine and put in this AI. And the big learning here is that it didn't work very well for the company. I mean, the company wasn't super successful in this. The big learning is that you have to start with how is this product working end-to-end and then add AI or think where should we add AI? So that was a big learning for me that you really want to see what does the big picture of the user, what's the big picture of how do you think the user experience should be? And then add something with AI to solve specific problems. And now Summer Labs is doing great, but it's not on top of that product specifically.
 
 **Lenny Rachitsky** (01:03:49):

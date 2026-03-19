@@ -29,10 +29,9 @@ Strive for connection over perfection by daring to be dull. Just answer the ques
 **Lenny Rachitsky** (00:00:54):
 Today my guest is Matt Abrahams. Matt is a professor at Stanford University's Graduate School of Business where he teaches a very popular class on communication and public speaking. He's also the host of the incredibly popular podcast, Think Fast, Talk Smart; and the author of the very popular book, Think Faster and Talk Smarter. Matt also coaches people one-on-one on public speaking and communication skills. And in our conversation we focus on the two areas that people most need help with. One, reducing their anxiety before and during any form of public speaking, and getting better at speaking on the spot, including giving better toasts, giving feedback, doing Q&A, and even apologizing.
 
-(00:01:36):
+**Lenny Rachitsky** (00:01:36):
 Like we talk about in the actual conversation, speaking well is a superpower in your career for interviewing, for being great in meetings, for pitching your manager on ideas, to leading teams. And the skill becomes even more important as you grow in your career. The good news is that you can get better at it with a bit of help. I've worked on this a lot over the course of my career and I still get really nervous before big talks and even before every podcast episode, but many of these techniques I actually put into practice and I share that in our conversation. If you pick just a couple things from this episode to put into practice, you'll become a better communicator, you'll be less nervous, and you'll get better at dealing with on-the-spot moments.
 
-(00:02:14):
 **Matt Abrahams** (00:04:54):
 Lenny, I am excited for our conversation and thank you for having me.
 
@@ -66,10 +65,10 @@ Well, let's actually talk about this one while we're on it because I think this 
 **Matt Abrahams** (00:07:50):
 Yeah, absolutely. And this is some of the oldest research on public speaking anxiety. It was research done in the '80s from the University of Oregon. So visualization, what it does is it allows you to see the event in a way that you have much more control over it so you can think about it. So a good visualization involves some deep breathing to calm yourself. Either you close your eyes or you just look at a picture. Maybe you can get a picture of the environment you're speaking in. I often recommend speakers see the room even if they're not physically present, but get a picture online or some way envision yourself in the room, envision yourself in the room with the people you'll be speaking to. Often we know the individuals or some of them. We can also go online and figure out who they are.
 
-(00:08:39):
+**Matt Abrahams** (00:08:39):
 So visualization is a really useful technique and you see yourself not just in the moment of speaking but getting up to the stage, delivering the presentation, seeing it being well received, thinking about how you step off the stage. And by taking yourself through that you in essence are a dress rehearsal even though you're not physically in the room. And there's good research to say that this desensitizes people. We see athletes do this kind of thing all the time where they'll do visualization to help them and it really does work. And like I said, there are virtual tools now that can help you do this where you can actually program it to have a certain size audience. You can even program some of these to have a responsive audience or a distracted audience. All of this in service of just preparing you for what you're really going to see.
 
-(00:09:25):
+**Matt Abrahams** (00:09:25):
 And the bottom line is this, what you're doing for yourself is making sure it's not new and novel. It's something been there, done that, even though if it was virtual or visualized in your mind, to help you feel better about the circumstance. It gives you a sense of agency.
 
 **Lenny Rachitsky** (00:09:42):
@@ -114,10 +113,10 @@ One of my favorite techniques that it might be in this bucket, it might be on th
 **Matt Abrahams** (00:11:09):
 Yeah. I really leaned into this with the spontaneous speaking work that I've been doing as of late, but it applies to anybody speaking. This is a notion that comes from the world of improvisation and when people hear improv, they often think of standup comedy, having to be funny. And that's not what improv is all about. Improv is all about being present, being collaborative, being open, and it's a wonderful tool just to help you get present oriented. Think of it as like meditation in action, but also it teaches lots of valuable skills for communication.
 
-(00:11:42):
+**Matt Abrahams** (00:11:42):
 When we communicate, especially spontaneously, we want to do it really well. We want to answer the question with the best answer, we want to give the right feedback, we want to be the most interesting in small talk and that puts a lot of pressure on ourselves. And you can think of it this way, it's really taxing our cognitive bandwidth.
 
-(00:12:04):
+**Matt Abrahams** (00:12:04):
 Your brain in many ways is like a CPU, a computer. It's not a perfect analogy, but it works. And if I am constantly judging and evaluating everything I am saying against some standard of perfection, whatever that is, it means I have a limited amount of bandwidth to focus on what I'm actually saying and connecting to my audience. If you have a laptop or a phone that has lots of windows and apps open, each one of those is performing less well because of the other ones being open. So I often say strive for connection over perfection by daring to be dull. Just get the task done, just answer the question, just give the feedback, just be engaged in the small talk. And by doing that you dial down the volume of self-evaluation, freeing up resources that can be used to really help you succeed. So dare to be dull is all about giving yourself permission to just be present and do what's needed. And when you do that you find that you actually do quite a good job at it.
 
 **Lenny Rachitsky** (00:13:03):
@@ -138,25 +137,25 @@ Awesome. Okay, let's go to the next technique, and this is another one I've prac
 **Matt Abrahams** (00:14:04):
 Absolutely. So this is one of many cognitive reframing techniques. It is often attributed to my friend and colleague, Alison Wood Brooks, she's at Harvard Business School who did some research into this. And what she found is...
 
-(00:14:18):
+**Matt Abrahams** (00:14:18):
 Well, first take a step back. When you get physically aroused by anxiety, you're under that fight or flight threat response. It turns out that same response happens to your body when you're excited. The human body has pretty much just one arousal response. Our heart beats faster, we breathe more shallow, we get a little shaky, but the big difference is how we label that. So if I say, "Hey Lenny, guess what? Your colleague couldn't show up today and you need to go teach the class or you need to go give that presentation." You might feel your heart rate go up, get a little shaky, sweat on your brow and you're seeing that as negative. But if I said, "Hey Lenny, guess what? You just won the lottery." Same physiological response would happen, but you would see that likely as more positive.
 
-(00:15:06):
+**Matt Abrahams** (00:15:06):
 So how we label the arousal matters and what Alison's research and others have followed up with suggests is that when we feel those symptoms of anxiety, rather than seeing it as negative, say, "This is exciting. I get to share my point of view. I get to demonstrate my value." And in so doing by seeing it as more positive, it causes us by definition to relax. And her research fascinatingly found that people actually were perceived as communicating better. And again that's because that pressure was taken off of them. So I challenge everybody to think about what are the exciting elements of the communication opportunities you have and really lean into those. And when you feel those anxiety symptoms, remind yourself these are signs of excitement. This is me being excited about sharing this information and it can really help.
 
 **Lenny Rachitsky** (00:15:56):
 This is another one I've done and it super works. It sounds so trivial and so like, "Why would this do anything?" But I find you just say that just like, "I'm going to have so much fun. This is going to be exciting." It does make an impact. So another one to try, even though it sounds really trivial.
 
-(00:16:12):
+**Lenny Rachitsky** (00:16:12):
 Kind of along these lines, there's another technique you recommend which is a mantra, having a mantra that you repeat to yourself. I don't know if it's kind of the same general idea, but you have a couple mantras that you recommend to people like "I have value to add" and things like that. What advice do you have there?
 
 **Matt Abrahams** (00:16:27):
 Yes, thank you. And that's mine. The one that you shared is, "I have value to add." So if we were to really listen to the voice in our heads when it comes to communication, we say a lot of negative things to ourselves. We say things like, "I'm not prepared. I'm not going to be as good as this person. I'm an imposter." We carry around with us a lot of this chatter that actually sets us up to not do well or to be more nervous. So if we can actually change that talk track, it can help us.
 
-(00:17:01):
+**Matt Abrahams** (00:17:01):
 I'm not saying you have to go to an extreme and say, "I'm going to be the best communicator ever." Rather you can simply say as I do and as you alluded to. What I'll say right before I speak is, "I have value to bring."
 
-(00:17:12):
+**Matt Abrahams** (00:17:12):
 Often when we are in communicative situations, especially at work, people want to hear from us. We've been invited to speak, we're on the agenda for the meeting. There is value people can take from our communication and we just have to remind ourselves of that. So having some little mantra that you can say that's not over the top but just makes sense. It could be as simple as you've got this, or I'm prepared, or I know my stuff. And I actually encourage people to write it on a post-it note if you're old school, sometimes people put it into their phones as a reminder. So like a minute or two minutes before they're set to give the presentation or participate in the meeting, it flashes up. We just have to turn off or turn down the noise of that internal negative self-talk.
 
 **Lenny Rachitsky** (00:17:58):
@@ -189,10 +188,10 @@ I didn't expect that.
 **Matt Abrahams** (00:19:34):
 And the cool thing that what you're highlighting is there is a lot of advice out there on how to manage anxiety. Many of us feel like we're the only people who feel this nervous because we see our colleagues, our friends or Ted talks as you were talking about, and we see these people communicating just so effortlessly. Often a lot of work went into that and we don't see that work. And sometimes just knowing that others experience it makes us feel better.
 
-(00:19:58):
+**Matt Abrahams** (00:19:58):
 If you'll allow me, I'll tell this very quick story. I was in the San Francisco Airport, this was several years ago after my Speaking Up Without Freaking Out book came out, and my name was called over the PA system at the airport counter. The seat that I was supposed to sit in was broken and they wanted to talk to me about it. So when I came away from that, somebody came up to me and said, "Hey, you're the guy that wrote that book on speaking anxiety." I said, "Yes." And I said, "What do you know about it?" He goes, "Oh, I bought the book." I said, "Oh, was it helpful?" He says, "Incredibly helpful, but I didn't read it." I'm like, "This is weird. So you're telling me the book was helpful and you didn't read it?" And so I said, "Tell me more." And he said, "Just knowing that a book like that existed made me feel better because I don't know you and I know you certainly didn't write the book for me. So it implies that lots of people have this issue."
 
-(00:20:44):
+**Matt Abrahams** (00:20:44):
 And just by normalizing the anxiety, which by the way is the normal condition. Those of us who study this believe it is innate to being human to feel nervous communicating in front of others. So sometimes just reminding yourself that you're not alone and that others have it can actually help reduce the pressure that we feel.
 
 **Lenny Rachitsky** (00:21:01):
@@ -201,10 +200,10 @@ This is such an important point that I am kicking myself for not starting with t
 **Matt Abrahams** (00:21:36):
 With regard to that, I think we just need to talk about it more. We need to share about it. I mean, I always will share that I still have anxiety in speaking in certain situations and it's something that's taken me a long time to work on. I also help people understand that it's not a light switch. It's not like you either have it or you don't. It's a process. And so the idea is over time, we will feel less nervous if we apply some of these principles you and I are talking about.
 
-(00:22:01):
+**Matt Abrahams** (00:22:01):
 A great technique to help people that often isn't talked about is many of us feel much more comfortable in conversation than we do in presenting. And conversation is a back and forth. So you can actually set up a lot of your communication situations, a presentation, a meeting, et cetera, as conversations. And you don't even have to have a conversation with the audience. You can simply have it with yourself. For example, what would it be like if you were to start a presentation by saying, "Today I have three questions I'd like to answer. Question number one is..." And you state the question and then you answer it. I am actually having a conversation with myself in that moment where I am asking myself a question. I happen to know the answer, I give the answer. This again, just like the reframing as excitement versus anxiety, this is a reframe. I'm not presenting, I'm having a conversation. And in so doing it ratchets down that anxiety.
 
-(00:22:53):
+**Matt Abrahams** (00:22:53):
 So we need to talk about it. We need to share our experiences with developing anxiety management plans. We realize it's not binary, it's not I have it or I don't. And we start seeing where we feel more comfortable and how can we bring that comfort level into the types of situations that make us nervous, like simply having a conversation with yourself.
 
 **Lenny Rachitsky** (00:23:13):
@@ -213,10 +212,10 @@ You have another technique I think that's different, maybe it's exactly the same
 **Matt Abrahams** (00:23:22):
 Yeah. So we talked about the way we desensitize through visualization. The other thing we can do is distract.
 
-(00:23:30):
+**Matt Abrahams** (00:23:30):
 I coached a very senior leader at Google who got very nervous when he was up in front of people, and what we did is we distract his audience. So he would start every single presentation saying these words, "Good morning, let's watch this video." And he'd show a 30-second video that was on topic about something they were going to talk about in the meeting. And when the video stopped, he would then facilitate a discussion of what that video was about and then he would ease into his content. So he went from being a presenter to being a facilitator or somebody who was having a conversation with the audience. That made him feel so much better.
 
-(00:24:05):
+**Matt Abrahams** (00:24:05):
 And so all of us can do things that can distract our audience. Now when I say distract, I don't mean take them on a tangent that's not relevant to what you're saying, but maybe you ask them a question, maybe you tell them a story, maybe you show them a video or ask them to read something. So there are lots of things that you can do that will help get the attention off you for just a little bit so that you can then focus on what works for you or take that deep breath that'll help calm you down. All of these are very useful techniques.
 
 **Lenny Rachitsky** (00:24:35):
@@ -237,7 +236,7 @@ Awesome. So along those lines, there's a technique that you recommend that he re
 **Matt Abrahams** (00:26:13):
 Yeah. Breathing is very helpful in managing so many of our anxiety symptoms. It slows down the heart rate, makes our voice sound more normal because when we get nervous, we breathe shallow and that changes... Our voice is a wind instrument, it changes the way we sound, can reduce some of the shakiness. So deep belly breathing, the kind you do if you've ever done yoga or tai chi, qigong, really important to do and there are a whole bunch of variations on it. The one you're talking about is the double inhalation where you're taking an inhale in until you feel completely full and then you sneak in a little extra air and then you take a long exhale. People call it box breathing and other types of breathing.
 
-(00:26:54):
+**Matt Abrahams** (00:26:54):
 The bottom line is this, what's critical to the relaxation response is the exhale. Lots of ways to inhale, lots of ways to exhale. You want your exhale to be longer than the inhale. The magic of the relaxation happens during the exhale. So I have a rule of thumb, I jokingly call it a rule of lung. You want your exhale to be twice as long as your inhale. So if you take a three count in, even if you sneak in a little extra air as we were talking about, take a six count out. And it is that way that you will feel... Not only will your body physiologically feel less stress, you'll be more focused in a present moment and not catastrophizing about all the things that might happen in the future.
 
 **Lenny Rachitsky** (00:27:36):
@@ -264,7 +263,7 @@ So mellow. Okay. Are there any other techniques that you love that you find peop
 **Matt Abrahams** (00:28:39):
 Well, so the first book had 50 techniques and not all 50 techniques work for everybody. One that I personally think is a lot of fun is getting present oriented because when I'm in the present, by definition I'm not worried about the future. And many of our anxiety comes from our fear of a potential negative future outcome like, "I'm not going to achieve my goal." So if I can do anything to be in the present moment, that helps me out a lot.
 
-(00:29:02):
+**Matt Abrahams** (00:29:02):
 Something I do as part of my personal anxiety management plan is I say tongue twisters. Tongue twisters for me are a great way to get present oriented. You can't say it right if you don't say the tongue twister if you're not focused on the present moment. And it also warms up your voice. A lot of nervous speakers get so inside their head that they don't warm up their voice. And we all know if you've ever done any exercise or competed in any sports, you should warm up first. We have this mistaken notion that we can go from silence to brilliance without warming up. And I like saying tongue twisters out loud to get present oriented and to warm up my voice. So that's one that I often recommend. People think it's silly, but I have people who are like, that really works. It really helps me to get centered and to warm up. And so I like that one a lot.
 
 **Lenny Rachitsky** (00:29:46):
@@ -343,10 +342,10 @@ How about you share your favorite techniques for broadly getting better at speak
 **Matt Abrahams** (00:34:37):
 Sure. So the first thing in helping yourself feel better, speaking spontaneously, which is the vast majority of our communication, the plan presenting, the practiced pitch, the meeting with agenda pale in comparison to the times that we are spontaneously speaking. And the first thing that is important for everybody to know is we can all get better at it. That's the fundamental bottom line. Many of us feel like we're either born with the gift of gab or we're not. And so the first thing we have to realize is we can get better at it.
 
-(00:35:08):
+**Matt Abrahams** (00:35:08):
 The second big point to make is you actually have to prepare to be spontaneous. And that's counterintuitive, but it is through preparation that we get better at it. And if you think about it, if you think about an athlete, when an athlete is doing their sport, they are being spontaneous, they are responding to the conditions that present themselves to them. What helps them do well is all the preparation and practice that they've done. So there are lots of analogs to this, but when we think about it in of communication, it seems foreign, but when you think about it in athletics or jazz music, it's like of course you would prepare and practice. Those are the two big underlying principles to helping people get better.
 
-(00:35:48):
+**Matt Abrahams** (00:35:48):
 The next level has to do with we have to attack both mindset and approach and the actual messaging itself. The only way I have found to help people get better at this is to look at how we approach it, our mindset, and then how we actually craft the messages through structure and focus that help us be better. So that's the gradual process from the broadest level about how we have to go about making this better for ourselves.
 
 **Lenny Rachitsky** (00:36:14):
@@ -373,10 +372,10 @@ I text myself.
 **Matt Abrahams** (00:37:05):
 Yeah, right, exactly. Yeah, no, I'm old school. I actually put it on a piece of paper, but the point is that we're not wired that way. Our brains are actually wired for story, for connection, a logical connection of ideas. So it's about connecting those pieces together. So a structure is nothing more than a beginning, a middle, and an end. A package of information. The structure that almost everybody listening in is familiar with is one that comes from the world of advertising. Most advertisements are set up as problem, solution, benefit. There's some problem in the world, here's how we solve it with our product or service, and here's how you benefit from it. That's a structure. It's a logical beginning, middle, and end. These items have a connection. So by finding a structure that you can rely on when put on the spot, it halves your burden.
 
-(00:37:54):
+**Matt Abrahams** (00:37:54):
 When you're put on the spot, you have to think about what to say and how to say it. The structure tells you how to say it, and then you just have to think about what to put into it. So it's like having a recipe. If I have a recipe and I have good ingredients, I can cook a good meal. So there are lots of structures.
 
-(00:38:10):
+**Matt Abrahams** (00:38:10):
 The whole second part of the book Think Faster, Talk Smarter is specific structures for specific situations, introducing yourself, making an apology, giving feedback. And I'm not saying every time you give an apology or give feedback that you have to follow these structures. It just gives you a place to go when you're in that moment where you're like, "Where do I go? How do I start?"
 
 **Lenny Rachitsky** (00:38:33):
@@ -391,7 +390,7 @@ Restate your point. That feels like something that say in product teams can come
 **Matt Abrahams** (00:38:57):
 That's right. Yes. I love prep and the structure I really like is a three-question structure: What? So what? Now what? And people on product teams I think could benefit so much from this. What is your product, your service, your offering, your update, your feedback? It's the what of why you're speaking. The so what is why is this important and relevant to the people you're talking to or to your company or to prospective clients? And then the now what is what comes next. So on a product team, if you're describing a feature, here's what the feature is, here's why it's important, and here's what we're doing about it. If you're giving an update in an update meeting, a standup that you're having, here's what I'm working on, here's why it's important, here's what I'm doing next.
 
-(00:39:41):
+**Matt Abrahams** (00:39:41):
 By packaging the information up in what, so what, now what, it becomes much more digestible, much more memorable. Just like prep. Prep works really well for a point you're making. What, so what, now what works really well for a broader presentation, update, feedback session that you're giving. So having a whole series of these tools in your toolkit can really make a difference.
 
 **Lenny Rachitsky** (00:40:05):
@@ -400,10 +399,10 @@ So we've talked about three structures so far. What, so what, now what; prep, wh
 **Matt Abrahams** (00:40:28):
 I try to give each structure a catchy name. What, so what, now what rolls off the tongue. There's a structure in the book for giving feedback called 4Is for Apologizing AAA. So part of it is just coming up with a mnemonic that works for you and you can name them whatever you want, but really the way to get familiar with them and to have them at the ready is to use them.
 
-(00:40:48):
+**Matt Abrahams** (00:40:48):
 When I coach people on what, so what, now what, I encourage them at the end of a podcast they listen to or something they read, take a moment and say, "What was it about? Why is it important to me and what can I do with that information?" And if you do that, not only do you get better and more comfortable deploying that structure, but you also remember the material better because there's a whole bunch of research that says when we interrogate the material that we listen to or read, we digest it and remember it more. So in 30 seconds you're really helping yourself at least in two ways by getting the structure down and remembering more. So you have to put it into practice.
 
-(00:41:24):
+**Matt Abrahams** (00:41:24):
 The other way to do it in which we do a lot in my classroom is we have people dissect communication. So you listen to somebody or you see it and you say, what structure did they use? So it's about awareness building and then actually getting the reps. The only way you get better at communication, spontaneous or planned, is the way you get better at anything. Repetition, reflection, and feedback. You got to practice, you got to think about what worked or what didn't, and then you have to get feedback from others. We are not always the best judges of our communication. And in so doing, repetition, reflection and feedback takes your communication to the next level.
 
 **Lenny Rachitsky** (00:42:00):
@@ -424,10 +423,9 @@ That's right. That's right. As people are thinking about this and listening to t
 **Matt Abrahams** (00:42:31):
 Absolutely. There are a lot of resources out there. One, I'm a huge proponent and a former member of Toastmasters. I think Toastmasters is a wonderful organization designed primarily to give you the reps. They do some teaching, but it's really to give you the reps. So I highly recommend Toastmasters.
 
-(00:42:48):
+**Matt Abrahams** (00:42:48):
 Improvisation is another way to get comfortable with these skills. When people hear improv, they think, "Oh, I got to be funny and it's about performing," and it's not. Improv is really just about being more comfortable, being present, and really focusing on collaborating with others.
 
-(00:43:04):
 And then there are courses. You mentioned obviously that people have to be MBA students to take my MBA class, but Stanford and other institutions have continuing studies classes or extension classes that are open to the community. So I, every quarter teach a class that's open to anybody who registers all over the world. It's virtual. I have students this very quarter who take a class on a Monday night Pacific Time, 7:00 PM. I've got somebody in Egypt, I have somebody in China. So there are ways to take advantage of things happening at universities without being an enrolled student. So I would point people to all of those. And then clearly listening to podcasts, reading books, checking out blogs and videos can be really helpful.
 
 **Lenny Rachitsky** (00:43:44):
@@ -460,16 +458,15 @@ Great. We went way off-topic, but let's get back to the agenda at hand, which is
 **Matt Abrahams** (00:45:55):
 Yeah, so let me get to that point in a second because that's a more refined point than some general principles. When it comes to small talk, many people dread small talk, they feel really awkward about it. I think small talk has a bad reputation, needs to be rebranded. I think a lot of big things happen in small talk. We learn about ourselves and others. We form and foster relationships. I challenge everybody listening to think about some of their friends, our closest friends. How did you meet them? Probably some component of small talk played a role, especially early in those relationships. So it does good things for us.
 
-(00:46:32):
 The best advice I have ever heard for small talk came from a guest on my podcast. Her name's Rachel Greenwald. She's an interesting person. She's an academic and a matchmaker, really fascinating. And her advice was this: Be interested, not interesting. Many of us go into small talk thinking we have to be super interesting. We have to spike the ball over the net every time. When in fact small talk is more like playing the game of Hacky Sack, where it's simply just set the other person up to be successful and get the ball back to you. So if we go in with that mindset, it makes it easier.
 
-(00:47:06):
+**Matt Abrahams** (00:47:06):
 Now there's some rules that we can follow. One rule is the one that you shared that in small talk there should be a balance of disclosure or depth of disclosure over time. So if you're telling me about the first time your first pet died, and I'm telling you my favorite color is blue, there's a discrepancy in disclosure there. Clearly you've revealed a lot more than I have. And we have this notion of reciprocity that if you share something that is appropriate but is more disclosive, that I should at some point match that level or come close. And if we don't, then it feels very awkward and we feel like we're not jiving in that way.
 
-(00:47:49):
+**Matt Abrahams** (00:47:49):
 I don't want everybody sitting with a little card that they're checking off, but having that general notion in mind can help. And the trick here is not to be too disclosive too quickly. So if we start small talk and we're talking about the I meeting that we're at, and you immediately jump into the fight you had with your significant other that might lead to divorce, that's a deep and big step that might feel a little inappropriate. But over time, if we continue to disclose, it might be perfectly natural for you to share that. So there's sort of expectations and we just have to be mindful of those.
 
-(00:48:24):
+**Matt Abrahams** (00:48:24):
 Another thing we need to be mindful of that I think is really important is this distinction between shifting and supporting responses. In a conversation, I can be supportive. That is, you might say, "Hey Matt, I just got back from Costa Rica." I could say, "Oh great, did you spend time in San Jose? Did you get to any of the beaches?" Those are supporting responses. I'm asking you to keep telling me more. A shifting response would be like, "Oh, you went to Costa Rica. I went to Hawaii." And the goal in a good conversation is to have more supporting responses than shifting, but to have some shifting responses. Because if all I do is continually support you, it looks like I don't want to share. I'm not being disclosive at all. So there are these subtle things that we can be aware of to help the conversation go and to breed that intimacy and immediacy that we feel, but it takes a congruence, a balancing of doing that.
 
 **Lenny Rachitsky** (00:49:16):
@@ -505,7 +502,7 @@ Yeah. Well, you do a good job of it, even if it's just intuitive.
 **Lenny Rachitsky** (00:52:33):
 Appreciate it.
 
-(00:52:33):
+**Lenny Rachitsky** (00:52:33):
 Let's talk about another version of on-the-spot talking, which is giving feedback. Oftentimes people listening to this podcast, they're asked, what do you think of this design? What do you think of this roadmap? What do you think of the strategy? What are some tips for getting better at on-the-spot feedback?
 
 **Matt Abrahams** (00:52:48):
@@ -517,16 +514,16 @@ Well, she's been on the podcast, by the way.
 **Matt Abrahams** (00:53:35):
 Oh, great. So you know Kim and your listeners know Kim. Yeah, she's great. Where I think I can add a little value to what Kim talks about, and she does talk about structure, but I think having the structure to package up the information to make it easier to digest by your audience, the person or people you're talking to, but also to formulate your thoughts can help. And we've already talked about one mechanism, one structure for feedback. It's what, so what, now what?
 
-(00:53:59):
+**Matt Abrahams** (00:53:59):
 So imagine, Lenny, you and I come out of a meeting and you say, "Hey, Matt, how'd that go?" I could say, "I thought the meeting went really well, Lenny, except when you talked about the implementation plan. You spoke a little quicker than you did with the other parts and you didn't go into the same level of detail." That's my what. "When you speak quickly without a lot of detail, people might think you're not as prepared or you're really concerned about this part." That's the so what. "Next time I suggest you slow down and you include these two or three bits of data so that people see you really are knowledgeable on this area." So that's the now what.
 
-(00:54:32):
+**Matt Abrahams** (00:54:32):
 So that what, so what, now what helps me very quickly structure information and package it in a way that helps me as the giver of the feedback, think through what are the things I need to say? I need to think through what's bothering me, what the consequences are of that behavior, and then what I think you should do.
 
-(00:54:51):
+**Matt Abrahams** (00:54:51):
 There's a more robust structure I talk about in the book called The 4 Is, and each I stands for something starting with the letter I. But four eyes also like glasses. It helps you see more clearly. So in the 4 I structure, the first I is information. You're just setting the playing field so the person knows what you're giving the feedback about. The second is impact, and this is impact on you, the feedback giver. The third is the invitation that you make, and then the final is the implications or consequences.
 
-(00:55:19):
+**Matt Abrahams** (00:55:19):
 So imagine I have an employee who doesn't show up to the meetings on time and prepared. I might say, "This is the third time that you have showed up late to this meeting. I feel you're not prioritizing this meeting the same way others of us are. What can we do to help make sure you show up prepared for the next meeting? Because if you do, we're going to finish the project on time and get a new cool project." So information, impact, invitation, and implications. Now, certainly I can vary the tone and the directness of some of those responses so it sounds very differently, but thinking through it in my mind, I have to level set what we're talking about. I have to share why it's important to me at least, make the invitation, and talk about the benefits or consequences. Makes a lot of sense. So there are lots of structures and lots of ways to communicate, especially in feedback. Find one or two that work for you so when you're put on the spot, you can default to it.
 
 **Lenny Rachitsky** (00:56:13):
@@ -541,16 +538,16 @@ Okay. Let's talk about another category, which is not a work category, but I suc
 **Matt Abrahams** (00:56:45):
 Yeah. We have all been victimized by bad toasts. The toast that goes on too long, the toast that's more about the person giving the toast than the event or the person. And when I say toast, I don't just mean at weddings, bar mitzvahs, quinceaneras. We give tributes at work all the time. Congratulations to the team or somebody's anniversary or somebody's retirement. So we give toasts and tributes all the time. In fact, I heard a statistic once that it is the most frequent public speaking event across people is giving toasts and tributes. So we should learn how to do these well.
 
-(00:57:16):
+**Matt Abrahams** (00:57:16):
 So I have an acronym. It works. It's called WHAT. W-H-A-T. The W stands for why are we here? Now, if I'm at a wedding, I don't have to tell the audience why we're here. We get it. But if we're doing an all hands and I'm called up to speak, it might be in my best interest to share with everybody, I'm here to celebrate the release of this product that that team put out. So you might have to say, why are we here?
 
-(00:57:42):
+**Matt Abrahams** (00:57:42):
 The H is how are you connected to the event? So if I'm at a wedding, people might not know who I am. I could say, "Hey, I've known the groom for 25 years." And people are like, "Oh, okay. Now that makes sense." If you're giving a tribute at work, you don't have to say, "And I'm the boss." Everybody knows your position. So again, these are choices you make. So why are we here? How are you connected?
 
-(00:58:02):
+**Matt Abrahams** (00:58:02):
 The A stands for anecdote. Tell a story or a quick example that is relevant and accessible to everybody. There's no insider knowledge and keep it concise.
 
-(00:58:16):
+**Matt Abrahams** (00:58:16):
 And then ultimately the last part is the gratitude, the thank you. So express gratitude, express some kind of thanks. In a toast at a celebratory event, you might say cheers or whatever's appropriate for the culture you come from to signal closure. But again, why are we here? How are you connected? Anecdote or two, and then the gratitude or thanking at the end. And if you follow that structure, it can navigate, just like a GPS, your way through the toast.
 
 **Lenny Rachitsky** (00:58:45):
@@ -577,10 +574,9 @@ Another element of a great toast that you recommend is to be emotional. Can you 
 **Matt Abrahams** (01:00:50):
 Well, so emotion connects with people, and as long as it's genuine and authentic, it's really important. I've been thinking a lot about emotion and communication. My father recently passed away and everybody in my family said, "Well, Matt's going to do the eulogy." It was like, I had no choice. What do I do? I'm the guy who teaches communication. So I felt added pressure not only to honor my father's life, but everybody's like, "This is the way you do a eulogy." And so I wanted to do some research on what's all the advice out there on eulogies, and there wasn't a lot. So I actually wrote an article on my experience, and hopefully it'll help people. But the point is, in those circumstances where there's a lot of emotion, it's important because it connects to the audience, it makes it human, but sometimes the emotion can get in the way for you as a communicator. I mean, I was very concerned that my emotion would cover up or overshadow the honoring I was trying to do of my father. But the same thing can happen in any kind of toast situation.
 
-(01:01:48):
+**Matt Abrahams** (01:01:48):
 So think about emotion. Emotion is a tool to use. The best way to convey emotion in a toast is through the anecdotes you use. The anecdotes reveal the emotion. It's one thing to say, "I am so sad." It's another thing to tell a story that is sad.
 
-(01:02:02):
 I was very fortunate to interview for my podcast coming up soon, a one-panel cartoonist. So she has to create everything in one panel. And her advice is: Don't tell, show. In that don't tell somebody you're angry, show that you're angry in the panel she writes. So showing the emotion through story and anecdote is the way to do it.
 
 **Lenny Rachitsky** (01:02:22):
@@ -598,16 +594,16 @@ Yeah, yeah. No, I'd love an introduction. His work is very influential.
 **Lenny Rachitsky** (01:02:53):
 Absolutely. He's amazing. We'll link his episode about storytelling.
 
-(01:02:57):
+**Lenny Rachitsky** (01:02:57):
 Okay, let me talk about a couple more. Q&A, getting better at question, answer at the end of a talk, whether it's on the spot or not.
 
 **Matt Abrahams** (01:03:05):
 Again, I always start with approach. Many of us see Q&A as threatening or challenging, and in fact, we need to see Q&A as an opportunity. It's an opportunity to extend, expand, connect, learn. Even in the most hostile of situations where people are really coming at you with a lot of spice or hot and heavy, you can get a lot of value out of it. So we have to come to the approaches. These questions are opportunities. We have to make sure that we take the question in without interrupting or over-validating the question.
 
-(01:03:36):
+**Matt Abrahams** (01:03:36):
 I have two pet peeves about Q&A sessions. One is saying good question to every question. And two, at the end of answering the question saying, "Does that make sense?" Because in both cases, you're trying to validate the asker when you say good question. You're also trying to buy yourself time. And there are other ways to do that. And at the end when you say, "Does that make sense," you've got a laudable goal in mind, which is, "Did I answer your question?" But I'd much rather you say, "Did I answer your question? Can I tell you more? Do you have a follow-up question?"" Because if you keep saying, "does that make sense, does that make sense," people are going to start thinking, "Maybe he doesn't make sense because he is always asking." So some pet peeves there.
 
-(01:04:15):
+**Matt Abrahams** (01:04:15):
 Once the question comes in and you have to answer it, I have yet another structure. This structure is related to the what, so what, now what structure. It's called ADD for adding value. You answer the question cleanly and concisely. You then give an example to reinforce the answer, and then you explain the relevance or significance of the answer so people know it. Would you mind role-playing an example of this with me, Lenny?
 
 **Lenny Rachitsky** (01:04:43):
@@ -628,10 +624,10 @@ This might be too simple, but just how many students have you worked with and ta
 **Matt Abrahams** (01:05:23):
 Okay, so I'm going to morph that question because I could just say thousands, which is true, but I'm going to turn it into a question about experience, because really what you're asking me is what's my experience? So because that I can give an ADD answer too. If it's just a numeric answer, just give a number. So I might say, "I've been doing this for 25 years and I have taught over thousands of students. I've taught both in the academic world, but also in the corporate world. What this means is I can tailor my material to be relevant and useful to your students."
 
-(01:05:56):
+**Matt Abrahams** (01:05:56):
 So I answered the question. The question was, what's your experience? 25 years, thousands of students. I then give an example. I've done this in the corporate world, I've done this in the academic world. So I ground it in something tangible. And then I show the relevance. What this means for you as a dean hiring me, is that I'm going to be able to tailor my experience. We often assume that people can connect the dots. If I give my answer, you're going to see, "Oh, that's why this is relevant and important." But we need to actually connect those dots for our audience.
 
-(01:06:24):
+**Matt Abrahams** (01:06:24):
 I had a psychology professor once who said, the funny thing about common sense is it's not so common, and we often make the assumption that people will connect the dots. So answer the question, give a detailed example, and then explain the relevance. And if you do that, it will help. And I challenge every one of your listeners working in companies that have FAQs, frequently asked questions, go back to those FAQs and put them in this structure. Not only will it help you digest and get familiar and comfortable with the structure, anybody looking at those answers begins to see that this is a way to give a complete answer. This is how our organization answers questions. And that can be so helpful to building consistency and helping yourself answer better.
 
 **Lenny Rachitsky** (01:07:06):
@@ -652,13 +648,13 @@ Awesome. Okay. And maybe one last quick one, apologizing. What's a couple tips f
 **Matt Abrahams** (01:07:33):
 First and foremost, we need to take the time to apologize. Many of us don't. And when we apologize, we need to make sure that we apologize for the transgression and not for how we made people feel. So often people will simply say, "I'm sorry that you feel bad." Well, that's not an apology. You're not assuming responsibility. So we need to first start by talking about the issue that we are addressing or the problem that we caused somebody. So we need to think about apologies in that way. So an apology to me, I have a AAA, like roadside repair service here in the United States, AAA. It's three steps, acknowledge, appreciate, and amends. So I have to acknowledge what I did.
 
-(01:08:23):
+**Matt Abrahams** (01:08:23):
 So imagine we're in a meeting and I interrupted you. You were in the midst of speaking and I interrupted you. So I might say, "I'm very sorry for interrupting what you were saying. I over-spoke when you were talking." I'm acknowledging what I did.
 
-(01:08:36):
+**Matt Abrahams** (01:08:36):
 Then I appreciate. "I can imagine my doing that made you feel bad and you feel that you didn't get your fair share of sharing your point of view." So that's the appreciation.
 
-(01:08:46):
+**Matt Abrahams** (01:08:46):
 The amends part is, "I will work not to do this. In fact, I will wait till you're done, and I will actually paraphrase what you said before I contribute my point." So I'm signaling I understand it, and here's the very specific thing I'm going to do to try to remedy it, which of course you can comment on. You can say, no, I don't think that's enough. I think you whatever, or thank you, I think that's even more than is needed, whatever. So you acknowledge the actual behavior and offense, not how you made the person feel right away. You then express appreciation for the difficulty you might've caused, and then you make amends. And the AAA approach, I think can really be helpful to people to be better at in-the-moment apologies.
 
 **Lenny Rachitsky** (01:09:29):
@@ -688,5 +684,5 @@ Great pleasure to have the conversation with you, Lenny. I enjoyed it thoroughly
 **Lenny Rachitsky** (01:11:30):
 Same. Bye everyone.
 
-(01:11:34):
+**Lenny Rachitsky** (01:11:34):
 Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.

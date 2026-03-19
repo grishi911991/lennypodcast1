@@ -17,10 +17,9 @@ I think it's really important to become really good at and also known for someth
 **Lenny** (00:00:43):
 Welcome to Lenny's Podcast where I interview world-class product leaders and growth experts to learn from their hard won experiences building and growing today's most successful products. Today my guest is JZ. JZ is senior vice president of product at Webflow. She's also a lecture at Stanford, teaching a course on product management. Before this, she was senior director of product management at WeWork, a longtime product leader at Airbnb, where I got to work with JZ for a number of years and she's also PM at Dropbox and at a gaming company called Pocket Gems.
 
-(00:01:12):
+**Lenny** (00:01:12):
 In her conversation, we dig into the most common mistakes early product managers make in their career. Plus JZ's biggest product mistake. We cover the concept of minimal lovable products versus minimal viable products. We talk about JZ's unique frameworks for road mapping and prioritization and OKRs and her take on how to structure your first 90 days as a product leader at a new company, plus what she's learned from her wild year at WeWork. Also, the best advice she's ever gotten around product and leadership and the story of Airbnb Plus and where it went wrong.
 
-(00:01:43):
 **Jiaona Zhang** (00:04:24):
 Thanks for having me. I'm so excited to be here.
 
@@ -36,7 +35,7 @@ Okay. So my question, the real question I want to ask about this is, in that tim
 **Jiaona Zhang** (00:04:56):
 I think something that is really hard to untrain, but I think every human does it, is you jump to solutions. And so one of the biggest things I see, not just in my course but also just as a PM and some of the mistakes that you make as a PM is the idea of you get really attached to a solution, a way of implementing something that you can see in your head that you want to build.
 
-(00:05:16):
+**Jiaona Zhang** (00:05:16):
 And so that's the first thing I really want to unteach in our course. And so a lot of people will literally come in, they'll be like, "I want to build X startup" or "I want to do this thing," or "I'm in blank school and I've been doing a lot of research on this particular area." And so untraining that and being like, "Hey, we're going to go out there. We are not going to think at all about the thing that you want to build, but instead we're going to be focused on users and people in the real world and their problems. And the first step is to understand their problems and then understand if there's an opportunity here as opposed to, 'Hey, you want to build X thing for Y person.'" So that's the biggest mistake that you really have to unteach and retrain thinking around.
 
 **Lenny** (00:05:55):
@@ -51,7 +50,7 @@ So let's go to the other side of this question. We talked about what mistakes ne
 **Jiaona Zhang** (00:06:53):
 Wow, that's a good one. It's so interesting. I feel like as product people, we're always making mistakes and we're always learning. Maybe I'll give an example from Airbnb since you and I were both there. And this one does stand out to me, we were working on this concept called Airbnb Plus. If you took a step back, what we were really trying to do is to be like, "Hey, not everyone trusts Airbnb in terms of... It's a platform. It's not like it's managed inventory, it's not a hotel. How do you go in and really make sure that all the Airbnbs are meeting the quality bar?" But I do think we were very solution-first, and I think we're also competitor afraid at the time. So it was during a time where there were managed marketplaces, there were the Sonders out there, and I think that as a company we're very much like "[inaudible 00:07:36] what are we going to do in the world of managed marketplaces?"
 
-(00:07:38):
+**Jiaona Zhang** (00:07:38):
 And so we went really hard down the solution space. We essentially were like, "Let's go inspect our inventory, let's actually try to manage our inventory more." And really what we should have done is taken a step back and be like, "What's the real problem? The real problem is people want to know what they're getting themselves into. We need to represent the homes a lot better." And I think the other piece here that's really important is, what, as a company is your strategic strength and what's in your wheelhouse? So for example, Airbnb, we weren't that strong in operations. Again, we're this platform with this marketplace. And so if you don't have that muscle and then you're asking the company, the teams to essentially build it from the ground up, that's really, really difficult. Not to mention the unit economics, are the unit economics actually going to work even as you scale?
 
 **Lenny** (00:08:22):
@@ -72,10 +71,10 @@ Yeah, that's my impression.
 **Jiaona Zhang** (00:09:15):
 Exactly. And it was more just like if you understood... Again, this is what my point around unit economics, there are things where I think you have magical thinking around unit economics. You're like, "When we get to the scale of X, it's all going to work out. We can make these things happen." I think you actually need to really make sure that unit economics work quite at the beginning. That is definitely one lesson. And I think the other thing is, and going back to spirit of what are you trying to achieve. If you're trying to achieve this idea of really knowing the quality of the place, and for a platform like Airbnb, the right way to go about doing is through our reviews, through our guest reviews, which are essentially free as opposed to literally sending out inspectors.
 
-(00:09:51):
+**Jiaona Zhang** (00:09:51):
 And I think that the other things are if you can get signal on what are the things around quality that people care about, is it cleaning? Is it, "Hey, I'm locked out"? And I think that there are other solutions besides inspection that then get at that. So for example, it is actually cheaper to go send everyone a lockbox than to deploy an inspector and go look at your property. It is actually cheaper to maybe do a partnership with a bunch of cleaners in different local areas and then get that as part of the fee, as opposed to doing the inspection. So again, it's really about what are you really trying to achieve? What is the user problem in each of these areas and can you target that problem with the particular listing that you're looking at?
 
-(00:10:33):
+**Jiaona Zhang** (00:10:33):
 And so I personally don't believe the unit economics ever would've really worked out. I think we should have known that or we should have dug into that more at the very beginning and then to get very tailored instead of one blunt instrument to solve it all, "Hey, we're going to go inspect." It's like what is the problem for this listing and what's the best solution to fix that problem?
 
 **Lenny** (00:10:51):
@@ -84,7 +83,7 @@ There's a couple things that I think are important product leadership lessons he
 **Jiaona Zhang** (00:11:42):
 I think it's really important for every company to be dreaming big. If you don't have a big vision, it's really hard for you to innovate, but you got to couple that really big vision with thoughtfulness around your execution. And so I think that one of the biggest tips I have is how do to be clear about the phase that you're in? So I think it's totally fine to be like, "Hey, we are going to try X for six months, three months, whatever it is, and we're explicitly going to go learn these types of things. We're going to learn why are people? Are there signals that we would that would indicate that again, the communication with host isn't great or this type of listing, if it's hosted by a person with multiple property?" I think there are factors we can be like, "Hey, we can learn this very explicit thing in a given period of time."
 
-(00:12:32):
+**Jiaona Zhang** (00:12:32):
 And you can do what I call unscalable things in that prototyping phase, in that early phase to go learn those lessons. But you just have to be very, very clear with your team on what phase you're in. "Hey, we're in the learning phase and we explicitly are trying to learn these things" versus, "Hey, we have this really big vision and we're just going to go at it." That is not recommended in my mind. It's breaking it down into these smaller chunks. That I think gets you the balance of thinking really, really big, but also being able to be like, "Okay, we are still going to be able to say, 'Okay, this path is not going to work out. We ran at it for a short period of time. We got these learnings, now let's go down this other path.'"
 
 **Lenny** (00:13:11):
@@ -96,16 +95,16 @@ You should articulate what success looks like and the milestones you want to hit
 **Lenny** (00:13:46):
 The other important lesson here is about the importance of as a product leader pushing back and convincing leadership that you are wrong and this shouldn't happen. I remember talking to one of our colleagues, Mike Lewis, who was leading a different team with Airbnb, and he was just like, "Oh, I realized I'm the person that should be saying, 'No, we shouldn't do this now'" because he was the head of product for one of the new [inaudible 00:14:09]. And I know maybe in that situation it was impossible because Brian was very into this and everyone was like, "We need to do this thing."
 
-(00:14:18):
+**Lenny** (00:14:18):
 I guess is there anything you've learned about how to push back on these sorts of things that the founder's really into when it makes sense to go along? Like "Cool, let's do it. Let's buy in." As a leader, you have to be excited and he needs to feel like, "Oh, JZ is really excited about this too. We got to try it." Even though maybe you feel like it's not going to work out. So I guess the question is when do you think it makes sense to try convince the founder, "No, this is the bad idea" versus like "Let's go for it"?
 
 **Jiaona Zhang** (00:14:42):
 I think first it comes down to your conviction. Do you actually have conviction that this is a bad idea or are you personally still learning? Right. I think if you're at the point, if you're like, "I have total conviction," then your job is to say, no, you really... If you do not, you're not doing your job. And then the question is what are the tips in how to convince someone who's very bought into an idea that that's not the right idea? And there what I would say is it's understanding the spirit of what they're trying to achieve. Being able to go back with, "Hey, I understand the spirit. The spirit is that we're trying to get people who previously didn't consider Airbnb before to come and use Airbnb, but the right way to do it is not this very time-intensive, cost-intensive way to inspect all these homes. The way to do it is to be much more granular in what we ask people when they upload their home and more checks in that. And that could be automated and through technology as opposed to through humans."
 
-(00:15:37):
+**Jiaona Zhang** (00:15:37):
 It's coming back with actual options. It's like saying... And I think we did that a little bit to be honest, when we as a team evolve, we learn and we're like, "This isn't going to work." And I explicitly moved off the team and I was like, "I'm going to work on the review system. I'm going to continue to evolve this and make it better because that is the actual scalable way to do this as opposed to keep going at it in the very manual process."
 
-(00:15:59):
+**Jiaona Zhang** (00:15:59):
 And so I think that the biggest tip I would have for people in this situation is really understand whether it's the founder or your manager or whoever it is, what is it that they're trying to accomplish for the user and for the business? Remind them of that, get aligned on that. And then come back with better options. A lot of these people, they're very smart and they're very motivated. They ultimately want to just do the right thing for their users. When you come back with a much better solution and you have the data and you have the thinking behind it's very rare that someone will be like, "I still want to go after this solution despite the fact that it's not working and you proposed a much better path forward."
 
 **Lenny** (00:16:37):
@@ -120,10 +119,10 @@ Okay. I'm going to bounce around a little bit. I have a bunch of different quest
 **Jiaona Zhang** (00:17:10):
 The reason I care so much about minimal lovable product is because I do think in a world where there are so many different options, it's hard to just feel like, "Hey, use this thing. It barely meets a quality bar." And so I think this idea of actually deeply understanding for the thing that you're working on, what is a lovable experience? What is the quality bar that resonates with your users? And again, especially in a world where there might be a lot of different options. Minimal lovable products is the new MVP. The new minimal viable product.
 
-(00:17:40):
+**Jiaona Zhang** (00:17:40):
 So I think that's the real point, but at the end of the day, it does come back to what are the options that a user has and what are they trying to do? So there's a world where your quality bar, your "Quality bar," or let's call it your polished bar, can be a little bit lower because the reality is the thing that you're "Competing against" or you're replacing is literally a manual workflow. It's like spreadsheets. It's doing something in a super terrible way.
 
-(00:18:05):
+**Jiaona Zhang** (00:18:05):
 So you want to get your product to market as quickly as possible, so it doesn't make sense for you to be like, "I'm going to build these 15 additional features." Because compared to what people are doing right now, your product without those 15 additional features is perfectly fine, perfectly usable, and perfectly quite honestly lovable. So it requires a lot of understanding of, again, your users and the space that you play in and the tolerance of your given user. So for example, a designer might have a lot higher of a bar of like "This is the kind of workflow I want, this is the kind of bar for my product." But again, someone sitting on the finance team or the IT team, their bar might be like, "Oh, I'm used to doing these 15 things and so your thing is just a lot better."
 
 **Lenny** (00:18:53):
@@ -132,10 +131,10 @@ I'd love to go even one level deeper. Is there an example of something you've wo
 **Jiaona Zhang** (00:19:08):
 Again, it's very hard. I think every product team, every product person struggles with this idea of what is the minimal viable. Even that concept itself is difficult and not to mention minimal lovable. I'll give a Webflow example. Very recently, so have been investing in a couple of new features, memberships and logic, new functionality for our users. And what we realized at the end of the day after investing in these areas, we were like, "Hey, we can get to minimal viable, but we don't know if we can actually get to minimal lovable in a way that our users really, really want. And so does it make sense for us to continue to go down this path of continues to chip away to get to minimal lovable when we are maybe hitting diminishing returns for our user base? Or does it actually make sense to release what we have but then encourage our ecosystem to contribute the lovable piece?"
 
-(00:19:56):
+**Jiaona Zhang** (00:19:56):
 And again, it's not just like you put it out there and you hope, you have to have a very strong point of view of are we at minimal viable, are we at minimal lovable? Where in between are we? And so having that point of view and then being able to say, "Are we going to be able to meet it as a company? Are we going to rely on our ecosystem to help us meet it? What are we actually going to do?" And then even within the feature set, it's very much a how do we do some things well as opposed to do a little bit of everything? I think that is a big piece of minimal lovable, which is again... To me it's better to do five things instead of the 15 things in a really, really great way with a high degree of polish with a, "Oh, this really meets my need," versus trying to do everything and just doing a little bit of everything. And so every part of the experience feels a little bit clunky. It's not quite there.
 
-(00:20:45):
+**Jiaona Zhang** (00:20:45):
 People I think would actually respect this idea of "You've given me minimal lovable in five areas as opposed to minimal viable in 15 areas."
 
 **Lenny** (00:20:53):
@@ -144,7 +143,7 @@ Is there anything you've seen of just that makes something lovable? I don't know
 **Jiaona Zhang** (00:21:08):
 There's definitely this idea of the thing is just good. It has all. High quality, it's not janky, it doesn't feel weird. I'll give you a very small example again, just from Webflow, this idea of keyboard shortcuts, feels small, but that is a piece that creates a lot of love from user base who are power users. And then there's this concept of pixie dusts, and maybe I'll pull out of call it like design tool space and we'll talk about some of the other things, whether it's Dropbox or Airbnb, but you can just do a little bit of that extra pixie dusts. So an example from Airbnb when we're doing the mobile app revamp where like "There's like these basic table stakes, but if we actually added in templates and we made it so that these templates could be maybe pre-populated in certain ways from the content they already have," that is lovable, that is that extra little bit of pixie dust and spending the time to do that.
 
-(00:21:55):
+**Jiaona Zhang** (00:21:55):
 Again, you can't pixie dust everything. At the end of the day, you basically have your time, your staffing and the scope of your project and something has to give. And so at the end of the day, you can't just keep investing, keep investing because it's going to push out your launch timeline, but can you pick a few different areas where you're like, "I'm going to scatter that pixie dust, I'm going to do a little bit more than what users are expecting"? And that creates that lovability.
 
 **Lenny** (00:22:20):
@@ -153,13 +152,13 @@ Shifting to a different topic, I know you have strong opinions about road mappin
 **Jiaona Zhang** (00:22:40):
 Road mapping prioritization are one bucket for me. And then OKRs is another. So I'll maybe give you my biggest tip in each one of these buckets.
 
-(00:22:46):
+**Jiaona Zhang** (00:22:46):
 So for road mapping, my biggest thing that I tell my teams is "You're telling a story. So what I want from you is I want themes, I want a story. Why are these things the biggest things to invest in these levers, the biggest ones to pull?" And what I really don't want, what I think is a very common mistake from road mapping is people thinking a spreadsheet with a bunch of projects, the RICE framework, everything has an impact, a cost and an effort column filled out. They think that is prioritization and that is a roadmap. If you just do that right and then you present that to your team, they're off to the races.
 
-(00:23:26):
+**Jiaona Zhang** (00:23:26):
 But what people, what humans really crave is like, "Why am I doing this body of work?" And I think it's also really, really important to have that really crisply articulated in your own head because ultimately what happens is you'll learn things as a product person. You'll be like, "Oh, I assumed this in the narrative in my head about my users or about my product area, and then I learned why and therefore my thinking changed." So instead of it being this massive spreadsheet where you're going in, you're tweaking all the values, what is the story that you're telling about your roadmap that these inputs can then go and influence?
 
-(00:23:59):
+**Jiaona Zhang** (00:23:59):
 It could be like, "Hey, I just realized I didn't know before that we have a lot more power users on our," or "Maybe we have a lot more non-technical users." That input changes my roadmap and changes my themes in a pretty dramatic way. So skating at that level is really, really critical, I think for a roadmap as opposed to going down to the really granular details of the how. So that's the biggest thing on road mapping, which is like tell a story. What are your themes? Make it so that your team can come up with the actual how and the projects and all the little details, but really create that scaffolding for them to know what's important.
 
 **Lenny** (00:24:33):
@@ -174,7 +173,7 @@ It's easy to visualize the roadmap of a spreadsheet to help people visualize wha
 **Jiaona Zhang** (00:24:55):
 Yeah, I'm a big fan of docs and decks are obviously helpful if you're talking live, but I do think in a remote-first culture or lots of us are in hybrid remote cultures it's hard because decks typically require a voiceover. And so we have been doing a big push even on my teams where I'm like, "Write it down and document. Force yourself to write the pros because when you write the pros, you can actually add that level of granularity." So very much so the same way like "I'm a roadmap is a story. You're telling themes, you write a story in a notebook, you write a story on pages," and so a doc is definitely preferred. And even in the doc just being like, "Here's what we're trying to achieve, here are the big areas I want to invest in, here are my big themes." And then going into each of those themes and being like, "These are the big projects."
 
-(00:25:40):
+**Jiaona Zhang** (00:25:40):
 And then linking out, again, not even to a spreadsheet, but linking out to the artifacts and the systems that your team actually uses. So if your team uses Jira, go ahead and link out to Jira because so often docs get out of... Or spreadsheets get out of date, because they're like a snapshot of whatever it is that you needed at that point in time. But instead you link out to the actual things that your teams are working out of, you can always be like, "These are the themes. I will edit these if I learn major things that would change my themes. And then let's go link out to the Jira where you can just see the snapshot of the roadmap at any given point in time."
 
 **Lenny** (00:26:12):
@@ -186,7 +185,6 @@ I'll give a plug for a new thing coming out of Reforge, which is this concept of
 **Lenny** (00:26:57):
 Awesome.
 
-(00:26:59):
 **Jiaona Zhang** (00:28:18):
 There's so many parts to it, but I'll pick one. And there are many frameworks even beyond the one, but let's pick one for your question, which is I think it's really important to become really good at and also known for something. And what I mean by that is when you're known in your company for a particular thing.... I'll give you a couple examples. You could be known for shepherding the most complex launches because you're just so good at quarterbacking, working with go-to market teams and cross-functional stakeholders, that could be your thing. You could be known for working on the most technically complex problems. You could be known for working on things that are really regulatory complex. Find something that you can be really, really good at. And the reason I give that advice is because when you do that, you can crush the projects that you get. Because you're making a name for yourself, reputation, and then you are giving more responsibility. People tend to flock and give responsibility to the people that are known for being excellent at something.
 
@@ -196,10 +194,10 @@ Is there something you were known to be excellent at in the course of your caree
 **Jiaona Zhang** (00:29:20):
 I would say early on in my career, it was actually the fact that I had a strong analytics background. And so when I joined gaming, I came from consulting, I didn't have any CS background or design background, and so it was really creating a reputation around being very analytical, around being able to analyze the datasets of my game and then make decisions. I also learned as I was doing that I was actually really good at execution, and so being able to keep a lot of plates spinning and working on the largest studio and managing all the complex pieces of that, that was what I discovered. I didn't know this, but I discovered as I started working in the role.
 
-(00:29:58):
+**Jiaona Zhang** (00:29:58):
 And so that was something I brought to Dropbox. When I joined Dropbox. It was like I knew that I could work with a lot of different teams and make sure that we hit a launch deadline, and so I would find myself trying to lean into that superpower and then when delivering upon that, getting more responsibility, "Hey, you just launched this really complex thing, this was a project that had to work across a lot of different platforms. We're using Griddle APIs." And it was a very, very small team and it had a very, very tight deadline.
 
-(00:30:29):
+**Jiaona Zhang** (00:30:29):
 So when you're like, "I can do something like this," you end up getting more responsibility because people were like, "Oh, she was able to do something that was really hard with a small team," and so that's how you get more responsibility. But it has evolved in my career. I think that at the beginning of your career, you do want to lean into some of these pieces. It makes sense, but also even when you start to manage, it shifts dramatically. Being known as the best executor is not necessarily the thing that gives you and your team the most responsibility. So as I've grown my career, whether it's at Airbnb or WeWork or other places I flex into maybe a different... It's like taking your core strength but then flexing it and finding different ways to bring it to life.
 
 **Lenny** (00:31:09):
@@ -214,10 +212,10 @@ Yeah. I like that. Be known for getting shit done and working really hard, and t
 **Jiaona Zhang** (00:31:47):
 Yes. My biggest tip on OKRs is actually get really, really crisp on qualitatively. What would make you say "Yes, we did a great job"? And the reason I pushed so hard on that is because I see so many teams get really mucked down by OKRs. They're like, "Oh man, if I don't hit my OKR, I feel like I'm going to have a really bad reputation, or maybe I won't get promoted." You just get all this fear around OKRs. And so you see people, you see people sandbagging, you see people being hesitant to put in numbers until the very last second until they're super, super confident. And that results in ultimately a failure for your company to innovate and move quickly.
 
-(00:32:29):
+**Jiaona Zhang** (00:32:29):
 And so what I really push on for OKRs is are you actually... What's the spirit... I think I asked this question maybe too much to my team, but what is the spirit of what you're trying to achieve and what would make you say, 'I really, really crushed it this past quarter'? And so it's less about I would rather have all the OKRs be red or yellow and we missed everything and we learned around why we missed it than everything to be green. In fact, when everything's green, you're like, "We definitely did not set ambitious enough OKRs." And so it really pushed a lot on what does it truly mean to crush it and be successful? What does it mean for our users? What does it mean for our business? What does that... For our users to feel X, can you describe that? Can you write that out? For our business to see this in terms of the revenue growth?
 
-(00:33:17):
+**Jiaona Zhang** (00:33:17):
 And I think it's really hard because a lot of times, you get your data scientists, you get the PM themselves being like, "Oh man, I'm owning an input metric, not an output metric. And so I definitely can't sign up for that revenue target because I have an input metric." And all of those things are true, but if you don't do the homework of really drawing that line of being like, "This is the ultimate thing I want to do for the company and for my users," then a lot of times you end up hitting all your OKRs, but the company and your users at large are like, "I don't feel anything different." Your company doesn't look at the things that you've worked on and they don't say like "This is a smashing success." Your users are feeling no differently. And so that is the worst outcome in my head where your OKRs, you're almost like doing OKRs for the sake of OKRs, as opposed to letting them be a guide to delivering really great product to your end customer.
 
 **Lenny** (00:34:09):
@@ -226,7 +224,7 @@ I like the idea of that, but imagine what often happens is you sign up for an am
 **Jiaona Zhang** (00:34:37):
 First of all, I think it's creating a culture where you are not punished for that. Because I definitely don't want a culture where it's like you took a risk and you failed and therefore your performance is impacted. I'd much rather people take risks than to be safe. So I think that's the first thing. That being said, you're also not doing a good job as a PM if you're like, "This is my super, super ambitious thing," and you're like, "I have no idea how to achieve it." Your job is to dream big and also have a plan to go tackle it. And so what I would expect the PM to be able to say is, "This is my North Star. I'm not going to be able to do that in a quarter, that just is unreasonable, but here are the five milestones," whatever number, some number of milestones "That it's going to take me to do quarter over quarter to achieve this really, really ambitious thing. And let me draw you that path. Here's the milestone all the way across, and this is the first one. This is why it's so meaningful."
 
-(00:35:24):
+**Jiaona Zhang** (00:35:24):
 So I expect that combination where you're like, "I know where I'm going. It's really, really ambitious." And then you can then break it down. But again, I would much rather have someone shoot for the moon, even for someone to say like "This is the thing I really want to do. I don't know my path yet" than to be really, really safe. Because when you're safe, you're always going to be building something suboptimal. It's going to be suboptimal use of your resources as opposed to actually trying to figure out what the best swing that you can take is.
 
 **Lenny** (00:35:50):
@@ -247,10 +245,10 @@ That's tough. So what was that like being a PM leader at a company in that crazi
 **Jiaona Zhang** (00:36:37):
 Yeah, I learned a lot from my time there. I think the most important lesson I learned was really around... I think there's like a people leader management lesson, and then there's also just like a how do you build an org period. The people lesson I learned was just really around empathy. In fact, essentially what I was doing was I built a team. I spent the first six months of my time there actually growing my team a lot, and not just in the US but in Asia and in Europe. And then the second half of my time there was actually being like, "What do we do? If this is what's happening with WeWork, what are we actually going to do with all of these people who have come to WeWork to work?"
 
-(00:37:19):
+**Jiaona Zhang** (00:37:19):
 And there was so many lessons there around leadership, around how do you think about people? How do you think about giving them the right transition plans? It was a lot of learning. And I think probably a lot of people, even right now through the macroeconomic downturn, they're learning that lesson in a really hard way. And so it was definitely something that I got a crash course on, I think early.
 
-(00:37:44):
+**Jiaona Zhang** (00:37:44):
 And the second lesson really was around not over-hiring. And so I think that was huge, and I think I personally learned that lesson through my time there. And it's something that I'm very conscious of at any company that I go to. Just because laying off half your team is a terrible feeling. Literally having hired people and then having to let them go, it's not something you want to do. And so being really thoughtful around how do we not over-hire? How are we really clear about, again, these milestones of we got to get through these gates, we got to be able to show these types of results, and then we unlock hiring in X, Y, Z ways? That hygiene is really, really important.
 
 **Lenny** (00:38:22):
@@ -259,7 +257,7 @@ Feels like this connects back to the Airbnb Plus story of "Let's just be really 
 **Jiaona Zhang** (00:38:34):
 I do think there was a little bit of that in the ethos of how WeWork was functioning, for sure. I think that what was really important for us to do was to be like, "We have this." Operationally, WeWork is really strong. In fact, I went to WeWork because having been at Airbnb, I was like, "I don't feel like we've dialed this operational muscle down," but I know from what I've seen and the way WeWork has expanded, that they're really, really excellent at the operations. But I think it was, again, we hired beyond our skis on the tech side. It's like we don't need a team of this size to go do the things that are needed for the product to feel really great. At the end of the day, it's about booking. And yes, there's technology that would accelerate that, but do we need it to be super platform aware? Do we need it to be super futuristic? That's actually not what people care about.
 
-(00:39:19):
+**Jiaona Zhang** (00:39:19):
 So this all goes back to what are people's core desires in whatever product that they're using, whatever thing that your business is trying to serve them? And so really understanding that will help you have a sense of, "Hey, you can still be really ambitious." Again, in a hybrid world, it's like why have real dedicated office space? Every company could go through WeWork as opposed to this dedicated space. That's still a really good idea, that's still a really big vision and a relevant vision, but what's the key piece of that vision? The key piece of that vision is around inventory, and then you make that inventory management easier. You make all of these things easier, but that's not a technology play in the same way as it is an operational play. So just really understanding, again, you can still dream really big, but you don't have to dream big and hire big in all the things in order to have a very ambitious vision that you deliver to the market.
 
 **Lenny** (00:40:13):
@@ -268,13 +266,13 @@ If you think back to WeWork, what was your favorite memory and what was your har
 **Jiaona Zhang** (00:40:23):
 I think this idea dream really big. I think everyone who had joined WeWork, they were like, "We could do a lot here." The idea of really the physical space infusing technology. I just feel like the people at WeWork were dreamers in the best possible way. So that definitely... I feel like for every company that I've been at, it's really about, you join... I personally joined for the product, but I stayed for the people you joined because you're like, "I want to work on this mission. This product is really motivating." And then you really stay for the people. And the people at We WeWork were really great. So that was definitely my favorite memory.
 
-(00:40:58):
+**Jiaona Zhang** (00:40:58):
 I think the hardest memory was, this gets a little bit personal, but I was actually in my first trimester when we were going through all of these layoffs and I basically was faced with a choice. It was like, "Hey, do I stay at WeWork? I would be guaranteed maternity leave." I was going to be moved onto this other team that was definitely going to stay. "Do I do that or do I actually..." And I think there just a last piece of... The thing I was wrestling with is I hired a lot of these people and I felt really responsible for the fact that I convinced them to come to this company that now was going through a lot of change.
 
-(00:41:33):
+**Jiaona Zhang** (00:41:33):
 And I specifically remember someone when I hired them, we had a long conversation about their visa and in my head I was like, "I just don't feel right. Again, laying someone off. That's only going to have so many days to be able to go find their new role." And so the hardest moment, I actually remember this very vividly, "Am I going to take this new role or am I going to put myself on a layoff list essentially and give the role to someone else on the team?" When I really think about it, yes, I was pregnant, but I would have more time and more freedom to go find my next thing versus someone who I brought to the company who was on a visa.
 
-(00:42:09):
+**Jiaona Zhang** (00:42:09):
 That to me just really stood out and goes back to this concept around leadership is so much about empathy and people as much as it's about understanding your market, your customers, and the strategy of your product.
 
 **Lenny** (00:42:24):
@@ -307,19 +305,19 @@ Got it.
 **Jiaona Zhang** (00:44:25):
 That's right. And so the biggest things that I thought a lot about for my first 90 days was at the end of the day, yes, you have to really... The most important thing for anyone's for assigning days is to build context and to build context well. But what I had to think about a lot was, "How do I quickly build context probably faster than I would be given the luxury any other time in my life?" And so I thought a lot about who do I speak to at the company? How do I create even just a calendar of speaking to people? Yes, my leadership team, but also across a bunch of functions and then across a bunch of levels. So it was really important for me to even start talking to some of the engineers from the team, some of the engineers who had been there for the longest time to really understand, what's hard about our tech stack? What's going on? What's hard about your day to day?
 
-(00:45:15):
+**Jiaona Zhang** (00:45:15):
 And so I actually took time to really think about, "I want to speak to all of these types of people at the company." And I packed my first couple weeks with a lot of those meetings. And so I think that was one piece, which is like how do you build context as quickly as possible? And my tip there is again, it's not just with your peers, it's not even just with your team, but to really think across all the different functions and then think about where you're going to get the most amount of information in that particular function. I think that was one piece of it.
 
-(00:45:43):
+**Jiaona Zhang** (00:45:43):
 The other piece was I was like, "I'm going to be out." I was only out for two months, but I was like, "That's still a long period of time in the life of a startup." And so what it was really important to me was like, I did not go out having just listened and like "Great, I have the context, I'll see you in two months." But it was really important for me to actually have a plan in place before I went out for my team.
 
-(00:46:03):
+**Jiaona Zhang** (00:46:03):
 And so there were pieces where I was like, "I want to first, again, get that lay of the land. I want to have enough of a strategic, 'Hey, these things make sense. Keep going, keep executing.' 'These things don't make sense, let's identify what those things are and let's actually start to do research around these things so that when I do come back, we have a body of work that we can look at and be like, "Okay, this information, this data is making us choose to go down the path." Or "This is a go or no-go decision. We can make that decision now where we couldn't make that decision before."'"
 
-(00:46:34):
+**Jiaona Zhang** (00:46:34):
 So that was another big piece, which is getting all the strategic pieces in place, having a plan laid out and explicitly articulating in that plan, "Keep moving. These are things that we got to do a lot more research on." And then assigning people like, "Hey, you're going to do this research and then we're going to come back and talk about it in the two months that I was out." And I also took the time, I actually... Funny story, I think I literally had a board meeting the day before I went in for a checkup, and then in the checkup they're like, "You're in labor." And it was really important for me to do that because I was like, "For the things that I'm seeing, for the gaps that I'm seeing. I want everyone to be aware. I don't want to just be with one founder. I want the whole leadership team. I want all the founders, I want the board. I want everyone to be aware that."
 
-(00:47:14):
+**Jiaona Zhang** (00:47:14):
 For example, engineering hiring was really, really important. And I was communicating, "Hey, we are just not staffed in a way where we can deliver some of the ambitious things that we want to do." And so explicitly calling those things out and creating awareness around them and then asking other executives to step in and be accountable, those were big pieces of what I wanted to achieve in my first 90 days.
 
 **Lenny** (00:47:34):
@@ -334,7 +332,7 @@ And then the second bucket was identify things that need to be shifted, changed,
 **Jiaona Zhang** (00:48:53):
 Trust is so important. Trust is everything. As a PM, the trust that your cross-functional partners have in you, the trust that the CEO has is you... It's huge. Trust is everything. And maybe here, I'll even talk about some of the mistakes I made in the first 90 days. I think I was so much like, "I only have 90 days. I got to go, go, go. We got to go." I was almost pushing too hard. I was pushing too hard for change. I think that's the tricky part that every product leader, especially if they're coming into a new role, has to figure out how do I gain trust and then take that trust and then push for change as opposed to push for change too quickly before I have that trust?
 
-(00:49:33):
+**Jiaona Zhang** (00:49:33):
 So again, it was a personal learning and I think part of it was really driven by the time-bound nature of it, but hopefully not everyone has only 90 days. So if you take that learning into mind, it's really thinking about your trust as a bank. It's like you're putting money into your bank and then at some point you're going to take money out, you're going to use that social capital, you're going to use that trust to go push for things, push for change, but you have to be thoughtful about how full your piggy bank is and you don't want to be spending when you don't have the trust in the bank.
 
 **Lenny** (00:50:06):
@@ -343,7 +341,7 @@ What were signs maybe looking back that you didn't necessarily have the trust th
 **Jiaona Zhang** (00:50:13):
 I think something, a product like Webflow is a very complex product and there are so many pieces to it. It's very difficult to learn the product in the first 90 days, especially if I was also prioritizing all these conversations with the team. And so I think that again, without the time constraint, what I would recommend is to be like, "Hey, every product leader has to take the time to really go deep on the product." Given the complexity of Webflow and given the time-bound nature of when I had to go out, and given the fact I really also wanted to build that social context around what is working and not working from a function working together? Not just what the product is. What I wasn't able to do was spend enough time with the product to be able to have all of that in my back pocket to be able to be like, "Oh, I know how this, this and this works because I've literally used it a bunch."
 
-(00:51:06):
+**Jiaona Zhang** (00:51:06):
 So you had to choose. And in my head I was like, "I would much rather understand how the team is functioning together." And the reality is the team was comprised of a lot of people with a lot of deep product context. So ultimately as all things in product, you know this Lenny, everything's a trade off. And so it's a trade off. And so you had to make the call of what you wanted to trade off. And the thing I traded off the most was that product context in my first 90 days. And again, it got me some things because I was able to have the time to go deep on the things I mentioned, but it didn't give me enough trust in the piggy bank around the actual product fundamentals or product, the actual thing we're building as opposed to the discipline.
 
 **Lenny** (00:51:48):
@@ -352,16 +350,16 @@ So at this point you've worked at four legendary companies, Dropbox, Airbnb, WeW
 **Jiaona Zhang** (00:52:06):
 I'm going to actually give you my biggest thing across all four on the product side. And then on the people side. There are so many nuances also, and we could spend another two hours talking about each one of these. But I think just to impart my biggest high level learning. On the product side, it's about really understanding why people love you and not forgetting to invest deeply in that core concept and then building everything around that. And so I'll walk you through the different companies. So specifically for Dropbox, I think we did waste cycles where we would be like, "Oh, we see X happening in the market. Slack is really taking off. Why don't we build a Slack competitor? Or why don't we build chat?" And I think that it really missed this idea of, "Why do people love Dropbox and what do we need to do to continue investing in that so that remains true?" People love Dropbox for simplicity, for how delightful it is, how easy it is to use.
 
-(00:53:08):
+**Jiaona Zhang** (00:53:08):
 I think we actually went for a period of time where we didn't invest enough in just performance of our client. How long it takes for the thing to sync is a big part of the experience of using Dropbox. And so I think that is a big, big learning where it's really understanding that would've shifted your investments into doing that performance work as opposed to chasing the competitive space. And I think going back to chasing the competitive space, it's this idea of what is your alpha? Again, why do people come to you? People come to Dropbox again for all the things I mentioned, but also ultimately we have your files. So if you're going and building a chat product, that's fine, but really the best chat experience or collaboration experience is going to be more around your files as opposed to around just the conversation. So I think really understanding that is a huge, huge learning.
 
-(00:54:01):
+**Jiaona Zhang** (00:54:01):
 And I think that same lesson can be... It's very true for Airbnb. So at the end of the day, Airbnb is known for all the homes, the fact that these are homes that real people put on the platform. We spent some time talking about Airbnb Plus. When you are thinking "I got to go in and I got to manage the inventory and inspect it," you're almost like taking away from the thing that is what makes Air Airbnb special as opposed to leaning into it. We also spend a lot of time on experiences. We dabbled in transportation, we spent a bunch of times on other things. But if you really sat back and you're like, "What makes Air Airbnb special and how do you double down on your strength?" It's spending the time to make that experience of really understanding what's in a home so people don't go and get surprised. Making that onboarding journey for the host and then discovery journey and guest booking journey really, really great.
 
-(00:54:52):
+**Jiaona Zhang** (00:54:52):
 So I think that that same lesson when applied to Airbnb, would've in my head changed the way we invested and I think we would've gotten more returns, as opposed to spreading ourselves and then having things that sort of work but then didn't quite work. And then again, same principle applies to WeWork, what is the thing that makes you really special? It's the inventory it. It's not actually like, "Oh, it's so amazing that I get to use this key card and this key card does 10 different things." That's not what makes the WeWork experience special. And so again, if you knew that you wouldn't spend all that time being like, "I'm going to really deeply invest in the tech team, I'm going to do all these interesting things." You'd be like, "I just need to make inventory management great. I need to make it so that the sales team, the operations team, they have the tools they need to go out and get the inventory on the platform." You wouldn't do all this other stuff that's just not the core.
 
-(00:55:44):
+**Jiaona Zhang** (00:55:44):
 And then finally, even at Webflow, we are learning this lesson all the time where at the end of the day, people really love our designer. They love the fact that they can use it. It does so much for them, it's so powerful. And then you add our CMS and it's really powerful. You can design with data. So investing deeply there as opposed to spreading ourselves too thin is also a lesson. I think across so many companies this lesson around understand why people love you, double down on that and then whatever else you build around it... Because again, you don't want to also be like... You're not like a single product company, you're not like a one trick pony. You are going to invest in these multi products, but when you invest in a new product, really go back to, again, what's the core of our advantage and how can that be something we leverage in delivering a really great product experience for our users in X adjacent area or x add-on?
 
 **Lenny** (00:56:34):
@@ -376,7 +374,7 @@ What is the best advice that you've gotten that has transformed or impacted the 
 **Jiaona Zhang** (00:56:48):
 I can't remember where I explicitly got this advice, but I feel like I got it in multiple forms and it just really sat with me. It's this idea of asking for help. I do think about that a lot because I think there are so many times when you're like, "Oh, I'm the leader of X thing, everyone's looking to me like the [inaudible 00:57:04] stops in me. I need to have my act together. I can't be asking for help. If I'm asking for help, is everyone feel like I don't know what I'm doing?"
 
-(00:57:13):
+**Jiaona Zhang** (00:57:13):
 And ever since I've been people managing, I've been pushing myself to be like, "I know it feels non-intuitive to go ask for help when everyone is looking to for you to give them advice, but if you don't ask for help, there's so many times where you're just going to be sitting there with your problems. Whatever you have in your mind is just not the global best thing and you have to go ask for help. You have to go ask for help from your partners, your peers, even your team, even being my team, I don't know. I really don't know. Here's the guidelines, here's how you might want to think about it, but I don't know the answer, you know the answer." Going out and getting mentorship. I think this idea of really being able to say, "Be honest about what you know and what you don't know and ask for help when you don't know something," that's probably the biggest thing that I hold as a core principle and just helps me build better products.
 
 **Lenny** (00:58:03):
@@ -439,19 +437,19 @@ Awesome. What is a favorite product you've recently discovered that you love?
 **Jiaona Zhang** (01:02:17):
 I love... It's not recent, but I do love the SNOO and it's very top of mind because I just graduated my second son from the SNOO and it was a little bit like, "Oh my gosh, no more rocking of the baby." But I do think it does a good job of actually doing the thing and I'm also giving parents peace of mind.
 
-(01:02:34):
+**Jiaona Zhang** (01:02:34):
 The other thing I'm a big fan of, again, you'll see where my head's at, lots of child related things. Midjourney for your toddler is actually great because instead of it being absolute instant gratification of "I want to see a firetruck," and "Here you go, here's my phone." It's like, "Let's wait for Midjourney to create the firetruck." And specifically you can even tell Midjourney what you want. It could be like, "I would like it to be blue." He's obsessed with Jungle Book, "Wearing a fire hat next to a firetruck." And so you can actually create, and I do believe in the future, so much of what we are going to be doing as humans is literally what is the creative process? What's the idea? It's less about executing all the pieces of it, but it's so important to still be able to be like "This is the idea that I want to bring to life." And so I just think training that is huge.
 
 **Lenny** (01:03:24):
 Feels like you've just defined your three-year strategy for Webflow right there with AI.
 
-(01:03:30):
+**Lenny** (01:03:30):
 Next question, what is something that you've changed in the way you build product that might be relatively minor that had a big impact in your team's ability to execute?
 
 **Jiaona Zhang** (01:03:40):
 There's so many different things that we've done at all the different companies. It really depends on the company. And what I mean by that is at a company like Webflow, where the tech stack is complex and where a given feature has so many different interactions, you're like "People depend on this workflow, this thing interacts with this thing. It's a whole platform." One of the biggest things we've been tweaking is like how do we do more of a tech spike at the beginning to be like, "Do we have a good sense of how difficult this is going to be? The unknowns? Can we get a little bit more detail on them so that we don't go down a path and be like, 'Oh, this doesn't make sense'?" So I feel like that that's a tweak in the process that has really made a big difference at a company like Webflow.
 
-(01:04:20):
+**Jiaona Zhang** (01:04:20):
 But when I look back to other companies, again, that might not be your biggest problem. Another problem could be like, "Hey, it's just so difficult to work with cross-functional partners and doing a little tweak in the process where you bring them in a kickoff meeting." That might be the thing that just changes that dynamic of how you work with teams. So it's really... I don't know if there's one thing, but it's almost like every day I'm thinking about small tweaks and process to make all of us more efficient.
 
 **Lenny** (01:04:44):
@@ -487,8 +485,8 @@ Thanks for having me.
 **Lenny** (01:07:05):
 Bye, everyone.
 
-(01:07:08):
+**Lenny** (01:07:08):
 Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com.
 
-(01:07:27):
+**Lenny** (01:07:27):
 See you in the next episode.

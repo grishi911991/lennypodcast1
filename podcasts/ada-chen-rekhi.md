@@ -17,7 +17,6 @@ It's a terrible outcome to wake up one day and be late career and feel trapped b
 **Lenny** (00:00:36):
 Welcome to Lenny's Podcast, where I interview world-class product leaders and growth experts to learn from their hard [inaudible 00:00:42] experiences building and growing today's most successful products. Today my guest is Ada Chen Rekhi. Ada is an executive coach and also the co-founder of a product called Notejoy. In her coaching practice, she focuses on helping founders scale themselves. Before starting her company, she was senior vice president of marketing at SurveyMonkey. Before that, she started a contact management startup that was acquired by LinkedIn where she ended up leading LinkedIn's marketing efforts for their growth team. Two fun facts about Ada. One, she started her current company with her husband, which we chat about whether that's a good idea or not. Also, her brother is Andrew Chen of a16z fame. In our conversation, it explains how to make better decisions with a framework she calls Curiosity Loops.
 
-(00:01:21):
 **Ada Chen Rekhi** (00:03:20):
 Thanks. I'm excited to be here.
 
@@ -39,19 +38,19 @@ Often, people ask friends for advice on just like, "Hey, what should I do here? 
 **Ada Chen Rekhi** (00:05:12):
 I think that there are heavyweight and lightweight ways to use this. So the heavyweight way was what I just exemplified by saying, I sent an email and I made a doc. And on the other side, I had all of this really interesting and rich data. The lightweight way to do this is really just make it your ongoing theme of what you're curious about as you interact with people. So maybe it's this thing where every single day as you talk to people, if you have a social topic, you might just bring up the same question over and over again and start looking for are there any differences or surprises in what people are telling you? One of the big reasons why I think curiosity loops are really useful is that it really fights the fact that there's a lot of bad advice out there.
 
-(00:05:54):
+**Ada Chen Rekhi** (00:05:54):
 And it's not bad because it's not well-intentioned, but it's bad because it's not contextual. So when someone tells you to quit your job and chase your dreams, or they tell you to sit tight and grind through and build some experience before you go off and go start the company that you've always been thinking about starting, which piece of advice do you actually take? Right? A lot of it depends on your situation, what you're considering, what skills and experience you actually have, and curiosity loops actually are this way of really thinking about how do you make your advice contextual. So I'll break it down a bit in terms of how I think about structuring it. So the first piece of a curiosity loop is really just thinking about asking a good question. In the time when I was working at SurveyMonkey in the past, I had this opportunity to spend a lot of time with the survey researchers, and we really talked a lot about what makes a question good.
 
-(00:06:44):
+**Ada Chen Rekhi** (00:06:44):
 So in this case, a question's good if it's specific, if it solicits rationale, and it's not biased. You don't want to start a question with, here's what I think because people have this tendency to want to please you or to agree with you. So a good example... Well, let me start with a bad example of a question. A bad example of a question is, what should I do with my career next? It's just such a poorly formed question because it's really vague, it's not specific. It puts a lot of cognitive load on other people, and the output that you're going to get from it is probably going to be similarly bad. Garbage in, garbage out. A better example of a question might be something like, "Hey, you know me. I'm a marketer. I've been thinking about doing this webdev thing. So my plan is to quit my job, do a webdev bootcamp and then go find a job elsewhere. Do you think that's a good idea?"
 
-(00:07:45):
+**Ada Chen Rekhi** (00:07:45):
 There's just so much rich data to actually explore with that. First, are you suited to being a developer? Are webdev boot camps effective? What's the state of the economy in the hiring market right now for junior web developers? And that's an example of maybe a question that's a little bit more specific and gives people something to anchor on. So that's the first piece. The next piece is really around how do you curate who you ask? I think there are two dimensions of this. The first one is the obvious one, which is a subject matter expert who really knows something about the topic at hand. So maybe a webdev themselves, for my example question. Another one, and this dimension I think is really important, is someone who knows you really well and can provide insight on how well does that work for you. And then after that, you really want to ask the question. And this touches on what you said about how do you make it really lightweight?
 
-(00:08:41):
+**Ada Chen Rekhi** (00:08:41):
 Ask the question in a way that really gets you a useful constructive answer, but doesn't put too much weight on people. So what I usually like to do is just make it very lightweight. So in your case, I said, "Here are nine topics. Can you pick your top two and tell me why you like them?" Some people went above and beyond and scrolled through and gave me feedback on every single topic. Some of them just said, "Here are my top two, and here's one I think you should avoid." I wanted to design it in a way where if you're a busy founder, you're a busy product person, which is the list that I chose for this curiosity loop, you would be able to sit down on your couch at the end of the night, read this interesting email and tap out a quick reply and give me that answer. Because the risk that you're running is either you're getting poor answers or you're getting a really low response rate because you've given them way too much cognitive load in terms of answering it.
 
-(00:09:35):
+**Ada Chen Rekhi** (00:09:35):
 And then finally, to close the loop, I think a big piece of it is processing that information and then thanking them for it. So a big misconception that people have when they're really getting into this work of asking for advice or input from other people in the community is often that it's really one-sided. I'm asking you for help and you're getting nothing out of it. The reminder that I would have for all of you is that it feels really good to help someone. It feels really good to be heard and give input. And a big piece of that is, if someone comes to you and they said, "You gave me this advice, it changed my life. Maybe it's not at that level, but it really affected my decision and here's how it turned out. Thank you so much." That feels so good, especially if you only spent a few minutes giving them the input that enabled them to make a better decision.
 
 **Lenny** (00:10:21):
@@ -66,7 +65,7 @@ Okay, awesome. So it's five to 10 people, broadly sounds like. Oh yeah, you want
 **Ada Chen Rekhi** (00:11:39):
 Yep, that's the approach. One thing I want to note is that it's actually really useful for personal things as well. So we framed it in this professional context of, I'm trying to change a job. But one example that I have is when we had our daughter who's now three years old, one of the debates that my partner and I were having was how do we actually set up our estate planning in terms of if, God forbids, something happened to both of us. How should she inherit the state? And my partner was basically saying, "18 years old, she gets everything fully unlocked." I was saying, "Oh, well maybe 25." And we're at this impasse. And we actually just started to tell each other, why don't we, in our day-to-day conversations with folks that we trust in our family, people that we think are smart, that have kids ask people what their perspective is on it.
 
-(00:12:28):
+**Ada Chen Rekhi** (00:12:28):
 One thing was really telling, no one out of everyone we asked said 18. So that really dragged my partner up. And then the other thing that was really interesting was that we learned a little bit about executive function and the research around it. So executive function, which is your ability to make decisions and plans and be thoughtful peaks at the age of 30, and it's all downhill from there. So bad news for people like me that are older.
 
 **Lenny** (00:12:54):
@@ -150,7 +149,7 @@ If you think about a recent decision that you've had to make or a decision that 
 **Lenny** (00:19:37):
 So an ongoing decision I have is I have all these opportunities of things I can be doing. Additional things I can be doing. The podcast, this actually was a good example of I never wanted to do a podcast because I really wanted to... Life is good. I was writing this newsletters, doing great, making a living, doing one great email a week. And I was like, "Why would I do anything more? This is good." So I've constantly resisted, I resisted the podcast for two to three years, and then eventually succumbed. And it was a great decision in the end. But now, I have other things that I'm trying to not do, but they're always pushing into my mind space like, a book for example. Of course at one point, and I paused that just so I could have more time for the podcast. So I guess the decision is just like, what should I say yes to versus say no to?
 
-(00:20:26):
+**Lenny** (00:20:26):
 I'm looking at my values a little bit, and one of them is choose adventure, which you would think would be just do stuff, just try stuff out. But I feel like maybe it's just a missing bullet point here of, I just want to do less. I'm trying to take on less and do less and cut out and-
 
 **Ada Chen Rekhi** (00:20:44):
@@ -174,7 +173,7 @@ I guess the other thing is just, what's a cutoff? What am I... I do a bunch of a
 **Ada Chen Rekhi** (00:21:55):
 So on the values exercise, I think what you've done a really good job of is just really delineating, here are some examples of choices that you have to make. I think that there are some points in our lives where writing a book, it just seems really obvious. It's good for your career. It's the next level in terms of where you go from the community, the newsletter, the podcast and getting to that next level. But where I think there is value is these lists of values can help ground us from those obvious decisions. So in my life, to share a mini example of this, there have been a lot of cases where the next obvious step for me might be to go an executive at a big company and to go chase the dream and continue on the latter climb of my career.
 
-(00:22:40):
+**Ada Chen Rekhi** (00:22:40):
 As I've examined my own personal values, a big piece of it has really been around prioritizing relationships and really pursuing knowledge and growth on my own terms. And things like independence and autonomy have started to creep up over time, especially once I started a family. It became very clear to me that sometimes the external scorecard of what people think you should go do is very much an opposition of what I actually want to do. Even though it might be objectively better, depending on what scorecard you actually use, I would actually be less happy with some of those outcomes. So I think values are this really nice useful tool to think about how do you make better decisions again to maximize for your own alignment with life.
 
 **Lenny** (00:23:23):
@@ -219,10 +218,10 @@ Yeah, sounds great. I love it.
 **Ada Chen Rekhi** (00:26:29):
 Explore and exploit, if you're familiar with it from growth background, is really just around what mode you're in. You're either in a mode of explorer where you have a bunch of unknowns and you're testing to see whether or not you like it, how well it works, whether or not it fits for you. Or you're exploiting, where you actually have found something that's really rich and really deep and then you're just trying to get more. And when I think about explore and exploit for early career, it's all about exploration. You really haven't experienced that much, but you're doing it with a thesis. You're doing it with that growth mindset where you have a hypothesis. So coming out of school, my first job was at Microsoft. I was at adCenter. The big thing I learned from the 367 days that I was there was that corporate life at that point in my career was just a little bit too slow-paced for me, and I was really hungry to go do something else.
 
-(00:27:19):
+**Ada Chen Rekhi** (00:27:19):
 But I also learned quite a lot about marketing and advertising. And I had the suspicion that not only did I want to try something smaller, but I also wanted to try marketing. So I moved to this series a startup where I had to sample my desk on the first day called Mochi Media. And I was in a marketing role at a startup and had this great run there over three years, where I learned all kinds of things and even tried product at some point. What I learned from that experience was then I love marketing, games was pretty fun and being in a smaller team was really dynamic. It was this choice on, do I exploit and go deeper into the industry or do I explore more? I was 23 at the time, so I decided I have so little to lose, let me continue exploring. My big thesis was, let me try being a founder. So then I founded Connected, and Connected was this personal CRM that's a little bit like Clay.
 
-(00:28:14):
+**Ada Chen Rekhi** (00:28:14):
 If you've seen Clay now recently, in terms of how do you do a better job of managing and building your professional and personal network and-
 
 **Lenny** (00:28:20):
@@ -231,13 +230,13 @@ Yeah. It's a beautiful product.
 **Ada Chen Rekhi** (00:28:22):
 Yeah, it's a beautiful product, much more beautiful than what we built at the time. It was such a great learning experience to discover what it was like to be a founder of a company and an entrepreneur. My personal learning out of all of those things was really just that I was continuously optimizing that I loved marketing. I loved being a founder. I really like small teams. There are pros and cons to this corporate life, where maybe things are really slow paced, but the scale is really important. So that was really what carried me through a lot of my early career. After Connected was acquired by LinkedIn, I moved into this exploit mode.
 
-(00:28:59):
+**Ada Chen Rekhi** (00:28:59):
 So I was at LinkedIn for a period of time while I was investing, and I really wanted to be intentional about the time that I spent there in terms of how I wanted to exploit it. So unlike a traditional path where you're really focused on trying to get the biggest title, a big team, set yourself up to run a big org, my role at LinkedIn was really explicit. I even told my manager this when I first came in, "I'm here to learn to be a better founder." So there were a lot of things when I started connected, which I didn't know how to do very well, I didn't understand growth. I was fair to middling at pricing. I really didn't understand how to build a subscriptions business and how to price it. So if I can make my LinkedIn experiences match to that, that would be a huge win for me independent of promotion, or compensation or a whole bunch of those things because the plan afterward is actually to go off and start another company.
 
-(00:29:53):
+**Ada Chen Rekhi** (00:29:53):
 So I managed to get into this great role leading gross marketing for LinkedIn, working with their growth team from a hundred million to 200 million members, read every experiment brief that I could, spent a lot of time with the team, really understanding their process, and then shifted into the subscription side where I worked on LinkedIn subscriptions and ran their sales subscriptions business at scale through the online channel. And saw how all of those pieces and worked together from a financial planning and analysis stage to all of the optimizations that they did. It was just such a rare opportunity, but I wouldn't have gotten those opportunities if I just let them promote me or I followed a strategy where I was just focused on trying to get the biggest title.
 
-(00:30:35):
+**Ada Chen Rekhi** (00:30:35):
 Instead, I was focused on those learnings and those experiences. Ultimately, the fact that I was a startup founder. I had big company experience. I had growth experience, and I had subs experience. And I was a product marketer. That was actually the winning combination that caused SurveyMonkey to send me a LinkedIn InMail, start a conversation and ultimately bring me in as their head of marketing at the age of, I think I was 27 or 28 at the time. Because their rationale was, you have all these experiences that we really need and you don't have the management experience, but we have plenty of that. We're happy to teach that to you.
 
 **Lenny** (00:31:10):
@@ -246,13 +245,13 @@ I really like this framework. I've never heard it described this way. Explore an
 **Ada Chen Rekhi** (00:32:01):
 That's a great question, and it's a really tough one that is contextual on the person that you are. So one of the things that I like to share is this idea of, it's a little gory, don't be the frog. So if you are familiar with the story of the frog, it's this idea of boiling the frog. So if you take a frog, and you throw in a pot of boiling water, it'll jump out. But if you take a frog and you put in a pot and you increase the temperature degree by degree by degree, the frog doesn't notice and before it knows, it's boiled alive. And how I apply this to your question to come back and circle back to it is that, it's really easy to be a victim of inertia. It's really easy for all of us to be the frog where there are little things that make us uncomfortable, and we sit with them or we think, "Gosh, it'll get better. The next manager will get better. I'm always one conversation or one promotion away from getting to that next step."
 
-(00:33:02):
+**Ada Chen Rekhi** (00:33:02):
 But you really have to be aware of your surroundings. You have to be aware of which way is the direction of the temperature of the water trending. That's what makes the advice really contextual. I really look at it from the lens of learning. What can I learn here, and how am I growing and developing? So there might be an argument for you to stay at a job for two decades. If it turns out that every single day you're being really challenged, you're learning new things, you're deriving a lot of meaningful enjoyment out of your work and you're this happy frog that's hanging out, realizing that things are good and the temperature is not rising. But there are also situations where you might encounter just some really hard walls, where you don't get along with the thesis of the company. You don't agree with the direction of the company that you're in.
 
-(00:33:53):
+**Ada Chen Rekhi** (00:33:53):
 There are fundamental aspects of the role which are limiting to you or you're not learning a lot, frankly. I think that happens a lot, where you providing a lot of value and doing a good job at a company, but you might not be learning things that stretch you and grow you to achieve your ultimate goal. When you are aware of that learning, I think that's the point at which you have to say, "How do I change that? How do I be an agent in my own career and make a difference in that?" And it doesn't necessarily mean that the strategy is to quit your job and do something catastrophic, and then go do something else, take a course or sign up for something new. It might actually mean a proactive conversation with your manager or the leadership to say, "I love what I'm doing here, and I would also like to learn a little bit more. And here's what I'm interested in."
 
-(00:34:44):
+**Ada Chen Rekhi** (00:34:44):
 And then try to find a way to either land the right projects. So in my case, it was really growth and subscriptions, that experience that I really wanted. Let's say, you hit a blank wall there, even take it as a gift of time, which is great. I'm not going to be able to get this from my company, but now that I have this extra time because I'm so optimized at this job, how am I going to choose to use that time? And it might be around building relationships with some of the key people at the company or learning something new on your own time that you can leverage in another way.
 
 **Lenny** (00:35:17):
@@ -273,7 +272,7 @@ Yeah, the temperature on the thermostat in your office. The other thing this mak
 **Ada Chen Rekhi** (00:36:31):
 I have experienced that personally a lot. I think that it may be a generational thing or it just may be my background, but having grown up with the Asian tiger parenting, it's very focused on logos or certain accomplishments or certain achievements like, going to an Ivy League school, working in a company that someone's heard of, being able to have a certain title. At a certain point, I bailed out a bit and I really started to think about who am I trying to please and optimize for? That values exercise that I had you do, Lenny, is actually a big piece of that. So I probably took it for the first time over a decade ago, at this point. I looked at those values and I said, "Well, if I draw a straight line from where I am right now and just extend it forward and play the rest of the movie as it plays out, given the current plot line, how well does that optimize for those values?"
 
-(00:37:27):
+**Ada Chen Rekhi** (00:37:27):
 That's great. My parents might be happy about my resume or other people might look upon me in a certain way because I've managed these achievements, but in my day-to-day life, what really matters to me, what's really meaningful to me, only some of this stuff really matters. So getting very intentional about that and being clear about who your audience is as you navigate your career. I think it's a terrible outcome to wake up one day and be late career and feel trapped because you have a certain lifestyle or a certain expectations of the people around you that you have to go work this job, but then you look at yourself in the mirror and you're not happy going in there. I think that's a terrible trap that we should all try to avoid as we navigate our career paths and find the thing that's most optimal for us, which is usually a mix of career success, but also meaningfulness and alignment in the work that we're doing with our values.
 
 **Lenny** (00:38:25):
@@ -304,10 +303,10 @@ Great.
 **Ada Chen Rekhi** (00:42:54):
 And what I often push people on is if you're thinking about getting a coach, which is usually an indication that they have a feeling of being stuck or they have a problem that they're trying to solve, I ask them, "What are your goals when it comes to coaching? Roll it forward six months, what have you gotten done in your coaching experience. What have you accomplished, and you're just... It's like, a home run. And then look at all of the potential alternatives in terms of how you could have spent your valuable time and often pricey fees to achieve the same goal, but maybe in a better way." The thing that people don't really think about is if you're looking for a mentor, a coach is actually a terrible mentor in some ways because it's this one person's opinion. It's actually way better to run a curiosity loop, for example, and get the benefit a couple different minds on a specific topic and hit their wheelhouse of things that they know about. Than to go ask one person, what do you think I should do in this situation?
 
-(00:43:58):
+**Ada Chen Rekhi** (00:43:58):
 If you're trying to learn about a topic in a really robust way, let's say you want to learn about growth, maybe you should take are Reforge course and get access to all of the resources and the insights of the EIRs and the growth advisors that Reforge and get an overview and survey of the landscape instead of one person's experience and the handful of companies that they might have worked with. Likewise, if you're just feeling like you're a little emotionally overcome, I think coaches are this great resource around that, but it's actually better to pay it forward and build a tribe and a community of people around you that you can rely on for support because that's the thing that lasts you for years and years.
 
-(00:44:38):
+**Ada Chen Rekhi** (00:44:38):
 So one of the first things that I do when people talk to me about coaching is I challenge them and say, "Have you explored all of these other opportunities first, and do you really need a coach? And is a coach actually the best option for you?" Like an anti sell, just so that they know what they're getting themselves into because I don't necessarily think that it's useful for all things, even though it can be helpful.
 
 **Lenny** (00:44:59):
@@ -316,7 +315,7 @@ And then when do you find that it's actually important and valuable and somethin
 **Ada Chen Rekhi** (00:45:06):
 I wouldn't be a coach if I didn't think that it wasn't important and valuable. I think that in certain contexts it can be super helpful. So when you have situations where you're in a state of hyper growth, and you need very accelerated learning, and you need someone who can point you in the right direction, I think coaches can be really helpful. So I work with founders for example, and founders are just in this unique state where everything is chaos. They have no structure. They don't know what their jobs are. They have fully justified imposter syndrome where no one in their right mind would objectively have hired them for the position that they're in. There's really intense highs and lows. So for a founder, it might make a lot of sense to get a coach because they have to learn a lot of stuff really quickly, and time is of the essence.
 
-(00:45:54):
+**Ada Chen Rekhi** (00:45:54):
 So a coach might be a really helpful shortcut for them to get there. Related to that, I think it's also really helpful on sensitive topics. So there are a lot of things that we want to be coached on where either it takes a lot of time for us to work through and progress because it's a long-term project, for example, or it's something very sensitive. People issues and interpersonal conflicts. Coaches can be especially helpful in those cases because it's this really safe space for you to work through things, but also have someone who's really rational to help guide you through them with potentially some frameworks and extra advice.
 
 **Lenny** (00:46:30):
@@ -325,7 +324,7 @@ So I had a couple coaches in my career and what made me feel like I should pursu
 **Ada Chen Rekhi** (00:47:21):
 If you go to my site, I actually have this guide that I've written over time on both my take on how do you find a coach, and the TLDR there is actually that I strongly recommend to everyone. If you're thinking about getting a coach, talk to two or three different coaches. And really get a sense of their vibe and how well you get to know them. It's surprising because I did this piece of research, which I also wrote about, and we could link to, but I talked to over 80 people about their experiences with a coach. I talked including coaches, including founders, including executives and there's this shocking data point in there where half of people that founder their coach literally went with the first coach that they talked to. It's that your buddy said, "I work with this great coach." And then you go and you hire your buddy's coach.
 
-(00:48:08):
+**Ada Chen Rekhi** (00:48:08):
 I think that's a totally fine way to go find a coach, but I would actually really just urge people to talk to a couple because what works for your friend may not work for you. And just being able to see some of the variance in terms of the style and how people get along, I think that can make a huge difference in terms of this reflection of how do you learn best? When you think about acquiring a new skill, do you love structure? Do you not like structure? Do you like it when someone really teaches you and walks you through specific examples, or do you frameworks? Coaches come in all of those different flavors. So I think it's really worth it to explore before you get into such a deep relationship with someone, just so that both people can feel really sure about it.
 
 **Lenny** (00:48:51):
@@ -334,7 +333,7 @@ What's one thing that people may not think about or just something that you find
 **Ada Chen Rekhi** (00:49:00):
 I thought that credentials and the relevant experience of the coach was a huge factor in terms of how you should go about your coach selection. But part of the interviews that I did was talking to founders that had had experiences with coaches and asking them to reflect back, and these founders and executives when they thought about it, they actually said so much more about, it was actually this amorphous sense of vibe with the person, how safe you felt with them, how deeply you would explore with them, and how well they got you, and remembered the pieces of the conversation and help you put it together. Way more than potentially some experiences that they'd had, where this person had the perfect background, but they just never really connected on that level. So it was unintuitive to me that there was such a big piece of it that was around personal connection, which is why I've now pushed people to try to talk to a couple different people.
 
-(00:49:55):
+**Ada Chen Rekhi** (00:49:55):
 And then the other thing which comes back to the sports coaching analogy is that there are different coaches that are really good at different things. So just like how, if you're a star tennis player, you might actually have multiple coaches working with you, maybe an offensive coach or a defensive coach or working on a particular swing. It actually makes sense when you're really performing at a high level to consider having coaches that work with you on shorter term basis to really just work on your speaking or help you with getting into your groove on writing or help you achieve a specific goal. You shouldn't think about it as this long-term commitment to stay with one person, but instead more choosing off of a menu and thinking about what goal are you trying to achieve right now?
 
 **Lenny** (00:50:39):
@@ -379,22 +378,22 @@ Parent coach. A job board coach, and then just a life coach. Okay. I'm on it. Ok
 **Ada Chen Rekhi** (00:52:03):
 This is a really delicate subject, and it's interesting because when I try to decompose why people gave me the feedback they gave me on this topic, I think a big piece of it is just that you want to have respect for the inherent challenges of being a non stereotypically great fit for leadership roles or certain career success roles in Silicon Valley and acknowledge that. And also try to push for some of the agency of the things that you can do. So I'm going to start with just this quick story about someone that I worked with who's given me permission to share this, in a coaching context and then back out. So I was working with a seed stage founder, and she's so smart. She is really dynamic, very, very focused, really, really great at taking feedback and actioning it. She's one of those people that is just stellar, and I have no doubt that she's going to make a huge dent in the universe.
 
-(00:52:58):
+**Ada Chen Rekhi** (00:52:58):
 We've been working together on Zoom for a couple of months, and I'd built this great respect for her competence as an operator, and the way that she thought and took apart problems and then acted on them. And then we met together for the first time in person at lunch. I feel almost nervous talking about this here. The disparity between my sense of who she was as an operator and how she came across to me initially at this lunch was really striking in that it was a weekday lunch and she was dressed as if she was hanging out on the weekend. So old T-shirt, hair back and in a claw, bra straps were showing. She was just incredibly casual in terms of her physical appearance. It took me almost like a little bit of a step back to reevaluate and think, "Oh, this is the same person, but she actually just presents so differently.
 
-(00:53:54):
+**Ada Chen Rekhi** (00:53:54):
 So then I took the step after we met and I gave her that feedback in one of our next coaching sessions where we invited each other to give each other feedback. I shared a lot of my impressions with her and I told her, "I respect you so much as an operator. I want to tell you that in the physical meeting that we had together, there was this disparity on how I would've potentially perceived you when I first met you in person versus what I've come to know about you from the months that we spent together."
 
-(00:54:27):
+**Ada Chen Rekhi** (00:54:27):
 Her reaction was like, "Oh my God, Ada. No one has ever connected the dots for me. Thank you so much. It has never explicitly been told to me that some of these elements which you describe, and they're very easy for me to fix and I'm motivated to fix them, are things that might actually trigger certain impressions or biases. No one's actually said it to me before, and I'm about to go into fundraising. It's actually super helpful for me to hear this, that these are controllable elements of my physical attire or my appearance that might actually just affect the way that people perceive me. And then it gives me this extra hump to get over, in terms of getting to this point of credibility for them to see me as a seasoned operator that I am." She took it so well. But what was interesting about it was actually that she'd made it all this way in her career. She'd even raised funding, and no one had ever given her this feedback.
 
-(00:55:21):
+**Ada Chen Rekhi** (00:55:21):
 So this is, I think one of the big challenges of being a woman in Silicon Valley because getting to an executive role or getting to a funded founder role, it's like an Olympic level sport. You have to get all the way through the funnel and become one of the few that are really chosen to do that. But the difficulty of this game is that no one tells you the rules of the game. You actually don't really know what are the rules on how to get intros or give intros. What's the right way to follow up? What are the impressions that people have about you? It turns out that in a career context, it's so unsafe for your manager to turn to a young woman on the team and say, "Here, let me give you feedback on your physical appearance, and how it affects your competence and how you're perceived in the workforce." That the vast majority of them will just never do it because there's no winning, which is similar to the feedback that I got.
 
-(00:56:16):
+**Ada Chen Rekhi** (00:56:16):
 SO where I lean in is to say, we're not powerless and there's something that all of us can do if we're in a position where we feel like not even about being female, it's about being perceived as too young or too old, too tall, too short, not the right race. Whatever reason that you feel people may be disqualifying you or not seeing you. We're not powerless, even though this game is rigged. We can study the game, we can help each other, and we can actually start to call out some of those rules and then find ways around them. In this case, for the founder in this example, she really turned to her friends and did a mini makeover and amped up her appearance.
 
-(00:57:03):
+**Ada Chen Rekhi** (00:57:03):
 And she came back and she reported, "A lot of people have been giving me really positive feedback, that something about me feels more confident and more energetic, and they can't figure out why." But actually, she was getting a ton of people noticing that something was really different about her in a positive way simply because I was in this great position as her coach to give her some of these pieces of hard feedback that she had never heard before. So it's really on us to try to find those and then try to adapt ourselves to play that game if you want to play at that level.
 
 **Lenny** (00:57:33):
@@ -433,13 +432,13 @@ That's great.
 **Ada Chen Rekhi** (01:00:30):
 ... eating your vegetables is really this idea around how little kids don't really develop an appreciation for vegetables until they're 10 or 12 exposures in. So the researchers say, "Expose kids to vegetables 10 or 12 times, even if they don't like it, because that's what it takes to get someone to like something." So when I think about career strategy and when I think about improving yourself and I think about how do we look for some of the hard feedback, eating your vegetables is this really important component of it because it's about how do you identify dislike for something because you're bad at it or you're new to it or you've never done it before, compared to genuine dislike where you've done it and you really don't like it. So to make it a little bit real, if we think about the world of podcasts, Lenny, I think it's something like 75 or 80% of podcasts never make it past the first podcast.
 
-(01:01:25):
+**Ada Chen Rekhi** (01:01:25):
 You have to do things a number of times before you really develop an affinity for it. Because the first time you do it, you're just not going to be good. So my mini example of that was early on in my career, I was really awkward and not very good at networking. I moved to Silicon Valley and one of the things that people told me about Silicon Valley was that it's really important to grow your network. It's all about the people. Totally agree about that. However, I didn't know anyone, and I didn't really understand this networking thing. So I gave myself this rule where I had to go out once a week for a couple of months, go to an external event, and I would count out 10 business cards. And the rule was, I had to hand out all 10 of those business cards by introducing myself to people that were new, and touch the back wall of the venue of that event and then I could leave.
 
-(01:02:15):
+**Ada Chen Rekhi** (01:02:15):
 I did that a couple of weeks in a row, and it was horrible. It was really awful, but it got a lot better. What I realized about that was actually two things. One that, as I started going and I saw familiar faces, it became a lot easier for me to just break in and meet people, just by seeing who people I knew already were talking to. And then second, I got a lot better at just breaking in and introducing myself and understanding how this intro and networking thing worked in terms of meeting people and moving through a crowd. Some of those relationships now from that first job and those first couple months are pretty much foundational to the network and the people that I know today. So it really paid off for me because I really focused on eating my vegetables and powering through that initial discomfort.
 
-(01:03:00):
+**Ada Chen Rekhi** (01:03:00):
 So to title back when it comes to thinking about how do you progress in your career, think about the obvious things that maybe you're not very good at, and then think about what are some of the actions that you can do to be very deliberate and intentional about practicing it to get to the point where you have some faculty at it because it's just really important in some cases to be good at certain skills.
 
 **Lenny** (01:03:24):
@@ -478,13 +477,13 @@ Go on.
 **Ada Chen Rekhi** (01:07:23):
 ... I think it really just goes back to what I was talking about earlier where being a founder is such a traumatic and crazy experience with all these intense highs and lows and lack of structure that when you throw romance into the mix, it's just this really volatile combination. So what I've found is that it seems like it either goes really well or it goes really badly, and there's no in between. And asterisks are there because we've actually had a couple of friends try it, and it's been such a mixed bag of results. So my personal experience is I love it. My partner Sachin, and I work really well together. And the main benefit that we have is that the active founding is such an active obsession that you spend so much of your time thinking about your business and the concepts of your business and whatever problem you happen to be facing.
 
-(01:08:11):
+**Ada Chen Rekhi** (01:08:11):
 That when I had this thesis of I want to be a founder too, we played it out and said, "Well, okay, now we're going to walk around being obsessed about two completely different things. We may never see each other, and so why not try the same thing?" So our first experiment was actually trying it together, and we were nuts. I actually had a 30, 60 and 90 day plan where we would have check-ins. And some of the explicit questions in the check-in, is this affecting our relationship? Because I just wanted to make sure we were putting our relationship first. It worked well for us to the extent that we've done two companies together. And then when we were at LinkedIn, we actually moved across multiple teams in the company and continued to be counterparts and product and marketing together. So it's been phenomenal. The thing that I would say really helps us in terms of making it a successful relationship was things that I think apply to anyone that's thinking about, should you work with a person and should you be a co-founder with this person?
 
-(01:09:08):
+**Ada Chen Rekhi** (01:09:08):
 We had a very, very good set of complimentary domains and skillsets, so we had really clear decision making rights. Sachin does product design and engineering. I focus on marketing, operations, finance, everything else on the business side. And because of that, it's really clear that we take input from each other, but ultimately who makes the call and who's driving and owning that project. So that was really helpful for us. And then the big part that I think is the murky Meyer for couples and maybe even for close friends working together is how do you engage in constructive conflict? How do you get to the point where you're attacking the problem and not each other? So if your partner comes to you and says that work was not good, that marketing plan or that product roadmap that you put together, not good, do you take it as the plan is not good and let's talk about what we can actually do to fix it?
 
-(01:10:06):
+**Ada Chen Rekhi** (01:10:06):
 Or do you take it as, "Oh, gosh, they think I'm not good. They think I'm too lazy. I saw that look that they were giving me." And take it as this personal offense. So the ability to be really truth seeking and take the most respectful interpretation when you're giving feedback to focus on trying to get to a smart good outcome that benefits the business, I think that's actually one of the most crucial things that you have to think about. If you're going to work with anyone. Much less your partner or a close friend on starting a company and what's really worked for us,
 
 **Lenny** (01:10:37):
@@ -559,7 +558,7 @@ Great. What are some products that you've recently discovered or use regularly, 
 **Ada Chen Rekhi** (01:14:14):
 Yeah. I can't go through this podcast without giving a shout-out to Notejoy. So Notejoy is a fast and focused notes app for individuals and teams. So that's the company that I work on. So I use it for everything from Noora product roadmaps to my coaching notes, to even prepping for something like this podcast. I use Notejoy all the time. Another one that I really use a lot is Captio. It's been around for a while, but it's a little iOS app. I don't know if it's on Android, but basically it's a blank notepad. You can dump your brain into it, and there's one button, and it emails it to you. So when I find that I'm really distracted, or I just want to remember something, I use Captio all the time just to quickly capture my ideas. And then I process it later in my inbox.
 
-(01:14:53):
+**Ada Chen Rekhi** (01:14:53):
 And then something that I just downloaded this week is Arc, the new browser. I'm actually really excited about its vision. I'm not sure if I'm going to work it into my workflow yet or how it fits in, but it's really beautiful and it's really cool to see someone iterating on the cluster that is browser tabs.
 
 **Lenny** (01:15:11):

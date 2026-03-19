@@ -17,7 +17,6 @@ I really believe in frameworks for things that helps drive extreme clarity. I wo
 **Lenny Rachitsky** (00:00:33):
 Today my guest is Naomi Gleit. Naomi is head of product at Meta. Other than Mark Zuckerberg, she's the longest-serving executive at Meta. She joined what was then called Facebook as employee number 29 and has been at Meta for almost 20 years. She's seen the company scale from 30 employees to the one and a half trillion dollar business that it is today. Naomi does very few podcasts and interviews and so I was really excited to chat with her and have her on this podcast. In our conversation, we dig into the many lessons that she learned from Facebook's early and legendary growth team, her superpower of taking really complex and gnarly problems and projects, simplifying them and delivering results. We also get into leadership lessons she's learned from Zuck, including his recent transformation into possibly the coolest CEO in tech. Also, why PMs are the conductor of product teams, some very tactical tips for running meetings, writing docs, working out, getting better sleep, and even how to get more protein in your diet.
 
-(00:01:31):
 **Naomi Gleit** (00:02:00):
 Thanks so much for having me. As I told you earlier, I refer your podcast all the time and so I can't believe I have the opportunity to actually talk on it.
 
@@ -30,7 +29,7 @@ I do that all the time. That's what happens when you've been at Meta for 19 year
 **Lenny Rachitsky** (00:02:42):
 Okay, good. I won't feel bad about that Then and then the last thing is just you've been at the center of some of the most foundational products that Meta and Facebook have worked on, including working on the early growth team and thinking about the early growth strategy. Basically you've been there from employee number 30 to today, a one and a half trillion dollars company, one of the largest companies in the world today. Very few people have ever seen this sort of growth and scale from the inside.
 
-(00:03:09):
+**Lenny Rachitsky** (00:03:09):
 First of all, I guess let me just ask this, do you ever reflect on this and just realize like, "Holy shit, what a journey I've been on. How wild."?
 
 **Naomi Gleit** (00:03:16):
@@ -45,20 +44,19 @@ Too busy.
 **Lenny Rachitsky** (00:03:59):
 I have to think about this. Yeah, I got to hit some goals here.
 
-(00:04:04):
 **Naomi Gleit** (00:06:54):
 Facebook as part of being an academic, researching Facebook, also being a Stanford student using Facebook. I was like, "I really want to work here." Facebook had just moved to Palo Alto. Mark had driven across country I guess, and arrived in Palo. Alto opened up an office at 443 Emerson Avenue or Emerson Street. It was right above the Jing Jing's Chinese restaurant in downtown Palo Alto and I just went to the office sort of cold called the equivalent of just walking into the office and seeing if there were any available jobs. There were not. I think I did that maybe five to 10 more times.
 
-(00:07:31):
+**Naomi Gleit** (00:07:31):
 Eventually, there was an opening to interview for Sean Parker's personal assistant. He was at the time I think the president. I did interview and I did not get the job. A few months later I found out about a marketing role that was available. And one interesting thing I haven't really talked about was I got an offer from Facebook. I also got a competing offer from LinkedIn, and so at that time I made the choice to go to Facebook because I was interested in the social networking aspect of it. Why was I so bullish on this website at the time it was www.thefacebook.com. Why was I so excited about this thing?
 
-(00:08:12):
+**Naomi Gleit** (00:08:12):
 I think it's because I definitely saw that there was product market fit. I saw that students at Stanford were obsessed with it, but it also had a long list of colleges that were really excited and on the waiting list to be accepted onto Facebook, and so there was this product market fit piece and also a huge demand from other audiences, other colleges, but our younger brothers and sisters were also sort of interested about Facebook and it seemed like it had this much broader appeal. So that's what happened. I got the marketing job. Cheryl also talks about when you are on getting a rocket ship, don't ask what seat. That was my foot in the door and here we are 19 years later.
 
 **Lenny Rachitsky** (00:09:02):
 I was just going to say that that's such a good example of what she recommends of if you can get a seat on a rocket ship, don't ask which seat. And I love the Sean Parker piece. I did not know that. That's hilarious. What a different life would've been if you got that job and went down that track.
 
-(00:09:18):
+**Lenny Rachitsky** (00:09:18):
 So a couple of takeaways here for people that are trying to pick where to work, what I love about your story is one is you just had so much. You just had confidence that this business would work and you just knew that you wanted to get on this rocket ship. You saw attraction. So that told you I guess that added to this confidence that this was going to work out. And then you said that you walked into the office kind of cold, not even cold emailing or calling, but cold arriving. Five to 10 times you said?
 
 **Naomi Gleit** (00:09:45):
@@ -70,19 +68,19 @@ Cool. I think that's such an empowering lesson of if you look at someone like yo
 **Naomi Gleit** (00:10:41):
 When I got to Facebook, I knew I wanted to build. As someone who wasn't really technical, I wasn't going to be an engineer or a coder. I wanted to work with the engineers and the coders to build products. I thought product management was the right function for me, and so my dream was always to be a PM and it wasn't luck as to how I ended up becoming a PM. I sort of took the same approach showing up at the office asking if there were any roles.
 
-(00:11:08):
+**Naomi Gleit** (00:11:08):
 By then, we had moved to 156 University and all of the PMs and engineers worked on the second floor, and I was working in marketing, like I mentioned, and I worked on the third floor and all the business functions worked on the third floor, and my goal was to be a PM. I ended up going, sort of the analogy, I went to the second floor most days after work, asked if there were any projects that I could help out with.
 
-(00:11:34):
+**Naomi Gleit** (00:11:34):
 It was very early days. There was always more to do than people to do it. And so eventually I picked up a few projects, helping with program management, giving my product feedback, and by the time that I actually applied formally to be a product manager, I had been doing the job voluntarily, almost informally for a few months.
 
-(00:11:58):
+**Naomi Gleit** (00:11:58):
 And I remember this because I had a seat on the third floor. I picked up all the stuff on my desk, put it in a box, walked down to the second floor once I got the job to become a PM. And when I got to the second floor, I distinctly remember everyone on the second floor standing and clapping. And so it was a big standing ovation. I'll never forget, Boz was there, by the way. I know Boz has been on your podcast, but even Boz was there sort of standing and clapping. And so I guess to the lesson that you were trying to extract from my story, I do think I sort of tried to create the luck by not giving up and just repeatedly cold calling or cold showing up or cold volunteering until I sort of was able to make it happen.
 
 **Lenny Rachitsky** (00:12:51):
 Amazing. Again, very empowering. It's not just like, "Oh, there's these people that just get lucky they land this PM job." It's like you landed at the company. I want to be a product manager, which is interesting. Most people don't grow up in I want to be a product manager. That's like a rare thing people even want, especially that early on. So it's interesting that you already knew that, but you basically did the job. You did the job of PM before you had the job, and by the time you actually asked for it, you've been doing it for a long time and you could show, "Hey, look, I'm actually good at this. I can do this job." Awesome.
 
-(00:13:22):
+**Lenny Rachitsky** (00:13:22):
 By the way, I love the Boz connection. I'm finding that Boz is connected to the most guests of this podcast in so many different ways.
 
 **Naomi Gleit** (00:13:29):
@@ -106,7 +104,7 @@ What does that mean? What do you do at Meta today? How would you describe your r
 **Naomi Gleit** (00:13:52):
 There are a few thousand PMs at Meta. They do not all report to me. I would say a few hundred of them report to me on the teams that I directly manage, but I feel responsible for the entire PM community at Meta. There are things that we do centrally, things like PM performance, PM culture PM onboarding and training, and that's the kind of thing that I look out for.
 
-(00:14:16):
+**Naomi Gleit** (00:14:16):
 Obviously I wanted to be a PM. Head of product is my dream job. I am deeply supportive of the PM function, and so I really care and I think PMs are a huge point of leverage in a company for how we can actually get stuff done and help accomplish the company's goals. And so I sort of focus on PM as a really important exponential lever for doing that.
 
 **Lenny Rachitsky** (00:14:45):
@@ -121,7 +119,7 @@ So you've known Zuck for over 20 years at this point, and I just have to ask a f
 **Naomi Gleit** (00:15:22):
 So I've always said that there is the biggest gap of anybody I know between what people think of Mark and who Mark really is. And so I think this is the Mark that I've known for the past 20 years and the world is finally getting to see what I've been lucky enough to see. And that gap that we've talked about is really starting to close.
 
-(00:15:46):
+**Naomi Gleit** (00:15:46):
 How did we get here? I always say Mark is a learn it all, not a know-it-all. He is the fastest person at upskilling of anyone I've ever met. He used to do these annual challenges. One year I did them with him, it was learning Chinese, and within a year he was able to basically achieve an eighth grade fluency in Chinese. And that's just one example. Obviously, he's gotten incredibly great at guitar, MMA, a lot of his passions, but he's also gotten a lot better at some of the professional skills. And I think negotiation, public speaking is one of those. I think before in the early days, it just wasn't something that he was very comfortable with. He's talked himself about coming across as a little scripted. I think he was not confident and pretty careful about how he showed up and he's upskilled here. He's just gotten a lot more comfortable, and so people are able to see who he really is.
 
 **Lenny Rachitsky** (00:16:44):
@@ -148,13 +146,13 @@ I love that. Is there something about Zuck that you know that most people don't 
 **Naomi Gleit** (00:17:37):
 The one thing I would say about Mark is I think people know he's married. He has three daughters. He's a really great dad, he's a really great husband. I would say he's also a really good friend. Maybe that's something that I can sort of speak to from experience. He's just an incredibly thoughtful friend. There was a period in my life, I think it was 10 years ago when I was going through just sort of a really hard time. I had come out of a breakup, but Mark saw that I was having a hard time. He asked me if I wanted to volunteer to teach a class in East Palo Alto after their school day.
 
-(00:18:15):
+**Naomi Gleit** (00:18:15):
 And in retrospect, it's pretty funny, but Mark and I taught a class about how to build a business. So you had the CEO of Meta teaching this class to a bunch of middle school students, and we got really close to them through that process. We made some really important mentorship connections. For years, we met with them. I think we still continue to, even though they've now at this point graduated from college and have real jobs.
 
-(00:18:43):
+**Naomi Gleit** (00:18:43):
 But one of the lessons that we taught during that class that I remember Mark distinctly writing on the whiteboard, or not the whiteboard, there actually was chalk, it was with chalk on a chalkboard with the four life lessons. That was one, and I kept these for myself as well, love yourself. Two, only then can you truly serve others. Three, focus on what you can control. And four, for those things never give up.
 
-(00:19:12):
+**Naomi Gleit** (00:19:12):
 And that was sort of his life lessons, four steps to how to approach life. And we actually made stickers for these four steps that the students could actually put on their composition notebooks as a reminder. And I think obviously that has really helped me over time, but I think that in that you can see some of what I think we all see in Mark, for example, for those things never give up. He has that aspect of him and it makes sense. For me number three is really the hardest, which is focus on what you can control. I think I probably think I can control more things than I actually can.
 
 **Lenny Rachitsky** (00:19:53):
@@ -175,19 +173,19 @@ Okay, cool. So he's got the small group that he calls it and it's essentially is
 **Naomi Gleit** (00:20:47):
 Sure. So I think the first thing is small group is sort of the leadership team. It's the leaders working on the most important projects at the company, sort of independent of reporting structure and stuff. It's like who are the leaders on the big most important projects or functions? They will be represented in small group.
 
-(00:21:08):
+**Naomi Gleit** (00:21:08):
 What makes this group unique? A lot of them are people like me, people that have been there for a very long time. So I think the tenure of small group is really rare. Why I think that's important is you have a lot of people that are motivated by mission rather than climbing the corporate ladder at this point. And so there are a lot of what I call disagreeable givers.
 
-(00:21:34):
+**Naomi Gleit** (00:21:34):
 So just to back up, I don't know if you've heard this framework, but I think I learned this from Adam Grant during an executive learning and development session, and he was saying that if you think of a two-by-two, there's people who are agreeable and disagreeable, and then there's people who are givers and takers.
 
-(00:21:52):
+**Naomi Gleit** (00:21:52):
 And the most dangerous kind of person to have in an organization is an agreeable taker. And what that means is an agreeable person, super nice, everyone likes them, really easy to get along with, but they're a taker and maybe their motivation is more self-interested rather than what's best for the company, which is how I would define a giver. And the most precious person in an organization is the disagreeable giver. Those are the people who are really motivated to do what's best for the company, but they can be a little bit disagreeable in the sense that they may not say what you want to hear. They may push back on things, they may fight for things. And so I think small group is characterized by a lot of disagreeable givers and I think that's really important for an organization.
 
-(00:22:41):
+**Naomi Gleit** (00:22:41):
 One thing I think Mark has done really well in general is just have a culture, including on his leadership team, of people who give him feedback. I think a lot of times as you get more successful or as you have more fame or if you have more wealth, you lose having an accurate feedback loop. And people may not want to be a hundred percent honest with you for various reasons. And Mark has tried to ensure that he himself has an accurate feedback loop, or we as a company have more of an accurate feedback loop by surrounding himself and our leadership team and creating a culture of giving direct and honest feedback. So that's some of the unique properties of small group.
 
-(00:23:25):
+**Naomi Gleit** (00:23:25):
 From a process perspective, we have one weekly sort of strategic meeting. It's more open-ended, there is time for discussion. It's longer and it's sort of more unstructured. We also have one weekly operational meeting, which is highly structured where we go through all of the priority projects. The person who owns each of the projects will actually speak to the weekly updates for that project. And it's very operational and tactical.
 
 **Lenny Rachitsky** (00:23:55):
@@ -235,7 +233,7 @@ Yeah, I'd love to. That's exactly where I was about to segue since you brought t
 **Naomi Gleit** (00:26:30):
 Sure. So yes, seven friends in 10 days was a thing. 10 friends in 14 days was also a thing. They're the same thing, they're just different points on a retention curve. I would say the key insight here is when we started the growth team, I think we were pretty focused on acquisition. We had a notion though of growth accounting, which looks at what's our net growth every day? And that would look at the number of new users that registered minus the number of users that actually went stale. So after a 30-day period, that's how we define it, they no longer logged in. And then plus the number of users that resurrected, which is after 30 days they came back. And what we found was the churn in resurrection lines were actually much larger than the new user line, which implied to us that retention and driving those two lines was actually our biggest lever to drive net growth.
 
-(00:27:22):
+**Naomi Gleit** (00:27:22):
 And so while we were focused on acquisition, a lot of our focus shifted to be around engagement and retention. How do we drive engagement and retention? We look at the variables that correlate most with that outcome. What we found was friending. And so those two magic moments, having seven friends in 10 days or 10 friends in 14 days really just map to when we feel like your likelihood of being a retained user goes up because you've seen the value in Facebook. And it makes sense, Facebook is much more compelling if you have 14 friends. And the other thing around 10 or 14 days is we wanted it to happen quickly, we wanted to have you experience the magic moment soon after you had registered on the site to prevent you from churning and then us having to resurrect you again.
 
 **Lenny Rachitsky** (00:28:17):
@@ -244,10 +242,10 @@ One of the most interesting lessons from this activation metric that people talk
 **Naomi Gleit** (00:28:48):
 Totally. And that was Danny Ferrante who really came up with the growth accounting framework, which I guess is quite obvious, but the plus new minus stale plus resurrected. The thing that I feel like may be valuable for PMs and is one of my Naomi-isms is I think what the growth team really pioneered was being data-driven and product-driven, especially in an area that was historically more of a business function. So I think at that time a lot of the growth in new users was expected to come from marketing or comms, whereas the insight that we had is actually the product is the biggest lever to drive growth, and that means we should have a product and engineering team working on optimizing things like the registration flow, the invite flow, the new user onboarding, getting you seven friends in 10 days.
 
-(00:29:43):
+**Naomi Gleit** (00:29:43):
 One of my Naomi-isms is really understand, identify, and execute. That framework came from 2009 where the growth team at the time, it was fledgling and it just started, was focused on only instrumenting data. And Alex often wears a shirt that says, "I guess when you can know." We just didn't have the data that we needed to make informed decisions to know really what were the biggest levers to drive growth. And so in 2009 in January, we basically stopped doing anything on our roadmap except data instrumentation. And that's when we instrumented every step of the registration flow, instrumented every step of the news or onboarding experience. We knew where there was drop off. And so we understood, which allowed us to identify what were the key opportunities to drive growth and maybe, hey, it's increasing friending in the user experience or 20% drop off on registered users at the email confirmation step, how can we address that? These are the opportunities that we identified and then we would execute by building products.
 
-(00:30:50):
+**Naomi Gleit** (00:30:50):
 So having this data-driven product-driven approach to what I think historically was more of a business responsibility at a company was sort of the special sauce of the growth team. We eventually extended that approach. I think that approach started with the growth team, but we extended to other areas. So for example, one of the projects that I took on after growth was social impact. And instead of what I think a normal company might do, which is start a corporate social responsibility wing, we decided, no, we're going to take a data-driven product-driven approach to driving social impact. Instead of having a foundation that's distributing money, we're going to build a product that actually raises money from our community. And many years later we've raised billions of dollars from the community for charity. So that's sort of the approach that I think is unique about the growth team that expanded to other areas and that I think that the company in many ways has taken to most of the problems that we face.
 
 **Lenny Rachitsky** (00:31:55):
@@ -262,7 +260,7 @@ Settler.
 **Naomi Gleit** (00:32:27):
 Okay. Yes, I definitely remember this, yes. And social impact is just one thing that I think I'm really proud of. And again, remember social impact used to be a business thing. You would create this corporate social responsibility part of the company that was very separate from the product and engineering team.
 
-(00:32:48):
+**Naomi Gleit** (00:32:48):
 Another thing that we did in the early days was there was a juncture where it was like, "How are we going to translate this site?" And I think we could have taken more of a non-technical traditional approach and had professional translators translate the entire site into the different languages, and instead sort of what the growth team suggested was why don't we build a version of Facebook that allows you to make translations in line? And so the community of people using Facebook at the time who actually knew the product the best could actually insert translations and there was a whole system that we built around how to up-rank the best translations and down-rank, sort of like Wikipedia. And to this day, we have over 100 languages supported. So we're always trying to find these product technology solutions to these sort of traditional problems.
 
 **Lenny Rachitsky** (00:33:39):
@@ -277,10 +275,10 @@ I want to come back real quick to the activation metric because it's something t
 **Naomi Gleit** (00:34:19):
 I think the majority of the value is in the latter, is just having extreme clarity around the goal and that allowed everybody to work towards optimizing the same goal. You're right, we did sort of just pick a point on the curve. I think it could have been any of those. And indeed, as part of preparing for this, I was like, "Was it seven friends in 10 days?" I had to go back and I asked a few people that I worked with back in the day and they were like, "Well, I thought it was 10 in 14." I mean, I think it doesn't matter, it's just that we picked one of them and what mattered there was we had the same goal, what mattered was that it was a retention goal or an activation metric.
 
-(00:34:59):
+**Naomi Gleit** (00:34:59):
 And one of the most important things that actually came out of having that goal was building a new user experience. Believe it or not, when we first launched Facebook, I wasn't around then, but in the early days of when it was just a college site, we didn't need a news or onboarding. We didn't need to explain to people that they had to find their friends. They were sort of automagically connected to everyone on the college campus and sort of knew how to use this product, it felt very intuitive. Again, we were college students building a product for other college students. They were sitting next to each other in libraries or at desks and sort of through osmosis understanding how the product worked.
 
-(00:35:38):
+**Naomi Gleit** (00:35:38):
 It was more when we launched the ability for teens to register and then work networks, and then in 2006 open registration where we started getting all kinds of people with any email address, before it was .edu or a microsoft.com email address that was required in order to sign up for Facebook and then anyone with any email just could register including people like my dad and my grandma that we realized, wow, in order to get people to this magic moment, how are we going to do that? What's the most effective way that insight resulted in building a new user experience? I remember it was just like step one, upload your profile picture. That was really important so people could find you and know who you were. Step two, find your friends. That's where a lot of the contact importing and people you may know and, "Here are other people at your school and here are mutual friends." That step in the news or experience ultimately became one of the most important drivers of that activation metric that we talked about.
 
 **Lenny Rachitsky** (00:36:40):
@@ -289,7 +287,7 @@ I love that you shared that, such a recurring theme on this podcast, the power o
 **Naomi Gleit** (00:36:55):
 I know. I mean, I remember the day where I was like, "Do we need to explain to people how to use this? Is it not obvious?" And it's like my dad's like, "I don't understand this whatsoever." My dad would go on to become Facebook's biggest power user because I always beta tested everything with him. But that was not obvious to us at the time in 2006 that we had to explain to people how to use Facebook.
 
-(00:37:25):
+**Naomi Gleit** (00:37:25):
 And again, remember that it's fun talking about this because obviously the product has evolved so much, but the principles are relatively the same. It was thefacebook.com, eventually it became facebook.com, but eventually we built a mobile app and then it was mobile first product, and then it was about mobile photos, and then it was about mobile videos. So over time, the technology has really changed, but the core use case that we really need to educate people on, which is how to connect with their friends on Facebook and whatever iteration or product is the same. And so obviously we still have an onboarding today and it's relatively the same principles, like get a profile picture and find your friends.
 
 **Lenny Rachitsky** (00:38:12):
@@ -298,19 +296,19 @@ Along those same lines, just maybe a last question around the growth stuff that 
 **Naomi Gleit** (00:38:36):
 Well, definitely the understand, identify, execute. I would just ask yourselves, do you have the data that you need to know what you need to do on growth? And if not, definitely take the time to instrument that data.
 
-(00:38:49):
+**Naomi Gleit** (00:38:49):
 The thing that, I think we were relatively lucky, I talked about why I was bullish on Facebook in 2005 even was because there was product-market fit. And so for us growth, as much credit as we give to the growth team, I'm actually not sure how much credit we deserve and how much incremental growth we drove above and beyond the fact that this was a product that had product-market fit and we benefited in a huge amount from having high demand for the product.
 
-(00:39:23):
+**Naomi Gleit** (00:39:23):
 So at every step, and I talked about the growth team, the projects that we were working on were really at a high level around removing barriers. There were macro barriers, like the first project I worked on was high school students on Facebook, which is an interesting story in and of itself because at that time we almost created a separate website called Facebook High just to keep them separate from the college students. But at that time we were like, "No, this is one graph. This is one community. College students have friends and people they're connected to of all different ages. Why bifurcate the graph?" And obviously we've maintained that principle ever since.
 
-(00:40:04):
+**Naomi Gleit** (00:40:04):
 But it was about removing barriers. So you had to be a college student, then you had to be a high school student, then you had to be in a work network, then you had to have any email address. One of the next projects I worked on was not everyone has access to a smartphone, how can we remove the barrier of having access to a smartphone and building more of a rich Facebook experience for someone that was using a feature phone or a lower-end device? Internet.org, what about removing the barrier of having access to the internet or being able to afford a data plan? And so those are the macro barriers that thematically the growth team has worked on.
 
-(00:40:40):
+**Naomi Gleit** (00:40:40):
 What I would say is maybe applicable is really the micro barriers. All of the work that we did on growth around optimizing the flows were really about removing micro barriers. One of the things that I thought was just so elegant was after we did that 2009 instrumentation of all the flows, the product flows relevant to growth, what we found is 20% of people aren't actually confirming their email. We tried sending them an SMS, so maybe they would confirm the SMS instead. What we found was a lot of people are actually still clicking on notifications that they're getting, but because it wasn't the specific confirmation email, we weren't able to confirm the account.
 
-(00:41:21):
+**Naomi Gleit** (00:41:21):
 And so what we did was allow people to get notifications even as an unconfirmed account, and then if they clicked on any of those notifications, that would count as an account confirmation as well because they proved ownership of the email. It's just removing a micro barrier of having to go find the confirmation email, click it before you can do anything on the site. So I do think we've been relatively lucky in having a lot of high demand That meant that we could focus on just removing micro barriers. And then on the growth team, a lot of the iterations and optimizations were about removing just sort of friction.
 
 **Lenny Rachitsky** (00:41:56):
@@ -328,22 +326,22 @@ Yes.
 **Lenny Rachitsky** (00:43:32):
 Love that. And I think that's really freeing to a lot of people because they're like, "Oh, we don't know if we're going to be as perfect about this versus let's just drive some growth and get people who are good enough thinking on that." Okay, great.
 
-(00:43:45):
+**Lenny Rachitsky** (00:43:45):
 You mentioned Naomi-isms, I want to segue to that. So let me first read a quote. So I asked Adam Mosseri, who is Head of Instagram, what to ask you. I know you guys work together on a bunch of stuff. Here's how he described you, "Naomi is called the conductor here at Meta. She has an incredible ability to handle the most complex projects and problems and bring the right people together to simplify and solve them. She is very firm yet kind. Her standards are extremely high, and she sets the bar." Also many other people that I messaged said very similar things about you, about how you're incredibly good at taking very complex problems and getting shit done, getting them done, simplifying them and getting them done.
 
-(00:44:27):
+**Lenny Rachitsky** (00:44:27):
 So I want to spend some time understanding what you've learned about how to do this well. What are the skills you've collected that allow you to take really complex problems and get to a solution, stay kind but firm and take on these really hard challenges? So maybe just broadly, I'm curious, what are some of these skills that you have built that allow you to do this?
 
 **Naomi Gleit** (00:44:51):
 Yeah, well also that's very kind of Adam. I adore Adam obviously, he is one of the tenured people in small group and I've actually gotten the opportunity to work even more closely with him than usual. We recently launched something called Teen Accounts and Adam and I worked very closely on that.
 
-(00:45:10):
+**Naomi Gleit** (00:45:10):
 In terms of how I do the things people say that I can do, I really rely on Naomi-isms. Like I said, and actually I refer your podcast out a lot because there isn't just a PM university that I can send people to, there isn't a formal training that people can get to become a product manager, and that's where Naomi-isms came from. It was stuff that I learned on the job from other people, including from Adam, that I found myself repeating over and over again. "A good PM looks for a way to make that more efficient," for me, that was writing them down, people started calling them Naomi-isms. I started sharing them internally. And then I think two years ago, I also started sharing them externally.
 
-(00:45:52):
+**Naomi Gleit** (00:45:52):
 Adam referred to me as a conductor, that's one of the Naomi-isms, in my role as Head of Product, I want to educate the PM community about what is PM? It's the most common question I get from PMs and non-PMs, "What do PMs do? What makes a great PM?" And what I say is a PM is a conductor. It's as though the team that you are a PM on is an orchestra. There are many different functions in your team that includes legal policy, comms, data analytics, engineering, design, much like there are many different instruments in an orchestra. And as a PM, your job is to make sure everyone's playing their part correctly, every section in the orchestra is playing their part, but at the same time, they're playing together, they're unified in the music that they're producing and that they're playing at the right tempo.
 
-(00:46:48):
+**Naomi Gleit** (00:46:48):
 And a lot of times I think people use music analogies or vocabulary to describe the work, and that includes things like people being in harmony, like a good team, a good PM, a good orchestra is in harmony, they're in sync, they're at the right tempo, they have the right cadence. That's sort of how I imagine what a PM does at work. Important characteristics are the PM is not the star of the show. Indeed, conductors don't even say anything during the performance. And also, I would at the same time give PMs little metronomes and conductor wands. This was something that I used to do when we were smaller., Just to sort of take the analogy way too far.
 
 **Lenny Rachitsky** (00:47:29):
@@ -355,11 +353,10 @@ Oh yeah, just to wave around. Yeah, I love that.
 **Lenny Rachitsky** (00:47:35):
 I would love a conductor wand.
 
-(00:47:38):
 **Naomi Gleit** (00:48:57):
 So PM as conductor is sort of how I describe the product management function, but one of the key Naomi-isms that I think is really critical to getting stuff done is what I call extreme clarity. I think our jobs are super hard. Extreme clarity means everyone's on the same page. It definitely doesn't mean that they all agree with each other, but they just have the same understanding of the facts. So we can disagree, but we all believe in the facts, which is that there's A, B, C, our options are X, Y, Z and here are the trade-offs 1, 2, 3. That kind of shared understanding is what extreme clarity is.
 
-(00:49:36):
+**Naomi Gleit** (00:49:36):
 That came from a place of just being in many meetings, on many emails, in many situations where I felt like we actually agree on something, the nature of this conflict is a result of misunderstanding. And that seems like an incredible waste of time. And so we want to have extreme clarity so we can just focus our conversations on things when we actually agree, not when we are misunderstanding each other. There are a lot of tactics that I use to drive extreme clarity.
 
 **Lenny Rachitsky** (00:50:03):
@@ -374,7 +371,7 @@ Yeah, I was going to ask how do you do that. That sounds great. How does one get
 **Naomi Gleit** (00:50:07):
 So another name I'm using is canonical everything, so that includes canonical nomenclature, I often talk about canonical nomenclature. One way to ensure extreme clarity is we have the shared vocabulary. I've been in a lot of situations where people are using the same or different words to describe the same or different things, which results in talking past each other. One of the most egregious examples of this is when I was working, I was in a conversation around how our reviewers and global operations were performing, and we were using consistency and accuracy interchangeably. Consistency refers to how often different reviewers agree on the decision. Accuracy refers to how often the decision is correct according to ground truth. Those are very different things. We don't want to optimize for consistency because you could be consistently wrong. We want to optimize for accuracy.
 
-(00:50:56):
+**Naomi Gleit** (00:50:56):
 And so that is what canonical nomenclature is literally writing out all the words in their definitions, so when we communicate, we are using the same vocabulary. I really believe in visuals. I think sometimes just having a conversation or a big meeting where people are talking, I'm just not very auditory, I'm a very visual person, it's hard for me to follow along just by listening. I will often have a visual in a meeting. I will leverage that visual to literally real time edit what is being decided. For example, if we have multiple options, I will edit the slide that's being projected to say, "We decided on option one, here are the next steps, 1, 2, 3." A lot of times people are saying, "That's not what I heard. I heard this as a next step, or I heard that as a next step." I love that because that avoids leaving the meeting and being like, "I don't know what we agreed to. I heard this, you heard that." No, actually we haven't agreed upon set of decisions and next steps that we all real time edited and looked at together.
 
 **Lenny Rachitsky** (00:51:54):
@@ -401,10 +398,10 @@ We got a ways to go.
 **Naomi Gleit** (00:53:18):
 When I had a face bursary, along the years people have given me posters and the posters say these Naomi-ism, so extreme clarity is one, canonical everything is another. I think people really associate me with canonical, canonical, canonical. I always want a canonical doc. This came from a place of me I work on a lot of different projects, a lot of times I'm ramping up mid-project, I'm like, "Where can I learn what I need to learn about this project?" I ask five different people, get five different answers, that is unacceptable. Everyone should know exactly where the canonical doc is. That's the one place I can go to get all the information I need about a project and it will link to all the other docs. Of course, I'm sure there's hundreds of docs associated with the project, but there needs to be one canonical doc, and that canonical doc really has to have the basic information that you need to know.
 
-(00:54:05):
+**Naomi Gleit** (00:54:05):
 For any project, the basic information that you need to know is what are the discrete areas of work, I call those work streams, this is pretty obvious. Who are the owners on those work streams? So for every work stream there's an owner. Again, it seems pretty obvious. Sometimes I'm like, "Who's owning this?" And it's like people don't know. That's why I think it's very important to have a single-threaded owner. We used to call this a directly responsible individual or a throat to choke. We obviously don't say that anymore. Single-threaded owner, every work stream has a single-threaded owner. Sometimes work streams are really big. You have sub work streams underneath them. Everything canonical needs to recurse, so you should have an owner or an STO for the sub work stream. The other things on the canonical doc are what is the process by which the people on this team work together.
 
-(00:54:54):
+**Naomi Gleit** (00:54:54):
 I hate pairwise conversations. I feel like they're a waste of time. I feel like you could have four conversations with four different people or one conversation with all four people. Everyone has the same context. Ideally there's a visual in that meeting and you real time edited it, there is extreme clarity. The canonical doc will have what is the canonical meetings that people have, what is the canonical email list that you're going to use, what is the canonical workplace chat. Let's not reinvent the same audience 10 different times with different permutations of the people on the working team. Let's just have one canonical chat. And then often the canonical doc will have the canonical nomenclature. I really believe in frameworks for things that helps drive extreme clarity. A framework is best understood when there's a visual representation of the framework in my mind, and so we'll have canonical visuals and that's what I mean by canonical everything. So anytime I start on a new project, everyone knows to send me the canonical doc.
 
 **Lenny Rachitsky** (00:55:52):
@@ -413,7 +410,7 @@ I love this. If you come into a that you've given that's really gnarly and compl
 **Naomi Gleit** (00:56:12):
 A lot of times I'm simplifying. A lot of times there isn't a canonical doc and so I'll go through the process of creating that, but I think that really falls under the simplification thing. I often go into a project, everyone's operating at a PhD level, I'm coming in at a kindergarten level, and so I need to understand... It's almost like all of this complexity we're at a PhD level, I need to create the curriculum, go back to basic building blocks for the kindergarten level, how do I explain that and understand this project at a kindergarten level. It doesn't mean I want to oversimplify, that's not what a simplifier does. They're not oversimplifying, but what they are doing is identifying the most basic building blocks of a complex problem and then unfolding, or revealing or building on top of them additional complexity and details as you go along.
 
-(00:57:06):
+**Naomi Gleit** (00:57:06):
 And so sometimes I talk about a school pyramid, but I need to establish the kindergarten curriculum and then the elementary school curriculum and then the high school curriculum and then the college curriculum, and then we can operate at the PhD level. But oftentimes people on the project are at really different levels of understanding or complexity. And until we have what we call the school pyramid, the curriculums for every level of the project, it's really hard to make progress. A lot of times that process of simplification will often identify what are the most important things to deal with on the project.
 
 **Lenny Rachitsky** (00:57:48):
@@ -422,7 +419,7 @@ And so what I'm hearing is when you come into a project and the way you simplify
 **Naomi Gleit** (00:58:07):
 Yes, yes. Yeah, that is. And a lot of times what needs to happen in the project is sometimes there's a strategy or an execution issue and sometimes there's a people or a process issue. I would say 80% of the time I think it's a people or process issue. And that refers to not having the right people on the project, or having the right people but not having the right process by which they work together, a strategy or execution issue. When we get to that, I first try to tackle those or in general I think it's really important to have perfect execution. I want to make sure a project is perfectly executing, because only then can we really reevaluate whether or not this strategy is right or wrong. We're in the worst of all worlds where we are imperfectly executing and therefore, at the end of the day, the project might fail, but we don't know why.
 
-(00:59:02):
+**Naomi Gleit** (00:59:02):
 Is it because the strategy was right or wrong or is it because the execution was poor? The ideal case is the strategy was right and you perfectly executed on it. The next best case scenario is the strategy was wrong, but you perfectly executed on it, because then you learned the strategy was wrong. Revamp the strategy and try again.
 
 **Lenny Rachitsky** (00:59:22):
@@ -443,10 +440,10 @@ Maybe just following this thread a little bit further, what's the gnarliest proj
 **Naomi Gleit** (01:00:47):
 Well, Charles may be thinking of the most recent project that we worked on. I don't know if it's necessarily the gnarliest, but it's definitely one of the most cross-functional projects that I've worked on before. Basically every team at the company in some way works on youth. And last week we actually launched teen accounts, which was a very complex project. Again, it involved the Instagram team, the central youth team, the different teams working on various aspects of this, every function, legal policy, comms, marketing product. And I think we definitely leveraged a lot of these Naomi-isms. And just to give you a sense of what teen accounts is, it was basically putting all teens into the safest settings by default on Instagram. And the reason I'm working on this, I work across multiple teams at Facebook, so obviously Adam is the head of Instagram and I work closely with him on this, like I was referring to yesterday.
 
-(01:02:02):
+**Naomi Gleit** (01:02:02):
 But this is something, these teen accounts, is something that we are thinking about how we expand to the other apps that we have, including Facebook and WhatsApp and Threads. And I tend to work on projects that are across our family of apps and future platforms, and that's why I was involved in this. But basically what teen accounts does is put teens in these safest settings. It's super focused on trying to address parents' biggest concerns around their teens on social media. This has obviously been a really big topic. We've had a lot of these features and tools. What this launch did is simplify things, standardize things, and add a lot more functionality that gives parents control.
 
-(01:02:42):
+**Naomi Gleit** (01:02:42):
 I think the thing you really need to know is that for under 16-year-olds, if they want to change any of these defaults, they're going to have to get their parents' permission. And so it's interesting that we're really going to create an incentive for teens to get their parents involved and to actually set up parental supervision, especially because one of the default settings is a private account. So there's tens of millions of teens that currently have public accounts today that we are going to automatically transition to private accounts unless they get their parents' permission to stay public. And so it's a relatively big shift, fundamental change for how Instagram works for teens, and I would say one of the more complicated projects that I've worked.
 
 **Lenny Rachitsky** (01:03:28):
@@ -461,10 +458,10 @@ As a new father, I'm excited for you all to be working on these sorts of things.
 **Naomi Gleit** (01:04:00):
 Totally. And I think the goal of this launch was to orient ourselves and really there's a lot of complaints, there's a lot of different voices. I think we just are focused on parents. We think parents know best. Every kid is different and parents know their own kid the best. So that has been our north star in terms of the approach here. When I talk about teen accounts, as product people I think one thing that you would appreciate is the thing that I think is really important when it comes to teens on the internet is really having an understanding of how old someone is when they're using our apps. And it's important that we know how old they are because then we can put them in an age-appropriate experience. So now we have teen accounts, we want to put all teens into teen accounts.
 
-(01:04:49):
+**Naomi Gleit** (01:04:49):
 We all know sometimes teens lie. That's been the biggest feedback that we've been getting is teens are really smart, they're going to find workarounds, they're going to be creative, they're going to lie about their age. And as a product person, the way that I think this should really work is that instead of everyone entering... Teens use, on average, 40 apps, instead of Instagram and the other 39 apps that teens use trying to verify the age of the person using their app is for two companies to do this, which is Apple and Google, they do collect the age, they should make that available to developers. And we ask for information from the device all the time with user consent, can Instagram have access to your camera, can Instagram have access to your location information? Apps should be able to ask, can Instagram have access to your birthday? And that would, I think, elegantly from a product perspective, from a simplification perspective, from a privacy preserving perspective and what's easiest for parents, that would be the right product solution to solve this problem around age that we're all trying to grapple with right now.
 
-(01:05:56):
+**Naomi Gleit** (01:05:56):
 And there's a lot of stuff that we're doing. Part of the reason that this project was so complicated, and I mentioned the age team, is we're building classifiers to try to predict how old people are based on not just the age that they've stated, but based on who they're talking to, what kind of content they're looking at, what the age of the people they're connected to is, do we think that this is actually an adult like they say, or is it really a teen. And so we're doing a lot to try to predict age or prevent people from lying about their age, but I think this would be a really big win for the industry.
 
 **Lenny Rachitsky** (01:06:31):
@@ -479,10 +476,10 @@ So to close out this portion in this chapter of our conversation on Naomi-isms, 
 **Naomi Gleit** (01:06:54):
 A meeting is a high value and it's high cost amount of time, and then I want to make sure it's as productive as possible. What I will do is send an agenda 24 hours prior to the meeting. That agenda will include a pre-read. I've talked to people who if the pre-read is not attached to the calendar invite or associated with a meeting at least 24 hours in advance, they will cancel the meeting. That just goes to show we want everybody in the meeting to have full context, have read the pre-read. Often what will happen in the previous 24 hours is because we're all sending pre-reads on Google Slides, there will be a lot of conversation and questions that get hashed out leading up to the meeting. During the meeting, like I said, I think it's really important for a group of people to be looking at something and anchoring people on something.
 
-(01:07:48):
+**Naomi Gleit** (01:07:48):
 If somebody joins the meeting, say, five minutes late, they should know exactly where in the agenda you are in the meeting and what is being discussed based on catching up from the visual that's being projected. Usually a meeting can be and hopefully a meeting is really either is a decision meeting. So if there is a decision, I need three options and I need a recommendation that should hopefully help focus the meeting. And then, like I said, I will real-time edit the visual such that we document and have extreme clarity on what is the option that we agreed on and any next steps that we also agreed to.
 
-(01:08:28):
+**Naomi Gleit** (01:08:28):
 After the meeting, anyone who wasn't in the meeting, that's fine because within 24 hours post-meeting I will send the notes, reply all to the meeting invite and send the notes. So just tactically, I use the calendar invite as the canonical unit by which to handle all of this communication because a lot of times meetings are one-offs, there isn't an existing email or chat thread that maps perfectly to the audience of the meeting, so for me that is the meeting or the calendar invite. So I'll click on the calendar invite, reply all, include the pre-read, pre-meeting, and then do this reply all again post-meeting 24 hours with the notes and the decisions and the next steps.
 
 **Lenny Rachitsky** (01:09:11):
@@ -491,7 +488,7 @@ I love this. So many very specific tactics here. I love it. This is food for my 
 **Naomi Gleit** (01:09:29):
 Oh, one thing I forgot that I learned from Guy Rosen, he is our chief security officer, is when you have three options and a recommendation, in terms of evaluating the options, I don't love pros and cons. It's a flat list of text. It's hard to just get the big picture from that. Oftentimes we'll use a traffic light. That means that the three options are three rows. The columns in the table will be criteria by which to evaluate the options. Those could either be functions. So for example, if I have three options as the rows, column one could be the legal perspective, column two could be the policy perspective, column three could be the privacy or product perspective. Alternatively, the columns could map to different criteria like what we're optimizing for. So it could be the user experience, it could be the engineering feasibility, it could be the internal complexity, whatever are the criteria should be laid out in the columns.
 
-(01:10:31):
+**Naomi Gleit** (01:10:31):
 And then obviously it should be color-coded, red, yellow, green based on how it stacks up against those criteria. And what this allows is to get back to the point of the visual is you can quickly look at the three options, see where's the most red, and rule that out. Ideally, the recommendation has some combination of the more green or yellow than the other options. And then obviously within these cells you can spell out the specific rationale for the coloring. But I think this is a really good way to run a meeting and just create extreme clarity around how you're evaluating the options in a way that a flat list of pros and cons just doesn't.
 
 **Lenny Rachitsky** (01:11:12):
@@ -512,10 +509,10 @@ I love it. Final question, completely different topic. I saw a Wall Street Journ
 **Naomi Gleit** (01:12:44):
 People are always like, "What are you training for?" And I'm like, "I'm training for life." I have four musties, it is eat, sleep a long time, and exercise. Those are the things that I need in order to perform. And the other areas of my life seems pretty obvious, but until recently I actually did not prioritize sleep. My boyfriend is actually super into sleep and we have the Eight Sleep, we have eye masks, we have blackout shades, we have good sleep hygiene, and so I'm getting much better at that. But exercise is something that I've always been on top of. Alone time is also a musty for me because I'm an introvert, I need that time to recharge, otherwise I think I get weird around people.
 
-(01:13:28):
+**Naomi Gleit** (01:13:28):
 In terms of how I prioritize it, it's a non-negotiable or table stakes, every morning I have to work out. I am also lucky enough to work in an environment where I can wear workout clothes to work, which I often do. I think working out is sure the hour of the day that I'm doing my exercise, but I also view, like I said, life is a workout, performing at work is a workout. I need to be able to move. I need to feel comfortable. It's very physical, I think, especially if you're trying really hard to be a conductor, and I'm running around with a metaphorical conductor wand, I need to be able to move. A while ago, and that's what the Wall Street Journal article was about, I set a goal of doing five pull-ups. I'd read somewhere in an article that less than 1% of women can actually do. I think having a goal is really helpful.
 
-(01:14:22):
+**Naomi Gleit** (01:14:22):
 That's something that I worked on, and anyone can do this truly if you train for it. I think it's potentially more technique for me than strength per se, and I worked up towards that goal. I think exercise, in addition to all of the physical benefits, primarily has a mental health benefit I think for me. And also there are just a lot of lessons that I think I take from exercise. For example, I think being able to do five pull-ups taught me I can do hard things in this really narrow, measurable way, which gave me confidence in other aspects of my life.
 
 **Lenny Rachitsky** (01:15:01):
@@ -596,13 +593,13 @@ Because as you said, the PM's not making the thing. They're just helping each of
 **Naomi Gleit** (01:17:48):
 It's so great to hear somebody else talk about this too. Thank you. And I think that that is really how I view my role and what I do and I think maybe just hearing you talk about it reminded me why I think I put so much emphasis on just elevating the people on my team and the people around me and candidly, one of the development areas for me, and it could be downstream because I do have this analogy of how to be a PM, is that the growth feedback or the constructive feedback for me is really learning when to lead from the front more. Maybe when to be less of a quiet conductor that's really elevating the first chair violinist and be more front facing.
 
-(01:18:39):
+**Naomi Gleit** (01:18:39):
 I think a lot of my approach and my leadership style is really leading through the people on my team and helping grow them. And a lot of times I think that they're dedicated, they're experts, they know particular areas. Obviously as a head of product, I manage a portfolio of different projects of which each of them has the incredible leader on it. And so oftentimes I'm just really trying to lead from behind and help them be as successful as possible. But there is a time and a place when maybe that silent conductor needs to take more of a vocal and front facing role.
 
 **Lenny Rachitsky** (01:19:16):
 I know exactly what you mean. I had the same problem when I was a PM because there's always this fear that PMs in charge and telling everyone to do. And so I had the opposite of like, "Okay, and that's not me. I'm going to just let you do the things you think are best and I'll just make sure the best ideas come to the surface," and I have to learn exactly the same thing. Sometimes people just want you to point them in the right direction and make the decision in the end. And the best PMs are people that have the best opinions about what is going to work, how intuition of what users need, have strong product sense and all that stuff. I've had this post that I'm trying to work on along these lines where there's this reaction to PMs aren't the CEO of the product.
 
-(01:19:56):
+**Lenny Rachitsky** (01:19:56):
 They're just like... No, don't call yourselves that. I think it's the opposite. I think PMs actually should think of themselves as the CEO of the product, not in terms of they are in charge and can fire people and manage people, but they're the closest heuristic for what the CEO and the founder wants. They think of what does the business need, what is going to help the customers, what's going to help us grow? And I think the PM is the closest to that role and so I think it's important to think of that role as that even though you're not technically in charge.
 
 **Naomi Gleit** (01:20:25):
@@ -614,7 +611,7 @@ There's baggage there.
 **Naomi Gleit** (01:20:43):
 There's baggage there. I call it, there's something called the great non-technical. There was a period of time at Facebook where I think the PMs really had to prove their value to the engineers and show that we were not slowing things down with all this extra process. You can imagine an engineer hearing me talk about how to run a meeting and all the canonical docs and just be like, "What? This sounds terrible." So yeah, we had to prove that, but I actually do think the PM is the closest to really channeling what the CEO or the founder wants. Another thing that I've worked on and that I'm working on is really developing a much stronger first-party perspective. It's not enough for the PM to run this people in process that we talked about. Obviously I love that stuff. I lean that way, but at the end of the day, a PM cannot outsource their perspective or delegate their thinking through people and process.
 
-(01:21:46):
+**Naomi Gleit** (01:21:46):
 And so for me that has been a learning curve and I am trying to, as someone who's very consensus driven, I want to hear all the different opinions from all the different people. I can still do that. I can still through people in process talk to all the different folks working on a project, hear their first party perspectives and then use all of that to synthesize my own because it will be unique given my role on the team and just what I'm trying to optimize for and really make sure that I both develop that first-party opinion and communicate it clearly. And like you said, the best PMs I think can do it all.
 
 **Lenny Rachitsky** (01:22:27):
@@ -623,7 +620,7 @@ Just to follow this thread, one thread further, because this is something I thin
 **Naomi Gleit** (01:22:39):
 I'm lucky enough because I have a big team. I have someone who helps me schedule my time and I used to goal that person and goal our work together on just being as efficient as possible. But now what I am goaling that person and what we're trying to accomplish here is giving me as much time to develop a first-party point of view. And so what is the most effective way to do that? And for me it is having two to three hour blocks of time where I can actually sit, think, have space, but maybe something that's different about me than other people is its very, very helpful for me to talk to maybe one or two people, not be in a big meeting with 40 people, trusted people.
 
-(01:23:28):
+**Naomi Gleit** (01:23:28):
 I have an incredible person on my team that I talk to that I think really helps me clarify my thinking. And so to go back to the beginning, just I'm trying to find blocks in my day that I can spend time thinking and also within those blocks, they don't have to be alone time. They can also be scheduling my chief of staff and my head of data to bounce ideas off of as a sounding board because that is the process that I know best for me in terms of really developing a first party perspective.
 
 **Lenny Rachitsky** (01:23:59):
@@ -662,7 +659,7 @@ First question, what are two or three books that you've recommended most to othe
 **Naomi Gleit** (01:25:59):
 I really love narrative nonfiction, so I like the Eric Larson books. They're a very compelling and page turning way to learn about history. I recently read Devil in the White City and there was also one about Churchill's first year by Eric Larson. Another book that just the canonical book that I often recommend is Sapiens. I think he's a great example of what we talk about when we talk about simplifiers. He took a very complex subject, which is all of human history and tried to pull out the nuggets. I think his thesis that what differentiates humans from other forms of life is really our ability to tell and believe in myths or stories, and he cites money and religion as examples, but also there's a graphic novel version of Sapiens and so he almost has the PhD level and then he literally has the high school level, which is a graphic novel version.
 
-(01:26:57):
+**Naomi Gleit** (01:26:57):
 He also has Unstoppable Us, which I think is a kid's version, and so clearly here is someone who is a master. There's a James Clear thing that a friend, Shirley, told me about where it's like if you're a beginner, you have ignorant simplicity and intermediate has functional complexity, and then a master of a topic has profound simplicity. And that's what I feel like Noah Yuval Harari really has because he can go all the way up and down this cool pyramid in terms of explaining this really complex topic.
 
 **Lenny Rachitsky** (01:27:31):
@@ -827,7 +824,7 @@ I love it. Stand up into your fear and pressure is a privilege and learning thro
 **Naomi Gleit** (01:36:21):
 So believe it or not, I have Naomi.com. I know Boz has Boz.com. I bought that URL, I think maybe 20 years ago, 15 to 20 years ago from a farmer actually whose wife's name was Naomi rather, and his wife was not using it. And so I got it for quite a steal. And I'll just say that I've had other famous Naomis, much more famous and much more well known than I, who would like to have Naomi.com make offers for this URL. But I really like having just a home on the internet where I can put my Naomi-isms. They're also available on Instagram, Naomi Gleit.
 
-(01:37:03):
+**Naomi Gleit** (01:37:03):
 How can listeners be useful to you? I think Lenny, I mentioned this before we got on the call, I don't tend to do that much public speaking or talking about Naomi-isms. I did some of it two years ago when we first launched but I, as a result of being on the podcast and stuff, would love to do more of this. And so I think any feedback on what listeners would like to see or hear from me, questions that would give me a reason where I felt like it would be useful for me to do more on Naomi-isms would be super helpful.
 
 **Lenny Rachitsky** (01:37:37):
@@ -839,5 +836,5 @@ Thank you, Lenny.
 **Lenny Rachitsky** (01:37:47):
 Bye everyone.
 
-(01:37:50):
+**Lenny Rachitsky** (01:37:50):
 Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.

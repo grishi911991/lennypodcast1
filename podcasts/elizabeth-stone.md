@@ -17,7 +17,6 @@ We can't really have any of the other aspects of the culture, including candor, 
 **Lenny** (00:01:06):
 Today my guest is Elizabeth Stone. Elizabeth is chief technology officer at Netflix, and as far as I can tell, the first economist to ever be named CTO at a Fortune 500 company. Prior to this role, Elizabeth was vice president of Data and Insights. Before Netflix, she was vice president of science at Lyft, COO at Nuna, a trader at Merrill Lynch, and an economist at Analyst Group. In our conversation, we cover a lot of ground. We talk about how an economics background has helped Elizabeth in her career and why she expects to see more economists rise in the ranks of tech companies. She shares some of her secret sauce for rising so quickly at so many companies so consistently. We delve into Netflix's very unique culture of high talent density, radical candor, and freedom and responsibility. We also talk about the structure that Netflix has for their data and user research teams, which she believes is a part of Netflix's secret to success. We also get into what biking and triathlons have taught Elizabeth about life and how she brings that into her work and so much more.
 
-(00:02:08):
 **Elizabeth Stone** (00:04:41):
 Thank you. Thank you for having me.
 
@@ -45,10 +44,10 @@ Yeah. So I guess the question is just, do you think this is an anomaly and going
 **Elizabeth Stone** (00:06:41):
 Yes to the last question. That's the easiest of it. But one of the things I observed even with the focus on data science where I've been deeper for a period of time is that economics is a flavor of data science. So it is a set of technical skills for sure. It's a way of framing certain problems or solving challenges.
 
-(00:07:06):
+**Elizabeth Stone** (00:07:06):
 And so when I was first switching from economics into tech, it was before there was a lot of sort of the frenzy around data science that we've seen more recently and it was harder to make that argument that economics is a flavor of data science and maybe complimentary to other versions of data science. And I feel more strongly about that now that I've seen it up close. And so maybe by extension I would say just like I think data science can be helpful for a lot of different problems that you might not immediately think, "Oh, this is something that we should bring data to," I think that economics is generally valuable for a lot of different challenges and it's a useful perspective to add to things, especially in a business context and especially in how we want to simplify problems in a way that makes them feel tractable.
 
-(00:08:00):
+**Elizabeth Stone** (00:08:00):
 So I feel like that's been a benefit to me to have had that type of formal training and then bring that perspective or way of thinking to different roles. And so I don't know that many people at Netflix think of me as an economist, but I find it comes out in the way I think about things. So to the extent that that's true generally, I think it's useful in a lot of companies. And I feel like even since I made the switch towards tech, I've seen it become much, much more common to think about the value of having economists on teams.
 
 **Lenny** (00:08:32):
@@ -57,7 +56,7 @@ Just to pull on that thread a little bit more, is there something very tactical 
 **Elizabeth Stone** (00:08:42):
 Other than the dismal dry science of it all? So one example would probably be in an understanding incentives and thinking about unintended consequences. I think that that is true both in terms of internal leadership, so being part of a management team that's thinking about how do we clarify priorities or motivate a company or define the problems we want to solve. And then part of it is more externally oriented. How do we want to think about what Netflix is to consumers and how we want to think about competition?
 
-(00:09:24):
+**Elizabeth Stone** (00:09:24):
 There can be a rational way of thought, which is one version of economics of shouldn't rational intelligent people behave in the following way. And then there's the, well, if given certain incentives, what might you see that we didn't think was optimal or we weren't expecting to happen but could be a consequence or repercussion here? And so I think that that type of framing, I don't know if it's unique to economics in a way because it has elements of psychology to it as well and planning ahead has become really useful for thinking through cause and effect. So that has come up in a lot of different spaces in Netflix and in other roles I've been in.
 
 **Lenny** (00:10:08):
@@ -66,10 +65,10 @@ I was looking at your LinkedIn and looking at your career over the years. It see
 **Elizabeth Stone** (00:10:46):
 This is one of those questions that sparks the reflection that I wouldn't normally do, so that's great. I really don't think of it as a secret sauce, but maybe I can walk through some of the things that I think have been instrumental. As you listed that out, it sounds like the two to three year point is the real sweet spot, so maybe there's something about that timeline. But I think some things almost feel trite in how I would say them, which is I'm very dedicated to the work and to the teams I'm part of. It's been part who I am for a long time that I give everything I've got to the job that I'm in. And I think that dedication and that I get joy out of that has mattered. It matters because I enjoy what I'm doing. I do the best work I possibly can, less so for myself and my own ambition and more so because I think of myself as being part of a team and so I really need to deliver for that team.
 
-(00:11:52):
+**Elizabeth Stone** (00:11:52):
 I think that framing in my mind and that motivation has helped me in a few fronts, which is the way in which I build partnerships with people I work with that I really care about setting other people up for success and being someone that people want to work with, so I learn from them, they learn from me, and we get better outcomes for the business together, I have found that part of that is being someone that people can leverage to translate from technical to non-technical and non-technical to technical. So that I do think has been a relative advantage in my role. So while I was often sitting in more technically-oriented teams, a lot of the advancement in my career was to roles that required that type of communication fluency. It grew out of being able to partner with people across the businesses who didn't necessarily have the same background, but where we needed to really connect spaces so that we could be more effective.
 
-(00:12:57):
+**Elizabeth Stone** (00:12:57):
 That was something that I think really the training for that came from analysis group where it was a very quantitative set of work that we had to find a way to communicate to judges and juries for economic cases. So that was something that was trained in other roles and I think I've been able to leverage. I'm a relatively introverted only child, so I observe a lot, which means that I learned from other people. And in each of these roles I have tried really hard to watch what other people are doing, think about how could I learn something from them, whether it's the thing that I want to be able to do myself or it's the thing that I think, "Oh, that doesn't quite fit or feel authentic with my style." And I do a lot of that introspection. So I have been surrounded by amazing people in all these roles and I have a feeling that I learned a lot by osmosis and observation and then have been able to leverage that to be stronger in the roles I was sitting in.
 
 **Lenny** (00:14:00):
@@ -78,16 +77,16 @@ I took a few notes here. A few things you mentioned is just like, dedication, es
 **Elizabeth Stone** (00:14:35):
 No, and it's a good clarification because the dedication piece really isn't about long working hours. It's more about how much I care about excellence, I guess. So giving it my best in those situations. And that might not mean that I work really wild hours or I work weekends or I'm the one who's willing to sacrifice the vacation. I've actually tried to avoid setting that as an expectation, but more that I hold myself to a very high standard.
 
-(00:15:13):
+**Elizabeth Stone** (00:15:13):
 So an example would be, especially as I've gotten more senior in roles, there can be an expectation that it's okay for other people to wait on me. So whether it's the timing for a meeting or providing input on something or reviewing a document or following through on something I said that I was going to do, and I really try to avoid that, which means that if someone sends me something, I try to be very responsive about it. If I know that I said I'm going to do something, I follow through on it in the timeline that I said I was going to do. If I have a meeting, I try to be on time to that meeting.
 
-(00:16:01):
+**Elizabeth Stone** (00:16:01):
 Those are all flavors of dedication to the work that show up in, "Oh, it seems like Elizabeth works really hard," but the motivation factor is other people are relying on me and I want to show up for them. And so that's when I say dedication and it's related to the second point around showing up well for the team, those would all be examples of I feel urgency in responding to people and doing high quality work.
 
-(00:16:27):
+**Elizabeth Stone** (00:16:27):
 For the other parts of technical to non-technical, I think a great example is actually a very timely one at Netflix, which is, we are making strides to offer live content types. So live events, live TV shows. We announced this week that we're going to be hosting WWE starting later this year and early next year, 2025. That is easier said than done. I know that there's a lot of entertainment companies that have live content. But Netflix has really been in the streaming content business, so live content is something new for us and it's something that's going to require a really close partnership between our content organization and our products and technology organization because there's a content strategy to it, there's a business strategy, there's a technology strategy to it. A big part of my role is, can I explain how we're going to approach those technical problems in a way that builds competence with the content team? Can I try to understand their content strategy in a way that sets the technical teams up for success and we understand what we need to be able to deliver on here in terms of requirements.
 
-(00:17:46):
+**Elizabeth Stone** (00:17:46):
 I don't think I'd be able to do my current role well if I wasn't able to do that type of translation for something that's going to be a big bet for the business and something we want to invest in jointly. And then to set my partners up for success in that. So I am going to do everything I can to make sure we deliver well for my content partners because I feel like that's what's best for Netflix in the business.
 
 **Lenny** (00:18:09):
@@ -99,7 +98,7 @@ Well, yeah, that was about a little less than a year ago now. So the amazing thi
 **Lenny** (00:18:50):
 Yeah, the Twitter feeds during that, Love is Blind premiere were hilarious. People are pissed.
 
-(00:18:57):
+**Lenny** (00:18:57):
 Okay. And then in terms of the, keeping a high bar for yourself, I love that. I think about a quote that... There's a VC, Ann Miura-Ko, at Floodgate and she did this interview with Tim Ferris. She shared that her dad always asked her, "Are you doing a World-class job with this? Are you doing a world-class job with your homework? Are you doing a world-class job with your piano recital?" And that's the bar that he always had for her. And I feel like that's a really good way to think about work and life in general if you can.
 
 **Elizabeth Stone** (00:19:28):
@@ -111,13 +110,13 @@ I know that this is a big part of Netflix culture and I want to get into it. But
 **Elizabeth Stone** (00:20:53):
 It shows up for the people who report to me, is one part example setting. So if I don't do it, why would they do it? I treat that very seriously that we should all be held to the same standards.
 
-(00:21:12):
+**Elizabeth Stone** (00:21:12):
 And as a second thing, I give feedback when it's not up to the standard. So I think one of the things I've observed especially with people on my teams is that the expectations aren't always clear and you can't assume that they're clear if you don't share them. When something's not meeting expectations or really showing up as excellence, I think it's a combination of both giving the feedback on that and being direct about it and being specific about what would it take to get this to the bar that I am expecting or to show up in the way that I'm expecting.
 
-(00:21:55):
+**Elizabeth Stone** (00:21:55):
 And then the third and probably most important thing is help them fill that gap. So that would mean... Let's take an example. It certainly has happened frequently in many jobs. A document is okay, it's not great, it's not going to be easy for people to follow, it's not as crisp as it could be. There's things that would strengthen it. I can both give the feedback on that to make sure like, yes, it's going to take another round of iteration, yes, we're going to have to work another week on this and not be done with it, but pushing people to get there, and then jumping into the document and helping.
 
-(00:22:32):
+**Elizabeth Stone** (00:22:32):
 So I feel very strongly about, and that's kind of what I mean by setting an example of like, "Let's work on this together," and then through that, help people uplevel themselves so the next time around they know the expectations and they've had help getting there in the past. So that's probably happened a thousand times in my career where I jump in with both feet because something needs to be better and I think the teams are better for it afterwards, or I hope they are.
 
 **Lenny** (00:23:00):
@@ -138,7 +137,7 @@ Another thing someone may be feeling when they're hearing this is like, "Oh my g
 **Elizabeth Stone** (00:25:21):
 It truly is not about time. I even found myself in a meeting earlier today saying, "If we're clear on the objectives of something, it might be that the last 20% of polish on the document is a really bad use of time. So if we're going to come together to talk through..." Like quarterly business review was the example, what were the highlights? What were the low lights? What were the learnings from the quarter? Where are there places of misalignment? The reason we're doing the quarterly business review is to have a really candid conversation about how we think things are going, to have a debate about things where maybe we're stuck. It's not to have a perfectly polished document for that conversation.
 
-(00:26:08):
+**Elizabeth Stone** (00:26:08):
 So my feedback in that instance would be, I would much rather have someone spend the time thinking about what's the conversation we really want to have? "How do I tee that up?" Not, "Could I spend another 20 hours to make it look like everything's perfect in this document?" And so I think in that sense it's not just excellence, like you wrote the perfect document, I should probably be careful to not use that as the only example, but instead we really got to the outcome we wanted to get to because we were thoughtful about it and we put a lot of energy and time and iteration into making sure we got to that outcome.
 
 **Lenny** (00:26:43):
@@ -150,22 +149,22 @@ This is expectation setting. So one of the things in my new role is that there's
 **Lenny** (00:27:44):
 Awesome. Okay. So we've kind of been talking around this, but this is an important part of the Netflix culture. Just broadly, Netflix has a really special and unique culture. Even though it's been around for I think over 25 years now, it feels like the culture has come up many times. There's that initial culture deck that came out that blew everyone's minds. There's a recent book, No Rules Rules I think it's called. And it feels like Netflix has done a great job at maintaining its culture.
 
-(00:28:10):
+**Lenny** (00:28:10):
 It feels to me there's these three important elements, and maybe there's more. One is very high talent density and a focus on high performers. Two is candor and being really direct. And then three is giving people freedom and responsibility and getting rid of useless processes like vacation time and things like that. So maybe just to dive into that first one of high talent density and this focus on high performance. I guess the question there is just like, what does this look like in Netflix? And I imagine part of it is hiring, part of it is performance reviews. And then just why is it so important? Why is this such a focus on Netflix? What happens when you have such a high talent density?
 
 **Elizabeth Stone** (00:28:51):
 It's just so intrinsic to who Netflix is as a company. And in some ways it's very reflective of Reed Hastings as founder of Netflix. So when he founded Netflix and grew the company over time, it was with a belief that there could be a different approach to building a company that would make it a place that people thrived in and loved being and would feel different than other places, both in the quality of that talent density, but even more importantly, the excellence and the outcomes and that that's where people would derive a lot of sense of fulfillment. So it is very deeply seated at Netflix from its original days.
 
-(00:29:37):
+**Elizabeth Stone** (00:29:37):
 A big piece of that talent density is definitely hiring. So who are the people coming in and joining the team? But a lot of it is, we can't really have any of the other aspects of the culture, including candor, learning, seeking excellence and improvement, freedom and responsibility if you don't start with high talent density.
 
-(00:30:03):
+**Elizabeth Stone** (00:30:03):
 And so in some ways it's not the end, it's the means to the end in what Reed and the rest of the leadership team has been trying to build. And so in order to do that, you have to really hold yourself to a lot of stuff that doesn't feel like natural human behavior. What I mean by that is giving the feedback, this gets into the second bucket. So giving feedback, being candid around your expectations when they're not being met, what could be better in helping people improve, and be able to receive that type of feedback yourself in order to keep talent density high? Because no one comes to Netflix as a perfect human being and stays a perfect human being the whole time. We all have ways that we could grow and improve. And so in order to keep that bar high, you have to be willing to have those types of very uncomfortable conversations. It's an uncomfortable amount of candor and feedback in order to keep that bar high.
 
-(00:31:10):
+**Elizabeth Stone** (00:31:10):
 And then the other piece of it is another thing that doesn't come naturally to humans, which is making a call in pretty timely fashion if someone's not able to meet the bar, and to say either, "I don't think the role you're sitting in is the right role, or I don't think that Netflix is the right place for you," and to make that something that is part of best practice to get to a point where you could make that decision. And that's where we refer to the keepers test, which is really just a mental framing to make sure we hold ourselves accountable for this. Where if I'm asking myself the question, "If this person on my team came to me and said, 'I'm leaving today. I have a different opportunity and I would like to take it,' would I do everything I could to keep them at Netflix?" If not, then I should be having that tough conversation about, "Should you really be here? Are you in the right role?", if I might be a little bit relieved if you said you were leaving.
 
-(00:32:20):
+**Elizabeth Stone** (00:32:20):
 The reason the keeper test and that question is useful is because no one wants to think that way. It's very hard to say to someone, "I think this isn't the right fit. I think you should move on from the company." So we have to introduce some of those reflections in order to encourage the behavior. And we also then want to get to a place where when you're having that tough conversation, people aren't surprised by it. That is easier said than done. But you can only get to that conversation around, "I don't think Netflix and you are the right fit for one another" if you've been giving feedback along the way. And so it feels like in its most ideal state, it's a mutual observation. In practice, it's not always that smooth. Obviously we are humans. But that all feeds on itself in order to make sure that we're really holding ourselves to what we say our behavioral norms as part of the culture.
 
 **Lenny** (00:33:17):
@@ -198,7 +197,7 @@ When you talked about this example of someone asking you often, "Am I meeting yo
 **Elizabeth Stone** (00:37:08):
 In my personal experience, I have felt a lot more at ease by having these conversations than by not having them. So in many roles I've had, I haven't been sure how I was doing or things I could be doing better on, and I didn't quite know how to get that information. And that made me feel much more stressed or nervous or at risk than having it be part of the culture to have those conversations.
 
-(00:37:45):
+**Elizabeth Stone** (00:37:45):
 So the thing that I think can be nerve wracking, and I feel it myself, is the high bar for excellence at Netflix and if we're doing this while you're surrounded by amazing people. And that can feed a sense of, "Am I doing well enough compared to how everyone else is doing? I know the bar's high." For the most part, that can drive people and in a good way, but in some ways it makes people nervous. And that's where I think it's helpful to know we expect to have these conversations so you can just kind of let your shoulders relax a little bit of, "Yes, the expectations are high, but my manager says I'm doing a great job, or my manager says I'm not doing a great job, but they gave me concrete things that I could do better." And so I think knowing is better than not. And so in that sense, it's the culture combined with the conversations around performance I hope take a little bit of that stress out of it. But I've certainly heard it a lot that without that conversation, people can be nervous.
 
 **Lenny** (00:38:49):
@@ -207,10 +206,10 @@ That's such a good point and such a good example that I feel like every company 
 **Elizabeth Stone** (00:39:33):
 Yeah, I mean on the compensation point, we pay what we call personal top of market, meaning we want to be highly competitive in the pay, but we don't want pay to be like the golden handcuffs of Netflix sets market rather than paying people a strongly competitive compensation. So I think that that's important for attracting and retaining talent and has been a big part of the culture, but almost more importantly, we hope we don't have to rely on that to want people to want to be at Netflix or for us to be able to assess whether people are going to thrive at Netflix.
 
-(00:40:20):
+**Elizabeth Stone** (00:40:20):
 The way that I've thought about hiring with that context is we know we're going to offer you very highly competitive compensation, but are you going to come to Netflix and help us identify the right problems to solve or new ways to solve existing problems? And that's a different way of hiring than you might think about, especially at scale where you're saying, "Does this person have this skill, this skill, this skill? Check they're going to fit in this box and they're going to deliver this work that I need them to do." I'm being intentionally simplistic. I recognize a lot of people don't hire actually that way. But at Netflix we try really hard to say we're looking for the new perspective or the person who's actually going to make us stronger as a team. So thinking about additive skills, additive perspectives, people who are going to push our thinking on something. That tends to help us with thinking about talent density because you're constantly introducing people to the team who uplevel.
 
-(00:41:25):
+**Elizabeth Stone** (00:41:25):
 So then the questions you have to ask in an interview might be different because yes, we're trying to assess do you have the baseline skills to be successful here, but we're also looking for the things that make people exceptional or even stronger than the team we've got. And then you think about making the magical teams comprised of all those amazing minds and what can you get out of that. And that feels like more that the talent density and practice.
 
 **Lenny** (00:41:50):
@@ -229,7 +228,7 @@ Yeah. It's definitely the goal. And I think understanding that having gaps in th
 **Elizabeth Stone** (00:44:15):
 That is freedom and responsibility in a nutshell. So let me explain that. It's a good question. It's kind of related to what I was saying earlier, that talent density is a prerequisite for a lot of the other ways we operate. So if we want to create a work environment where we are not prescriptive about how people solve problems or the scope of problems that they could tackle, assuming they're highly impactful for the business, and we don't have a lot of process around that work, so think about being able to make large innovations to our engineering systems or introducing new ways to think about metrics and experimentation, we get a lot of those things because we give people the freedom and the space to explore and question things and experiment in a way with solutions. I think that that would be very hard if not dangerous if we didn't have a high talent density.
 
-(00:45:32):
+**Elizabeth Stone** (00:45:32):
 It's really not a top down do A, then B, then C. Even in how we go through some of our planning processes or thinking about how we think about priorities, there is a lot of room for contribution across all levels of the team and that requires talent density. And then there's things like you have to have amazing people if you're not going to have really strict guardrails that would influence the consumer experience or business stakeholders experience. We do give people a lot of responsibility on those things. So I think the lack of process and prescriptiveness is all hinging on we've got amazing people who are smart, but even better have strong judgment.
 
 **Lenny** (00:46:18):
@@ -250,10 +249,10 @@ Maybe a last question around just the culture. We talked about candor a bit. I'm
 **Elizabeth Stone** (00:48:15):
 There's a couple things that come to mind. I am generally a transparent leader, meaning I share information freely and openly. It's part of the culture to context, not control, which means part of my job is to make sure that people have the context they need to do their jobs well. And in practice, that means I take notes in leadership meetings and I share those notes with the whole organization. And that is sometimes it includes candor around reflections on things that aren't going well or problems we need to solve. Sometimes it's just letting people know, "Here's what leadership's talking about so that they have a sense of what's top of mind." But it's a version of transparency that I feel strongly about, doesn't exist a lot of other places. I think it's a version of candor too in being able to share... I can't always share every detail of everything that we're talking about, but I do try to share things that probably push the boundary a little bit in the team, feeling like they understand what's happening across the company and what I'm thinking about.
 
-(00:49:22):
+**Elizabeth Stone** (00:49:22):
 And then there's a second example that comes to mind, which is, until two years ago, individual contributors didn't have levels at Netflix. So all engineers were just senior engineers, all data scientists were senior data scientists, and we did not have a leveling system. We introduced IC levels two years ago almost exactly. And it was a big, big, big shift because it was seen as something that was sort of sacred of it. A lot of people came to Netflix because we didn't have it. We didn't have process around promotions. This is probably part of why we never had performance reviews, because promotions really weren't at play. And it gave people a sense of freedom of not having to worry about that type of structure. But when you get to a scale of an organization, we needed some type of scaffolding to say, "We want to talk about how we compose teams. When do we need the person who has 30 years of experience? When do we want to have a new grad?" Because that's what the work requires. We didn't have a language for it.
 
-(00:50:27):
+**Elizabeth Stone** (00:50:27):
 So I introduced Levels a couple of years ago and we had quite a change rollercoaster is the only way I can describe how it went.
 
 **Lenny** (00:50:38):
@@ -286,10 +285,10 @@ So kind of along these lines of data, so data itself has always been at the hear
 **Elizabeth Stone** (00:54:14):
 Yeah. I certainly like to think of it as being special. It's unusual. I can explain why. So the scale of company that Netflix now is very often data oriented teams are embedded in other parts of the business. So it could either be they're embedded in a business line like ads or games, or they are organized more functionally separating data engineers from data scientists, from analytics engineers, from consumer researchers. We've resisted that and kept a centralized team that is both functionally diverse. So across all those types of functions that I just described and works on nearly every area of the business from within the team. I sort of understand why a lot of companies move away from this because it really does require basically extraordinary partnership that we would have people working on data problems that don't report into the teams that are relying on them.
 
-(00:55:30):
+**Elizabeth Stone** (00:55:30):
 But the benefit we get is we get to think about our functional expertise. So are we really world's best data engineers, world's best data scientists? And how do we continue to be ever better from a functional and technical perspective? It gives people better career paths because there's more mobility across the teams. It feels like a team that has a functional expertise with a lot of different problems to solve. And so I think it enables more cross-pollination of ideas in a way.
 
-(00:56:03):
+**Elizabeth Stone** (00:56:03):
 It also allows us to be really objective. That is probably the most important thing, that our job is not to tell the story that someone wants to hear with the data or to solve the problem that someone thinks is most important. It's for us to have our own perspective about things. I think that that uplevels the whole organization because it means that we're able to be truth tellers or to be curious in a way that might not fit if we had a different organizational structure. We have to balance, that would be a good partner, deliver on the things we agreed were priorities, be flexible with how we're spending our time, but it gives us agency and responsibility beyond that. And I feel like the team takes that very seriously. So I've seen examples of that in how we bring data to a lot of spaces, including how we partner with engineering on data-related topics or how we partner with content that I'm not sure we would've gotten to if not for having that kernel that's sort of a center of excellence around it.
 
 **Lenny** (00:57:10):
@@ -298,7 +297,7 @@ And it's Data and Insights, that was the team that you ran. Insights, is that de
 **Elizabeth Stone** (00:57:19):
 So part of Data and Insights is a Consumer Insights team that includes a lot of different flavors of research really. So in some ways, consumer is even a misnomer because there's parts of the team that do internal research, for example, on tools and products for our studio productions. So that's more of a user research-oriented versus consumer. And then the parts of that team that are consumer-oriented do things all the way from content screenings to make titles the best version of themselves before they're on the service to more traditional UX research to think about how can we deliver the best title discovery experience or how can we think about things that improve accessibility? And then that team has a global remit. So there's also teams that are more local or regional expertise in understanding consumer needs and entertainment.
 
-(00:57:12):
+**Elizabeth Stone** (00:57:12):
 So Consumer Insights and a team, formerly known as still kind of known as a shorthand, data science and engineering, combined together to create data and insights probably about two years ago. That's another piece that's unusual. It becomes truly a full-stack data and research expertise. And so we could tackle a problem like, what's the right way to think about recommendations and how best to surface them in a way that combines attitudinal research, qualitative and quantitative with behavioral research on more of the data science, data engineering analytics side.
 
 **Lenny** (00:58:51):
@@ -313,7 +312,7 @@ Awesome. Okay. I want to ask two more questions before we get to our very exciti
 **Elizabeth Stone** (01:00:45):
 A lot of it is how I spend my time and fighting to preserve opportunities to connect with people. So examples would be, I still have biweekly office hours, people sign up for slots. It can feel a little like speed dating for 20 minute slots, but I get to meet a whole bunch of people and hear about work, hear what's top of mind. People book them out many months ahead and it's just an opportunity to stay in touch. And then I do Ask Me Anything sessions with teams of different sizes depending on how intimate we want it to feel, but truly anything is fair game as a way to get to know me as a person, for me to hear questions, to try to be candid about what I can answer or can't answer. And so those things have helped me maintain connection, but both of those examples are about making the time for it.
 
-(01:01:50):
+**Elizabeth Stone** (01:01:50):
 So what I have found as my role has changed is that it just wouldn't happen if I didn't make it a priority. And then through those types of sessions, I do think I become or I hope to become more approachable so people know, "You can send me a Slack message, you can send me an email. Like I mentioned earlier, I'm going to respond to you as quickly as I can because I want to hold myself to that bar." And so that builds a flow of communication between me and the team that I really value... I don't think I would want to do my job if I didn't have those points of connection, so that helps too.
 
 **Lenny** (01:02:24):
@@ -328,10 +327,10 @@ Kind of related to this, so we have a mutual friend, that's how we got connected
 **Elizabeth Stone** (01:03:05):
 I actually think I'm the most present when I'm having conversations like this one. I do preserve a lot of time to have one-on-one conversations where I'm genuinely curious about how someone's doing, how I can help them, what they're excited about that's authentic. And so while my EA would probably cringe at saying I like to spend time doing a lot of those one-on-ones, it is relatively easier for me to say the human connection is part of what I enjoy about this. I think that's true for a lot of people in what we get out of work and life, but I try to live that in those meetings. I'm probably not as good when we're talking about meetings of 30 people and I'm multitasking, so I'll admit to doing that for sure. But I think the one-on-one conversations I treat as being pretty sacred.
 
-(01:04:09):
+**Elizabeth Stone** (01:04:09):
 One of the things I've noticed that helps me continue to invest in that and maybe is helpful for other people is some of my greatest friends and connections, including people like Ali, are people I met along the way professionally. So I worked very closely with Ally's husband, Keith Henwood, at multiple places, both Analysis Group and at Lyft. And that means that it's created opportunities and it's been points of connection. And so you get back what you give basically.
 
-(01:04:45):
+**Elizabeth Stone** (01:04:45):
 There are people in my life who are part of my life because I worked with them or because I crossed paths. And I like to think that if I can make a positive mark on them, it'll come back and be at some point too. So I think to distill that is that I truly enjoy it. It's what I get out of especially work. And then it's my community. And that's served me really well over time. And so I have given people advice of, "This is a small community, think about what you're investing in other people because that will matter down the line for yourself too" and I try to live that myself.
 
 **Lenny** (01:05:22):
@@ -421,5 +420,5 @@ Thank you, Lenny. I hope you have a great weekend.
 **Lenny** (01:13:18):
 Same. Bye everyone.
 
-(01:13:20):
+**Lenny** (01:13:20):
 Thank you so much for listening. If you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at lennyspodcast.com. See you in the next episode.

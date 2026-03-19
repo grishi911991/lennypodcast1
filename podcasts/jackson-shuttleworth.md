@@ -29,7 +29,6 @@ Say that you played a mobile game, or that you've done it for 3,000 days in a ro
 **Lenny Rachitsky** (00:01:07):
 Today, my guest is Jackson Shuttleworth. Jackson is a group product manager at Duolingo, leading the retention team. This is a different kind of episode that I'm experimenting with, where we spent the entire conversation focused on the journey and lessons of a single feature, in this case, Duolingo streaks. Duolingo is a $14 billion business, just over the past six months, they doubled in value, they're hitting all time highs in usage and market cap, they're also one of the very few successful and also the single biggest consumer app business in the world. And as you'll hear from Jackson, the streaks feature is the single most impactful feature that most contributed to this growth and success. In other words, you could argue this one feature created billions of dollars of value, which to me means it is worth studying in depth.
 
-(00:01:59):
 **Jackson Shuttleworth** (00:02:48):
 Yeah, thank you. Long time listener, first time caller.
 
@@ -59,7 +58,7 @@ Some people might be hearing this and be like, Duolingo streaks, what's the big 
 **Jackson Shuttleworth** (00:07:15):
 And this is not just the subjective retention PM talking, I think this is our biggest feature, with the exception of the lessons. And I think it's actually [inaudible 00:07:24] start that. Streaks are a great engagement hack. I'm of the opinion that any team, any app out there can introduce a streak, and if you figure it out, it probably works to retain users, but at the core, you have to have an app that people want to use, and people really like using Duolingo. It's fun, it's delightful, you learn something. And so, it allows us to layer an engagement mechanic on top of that the streak is really powerful. So, it ships a disgusting amount of DAUs, again, it is one of our golden geese. And again, what's cool is that, you look at notifications, notifications for Duolingo is massive. Us sending better, whether it's copy or timing, so many of our notifications work because they reference the streak, because users care about the streak.
 
-(00:08:10):
+**Jackson Shuttleworth** (00:08:10):
 And so, not only is it itself, us iterating on the streak a huge driver of DAUs, but it's also something that enables other really high valuable features. I was looking up some stats before I came on, and it's pretty crazy. So, we have right now over 9 million users with a year plus streak.
 
 **Lenny Rachitsky** (00:08:30):
@@ -86,13 +85,12 @@ Perfect. Okay. Talk about how this feature originally came to be. What was the o
 **Jackson Shuttleworth** (00:10:04):
 Yeah, so the oldest streaks or as old as Duolingo itself. When we launched Duolingo, we launched with a streak... And I say we, I was just graduating undergrad when Duolingo launched. So, this is well before my time. But we launched with a streak feature. Initially how the feature worked was you'd come to Duolingo and you'd set a goal for yourself, and it was an XP based goal. So, Duolingo, a little bit of nomenclature, we have an experience point based system that drives a lot of our features in the app. And the way you'd set it is you'd say, based on what your language learning goal was, maybe you have a 10 experience point goal versus a 50 experience point goal. And so, extending your streak would be, hey, can you hit 50 experience points? If that's what you set your goal to be.
 
-(00:10:50):
+**Jackson Shuttleworth** (00:10:50):
 And this worked well, I think this also speaks to how Duolingo initially grew. Luis launched it with a TEDTalk, we probably had a more tech-forward user base initially, and so this whole idea of an experience points based streak system made sense. But what that also meant is that you could have a user come and use the app, do multiple lessons a day, and maybe they just set too hard of a goal for themselves, and then lose their streak. Which, you don't need to be an expert in streaks to understand that's probably not good. The nice thing with how we initially set it up though is it really did connect with what your goal was. So, if you were serious, let's track how good you are at being a serious language learner.
 
-(00:11:28):
+**Jackson Shuttleworth** (00:11:28):
 But I'd say one of the most impactful experiments we ran was about, this was actually as I was joining, or just after I joined we had run this experiment, was to move it from a XP based streak to just do one lesson a day, and you'd extend your streak. And the risk that you can sort of imagine is, well, then users kind of care less about it because it's not connected with their goal. And we saw none of that. This was a huge driver of DAUs, just making it easier to extend your streak, but I think really importantly it's still meaningful. The unit of use, and as you're thinking about building a streak, I think it's really important to think about what the unit of use of your app is. The unit of use for Duolingo is doing a lesson. And so, if what we care about is users coming back every day and doing a lesson, because it shows that they're actually engaging with the app, then it doesn't hurt us to make our streak focus on just do one unit versus multiple.
 
-(00:12:23):
 And so, that was probably the big [inaudible 00:12:25] change experiment that we ran at the time was moving from an XP-based streak to a one lesson streak. It's also simple, and I think that's one of the things to think about with streaks. It's always easy as a PM to have a million goals or objectives for what you want your feature to be and potentially build a more complex feature, and a one lesson streak, it's just easy for more users to understand.
 
 **Lenny Rachitsky** (00:12:46):
@@ -113,7 +111,7 @@ Awesome. Okay, so I want to talk about the journey from that point to what it is
 **Jackson Shuttleworth** (00:13:39):
 As an engagement PM, that was the coolest thing he could have ever said. It's, well, again, very much as subjectively I guess as an engagement PM, that's how I've... I am sure the learning folks at Duolingo will cringe when they hear it, I see myself as a learning PM as much as an engagement PM, because the easiest way not to learn on Duolingo is not to come back the next day. And so, if we don't make the app retentive, you will have no opportunity to engage with our learning features. Now, I do think that there is a long tail of learning, where, if you start to dumb down, and honestly this is something we wrestle with the streak as well, you start to dumb down the experience, and your users aren't actually learning, they're not going to care.
 
-(00:14:20):
+**Jackson Shuttleworth** (00:14:20):
 Streaks work best when they're sitting on top of an app that users care about. But yeah, if you don't come learn on Duolingo.... If you don't come back to Duolingo, then you're not learning. We track a lot of this with, the work that we do, we make sure that as we're making changes to the streak, we're not hurting the learning experience and we don't have a ton of interaction with it. So, we're constantly thinking about this, but thank you Luis for saying that.
 
 **Lenny Rachitsky** (00:14:48):
@@ -122,7 +120,7 @@ It makes sense to me. Okay, so lets get into the motherload of learnings from th
 **Jackson Shuttleworth** (00:15:03):
 Duolingo has very much, has a strong test it philosophy, we're willing to test a lot of different... Honestly, we'd much rather test it than debate it for days and days. So, we actually followed up this experiment with, and this is a little bit later, with hey, what if we make it even easier to extend your streak? And so, we actually tested, hey, if you do one exercise, just one exercise in a lesson will extend your streak. A lot of the insight was good, you look at the funnel, hey, there's a lot of users who are starting but not finishing lessons, they're not extending your streak, the loss aversion doesn't kick in, they don't come back... So, this followed that train of thought. What we realized when we ran this experiment is DAUs moved not one bit. And what we were doing by... And if we go back to unit of measure, we had dumbed down the unit of... Nobody thinks about, oh, I just want to come do one question on Duolingo, nobody thinks about that.
 
-(00:16:05):
+**Jackson Shuttleworth** (00:16:05):
 So, we had a less clear unit of measure that we were basing our streak around, and the users that we were capturing with our streak, you come, you do one or two questions on Duolingo, then you leave, were the least engaged users imaginable. And so, I think that's something also to think about as you're building your streak, is like what is the user that you're solving for? So, not only what is the habit that you're building for, but what is the level of commitment, and that was an example where we over indexed on a type of user who we honestly just weren't going to keep, that was a very easy shutdown decision.
 
 **Lenny Rachitsky** (00:16:39):
@@ -149,13 +147,13 @@ Makes sense. All right, what else? What else have you learned along the journey?
 **Jackson Shuttleworth** (00:19:13):
 Well, maybe I can talk about a few different ways that we structure, a few different themes that I think we lean on. So, the first is focusing on the zero to seven day user experience. And I would say this is, if you look at whatever our breakdown of experiments are, we run definitely more than average number of experiments on getting users to go from a zero to seven day streak. And a lot of this is because we've looked at the data for our retention curves, and what we found is that once you get to seven days, loss aversion kicks in, and you retain. So, going from a one to a two-day streak, huge jump in retention, two to three day streak, slightly less but still huge and it's up until day seven. Once you hit day seven, it flans out. And it's not to say that if you have a 30-day streak, you're way more attentive than day seven, but not in the order of magnitude that it is from day one through seven.
 
-(00:20:05):
+**Jackson Shuttleworth** (00:20:05):
 So, we do a ton of work to get users to that point where loss aversion kicks in, and then they don't want to lead the app. One of the fun ones that we did, and it's honestly as much about process as it is about the feature itself, was we have a feature called streak goal, and it is... Again, so much of this stuff seems so obvious in retrospect, but it was really novel at the time. We had this idea of like, hey, maybe we'll just goal users to hitting a certain streak length. As you can imagine, this is pretty powerful user psychology, and we started with the simplest version of this. And this is how Duolingo does a lot of our testing. Rather than design the big complex feature for V1, just do the simplest encapsulation of what that feature can be, see if it has legs, and then just add to it iteratively over time, this is partially how we get to 600+ experiments on streaks, they're not all big ones.
 
-(00:21:01):
+**Jackson Shuttleworth** (00:21:01):
 But we started... And it was funny, we actually took a learning from our monetization win teams. One of the strings that they had, the pieces of copy that they had, worked really, really well was, I think it was your 5.6 x more likely to finish the course if you subscribe to Plus. Now, it's Super, our subscription. It was a really good hook that if you really cared, you'd sign up. And so, we had a similar thought, where it's like, oh, let's just tell you how much more likely you are to finish the course if you get a 30-day streak.
 
-(00:21:34):
+**Jackson Shuttleworth** (00:21:34):
 And so, we started with that, and I think it was like you're seven times more likely to finish the course if you have a 30-day streak, and just that message when you started your streak, I telling you that, was awesome. Huge win. Indicating an outcome... And Duolingo doesn't have, we have a gem economy but we don't actually have, it's all you learning. But being able to actually talk about it in terms of the outcomes that a user would think about, in this case, trying to finish the course, was a huge win. So, this is where we started and we're like, ah, goal setting, all right, we should go much harder on this.
 
 **Lenny Rachitsky** (00:22:06):
@@ -164,10 +162,10 @@ Found a-
 **Jackson Shuttleworth** (00:22:06):
 Yeah, we found our thing, and now let's just beat the heck out of it. So, we followed that up with another experiment, where we tested different lengths. So, we test 14 days and 50 days, and we found that they were all good, but they appealed to different users. And so, we started to realize, all right, well, we probably need to be more thoughtful about who we give these different options to. And so, then we followed that experiment up with, all right, let's start with 30 days, and then we're going to let you opt out, we'll say, no, I don't think I can hit it. And our thinking was, and then if you say no, we'll hit you with an easier goal. Because we just wanted to get you to commit to a goal. And this was a fascinating one because it was a good win to give users that easier goal, to try to capture them before they said no, but it was almost just as big a win to add that opt out button.
 
-(00:22:58):
+**Jackson Shuttleworth** (00:22:58):
 So, we tested separately, and I'm a huge fan of testing way too many arms for an experiment, just to be able to isolate your hypotheses, but we captured just what happens if we add an opt-out button, and adding an opt-out button... And you would think, as a PM, oh, now users might not engage with my feature, that's a bad thing, but it was a huge win to let them do that. And the learning here was that this intentionality of saying, no, I want it... Previously it was just a continue button, but now it's like, no, I want to hit 30 days, and having that be an intentional decision for them, yes or no, even though again, this had no impact, or no impact past this screen. Everything that I'm talking about now was just that screen that day, and then was all thrown out. So, that optionality was a huge insight, and so because of that, we built a goal setting feature where you could choose between different goals, giving users that optionality was likewise a huge win.
 
-(00:23:57):
+**Jackson Shuttleworth** (00:23:57):
 I'll say one final learning on this, again, you talk about friction, and good and bad friction, we thought once we built a goal picker screen, where you could pick between different streak lengths, we were like, oh, well, let's recommend that users do a harder goal, thinking that okay, well, a harder goal is going to be better retention, and we'll the preselect harder goal for them. And based on all the learnings that I just shared with you, you probably imagine lost pretty significantly, we realized that yes, we could speed users through the screen more by virtue of picking a goal for them, but that act of selecting, I think it's 30 days, I think it's 14 days, was where we were getting so much of the engagement from this feature.
 
 **Lenny Rachitsky** (00:24:39):
@@ -182,7 +180,7 @@ Right. So, one theme I'm hearing here so far is you guys are basically just mini
 **Jackson Shuttleworth** (00:25:22):
 Yeah, and I think, I shared how this idea came partially from a monetization win that they had, I think there's a lot of, because Duolingo runs... I don't know what percentile we're in, but it's got to be a very high percentile of per capita experiments run for a company, based on company size. We're just constantly learning so many things and there's a really great cross-sharing of monetization say, hey, this thing worked for us, is that something you can use? So, I'd say it's rare that we go into something where it's just like, let's just try something. Typically, we have some insight because of all of these experiments that we've run, that hey, if we do this, I don't know, it's one here, or it's worked here, it's driven this user engagement, if we massage that and try in this scenario, or a different screen, we come in at least with a strong hypothesis of this will work.
 
-(00:26:17):
+**Jackson Shuttleworth** (00:26:17):
 A lot of times we do look, and we're like, a lot of the apps that we look at actually are games themselves, so it's like, all right, you're playing Royal Match, or there's the new Pokemon trading card game that I'm spending way too much time on, you look at these games and see what they're doing, and it's really good fodder for what we can do. But a lot of times you're at least going in with a strong hypothesis based on what you've seen work elsewhere.
 
 **Lenny Rachitsky** (00:26:39):
@@ -197,7 +195,7 @@ Is there an example of that, of just the impact?
 **Jackson Shuttleworth** (00:27:20):
 Going back to that goal screen, we used to say Continue, our standard CTA is Continue, and we changed that to Commit To My Goal, and it was a massive win. And again, it was like, okay, users tapping on that, what are we asking them to do? Commit to the goal, what is that going to lead them to do? Commit, not churn. Just that little copy change, that one time, right there, led to huge wins. And copy changes are so cheap, it's just you translate, for us, we have a lot of users all over the world, and a lot of UI languages, but just come up with a bunch of ideas, translate some strings... This is one where the feedback that you'll typically get from Luis. So, all of our changes at Duolingo go through product review that are reviewed by Luis, so Luis reviews every single change that we propose, every experiment that we run.
 
-(00:28:12):
+**Jackson Shuttleworth** (00:28:12):
 Typically with copy, he's just like, I don't know, test it, there's nothing better than be told by Luis, I don't think this is going to win, but sure, if you want to. And a lot of times, to his credit, he's right, and a lot of times our intuition was right, but it's just so cheap to do it. I think when the lift is smaller, it's great to have a hypothesis, but you don't need to beat it up too much.
 
 **Lenny Rachitsky** (00:28:36):
@@ -206,7 +204,7 @@ So, on this thread, I didn't realize Louis reviews everything you're planning to
 **Jackson Shuttleworth** (00:29:06):
 Yeah, our product review structure where we've got our head of product design, one of the lead, the product management leaders, and then Luis, NPR. And because they see everything, and they have a really high product bar, and so that helps. I think over time we just, as PMs, have to look at, okay, where is our feature headed? And so, we do this with the streak at least on a quarterly basis, to look at, okay, well, what have we learned, how has our streak developed, and how do we imagine this going in near future? It's easy to do, and in some sort of awful local maxima, if you're not constantly looking at your roadmap and you don't have a clear strategy. For me it's like, if you have a clear strategy where your feature is going, hopefully all of those A/B tests are not just done to get some cheap gain, they're done with a long-term goal in mind.
 
-(00:30:03):
+**Jackson Shuttleworth** (00:30:03):
 I do think though, and we do this every now and then with the streak, eventually you just hit a local maxima, and you say, you talked about launching neutral experiments, this is a great example, where it's like all right, cool, now we need to throw a bunch of this stuff out, based on all the learnings, can we reset this real estate, can we reset this UI, reset this feature, in such a way that is just as good as what we have now but is way more plain or simple, that we can, again, start to layer on? Those are really hard experiments to get to win obviously, because they are so optimized, but they're really important to do, otherwise, yeah, you just end up with a kitchen sink of a feature.
 
 **Lenny Rachitsky** (00:30:39):
@@ -215,10 +213,10 @@ One other tidbit I just want to mention, an advantage you all have that other co
 **Jackson Shuttleworth** (00:31:03):
 That is definitely a benefit, if I had an app... And that this is actually why I think a lot of mobile games do streaks differently, because to say that you played a mobile game, and as somebody who plays a lot of mobile games, that you've done it for 3000 days in a row, I don't know, maybe that hits a little bit different than you've learned Spanish for 3000 days in a row. I think the comparison set is much larger though, than a lot of companies give themselves credit for, and I think that there's... There's a lot of ways that companies think about their... There are very few companies I imagine out there in the world saying, oh, we don't do some degree of good for our users... Even if it's like a game, it's like, I don't know, you're giving somebody a moment away from the craziness of their lives.
 
-(00:31:47):
+**Jackson Shuttleworth** (00:31:47):
 And so, I do think though that is contingent on companies who are going to figure out if a streak works for them, to figure out how can you frame the streak in such a way that a user does feel good about it. And it's easier for a Duolingo, but I think there's creative ways to phrase this for users. The other thing maybe just on that that I'll say is, the streak works really well for Duolingo because with language learning it's really hard to see day-to-day progress in becoming more fluent. And fluency is not even the right word, it's like becoming better at Spanish or whatever, it is a years long process for someone to get better at a language.
 
-(00:32:25):
+**Jackson Shuttleworth** (00:32:25):
 Duolingo makes it easier, but you still got to put in thousands of hours if you're going to reach C1 or C2 fluency, and that is really hard to track on a day-to-day, and so the streak works really well for us because we might not be able to tell you, hey, you now know 0.01% more Spanish, but we can show you, hey, you've gotten your streak a little bit higher. And so, I think this works particularly well when you're an app that is doing something that's going to be sensed or felt over a longer term to help contextualize that progress in a way that makes more sense, or at least feels more tangible to a user.
 
 **Lenny Rachitsky** (00:33:02):
@@ -227,7 +225,7 @@ Great, that was a great context. Empowering to a lot of companies that aren't ne
 **Jackson Shuttleworth** (00:33:32):
 Again, sticking with this one to seven day streak, the idea of a streak, particularly probably to this audience, is obvious. Like, oh, it's a streak, it just counts how many days. We've realized over time that a lot of users do not understand how a streak works, and it can be as small as, well, I don't understand how streak freezes work, or I don't... Like my mom the other day was talking to you about it, she's like, "Oh, I didn't use Duolingo and I come back and my streak's still there." So, there's certain elements of the feature that we can do better at explaining, but even what a streak is, it's tracking how many days that I've used the app, yeah, the more that we can make the feature easily comprehensible to users, the more retentive it is. And we've run a number of experiments to do this.
 
-(00:34:23):
+**Jackson Shuttleworth** (00:34:23):
 You asked about early easy copy changes that we made. Actually, this is my first win experiment when I joined Duolingo was, when you start a streak, we have little copy at the bottom of the screen that just, I don't know, it's like flavor copy, we use it to celebrate you, or give you context, and I ran some tests that just tried to in eight words explained what a streak was, that was it. And it was a massive win because it really dumbed down here is exactly how the streak worked, and it really helped users just understand what they needed to do. And I think this is something that's like, you constantly got to remind yourself, particularly if you work in tech and you're building cool tech features, but your user base is not a bunch of tech workers, to think about, all right, who is my audience? And for us it's not just tech workers, it's not people in America, it's people all over the world of all ages of all cultures, and so making sure that your feature is even something as simple as the streak is understandable is critical.
 
 **Lenny Rachitsky** (00:35:27):
@@ -272,10 +270,10 @@ So, yeah, you're in good company. Quick tangent, if there's not an answer to thi
 **Jackson Shuttleworth** (00:38:47):
 Retention doesn't only work on the streak, although you would think... Most of our work is the streak. We've touched a lot of different surfaces over the years and there was one experiment that we launched that, we talked about XP earlier, in the lesson, the only UI elements are a progress bar at the top, and then how many hearts you have. So, we keep it really simple, and this very much speaks to the design philosophy of Duolingo, which is simpler UI is better, and we decided, hey, let's add XP in there. And so let's show your XP ticking up as you're going through a lesson, that's going to make the user feel good, it's going to show you what you've earned, you're going to be less likely to quit, all of these good reasons to do it. And then you finish the lesson and then we'll show you've collected all this XP.
 
-(00:39:29):
+**Jackson Shuttleworth** (00:39:29):
 And it won, the hypothesis was a good one. But we realized, and I remember having this conversation with Luis, is like, cool, this is our most important screen in the app, it is our lesson, it is where users learn, and the focus here is on learning. And now you've added this other thing up there that could be distracting for users. And I think the question, we talked about roadmaps and strategy here, the question that he had for me, and I didn't have a good answer for at the time, was like, so what else are you going to do with this? What's your iteration ideas? Where's this going to go? Is this going to make the lesson experience more gamified? And what we realized is that, honestly, it was just an easy engagement win idea, but we had touched our most sacred space in the app to do that.
 
-(00:40:16):
+**Jackson Shuttleworth** (00:40:16):
 And so, that was a case where it's like, yeah, it was a nice win, but we'd added that UI element, and at least at the time it was less clear what we would do with it and we realized that long term it was just going to get in the way, and we'd rather, for simplicity's sake, pause that, shut it down, and keep the lesson to be a little bit of learning sanctuary it was. Now, it's funny, nowadays I think we actually have enough XP based mechanics and fun things that we can do, that I think actually a lot of the beliefs about the in-lesson experience have changed, such as something like that could work, but at the time didn't feel good to keep that around.
 
 **Lenny Rachitsky** (00:40:56):
@@ -284,7 +282,7 @@ That is an awesome example. Hopefully we have time to talk about how the team op
 **Jackson Shuttleworth** (00:41:15):
 The other thing that I'll call out with the streak, it's like we have the... The image of the streak is this flame. And we have the streak flame, and it's very much core to our iconography. It's important to acknowledge that that's a metaphor for a retention mechanic. The idea of keeping a flame lit. And again, I think we've established the flame is for a lot of users as sort of their understanding of a streak, which is great, but there's a lot of people in different cultural context and different stages of life, where the idea of keeping a flame lit to show your commitment to something makes less sense. We did some UXR in India many years ago, and this was something that just did not resonate at all there, which was a really interesting learning. And that's something it's like, again, depending upon what your user base is, the more global UXR you can do to understand how users are actually understanding and experience your feature, the better, because you just, again, encounter insights like this.
 
-(00:42:12):
+**Jackson Shuttleworth** (00:42:12):
 And so, even our screen design, we used to have a flame, it was mostly this flame that would light up every day. But again, it was like an indication of a metaphor for a mechanic, and when we redesigned it, we did this, Kurt, one of our animators, did this awesome odometer animation where it's like your number would tick every day... It looked good, but from a product perspective, what was cool is we actually focused the design on the screen to show your number going up, and then it would say seven day streak, eight day streak. And I think that as you're thinking about designing around a streak, don't get too caught up into what is this the beautiful story that you're trying to tell, at the expense of it being a really comprehensible feature. And so, as you're thinking about product design, making that product design a clear distillation of this is what we're actually tracking, form should follow a function here, was a learning for us. And you'll see that now in a lot of places where we're showing streak, we're really leading with the number, not necessarily the flame.
 
 **Lenny Rachitsky** (00:43:18):
@@ -293,7 +291,7 @@ That's a theme that I'm hearing again and again is clarity, don't obsess with ma
 **Jackson Shuttleworth** (00:43:29):
 Clarity also doesn't have to come at the expense of delight. And this is something where you hit a milestone and Duo gets, it becomes, we call him a Phoenix Duo, and he becomes awesome, and lights on fire, and I think there are things that you can do to still make the experience really exciting and delightful and celebratory, and I would not lose that, but just don't do it at the expense... And I think it's also about figuring out, you can get away with doing more of this for users who are deeper into their streak experience than users who are starting, where it's like your goal for the one-day streak user is just to make sure, do they understand how this feature works?
 
-(00:44:06):
+**Jackson Shuttleworth** (00:44:06):
 Even something... Again, just another random experiment. At the bottom of the streak screen we have a calendar, and over the years it just looks more and more calendar-like, and that is simply because we find that the more we make it look like a calendar, days on top, little circles, the check... The more we make it look like calendar, the more that people realize, hey, this is a daily mechanic. And so, think about the screen holistically, but every single thing that you're doing on the screen, how can you use it to communicate what is the point of this feature? How does it work?
 
 **Lenny Rachitsky** (00:44:37):
@@ -324,19 +322,18 @@ I love the show and tell by the way, that was great.
 **Jackson Shuttleworth** (00:46:20):
 Yeah. Well, I guess for podcast listeners, we'll have to get an image somewhere. This idea of flexibility versus perfection, and then regardless, celebration, is core to how we think about the streak. Because I think for the streak for us, it's very much a bend not break. If you're going to miss a day, I'd rather you come back, having missed that day, to an intact streak, but if you don't have to miss a day, I'd much rather you don't, I'd much rather you come back and use the app every day. So, that thing on flexibility though, that's almost certainly been the biggest, from a mechanic perspective, the biggest DAU driver. One of the earliest experiments we ran was going from you used to only be able to have one streak freeze and then we let you have either two or three. So, we tested two different arms. It was, again, another huge DAU win.
 
-(00:47:12):
 This actually is funny, it was something that... And this is, again, a callback to that growth model post from Jorge. It actually was really bad for CURR because we were basically saying, hey, you can take a day off, and that's okay, but it was really good for, this is going to be like Alphabet Soup, [inaudible 00:47:31], a weekly active user return rate. So, basically, users who had taken a day off, we were getting them to come back more at higher rates, and so it made up for our losses in CURR. But effectively, what this meant is that, why two streak freezes work better than one was, I don't know, sometimes people just need a little bit more flexibility than one day. But again, the really interesting insight of this experiment was that three streak freezes was actually no better than two streak freezes. And there were two competing things here, and I think this is important if you're going to build a streak to figure out what your flexibility mechanic is.
 
-(00:48:03):
+**Jackson Shuttleworth** (00:48:03):
 We were getting more users to return after longer times away to an intact streak. But if you start taking three days off from any habit, it's just going to be less likely that you return even four days later. And so, we had these competing things where more users might be returning to a streak, but a lot of users were also just not coming back, we were training them to take more time off. So, that flexibility, what's the right amount of... We've again, this is another area we've run hundreds of experiments on, what is the right amount of flexibility? And we are constantly surprised here. I still don't have the answer for at every point in your streak journey how much flexibility you need. One thing that I can say with certainty though is, give more flexibility when a user is starting their streak. Again, one of our biggest streak freeze experiment wins... I feel like I'm constantly saying this, one of our biggest wins, but they all were really, really big.
 
-(00:48:59):
+**Jackson Shuttleworth** (00:48:59):
 One of our biggest streak freeze wins was when you start a new streak, we give you two streak freezes. And again, it's so funny to think back, it's like how are we not doing this to begin with? But at the time, the streak freeze was an overly gamified mechanic, you had to buy them with gems, that's our in-app currency, because we wanted the whole idea of this to feel like it was really something you earned, that there was a little bit of pain to getting that streak freeze. And so, we tested though, what if we just give users when they start off their streak two streak freezes, and holy smokes to that win.
 
-(00:49:33):
+**Jackson Shuttleworth** (00:49:33):
 And it's sort of obvious now, in retrospect, but if you have a one or a two or a three-day streak, it's really easy just to let it die and restart, again, you need to get to seven days, what we've seen in the data, for it to really lock in. And so, giving users more flexibility so that it's harder to lose their streak initially, and then conversely, and this is what we keep learning, eventually, once people get on long streaks, you don't want to give them as much flexibility. Because there's a lot of times where, yeah, users don't... And I'm like this, I've got a 400-day streak. Note that that is a lot less time than I've been at Duolingo, I have lost and restarted streaks a lot of times at my time at Duolingo.
 
-(00:50:14):
+**Jackson Shuttleworth** (00:50:14):
 But you start getting on long streaks, and you really care about this feature, you really care about your streak. And most people, as long as you're not backpacking through, I don't know, the back country of Utah, you'll be in a place where you can get service. And so, figuring out who is the user that actually could use Duolingo, and not conditioning them to start taking days off that they didn't otherwise need to do is important to figure out where that line is for your feature.
 
 **Lenny Rachitsky** (00:50:46):
@@ -357,10 +354,10 @@ Yeah, no, I love that people wanting to buy streak freeze is like the ultimate s
 **Jackson Shuttleworth** (00:51:57):
 Yeah, streak freeze is the other big one that we've recently demonetized, or introduced a free option for, is getting back a lost streak. So, used to lose a streak, we had a feature, in the day, back in the day, called Streak Repair, we'd give you your streak back, you had to pay gems. But what we found that worked way better was a feature called Earn Back, and this is basically where you would have to do a certain number of lessons, as long as you came back within a window soon after losing your streak, do a few lessons and we just give you your streak back. And that was such a retention winner. And again, what we thought about was it feels like you've earned it so much more when you've done... You deserve to have your streak back, we haven't cheapen the streak because you've done something.
 
-(00:52:44):
+**Jackson Shuttleworth** (00:52:44):
 And in this sense, this idea of cheapening the streak is something, like from a philosophical... Philosophy of the streak. From a philosophical level, we wrestle with all the time, of, cool, we're giving out more streak freezes, at what point do we cross the line and users start to realize their streak means nothing? Now, everything that we've seen, users are totally cool with using streak freezes and still thinking about their streak is this meaningful thing, but my co-lead, Antonia, who made that awesome cross-stitch for me, she is the keeper for us of the sanctity of the streak. And a lot of times as we... And I think this is really important to have, as you're thinking about building your streak. You can almost always get engagement wins, up to a certain point, by just cheapening the streak, making it easier to extend, letting users have more flexibility, but you kind of got to hold the line at some point.
 
-(00:53:30):
+**Jackson Shuttleworth** (00:53:30):
 And it's not clear where that line is. And once you... You talk about one-way doors or two-way doors, there's a point where you go too far and it's a one-way door, and all of a sudden those users, those 9 million users on one-year streaks don't care about their streak anymore. And that is, I don't know, again, retention PM perspective, that'd be an extinction level event for us. I don't want all of these users to stop caring about their streak. And so, to have somebody who is invested in the sanctity of this streak, and for us it's Antonia and Luis, he's very good about this, is really important, just so you make sure you don't go too far.
 
 **Lenny Rachitsky** (00:54:06):
@@ -399,7 +396,6 @@ That's so interesting. Revealed behavior versus stated.
 **Jackson Shuttleworth** (00:56:10):
 Yeah, exactly. So, again, we send this practice reminder 23 and a half hours later, the other thing that we'll do though is we'll send a, what we call a streak saver, and this is at 10:00 at night, if you have not extended your streak, we'll send you a message saying, hey, it's your last chance, this is it, if you don't extend your streak. And you would think that, that's kind of spammy, that's kind of annoying, to get a notification from an app at 10:00 PM, but what we found is because people care about their streak, their streak is this good thing that they attach positive emotions, that they don't really want to lose, that notification reminding them, hey, come back and... People see this by and large as a positive notification and not a negative notification.
 
-(00:56:53):
 Obviously, it serves our purpose as well of getting users to come back and not lose their streaks, but again, I think if you can think about your notification strategy related to what is the feature that it's tied to, how do users perceive that? You can almost certainly, not get away with more, but you can be thoughtful about notification load, and when to send notifications, and again, for us, this late night message, that's also highly impactful, super good, is actually something that could be perceived as spammy, but a lot of our users really do... Somebody who, it's often late at night, and I work here, and I'm like, oh, forgot to do my... I was think about Duolingo all day, here it is, 11:15, and I still haven't done it, that message is really powerful.
 
 **Lenny Rachitsky** (00:57:36):
@@ -414,7 +410,7 @@ That's so funny. Okay, anything else? And if there's more than one more, definit
 **Jackson Shuttleworth** (00:58:23):
 I talked about streak freezes, and we've done a lot with streak freeze, but I think if you're going to make flexibility a thing, it's probably also useful thinking about how do you celebrate perfection. And so, we have a feature that we have, it is the simplest thing in the world, it's called Perfect Streak. And it's just, if you don't use the streak freeze for a few days, we make your streak look gold, and we make your little progress bar on the calendar just look a little bit nicer. There's no reward for doing it, you don't get anything other than this nice little indication, and it is awesome. It is a simple feature, it is ultra not complex, and it is really powerful, not only for getting users to, as a bit of a reward, they'd be hey, get to seven days without using a streak freeze and your streak becomes perfect, but it's also a really nice indication of users who aren't using streak freezes.
 
-(00:59:14):
+**Jackson Shuttleworth** (00:59:14):
 Here is the thing that if you don't use a streak freeze, which, again candidly, I would love for you never to use a streak freeze, if you don't use a streak freeze, your streak will stay perfect. It's funny, we actually just, we're constantly responding to bug reports about the streak. It is... I swear to God, we have the best infrastructure around this feature because it is so important. We had an employee who lost her, I think a four-month perfect streak, and it was a big deal for her because she did her lesson, and she was crossing international dateline, there was a bunch of stuff going on that was like, it was just kind of weird in our backend. But people start to care about perfection as much as they do their streak, and for that person it was a big deal when they lost their perfect streak. And so, this is just an example of, look, if you're going to go after flexibility, which is good, finding a way to pull users back into perfection is a really important counterweight to have.
 
 **Lenny Rachitsky** (01:00:13):
@@ -441,7 +437,7 @@ Like the phone vibrating in various ways.
 **Jackson Shuttleworth** (01:01:20):
 Yeah, exactly, your phone, there being a really cool haptic pattern as you extend your streak, all of this stuff wins. And it's cool because I think it wins... There's a few reasons. One is it just makes you feel good, you get some cool moment in your streak, and we celebrate you, and we celebrate you in this visual way, and your phone's buzzing, it just feels awesome. The other thing it does is it causes you to pause on that screen, and I think there's this desire, as you think through a lot of, as PMs think through, oh, how can I get users through this funnel as painlessly as possible? I talked about [inaudible 01:01:52]. There's a lot of times where I don't, I want you to stop. I want you to stop and land on the screen.
 
-(01:01:56):
+**Jackson Shuttleworth** (01:01:56):
 You got to be careful not to do this for too many screens, but the one big ones, sometimes I just want you to pause there and enjoy the moment. If I can get you to enjoy the moment more, you're going to care more about your streak, and you're going to be coming back tomorrow. And so, animations that are cool, and that cause you to really soak it in, haptics that feel good, all of that comes together to make you really focus on that moment, all of that just gets users more connected to their streak. So, animation in the right times works well and it's something we've had win quite a lot.
 
 **Lenny Rachitsky** (01:02:29):
@@ -480,7 +476,7 @@ Versus feature-oriented. So, basically your teams are structured around a metric
 **Jackson Shuttleworth** (01:06:07):
 So, retention owns streak, I guess, but that's only because we've seen streak drive CURR better than any feature. But we are not, we have this IAP hook with our streak freeze purchases, there are other teams that work on, that can and have worked on the streak, because it's not ours to say, no, no, no, we do all the iterations here, we just know that it drives our metric better. In the same way that leaderboards, we have a team that focuses on how much time you spent, we want users to spend more time on Duolingo so they're learning more. Leaderboards is the best vector for doing it, so that team does a lot of leaderboards work, but every now and then I have an idea that I think will be highly retentive, and I will go in, and I'll pitch to them, and then we'll do some change to the leaderboard to make it more retentive.
 
-(01:06:53):
+**Jackson Shuttleworth** (01:06:53):
 But I do think having that clear metric of we're trying to drive CURR not we're trying to just make this feature better, helps at least make sure, give the team clear marching orders, and that focus I think is really good for prioritizing backlog.
 
 **Lenny Rachitsky** (01:07:07):
@@ -525,19 +521,19 @@ Great. Okay. What else?
 **Jackson Shuttleworth** (01:10:44):
 Another thing that I'll just say is, we really resist the urge to do the big V1. And I think this is, I shared the streak goal example, where, a lot of times when we're exploring something we will say, okay, well, that's cool, how do we strip away a bunch of stuff and figure out what our core hypothesis is? And then, just ship that thing first as a V1. Because it's easy, and I've found this time and time again, it's easy to add things, features that make them win, I've worked in retention engagement long enough, I can add, I know enough things to pull, and bells to add, and whistles to make something win, but there's a lot of times where it's like cool, t [inaudible 01:11:27] because all the whistles you added, not because of what your core hypothesis was, and a lot of times if you can just really simplify what the feature is, it's also much easier to ship, it's easier to design.
 
-(01:11:37):
+**Jackson Shuttleworth** (01:11:37):
 You're not designing for a whole system, you're designing for something much simpler. And so, getting everybody to think that way, allows us to end up shipping faster, shipping simpler, designing faster, getting faster approval, getting insight, and then doing what I talked about with streak goal, being able to run iteration after iteration after iteration, add these things iteratively. And then not only by doing this are you able to move faster, but you get confidence at each step of the way, that, hey, my series of hypotheses is actually born out. Or if it's not, cool, then we're going to drop that part of the feature, and then just ship what actually matters.
 
 **Lenny Rachitsky** (01:12:18):
 If I can try to summarize the broad lesson so far that I'm hearing, and maybe you would've shared this, but I'm just thinking, if I were to try to design a company to operate, that we all operate, you essentially map all the levers that drive the business. So, you have this mapping of all the metrics that drive up to growth and daily active users. CURR ended up being the biggest specific metric to drive growth long term, so there's imagining a tree of all the opportunities you could work on, you found this is what is most connected to our growth. You basically just start mining, I don't know if mining is the right metaphor, but just looking for things that move that specific metric.
 
-(01:13:04):
+**Lenny Rachitsky** (01:13:04):
 You just look and poke and explore, and then once you find one, you just go real deep on trying a lot of different... You come up with a hypothesis, and a strategy of here's how we think we can do this, and how we can move this, and then you just try a bunch of stuff. There's also this element of the Arrested Development quote, "There's always money in the banana stand," comes to mind, where it's just keep working on, see there's more, there's going to be more opportunity at this.
 
 **Jackson Shuttleworth** (01:13:29):
 When I joined Duolingo, the PM that I took over for, Anton, who used to lead the retention team, I remember saying, "Dude, the streak, it just counts up, you guys have been testing on it for years, how much more work can we do on the streak?" And he was like, Jackson, you child... He didn't say exactly this, but this is how I felt it. Like, Jackson, you child, we're not even 30% of the way optimized. And four years later, I say that with such conviction, we are so far away from... We've made a ton of strides, but we are still so far away, and every quarter where we ship a ton of wins and improvements to the streak, it just continues to prove to me that there is so much more to be done.
 
-(01:14:11):
+**Jackson Shuttleworth** (01:14:11):
 So, I think your framing of it is... And I would say there's a lot of thought that goes into, again, I talk about the strength of the hypothesis that you have to have as you start to build out larger feature strategy, I do think it's really important to not just do a bunch of random stuff but do it with intent, with a goal in mind, otherwise, you do end up in these local maximas. But yeah, there's still a bunch of stuff that we haven't tried that I think we have high confidence in working out and so we'll keep doing that.
 
 **Lenny Rachitsky** (01:14:45):
@@ -546,7 +542,7 @@ Are there any other, say, lasting lessons from this journey that if someone were
 **Jackson Shuttleworth** (01:14:55):
 Yeah, I really do think it starts with... Streaks are an engagement hack. You can make your app more retentive, I'm almost positive, almost every app out there can make it more retentive. It is loss aversion, that is, again, armchair psychologist Jackson, it's just a thing that works on humans. But if your app is not something that users want to use every day, or whatever cadence you want your app to be, to work on, it's going to be, you're only going to get so much from that streak, and honestly, it's probably going to distract you from what really should matter, which is making your app something that people want to use every day.
 
-(01:15:35):
+**Jackson Shuttleworth** (01:15:35):
 And so, if you start focusing on the streak but you haven't made that an enjoyable experience, you're just going to waste a lot of time, honestly. And so, I think making sure that you have your core loop of your app figured out, that it is giving value to users, it is something that they want to come back to every day, that really sets the stage for something to layer a streak on. So, resist the temptation, if you don't think you've reached that point, to go too hard down the path of streak.
 
 **Lenny Rachitsky** (01:16:03):
@@ -555,7 +551,6 @@ That's a really good point. Just like a streak is not going to solve your proble
 **Jackson Shuttleworth** (01:16:09):
 No, and honestly, it'll probably cause more problems if what you end up focusing on is how do I make the streak highly engaging, but your app is... You're wasting time that could otherwise be better spent on solving more critical problems. So, that's one learning, the other thing that I'll say is, we met with one of our board members, Bing, Bing Gordon, a few weeks, or a few months ago rather, and he had this comment where he was just like, "The reason why users care about your streak so much is because you care about your streaks much." You being Duolingo. The reason why users care about our streak so much is because Duolingo cares about the streaks so much. And we're like, what do you mean? Well, he's like, well, after every session you see a big streak screen, and it's animated cooler than almost any other screen in the app, and then sometimes you see some other screens, and there's all these other... You don't let a user forget it, you talk about them in messages.
 
-(01:17:01):
 And so, I think it's worth thinking about, look, if you're going to build a streak, and then you're going to [inaudible 01:17:06] it off into the corner of your app, where users aren't going to see it, they're probably not going to care about it as much, which might be fine, because there might be other levers that you think are more important to pull on, but there's a reason why we focus as much on the streak as we do, and that's because we want it to be top of mind for users. And that's not by accident then that users start to care about it. And so, I think just as you're thinking about building the streak, making sure that you're giving it the visibility it deserves, if you want it to have the kind of impact that Duolingo has, it's sort of an important hierarchy principle to think about as you design things.
 
 **Lenny Rachitsky** (01:17:42):
@@ -660,7 +655,7 @@ I get it. Jackson, this is incredible, I feel like people are going to listen to
 **Jackson Shuttleworth** (01:26:37):
 Yes, you can find me on LinkedIn, that is where most of my online social media is, so Jackson Shuttleworth, and then how people can be useful to me, yes, as you said, we are hiring. We're actually hiring for my team. Are you interested in thinking about streaks as much as we do? We might be the right home for you, so please, you can apply on our website. We're also hiring from a number of other product management roles, and they're all as thrilling as this work is.
 
-(01:27:05):
+**Jackson Shuttleworth** (01:27:05):
 And then, I'm always interested about how other companies have implemented streaks and what they've learned, and so what I'd say is if you're a company who's implemented a streak maybe in a different way than Duolingo has, or you found a whole ton of success and another vector, another element of the feature that we didn't talk about today, I would love to know more. I used to catalog basically every streak I found out there, and as it's become more of a popular feature, it's just been hard to keep up on. So, if you have interesting streak insights to send my way, I would love to hear them.
 
 **Lenny Rachitsky** (01:27:41):
@@ -678,5 +673,5 @@ Yeah, thank you Lenny, this was a lot of fun.
 **Lenny Rachitsky** (01:28:04):
 Same. Bye everyone.
 
-(01:28:07):
+**Lenny Rachitsky** (01:28:07):
 Thank you so much for listening, if you found this valuable, you can subscribe to the show on Apple Podcasts, Spotify, or your favorite podcast app. Also, please consider giving us a rating or leaving a review, as that really helps other listeners find the podcast. You can find all past episodes or learn more about the show at Lenny'sPodcasts.com. See you in the next episode.
