@@ -182,11 +182,11 @@ jobs:
               return subprocess.check_output(["git", "-C", str(archive), *args], text=True).strip()
 
           current_sha = run_git("rev-parse", "HEAD")
-          release_id = current_sha[:7]
+          release_short = current_sha[:7]
 
           release_log_path = archive / "RELEASES.md"
           existing_text = release_log_path.read_text(encoding="utf-8") if release_log_path.exists() else "# Dataset Releases\n\n"
-          if f"`{release_id}`" in existing_text:
+          if f"`{current_sha}`" in existing_text or f"`{release_short}`" in existing_text:
               raise SystemExit(0)
 
           def commit_exists(ref: str) -> bool:
@@ -249,7 +249,7 @@ jobs:
           new_entry = "\n".join(
               [
                   f"## {timestamp}",
-                  f"- Source commit: `{release_id}`",
+                  f"- Source commit: `{current_sha}`",
                   f"- Full archive: {newsletter_count} newsletter posts and {podcast_count} podcast transcripts",
                   f"- Updated in this release: {newsletter_updates} newsletters, {podcast_updates} podcasts, {metadata_updates} metadata files",
                   "- Refreshed artifacts: paid ZIP, starter ZIP, public starter repo",
@@ -277,5 +277,5 @@ jobs:
           fi
 
           git add RELEASES.md
-          git commit -m "Record dataset release for ${GITHUB_SHA::7} [skip ci]"
+          git commit -m "Record dataset release for ${GITHUB_SHA} [skip ci]"
           git push
